@@ -1,0 +1,181 @@
+{
+ "chapter": "phatminh-ch38",
+ "title": "Chương 38: Cỗ máy to bằng cả căn phòng",
+ "lines": [
+  {
+   "id": "phatminh-ch38-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở góc học tập bên chiếc xe buýt cũ, Cốm bật máy tính lên làm toán. Máy kêu tít tít rồi hiện đáp số, nhanh như chớp!"
+  },
+  {
+   "id": "phatminh-ch38-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai cộng ba là năm, trả lời liền luôn! Ơ, thế ai ngồi ở trong máy mà tính giỏi thế nhỉ?"
+  },
+  {
+   "id": "phatminh-ch38-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang ba mươi tám sổ tôi ghi: trong máy tính có một chú gà trống đeo kính, ngồi gảy bàn tính suốt cả ngày!"
+  },
+  {
+   "id": "phatminh-ch38-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Gà trống á? Sách bách khoa kể những chiếc máy tính thời đầu to lắm, bên trong có hàng nghìn bóng đèn. Mà phải có người chỉ cho máy làm nữa cơ!"
+  },
+  {
+   "id": "phatminh-ch38-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một trường đại học ở nước Mỹ, khoảng tám mươi năm trước!"
+  },
+  {
+   "id": "phatminh-ch38-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đây là ENIAC, một trong những máy tính điện tử đầu tiên. Máy chiếm trọn căn phòng, nặng chừng ba mươi tấn, có gần mười tám nghìn bóng đèn!"
+  },
+  {
+   "id": "phatminh-ch38-s2-b2",
+   "scene": "s2",
+   "voice": "kay",
+   "speaker": "Cô Kathleen",
+   "text": "Cô là Kathleen. Cô cùng Jean, Betty, Marlyn, Frances và Ruth lập trình cho máy: cắm dây, gạt công tắc, để máy biết phải làm bài toán nào."
+  },
+  {
+   "id": "phatminh-ch38-s2-b3",
+   "scene": "s2",
+   "voice": "betty",
+   "speaker": "Cô Betty",
+   "text": "Máy này chưa có màn hình, cũng chưa có bàn phím đâu! Muốn máy cộng hai với ba, mình nối dây theo màu. Bé cắm hai sợi dây giúp cô nhé!"
+  },
+  {
+   "id": "phatminh-ch38-s2-b4",
+   "scene": "s2",
+   "voice": "jean",
+   "speaker": "Cô Jean",
+   "text": "Ôi, máy dừng rồi! Cứ một, hai ngày lại có một bóng đèn hỏng. Cô ngắt điện rồi, bé chạm bóng bị tắt, rồi chạm bóng mới để thay nhé!"
+  },
+  {
+   "id": "phatminh-ch38-s2-b5",
+   "scene": "s2",
+   "voice": "kay",
+   "speaker": "Cô Kathleen",
+   "text": "Người ta quen gọi lỗi của máy là con bọ. Năm 1947, ở một cỗ máy khác, họ tìm thấy một con bướm đêm kẹt thật bên trong, liền dán nó vào sổ!"
+  },
+  {
+   "id": "phatminh-ch38-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi bóng bán dẫn nhỏ xíu ra đời, thay cho bóng đèn to và nóng. Đến những năm 1970, nhiều người đã tự lắp được máy tính ngay tại nhà mình!"
+  },
+  {
+   "id": "phatminh-ch38-s3-b2",
+   "scene": "s3",
+   "voice": "nora",
+   "speaker": "Cô Nora",
+   "text": "Chào các cháu! Đây là bóng đèn, đây là bóng bán dẫn, còn đây là con chip, bé bằng móng tay mà chứa hơn hai nghìn bóng bán dẫn đấy!"
+  },
+  {
+   "id": "phatminh-ch38-s3-b3",
+   "scene": "s3",
+   "voice": "nora",
+   "speaker": "Cô Nora",
+   "text": "Linh kiện bên trong càng nhỏ thì cỗ máy càng gọn. Bé kéo thanh này, xem chiếc tủ to đùng biến thành máy để bàn nhé!"
+  },
+  {
+   "id": "phatminh-ch38-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ở Đức, ở Anh cũng có người làm máy tính. Trước đó trăm năm, bà Ada Lovelace đã viết cách cho máy làm toán. Nhiều người gọi bà là người lập trình đầu tiên!"
+  },
+  {
+   "id": "phatminh-ch38-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Chẳng có chú gà nào trong máy cả, máy chỉ làm theo lệnh của người lập trình thôi. Bé xóa hình sai giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch38-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang ba mươi tám giờ ghi: máy ENIAC to bằng cả căn phòng, sáu cô lập trình cắm dây để dạy máy làm toán."
+  },
+  {
+   "id": "phatminh-ch38-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm nhìn màn hình được hai mươi phút rồi, mắt hơi mỏi! Bây giờ mình nên làm gì cho đôi mắt được nghỉ hả bé?"
+  },
+  {
+   "id": "phatminh-ch38-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch38-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy ENIAC to chừng nào?"
+  },
+  {
+   "id": "phatminh-ch38-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! To chật cả căn phòng!"
+  },
+  {
+   "id": "phatminh-ch38-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ những chiếc tủ xếp kín tường nhé!"
+  },
+  {
+   "id": "phatminh-ch38-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu cô dạy máy làm toán bằng cách nào?"
+  },
+  {
+   "id": "phatminh-ch38-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Cắm dây đúng, đèn sáng ngay!"
+  },
+  {
+   "id": "phatminh-ch38-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai sợi dây bé đã cắm nhé!"
+  },
+  {
+   "id": "phatminh-ch38-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang ba mươi tám đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi những lá thư bay vèo qua biển mà chẳng cần dán tem!"
+  }
+ ]
+}

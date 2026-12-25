@@ -1,0 +1,181 @@
+{
+ "chapter": "phatminh-ch26",
+ "title": "Chương 26: Cây cầu biết quay, cây cầu phun lửa",
+ "lines": [
+  {
+   "id": "phatminh-ch26-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều xuống bên sông Hàn, thành phố Đà Nẵng. Cốm xếp một cây cầu gỗ thật xinh, rồi thả chiếc thuyền giấy vào dòng sông tí hon."
+  },
+  {
+   "id": "phatminh-ch26-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, thuyền có cánh buồm cao quá nên mắc dưới gầm cầu rồi! Tàu lớn mà gặp cầu thấp thì đi qua kiểu gì nhỉ?"
+  },
+  {
+   "id": "phatminh-ch26-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang hai mươi sáu sổ tôi ghi: dưới sông Hàn có người khổng lồ, đêm đêm vươn tay lên xoay cầu cho tàu qua!"
+  },
+  {
+   "id": "phatminh-ch26-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa bảo cầu quay được là nhờ các cô chú kỹ sư. Có một bộ phận lạ lắm nằm gọn trong trụ cầu cơ!"
+  },
+  {
+   "id": "phatminh-ch26-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Trời tối rồi, đèn trên cầu Sông Hàn sáng lên kìa. Cả nhóm chạy dọc bờ sông theo ánh sao nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đêm xuống, đèn hai bờ sông Hàn lung linh. Xe cộ nối nhau qua cầu. Bác Năm lái đò đứng bên bờ, vui vẻ vẫy chào cả nhóm."
+  },
+  {
+   "id": "phatminh-ch26-s2-b2",
+   "scene": "s2",
+   "voice": "bacnam",
+   "speaker": "Bác Năm lái đò",
+   "text": "Hồi chưa có cầu, nhiều người qua sông bằng đò nhỏ. Rồi người dân cùng góp tiền xây cầu, học sinh góp cả tiền quà. Bé thả ba đồng xu nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s2-b3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cầu khánh thành năm 2000, do chính người Việt Nam thiết kế và xây. Đêm khuya, xe dừng sau rào chắn. Bé kéo thanh để nhịp cầu quay nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s2-b4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Oa, nhịp cầu nằm dọc theo dòng nước rồi! Hai bên trống trơn, tàu đi được. Bé đưa con tàu qua khoảng trống nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s2-b5",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chẳng có người khổng lồ nào cả! Trong trụ cầu giữa sông có mâm xoay thật lớn. Mỗi lần quay mất khoảng mười lăm phút, giờ chủ yếu để mọi người ngắm."
+  },
+  {
+   "id": "phatminh-ch26-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xuôi theo bờ sông là cầu Rồng, thông xe năm 2013. Thân rồng bằng thép uốn lượn như sóng, cả cây cầu dài sáu trăm sáu mươi sáu mét!"
+  },
+  {
+   "id": "phatminh-ch26-s3-b2",
+   "scene": "s3",
+   "voice": "kythuat",
+   "speaker": "Cô kỹ thuật",
+   "text": "Lửa nóng lắm, nên chỉ người lớn trong đội kỹ thuật mới điều khiển, từ một chỗ an toàn. Bé bấm nút báo hiệu cho cô: lửa trước, nước sau nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ướt hết cả tóc rồi, vui quá đi! May mà mình đứng xa ngọn lửa và mang sẵn chiếc ô trong suốt này."
+  },
+  {
+   "id": "phatminh-ch26-s3-b4",
+   "scene": "s3",
+   "voice": "kythuat",
+   "speaker": "Cô kỹ thuật",
+   "text": "Rồng thường phun lửa, phun nước vào những tối cuối tuần và dịp lễ. Lịch có thể thay đổi, nên trước khi đi, bé nhờ người lớn xem lại nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Làm gì có người khổng lồ, là các cô chú kỹ sư giỏi đấy chứ. Bé xóa hình sai ở trang hai mươi sáu nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang hai mươi sáu giờ ghi: cầu Sông Hàn quay nhờ mâm xoay trong trụ, cầu Rồng phun lửa rồi phun nước."
+  },
+  {
+   "id": "phatminh-ch26-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi bạn góp vài khối gỗ, cầu của Cốm cũng biết quay rồi! Bé chạm vào nhịp giữa ba lần, mở đường cho thuyền giấy nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch26-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ đâu mà nhịp cầu Sông Hàn quay được?"
+  },
+  {
+   "id": "phatminh-ch26-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Mâm xoay nằm trong trụ giữa sông!"
+  },
+  {
+   "id": "phatminh-ch26-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ xem trong trụ cầu giữa sông có gì nhé!"
+  },
+  {
+   "id": "phatminh-ch26-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cầu Rồng phun những gì?"
+  },
+  {
+   "id": "phatminh-ch26-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Nhớ đứng xa và mang theo ô nhé!"
+  },
+  {
+   "id": "phatminh-ch26-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai chiếc nút đỏ và xanh nhé!"
+  },
+  {
+   "id": "phatminh-ch26-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai mươi sáu đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một chú chim nhỏ mỏ rất dài đang rình cá!"
+  }
+ ]
+}

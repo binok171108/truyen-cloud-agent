@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch33",
+ "title": "Chương 33: Những con chữ biết xếp hàng",
+ "lines": [
+  {
+   "id": "phatminh-ch33-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hôm nay khu vườn mở hội sách. Cốm có ba con dấu khoai tây khắc chữ. Ấn cộp xuống giấy là được tấm nhãn thật xinh cho kệ sách!"
+  },
+  {
+   "id": "phatminh-ch33-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ kìa! Trên con dấu chữ xuôi hẳn hoi, mà in ra giấy lại ngược hết cả. Sao mấy con chữ lại quay lưng với Cốm thế này?"
+  },
+  {
+   "id": "phatminh-ch33-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang ba mươi ba sổ tôi ghi: sách nào cũng do một bác bạch tuộc tám tay ngồi chép, nên mới làm được nhiều thế!"
+  },
+  {
+   "id": "phatminh-ch33-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Bạch tuộc mà chép thì ướt hết giấy còn gì! Sách bách khoa kể người ta in sách bằng những con chữ rời, lại phải xếp ngược nữa cơ."
+  },
+  {
+   "id": "phatminh-ch33-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới Đông Á trước, nơi người ta biết in sách từ hơn một nghìn năm trước!"
+  },
+  {
+   "id": "phatminh-ch33-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở đây, người ta khắc cả trang chữ lên ván gỗ, quét mực rồi áp giấy lên. Có một cuộn giấy in từ năm 868 vẫn còn tới bây giờ!"
+  },
+  {
+   "id": "phatminh-ch33-s2-b2",
+   "scene": "s2",
+   "voice": "tatthang",
+   "speaker": "Bác Tất Thăng",
+   "text": "Khắc cả tấm ván mà sai một chữ thì tiếc lắm! Nên bác khắc từng chữ rời bằng đất sét, rồi nung cho cứng. Bé xếp chữ vào khay giúp bác nhé!"
+  },
+  {
+   "id": "phatminh-ch33-s2-b3",
+   "scene": "s2",
+   "voice": "tatthang",
+   "speaker": "Bác Tất Thăng",
+   "text": "Trong khay có sáp và nhựa thông giữ chữ đứng yên. In xong, bác hơ nóng rồi gỡ chữ ra dùng tiếp. Bé bấm nút để áp giấy xuống nào!"
+  },
+  {
+   "id": "phatminh-ch33-s2-b4",
+   "scene": "s2",
+   "voice": "suthay",
+   "speaker": "Sư thầy Cao Ly",
+   "text": "Ở nước Cao Ly của ta, người ta lại đúc chữ rời bằng kim loại. Có cuốn sách in năm 1377 bây giờ vẫn còn giữ được đấy!"
+  },
+  {
+   "id": "phatminh-ch33-s2-b5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhiều chữ thế này, đi tìm từng chữ mỏi cả mắt! Thảo nào nhiều người vẫn thích khắc nguyên tấm ván gỗ."
+  },
+  {
+   "id": "phatminh-ch33-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoảng năm 1450, ở thành phố Mainz nước Đức, ông Johannes Gutenberg mở xưởng in. Ông không phải người đầu tiên biết in, nhưng ông ghép ba mẹo hay lại!"
+  },
+  {
+   "id": "phatminh-ch33-s3-b2",
+   "scene": "s3",
+   "voice": "gutenberg",
+   "speaker": "Ông Gutenberg",
+   "text": "Mẹo một là khuôn đúc cầm tay. Kim loại nóng thì chỉ thợ lớn được rót. Mở khuôn ra là có ngay con chữ, chữ nào cũng cao bằng nhau!"
+  },
+  {
+   "id": "phatminh-ch33-s3-b3",
+   "scene": "s3",
+   "voice": "gutenberg",
+   "speaker": "Ông Gutenberg",
+   "text": "Mẹo hai là mực pha dầu, bám thật chắc vào kim loại. Bé vuốt quả bông mực cho đều khắp khay chữ giúp ông nhé!"
+  },
+  {
+   "id": "phatminh-ch33-s3-b4",
+   "scene": "s3",
+   "voice": "gutenberg",
+   "speaker": "Ông Gutenberg",
+   "text": "Mẹo ba là máy ép có trục vít, giống chiếc máy người ta vẫn dùng ép nho. Bé kéo tay đòn cho máy ép giấy xuống nào!"
+  },
+  {
+   "id": "phatminh-ch33-s3-b5",
+   "scene": "s3",
+   "voice": "thoin",
+   "speaker": "Anh thợ in",
+   "text": "Ép một cái là xong cả trang! Cuốn sách rất dày này được in chừng một trăm tám mươi bản. Bé chạm để treo mấy tờ lên dây cho khô nhé!"
+  },
+  {
+   "id": "phatminh-ch33-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Làm gì có bác bạch tuộc nào chép sách, là nhờ những con chữ biết xếp hàng đấy. Bé xóa hình sai giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch33-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang ba mươi ba giờ ghi: người Đông Á in sách trước từ rất lâu, còn ông Gutenberg ghép khuôn đúc, mực dầu và máy ép."
+  },
+  {
+   "id": "phatminh-ch33-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lần này Cốm khắc con dấu ngược rồi nhé! Bé ấn ba con dấu lên tấm nhãn giúp Cốm. Sách đọc xong, Cốm sẽ cho các bạn mượn."
+  },
+  {
+   "id": "phatminh-ch33-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch33-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn in ra chữ xuôi, con chữ phải thế nào?"
+  },
+  {
+   "id": "phatminh-ch33-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chữ ngược in ra lại thành xuôi!"
+  },
+  {
+   "id": "phatminh-ch33-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ con dấu khoai tây của Cốm nhé!"
+  },
+  {
+   "id": "phatminh-ch33-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Tất Thăng làm chữ rời bằng gì?"
+  },
+  {
+   "id": "phatminh-ch33-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Đất sét nung lên là cứng cáp!"
+  },
+  {
+   "id": "phatminh-ch33-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ những viên chữ trong khay sắt nhé!"
+  },
+  {
+   "id": "phatminh-ch33-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang ba mươi ba đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một cô bò hiền lành và một tấm khiên không ai nhìn thấy!"
+  }
+ ]
+}

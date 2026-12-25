@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch10",
+ "title": "Chương 10: Chiếc kính giúp đọc sách rõ hơn",
+ "lines": [
+  {
+   "id": "phatminh-ch10-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay, bên góc đọc sách dưới cây ô liu, Chuột Chũi ôm cuốn truyện mới. Ô kìa, bạn ấy đeo chồng thêm chiếc kính đỏ, lại còn lộn ngược!"
+  },
+  {
+   "id": "phatminh-ch10-s1-b2",
+   "scene": "s1",
+   "voice": "chuotchui",
+   "speaker": "Chuột Chũi",
+   "text": "Ơ, chữ trong sách cứ nhòe đi rồi nhảy múa! Chữ A nghiêng bên này, chữ B ngả bên kia, tớ đọc mãi mà không được."
+  },
+  {
+   "id": "phatminh-ch10-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang mười cuốn sổ của tôi có ghi: kính là món đồ làm cho chữ nhảy múa, càng đeo ngược càng vui!"
+  },
+  {
+   "id": "phatminh-ch10-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa ghi kính giúp mắt nhìn rõ hơn chứ. Ngày xưa chưa có kính, nhiều ông bà không đọc nổi chữ nhỏ nữa đấy."
+  },
+  {
+   "id": "phatminh-ch10-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới nước Ý, hơn bảy trăm năm trước, gặp một người thợ bí ẩn!"
+  },
+  {
+   "id": "phatminh-ch10-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hơn bảy trăm năm trước, ở nước Ý, có một người thợ mài những miếng kính tròn. Đến tận bây giờ vẫn chưa ai biết tên bác ấy!"
+  },
+  {
+   "id": "phatminh-ch10-s2-b2",
+   "scene": "s2",
+   "voice": "thokinh",
+   "speaker": "Bác thợ kính",
+   "text": "Miếng kính này còn mờ lắm. Bé xoa tròn nó trên cát mịn và nước giúp bác nhé, cho mặt kính cong đều và trong veo!"
+  },
+  {
+   "id": "phatminh-ch10-s2-b3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhìn kìa! Miếng kính này ở giữa dày, quanh mép mỏng. Bác vừa đặt nó trước trang chữ là chữ to ra hẳn!"
+  },
+  {
+   "id": "phatminh-ch10-s2-b4",
+   "scene": "s2",
+   "voice": "thokinh",
+   "speaker": "Bác thợ kính",
+   "text": "Bác có hai mắt kính, mỗi mắt một cái cán nhỏ. Bé đặt từng mắt lên giá, rồi cắm chiếc đinh nối chúng lại nhé!"
+  },
+  {
+   "id": "phatminh-ch10-s2-b5",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chiếc kính ngày ấy chưa có gọng đeo lên tai đâu. Người ta kẹp nó trên mũi, hoặc cầm tay đưa lên trước mắt để đọc."
+  },
+  {
+   "id": "phatminh-ch10-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở hành lang tu viện, một ông tu sĩ lớn tuổi đang đọc sách. Ông cứ ngả người ra sau, nheo mắt mãi mà chữ vẫn mờ."
+  },
+  {
+   "id": "phatminh-ch10-s3-b2",
+   "scene": "s3",
+   "voice": "tusi",
+   "speaker": "Ông tu sĩ",
+   "text": "Mắt ông nhìn xa còn tốt, mà nhìn gần thì mờ. Bé đưa chiếc kính lại trước trang sách giúp ông nhé, từ từ thôi nào!"
+  },
+  {
+   "id": "phatminh-ch10-s3-b3",
+   "scene": "s3",
+   "voice": "tusi",
+   "speaker": "Ông tu sĩ",
+   "text": "Ôi, ông lại đọc được sách rồi! Chữ nào ra chữ nấy. Cảm ơn người thợ nào đó đã nghĩ ra món đồ quý này!"
+  },
+  {
+   "id": "phatminh-ch10-s3-b4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bí mật nằm ở mặt kính cong! Nó bẻ ánh sáng đi một chút, để hình chữ rơi đúng chỗ trong mắt, thế là nhìn rõ."
+  },
+  {
+   "id": "phatminh-ch10-s3-b5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở thành phố Pisa, thầy Alessandro xem chiếc kính rồi tự làm lại được, và vui vẻ chỉ cho mọi người. Nhờ thế, kính dần có ở khắp nơi."
+  },
+  {
+   "id": "phatminh-ch10-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Kính đâu có làm chữ nhảy múa. Bé giúp tôi xóa hình vẽ sai ở trang mười nhé!"
+  },
+  {
+   "id": "phatminh-ch10-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang mười giờ ghi: kính đeo mắt ra đời ở nước Ý, khoảng năm 1286, giúp người lớn tuổi đọc sách rõ hơn."
+  },
+  {
+   "id": "phatminh-ch10-s4-b3",
+   "scene": "s4",
+   "voice": "chuotchui",
+   "speaker": "Chuột Chũi",
+   "text": "Tớ cất chiếc kính lộn ngược rồi, chữ đứng yên hết! Mà góc sách hơi tối. Bé mở hai cánh cửa sổ cho đủ sáng giúp tớ nhé!"
+  },
+  {
+   "id": "phatminh-ch10-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch10-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc kính đeo mắt đầu tiên giúp ai nhiều nhất?"
+  },
+  {
+   "id": "phatminh-ch10-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ông tu sĩ lại đọc được sách!"
+  },
+  {
+   "id": "phatminh-ch10-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ ông tu sĩ nheo mắt bên trang sách nhé!"
+  },
+  {
+   "id": "phatminh-ch10-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính ngày xưa được đeo như thế nào?"
+  },
+  {
+   "id": "phatminh-ch10-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Hồi đó chưa có gọng đeo tai mà!"
+  },
+  {
+   "id": "phatminh-ch10-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai mắt kính nối nhau bằng một chiếc đinh!"
+  },
+  {
+   "id": "phatminh-ch10-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang mười đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một bóng mát biết đi theo người!"
+  }
+ ]
+}

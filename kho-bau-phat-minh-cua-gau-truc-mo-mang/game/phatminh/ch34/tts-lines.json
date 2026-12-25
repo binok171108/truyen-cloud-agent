@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch34",
+ "title": "Chương 34: Mũi tiêm nhỏ, lá chắn lớn",
+ "lines": [
+  {
+   "id": "phatminh-ch34-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hôm nay cả nhóm tới trạm y tế xã để tiêm phòng. Cô y tá gọi tới tên Gấu Trúc, mà bạn ấy cứ nấp mãi bên gốc cây!"
+  },
+  {
+   "id": "phatminh-ch34-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Gấu Trúc ơi, bạn sợ tiêm hả? Cốm cũng từng run lắm đấy. Sợ thì cứ nói ra, không ai cười bạn đâu."
+  },
+  {
+   "id": "phatminh-ch34-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Tôi sợ thật mà. Trang ba mươi tư sổ tôi ghi: mũi tiêm là một con ong khổng lồ, chuyên chích những bạn không ngoan!"
+  },
+  {
+   "id": "phatminh-ch34-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Không phải để phạt ai đâu! Sách bách khoa kể vắc xin bắt đầu từ một cô bò sữa, và nó giúp cơ thể mình có thêm một tấm khiên."
+  },
+  {
+   "id": "phatminh-ch34-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cô y tá chờ mình một lát nhé. Cả nhóm chạy theo ánh sao, về làng Berkeley nước Anh, năm 1796!"
+  },
+  {
+   "id": "phatminh-ch34-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngày xưa có bệnh đậu mùa, lây nhanh và rất nặng. Người Trung Quốc, Ấn Độ, châu Phi đã tìm ra cách phòng từ lâu, nhưng cách ấy vẫn còn nguy hiểm."
+  },
+  {
+   "id": "phatminh-ch34-s2-b2",
+   "scene": "s2",
+   "voice": "sarah",
+   "speaker": "Cô Sarah",
+   "text": "Chào các cháu! Cô là Sarah, ngày nào cô cũng vắt sữa. Còn đây là bò Blossom. Bé vuốt ve nó giúp cô nhé, nó thích lắm!"
+  },
+  {
+   "id": "phatminh-ch34-s2-b3",
+   "scene": "s2",
+   "voice": "jenner",
+   "speaker": "Bác sĩ Jenner",
+   "text": "Người làng hay kể: ai từng bị đậu bò, một bệnh nhẹ thôi, thì khó mắc đậu mùa. Trước bác, bác nông dân Jesty cũng đã thử với gia đình mình."
+  },
+  {
+   "id": "phatminh-ch34-s2-b4",
+   "scene": "s2",
+   "voice": "jenner",
+   "speaker": "Bác sĩ Jenner",
+   "text": "Bác lấy một chút xíu từ nốt đậu bò, đưa vào vết xước nhỏ trên tay James. Em hơi mệt vài hôm rồi khỏe lại, về sau không mắc đậu mùa."
+  },
+  {
+   "id": "phatminh-ch34-s2-b5",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Mình không thấy sách nào ghi James có được hỏi ý hay không. Bây giờ khác rồi: thuốc mới phải thử rất nhiều bước, và phải xin phép trước."
+  },
+  {
+   "id": "phatminh-ch34-s2-b6",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Trong cơ thể có những chú lính gác tí hon. Vắc xin cho lính tập nhận mặt mầm bệnh trước. Bé kéo từng tấm hình tới cho lính xem nhé!"
+  },
+  {
+   "id": "phatminh-ch34-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Jenner viết sách chỉ cách làm cho mọi người, và giúp người nghèo mà không lấy tiền. Từ đó, vắc xin được mang đi khắp Trái Đất."
+  },
+  {
+   "id": "phatminh-ch34-s3-b2",
+   "scene": "s3",
+   "voice": "canbo",
+   "speaker": "Cô cán bộ y tế",
+   "text": "Vắc xin thường phải giữ mát, nên cô đựng trong thùng này. Bé chạm từng vùng đất trên bản đồ để đoàn của cô mang vắc xin tới nhé!"
+  },
+  {
+   "id": "phatminh-ch34-s3-b3",
+   "scene": "s3",
+   "voice": "canbo",
+   "speaker": "Cô cán bộ y tế",
+   "text": "Ngày mùng tám tháng năm năm 1980, cả thế giới nhận tin vui: bệnh đậu mùa đã hết hẳn! Bao nhiêu người ở bao nhiêu nước đã cùng góp sức."
+  },
+  {
+   "id": "phatminh-ch34-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Mũi tiêm đâu phải con ong đi phạt ai, nó đi giúp mình đấy chứ. Bé xóa hình sai giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch34-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Chữ vắc xin lấy từ một chữ La-tinh có nghĩa là con bò. Vắc xin cho cơ thể tập nhận mặt mầm bệnh, như có thêm tấm khiên."
+  },
+  {
+   "id": "phatminh-ch34-s4-b3",
+   "scene": "s4",
+   "voice": "yta",
+   "speaker": "Cô y tá",
+   "text": "Tiêm thì nhói một chút rồi hết nhanh. Gấu Trúc ôm thỏ bông đi. Bé cùng bạn hít thật sâu, rồi thở ra từ từ, thổi cơn nhói bay đi nhé!"
+  },
+  {
+   "id": "phatminh-ch34-s4-b4",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Ơ, xong rồi à? Có nhói một tí thật, mà hết nhanh ghê. Cô còn dán cho tôi miếng băng hình ngôi sao. Lần sau tôi chẳng nấp nữa!"
+  },
+  {
+   "id": "phatminh-ch34-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch34-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vắc xin giúp cơ thể làm gì?"
+  },
+  {
+   "id": "phatminh-ch34-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Lính gác nhớ mặt là giơ khiên ngay!"
+  },
+  {
+   "id": "phatminh-ch34-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ những tấm hình cho chú lính xem nhé!"
+  },
+  {
+   "id": "phatminh-ch34-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi hơi sợ tiêm, mình làm gì?"
+  },
+  {
+   "id": "phatminh-ch34-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Nói ra rồi thở chậm là dễ chịu hơn!"
+  },
+  {
+   "id": "phatminh-ch34-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ xem Gấu Trúc đã thở thế nào nhé!"
+  },
+  {
+   "id": "phatminh-ch34-s4-b6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang ba mươi tư đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một cỗ máy biết thở phì phò và kêu tu tu!"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch29",
+ "title": "Chương 29: Tấm pin biến nắng thành điện",
+ "lines": [
+  {
+   "id": "phatminh-ch29-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nắng đẹp quá! Trong nhà kính, chiếc quạt nhỏ quay tít nhờ tấm pin Mặt Trời ngoài vườn. Gấu Trúc ôm chậu áo ướt đi tìm chỗ phơi."
+  },
+  {
+   "id": "phatminh-ch29-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ kìa, quạt ngừng quay, đèn cũng tắt rồi! Ai phơi áo che kín tấm pin Mặt Trời của Cốm thế này?"
+  },
+  {
+   "id": "phatminh-ch29-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang hai mươi chín sổ tôi ghi: tấm này chạy bằng hơi nóng, giống cái bếp vậy. Phơi áo lên cho mau khô, có sao đâu!"
+  },
+  {
+   "id": "phatminh-ch29-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa bảo pin Mặt Trời cần ánh sáng chiếu vào, chứ có phải hơi nóng đâu. Che mất nắng thì pin nghỉ liền!"
+  },
+  {
+   "id": "phatminh-ch29-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một phòng thí nghiệm ở nước Mỹ, năm 1954, xem người ta bắt nắng làm ra điện!"
+  },
+  {
+   "id": "phatminh-ch29-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm 1954, ở phòng thí nghiệm Bell nước Mỹ, ba nhà khoa học Chapin, Fuller và Pearson cùng tìm cách biến ánh sáng thành điện."
+  },
+  {
+   "id": "phatminh-ch29-s2-b2",
+   "scene": "s2",
+   "voice": "chapin",
+   "speaker": "Chú Chapin",
+   "text": "Hơn bảy mươi năm trước, có người làm pin bằng một chất tên là selen, mà được rất ít điện. Bé bật đèn rọi thử miếng selen xem kim nhích nhiều không?"
+  },
+  {
+   "id": "phatminh-ch29-s2-b3",
+   "scene": "s2",
+   "voice": "pearson",
+   "speaker": "Chú Pearson",
+   "text": "Giờ tới miếng silicon, tụi chú đã thêm vào một chút chất đặc biệt. Bé kéo nó lên khay, dưới ánh đèn, rồi nhìn chiếc kim nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s2-b4",
+   "scene": "s2",
+   "voice": "fuller",
+   "speaker": "Chú Fuller",
+   "text": "Tụi chú nối nhiều miếng lại thành tấm pin, rồi nối vào vòng quay đồ chơi. Bé kéo tấm bìa ra cho ánh sáng rọi xuống nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s2-b5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm 1955, pin được nối vào đường dây điện thoại ở vùng quê nước Mỹ. Tới năm 1958, pin còn bay lên vũ trụ cùng một vệ tinh nhỏ!"
+  },
+  {
+   "id": "phatminh-ch29-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngày nay, bên bờ biển có cả một cánh đồng pin nhỏ. Ban ngày pin đón nắng, để tối đến ngọn hải đăng có điện mà thắp sáng."
+  },
+  {
+   "id": "phatminh-ch29-s3-b2",
+   "scene": "s3",
+   "voice": "codien",
+   "speaker": "Cô thợ điện",
+   "text": "Đa số tấm pin làm từ silicon, chất có trong cát, phải làm sạch thật kỹ. Nắng chiếu thẳng thì pin khỏe nhất. Bé vuốt để xoay pin về phía Mặt Trời nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s3-b3",
+   "scene": "s3",
+   "voice": "codien",
+   "speaker": "Cô thợ điện",
+   "text": "Việc nối điện là của người lớn. Cô đã ngắt điện an toàn rồi, bé chỉ đưa đầu dây lại gần tủ, để cô cắm vào nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s3-b4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trời tối dần, mà hải đăng sáng bừng lên kìa! Nắng ban ngày để dành được tới đêm, mà lúc chạy chẳng thấy tí khói nào."
+  },
+  {
+   "id": "phatminh-ch29-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Trời râm thì pin yếu đi, ban đêm thì pin nghỉ, nên phải cất điện để dành. Làm ra và bỏ đi tấm pin cũ cũng cần thật cẩn thận nữa."
+  },
+  {
+   "id": "phatminh-ch29-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Pin làm việc nhờ ánh sáng, tôi che mất nắng của nó thì hư chuyện. Bé xóa hình sai giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang hai mươi chín giờ ghi: ánh nắng chiếu vào miếng silicon thì sinh ra điện, che nắng đi thì điện cũng nghỉ."
+  },
+  {
+   "id": "phatminh-ch29-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình trả nắng cho tấm pin nào! Bé chạm vào từng chiếc áo để treo lên dây phơi, rồi xem quạt với đèn có chạy lại không nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch29-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Pin Mặt Trời cần gì để làm ra điện?"
+  },
+  {
+   "id": "phatminh-ch29-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Che mất ánh sáng là pin nghỉ!"
+  },
+  {
+   "id": "phatminh-ch29-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc Gấu Trúc phơi áo lên tấm pin nhé!"
+  },
+  {
+   "id": "phatminh-ch29-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm 1954, tấm pin làm món đồ chơi nào chạy?"
+  },
+  {
+   "id": "phatminh-ch29-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Vòng quay chạy bằng ánh sáng!"
+  },
+  {
+   "id": "phatminh-ch29-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ món đồ trên bàn của chú Fuller nhé!"
+  },
+  {
+   "id": "phatminh-ch29-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai mươi chín đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một đốm lửa nhỏ làm ấm cả hang đá!"
+  }
+ ]
+}

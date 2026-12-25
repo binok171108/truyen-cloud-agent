@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch28",
+ "title": "Chương 28: Cây đàn biết hát to và hát nhỏ",
+ "lines": [
+  {
+   "id": "phatminh-ch28-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều nay, Cốm tập đàn trên sân khấu vỏ sò. Bên cạnh có bạn mèo con cuộn tròn trên gối, đang ngủ khò khò."
+  },
+  {
+   "id": "phatminh-ch28-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm muốn đàn thật khẽ cho mèo ngủ ngon. Thế mà lỡ tay gõ mạnh một cái, tiếng to quá, mèo giật mình mất rồi!"
+  },
+  {
+   "id": "phatminh-ch28-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang hai mươi tám sổ tôi ghi: đàn piano bấm mạnh hay nhẹ đều kêu to như nhau. Muốn nhỏ thì trùm chăn lên đàn!"
+  },
+  {
+   "id": "phatminh-ch28-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa bảo có một cây đàn cổ đúng là như thế, nhưng nó đâu phải đàn piano. Hình như cậu nhớ lộn hai cây đàn rồi!"
+  },
+  {
+   "id": "phatminh-ch28-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một xưởng đàn ở thành phố Florence, nước Ý, khoảng năm 1700!"
+  },
+  {
+   "id": "phatminh-ch28-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở Florence, bác Bartolomeo Cristofori giữ và làm đàn cho hoàng tử. Giữa xưởng là một cây đàn dây gảy vẽ hoa thật đẹp."
+  },
+  {
+   "id": "phatminh-ch28-s2-b2",
+   "scene": "s2",
+   "voice": "cristofori",
+   "speaker": "Bác Cristofori",
+   "text": "Đây là ruột đàn dây gảy phóng to. Bấm phím thì chiếc lông chim gảy vào dây. Bé bấm ba lần, lúc nhẹ lúc mạnh, xem có khác không?"
+  },
+  {
+   "id": "phatminh-ch28-s2-b3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bấm nhẹ hay mạnh cũng tưng một tiếng y hệt! Gấu Trúc nhớ nhầm sang cây đàn này rồi. Thế muốn đàn thì thầm ru mèo thì làm sao ạ?"
+  },
+  {
+   "id": "phatminh-ch28-s2-b4",
+   "scene": "s2",
+   "voice": "cristofori",
+   "speaker": "Bác Cristofori",
+   "text": "Bác thay lông chim bằng một chiếc búa nhỏ xíu: giấy cuộn tròn, mặt gõ bọc da. Bé lắp búa lên đòn bẩy giúp bác nhé!"
+  },
+  {
+   "id": "phatminh-ch28-s2-b5",
+   "scene": "s2",
+   "voice": "cristofori",
+   "speaker": "Bác Cristofori",
+   "text": "Giờ bé bấm từ nhẹ tới mạnh nhé! Búa gõ vào dây rồi rơi ngay ra, nhường cho dây ngân lên. Bé nhìn nốt nhạc lớn dần này!"
+  },
+  {
+   "id": "phatminh-ch28-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong phòng nhạc của cung điện, hoàng tử Ferdinando và khách quý tới xem cây đàn mới. Bác Cristofori hồi hộp mở nắp đàn."
+  },
+  {
+   "id": "phatminh-ch28-s3-b2",
+   "scene": "s3",
+   "voice": "cristofori",
+   "speaker": "Bác Cristofori",
+   "text": "Mời bé chơi thử! Chạm vào phím đang sáng nhé. Hai phím đầu thật khẽ như lời thì thầm, hai phím sau vang lên như tiếng cười!"
+  },
+  {
+   "id": "phatminh-ch28-s3-b3",
+   "scene": "s3",
+   "voice": "hoangtu",
+   "speaker": "Hoàng tử Ferdinando",
+   "text": "Tuyệt quá! Cùng một cây đàn mà lúc êm như gió thoảng, lúc mạnh như trống hội. Ta chưa từng nghe tiếng đàn nào như thế!"
+  },
+  {
+   "id": "phatminh-ch28-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tiếng Ý gọi êm là piano, mạnh là forte. Người ta gọi đây là đàn chơi êm và mạnh, về sau rút gọn lại thành piano!"
+  },
+  {
+   "id": "phatminh-ch28-s3-b5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đàn ngày ấy kêu nhỏ và ấm hơn piano bây giờ, có người còn chê êm quá. Nay cả thế giới chỉ còn giữ được ba cây của bác Cristofori."
+  },
+  {
+   "id": "phatminh-ch28-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Tôi nhớ nhầm đàn dây gảy với đàn piano. Bé xóa hình cái chăn trùm đàn ở trang hai mươi tám giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch28-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang hai mươi tám giờ ghi: búa nhỏ bọc da gõ vào dây, ngón tay nhẹ thì đàn hát êm, ngón tay mạnh thì đàn hát vang."
+  },
+  {
+   "id": "phatminh-ch28-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Suỵt, mèo con lại buồn ngủ rồi. Cốm muốn đàn một khúc hát ru cho mèo. Mình nên bấm phím thế nào, bé nhỉ?"
+  },
+  {
+   "id": "phatminh-ch28-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch28-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đàn của bác Cristofori kêu nhờ cái gì?"
+  },
+  {
+   "id": "phatminh-ch28-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Búa giấy cuộn, bọc da ở mặt gõ!"
+  },
+  {
+   "id": "phatminh-ch28-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ món đồ bé lắp lên đòn bẩy nhé!"
+  },
+  {
+   "id": "phatminh-ch28-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong tiếng Ý, chữ piano nghĩa là gì?"
+  },
+  {
+   "id": "phatminh-ch28-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Còn mạnh là forte!"
+  },
+  {
+   "id": "phatminh-ch28-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ khúc hát ru cho mèo nhé!"
+  },
+  {
+   "id": "phatminh-ch28-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai mươi tám đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có những tấm kính xanh rất thích phơi nắng!"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "chapter": "phatminh-ch39",
+ "title": "Chương 39: Lá thư chạy trên mạng lưới máy tính",
+ "lines": [
+  {
+   "id": "phatminh-ch39-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay ở bưu cục dưới giàn hoa giấy, cô Hiền giúp Cốm gửi một bức tranh cho Na, cô bạn ở hòn đảo rất xa."
+  },
+  {
+   "id": "phatminh-ch39-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "A, bạn Na trả lời rồi! Thư giấy đi tàu ra đảo phải mất mấy ngày, sao lá thư này tới nhanh như chớp vậy nhỉ?"
+  },
+  {
+   "id": "phatminh-ch39-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang ba mươi chín sổ tôi ghi: thư trên mạng nằm hết trên một đám mây. Mây trôi tới đâu, thư rơi lộp bộp tới đó!"
+  },
+  {
+   "id": "phatminh-ch39-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Mây làm sao biết đường tới nhà Na? Sách bách khoa kể thư chạy trong những sợi dây, mà lần đầu tiên chỉ gửi được đúng hai chữ cái!"
+  },
+  {
+   "id": "phatminh-ch39-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới nước Mỹ, vào một đêm tháng mười năm 1969!"
+  },
+  {
+   "id": "phatminh-ch39-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đêm hai mươi chín tháng mười năm 1969, anh sinh viên Charley Kline ở Los Angeles nối máy với anh Bill Duvall, ở một thành phố khác rất xa."
+  },
+  {
+   "id": "phatminh-ch39-s2-b2",
+   "scene": "s2",
+   "voice": "kline",
+   "speaker": "Anh Kline",
+   "text": "Máy của anh chỉ có bàn phím và giấy in, chưa có màn hình đâu. Bé gõ giúp anh chữ L, rồi tới chữ O, gửi sang cho anh Bill nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s2-b3",
+   "scene": "s2",
+   "voice": "duvall",
+   "speaker": "Anh Duvall",
+   "text": "Có chữ L rồi! Có chữ O rồi! Ơ kìa, máy bên này tự nhiên đứng im, hỏng mất rồi, anh Kline ơi!"
+  },
+  {
+   "id": "phatminh-ch39-s2-b4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thế là tin nhắn đầu tiên trên mạng chỉ có hai chữ L, O. Một lát sau, máy chạy lại, hai anh gửi lần nữa và lần này thì được!"
+  },
+  {
+   "id": "phatminh-ch39-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi nhiều mạng nhỏ nối lại thành một mạng lớn, gọi là Internet. Tháng mười một năm 1997, Việt Nam nối vào, lúc đầu chỉ chừng ba trăm người dùng."
+  },
+  {
+   "id": "phatminh-ch39-s3-b2",
+   "scene": "s3",
+   "voice": "binh",
+   "speaker": "Chú Bình",
+   "text": "Thư sang nước khác hầu hết chạy trong dây cáp nằm dưới đáy biển. Bé kéo cho con tàu thả cáp đi từ bờ bên này sang bờ bên kia nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s3-b3",
+   "scene": "s3",
+   "voice": "binh",
+   "speaker": "Chú Bình",
+   "text": "Thư lớn thì cắt thành gói nhỏ có đánh số. Ba nhà khoa học cùng nghĩ ra mẹo này đấy! Bé chạm vào từng phần bức tranh để cắt nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ối, dây cáp vướng mỏ neo mất rồi! Không sao, gói số ba đi vòng qua hòn đảo giữa. Bé chạm từng trạm để chuyền gói đi nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s3-b5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tới nơi rồi mà các gói lộn xộn quá! Bé nhìn số trên gói, ghép lại theo thứ tự một, hai, ba, bốn giúp Cốm nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s3-b6",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Internet là những con đường nối các máy. Còn trang web giống thư viện, cửa hàng dọc đường, do ông Tim Berners-Lee nghĩ ra sau. Nhiều người cùng góp sức lắm!"
+  },
+  {
+   "id": "phatminh-ch39-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Thư có nằm trên mây đâu, thư chạy dưới đáy biển cơ mà. Bé xóa đám mây rơi thư giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang ba mươi chín giờ ghi: thư được cắt thành gói nhỏ, chạy qua nhiều máy, nhiều dây cáp, tới nơi thì ghép lại."
+  },
+  {
+   "id": "phatminh-ch39-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, có người lạ nhắn tin hỏi tên, hỏi nhà ở đâu, hỏi cả mật khẩu nữa. Bé ơi, Cốm nên làm gì bây giờ?"
+  },
+  {
+   "id": "phatminh-ch39-s4-b3-xong",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Người lạ hỏi thì mình không trả lời, kể ngay với bố mẹ hay thầy cô nhé."
+  },
+  {
+   "id": "phatminh-ch39-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch39-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tin nhắn đầu tiên trên mạng có mấy chữ cái?"
+  },
+  {
+   "id": "phatminh-ch39-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chữ L và chữ O!"
+  },
+  {
+   "id": "phatminh-ch39-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai chữ bé gõ giúp anh Kline nhé!"
+  },
+  {
+   "id": "phatminh-ch39-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thư sang nước khác thường đi bằng đường nào?"
+  },
+  {
+   "id": "phatminh-ch39-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Con tàu đã thả cáp xuống đó mà!"
+  },
+  {
+   "id": "phatminh-ch39-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ con tàu bé kéo qua biển nhé!"
+  },
+  {
+   "id": "phatminh-ch39-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang ba mươi chín đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có món đồ hay nói bỗng muốn rời bức tường để đi dạo phố!"
+  }
+ ]
+}

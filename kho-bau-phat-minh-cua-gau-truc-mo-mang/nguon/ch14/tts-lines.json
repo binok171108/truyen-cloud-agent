@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch14",
+ "title": "Chương 14: Dây tóc bóng đèn sáng suốt đêm",
+ "lines": [
+  {
+   "id": "phatminh-ch14-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối mùa thu, cả nhóm ngồi đọc truyện ở hiên nhà Doozie. Ngọn đèn cây tỏa sáng ấm cả một góc vườn."
+  },
+  {
+   "id": "phatminh-ch14-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phụt! Ơ, mất điện rồi, tối om à! Ngày xưa chưa có bóng đèn thì buổi tối mọi người làm thế nào nhỉ?"
+  },
+  {
+   "id": "phatminh-ch14-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Dễ ợt! Trang mười bốn cuốn sổ của tôi ghi: ông Edison thử đúng một lần, cái tách, thế là đèn sáng luôn!"
+  },
+  {
+   "id": "phatminh-ch14-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Một lần thôi á? Sách bách khoa kể là nhiều người đã thử trước đó, còn nhóm của Edison thì thử hết sợi này đến sợi khác, thâu đêm luôn!"
+  },
+  {
+   "id": "phatminh-ch14-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Có ánh sao đây, không sợ tối đâu. Cả nhóm chạy theo mình tới Menlo Park ở nước Mỹ, tháng mười năm 1879!"
+  },
+  {
+   "id": "phatminh-ch14-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khuya lắm rồi mà xưởng Menlo Park vẫn sáng đèn dầu. Edison và các bạn muốn làm một bóng đèn sáng lâu, dùng được trong nhà."
+  },
+  {
+   "id": "phatminh-ch14-s2-b2",
+   "scene": "s2",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Trước chú đã có nhiều người làm đèn, nhưng đèn mau tắt lắm. Bé thử từng sợi giúp chú nhé: dây câu, xơ dừa, rồi sợi giấy!"
+  },
+  {
+   "id": "phatminh-ch14-s2-b3",
+   "scene": "s2",
+   "voice": "batchelor",
+   "speaker": "Chú Batchelor",
+   "text": "Giờ là sợi chỉ bông! Người lớn đã nung nó thành than trong lò rồi. Nhưng còn không khí thì sợi than cháy mất, bé quay bơm hút hết khí ra nhé!"
+  },
+  {
+   "id": "phatminh-ch14-s2-b4",
+   "scene": "s2",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Bóng kín rồi! Giờ chú nối dây vào pin, việc này để người lớn làm nhé. Cả nhóm nín thở nào... Bé hô to giúp chú: sáng lên!"
+  },
+  {
+   "id": "phatminh-ch14-s2-b5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm thức canh, đếm từng giờ. Đèn sáng hơn mười ba giờ, lâu hơn cả một đêm! Rồi bóng nứt cái tách, mà ai cũng vui vì đã tìm đúng đường."
+  },
+  {
+   "id": "phatminh-ch14-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vài tuần sau, sợi giấy nung thành than còn sáng lâu hơn. Tối cuối cùng của năm 1879, bà con kéo tới Menlo Park xem đèn điện."
+  },
+  {
+   "id": "phatminh-ch14-s3-b2",
+   "scene": "s3",
+   "voice": "bakhach",
+   "speaker": "Bà khách",
+   "text": "Đèn gì mà chẳng thấy khói, cũng chẳng có mùi dầu nhỉ? Thắp hết cả con phố lên cho bà xem với nào!"
+  },
+  {
+   "id": "phatminh-ch14-s3-b3",
+   "scene": "s3",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Không phải một mình chú làm đâu. Anh Batchelor uốn sợi, anh Boehm thổi bóng thủy tinh, anh Kruesi làm máy phát điện. Cả nhóm cùng làm đấy!"
+  },
+  {
+   "id": "phatminh-ch14-s3-b4",
+   "scene": "s3",
+   "voice": "batchelor",
+   "speaker": "Chú Batchelor",
+   "text": "Làm được rồi, nhóm vẫn thử tiếp rất, rất nhiều loại cây! Cuối cùng, sợi tre nung thành than cháy được hơn một nghìn hai trăm giờ."
+  },
+  {
+   "id": "phatminh-ch14-s3-b5",
+   "scene": "s3",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tre á? Món ruột của tôi đấy! Hóa ra tre vừa giòn ngon, vừa biết làm đèn sáng. Lần này thì tôi tỉnh ngủ thật rồi!"
+  },
+  {
+   "id": "phatminh-ch14-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi ghi sai mất rồi! Làm gì có chuyện thử một lần là sáng ngay. Bé giúp tôi xóa hình vẽ sai ở trang mười bốn nhé!"
+  },
+  {
+   "id": "phatminh-ch14-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang mười bốn giờ ghi: Edison và cả nhóm thử rất nhiều loại sợi, rồi mới có bóng đèn sáng lâu, dùng được trong nhà."
+  },
+  {
+   "id": "phatminh-ch14-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "A, có điện lại rồi! Giờ mình ra sân ngắm sao, ngoài hiên chẳng còn ai ngồi nữa. Bé kéo dây tắt đèn giúp Cốm nhé!"
+  },
+  {
+   "id": "phatminh-ch14-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch14-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao phải hút hết không khí trong bóng đèn ra?"
+  },
+  {
+   "id": "phatminh-ch14-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hết khí thì sợi than bền hơn!"
+  },
+  {
+   "id": "phatminh-ch14-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc bé quay chiếc bơm nhé!"
+  },
+  {
+   "id": "phatminh-ch14-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Edison làm ra bóng đèn sáng lâu như thế nào?"
+  },
+  {
+   "id": "phatminh-ch14-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Thử hoài thì cũng sáng!"
+  },
+  {
+   "id": "phatminh-ch14-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ dây câu, xơ dừa, sợi giấy và sợi chỉ nhé!"
+  },
+  {
+   "id": "phatminh-ch14-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang mười bốn đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có hai anh em mê bay và mười hai giây thật là dài!"
+  }
+ ]
+}

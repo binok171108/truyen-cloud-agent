@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch11",
+ "title": "Chương 11: Chiếc ô che nắng hóa ô che mưa",
+ "lines": [
+  {
+   "id": "phatminh-ch11-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bãi biển hôm nay nắng chói chang. Cốm đầu trần ngồi xây lâu đài cát, mồ hôi lấm tấm đầy trán."
+  },
+  {
+   "id": "phatminh-ch11-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nóng quá đi mất! Gấu Trúc ơi, mình mở chiếc ô to kia ra che nắng một chút được không?"
+  },
+  {
+   "id": "phatminh-ch11-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Không được đâu! Trang mười một cuốn sổ của tôi ghi: ô sinh ra chỉ để che mưa rào. Nắng thế này thì mở ô làm gì?"
+  },
+  {
+   "id": "phatminh-ch11-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa có tranh chiếc ô cổ nhất mà người ta tìm thấy. Nó đâu có che mưa, nó che nắng cơ mà!"
+  },
+  {
+   "id": "phatminh-ch11-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới Ai Cập, hơn bốn nghìn năm trước, nơi nắng còn gắt hơn nữa!"
+  },
+  {
+   "id": "phatminh-ch11-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai Cập, hơn bốn nghìn năm trước. Nắng sa mạc nóng rực, mà nhà vua phải đứng trước cổng đền suốt cả buổi sáng."
+  },
+  {
+   "id": "phatminh-ch11-s2-b2",
+   "scene": "s2",
+   "voice": "anhhau",
+   "speaker": "Anh hầu",
+   "text": "Để tôi che nắng cho nhà vua! Chiếc ô này kết từ lá cọ, gắn trên cái cán thật dài. Bé kéo nó tới bên nhà vua giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s2-b3",
+   "scene": "s2",
+   "voice": "nhavua",
+   "speaker": "Nhà vua",
+   "text": "A, dễ chịu quá! Lá cọ chặn nắng lại, dưới chân ta hiện ra một khoảng râm. Ta đi tới đâu, bóng mát theo tới đó!"
+  },
+  {
+   "id": "phatminh-ch11-s2-b4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm đứng ké vào bóng râm này! Ngoài nắng thì nóng ran, bước vào đây một bước là dịu ngay."
+  },
+  {
+   "id": "phatminh-ch11-s2-b5",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ngày ấy ô là món đồ của vua chúa. Trong tiếng La-tinh, bóng râm gọi là umbra, và nhiều nước lấy chữ ấy đặt tên cho chiếc ô."
+  },
+  {
+   "id": "phatminh-ch11-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ rất lâu rồi, ở Trung Quốc, người ta dán giấy lên nan tre để làm ô. Đẹp thật đấy, nhưng giấy mà gặp mưa thì ướt mềm!"
+  },
+  {
+   "id": "phatminh-ch11-s3-b2",
+   "scene": "s3",
+   "voice": "ongtho",
+   "speaker": "Ông thợ ô",
+   "text": "Ông quét dầu cây trẩu lên giấy thì nước hết thấm. Dầu không ăn được nên để ông giữ bát. Bé quét đều chổi trên mặt ô nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s3-b3",
+   "scene": "s3",
+   "voice": "tieumai",
+   "speaker": "Tiểu Mai",
+   "text": "Mình thử nhé! Bên trái là giấy thường, bên phải là giấy quét dầu. Bé kéo đám mây bông qua, xem giọt nước làm gì nào?"
+  },
+  {
+   "id": "phatminh-ch11-s3-b4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mưa rào ập xuống phố! Tiểu Mai cầm chiếc ô giấy dầu bước ra. Bé mở ô giúp bạn, nghe mưa rơi lộp độp trên mặt ô nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Không ai biết chắc ai làm chiếc ô che mưa đầu tiên. Có truyền thuyết kể rằng vợ ông Lỗ Ban làm tặng chồng khi ông đi xa đấy!"
+  },
+  {
+   "id": "phatminh-ch11-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Ô đâu chỉ để che mưa. Bé giúp tôi xóa hình vẽ sai ở trang mười một nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang mười một giờ ghi: ô lá cọ ngày xưa che nắng, rồi giấy quét dầu giúp chiếc ô che được cả mưa."
+  },
+  {
+   "id": "phatminh-ch11-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, trời chuyển mây kìa! Mình mang sẵn ô nhỏ và áo mưa đi, lỡ mưa cũng không sợ. Bé cất vào ba lô giúp Cốm nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch11-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc ô lá cọ ở Ai Cập ngày xưa dùng để làm gì?"
+  },
+  {
+   "id": "phatminh-ch11-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Mát rượi dưới bóng lá cọ!"
+  },
+  {
+   "id": "phatminh-ch11-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ nhà vua toát mồ hôi trước cổng đền nhé!"
+  },
+  {
+   "id": "phatminh-ch11-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao ô giấy che được mưa?"
+  },
+  {
+   "id": "phatminh-ch11-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Nước lăn tròn trên giấy dầu!"
+  },
+  {
+   "id": "phatminh-ch11-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ đám mây bông và hai tờ giấy thử nhé!"
+  },
+  {
+   "id": "phatminh-ch11-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang mười một đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một cành cây nhỏ làm việc mỗi sáng!"
+  }
+ ]
+}

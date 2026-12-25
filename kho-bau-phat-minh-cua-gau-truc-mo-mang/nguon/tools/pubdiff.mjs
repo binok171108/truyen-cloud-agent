@@ -1,0 +1,4 @@
+// node tools/pubdiff.mjs OUT [done]  — which files of the preview copy differ from the last ones put online (.published.json); "done" records OUT as online
+import fs from 'node:fs'; import crypto from 'node:crypto'; const O = process.argv[2], R = '.published.json';
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`])), now = Object.fromEntries(walk(O).map((f) => [f.slice(O.length + 1), crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex')]));
+if (process.argv[3] === 'done') { fs.writeFileSync(R, JSON.stringify(now)); console.log('recorded', Object.keys(now).length); } else { const was = fs.existsSync(R) ? JSON.parse(fs.readFileSync(R)) : {}; console.log('CHANGED', Object.keys(now).filter((f) => now[f] !== was[f]).join(' ')); console.log('GONE', Object.keys(was).filter((f) => !now[f]).join(' ')); }

@@ -1,0 +1,123 @@
+// Chương 33 · Những con chữ biết xếp hàng (ván khắc Đông Á 868; Tất Thăng khoảng 1041–1048; Cao Ly 1377; Gutenberg khoảng 1450). Nguồn: facts/ch33.md
+// Ba khu trên một lối đá cuội: a hội sách nhỏ (x -12,5) · b sân đền Đông Á (x 0) · c xưởng in ở Mainz (x 12,5)
+// Kim loại nóng: chỉ thợ lớn làm, lời thoại nói rõ.
+const A = -12.5, B = 0, C = 12.5;
+const nb = (t) => (globalThis.innerWidth > 640 ? t.replace(/ /g, '\u00a0') : t);
+const NHAN = (x, y, t = 0.02) => ({ at: 'bangin', d: [x, 0.085 + y * 0.766 + 0.643 * t, -y * 0.643 + 0.766 * t] });          // chỗ trên mặt bảng nghiêng
+const KHAY = (k) => ({ at: 'khaychu', d: [(k - 1) * 0.205, 0.15 + 0.788 * 0.038, 0.616 * 0.038] });   // khay nghiêng 52 độ
+const BAN = ['ban', 'muc', 'tam', 'in'], RA = [0, 0, 0.62], keoban = (den, tu, ms) => BAN.map((n) => ['move', `mayin/${n}`, den, ms, tu]);   // mặt bàn máy in trượt ra, trượt vào
+const mokhung = (den, tu, ms) => ['tam', 'in'].map((n) => ['turn', `mayin/${n}`, [den, 0, 0], ms, [tu, 0, 0]]);
+const DAY = (k) => [C - 2.1 + k * 0.4, 1.665, -2.38];
+const DAU = (k) => ({ at: 'banTem', d: [-0.24 + k * 0.22, 0.082, 0.25] });
+const TREO = (k) => ({ at: { at: `to${k + 1}`, d: [0, 0.1, 0] }, size: 80, do: [['put', `to${k + 1}`, DAY(k), [0, 0, 0], 700, 0.25], ['delay', 720, ['emit', 'sparkle', DAY(k), { n: 6, area: [0.12, 0.14, 0.02] }]]] });
+const DONGDAU = (k, n) => ({ prop: `dau${n}`, to: NHAN(-0.2 + k * 0.2, 0.185), rot: [40, 180, 0], size: 82, do: [['show', `bangin/in${n}`], ['emit', 'sparkle', NHAN(-0.2 + k * 0.2, 0.2), { n: 7, area: [0.06, 0.06, 0.02] }], ['delay', 260, ['put', `dau${n}`, DAU(k), [0, 0, 0], 520, 0.16]]] });
+export const CHAPTER_SCRIPT = {
+  n: 33, id: 'phatminh-ch33', v: 1, icon: '🖨️', title: 'Những con chữ biết xếp hàng',
+  lesson: 'Nhờ có máy in, ai cũng được đọc sách. Bé lật trang thật nhẹ tay, đọc xong cất lên kệ, rồi cho bạn mượn cùng đọc nhé!',
+  cast: [['tatthang', 'Bác Tất Thăng', 1.12], ['suthay', 'Sư thầy Cao Ly', 1.14], ['gutenberg', 'Ông Gutenberg', 1.15], ['thoin', 'Anh thợ in', 1.1]],
+  props: {
+    bangin: { zone: 'a', at: { at: 'banTem', d: [-0.02, 0, -0.02] }, off: ['inD', 'inO', 'inC', 'nguoc'] },
+    dauD: { zone: 'a', at: DAU(0), off: ['nguoc'] }, dauO: { zone: 'a', at: DAU(1), off: ['nguoc'] }, dauC: { zone: 'a', at: DAU(2), off: ['nguoc'] },
+    khaychu: { zone: 'b', at: { at: 'banDat', d: [-0.2, 0, -0.04] } },
+    chuson: { zone: 'b', at: { at: 'banDat', d: [-0.8, 0.08, 0.16] }, rot: [0, 14, 0] },
+    chumoc: { zone: 'b', at: { at: 'banDat', d: [0.33, 0.08, 0.2] }, rot: [0, -8, 0] },
+    chunhat: { zone: 'b', at: { at: 'banDat', d: [0.58, 0.08, 0.16] }, rot: [0, -16, 0] },
+    giayin: { zone: 'b', at: { at: 'khaychu', d: [0, 0.6, 0.12] }, rot: [-52, 0, 0], hidden: true, off: ['chu'] },
+    khaydong: { zone: 'b', at: [B + 1.6, 0.5, -0.6], hidden: true, hold: { offset: [0, -0.02, 0.2], euler: [18, 0, 0] } },
+    mayin: { zone: 'c', at: 'mayIn', off: ['in'] },
+    quabong: { zone: 'c', at: [C + 0.6, 0.835, -0.98], rot: [0, 0, 16], hidden: true, hold: { socket: 'R', offset: [0, -0.02, 0.06] } },
+    khuon: { zone: 'c', scale: 1.5, at: { at: 'banKhuon', d: [0.12, 0, 0.14] } },
+    to1: { model: 'to', zone: 'c', at: { at: 'banKhuon', d: [-0.58, 0.215, -0.06] }, rot: [-52, 0, 0], hidden: true, scale: 0.92 },
+    to2: { model: 'to', zone: 'c', at: { at: 'banKhuon', d: [-0.22, 0.215, -0.06] }, rot: [-52, 0, 0], hidden: true, scale: 0.92 },
+    to3: { model: 'to', zone: 'c', at: { at: 'banKhuon', d: [0.14, 0.215, -0.06] }, rot: [-52, 0, 0], hidden: true, scale: 0.92 },
+  },
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['tulip', -16.12, 1.34, 7, 0.96], ['duongXi', -8.77, 1.33, 38, 1.14], ['tho', -17.69, -0.75, -8, 1.03], ['namDo', -7.41, -0.62, -3, 1], ['camTuCau', -9.27, -2.15, 38, 1.11], ['tulip', -9.25, -0.45, 33, 1.15], ['duongXi', -15.89, -0.36, 3, 1.16], ['namDo', -2.52, 1.29, 12, 1.12], ['camTuCau', 3.32, 1.36, -27, 0.97], ['tulip', 5.26, -0.87, -10, 1.09], ['duongXi', -4.08, -1.71, -14, 0.98], ['tho', 4.05, -0.56, -27, 1.13], ['namDo', -2.98, -2.27, -26, 1.03], ['camTuCau', 4.05, -2.76, -33, 1.1], ['tulip', 9.31, 1.28, -31, 0.92], ['duongXi', 15.52, 1.36, -15, 0.93], ['tho', 8.97, -1.92, -9, 0.92], ['namDo', 7.86, -1.19, -15, 0.94], ['camTuCau', 17.7, -1.47, 33, 1.03], ['tulip', 16.61, -0.63, 12, 1.04], ['tho', 16.45, -1.96, 26, 0.96]],
+  butterflies: [['Vang', -13.48, 0.95, -0.21, 0.55, 1], ['Hong', -10.55, 0.98, -0.57, 0.55, 1.1], ['Hong', -1.34, 0.87, -0.2, 0.55, 0.9], ['Vang', 1.74, 0.95, -0.14, 0.55, 0.8], ['Vang', 11.35, 1.04, -0.14, 0.55, 1.1], ['Xanh', 14.61, 1, -0.56, 0.55, 1]],
+  scenes: [
+    { id: 's1', title: 'Con dấu khoai tây in ngược', zone: 'a', light: 'day',
+      camera: { target: [A + 0.1, 1.12, -0.6], yaw: 0, pitch: 6, dist: 6.2, fov: 41 }, close: { target: [A + 0.1, 0.9, -0.5], yaw: 0, pitch: 6, dist: 4.5, fov: 41 },
+      startActors: { com: { x: A - 0.95, z: -0.95, yaw: 40 }, doozie: { x: A + 1.32, z: -1.05, yaw: -35 }, gautruc: { x: A - 2.2, z: 0.2, yaw: 45 }, sao: { x: A + 2.5, y: 1.6, z: 0.05, yaw: -30 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Hôm nay khu vườn mở hội sách. Cốm có ba con dấu khoai tây khắc chữ. Ấn cộp xuống giấy là được tấm nhãn thật xinh cho kệ sách!',
+          do: [['pose', 'com', 'reachTouch', 'bangin'], ['pose', 'doozie', 'wave', [A + 0.9, 3]], ['delay', 1500, ['show', 'bangin/nguoc']], ['delay', 1550, ['emit', 'sparkle', NHAN(0, 0.2), { n: 10, area: [0.2, 0.06, 0.02] }]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Ơ kìa! Trên con dấu chữ xuôi hẳn hoi, mà in ra giấy lại ngược hết cả. Sao mấy con chữ lại quay lưng với Cốm thế này?',
+          focus: { target: [A - 0.2, 0.86, -1.2], yaw: 0, pitch: 8, dist: 2.5, fov: 40 },
+          do: [['show', 'bangin/nguoc'], ['walk', 'com', [A - 1.02, -1.0], [A - 0.7, 3], 1.4], ['delay', 500, ['pose', 'com', 'gasp', [A - 0.6, 3], true]], ['face', 'doozie', [A + 0.6, 1.0]]] },
+        { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Oáp... Trang ba mươi ba sổ tôi ghi: sách nào cũng do một bác bạch tuộc tám tay ngồi chép, nên mới làm được nhiều thế!',
+          do: [['show', 'bangin/nguoc'], ['walk', 'gautruc', [A - 0.55, 0.05], [A - 0.4, 3], 1.6], ['delay', 1100, ['hold', 'gautruc', 'so']], ['delay', 1200, ['pose', 'gautruc', 'holdShow', [A - 0.4, 3], true]], ['walk', 'com', [A - 1.35, -0.35], [A - 0.7, 1.2], 1.5], ['face', 'doozie', [A + 0.2, 1.4]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Bạch tuộc mà chép thì ướt hết giấy còn gì! Sách bách khoa kể người ta in sách bằng những con chữ rời, lại phải xếp ngược nữa cơ.',
+          do: [['hold', 'gautruc', 'so'], ['walk', 'doozie', [A + 0.75, -0.1], [A + 0.6, 3], 1.5], ['delay', 800, ['hold', 'doozie', 'bachkhoa']], ['delay', 850, ['pose', 'doozie', 'holdShow', [A + 0.6, 3], true]], ['face', 'com', [A + 0.3, 1.5]]] },
+        { voice: 'sao', speaker: 'Sao Ước', text: 'Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới Đông Á trước, nơi người ta biết in sách từ hơn một nghìn năm trước!',
+          do: [['fly', 'sao', [A + 0.15, 1.6, 0.35], [A + 0.15, 3]], ['delay', 900, ['fx', [A + 0.15, 1.6, 0.4]]], ['delay', 1000, ['pose', 'com', 'cheer', [A - 1.1, 3]]], ['delay', 1100, ['pose', 'doozie', 'cheer', [A + 0.7, 3]]], ['delay', 1200, ['pose', 'gautruc', 'cheer', [A - 0.4, 3]]]] },
+      ] },
+    { id: 's2', title: 'Chữ đất nung của bác Tất Thăng', zone: 'b', light: 'morning',
+      camera: { target: [B, 1.14, -0.7], yaw: 0, pitch: 6, dist: 6.4, fov: 41 }, close: { target: [B, 0.95, -0.7], yaw: 0, pitch: 6, dist: 4.7, fov: 41 },
+      startActors: { com: { x: B - 1.35, z: -0.75, yaw: 45 }, doozie: { x: B - 1.95, z: 0.1, yaw: 40 }, gautruc: { x: B + 2.35, z: 0.2, yaw: -45 }, tatthang: { x: B + 0.66, z: -2.02, yaw: -8 }, suthay: { x: B + 1.75, z: -0.85, yaw: -30 }, sao: { x: B + 2.7, y: 1.7, z: 0.0, yaw: -30 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Ở đây, người ta khắc cả trang chữ lên ván gỗ, quét mực rồi áp giấy lên. Có một cuộn giấy in từ năm 868 vẫn còn tới bây giờ!',
+          do: [['pose', 'tatthang', 'wave', [B + 0.4, 3]], ['pose', 'suthay', 'wave', [B + 1.4, 3]], ['delay', 2200, ['pose', 'com', 'wave', 'tatthang']]] },
+        { voice: 'tatthang', speaker: 'Bác Tất Thăng', text: 'Khắc cả tấm ván mà sai một chữ thì tiếc lắm! Nên bác khắc từng chữ rời bằng đất sét, rồi nung cho cứng. Bé xếp chữ vào khay giúp bác nhé!',
+          do: [['pose', 'tatthang', 'pointAt', [B + 0.2, 0.5], true], ['walk', 'com', [B - 1.5, -0.55], 'khaychu', 1.4]],
+          interactive: { type: 'drag', hint: nb('👆 Kéo từng chữ vào khay sắt'), focus: { target: [B + 0.03, 0.9, -1.3], yaw: 0, pitch: 12, dist: 2.35, fov: 40 },
+            items: [['chuson', 0], ['chumoc', 1], ['chunhat', 2]].map(([p, k]) => ({ prop: p, to: KHAY(k), rot: [-52, 0, 0], size: 80, do: [['emit', 'sparkle', KHAY(k), { n: 6, area: [0.05, 0.05, 0.02] }]] })),
+            onDone: [['pose', 'tatthang', 'clap', [B, 3]], ['pose', 'com', 'cheer', [B - 1.1, 3]]], doneText: '🀄 Chữ nào cũng ngay hàng!' } },
+        { voice: 'tatthang', speaker: 'Bác Tất Thăng', text: 'Trong khay có sáp và nhựa thông giữ chữ đứng yên. In xong, bác hơ nóng rồi gỡ chữ ra dùng tiếp. Bé bấm nút để áp giấy xuống nào!',
+          do: [['put', 'chuson', KHAY(0), [-52, 0, 0], 0], ['put', 'chumoc', KHAY(1), [-52, 0, 0], 0], ['put', 'chunhat', KHAY(2), [-52, 0, 0], 0], ['pose', 'tatthang', 'cheer', [B + 0.4, 3], true]],
+          interactive: { type: 'action_btn', label: '📜 Áp giấy xuống!', runningText: '📜 Xoa nhẹ tay...', doneText: '📜 Ba chữ hiện ra rồi!', ms: 2900, focus: { target: [B + 0.03, 0.95, -1.3], yaw: 0, pitch: 12, dist: 2.45, fov: 40 },
+            do: [['show', 'giayin'], ['put', 'giayin', { at: 'khaychu', d: [0, 0.217, 0.053] }, [-52, 0, 0], 800, 0], ['delay', 900, ['size', 'giayin', [1.03, 1.03, 1], 200, 1]], ['delay', 1150, ['size', 'giayin', 1, 200, [1.03, 1.03, 1]]], ['delay', 1500, ['show', 'giayin/chu']], ['delay', 1520, ['put', 'giayin', { at: 'khaychu', d: [0, 0.42, 0.02] }, [-14, 0, 0], 900, 0]]],
+            onDone: [['show', 'giayin'], ['show', 'giayin/chu'], ['put', 'giayin', { at: 'khaychu', d: [0, 0.42, 0.02] }, [-14, 0, 0], 0], ['pose', 'com', 'clap', 'giayin']] } },
+        { voice: 'suthay', speaker: 'Sư thầy Cao Ly', text: 'Ở nước Cao Ly của ta, người ta lại đúc chữ rời bằng kim loại. Có cuốn sách in năm 1377 bây giờ vẫn còn giữ được đấy!',
+          do: [['hide', 'giayin'], ['walk', 'suthay', [B + 1.55, -0.62], [B + 1.35, 3], 1.2], ['delay', 500, ['hold', 'suthay', 'khaydong']], ['delay', 550, ['pose', 'suthay', 'holdShow', [B + 1.35, 3], true]], ['walk', 'gautruc', [B + 2.4, -0.05], [B + 1.9, 1.6], 1.4, 'inspectGlasses']] },
+        { voice: 'com', speaker: 'Cốm', text: 'Nhiều chữ thế này, đi tìm từng chữ mỏi cả mắt! Thảo nào nhiều người vẫn thích khắc nguyên tấm ván gỗ.',
+          do: [['hold', 'suthay', 'khaydong'], ['walk', 'com', [B - 1.35, -0.35], [B - 1.1, 3], 1.4], ['delay', 500, ['pose', 'com', 'cheer', [B - 1.1, 3], true]], ['face', 'doozie', [B - 1.5, 1.6]]] },
+      ] },
+    { id: 's3', title: 'Ba mẹo của ông Gutenberg', zone: 'c', light: 'golden',
+      camera: { target: [C, 1.12, -0.8], yaw: 0, pitch: 6, dist: 6.3, fov: 41 }, close: { target: [C, 0.95, -0.8], yaw: 0, pitch: 6, dist: 4.8, fov: 41 },
+      startActors: { com: { x: C - 0.55, z: -0.35, yaw: 25 }, doozie: { x: C - 2.1, z: -0.2, yaw: 40 }, gautruc: { x: C + 2.75, z: 0.25, yaw: -45 }, gutenberg: { x: C - 0.4, z: -1.15, yaw: 10 }, thoin: { x: C + 1.95, z: -0.85, yaw: -35 }, sao: { x: C + 2.9, y: 1.7, z: 0.1, yaw: -30 } },
+      setup: [['fade', 'mayin/muc', 0, 0], ...keoban(RA, RA, 0), ...mokhung(-9, -9, 0)],
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Khoảng năm 1450, ở thành phố Mainz nước Đức, ông Johannes Gutenberg mở xưởng in. Ông không phải người đầu tiên biết in, nhưng ông ghép ba mẹo hay lại!',
+          do: [['pose', 'gutenberg', 'wave', [C - 0.2, 3]], ['pose', 'thoin', 'wave', [C + 1.4, 3]], ['delay', 2200, ['pose', 'com', 'wave', 'gutenberg']]] },
+        { voice: 'gutenberg', speaker: 'Ông Gutenberg', text: 'Mẹo một là khuôn đúc cầm tay. Kim loại nóng thì chỉ thợ lớn được rót. Mở khuôn ra là có ngay con chữ, chữ nào cũng cao bằng nhau!',
+          focus: { target: [C - 1.15, 0.86, -1.4], yaw: 0, pitch: 8, dist: 2.6, fov: 40 },
+          do: [['walk', 'gutenberg', [C - 0.3, -1.45], [C - 0.7, 1.4], 1.2], ['delay', 500, ['pose', 'gutenberg', 'pointAt', [C - 0.75, 1.2], true]], ['walk', 'com', [C - 2.05, -1.0], [C - 1.5, 0.4], 1.6], ['walk', 'doozie', [C - 2.75, -0.2], 'khuon', 1.4], ['delay', 1500, ['pose', 'com', 'gasp', [C - 1.7, 1.4]]], ['delay', 1900, ['move', 'khuon/trai', [-0.1, 0, 0], 700]], ['delay', 1900, ['move', 'khuon/phai', [0.1, 0, 0], 700]], ['delay', 2500, ['move', 'khuon/con', [0, 0.09, 0.05], 700]], ['delay', 2900, ['emit', 'sparkle', { at: 'khuon', d: [0, 0.32, 0.1] }, { n: 12, area: [0.05, 0.06, 0.03] }]]] },
+        { voice: 'gutenberg', speaker: 'Ông Gutenberg', text: 'Mẹo hai là mực pha dầu, bám thật chắc vào kim loại. Bé vuốt quả bông mực cho đều khắp khay chữ giúp ông nhé!',
+          do: [['hide', 'quabong'], ['walk', 'gutenberg', [C - 0.12, -1.2], [C + 0.4, 0.6], 1.5], ['delay', 900, ['pose', 'gutenberg', 'pointAt', [C + 0.5, 0.4], true]], ['walk', 'com', [C - 0.75, -0.45], [C + 0.1, 1], 1.6], ['show', 'quabong']],
+          interactive: { type: 'swipe', hint: nb('🖤 Vuốt cho mực phủ đều'), at: { at: 'mayIn', d: [0, 0.7, 0.62] }, size: 180, need: 1000, focus: { target: [C + 0.72, 0.84, -1.05], yaw: 0, pitch: 28, dist: 1.7, fov: 40 },
+            drive: [['fade', 'mayin/muc', 1, 0], ['move', 'quabong', [0.3, 0, 0.06], [0, 0, 0]]], during: [['turn', 'quabong', [14, 0, 0], 120, [-10, 0, 0]]], duringMs: 260,
+            onDone: [['hide', 'quabong'], ['fade', 'mayin/muc', 1, 0], ['pose', 'com', 'clap', 'mayin']], doneText: '🖤 Mực đen bóng, phủ kín chữ!' } },
+        { voice: 'gutenberg', speaker: 'Ông Gutenberg', text: 'Mẹo ba là máy ép có trục vít, giống chiếc máy người ta vẫn dùng ép nho. Bé kéo tay đòn cho máy ép giấy xuống nào!',
+          do: [['hide', 'quabong'], ['fade', 'mayin/muc', 1, 0], ['hide', 'mayin/in'], ...mokhung(90, -9, 800), ...keoban(RA, RA, 0), ...keoban([0, 0, 0], RA, 1000).map((c) => ['delay', 850, c]), ['pose', 'gutenberg', 'cheer', [C, 3], true], ['face', 'thoin', 'mayin']],
+          interactive: { type: 'slider', from: '🔩', to: '📄', hint: nb('💪 Kéo tay đòn ép giấy xuống'), focus: { target: [C + 0.75, 1.0, -1.2], yaw: 0, pitch: 10, dist: 3.05, fov: 40 },
+            drive: [['turn', 'mayin/don', [0, -80, 0], [0, 0, 0]], ['move', 'mayin/don', [0, -0.15, 0], [0, 0, 0]], ['move', 'mayin/ep', [0, -0.15, 0], [0, 0, 0]]],
+            onDone: [['turn', 'mayin/don', [0, 0, 0], 800, [0, -80, 0]], ['move', 'mayin/don', [0, 0, 0], 800, [0, -0.15, 0]], ['move', 'mayin/ep', [0, 0, 0], 800, [0, -0.15, 0]], ...keoban(RA, [0, 0, 0], 800).map((c) => ['delay', 850, c]), ['delay', 1650, ['show', 'mayin/in']], ...mokhung(-9, 90, 900).map((c) => ['delay', 1700, c]), ['delay', 2600, ['emit', 'sparkle', { at: 'mayIn', d: [0, 1.0, 0.45] }, { n: 14, area: [0.18, 0.2, 0.02] }]], ['pose', 'thoin', 'clap', [C + 1.6, 3]], ['pose', 'com', 'gasp', [C - 0.6, 3]]], doneText: '📄 Chữ ngược in ra chữ xuôi!' } },
+        { voice: 'thoin', speaker: 'Anh thợ in', text: 'Ép một cái là xong cả trang! Cuốn sách rất dày này được in chừng một trăm tám mươi bản. Bé chạm để treo mấy tờ lên dây cho khô nhé!',
+          do: [['show', 'to1'], ['show', 'to2'], ['show', 'to3'], ['hide', 'khuon'], ['walk', 'thoin', [C - 0.2, -1.5], [C - 0.5, 1.5], 1.9], ['delay', 1700, ['pose', 'thoin', 'pointAt', [C - 0.6, 1.4], true]], ['walk', 'gutenberg', [C + 1.95, -0.7], [C + 1.2, 1.4], 1.7], ['walk', 'com', [C - 2.55, 0.0], [C - 1.4, 0.4], 1.6], ['walk', 'doozie', [C - 3.2, 0.35], [C - 1.4, 0.4], 1.6]],
+          interactive: { type: 'tap', hint: nb('👆 Chạm từng tờ để treo lên'), settleMs: 1100, focus: { target: [C - 1.35, 1.22, -1.8], yaw: 0, pitch: 6, dist: 2.95, fov: 40 },
+            targets: [TREO(0), TREO(1), TREO(2)], onDone: [['pose', 'com', 'cheer', [C - 1.8, 3]], ['pose', 'thoin', 'clap', [C - 0.3, 3]]], doneText: '📄📄📄 Tờ nào cũng giống nhau!' } },
+      ] },
+    { id: 's4', title: 'Tấm nhãn đã đọc được', zone: 'a', light: 'day', travelMs: 5800,
+      camera: { target: [A + 0.1, 1.1, -0.5], yaw: 0, pitch: 6, dist: 6.0, fov: 41 }, close: { target: [A + 0.1, 0.88, -0.3], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { com: { x: A - 1.1, z: -0.7, yaw: 30 }, doozie: { x: A + 1.3, z: 0.0, yaw: -30 }, gautruc: { x: A + 0.1, z: 0.25, yaw: 0 }, sao: { x: A + 2.4, y: 1.65, z: 0.1, yaw: -30 } },
+      setup: [['hide', 'bangin/nguoc'], ...['D', 'O', 'C'].flatMap((k) => [['hide', `dau${k}/xuoi`], ['show', `dau${k}/nguoc`]])],
+      beats: [
+        { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Tôi tỉnh ngủ hẳn rồi! Làm gì có bác bạch tuộc nào chép sách, là nhờ những con chữ biết xếp hàng đấy. Bé xóa hình sai giúp tôi nhé!',
+          focus: { target: [A + 0.1, 0.62, 0.45], yaw: 0, pitch: 6, dist: 2.3, fov: 40, up: 0.07 }, do: [['hold', 'gautruc', 'so'], ['pose', 'gautruc', 'holdShow', [A + 0.1, 3]]],
+          interactive: { type: 'erase', doneText: '✏️ Trang ba mươi ba đúng rồi!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Chuẩn luôn! Trang ba mươi ba giờ ghi: người Đông Á in sách trước từ rất lâu, còn ông Gutenberg ghép khuôn đúc, mực dầu và máy ép.',
+          do: [['hold', 'gautruc', 'so'], ['so', 'dung'], ['pose', 'gautruc', 'holdShow', [A + 0.1, 3]], ['pose', 'doozie', 'clap', [A + 0.9, 3], true]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Lần này Cốm khắc con dấu ngược rồi nhé! Bé ấn ba con dấu lên tấm nhãn giúp Cốm. Sách đọc xong, Cốm sẽ cho các bạn mượn.',
+          do: [['hide', 'so'], ['walk', 'gautruc', [A + 1.55, -1.15], 'bangin', 1.8], ['walk', 'doozie', [A + 1.95, -0.3], 'bangin', 1.6], ['walk', 'com', [A - 1.05, -1.05], [A - 0.6, 1.6], 1.4], ['delay', 600, ['pose', 'com', 'pointAt', [A - 0.4, 0.6], true]]],
+          interactive: { type: 'drag', hint: nb('👆 Ấn từng con dấu lên nhãn'), seq: true, settleMs: 1300, focus: { target: [A - 0.05, 0.84, -1.25], yaw: 0, pitch: 13, dist: 2.1, fov: 40 },
+            items: [DONGDAU(0, 'D'), DONGDAU(1, 'O'), DONGDAU(2, 'C')],
+            onDone: [['show', 'bangin/inD'], ['show', 'bangin/inO'], ['show', 'bangin/inC'], ['pose', 'com', 'cheer', [A - 0.8, 3]], ['pose', 'doozie', 'cheer', [A + 1.7, 3]], ['pose', 'gautruc', 'clap', [A + 1.3, 3]]], doneText: '🥔 Chữ ĐỌC hiện ra xuôi rồi!' } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!', do: [['walk', 'gautruc', [A + 0.2, 0.2], [A + 0.2, 5], 1.7, 'cheer'], ['walk', 'com', [A - 1.05, 0.0], [A - 0.9, 5], 1.6, 'cheer'], ['walk', 'doozie', [A + 1.35, 0.1], [A + 1.2, 5], 1.6, 'cheer']],
+          interactive: { type: 'quiz', questions: [
+            { q: 'Muốn in ra chữ xuôi, con chữ phải thế nào?', options: ['Khắc ngược như soi gương', 'Nằm ngủ thật say', 'Đội mũ thật cao'], answer: 0, praise: '🎉 Đúng rồi! Chữ ngược in ra lại thành xuôi!', hint: 'Nhớ con dấu khoai tây của Cốm nhé!' },
+            { q: 'Bác Tất Thăng làm chữ rời bằng gì?', options: ['Bằng lá cây', 'Bằng kẹo bông', 'Bằng đất sét nung cứng'], answer: 2, praise: '🎉 Giỏi lắm! Đất sét nung lên là cứng cáp!', hint: 'Nhớ những viên chữ trong khay sắt nhé!' } ] } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Trang ba mươi ba đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một cô bò hiền lành và một tấm khiên không ai nhìn thấy!',
+          do: [['pose', 'gautruc', 'cheer', [A + 0.2, 3]], ['pose', 'com', 'clap', [A - 0.9, 3]], ['pose', 'doozie', 'cheer', [A + 1.2, 3]], ['fx', [A + 0.1, 1.4, 0.4]], ['emit', 'confetti', [A + 0.1, 1.8, 0.3], { n: 24, area: [0.8, 0.1, 0.2] }]] },
+      ] },
+  ],
+};

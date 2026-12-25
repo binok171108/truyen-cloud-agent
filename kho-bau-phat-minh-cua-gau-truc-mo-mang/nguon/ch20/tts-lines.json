@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch20",
+ "title": "Chương 20: Chiếc máy biết nói lại",
+ "lines": [
+  {
+   "id": "phatminh-ch20-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tuyết rơi nhẹ quanh sân khấu nhỏ. Cốm tập hát, rồi bấm chiếc máy thu tí hon để nghe lại giọng của mình."
+  },
+  {
+   "id": "phatminh-ch20-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, máy hát lại y như Cốm vừa hát! Không biết ngày xưa, câu đầu tiên được máy nói lại là câu gì nhỉ?"
+  },
+  {
+   "id": "phatminh-ch20-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang hai mươi cuốn sổ của tôi có ghi: đó là một bài phát biểu dài ơi là dài, nghe xong ai cũng ngủ gật!"
+  },
+  {
+   "id": "phatminh-ch20-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Không phải đâu! Sách kể rằng câu đầu tiên máy của chú Edison nói lại được chỉ là một câu đồng dao ngắn ngủn, về một con vật lông trắng muốt!"
+  },
+  {
+   "id": "phatminh-ch20-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một xưởng máy phủ đầy tuyết ở nước Mỹ, cuối năm 1877!"
+  },
+  {
+   "id": "phatminh-ch20-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở Menlo Park, chú Thomas Edison vẽ ra một chiếc máy lạ. Chú thợ John Kruesi nhìn hình vẽ, rồi tự tay dựng nó lên."
+  },
+  {
+   "id": "phatminh-ch20-s2-b2",
+   "scene": "s2",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Đây là ống trụ bằng kim loại, có rãnh nhỏ chạy vòng quanh. Bé quấn tờ giấy thiếc sáng loáng này quanh ống giúp chú nhé!"
+  },
+  {
+   "id": "phatminh-ch20-s2-b3",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Hồi mùa hè, nhóm của chú đã thử trên dải giấy sáp này. Tiếng nghe méo xẹo, chỉ na ná câu nói thôi. Vậy mà chẳng ai bỏ cuộc!"
+  },
+  {
+   "id": "phatminh-ch20-s2-b4",
+   "scene": "s2",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Chú nói thật to vào chiếc loa nhỏ: Mary có một chú cừu con, lông trắng như tuyết! Bé quay tay quay thật đều giúp chú nhé!"
+  },
+  {
+   "id": "phatminh-ch20-s2-b5",
+   "scene": "s2",
+   "voice": "kruesi",
+   "speaker": "Chú Kruesi",
+   "text": "Giờ mình quay ống về chỗ cũ, rồi hạ kim phát xuống. Cả nhà nín thở nghe nhé: liệu cái máy này có nói được thật không?"
+  },
+  {
+   "id": "phatminh-ch20-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hôm sau, chiếc máy được mang tới một tòa báo ở New York. Chú Edison quay tay quay, thế là máy cất tiếng hỏi thăm sức khỏe mọi người!"
+  },
+  {
+   "id": "phatminh-ch20-s3-b2",
+   "scene": "s3",
+   "voice": "nhabao",
+   "speaker": "Cô nhà báo",
+   "text": "Trời ơi, máy hỏi thăm cô kìa! Mà lạ ghê, quay chậm thì tiếng ồm ồm, quay nhanh thì tiếng the thé. Bé kéo thử xem!"
+  },
+  {
+   "id": "phatminh-ch20-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tới lượt tụi mình nói vào máy! Mình nói nhỏ nhẹ, lễ phép thì máy cũng đáp lại y như thế. Bé chạm mời từng bạn nói nhé!"
+  },
+  {
+   "id": "phatminh-ch20-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Trước đó, năm 1860, ông Scott ở nước Pháp đã ghi tiếng hát thành nét vẽ trên giấy phủ muội đèn rồi. Có điều, hồi ấy chưa ai biết cách phát lại."
+  },
+  {
+   "id": "phatminh-ch20-s3-b5",
+   "scene": "s3",
+   "voice": "edison",
+   "speaker": "Chú Edison",
+   "text": "Lúc máy nói lại được, chú sửng sốt chưa từng thấy! Giấy thiếc chỉ nghe được vài lần, nhưng từ nay tiếng nói đã giữ lại được rồi."
+  },
+  {
+   "id": "phatminh-ch20-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Chẳng có bài phát biểu dài nào cả, chỉ có chú cừu con dễ thương thôi. Bé giúp tôi xóa hình sai nhé!"
+  },
+  {
+   "id": "phatminh-ch20-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang hai mươi giờ ghi: cuối năm 1877, máy quấn giấy thiếc của chú Edison ghi rồi phát lại được câu đồng dao về chú cừu con."
+  },
+  {
+   "id": "phatminh-ch20-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếu máy thu lại giọng mình cả ngày, mình muốn nghe thấy lời thật ấm áp! Muốn nhờ bạn khiêng giúp cái ghế, bé sẽ nói thế nào?"
+  },
+  {
+   "id": "phatminh-ch20-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch20-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu đầu tiên máy của chú Edison nói lại là gì?"
+  },
+  {
+   "id": "phatminh-ch20-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chú cừu con lông trắng như tuyết!"
+  },
+  {
+   "id": "phatminh-ch20-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ con vật nhỏ hiện ra trên bàn lúc máy nói nhé!"
+  },
+  {
+   "id": "phatminh-ch20-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ống trụ của chiếc máy được quấn bằng gì?"
+  },
+  {
+   "id": "phatminh-ch20-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Tờ giấy thiếc sáng loáng!"
+  },
+  {
+   "id": "phatminh-ch20-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ tờ giấy lấp lánh bé kéo lên ống nhé!"
+  },
+  {
+   "id": "phatminh-ch20-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai mươi đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có những viên gạch tí hon bám nhau chặt ơi là chặt!"
+  }
+ ]
+}

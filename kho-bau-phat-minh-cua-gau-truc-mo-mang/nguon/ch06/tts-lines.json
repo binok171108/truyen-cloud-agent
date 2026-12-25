@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch06",
+ "title": "Chương 6: Bút chì không làm bằng chì!",
+ "lines": [
+  {
+   "id": "phatminh-ch06-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió thu thổi nhẹ, lá phong rơi đỏ cả vườn. Cốm gọt bút chì thật nhọn rồi vẽ một chiếc lá lên giá."
+  },
+  {
+   "id": "phatminh-ch06-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xong chiếc lá rồi! Gấu Trúc ơi, tới lượt cậu vẽ nè. Cầm bút chì của Cốm đi!"
+  },
+  {
+   "id": "phatminh-ch06-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Á, không, không! Trang sáu cuốn sổ của tôi ghi: ruột bút chì là kim loại chì nặng trịch. Tôi không dám cầm đâu!"
+  },
+  {
+   "id": "phatminh-ch06-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tên là bút chì, nhưng trong ruột không có kim loại chì đâu. Sách bách khoa kể người ta đã gọi nhầm tên suốt mấy trăm năm đấy!"
+  },
+  {
+   "id": "phatminh-ch06-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Đi xem vì sao gọi nhầm nào. Chạy theo ánh sao tới vùng đồi cừu nước Anh, khoảng năm 1565!"
+  },
+  {
+   "id": "phatminh-ch06-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở vùng đồi Borrowdale, người ta tìm thấy trong đá những vỉa đen bóng, mềm mềm. Hễ chạm vào là lem hết cả tay!"
+  },
+  {
+   "id": "phatminh-ch06-s2-b2",
+   "scene": "s2",
+   "voice": "chancuu",
+   "speaker": "Bác chăn cừu",
+   "text": "Chào các cháu! Thứ đá đen này lạ lắm, nó mềm nên dễ gỡ. Bé chạm ba cái, gỡ giúp bác một cục nhé!"
+  },
+  {
+   "id": "phatminh-ch06-s2-b3",
+   "scene": "s2",
+   "voice": "chancuu",
+   "speaker": "Bác chăn cừu",
+   "text": "Bác dùng nó để đánh dấu cừu nhà mình cho khỏi lạc. Bé vuốt qua lại lên lưng cừu giúp bác nhé, cừu ngoan lắm!"
+  },
+  {
+   "id": "phatminh-ch06-s2-b4",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Họ tưởng đó là một loại chì nên gọi là chì đen. Thật ra là than chì, họ hàng với than. Mãi năm 1779 các nhà khoa học mới biết chắc!"
+  },
+  {
+   "id": "phatminh-ch06-s2-b5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Than chì viết rất êm, chỉ tội lem tay. Thế là người ta quấn dây quanh thanh than chì cho dễ cầm. Trông giống cây bút rồi, bé nhỉ?"
+  },
+  {
+   "id": "phatminh-ch06-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hơn hai trăm năm sau, nước Pháp có chiến tranh nên không mua được than chì nước Anh. Chú Nicolas-Jacques Conté phải nghĩ ra cách mới."
+  },
+  {
+   "id": "phatminh-ch06-s3-b2",
+   "scene": "s3",
+   "voice": "conte",
+   "speaker": "Chú Conté",
+   "text": "Than chì ít quá thì chú nghiền thành bột, trộn với đất sét! Bé kéo thanh đổi từ nhiều đất sét sang nhiều than chì, xem nét vẽ nhé!"
+  },
+  {
+   "id": "phatminh-ch06-s3-b3",
+   "scene": "s3",
+   "voice": "conte",
+   "speaker": "Chú Conté",
+   "text": "Giờ chú nặn thành que dài rồi nung cho cứng. Lò nóng lắm nên để chú làm, các cháu đứng xa và bấm nút giúp chú nhé!"
+  },
+  {
+   "id": "phatminh-ch06-s3-b4",
+   "scene": "s3",
+   "voice": "conte",
+   "speaker": "Chú Conté",
+   "text": "Que này mà để không thì dễ gãy. Bé đặt nó vào rãnh gỗ, rồi úp nửa gỗ kia lên trên. Thế là thành cây bút!"
+  },
+  {
+   "id": "phatminh-ch06-s3-b5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở nước Áo, ông Joseph Hardtmuth cũng làm theo cách gần giống vậy. Nhờ vậy, bút chì có loại nhạt, có loại đậm, tha hồ mà chọn!"
+  },
+  {
+   "id": "phatminh-ch06-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh rồi, hết sợ rồi! Ruột bút chì đâu phải cục chì nặng trịch. Bé xóa hình quả tạ ở trang sáu giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch06-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Đúng rồi, ruột bút là than chì trộn đất sét. Nhưng vẫn không được ngậm bút nhé, vừa bẩn vừa dễ hóc đấy!"
+  },
+  {
+   "id": "phatminh-ch06-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, lúc nãy Cốm gọt bút còn quên vỏ trên bàn. Vẽ xong là phải dọn! Bé gom vỏ bút vào thùng rác cùng Cốm nha!"
+  },
+  {
+   "id": "phatminh-ch06-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch06-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruột bút chì làm bằng gì?"
+  },
+  {
+   "id": "phatminh-ch06-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Trộn lại rồi nung cho cứng!"
+  },
+  {
+   "id": "phatminh-ch06-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai cái tô trên bàn chú Conté nhé!"
+  },
+  {
+   "id": "phatminh-ch06-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn nét bút đậm hơn thì chú Conté làm thế nào?"
+  },
+  {
+   "id": "phatminh-ch06-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Nhiều than chì thì nét mềm và đậm!"
+  },
+  {
+   "id": "phatminh-ch06-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc bé kéo thanh sang phía màu đen nhé!"
+  },
+  {
+   "id": "phatminh-ch06-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sáu đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một thứ tròn tròn quay mãi không thôi!"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch25",
+ "title": "Chương 25: Tàu ngầm chìm rồi lại nổi",
+ "lines": [
+  {
+   "id": "phatminh-ch25-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay trên bãi biển Đà Nẵng, Cốm thả chiếc tàu ngầm đồ chơi vào chậu kính. Ấn xuống bao nhiêu, nó lại bật lên bấy nhiêu."
+  },
+  {
+   "id": "phatminh-ch25-s1-b2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, tàu ngầm của Cốm chỉ thích nổi thôi! Thế tàu ngầm thật làm sao mà lúc thì chìm, lúc lại nổi được nhỉ?"
+  },
+  {
+   "id": "phatminh-ch25-s1-b3",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Trang hai mươi lăm sổ tôi ghi: tàu ngầm muốn chìm thì quay chân vịt thật mạnh, chúi mũi đạp nước xuống tận đáy!"
+  },
+  {
+   "id": "phatminh-ch25-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoan đã! Sách bách khoa bảo bụng tàu có những ngăn chứa đặc biệt. Bí mật nằm ở nước và không khí trong đó cơ!"
+  },
+  {
+   "id": "phatminh-ch25-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một bến sông ở nước Mỹ, năm 1775, xem chiếc tàu mang tên Con Rùa!"
+  },
+  {
+   "id": "phatminh-ch25-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm 1775, bên sông Connecticut ở nước Mỹ, chú David Bushnell đóng một chiếc tàu gỗ. Nó giống hai mai rùa úp vào nhau, nên tên là Con Rùa."
+  },
+  {
+   "id": "phatminh-ch25-s2-b2",
+   "scene": "s2",
+   "voice": "bushnell",
+   "speaker": "Chú Bushnell",
+   "text": "Trong tàu chỉ vừa một người ngồi, và chú lái tàu đã chui vào rồi. Bé đậy chiếc nắp đồng lên nóc thật kín giúp chú nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s2-b3",
+   "scene": "s2",
+   "voice": "laitau",
+   "speaker": "Chú lái tàu",
+   "text": "Chú mở van đây! Nước sông tràn vào ngăn chứa dưới đáy, tàu nặng dần. Bé kéo thanh này rồi nhìn tàu chìm xuống nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s2-b4",
+   "scene": "s2",
+   "voice": "bushnell",
+   "speaker": "Chú Bushnell",
+   "text": "Muốn nổi lên thì phải bơm nước ra. Thời của chú chưa dùng khí nén, chú lái tàu bơm bằng tay đấy. Bé vuốt lên xuống bơm giúp nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s2-b5",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khoảng năm 1620, ông Drebbel cũng cho một tàu gỗ lặn dưới sông Thames ở Luân Đôn. Lặn bằng cách nào thì tới giờ vẫn chưa ai biết chắc!"
+  },
+  {
+   "id": "phatminh-ch25-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở trạm thử ngày nay, cô kỹ sư thả vào bể kính một mô hình tàu ngầm cắt đôi. Nhìn thấy cả bụng tàu luôn!"
+  },
+  {
+   "id": "phatminh-ch25-s3-b2",
+   "scene": "s3",
+   "voice": "kysu",
+   "speaker": "Cô kỹ sư",
+   "text": "Tàu có hai lớp vỏ, khoảng trống ở giữa gọi là bể dằn. Bé gạt cần xanh cho nước vào, rồi gạt cần đỏ cho khí nén đẩy nước ra nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm hiểu rồi! Bể dằn đầy nước thì tàu nặng, tàu chìm. Khí đẩy nước ra ngoài thì tàu nhẹ, tàu lại nổi!"
+  },
+  {
+   "id": "phatminh-ch25-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Nhiều loài cá cũng có mẹo gần giống. Trong bụng cá có chiếc bong bóng khí: phồng lên thì cá nổi, xẹp bớt thì cá chìm."
+  },
+  {
+   "id": "phatminh-ch25-s3-b5",
+   "scene": "s3",
+   "voice": "kysu",
+   "speaker": "Cô kỹ sư",
+   "text": "Cá đổi độ phồng của bong bóng, còn tàu đổi sức nặng nhờ nước ra vào. Khi chạy, chân vịt đẩy tàu tới, cánh lái giúp tàu lên xuống êm hơn."
+  },
+  {
+   "id": "phatminh-ch25-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Chân vịt giúp tàu chạy, còn chìm nổi là nhờ nước và khí. Bé xóa hình sai ở trang hai mươi lăm nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn luôn! Trang hai mươi lăm giờ ghi: nước vào bể dằn thì tàu chìm, khí nén đẩy nước ra thì tàu nổi lên."
+  },
+  {
+   "id": "phatminh-ch25-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm thử với chai nước nhé! Trong chai có quả bóng bay. Bé chạm để thổi bóng phồng lên, nước bị đẩy bớt ra, xem chai làm gì nào?"
+  },
+  {
+   "id": "phatminh-ch25-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!"
+  },
+  {
+   "id": "phatminh-ch25-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu ngầm chìm xuống khi nào?"
+  },
+  {
+   "id": "phatminh-ch25-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Có nước vào, tàu nặng hơn và chìm!"
+  },
+  {
+   "id": "phatminh-ch25-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ chiếc cần xanh ở trạm thử nhé!"
+  },
+  {
+   "id": "phatminh-ch25-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc tàu gỗ của chú Bushnell tên là gì?"
+  },
+  {
+   "id": "phatminh-ch25-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Giống hai mai rùa úp vào nhau!"
+  },
+  {
+   "id": "phatminh-ch25-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hình dáng tròn tròn của chiếc tàu nhé!"
+  },
+  {
+   "id": "phatminh-ch25-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai mươi lăm đã gấp lại ngay ngắn. Hẹn bé ở trang sau, bên dòng sông Hàn, nơi có hai cây cầu rất lạ!"
+  }
+ ]
+}

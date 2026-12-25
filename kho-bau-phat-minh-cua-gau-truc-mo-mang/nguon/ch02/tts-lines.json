@@ -1,0 +1,188 @@
+{
+ "chapter": "phatminh-ch02",
+ "title": "Chương 2: Miếng dán học từ hạt ké",
+ "lines": [
+  {
+   "id": "phatminh-ch02-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay trên bến gỗ Đảo Cún, Cốm ngồi xuống ghế buộc dây giày lần thứ ba. Vừa đứng lên, sợi dây lại tuột ra lòng thòng."
+  },
+  {
+   "id": "phatminh-ch02-s1-b2",
+   "scene": "s1",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Oáp... Chào hai bạn! Trang hai cuốn sổ của tôi ghi rõ: miếng dán giày là do một chú nhện thợ may dệt giúp Cốm đấy!"
+  },
+  {
+   "id": "phatminh-ch02-s1-b3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ kìa, nhện chỉ giăng tơ bắt muỗi thôi, làm gì biết may giày! Chắc bạn lại ngủ gật rồi mơ lẫn vào sổ đúng không?"
+  },
+  {
+   "id": "phatminh-ch02-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Để mình lấy cuốn bách khoa vàng trong túi ra xem! Miếng dán giày ra đời nhờ một chú chó và mấy hạt ké nhỏ xíu đấy."
+  },
+  {
+   "id": "phatminh-ch02-s1-b5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lấp lánh! Cả nhóm bám theo ánh sao nhé, mình đưa các bạn tới dãy núi Jura ở Thụy Sĩ, vào một sáng mùa hè năm 1941!"
+  },
+  {
+   "id": "phatminh-ch02-s2-b1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm 1941, kỹ sư người Thụy Sĩ George de Mestral dắt chú chó lông xù đi dạo trên núi Jura. Cún chạy tung tăng phía trước."
+  },
+  {
+   "id": "phatminh-ch02-s2-b2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phía trước có một bụi cây lá to, đầy những quả tròn gai tím. Bé bấm nút để cún chạy qua bụi cây xem sao nhé!"
+  },
+  {
+   "id": "phatminh-ch02-s2-b3",
+   "scene": "s2",
+   "voice": "demestral",
+   "speaker": "Ông de Mestral",
+   "text": "Ôi, hạt ké bám kín lông cún và cả ống quần của ta rồi! Ta gỡ mãi chúng mới chịu rời ra. Sao chúng bám chắc thế nhỉ?"
+  },
+  {
+   "id": "phatminh-ch02-s2-b4",
+   "scene": "s2",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Chắc trong mỗi hạt ké có một chú nhện tí hon cầm kim khâu chặt vào lông cún! Hì hì, tôi đoán thế có đúng không?"
+  },
+  {
+   "id": "phatminh-ch02-s2-b5",
+   "scene": "s2",
+   "voice": "demestral",
+   "speaker": "Ông de Mestral",
+   "text": "Không phải nhện đâu! Ta sẽ mang hạt ké này về xưởng, đặt dưới kính hiển vi để nhìn thật kỹ bí mật của nó."
+  },
+  {
+   "id": "phatminh-ch02-s3-b1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều tối hôm ấy trong xưởng nhỏ, ông de Mestral đặt hạt ké lên bàn soi. Bé bấm nút để ông ghé mắt nhìn qua kính hiển vi nhé!"
+  },
+  {
+   "id": "phatminh-ch02-s3-b2",
+   "scene": "s3",
+   "voice": "demestral",
+   "speaker": "Ông de Mestral",
+   "text": "Nhìn này! Mỗi hạt ké có hàng trăm móc nhỏ li ti, cong như lưỡi câu, móc vào những vòng sợi trên lông cún và vải quần."
+  },
+  {
+   "id": "phatminh-ch02-s3-b3",
+   "scene": "s3",
+   "voice": "demestral",
+   "speaker": "Ông de Mestral",
+   "text": "Ta sẽ làm một băng vải đầy móc nhỏ và một băng vải đầy vòng sợi. Ép hai băng vào nhau, chúng sẽ dính chặt như hạt ké!"
+  },
+  {
+   "id": "phatminh-ch02-s3-b4",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ông thử vải bông trước, rồi đổi sang nylon bền hơn. Năm 1951 ông xin bằng sáng chế cho Velcro: velours là nhung, crochet là móc!"
+  },
+  {
+   "id": "phatminh-ch02-s3-b5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Học từ hạt ké bé xíu mà nghĩ ra miếng dán khắp thế giới! Giờ mình đưa cả nhóm về lại bến gỗ Đảo Cún để sửa sổ nào!"
+  },
+  {
+   "id": "phatminh-ch02-s4-b1",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tôi tỉnh ngủ hẳn rồi! Cuốn sổ đang mở trên ghế. Bé vuốt cục tẩy qua trang hai để xóa hình chú nhện thợ may giúp tôi nhé!"
+  },
+  {
+   "id": "phatminh-ch02-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chuẩn rồi! Trang hai giờ ghi: ông George de Mestral, năm 1941, học từ hạt ké bám lông chó. Học hỏi thiên nhiên giỏi ghê!"
+  },
+  {
+   "id": "phatminh-ch02-s4-b3",
+   "scene": "s4",
+   "voice": "gautruc",
+   "speaker": "Gấu Trúc Mơ Màng",
+   "text": "Tặng Cốm đôi giày quai dán này! Bé bấm nút để Cốm tự ép quai giày thật gọn, chạy nhảy cả ngày cũng không lo tuột dây nữa."
+  },
+  {
+   "id": "phatminh-ch02-s4-b4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé ơi, hãy trả lời câu hỏi nhỏ dưới đây để gấp trang hai thật đẹp và mở khóa chương tiếp theo nhé!"
+  },
+  {
+   "id": "phatminh-ch02-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Miếng dán Velcro được nghĩ ra nhờ đâu?"
+  },
+  {
+   "id": "phatminh-ch02-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! George de Mestral, năm 1941!"
+  },
+  {
+   "id": "phatminh-ch02-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lại chú cún chạy qua bụi cây trên núi Jura nhé!"
+  },
+  {
+   "id": "phatminh-ch02-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một băng của miếng dán có móc nhỏ. Băng còn lại có gì?"
+  },
+  {
+   "id": "phatminh-ch02-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Móc bám vào vòng, giống hạt ké bám lông chó!"
+  },
+  {
+   "id": "phatminh-ch02-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt ké móc vào gì trên lông cún nhỉ?"
+  },
+  {
+   "id": "phatminh-ch02-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang hai đã gấp lại ngay ngắn. Hẹn bé ở chương sau, khi Gấu Trúc Mơ Màng chê một lọ keo dán yếu là đồ bỏ đi nhé!"
+  }
+ ]
+}

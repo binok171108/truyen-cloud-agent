@@ -1,0 +1,123 @@
+// Chương 16 · Vì sao có đèn vàng? (William Potts, Detroit năm 1920; Garrett Morgan, bằng sáng chế ngày 20 tháng 11 năm 1923). Nguồn: facts/ch16.md
+// Ba khu trên một lối đi: a khu phố đồ chơi (x -12.5) · b ngã tư Detroit năm 1920 (x 0) · c góc phố Cleveland năm 1923 (x 13)
+const A = -12.5, B = 0, C = 13;
+const TRUOC = -0.92, SAU = -1.92;   // làn xe gần, làn xe xa (trục z)
+// đèn: bật một màu, tắt hai màu kia
+const MAU = { do: '#ff5a48', vang: '#ffb42c', xanh: '#4cf0a0' };
+const DEN = (p, on) => Object.entries(MAU).map(([m, hex]) => ['call', 'den', `${p}/${m}`, m === on ? 0.95 : 0, hex]);
+const NHAN = (n) => [['move', `hopnut/${n}`, [0, -0.022, -0.012], 110], ['delay', 150, ['move', `hopnut/${n}`, [0, 0, 0], 160, [0, -0.022, -0.012]]]];
+const LAN = (xe, v) => [0, 1].map((k) => ['spin', `${xe}/banh${k}`, 'z', v]);
+const CAU = { target: [B + 0.3, 0.98, -0.9], yaw: 0, pitch: 7, dist: 5.2, fov: 41 };
+export const CHAPTER_SCRIPT = {
+  n: 16, id: 'phatminh-ch16', v: 1, icon: '🚦', title: 'Vì sao có đèn vàng?',
+  lesson: 'Đèn vàng nghĩa là chuẩn bị dừng, đừng cố chạy cho kịp. Đi bộ qua đường, bé nắm tay người lớn và nhìn đèn dành cho người đi bộ nhé!',
+  // bật, tắt một ngọn đèn đúng màu của nó
+  calls: { den: ({ world }, ref, k, hex) => { const n = world.P.node(ref), c = new pc.Color().fromString(hex); for (const r of n?.findComponents('render') || []) for (const mi of r.meshInstances) { mi.material.emissive = new pc.Color(c.r * k, c.g * k, c.b * k); mi.material.update(); } } },
+  cast: [['potts', 'Chú Potts', 1.16], ['morgan', 'Chú Morgan', 1.16], ['codibo', 'Cô đi bộ', 1.1]],
+  props: {
+    dentoy: { zone: 'a', at: [A + 0.02, 0.02, -0.12], scale: 1.12 },
+    xedap: { zone: 'a', at: [A - 1.05, 0.02, -0.95], scale: 1.12 },
+    dennguoi: { zone: 'a', at: [A + 1.78, 0.02, -0.14], rot: [0, -8, 0], scale: 1.12 },
+    denpotts: { zone: 'b', at: [B + 0.9, 0.02, -0.12], rot: [0, -8, 0] },
+    hopnut: { zone: 'b', at: [B + 0.18, 0.02, -0.02], scale: 1.05 },
+    otoden: { zone: 'b', at: [B - 3.2, 0.02, TRUOC], scale: 1.42 },
+    otodo: { zone: 'b', at: [B + 3.9, 0.02, SAU], rot: [0, 180, 0], scale: 1.4 },
+    xengua: { zone: 'b', at: [B + 1.55, 0.02, -3.9], rot: [0, -68, 0], scale: 1.2 },
+    xedien: { zone: 'b', at: [B - 1.35, 0.02, SAU], scale: 1.36 },
+    cotmorgan: { zone: 'c', at: [C - 0.35, 0.02, -0.1], scale: 1.05 },
+    otoc: { zone: 'c', model: 'otoden', at: [C - 3.6, 0.02, TRUOC], scale: 1.4 },
+    otov: { zone: 'c', model: 'otodo', at: [C + 2.6, 0.02, SAU], rot: [0, 180, 0], scale: 1.4 },
+  },
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['meo', A + 2.45, -2.62, -20, 1.0, 0.03], ['chauHoa', A - 3.35, -2.95, 5, 1.05], ['tho', A + 5.0, -2.75, -25, 1.05], ['camTuCau', A - 5.55, -3.6, 0, 1.0], ['tulip', A - 1.32, -3.05, 12, 0.95], ['chauHoa', B + 2.85, -3.05, 5, 1.0], ['meo', B - 2.1, -2.72, 20, 1.05, 0.03], ['chauHoa', C - 0.5, -2.85, -15, 1.05], ['tho', C - 0.95, -3.7, 15, 1.05], ['camTuCau', C - 2.75, -4.3, 0, 0.95], ['meo', C + 2.55, -2.75, -20, 1.05, 0.03], ['binhTuoi', C + 5.35, -2.72, -25, 1.0]],
+  butterflies: [['Vang', A - 3.4, 1.0, -0.4, 0.55, 0.8], ['Hong', A + 3.5, 1.05, -0.4, 0.55, 0.7], ['Xanh', C - 3.6, 1.1, -0.4, 0.55, 0.9], ['Vang', C + 3.7, 1.0, -0.4, 0.55, 0.9]],
+  scenes: [
+    { id: 's1', title: 'Đèn vàng để làm gì nhỉ?', zone: 'a', light: 'day',
+      camera: { target: [A - 0.05, 1.12, -0.7], yaw: 0, pitch: 7, dist: 6.2, fov: 41 }, close: { target: [A, 0.94, -0.4], yaw: 0, pitch: 7, dist: 4.6, fov: 41 },
+      startActors: { com: { x: A - 0.95, z: -0.1, yaw: 25 }, doozie: { x: A + 0.98, z: 0.1, yaw: -35 }, gautruc: { x: A - 1.95, z: 0.2, yaw: 45 }, sao: { x: A + 2.6, y: 1.65, z: 0.2, yaw: -30 } },
+      setup: [...DEN('dentoy', 'xanh'), ['glow', 'dennguoi/do', 0.7, 0]],
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Ở khu phố đồ chơi có một ngã tư bé xíu với đèn giao thông hẳn hoi. Đèn xanh vừa tắt, đèn vàng bật lên, Cốm đứng ngẩn ra.',
+          do: [['pose', 'com', 'wave', [A - 0.6, 3]], ['delay', 1900, ['call', 'den', 'dentoy/xanh', 0, '#4cf0a0']], ['delay', 1900, ['call', 'den', 'dentoy/vang', 0.95, '#ffb42c']], ['delay', 2100, ['pose', 'com', 'gasp', [A - 0.5, 1.5]]], ['delay', 2300, ['pose', 'doozie', 'gasp', [A + 0.4, 1.4]]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Đỏ thì dừng, xanh thì đi, Cốm thuộc lòng rồi! Nhưng ở giữa còn có thêm màu vàng để làm gì thế nhỉ?',
+          do: [...DEN('dentoy', 'vang'), ['pose', 'com', 'pointAt', [A - 0.2, 0.7], true], ['face', 'doozie', [A, 1.6]]] },
+        { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Oáp... Vẽ cho vui mắt thôi! Trang mười sáu cuốn sổ của tôi ghi: đèn giao thông phải đổi sang màu tím với màu hồng cho đẹp!',
+          do: [['walk', 'gautruc', [A - 1.62, 0.25], [A - 1.4, 3], 1.5], ['delay', 600, ['hold', 'gautruc', 'so']], ['delay', 700, ['pose', 'gautruc', 'holdShow', [A - 1.4, 3], true]], ['face', 'com', [A - 1.4, 1.5]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Mỗi nơi một màu thì ai biết đường mà dừng? Sách bách khoa kể có một chú cảnh sát thêm đèn vàng vào để mọi người kịp dừng cho an toàn.',
+          do: [['hold', 'gautruc', 'so'], ['hold', 'doozie', 'bachkhoa'], ['pose', 'doozie', 'holdShow', [A + 0.9, 3], true], ['face', 'com', [A + 0.6, 1.2]]] },
+        { voice: 'sao', speaker: 'Sao Ước', text: 'Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới Detroit ở nước Mỹ, năm 1920, nơi xe cộ chen nhau kín phố!',
+          do: [['fly', 'sao', [A + 0.45, 1.65, 0.4], [A + 0.45, 3]], ['delay', 900, ['fx', [A + 0.45, 1.65, 0.45]]], ['delay', 1000, ['pose', 'com', 'cheer', [A - 0.8, 3]]], ['delay', 1100, ['pose', 'doozie', 'cheer', [A + 0.9, 3]]], ['delay', 1200, ['pose', 'gautruc', 'cheer', [A - 1.5, 3]]]] },
+      ] },
+    { id: 's2', title: 'Một nhịp vàng ở ngã tư', zone: 'b', light: 'day',
+      camera: { target: [B - 0.05, 1.2, -0.8], yaw: 0, pitch: 7, dist: 6.5, fov: 41 }, close: { target: [B + 0.3, 1.02, -0.6], yaw: 0, pitch: 7, dist: 4.8, fov: 41 },
+      startActors: { com: { x: B - 1.4, z: 0.35, yaw: 40 }, doozie: { x: B + 1.95, z: 0.3, yaw: -45 }, gautruc: { x: B - 2.15, z: 0.3, yaw: 45 }, potts: { x: B - 0.5, z: 0.05, yaw: 15 }, sao: { x: B + 2.9, y: 1.75, z: 0.3, yaw: -30 } },
+      setup: DEN('denpotts', 'xanh'),
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Detroit năm 1920. Ô tô, xe điện, xe ngựa chen nhau ở ngã tư. Lúc ấy đèn chỉ có xanh và đỏ, chớp mắt một cái là đổi liền!',
+          do: [['pose', 'potts', 'wave', [B - 0.3, 3]], ['put', 'xedien', [B - 4.6, 0.02, SAU], [0, 0, 0], 5200, 0], ['delay', 600, ['put', 'xengua', [B + 1.75, 0.02, -3.2], [0, -68, 0], 3500, 0.02]], ['put', 'otoden', [B - 2.7, 0.02, TRUOC], [0, 0, 0], 2500, 0], ...LAN('otoden', -260).map((c) => [...c, 2500])] },
+        { voice: 'potts', speaker: 'Chú Potts', text: 'Chào bé! Chú là cảnh sát William Potts. Bé bấm thử nút xanh, rồi bấm luôn nút đỏ xem chuyện gì xảy ra nào!',
+          do: [['walk', 'potts', [B - 0.5, -0.02], [B + 0.1, 3], 1.2], ['delay', 500, ['pose', 'potts', 'pointAt', [B + 0.3, 1.2], true]], ['walk', 'com', [B - 1.55, 0.05], [B - 0.6, 1.5], 1.3], ['walk', 'gautruc', [B - 2.35, 0.0], [B - 1, 1.5], 1.3]],
+          interactive: { type: 'tap', seq: true, hint: '🔴 Bấm xanh rồi bấm đỏ nào', focus: CAU, settleMs: 2300,
+            targets: [
+              { at: 'hopnut/nutxanh', size: 84, do: [...NHAN('nutxanh'), ...DEN('denpotts', 'xanh'), ['put', 'otoden', [B - 0.55, 0.02, TRUOC], [0, 0, 0], 1500, 0], ...LAN('otoden', -620)] },
+              { at: 'hopnut/nutdo', size: 84, do: [...NHAN('nutdo'), ...DEN('denpotts', 'do'), ['put', 'otoden', [B + 0.95, 0.02, TRUOC], [0, 0, 0], 560, 0], ...LAN('otoden', 0), ['delay', 420, ['emit', 'smoke', [B + 0.35, 0.12, TRUOC + 0.25], { n: 16, area: [0.5, 0.03, 0.05] }]], ['delay', 560, ['turn', 'otoden/than', [0, 0, -5], 130]], ['delay', 700, ['turn', 'otoden/than', [0, 0, 2.5], 160, [0, 0, -5]]], ['delay', 870, ['turn', 'otoden/than', [0, 0, 0], 160, [0, 0, 2.5]]], ['delay', 600, ['pose', 'potts', 'gasp', [B + 0.3, 2]]], ['delay', 650, ['pose', 'com', 'gasp', [B - 0.6, 1.5]]], ['delay', 700, ['pose', 'doozie', 'gasp', [B + 1, 1.5]]]] },
+            ],
+            onDone: [['put', 'otoden', [B + 0.95, 0.02, TRUOC], [0, 0, 0], 0], ...LAN('otoden', 0), ...DEN('denpotts', 'do')], doneText: '😱 Két! Xe phanh không kịp!' } },
+        { voice: 'com', speaker: 'Cốm', text: 'Ôi, giật cả mình! Đèn đổi nhanh quá, bác tài chưa kịp dừng thì xe đã trờ ra giữa ngã tư mất rồi.',
+          do: [['pose', 'com', 'gasp', [B - 1.0, 3], true], ['delay', 1300, ['pose', 'com', 'pointAt', [B - 0.6, 1.4], true]], ['pose', 'potts', 'idle', [B - 1.0, 1.6]]] },
+        { voice: 'potts', speaker: 'Chú Potts', text: 'Chú nghĩ ra rồi! Thêm đèn vàng ở giữa để báo: sắp đổi đấy, chuẩn bị dừng nhé! Bé bấm lại nào: xanh, vàng, rồi đỏ!',
+          do: [['put', 'otoden', [B - 2.7, 0.02, TRUOC], [0, 0, 0], 1400, 0], ...DEN('denpotts', 'do'), ['pose', 'potts', 'cheer', [B + 0.1, 3], true], ['delay', 1500, ['pose', 'potts', 'pointAt', [B + 0.3, 1.2], true]], ['face', 'com', [B - 0.4, 1.5]]],
+          interactive: { type: 'tap', seq: true, hint: '🟡 Bấm xanh, vàng, rồi đỏ', focus: CAU, settleMs: 1700,
+            targets: [
+              { at: 'hopnut/nutxanh', size: 84, do: [...NHAN('nutxanh'), ...DEN('denpotts', 'xanh'), ['put', 'otoden', [B - 1.75, 0.02, TRUOC], [0, 0, 0], 1300, 0], ...LAN('otoden', -420)] },
+              { at: 'hopnut/nutvang', size: 84, do: [...NHAN('nutvang'), ...DEN('denpotts', 'vang'), ['put', 'otoden', [B - 1.1, 0.02, TRUOC], [0, 0, 0], 1700, 0], ...LAN('otoden', -160), ...LAN('otoden', 0).map((c) => ['delay', 1500, c])] },
+              { at: 'hopnut/nutdo', size: 84, do: [...NHAN('nutdo'), ...DEN('denpotts', 'do'), ...LAN('otoden', 0).map((c) => ['delay', 300, c]), ['delay', 300, ['emit', 'hearts', [B - 1.2, 1.0, TRUOC], { n: 5 }]]] },
+            ],
+            onDone: [['put', 'otoden', [B - 1.1, 0.02, TRUOC], [0, 0, 0], 0], ...LAN('otoden', 0), ...DEN('denpotts', 'do'), ['pose', 'potts', 'clap', [B, 3]], ['pose', 'com', 'cheer', [B - 1.4, 3]], ['pose', 'doozie', 'cheer', [B + 1.8, 3]]], doneText: '💛 Xe dừng êm ru, an toàn quá!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Đây là chiếc đèn ba màu, nhìn được từ bốn hướng, đầu tiên trên thế giới! Còn đèn chỉ có đỏ với xanh thì Luân Đôn đã có từ năm 1868.',
+          focus: { target: [B + 0.95, 1.06, -0.4], yaw: 0, pitch: 6, dist: 4.4, fov: 40 },
+          do: [['walk', 'doozie', [B + 1.62, 0.15], [B + 1.4, 3], 1.4], ['delay', 700, ['hold', 'doozie', 'bachkhoa']], ['delay', 800, ['pose', 'doozie', 'holdShow', [B + 1.4, 3], true]], ...DEN('denpotts', 'xanh').map((c) => ['delay', 1500, c]), ...DEN('denpotts', 'vang').map((c) => ['delay', 3200, c]), ...DEN('denpotts', 'do').map((c) => ['delay', 4600, c])] },
+      ] },
+    { id: 's3', title: 'Hai cánh tay giơ lên', zone: 'c', light: 'day',
+      camera: { target: [C - 0.05, 1.2, -0.8], yaw: 0, pitch: 7, dist: 6.5, fov: 41 }, close: { target: [C, 1.04, -0.5], yaw: 0, pitch: 7, dist: 4.8, fov: 41 },
+      startActors: { com: { x: C + 1.45, z: 0.3, yaw: -40 }, doozie: { x: C + 2.2, z: 0.25, yaw: -45 }, gautruc: { x: C - 2.9, z: 0.35, yaw: 45 }, morgan: { x: C + 0.52, z: -0.02, yaw: -15 }, codibo: { x: C - 1.55, z: 0.12, yaw: 20 }, sao: { x: C + 3.0, y: 1.75, z: 0.3, yaw: -30 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Ba năm sau, ở nước Mỹ, chú Garrett Morgan được cấp bằng cho một ý khác. Người ta kể chú nghĩ ra nó sau khi thấy một vụ va xe.',
+          do: [['pose', 'morgan', 'wave', [C + 0.4, 3]], ['put', 'otoc', [C - 1.15, 0.02, TRUOC], [0, 0, 0], 4200, 0], ...LAN('otoc', -300).map((c) => [...c, 4200]), ['put', 'otov', [C + 0.6, 0.02, SAU], [0, 180, 0], 4600, 0], ...LAN('otov', -260).map((c) => [...c, 4600]), ['delay', 2400, ['pose', 'codibo', 'gasp', [C - 1.3, 2]]]] },
+        { voice: 'morgan', speaker: 'Chú Morgan', text: 'Cột của chú không có đèn ba màu, mà có hai cánh tay mang chữ. STOP là dừng, GO là đi. Bé quay tay quay giúp chú nào!',
+          do: [['walk', 'morgan', [C + 0.55, -0.05], [C + 0.1, 2], 1.2], ['delay', 500, ['pose', 'morgan', 'pointAt', [C - 0.1, 1.4], true]], ['walk', 'codibo', [C - 1.6, 0.1], [C - 1.2, 2], 1.1]],
+          interactive: { type: 'swipe', hint: '🔄 Vuốt vòng để quay cột', at: { at: 'cotmorgan', d: [0, 0.65, 0.12] }, size: 180, need: 1100, focus: { target: [C - 0.2, 1.02, -0.6], yaw: 6, pitch: 7, dist: 4.9, fov: 41 },
+            drive: [['turn', 'cotmorgan/tayquay', [0, 0, -1800], [0, 0, 0]]],
+            steps: [{ at: 0.12, do: [['turn', 'cotmorgan/tayT', [0, 0, -88], 900], ['turn', 'cotmorgan/tayP', [0, 0, 88], 900], ['put', 'otoc', [C - 1.15, 0.02, TRUOC], [0, 0, 0], 0]], hint: '✋ Tay giơ lên: mọi phía dừng!' }, { at: 0.5, do: [['turn', 'cotmorgan/dau', [0, 360, 0], 1500]], hint: '🔄 Cột xoay một vòng này!' }],
+            onDone: [['turn', 'cotmorgan/tayT', [0, 0, -88], 0], ['turn', 'cotmorgan/tayP', [0, 0, 88], 0], ['pose', 'morgan', 'cheer', [C + 0.4, 3]], ['pose', 'com', 'clap', [C + 0.8, 1.5]]], doneText: '✋ Tay giơ cao, cả phố đứng chờ!' } },
+        { voice: 'codibo', speaker: 'Cô đi bộ', text: 'Tay giơ thẳng lên thì mọi phía đều dừng. Nhờ một nhịp chờ ấy, cô thong thả sang được bên kia đường. Cảm ơn chú Morgan nhé!',
+          focus: { target: [C - 0.65, 1.02, -0.8], yaw: 4, pitch: 8, dist: 5.1, fov: 41 },
+          do: [['turn', 'cotmorgan/tayT', [0, 0, -88], 0], ['turn', 'cotmorgan/tayP', [0, 0, 88], 0], ['pose', 'codibo', 'cheer', [C - 1.5, 3], true], ['put', 'otoc', [C - 2.75, 0.02, TRUOC], [0, 0, 0], 700, 0], ['delay', 2300, ['walk', 'codibo', [C - 1.55, -2.2], [C - 1.4, 1], 0.85, 'wave']], ['pose', 'morgan', 'wave', [C, 2]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Chú Potts thêm đèn vàng, chú Morgan thêm lúc mọi phía cùng dừng. Hai ý khác nhau, mà cùng tặng mọi người một nhịp chờ an toàn!',
+          do: [['walk', 'doozie', [C + 1.35, 0.1], [C + 1.2, 3], 1.4], ['walk', 'com', [C + 2.1, 0.0], [C + 1.4, 1.5], 1.3], ['delay', 600, ['hold', 'doozie', 'bachkhoa']], ['delay', 700, ['pose', 'doozie', 'holdShow', [C + 1.2, 3], true]], ['pose', 'morgan', 'clap', [C + 0.9, 1.5]]] },
+        { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Vậy thì tím với hồng không được rồi! Ai cũng phải hiểu tín hiệu giống nhau thì mới an toàn. Tôi về sửa sổ ngay đây!',
+          do: [['walk', 'gautruc', [C - 1.2, 0.3], [C - 0.9, 3], 1.7, 'cheer'], ['turn', 'cotmorgan/tayT', [0, 0, 0], 900, [0, 0, -88]], ['turn', 'cotmorgan/tayP', [0, 0, 0], 900, [0, 0, 88]], ['pose', 'morgan', 'clap', [C - 0.4, 1.6]], ['delay', 700, ['put', 'otov', [C - 1.6, 0.02, SAU], [0, 180, 0], 3200, 0]], ...LAN('otov', -300).map((c) => ['delay', 700, [...c, 3200]])] },
+      ] },
+    { id: 's4', title: 'Sửa trang mười sáu cuốn sổ', zone: 'a', light: 'golden',
+      camera: { target: [A - 0.05, 1.12, -0.6], yaw: 0, pitch: 7, dist: 6.0, fov: 41 }, close: { target: [A, 0.94, -0.1], yaw: 0, pitch: 7, dist: 4.4, fov: 41 },
+      startActors: { com: { x: A - 1.3, z: 0.3, yaw: 35 }, doozie: { x: A + 0.75, z: 0.35, yaw: -35 }, gautruc: { x: A - 0.45, z: 0.38, yaw: 0 }, sao: { x: A + 2.5, y: 1.65, z: 0.1, yaw: -30 } },
+      setup: [...DEN('dentoy', 'do'), ['glow', 'dennguoi/do', 0.7, 0]],
+      beats: [
+        { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Tôi tỉnh ngủ hẳn rồi! Đèn giao thông đâu phải tô cho vui. Bé giúp tôi xóa chiếc đèn tím hồng ở trang mười sáu nhé!',
+          focus: { target: [A - 0.45, 0.62, 0.58], yaw: 0, pitch: 6, dist: 2.3, fov: 40, up: 0.07 }, do: [['hold', 'gautruc', 'so'], ['pose', 'gautruc', 'holdShow', [A - 0.45, 3]]],
+          interactive: { type: 'erase', doneText: '✏️ Trang mười sáu đúng rồi!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Chuẩn luôn! Trang mười sáu giờ ghi: đỏ là dừng, xanh là đi, còn vàng là chuẩn bị dừng, để không ai bị bất ngờ.',
+          do: [['hold', 'gautruc', 'so'], ['so', 'dung'], ['pose', 'gautruc', 'holdShow', [A - 0.45, 3]], ['pose', 'doozie', 'clap', [A + 0.4, 3], true], ['delay', 900, ['call', 'den', 'dentoy/do', 0, '#ff5a48']], ['delay', 900, ['call', 'den', 'dentoy/xanh', 0.95, '#4cf0a0']], ['delay', 3400, ['call', 'den', 'dentoy/xanh', 0, '#4cf0a0']], ['delay', 3400, ['call', 'den', 'dentoy/vang', 0.95, '#ffb42c']]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Cốm dắt xe đạp tới ngã tư đồ chơi. Ơ, đèn vàng vừa bật lên! Bé chọn giúp Cốm nhé: giờ mình nên làm gì đây?',
+          do: [['hide', 'so'], ...DEN('dentoy', 'vang'), ['walk', 'com', [A - 0.75, -0.02], [A - 0.4, 2], 1.7], ['put', 'xedap', [A - 0.85, 0.02, -0.72], [0, 0, 0], 900, 0], ['walk', 'gautruc', [A - 1.75, 0.1], [A - 0.8, 1.6], 1.6], ['walk', 'doozie', [A + 0.85, 0.05], [A, 1.6], 1.5], ['delay', 1300, ['pose', 'com', 'gasp', [A - 0.4, 2], true]]],
+          interactive: { type: 'pick', hint: '🟡 Đèn vàng! Giờ sao nhỉ?', focus: { target: [A - 0.1, 0.96, -0.4], yaw: 0, pitch: 7, dist: 3.9, fov: 41 }, options: ['🏃 Phóng thật nhanh', '✋ Dừng lại chờ'], answer: 1, wrong: '🤔 Cố chạy thì dễ va lắm. Chọn lại nhé!', doneText: '👏 Dừng lại chờ, giỏi quá!',
+            onDone: [['pose', 'com', 'cheer', [A - 0.6, 3]], ['pose', 'gautruc', 'clap', [A - 0.8, 1.6]], ['pose', 'doozie', 'clap', [A, 1.6]], ...DEN('dentoy', 'do').map((c) => ['delay', 700, c]), ['delay', 900, ['glow', 'dennguoi/do', 0, 200, 0.7]], ['delay', 900, ['glow', 'dennguoi/xanh', 0.8, 200]]] } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!', do: [['walk', 'com', [A - 1.25, 0.3], [A - 1.1, 5], 1.7, 'cheer'], ['walk', 'gautruc', [A - 0.45, 0.4], [A - 0.4, 5], 1.6, 'cheer'], ['walk', 'doozie', [A + 0.75, 0.35], [A + 0.7, 5], 1.5, 'cheer']],
+          interactive: { type: 'quiz', questions: [
+            { q: 'Đèn vàng muốn nói với mọi người điều gì?', options: ['Chạy nhanh lên', 'Chuẩn bị dừng nhé', 'Bấm còi thật to'], answer: 1, praise: '🎉 Đúng rồi! Một nhịp chờ cho an toàn!', hint: 'Nhớ lúc chiếc ô tô dừng êm ru nhé!' },
+            { q: 'Vì sao không đổi đèn giao thông sang tím và hồng?', options: ['Vì hết màu tím', 'Vì đèn sợ màu hồng', 'Vì ai cũng cần hiểu giống nhau'], answer: 2, praise: '🎉 Giỏi lắm! Cùng hiểu thì mới an toàn!', hint: 'Nhớ lời Doozie dặn ở đầu truyện nhé!' } ] } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Trang mười sáu đã gấp lại ngay ngắn. Hẹn bé ở trang sau, nơi có một miếng nho nhỏ chở đầy yêu thương!',
+          do: [['pose', 'gautruc', 'cheer', [A - 0.45, 3]], ['pose', 'com', 'clap', [A - 1.25, 3]], ['pose', 'doozie', 'cheer', [A + 0.75, 3]], ['fx', [A - 0.1, 1.45, 0.5]], ['emit', 'confetti', [A - 0.1, 1.85, 0.5], { n: 24, area: [0.8, 0.1, 0.2] }]] },
+      ] },
+  ],
+};

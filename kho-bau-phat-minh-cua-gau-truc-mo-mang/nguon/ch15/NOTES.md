@@ -26,3 +26,4 @@ facts/ch15.md (National Park Service, National Museum of the US Air Force, NASA,
 
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Bấm nút lùi về câu quay dây xích thì hai cánh quạt vẫn nằm trên khung, không rơi xuống gầm bàn.
+Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`). Cảnh 3: hai chú Wright đứng thưa ra và bước ra lần lượt khi đổi người lái.

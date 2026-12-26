@@ -2,7 +2,7 @@
 import { ease } from './stage.js';
 import { attachInteractive } from './interact.js?v=5';
 import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js';
+import { installNavWalk } from './nav-walk.js?v=2';
 import { createStepGate } from '../engine/phatminh-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {
@@ -90,7 +90,8 @@ export function createChoreo({ app, world, cast, script }) {
       if (dist > 2.5) { const x = p.x - Math.sign(p.x - a.curX) * 0.7; cast.walkTo(id, x, way.openLane(x, LANES[lane % 5]), { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish }); pace(); } else finish();
     });
   }
-  function runAll(list, ms) { const byZ = [...list].sort((u, v) => u[1].z - v[1].z), dx = ([id, p]) => Math.abs((cast.actors[id]?.curX ?? 0) - p.x); [...list].sort((u, v) => dx(v) - dx(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 140, ms - k * 140)); }
+  // whoever stands nearest to where they are going sets off first: nobody has to run through a friend still standing there
+  function runAll(list, ms) { const byZ = [...list].sort((u, v) => u[1].z - v[1].z), way1 = Math.sign(list.reduce((s, [id, p]) => s + p.x - (cast.actors[id]?.curX ?? p.x), 0)) || 1, ahead = ([id]) => (cast.actors[id]?.curX ?? 0) * way1; [...list].sort((u, v) => ahead(v) - ahead(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 140, ms - k * 140)); }
   function tuck(keep = []) {   // things in the arms shrink away before a run, unless the next scene keeps them
     for (const a of Object.values(cast.actors)) { const h = a.heldProp; if (!h || keep.includes(h.ent.__key)) continue; const t0 = performance.now(); const step = () => { if (a.heldProp !== h) return; const k = 1 - Math.min(1, (performance.now() - t0) / 260); h.worldScale = [k, k, k].map((v) => Math.max(0.001, v)); if (k > 0) requestAnimationFrame(step); else { cast.releaseProp(a.spec.id); P.reset(h.ent.__key); h.ent.enabled = !P.rec[h.ent.__key].opts.hidden && P.rec[h.ent.__key].home.zone !== undefined; } }; step(); }
   }

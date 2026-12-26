@@ -67,14 +67,14 @@
       </div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=5"></script>
+  <script src="../shared/gpu-guard.js?v=6"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=5';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
     import { adopt, withVoice } from '../shared/adopt.js';
     import { installBook } from '../shared/book.js';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=7';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=18';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=19';
 
     installBook(adopt(CHAPTER_SCRIPT, {"n":1,"lesson":"Một phút lỡ quên cũng có thể thành phát minh, nếu mình tò mò nhìn kỹ điều bất ngờ!"}));
     bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: withVoice(createChapterActions) }).catch((err) => {

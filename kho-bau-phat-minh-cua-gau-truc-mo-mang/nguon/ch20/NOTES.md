@@ -23,3 +23,4 @@ facts/ch20.md (Library of Congress, ASME, National Park Service, NPR, Smithsonia
 
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Chú Edison, chú Kruesi và cô nhà báo đứng tránh trục máy hát, để tay quay không quét ngang mặt.
+Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`).

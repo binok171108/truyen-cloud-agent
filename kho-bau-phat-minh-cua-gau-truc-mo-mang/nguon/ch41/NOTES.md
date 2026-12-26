@@ -32,3 +32,4 @@ facts/ch41.md và facts của các chương có hiện vật.
 
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Cốm đứng trước cột thay vì sau cột ở cảnh 3; khách sau bàn trưng bày đi vòng đầu bàn rộng.
+Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`). Sang cảnh 3, cô Betty ra khỏi sau bàn trước để ông Ando có lối đi.

@@ -27,3 +27,4 @@ facts/ch38.md (Computer History Museum, Đại học Pennsylvania, Smithsonian, 
 
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Chỗ đứng của cô Kathleen ở cảnh 2 lùi khỏi món đồ sát bên; chiếc tủ máy thu nhỏ thì nhấc lên cao rồi mới đáp xuống bàn, không chui qua mặt bàn.
+Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`).

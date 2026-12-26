@@ -42,6 +42,6 @@ Mặc định chạy WebGPU, máy không có thì tự chuyển sang WebGL2. Đ�
 
 ## 6. Đã thử và chưa thử
 - Trên máy cloud: cả 41 chương chơi trọn tới thẻ kết, mở và quay về mục lục bằng thao tác chạm, vẽ bằng WebGPU không lỗi (bộ vẽ mô phỏng, không phải card thật).
-- Ngày 26/12 soát riêng lỗi nhân vật chạy xuyên nhà ở cả 41 chương và đã sửa. Cách sửa nằm trong `shared/nav.js` và `shared/nav-walk.js`, nhớ chép đủ hai tệp này.
+- Ngày 26/12 soát riêng lỗi nhân vật chạy xuyên nhà ở cả 41 chương và đã sửa. Cùng ngày sửa tiếp để các bạn không lồng vào nhau. Cách sửa nằm trong `shared/nav.js`, `shared/nav-walk.js` và `shared/crowd.js`, nhớ chép đủ ba tệp này.
 - Trên iPhone thật của bạn: chương 1 đến 3 chạy WebGPU không lỗi, chương 2 và 3 đạt 60 hình một giây. Chương 4 đến 41 chưa thử trên iPhone thật, và chương 3 đã được dựng lại đẹp hơn sau lần đo đó.
 - Cầm máy dọc thì hình bị cắt hai bên, truyện hợp nhất khi cầm ngang.

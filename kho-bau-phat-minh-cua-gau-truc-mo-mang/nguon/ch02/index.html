@@ -71,14 +71,14 @@
       </div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=5"></script>
+  <script src="../shared/gpu-guard.js?v=6"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=5';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
     import { adopt, withVoice } from '../shared/adopt.js';
     import { installBook } from '../shared/book.js';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=13';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=19';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=20';
 
     installBook(adopt(CHAPTER_SCRIPT, {"n":2,"lesson":"Một điều nhỏ làm mình vướng bận có khi lại chỉ cho mình cách làm mới. Hãy nhìn thật gần nhé!"}));
     bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: withVoice(createChapterActions) }).catch((err) => {

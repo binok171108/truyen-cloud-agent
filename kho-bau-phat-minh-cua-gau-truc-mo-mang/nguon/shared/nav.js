@@ -36,7 +36,8 @@ export function createNav(getObstacles) {
     return out;
   }
   const worst = (a, pts, extra = []) => { let m = 9, p = a; for (const q of pts) { const n = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 0.06)); for (let i = 0; i <= n; i++) { const t = i / n, x = p[0] + (q[0] - p[0]) * t, z = p[1] + (q[1] - p[1]) * t; m = Math.min(m, clearance(x, z, near(x)), extra.length ? clearance(x, z, extra) : 9); } p = q; } return m; };
+  const clear = (x, z) => fixed(CELL(x), CELL(z));   // clearance to all that never moves, quick (12 cm cells)
   // work the clearance map out ahead in small bites, so that the first run does not hitch
   const warm = (x0, x1, z0 = -4.5, z1 = 2.4) => { const i1 = CELL(x1), k0 = CELL(z0), k1 = CELL(z1); let i = CELL(x0); const bite = () => { const t = performance.now(); while (i <= i1 && performance.now() - t < 4) { for (let k = k0; k <= k1; k++) fixed(i, k); i++; } if (i <= i1) setTimeout(bite, 24); }; bite(); };
-  return { route, warm, worst, length: (a, pts) => { let L = 0, p = a; for (const q of pts) { L += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; } return L; } };
+  return { route, warm, worst, clear, length: (a, pts) => { let L = 0, p = a; for (const q of pts) { L += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; } return L; } };
 }

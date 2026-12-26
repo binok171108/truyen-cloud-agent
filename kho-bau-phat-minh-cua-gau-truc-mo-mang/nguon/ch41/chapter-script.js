@@ -112,7 +112,7 @@ export const CHAPTER_SCRIPT = {
           focus: { target: [B + 2.4, 0.86, -1.5], yaw: 0, pitch: 5, dist: 4.5, fov: 40 },
           do: [['show', 'vo1'], ['show', 'vo2'], ['show', 'vo3'], ['show', 'vo4'], ['pose', 'betty', 'cheer', [B + 1.8, 3], true], ['delay', 2600, ['pose', 'betty', 'pointAt', [B + 3.0, 0.4], true]], ['pose', 'ando', 'clap', [B + 2.6, 3]], ['walk', 'doozie', [B + 0.42, -0.5], [B + 1.2, 2.0], 1.4, 'gasp'], ['walk', 'gautruc', [B + 4.5, -0.5], [B + 3.6, 2.0], 1.4, 'gasp']] },
       ] },
-    { id: 's3', title: 'Chiếc máy leng keng', zone: 'c', light: 'golden',
+    { id: 's3', title: 'Chiếc máy leng keng', zone: 'c', light: 'golden', leave: [['walk', 'betty', [B - 1.5, -0.35], [B, 1.5], 2.6, 'wave']],   // out from behind the table first, so that Mr Ando gets by
       camera: { target: [C + 0.35, 1.25, -1.0], yaw: 0, pitch: 6, dist: 7.5, fov: 41 }, close: { target: [C, 0.95, -0.9], yaw: 0, pitch: 6, dist: 4.8, fov: 41 },
       startActors: { louis: { x: C - 3.35, z: -0.3, yaw: 5 }, doozie: { x: C - 2.35, z: -0.05, yaw: -25 }, ando: { x: C - 1.25, z: -0.3, yaw: -10 }, com: { x: C + 1.72, z: -0.06, yaw: -20 }, bagiu: { x: C + 5.33, z: -0.06, yaw: -25 }, gautruc: { x: C + 4.55, z: -0.02, yaw: -15 }, sao: { x: C - 0.5, y: 1.75, z: -0.2, yaw: 10 } },
       beats: [

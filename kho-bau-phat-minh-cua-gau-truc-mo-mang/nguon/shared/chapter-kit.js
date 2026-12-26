@@ -44,7 +44,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from './gpu-watch.js?v=5';
+export { installGpuWatchdog } from './gpu-watch.js?v=6';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }

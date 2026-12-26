@@ -65,5 +65,10 @@ Bạn dặn: chi tiết nào chưa chuẩn thì tự sửa. Đây là danh sách
 - **Chương 41:** Cốm đứng trước cột thay vì sau cột ở cảnh 3; khách sau bàn trưng bày đi vòng đầu bàn rộng.
 - **Giữ nguyên có chủ ý:** chương 25, chú lái tàu bước xuống nước để chui vào tàu Con Rùa.
 
+## Sửa 26/12/2026 (lần hai): các bạn không lồng vào nhau
+Áp dụng cho cả 41 chương: ai cũng nhìn trước một giây rồi lách sang bên hoặc chậm lại, nên cả nhóm cùng xuất phát, chạy ngược chiều hay dừng lại đều không chạm nhau. Bạn đứng gần đích nhất chạy trước. Bạn nào đứng chắn lối hẹp thì tránh sang một chút rồi về chỗ cũ. Hai người hẹn cùng một chỗ thì người đến sau đứng cạnh.
+- **Chương 15:** Ở cảnh 3, hai chú Wright đứng thưa ra và bước ra lần lượt khi đổi người lái.
+- **Chương 41:** Sang cảnh 3, cô Betty ra khỏi sau bàn trước để ông Ando có lối đi.
+
 ## Cần bạn để ý trước khi thu tiếng
 Chương 30 đọc số cứu hỏa 114. Chương 37 đọc 113, 114, 115 và 111. Có kế hoạch gộp số khẩn cấp về 113 từ năm 2027, nên kiểm lại ngay trước khi thu. Chỗ sửa: hằng `CUU_HOA` trong `ch30/chapter-script.js`, hằng `SO` và `CAU_SO` trong `ch37/chapter-script.js`.

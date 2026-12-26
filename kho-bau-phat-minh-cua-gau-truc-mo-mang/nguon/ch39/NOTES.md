@@ -27,3 +27,4 @@ facts/ch39.md (UCLA, ICANN, Internet Society, CERN, ITU, Nhân Dân, UNICEF Vi�
 
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Dây cáp chạy ra từ bờ trái theo con tàu, trước đây nó phình ra từ giữa đảo.
+Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`).

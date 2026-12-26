@@ -6,8 +6,8 @@
 // Interactive / moving props are separate Blender-sculpted GLBs (models/props), real size, placed in the set.
 // Palette: kit preset a-day-out-meadow + storybook-shader.js on every mesh. Night and dawn are the same
 // garden re-lit by the shell's single static sun (no extra lights).
-import { installGpuWatchdog } from '../shared/gpu-watch.js?v=5';
-import { installNavWalk } from '../shared/nav-walk.js?v=1';
+import { installGpuWatchdog } from '../shared/gpu-watch.js?v=6';
+import { installNavWalk } from '../shared/nav-walk.js?v=2';
 import { SOFT } from './soft.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
@@ -856,12 +856,10 @@ export function createChapterActions({ app, world, cast, script, nextBeat }) {
     });
   }
   function runAll(list, speed, gap) {
-    // lane = order of the final spot front-to-back; whoever goes furthest sets off first
+    // lane = order of the final spot front-to-back; whoever stands nearest to the goal sets off first, so nobody runs through a friend still standing there
     const byZ = [...list].sort((u, v) => u[1].z - v[1].z);
-    const byDist = [...list].sort((u, v) => {
-      const du = Math.abs((cast.actors[u[0]]?.curX ?? 0) - u[1].x), dv = Math.abs((cast.actors[v[0]]?.curX ?? 0) - v[1].x);
-      return dv - du;
-    });
+    const way1 = Math.sign(list.reduce((m, [id, p]) => m + p.x - (cast.actors[id]?.curX ?? p.x), 0)) || 1;
+    const byDist = [...list].sort((u, v) => ((cast.actors[v[0]]?.curX ?? 0) - (cast.actors[u[0]]?.curX ?? 0)) * way1);
     byDist.forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * gap, speed));
   }
   let travelBeat = 0;

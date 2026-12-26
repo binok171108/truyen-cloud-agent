@@ -8,7 +8,7 @@
 //   createPageBook   the notebook page and its erase step (re-exported from engine/phatminh-steps.js)
 //   createStarFx     little star sparkle
 //   createChoreography  runs the script's `do` commands, scene journeys, jumps (previous button / QA) and buttons
-import { installNavWalk } from '../shared/nav-walk.js?v=1';
+import { installNavWalk } from '../shared/nav-walk.js?v=2';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
@@ -46,7 +46,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from '../shared/gpu-watch.js?v=5';
+export { installGpuWatchdog } from '../shared/gpu-watch.js?v=6';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }
@@ -504,8 +504,9 @@ export function createChoreography({ app, world, cast, script }, { holds = {}, c
   }
   function runAll(list, ms) {
     const byZ = list.filter(([id]) => !cast.actors[id]?.spec.hover).sort((u, v) => u[1].z - v[1].z);
-    const dx = ([id, p]) => Math.abs((cast.actors[id]?.curX ?? 0) - p.x);
-    [...list].sort((u, v) => dx(v) - dx(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 150, ms - k * 150));
+    // whoever stands nearest to the goal sets off first: nobody has to run through a friend still standing there
+    const way1 = Math.sign(list.reduce((m, [id, p]) => m + p.x - (cast.actors[id]?.curX ?? p.x), 0)) || 1, ahead = ([id]) => (cast.actors[id]?.curX ?? 0) * way1;
+    [...list].sort((u, v) => ahead(v) - ahead(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 150, ms - k * 150));
   }
   // things carried in the arms are tucked away (shrink out) before a run, unless the scene we go to keeps them
   function tuck(keep = []) {

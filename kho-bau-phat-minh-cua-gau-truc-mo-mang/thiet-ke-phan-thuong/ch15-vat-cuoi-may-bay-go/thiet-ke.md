@@ -37,3 +37,6 @@
 - `01` đến `06`: trước, nghiêng, bên trái, sau, bên phải, từ trên xuống. Các góc chụp thẳng, không méo phối cảnh, nên đặt làm ảnh nền trong Blender được.
 - `07`: nghiêng từ sau. `08`: nghiêng từ trên cao, thấy khoang lái.
 - `09-co-theo-com-game`: nhìn ngang có thước đo và điểm ngồi, tay, chân.
+
+## Ảnh cho AI dựng 3D
+`du-10-goc`: trước, trước trái, trái, sau trái, sau, sau phải, phải, trước phải, trên, dưới. Nền trong suốt, chụp thẳng, cùng một cỡ. Công cụ nhận 4 góc thì dùng 01, 03, 05, 07.

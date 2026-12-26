@@ -1,47 +1,56 @@
-# Chương 18 · Trang phục Bộ Nhà Thiên Văn
+# Phát Minh · Chương 18 · Bộ Nhà Thiên Văn
 
-**Ý chính:** nhà thiên văn nhí bốn trăm năm trước, áo choàng nhung xanh đêm thêu chòm sao.
+**Ý chính:** đầm cổ yếm tơ nhăn dọc màu xanh đêm, xoè rộng xuống gấu bèo đính ngọc, sao vàng rải khắp thân.
 
-## Các lớp may, từ trong ra ngoài
-1. **Tất:** tất dài màu kem.
-2. **Đầm lót:** vải lanh kem dài qua gối, cổ tròn bèo nhún trắng.
-3. **Thắt lưng:** da nâu, khoá tròn bằng đồng, có quai da giữ ống kính.
-4. **Áo choàng:** nhung xanh đêm dài tới mắt cá, mở phía trước, tay rộng, lót trong vàng nghệ, viền chỉ vàng. Vạt dưới thêu sao nối nhau thành chòm.
-5. **Mũ:** mũ học giả nhung mềm kiểu bốn trăm năm trước. Chỏm phồng xếp nếp, hơi ngả về bên trái của bé, thêu sao vàng. Vành vải lật lên màu vàng nghệ, xẻ chữ V phía trước, không có lưỡi trai. Cúc đồng trên đỉnh, dây và tua chỉ vàng buông bên trái.
-6. **Giày:** da nâu mềm có quai.
-7. **Đồ gắn liền:** kính thiên văn đồng nhỏ khâu vào quai thắt lưng bên trái.
+## Bộ mẫu Nexxi
+**Mẫu 032:** [Đầm Bé Gái Cổ Yếm Tơ Hàn NEXXI Lai Bèo Đính Ngọc Cột Nơ Lưng Dáng Xòe Tiểu Thư](https://nexxi.vn/san-pham/dam-be-gai-co-yem-to-han-nexxi-lai-beo-dinh-ngoc-cot-no-lung-dang-xoe-tieu-thu/), xem ngày 26/12/2026.
+
+Giữ theo mẫu:
+- Cổ yếm hở vai, vải nhún thẳng từ cổ xuống.
+- Vải nhăn dọc, dáng xoè chữ A rộng.
+- Dải bèo nhún gần gấu, đính ngọc trắng.
+- Nơ thắt sau với hai đuôi dài.
+
+Đổi so với mẫu:
+- Đổi đỏ đô thành xanh đêm.
+- Thêm sao vàng nhỏ trên thân, bờm ngọc cài trăng sao.
+- Bèo chỉ làm một dải, bỏ lớp lót lụa.
+
+## Các phần may
+1. **Thân đầm:** tơ nhăn dọc, một mảnh từ cổ tới gấu.
+2. **Cổ:** cổ đứng 4 cm, viền nách cùng màu.
+3. **Bèo ngọc:** một dải nhún hai phía, 26 hạt ngọc.
+4. **Sao:** 13 ngôi sao vàng nổi.
+5. **Nơ sau:** đuôi dài khoảng 47 cm.
+6. **Bờm:** hàng ngọc, trăng khuyết, hai sao.
+7. **Tất, giày:** tất trắng, giày búp bê xanh đêm.
 
 ## Màu và chất liệu
 | Phần | Màu | Chất liệu |
 |---|---|---|
-| Áo choàng, mũ | #2C3A6B, chỗ sáng #4659A0 | nhung |
-| Lót áo, vành mũ | #F2B84B | lụa |
-| Chỉ thêu, viền, sao | #F6D27A | chỉ kim tuyến, hơi bóng |
-| Đầm lót, tất | #FFF3DD | vải lanh |
-| Thắt lưng, giày | #8A5A3C | da |
-| Ống kính, khoá | #D9A441 | đồng thau |
+| Đầm | #26316A, #41529C | tơ nhăn |
+| Bèo | #33438A | tơ |
+| Ngọc | #FDF6EA | ngọc trai |
+| Sao, trăng | #F0C75A | đồng vàng |
+| Giày | #33458C | da bóng |
 
-## Chuyển động
-- Vạt áo choàng xoè khi xoay người. Ống kính đung đưa nhẹ, không xuyên vào áo.
+## Một lớp, không có lớp trong
+- Chỉ may phần nhìn thấy, không váy lót, không áo lót.
+- Dải bèo khâu thẳng lên mặt đầm, không có tầng váy bên dưới.
+- Mặt trong để vật liệu hai mặt, không dựng thêm lớp vải.
 
 ## Gắn với chương 18
-- Galileo và chiếc kính thiên văn. Cố ý không có mũ nhọn để khỏi giống phù thuỷ, và khác hẳn bộ Phi hành gia đang có.
+- Bầu trời đêm nhìn qua kính thiên văn: hạt ngọc là dải Ngân Hà, sao rải lệch nhau.
 
-## Lưu ý khi dựng 3D
-- Tua mũ là vật riêng, một hoặc hai xương nhỏ để đung đưa. Chỏm mũ và vành là hai mảnh riêng.
-- Đường nối sao thêu là vẽ trên vải, không dựng khối.
+## Số đo theo Cốm trong game
+- Cao 1,93 · vai 1,46 · eo 1,18 (nửa rộng 0,155) · hông 0,90 (nửa rộng 0,20) · gối 0,54.
+- Gấu ở khoảng 0,57, vòng gấu rộng khoảng 2,7 nên bước thoải mái.
+- Khác đồ đang có trong game: không phải đồ bảo hộ như Phi hành gia, không voan xanh ngọc như Váy Tulle.
 
-## Theo luật may của game
-- Ảnh chụp trên giá may, dang tay chữ A cho dễ thấy. Khi may thì theo dáng chữ T của Cốm trong game.
-- Số đo đã dùng: vai cao 1,46; eo 1,18; hông 0,90; gối 0,54; vai đến cổ tay 0,46.
-- Mũ làm vừa đầu rộng khoảng 0,40 tính cả tóc, gắn cứng vào xương đầu.
-- Tĩnh, bám xương thân: thân áo, tay áo, thắt lưng, kính thiên văn, tất, giày.
-- Đầm lót là váy kín động. Gấu ở độ cao 0,47 nên phải rộng ít nhất 1,25 lần vòng hông; trong ảnh rộng khoảng 1,6 lần.
-- Áo choàng gấu ở 0,17, tách hai vạt trái và phải: mở hẳn phía trước, xẻ giữa lưng. Trong ảnh khe lưng bắt đầu ở hông cho đẹp, khi may phải mở lên sát dưới thắt lưng, rộng 3 đến 5 cm.
-- Áo choàng cách đầm ít nhất 2,5 cm quanh hông và chân.
-- Kính thiên văn nằm ở khe hở phía trước để vạt áo không đâm vào.
-
-## Ảnh trong thư mục
-- `01` đến `06`: trước, nghiêng, bên trái, sau, bên phải, từ trên xuống. Các góc chụp thẳng, không méo phối cảnh, nên đặt làm ảnh nền trong Blender được.
-- `07` đến `09`: lớp trong, đã bỏ áo ngoài và mũ (trước, nghiêng, sau).
-- `10` đến `13`: mũ chụp riêng trên giá trơn (trước, nghiêng, ngang, sau).
+## Dùng ảnh để tạo model 3D
+- `chi-quan-ao`: hình nộm đã ẩn, chỉ còn bộ đồ, nền trong suốt, 10 góc. Đây là bộ ảnh chính để đưa vào AI. Công cụ nhận 4 góc thì dùng `01-truoc`, `03-ben-trai`, `05-sau`, `07-ben-phai`.
+- `mu` (bờm trăng sao) và `giay` (tất, giày): tạo thành model riêng rồi ghép, AI sẽ ra khối gọn hơn là gộp cả bộ.
+- `hinh-nom`: trọn bộ mặc trên hình nộm trơn, 9 góc, để xem phom, tỉ lệ và cách phối.
+- Mọi góc chụp thẳng, không méo phối cảnh, cùng một cỡ trong mỗi thư mục, sáng đều. Trái và phải là bên của bé.
+- `tong-hop`: bảng xem nhanh. `ban-cu`: các bản trước, giữ để so.
+- Model AI tạo ra vẫn phải chỉnh lại: rút tam giác, bỏ mặt trong, khớp với thân Cốm, gắn xương.

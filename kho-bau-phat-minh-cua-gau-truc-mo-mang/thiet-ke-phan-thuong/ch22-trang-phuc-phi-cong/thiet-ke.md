@@ -1,47 +1,55 @@
-# Chương 22 · Trang phục Bộ Phi Công
+# Phát Minh · Chương 22 · Bộ Phi Công
 
-**Ý chính:** phi công thời xưa, điểm nhấn là chiếc khoá kéo đồng thật to giữa áo.
+**Ý chính:** áo sọc sát nách nẹp cúc, váy bí nâu có hai túi hộp, bốt da lộn, mũ da phi công có kính.
 
-## Các lớp may, từ trong ra ngoài
-1. **Áo trong:** áo thun kem cổ tròn, chỉ lộ ở cổ.
-2. **Quần:** kaki, phồng nhẹ ở đùi, nhét trong ủng.
-3. **Áo khoác:** da nâu ấm dài tới hông, cổ và tay viền lông kem. Khoá kéo to giữa thân, tay kéo là một vòng tròn. Hai túi chéo có khoá nhỏ.
-4. **Khăn:** vàng mù tạt, khâu dính vào cổ áo, đuôi khăn ngắn phía sau.
-5. **Mũ:** mũ da mềm ôm đầu có che tai, kính tròn viền đồng gắn liền trên trán mũ.
-6. **Ủng:** da nâu sẫm cao tới gối, khoá kéo bên ngoài.
+## Bộ mẫu Nexxi
+**Mẫu 060:** [Set Áo Thun Sọc Borip Kèm Váy Bí Hộp NEXXI – Áo Sát Nách Co Giãn 4 Chiều, Váy Kaki Cotton Cá Tính](https://nexxi.vn/san-pham/set-ao-thun-soc-borip-kem-vay-bi-hop-nexxi-ao-sat-nach-co-gian-4-chieu-vay-kaki-cotton-ca-tinh/), xem ngày 26/12/2026.
+
+Giữ theo mẫu:
+- Áo thun sọc ngang sát nách, viền kem ở cổ và nách.
+- Nẹp cúc ngắn trước ngực, bốn cúc.
+- Váy bí nâu, hai túi hộp có nắp và nút bấm.
+- Bốt da lộn thấp với tất trắng.
+
+Đổi so với mẫu:
+- Hình thêu nhỏ trên ngực thay bằng huy hiệu đôi cánh vàng.
+- Bỏ túi ngôi sao cầm tay, thêm mũ da và kính tròn.
+
+## Các phần may
+1. **Áo:** thun gân sọc 1,5 cm.
+2. **Viền, nẹp:** kem, bốn cúc ngà.
+3. **Huy hiệu:** đôi cánh vàng, sao đỏ.
+4. **Váy bí:** kaki nâu, cạp rời.
+5. **Túi hộp:** hai túi hông, nắp vát, tám nút.
+6. **Mũ:** da nâu, tai lót lông, kính đồng, nơ.
+7. **Tất, bốt:** tất trắng, bốt cao 25 cm.
 
 ## Màu và chất liệu
 | Phần | Màu | Chất liệu |
 |---|---|---|
-| Áo khoác, mũ | #9A6038, chỗ sáng #B97B4C | da mềm, hơi bóng |
-| Lông viền | #FFF1DA | bông xù |
-| Khoá kéo, viền kính | #D9A441 | đồng thau |
-| Mắt kính | #BFE3EE | kính trong, phản sáng |
-| Khăn | #E8B23A | len mỏng |
-| Quần | #CDB58A | kaki |
-| Ủng | #5E3B28 | da |
+| Áo | #FBF4E4 sọc #8D8262 | thun gân |
+| Váy | #8A6842, nắp túi #A88457 | kaki |
+| Viền | #FFFAF0 | thun |
+| Huy hiệu, kính | #E6B045 | đồng |
+| Bốt | #B98D5F | da lộn |
 
-## Chuyển động
-- Đuôi khăn bay ra sau khi chạy. Vòng tay kéo lắc nhẹ.
+## Một lớp, không có lớp trong
+- Chỉ may phần nhìn thấy, không váy lót, không áo lót.
+- Áo dừng ở cạp váy, không chạy xuống trong váy.
+- Mặt trong để vật liệu hai mặt, không dựng thêm lớp vải.
 
 ## Gắn với chương 22
-- Ba chỗ có khoá kéo: áo, túi và ủng. Trong truyện, khoá kéo cũng bắt đầu từ đôi ủng.
-- Hợp để mặc khi cưỡi Máy Bay Gỗ của chương 15.
+- Phi công thời máy bay gỗ cần túi to đựng bản đồ và kính chắn gió.
 
-## Lưu ý khi dựng 3D
-- Răng khoá làm khối thật ở áo, còn ở túi và ủng chỉ cần vẽ trên bề mặt.
-- Kính nằm trên mũ, không che mắt Cốm.
+## Số đo theo Cốm trong game
+- Cao 1,93 · vai 1,46 · eo 1,18 (nửa rộng 0,155) · hông 0,90 (nửa rộng 0,20) · gối 0,54.
+- Cạp váy ở khoảng 1,13, gấu ở khoảng 0,69.
+- Khác đồ đang có trong game: không áo khoác, khác Nhà thám hiểm sách và Thám Tử Sherlock.
 
-## Theo luật may của game
-- Ảnh chụp trên giá may, dang tay chữ A cho dễ thấy. Khi may thì theo dáng chữ T của Cốm trong game.
-- Số đo đã dùng: vai cao 1,46; eo 1,18; hông 0,90; gối 0,54; vai đến cổ tay 0,46.
-- Mũ làm vừa đầu rộng khoảng 0,40 tính cả tóc, gắn cứng vào xương đầu.
-- Cả bộ là phần tĩnh, dễ may nhất trong bốn bộ. Chỉ có đuôi khăn sau lưng là động, hai xương nhỏ là đủ.
-- Quần hai ống tách rời dưới đũng, không có tam giác nối hai đùi.
-- Áo khoác gấu ở khoảng 0,96, bo len ôm hông. Ống quần nhét trong ủng cao 0,52.
-- Răng khoá kéo gắn vào xương ngực và bụng theo vải áo, không dùng xương riêng.
-
-## Ảnh trong thư mục
-- `01` đến `06`: trước, nghiêng, bên trái, sau, bên phải, từ trên xuống. Các góc chụp thẳng, không méo phối cảnh, nên đặt làm ảnh nền trong Blender được.
-- `07` đến `09`: lớp trong, đã bỏ áo ngoài và mũ (trước, nghiêng, sau).
-- `10` đến `13`: mũ chụp riêng trên giá trơn (trước, nghiêng, ngang, sau).
+## Dùng ảnh để tạo model 3D
+- `chi-quan-ao`: hình nộm đã ẩn, chỉ còn bộ đồ, nền trong suốt, 10 góc. Đây là bộ ảnh chính để đưa vào AI. Công cụ nhận 4 góc thì dùng `01-truoc`, `03-ben-trai`, `05-sau`, `07-ben-phai`.
+- `mu` (mũ phi công và kính) và `giay` (tất, giày): tạo thành model riêng rồi ghép, AI sẽ ra khối gọn hơn là gộp cả bộ.
+- `hinh-nom`: trọn bộ mặc trên hình nộm trơn, 9 góc, để xem phom, tỉ lệ và cách phối.
+- Mọi góc chụp thẳng, không méo phối cảnh, cùng một cỡ trong mỗi thư mục, sáng đều. Trái và phải là bên của bé.
+- `tong-hop`: bảng xem nhanh. `ban-cu`: các bản trước, giữ để so.
+- Model AI tạo ra vẫn phải chỉnh lại: rút tam giác, bỏ mặt trong, khớp với thân Cốm, gắn xương.

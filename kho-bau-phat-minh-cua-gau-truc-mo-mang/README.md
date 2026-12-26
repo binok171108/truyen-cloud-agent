@@ -5,13 +5,13 @@ Truyện tương tác 41 chương cho game Cốm's world. Mọi tệp ở đây 
 | Thư mục | Bên trong | Đọc trước |
 |---|---|---|
 | `game/phatminh/` | Bản đưa vào game: mục lục, 41 chương, danh sách câu thu giọng đọc | [README-TICH-HOP.md](game/phatminh/README-TICH-HOP.md) |
-| `thiet-ke-phan-thuong/` | Thiết kế và ảnh mẫu của 10 phần thưởng | [DOC-TRUOC.md](thiet-ke-phan-thuong/DOC-TRUOC.md) |
+| `thiet-ke-phan-thuong/` | Thiết kế và ảnh nhiều góc của 10 phần thưởng, 4 trang phục theo mẫu Nexxi | [DANH-SACH-PHAN-THUONG.md](thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md) |
 | `nguon/` | Bản nguồn để sửa chương và chạy kiểm định Story Kit v9 | [README_AGENT.md](nguon/README_AGENT.md), [GUIDE.md](nguon/GUIDE.md) |
 
 ## Bắt đầu từ đâu
 
 1. Đưa truyện vào game: làm theo `game/phatminh/README-TICH-HOP.md`. Chỉ cần chép thư mục `game/phatminh/`.
-2. Dựng phần thưởng: đọc `thiet-ke-phan-thuong/DOC-TRUOC.md`, rồi `thiet-ke.md` trong thư mục của từng món.
+2. Dựng phần thưởng: đọc `thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md`, rồi `thiet-ke.md` trong thư mục của từng món. Ảnh để đưa vào AI tạo model 3D: trang phục dùng `chi-quan-ao`, `mu`, `giay`; pet và vật cưỡi dùng `du-10-goc`.
 3. Sửa nội dung một chương: sửa trong `nguon/`, không sửa thẳng trong `game/`.
 
 ## Còn thiếu

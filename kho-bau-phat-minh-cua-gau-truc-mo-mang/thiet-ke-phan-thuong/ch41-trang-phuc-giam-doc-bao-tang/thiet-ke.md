@@ -1,50 +1,53 @@
-# Chương 41 · Trang phục Bộ Giám Đốc Bảo Tàng
+# Phát Minh · Chương 41 · Bộ Giám Đốc Bảo Tàng
 
-**Ý chính:** giám đốc nhí ngày khai mạc triển lãm, áo đuôi tôm nhung tím mận và nơ xanh ngọc thật to.
+**Ý chính:** đầm đuôi cá nhung đỏ với nửa chiếc nơ sọc thật to trước ngực như dải băng khánh thành, lai bèo sóng lớn viền kem.
 
-## Các lớp may, từ trong ra ngoài
-1. **Tất:** tất dài trắng.
-2. **Áo sơ mi:** kem, thân trước xếp li nhỏ.
-3. **Chân váy:** xếp li tím mận sẫm, cạp cao, dài tới gối, một đường chỉ vàng gần gấu.
-4. **Áo đuôi tôm:** nhung tím mận, trước ngắn, sau hai tà tròn dài tới gối, ve lụa, cúc và viền vàng.
-5. **Nơ cổ:** nhung xanh ngọc lục bảo, bản to.
-6. **Huy hiệu:** tròn vàng, hình bóng đèn nổi, bên ngực trái, khâu liền áo.
-7. **Găng tay:** trắng.
-8. **Mũ:** mũ chóp nhỏ tím mận, dải lụa xanh, đội hơi lệch.
-9. **Giày:** đen bóng, khoá vàng nhỏ.
+## Bộ mẫu Nexxi
+**Mẫu 118:** [Đầm Đuôi Cá Bé Gái Nơ Lớn Hottrend, Váy Công Chúa Dự Tiệc Cao Cấp – Màu Trắng/Đỏ NEXXI](https://nexxi.vn/san-pham/dam-duoi-ca-be-gai-no-lon-hottrend-vay-cong-chua-du-tiec-cao-cap-mau-trang-do-nexxi/), xem ngày 26/12/2026.
+
+Giữ theo mẫu:
+- Đầm tay ngắn cổ tròn, thân suông.
+- Nửa trái là nơ sọc đỏ kem rất to, nửa phải là nét dây kem vẽ tiếp cánh nơ.
+- Đuôi cá xoè sóng lớn, mép viền kem.
+- Hạt tròn vàng và trắng đính theo nét dây.
+
+Đổi so với mẫu:
+- Nét dây vẽ lại theo dáng cánh nơ của mình, không chép hình của mẫu.
+- Đuôi cá chỉ một tầng. Thêm bờm nơ sọc.
+
+## Các phần may
+1. **Thân đầm:** nhung đỏ, tay ngắn.
+2. **Nơ lớn:** satin sọc, một cánh rộng 18 cm, hai đuôi.
+3. **Dây viền:** dây kem đính nổi, bốn cúc vàng, ba hạt trắng.
+4. **Đuôi cá:** nhung đỏ, dài khoảng 27 cm.
+5. **Bờm:** nhung đỏ, nơ sọc to, cúc vàng.
+6. **Tất, giày:** tất kem cao dưới gối, giày búp bê đỏ.
 
 ## Màu và chất liệu
 | Phần | Màu | Chất liệu |
 |---|---|---|
-| Áo, mũ | #6B3A6E, chỗ sáng #8F5A92 | nhung |
-| Ve áo | #55305A | lụa bóng |
-| Váy | #472A4E | dạ mỏng xếp li |
-| Nơ, dải mũ | #1F8A6B | nhung |
-| Cúc, viền, huy hiệu | #E3B23C | đồng vàng |
-| Sơ mi | #FFF6E4 | cotton |
-| Giày | #2B2630 | da bóng |
+| Đầm, đuôi cá | #B81824 | nhung |
+| Sọc, viền | #FDF0D6 và #B81824 | satin |
+| Cúc | #EDB93C | đồng vàng |
+| Tất | #FFFAF0 | cotton |
 
-## Chuyển động
-- Hai tà áo bay nhẹ khi chạy, váy xoè theo li.
-- Huy hiệu bóng đèn sáng lên một nhịp khi Cốm đứng chờ, nếu game làm được.
+## Một lớp, không có lớp trong
+- Chỉ may phần nhìn thấy, không váy lót, không áo lót.
+- Đuôi cá khâu nối vào gấu thân đầm, không có tầng bên dưới.
+- Mặt trong để vật liệu hai mặt, không dựng thêm lớp vải.
 
 ## Gắn với chương 41
-- Triển lãm sáng chế nhí của Cốm, phần thưởng khép lại cả bộ truyện.
+- Ngày khai mạc bảo tàng: nơ sọc là dải băng khánh thành, viền kem như thảm đỏ.
 
-## Lưu ý khi dựng 3D
-- Mũ phải nhỏ và có dải xanh để khỏi lẫn với pet Mũ Ảo Thuật đang có.
-- Huy hiệu bóng đèn là khối nổi riêng để làm sáng được.
+## Số đo theo Cốm trong game
+- Cao 1,93 · vai 1,46 · eo 1,18 (nửa rộng 0,155) · hông 0,90 (nửa rộng 0,20) · gối 0,54.
+- Đường ráp đuôi cá ở khoảng 0,88, gấu ở khoảng 0,60.
+- Khác đồ đang có trong game: không lông, không họa tiết Noel như Váy Giáng sinh; khác Set dạ đỏ đô vì là đầm liền có nơ lớn.
 
-## Theo luật may của game
-- Ảnh chụp trên giá may, dang tay chữ A cho dễ thấy. Khi may thì theo dáng chữ T của Cốm trong game.
-- Số đo đã dùng: vai cao 1,46; eo 1,18; hông 0,90; gối 0,54; vai đến cổ tay 0,46.
-- Mũ làm vừa đầu rộng khoảng 0,40 tính cả tóc, gắn cứng vào xương đầu.
-- Tĩnh, bám xương thân: sơ mi, thân áo đuôi tôm, tay áo, nơ, huy hiệu, găng tay, tất, giày.
-- Váy xếp li là váy kín động, gấu ở 0,52 nên phải rộng ít nhất 1,25 lần vòng hông; trong ảnh rộng khoảng 1,5 lần.
-- Đuôi áo là hai tà sau tách rời hẳn nhau từ dưới eo, xương động riêng, cách váy 2,5 đến 3 cm.
-- Li váy trong ảnh khá sâu. Nếu lưới nặng thì giữ 11 đến 12 li lớn, còn lại vẽ vào hoa văn.
-
-## Ảnh trong thư mục
-- `01` đến `06`: trước, nghiêng, bên trái, sau, bên phải, từ trên xuống. Các góc chụp thẳng, không méo phối cảnh, nên đặt làm ảnh nền trong Blender được.
-- `07` đến `09`: lớp trong, đã bỏ áo ngoài và mũ (trước, nghiêng, sau).
-- `10` đến `13`: mũ chụp riêng trên giá trơn (trước, nghiêng, ngang, sau).
+## Dùng ảnh để tạo model 3D
+- `chi-quan-ao`: hình nộm đã ẩn, chỉ còn bộ đồ, nền trong suốt, 10 góc. Đây là bộ ảnh chính để đưa vào AI. Công cụ nhận 4 góc thì dùng `01-truoc`, `03-ben-trai`, `05-sau`, `07-ben-phai`.
+- `mu` (bờm nơ sọc) và `giay` (tất, giày): tạo thành model riêng rồi ghép, AI sẽ ra khối gọn hơn là gộp cả bộ.
+- `hinh-nom`: trọn bộ mặc trên hình nộm trơn, 9 góc, để xem phom, tỉ lệ và cách phối.
+- Mọi góc chụp thẳng, không méo phối cảnh, cùng một cỡ trong mỗi thư mục, sáng đều. Trái và phải là bên của bé.
+- `tong-hop`: bảng xem nhanh. `ban-cu`: các bản trước, giữ để so.
+- Model AI tạo ra vẫn phải chỉnh lại: rút tam giác, bỏ mặt trong, khớp với thân Cốm, gắn xương.

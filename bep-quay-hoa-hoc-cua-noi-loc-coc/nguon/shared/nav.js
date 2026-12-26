@@ -8,13 +8,16 @@ function clear(px, pz, o) {   // distance to the outline, negative inside
 }
 export const clearance = (x, z, obs) => { let m = 9; for (const o of obs) { if (o.active === false) continue; const d = clear(x, z, o); if (d < m) m = d; } return m; };
 // price of one metre at this clearance: free ground, brushing past, squeezing, through something
-const price = (d) => (d > 0.33 ? 1 : d > 0.27 ? 1.25 : d > 0.2 ? 3 : d > 0.1 ? 9 : d > 0 ? 26 : 70);
+const price = (d) => (d > 0.33 ? 1 : d > 0.27 ? 1.25 : d > 0.2 ? 3 : d > 0.1 ? 9 : d > 0 ? 26 : 240);
 export function createNav(getObstacles) {
-  const memo = new Map(); let src = null;
-  const fixed = (i, k) => { const o = getObstacles(); if (o !== src) { src = o; memo.clear(); } const key = i * 4096 + k; let v = memo.get(key); if (v === undefined) memo.set(key, v = clearance(i * S, k * S, o)); return v; };
+  const memo = new Map(); let src = null, col = [];
+  // only what stands within half a metre of this half-metre strip counts (farther away the price is the same), so a search stays quick on a phone
+  const fresh = () => { const o = getObstacles(); if (o !== src) { src = o; memo.clear(); col = []; } return o; };
+  const near = (x) => { const o = fresh(), c = Math.floor(x * 2) + 200; return (col[c] ||= o.filter((e) => { const r = e.kind === 'obb' ? (e.yawDeg ? Math.hypot(e.hx, e.hz) : e.hx) : e.r, a = c / 2 - 100; return e.x + r > a - .5 && e.x - r < a + 1; })); };
+  const fixed = (i, k) => { fresh(); const key = i * 4096 + k; let v = memo.get(key); if (v === undefined) memo.set(key, v = clearance(i * S, k * S, near(i * S))); return v; };
   // extra = things that stand there just now: [{x,z,hx,hz,kind}] ; folk = friends standing still (go round them if it is easy)
   function route(a, b, extra = [], folk = []) {
-    const cost = (x, z, f) => { let c = price(Math.min(f ?? clearance(x, z, getObstacles()), extra.length ? clearance(x, z, extra) + 0.06 : 9)); for (const p of folk) { const d = Math.hypot(x - p[0], z - p[1]); if (d < 0.6) c += d < 0.42 ? 5 : 1.6; } return c + (z > 1.9 ? (z - 1.9) * 3 : 0); };
+    const cost = (x, z, f) => { let c = price(Math.min(f ?? clearance(x, z, near(x)), extra.length ? clearance(x, z, extra) + 0.06 : 9)); for (const p of folk) { const d = Math.hypot(x - p[0], z - p[1]); if (d < 0.6) c += d < 0.3 ? 16 : d < 0.42 ? 6 : 1.6; } return c + (z > 1.9 ? (z - 1.9) * 3 : 0); };
     const line = (p, q) => { const L = Math.hypot(q[0] - p[0], q[1] - p[1]), n = Math.max(1, Math.ceil(L / 0.07)); let s = 0; for (let i = 0; i <= n; i++) { const t = i / n; s += cost(p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t); } return s / (n + 1) * L; };
     const L0 = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L0 < 0.02) return [[b[0], b[1]]]; if (line(a, b) < L0 * 1.02) return [[b[0], b[1]]];
     const i0 = CELL(Math.min(a[0], b[0]) - 2.6), i1 = CELL(Math.max(a[0], b[0]) + 2.6), k0 = CELL(Math.min(a[1], b[1]) - 1.6), k1 = CELL(Math.max(a[1], b[1], 1.2) + 1.0), W = i1 - i0 + 1, H = k1 - k0 + 1;
@@ -32,8 +35,9 @@ export function createNav(getObstacles) {
     while (u < pts.length - 1) { let best = u + 1, acc = 0; const sum = [0]; for (let v = u + 1; v < pts.length; v++) { acc += line(pts[v - 1], pts[v]); sum.push(acc); } for (let v = pts.length - 1; v > u + 1; v -= Math.max(1, (v - u) >> 4)) if (line(pts[u], pts[v]) <= sum[v - u] * 1.015 + 0.004) { best = v; break; } out.push(pts[best]); u = best; }
     return out;
   }
-  const worst = (a, pts, extra = []) => { let m = 9, p = a; for (const q of pts) { const n = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 0.06)); for (let i = 0; i <= n; i++) { const t = i / n, x = p[0] + (q[0] - p[0]) * t, z = p[1] + (q[1] - p[1]) * t; m = Math.min(m, clearance(x, z, getObstacles()), extra.length ? clearance(x, z, extra) : 9); } p = q; } return m; };
+  const worst = (a, pts, extra = []) => { let m = 9, p = a; for (const q of pts) { const n = Math.max(1, Math.ceil(Math.hypot(q[0] - p[0], q[1] - p[1]) / 0.06)); for (let i = 0; i <= n; i++) { const t = i / n, x = p[0] + (q[0] - p[0]) * t, z = p[1] + (q[1] - p[1]) * t; m = Math.min(m, clearance(x, z, near(x)), extra.length ? clearance(x, z, extra) : 9); } p = q; } return m; };
+  const clear = (x, z) => fixed(CELL(x), CELL(z));   // clearance to all that never moves, quick (12 cm cells)
   // work the clearance map out ahead in small bites, so that the first run does not hitch
   const warm = (x0, x1, z0 = -4.5, z1 = 2.4) => { const i1 = CELL(x1), k0 = CELL(z0), k1 = CELL(z1); let i = CELL(x0); const bite = () => { const t = performance.now(); while (i <= i1 && performance.now() - t < 4) { for (let k = k0; k <= k1; k++) fixed(i, k); i++; } if (i <= i1) setTimeout(bite, 24); }; bite(); };
-  return { route, warm, worst, length: (a, pts) => { let L = 0, p = a; for (const q of pts) { L += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; } return L; } };
+  return { route, warm, worst, clear, length: (a, pts) => { let L = 0, p = a; for (const q of pts) { L += Math.hypot(q[0] - p[0], q[1] - p[1]); p = q; } return L; } };
 }

@@ -8,7 +8,7 @@ const TO = { target: [C, 1.18, -1.4], yaw: 0, pitch: 5, dist: 4.1, fov: 41 }, RO
 const LX = [-0.78, -0.26, 0.26, 0.78], HX = [-0.5, 0, 0.5], KX = [-0.46, 0, 0.46];
 const lo = (i) => BAN(LX[i], 0.10, -0.2), nhanTren = (i) => BAN(LX[i], 0.21, -0.088);
 // nhãn bay xuống sàn (chỗ rơi, góc) và chỗ nằm chờ dán ở cảnh 4 (xáo trộn)
-const ROI = [[A - 1.25, 0.066, -0.05, 20], [A + 0.1, 0.066, -0.42, -30], [A + 1.75, 0.066, -0.45, 40], [A + 0.75, 0.066, -0.12, -15]];
+const ROI = [[A - 0.32, 0.066, -0.45, 20], [A + 0.22, 0.066, -0.42, -30], [A + 2.0, 0.066, -0.45, 40], [A + 0.75, 0.066, -0.12, -15]];
 const CHO = [2, 0, 3, 1].map((k) => BAN(LX[k], 0.012, 0.2));
 // một cặp hạt gặp nhau: bi trắng chuyền sang, khối xanh tách ra, bong bóng khí bay lên miệng bình
 const phanUng = (i, s) => [

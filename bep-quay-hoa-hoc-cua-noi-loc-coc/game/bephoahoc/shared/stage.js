@@ -6,11 +6,11 @@ import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
 import { bootMark } from '../engine/book-fixes.js';
 import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js';
-import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=4';
+import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=6';
 import { createPageBook } from '../engine/book-steps.js?v=2';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js';
+import { createChoreo } from './choreo.js?v=6';
 import { createDressing } from './dress.js';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
@@ -23,7 +23,7 @@ export const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3
 const TEX_DIR = '../shared/tex/';
 async function loadWorld(app, root, script, helpers) {
   const v = script.v || 1;
-  const J = await fetch(`./world.json?v=${v}`).then((r) => r.json());
+  const J = await fetch(`./world.json?v=${v}.2`).then((r) => r.json());
   const texNames = J.tex || [];
   const [{ key: palettePreset, preset, LT, SH: SH0 }, asset, lightmap, ...texs] = await Promise.all([
     loadPalettePreset('../engine/palette-lock.json', script.palettePreset || 'a-day-out-meadow'),
@@ -277,7 +277,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
   const decks = J.decks, tweens = new Set(), spins = new Map();
   const world = {
     root, J, props, P, book, camera, lighting: light, sky, fx, pos, defs, palette: { preset: W.preset, SH, LT },
-    heightFn: (x, z) => { for (let i = decks.length - 1; i >= 0; i--) { const d = decks[i]; if (x >= d[0] && x <= d[1] && z >= d[2] && z <= d[3]) return d[4]; } return Math.max(0, W.ground.h(x, z)); },
+    heightFn: (x, z) => { for (const [x0, x1, line] of J.ramps || []) if (x >= x0 && x <= x1 && z >= line.at(-1)[0] && z <= line[0][0]) { let k = 1; while (z < line[k][0]) k++; const [za, ya] = line[k - 1], [zb, yb] = line[k]; return ya + (yb - ya) * (za - z) / (za - zb); } for (let i = decks.length - 1; i >= 0; i--) { const d = decks[i]; if (x >= d[0] && x <= d[1] && z >= d[2] && z <= d[3]) return d[4]; } return Math.max(0, W.ground.h(x, z)); },
     obstacles: J.obstacles, get traveling() { return camera.traveling; }, updateZoneVisibility() {},
     starFx: (p) => stars.play(pos(p) || [0, 1, 0]),
     tween(ms, fn, done) { const t = { t: 0, ms: Math.max(1, ms), fn, done }; tweens.add(t); return t; },

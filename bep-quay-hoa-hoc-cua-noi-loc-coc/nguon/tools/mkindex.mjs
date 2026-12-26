@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 const R = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), args = process.argv.slice(2), L = args.length ? args : fs.readdirSync(R).filter((d) => /^ch\d\d$/.test(d)).map((d) => d.slice(2));
 for (const n of L) {
   const D = `${R}/ch${n}`; if (!fs.existsSync(`${D}/chapter-script.js`) ) continue; const { CHAPTER_SCRIPT: S } = await import(`${D}/chapter-script.js?x=${Date.now()}`), J = JSON.parse(fs.readFileSync(`${D}/world.json`)), v = S.v || 1;
-  const pre = [`<link rel="modulepreload" href="../shared/stage.js?v=4" />`, `<link rel="preload" as="fetch" crossorigin href="./world.json?v=${v}" />`, ...[`./models/world.glb?v=${v}`, '../shared/models/cast/v2/com.glb?v=2', '../shared/models/cast/v2/doozie.glb?v=2', '../shared/models/cast/v2/noi.glb?v=3', '../shared/models/cast/v2/cunbo.glb?v=2'].map((u) => `<link rel="preload" as="fetch" crossorigin href="${u}" />`)].join('\n  ');
+  const pre = [`<link rel="modulepreload" href="../shared/stage.js?v=6" />`, `<link rel="preload" as="fetch" crossorigin href="./world.json?v=${v}.2" />`, ...[`./models/world.glb?v=${v}`, '../shared/models/cast/v2/com.glb?v=2', '../shared/models/cast/v2/doozie.glb?v=2', '../shared/models/cast/v2/noi.glb?v=3', '../shared/models/cast/v2/cunbo.glb?v=2'].map((u) => `<link rel="preload" as="fetch" crossorigin href="${u}" />`)].join('\n  ');
   const poster = fs.existsSync(`${D}/textures/poster.webp`) ? ' data-poster="./textures/poster.webp"' : '';
   fs.writeFileSync(`${D}/index.html`, `<!DOCTYPE html>
 <html lang="vi">
@@ -35,8 +35,8 @@ for (const n of L) {
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script type="module">
     import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
-    import { CHAPTER_SCRIPT } from './chapter-script.js?v=${v}';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=${v}.4';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=${v}.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=${v}.6';
     import { setup } from '../shared/setup.js?v=1';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');
@@ -48,5 +48,5 @@ for (const n of L) {
 </body>
 </html>
 `);
-  fs.writeFileSync(`${D}/world-stage.js`, `// Chương ${S.n}: dữ liệu thế giới nằm ở models/world.glb + world.json; phần chạy dùng chung ở ../shared/stage.js\nexport { buildWorldStage, createChapterActions } from '../shared/stage.js?v=4';\n`);
+  fs.writeFileSync(`${D}/world-stage.js`, `// Chương ${S.n}: dữ liệu thế giới nằm ở models/world.glb + world.json; phần chạy dùng chung ở ../shared/stage.js\nexport { buildWorldStage, createChapterActions } from '../shared/stage.js?v=6';\n`);
 }

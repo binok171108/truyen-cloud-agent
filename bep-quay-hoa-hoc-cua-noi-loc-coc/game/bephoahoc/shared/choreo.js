@@ -1,8 +1,8 @@
 // Choreography: runs each beat's `do` commands, scene journeys (camera glide + friends running over) and jumps (previous button / QA).
 import { ease } from './stage.js';
-import { attachInteractive } from './interact.js';
+import { attachInteractive } from './interact.js?v=5';
 import { say } from './tts.js';
-import { createNav } from './nav.js';
+import { installNavWalk } from './nav-walk.js?v=2';
 import { createStepGate } from '../engine/book-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {
@@ -42,16 +42,9 @@ export function createChoreo({ app, world, cast, script }) {
     later(980, () => { LID.sq = .26; LID.vel = .86; LID.shake = .6; cast.setPose('noi', 'bendPull'); world.fx.emit('steam', top, { n: 22, area: [.12, .05, .08] }); world.fx.emit('dust', 'noi', { n: 12, area: [.2, .1, .1] }); });
     later(1900, () => cast.setPose('noi', 'idle'));
   }
-  // every walk and run finds its way round walls, tables, trees and the big things that stand on the floor just now
-  let solid0 = null; const nav = createNav(() => { const o = world.J.obstacles || []; if (!solid0 || solid0.n !== o.length) { solid0 = [...o, ...(world.J.soft || [])]; solid0.n = o.length; } return solid0; }), walk0 = cast.walkTo; setTimeout(() => { const b = world.J.zones, xs = Object.values(b).filter(Number.isFinite); nav.warm(Math.min(...xs) - 5, Math.max(...xs) + 5); }, 1500);
-  const bulky = () => { const out = [], held = new Set(Object.values(cast.actors).map((a) => a.heldProp?.ent)); for (const e of Object.values(world.props)) { if (!e?.enabled || held.has(e)) continue; for (const r of e.findComponents('render')) { if (!r.enabled || !r.entity.enabled) continue; for (const mi of r.meshInstances) { const c = mi.aabb.center, h = mi.aabb.halfExtents; if (c.y - h.y > .7 || c.y + h.y < .32 || h.x > 3 || h.x * h.z < .003) continue; out.push({ kind: 'obb', x: c.x, z: c.z, hx: h.x * .92, hz: h.z * .92 }); } } } return out; };
-  cast.walkTo = (id, x, z, o = {}) => {
-    const a = cast.actors[id]; if (!a) return; if (a.spec.hover) { walk0(id, x, z, o); return; }
-    walk0(id, x, z, { ...o, ignoreCollisions: true }); const from = [a.curX, a.curZ], extra = bulky().filter((b) => b.x + b.hx > Math.min(from[0], x) - 2.6 && b.x - b.hx < Math.max(from[0], x) + 2.6), folk = Object.values(cast.actors).filter((f) => f !== a && f.wrap.enabled && f.visible !== false && !f.spec.hover && !f.waypoints?.length).map((f) => [f.curX, f.curZ]);
-    const pts = nav.route(from, [x, z], extra, folk), tight = nav.worst(from, pts) < .29; a.waypoints = pts.map((p) => [...p]); a.ignoreCollisions = Boolean(o.ignoreCollisions || tight); a.navLen = nav.length(from, pts);
-    const done = a.onArrive; a.onArrive = (w) => { a.ignoreCollisions = false; done?.(w); };
-  };
-  world.nav = nav; world.bulky = bulky; world.run = (c, now) => run(c, now);
+  // every walk and run finds its way round walls, tables, trees and the big things that stand on the floor just now, and round the other friends (nav-walk.js, crowd.js)
+  const zx = Object.values(world.J.zones).filter(Number.isFinite), way = installNavWalk({ cast, obstacles: () => world.J.obstacles, soft: world.J.soft || [], props: () => world.props, floors: world.J.decks || [], x0: Math.min(...zx) - 5, x1: Math.max(...zx) + 5 });
+  world.way = way; world.nav = way.nav; world.bulky = way.bulky; world.run = (c, now) => run(c, now);
   const nodeOf = (ref) => { const n = P.node(ref); if (!n) console.error('NO_NODE', ref); return n; };
   const rest = (n) => (n.__rest ||= { p: n.getLocalPosition().clone(), r: n.getLocalRotation().clone(), s: n.getLocalScale().clone() });
   const qa = new pc.Quat(), qb = new pc.Quat(), va = new pc.Vec3();
@@ -116,17 +109,17 @@ export function createChoreo({ app, world, cast, script }) {
   }
 
   // ── a journey: friends run over in loose lanes of the path while the camera glides and the light changes
-  const LANES = [0.2, 0.65, 1.1, 0.42];
-  const openLane = (x, z) => { let best = z, top = -9; for (let k = 0; k < 9; k++) { const t = z + (k % 2 ? -1 : 1) * Math.ceil(k / 2) * 0.13; if (t < -0.1 || t > 1.25) continue; const c = nav.worst([x, t], [[x, t]]); if (c > 0.31) return t; if (c > top) { top = c; best = t; } } return best; };
+  const LANES = [0.2, 0.65, 1.1, 0.42, 0.88];
   function runTo(id, p, lane, delay, ms) {
     later(delay, () => {
       const a = cast.actors[id]; if (!a) return; const dist = Math.abs(a.curX - p.x), speed = Math.max(1.7, Math.min(6.2, dist / (ms * 0.00082))), pace = () => { a.walkSpeed = Math.max(1.7, Math.min(7, (a.navLen || dist) / (ms * 0.00082))); };
       if (a.spec.hover) { cast.flyTo(id, p.x, p.y ?? 1.5, p.z, { speed: speed * 1.05 }); return; }
       const face = p.yaw !== undefined ? [p.x + Math.sin(p.yaw * Math.PI / 180), p.z + Math.cos(p.yaw * Math.PI / 180)] : null, finish = () => cast.walkTo(id, p.x, p.z, { speed: Math.min(1.8, speed * 0.6), facePos: face, poseOnArrive: 'idle' });
-      if (dist > 2.5) cast.walkTo(id, p.x - Math.sign(p.x - a.curX) * 0.7, openLane(p.x - Math.sign(p.x - a.curX) * 0.7, LANES[lane % 4]), { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish }), pace(); else finish();
+      if (dist > 2.5) { const x = p.x - Math.sign(p.x - a.curX) * 0.7; cast.walkTo(id, x, way.openLane(x, LANES[lane % 5]), { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish }); pace(); } else finish();
     });
   }
-  function runAll(list, ms) { const byZ = [...list].sort((u, v) => u[1].z - v[1].z), dx = ([id, p]) => Math.abs((cast.actors[id]?.curX ?? 0) - p.x); [...list].sort((u, v) => dx(v) - dx(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 140, ms - k * 140)); }
+  // whoever stands nearest to where they are going sets off first: nobody has to run through a friend still standing there
+  function runAll(list, ms) { const byZ = [...list].sort((u, v) => u[1].z - v[1].z), way1 = Math.sign(list.reduce((s, [id, p]) => s + p.x - (cast.actors[id]?.curX ?? p.x), 0)) || 1, ahead = ([id]) => (cast.actors[id]?.curX ?? 0) * way1; [...list].sort((u, v) => ahead(v) - ahead(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 140, ms - k * 140)); }
   function tuck(keep = []) {   // things in the arms shrink away before a run, unless the next scene keeps them
     for (const a of Object.values(cast.actors)) { const h = a.heldProp; if (!h || keep.includes(h.ent.__key)) continue; const t0 = performance.now(); const step = () => { if (a.heldProp !== h) return; const k = 1 - Math.min(1, (performance.now() - t0) / 260); h.worldScale = [k, k, k].map((v) => Math.max(0.001, v)); if (k > 0) requestAnimationFrame(step); else { cast.releaseProp(a.spec.id); P.reset(h.ent.__key); h.ent.enabled = !P.rec[h.ent.__key].opts.hidden && P.rec[h.ent.__key].home.zone !== undefined; } }; step(); }
   }
@@ -174,7 +167,8 @@ export function createChoreo({ app, world, cast, script }) {
       if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); }
       last = { s, i }; pend = mine;
       if (!natural) {
-        enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; for (const c of [...(pb.do || []), ...(pb.interactive?.do || []), ...(pb.interactive?.onDone || [])]) run(c, true); }
+        enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; const it = pb.interactive, laid = ((it?.kind || it?.type) === 'drag' ? it.items : []).flatMap((m) => [['put', m.prop, m.to, m.rot, 0], ...(m.do || [])]);   // what the child laid in its place stays there
+          for (const c of [...(pb.do || []), ...(it?.do || []), ...laid, ...(it?.onDone || [])]) run(c, true); }
         world.camera.focus(shot(sc, b, i), true);
       } else if (i === 0) enterScene(s, false); else { arriveMs = 0; world.camera.focus(shot(sc, b, i)); }
       if (b.interactive) b.interactive.__done = false;

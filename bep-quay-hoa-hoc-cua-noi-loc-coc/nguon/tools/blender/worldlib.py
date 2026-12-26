@@ -587,4 +587,5 @@ class World:
         j = dict(name=self.name, zones=self.zones, theme=self.theme, leaf=self.T['leaf'], grass=self.T['grass'], density=self.T['density'], flowers=self.T['flowers'], snow=bool(self.T.get('snow')), lightmap=lm, signs=bool(self.signs), tex=sorted({k[2] for k in self.B if k[2] not in ('none',)}), decks=self.decks, obstacles=self.obs, marks=self.marks,
                  trees=[[round(v, 2) for v in t_] for t_ in self.trees], water=[[round(v, 2) for v in w] for w in self.waters], bounds=[self.xmin, self.xmax],
                  meadow=dict(x0=float(X[0]), z0=float(Z[0]), cs=cs, nx=len(X), nz=len(Z), mask=base64.b64encode((M*255).astype(np.uint8).tobytes()).decode(), hmin=-3.0, hs=.02, h=base64.b64encode(np.clip((hs+3)/.02, 0, 65535).astype('<u2').tobytes()).decode()))
+        j.update({k: getattr(self, k) for k in ('ramps', 'shut') if hasattr(self, k)})   # ways over a step or a ship's side; gaps too narrow to walk through
         json.dump(j, open(self.out + '/world.json', 'w'), separators=(',', ':'), ensure_ascii=False)

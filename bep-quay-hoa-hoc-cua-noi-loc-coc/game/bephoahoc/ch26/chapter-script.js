@@ -24,7 +24,7 @@ export const CHAPTER_SCRIPT = {
   props: {
     chai: { zone: 'a', at: ban(-0.05, 0, 0.04), scale: 1.12, glass: ['vo'] }, chaithuong: { zone: 'a', at: ban(0.42, 0, -0.06), scale: 1.12, glass: ['vo'] },
     hopto: { zone: 'a', at: ban(-0.05, 0, 0.04), scale: 1.35, glass: ['vo'], off: ['nap'], hidden: true }, binh: { zone: 'a', at: ban(0.52, 0, 0.0), scale: 1.25, hidden: true },
-    khaytra: { zone: 'a', at: ban(-0.42, 0, 0.12), scale: 1.2, hidden: true }, banhbo: { zone: 'a', at: ban(0.62, 0, 0.12), scale: 1.25, hidden: true }, batcun: { zone: 'a', at: [A - 1.55, 0.05, -0.42], scale: 1.2, hidden: true },
+    khaytra: { zone: 'a', at: ban(-0.42, 0, 0.12), scale: 1.2, hidden: true }, banhbo: { zone: 'a', at: ban(0.62, 0, 0.12), scale: 1.25, hidden: true }, batcun: { zone: 'a', at: [A - 0.7, 0.0, 0.32], scale: 1.2, hidden: true },
     lo: { zone: 'b', at: thu(-HX, 0, 0) }, tuyetkhay: { zone: 'b', at: thu(HX, 0, 0) }, dongho: { zone: 'b', at: thu(0, 0, -0.10), scale: 1.15 },
     hopam: { zone: 'b', scale: S, at: thu(-HX, YA, 0), glass: ['vo'] }, hoplanh: { zone: 'b', scale: S, at: thu(HX, YL, 0), glass: ['vo'], off: ['da', 'u'] },
     mt1: { zone: 'b', model: 'muiten', scale: 1.25, at: thu(-0.17, 0.006, 0.25), rot: [-90, 0, 0] }, mt2: { zone: 'b', model: 'muiten', scale: 1.25, at: thu(0.15, 0.006, 0.25), rot: [-90, 0, 0] },

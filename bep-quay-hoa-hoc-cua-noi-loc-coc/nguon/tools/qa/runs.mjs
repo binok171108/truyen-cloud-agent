@@ -1,16 +1,18 @@
-// node tools/qa/runs.mjs NN [1-2|3-4] — lets the story run by itself (no touch, no pictures but one in the middle of each scene change) and watches every step of every friend:
-// who comes closer than 10 cm (middle of the body) to a wall, table, tree, or walks into a thing standing on the floor. Pictures /tmp/runs/chNN
-import { open } from './lib.mjs'; import fs from 'node:fs'; const [, , n, part = '1-4'] = process.argv, [f, t] = part.split('-').map(Number), O = `/tmp/runs/ch${n}`; fs.mkdirSync(O, { recursive: true }); const { p, snap, errs, close } = await open(n);
-await p.evaluate(async () => { const { clearance } = await import('../shared/nav.js'); const st = window.__story, W = st.world, app = pc.Application.getApplication(); let big = [], tick = 0; window.__bad = {};
-  app.on('update', () => { if (tick++ % 12 === 0) big = W.bulky(); const key = `s${st.getSceneIdx() + 1}b${st.getBeatIdx() + 1}`; for (const a of Object.values(st.cast.actors)) { if (!a.wrap.enabled || a.visible === false || a.spec.hover || !a.waypoints?.length) continue; const q = [a.curX, a.curZ];
-    for (const [k, L, lim] of [['wall', W.J.obstacles, .1], ['soft', W.J.soft || [], .02], ['thing', big, .0]]) { const c = clearance(q[0], q[1], L); if (c < lim) { const id = `${key} ${a.spec.id} ${k}`, o = window.__bad[id]; if (!o || c < o.c) { let w = null, m = 9; for (const e of L) { const d = clearance(q[0], q[1], [e]); if (d < m) { m = d; w = e; } } window.__bad[id] = { c: +c.toFixed(2), at: q.map((v) => +v.toFixed(2)), w: `${w.id || ''} ${[w.x, w.z, w.hx ?? w.r, w.hz ?? ''].map((v) => (v === '' ? '' : (+v).toFixed(2)))}` , n: (o?.n || 0) + 1 }; } else o.n++; } } } }); });
+// node tools/qa/runs.mjs NN [1-2|3-4] [nopic] — lets the story run by itself (no touch, no pictures but one in the middle of each scene change) and watches every step of every friend:
+// who comes closer than 10 cm (middle of the body) to a wall, table, tree, or walks into a thing standing on the floor. "THROUGH" = the middle of the body was inside it. Pictures /tmp/runs/chNN
+import { open } from './lib.mjs'; import { watch, report } from './watch.mjs'; import fs from 'node:fs'; const [, , n, part = '1-9', nopic] = process.argv, [f, t] = part.split('-').map(Number), O = `/tmp/runs/ch${n}`; fs.mkdirSync(O, { recursive: true }); const { p, snap, errs, close } = await open(n);
+await watch(p);
 const calm = (cap) => p.waitForFunction(() => !Object.values(window.__story.cast.actors).some((a) => a.wrap.enabled && a.waypoints?.length) && !window.__story.world.traveling, null, { timeout: cap, polling: 80 }).catch(() => {});
 const N = await p.evaluate(() => window.__story.script.scenes.map((s) => s.beats.length));
 for (let s = f - 1; s < Math.min(t, N.length); s++) for (let b = 0; b < N[s]; b++) {
   if (s === f - 1 && b === 0) { await p.evaluate(([s, l]) => (s ? window.__story.goToScene(s - 1, { instant: true, targetBeat: l }) : window.__story.goToScene(0, { instant: true, targetBeat: 0 })), [s, s ? N[s - 1] - 1 : 0]); await p.waitForTimeout(500); if (!s) continue; }
-  await p.evaluate(([s, b]) => { const st = window.__story, S = st.getSceneIdx(), B = st.getBeatIdx(), it = st.script.scenes[S].beats[B].interactive; st.step(s, b); }, [s, b]);
-  if (b === 0) { await p.waitForTimeout(1500); await snap(`${O}/s${s}-${s + 1}a.jpg`); await p.waitForTimeout(500); await snap(`${O}/s${s}-${s + 1}b.jpg`); }
+  await p.evaluate(([s, b]) => window.__story.step(s, b), [s, b]);
+  if (b === 0) { await p.waitForTimeout(1500); if (!nopic) await snap(`${O}/s${s}-${s + 1}a.jpg`); await p.waitForTimeout(500); if (!nopic) await snap(`${O}/s${s}-${s + 1}b.jpg`); }
   await p.waitForTimeout(700); await calm(9000); await p.waitForTimeout(600); await calm(3500);
-  await p.evaluate(() => { const st = window.__story, it = st.script.scenes[st.getSceneIdx()].beats[st.getBeatIdx()].interactive; if (it && it.type !== 'quiz') { for (const c of [...(it.do || []), ...(it.onDone || [])]) if (c[0] === 'walk' || c[0] === 'delay' && c[2][0] === 'walk') st.world.run(c); } }); await p.waitForTimeout(120); await calm(4000);
+  // the child's step is played too, one touch after the other, with all that it moves (chapters 1 and 2: the walks only)
+  const parts = await p.evaluate(() => { const st = window.__story, it = st.script.scenes[st.getSceneIdx()].beats[st.getBeatIdx()].interactive; if (!it || ['quiz', 'pick', 'erase'].includes(it.kind || it.type)) return 0; const old = !st.world.J, W = (l) => (old ? l.filter((c) => ['walk', 'interact', 'leave'].includes(c[0])) : l), T = (n, l = []) => Array.from({ length: n || 1 }, () => l).flat();
+    window.__parts = old ? [W([...(it.do || []), ...(it.onDone || [])])] : [it.do || [], ...(it.targets || []).map((t) => [...T(t.times, t.each), ...(t.do || [])]), ...(it.items || []).map((t) => [['put', t.prop, t.to, t.rot || null, 0], ...(t.do || [])]), ...(it.steps || []).map((t) => t.do || []), 'drive', it.onDone || []].filter((l) => l === 'drive' ? it.drive?.length : l.length); it.__done = true; return window.__parts.length; });
+  for (let k = 0; k < parts; k++) { await p.evaluate((k) => { const l = window.__parts[k]; if (l === 'drive') window.__drive?.(1); else for (const c of l) window.__story.world.run(c); }, k); await p.waitForTimeout(k < parts - 1 ? 420 : 700); await calm(4000); }
+  await calm(4000);
 }
-const bad = await p.evaluate(() => window.__bad); for (const [k, v] of Object.entries(bad)) console.log(`ch${n} ${k} clearance ${v.c} at ${v.at} for ${v.n} frames near ${v.w}`); console.log(`ch${n} ${part}: ${Object.keys(bad).length} spots`, errs.length ? 'ERR ' + errs.length : ''); await close();
+await report(p, n, part, errs); await close();

@@ -38,7 +38,7 @@ Mặc định chạy WebGPU, máy không có thì tự chuyển sang WebGL2. Đ�
 - Vài điều chưa có nguồn chắc, nên thử thật trước khi thu tiếng: xem cuối `DA-SUA-SO-VOI-THIET-KE.md`.
 
 ## 6. Đã thử và chưa thử
-- Trên máy cloud, từng chương: chơi trọn bằng thao tác chạm tới thẻ kết, đo đường đi để nhân vật không xuyên nhà và đồ đạc, dừng hình các phần xoay, trượt để soi có xuyên nhau không. Mở từ mục lục rồi quay về được.
+- Trên máy cloud, từng chương: chơi trọn bằng thao tác chạm tới thẻ kết, đo từng bước chạy để nhân vật không xuyên nhà, đồ đạc và không lồng vào nhau (cả lúc bé bấm nhanh), dừng hình các phần xoay, trượt để soi có xuyên nhau không. Mở từ mục lục rồi quay về được.
 - Máy cloud dùng bộ vẽ mô phỏng, không phải card thật, nên chưa đo được tốc độ hình.
 - Trên iPhone thật: mới có chương 1 do bạn mở xem. Các chương còn lại chưa thử, nhất là chương 36 có nhiều đồ nhất.
 - Cầm máy dọc thì hình bị cắt hai bên, truyện hợp nhất khi cầm ngang.

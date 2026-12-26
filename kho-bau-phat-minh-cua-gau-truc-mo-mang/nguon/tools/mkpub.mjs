@@ -8,6 +8,7 @@ fs.rmSync(O, { recursive: true, force: true }); const idx = JSON.parse(fs.readFi
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
 const ready = idx.chapters.filter((c) => c.ready); let files = ['index.html', 'book-index.json', 'tts/available.json', ...(GAME ? ['tts/manifest.json', 'tts/tts-lines.csv', 'tts/cap-nhat-tieng.mjs', 'README-TICH-HOP.md', 'DA-SUA-SO-VOI-THIET-KE.md'].filter((f) => fs.existsSync(f)) : []), ...walk('shared'), ...walk('engine'), ...(GAME ? walk('vendor') : [])];
 for (const c of ready) files.push(...walk(c.dir).filter((f) => !/\/(src|qa[^/]*|docs|_raw|tools|audio)\//.test(f) && !/\.(md|png|jpg|py|zip|log|blend)$/.test(f) && (GAME || !/tts-lines/.test(f))));
+if (!GAME) files = files.filter((f) => f !== 'engine/prop-textures.js');   // nothing loads it, and the page host takes 512 files at most
 files = files.filter((f) => (/\.(html|js|css|json|glb|webp|woff2)$/.test(f) || (GAME && /^(tts\/tts-lines\.csv|tts\/cap-nhat-tieng\.mjs|[A-Z-]+\.md)$/.test(f))) && !/shared\/fonts\/.*800/.test(f));
 const B64 = (f) => fs.readFileSync(f).toString('base64'), kb = (l) => Math.round(l.reduce((a, f) => a + fs.statSync(f).size, 0) / 1024);
 // a chapter's copy of a shared figure or prop points at the shared one, so it is stored and loaded once

@@ -17,3 +17,6 @@ facts/ch03.md.
 - Cổng v9: V9-0, 1, 2, 4 đạt. V9-3 trượt trên máy cloud (WEBGPU_DEVICE_LOST destroyed, chương nào cũng vậy); chạy WebGPU riêng: 0 lỗi. V9-6 chỉ trượt portraitRot (0 chồng lấn, 0 lỗi). V9-5 cần WebKit nên chưa chạy được.
 - Bảng màu 4/4 màn đạt. world.glb 1587 KB (trước 1318 KB), nhiều nhất 131 lượt vẽ.
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

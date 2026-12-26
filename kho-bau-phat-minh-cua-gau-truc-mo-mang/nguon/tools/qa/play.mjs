@@ -1,6 +1,6 @@
 // node tools/qa/play.mjs NN [outDir] — plays the whole chapter like a child would (tap on, use every activity), logs errors, unfinished activities, overlaps
-import { open } from './lib.mjs'; import fs from 'node:fs';
-const [, , n, out = `/tmp/play/ch${process.argv[2]}`, size = '844x390'] = process.argv, [w, h] = size.split('x').map(Number); const { p, snap, errs, close } = await open(n, { w, h }); fs.mkdirSync(out, { recursive: true });
+import { open } from './lib.mjs'; import { watch, report } from './watch.mjs'; import fs from 'node:fs';
+const [, , n, out = `/tmp/play/ch${process.argv[2]}`, size = '844x390'] = process.argv, [w, h] = size.split('x').map(Number); const { p, snap, errs, close } = await open(n, { w, h }); fs.mkdirSync(out, { recursive: true }); await watch(p);
 const cur = () => p.evaluate(() => { const s = window.__story, si = s.getSceneIdx(), bi = s.getBeatIdx(), b = s.script.scenes[si].beats[bi]; return { si, bi, n: s.script.scenes[si].beats.length, S: s.script.scenes.length, it: b.interactive?.kind || b.interactive?.type || null, tr: s.world.traveling, done: b.interactive?.__done }; });
 const tap = () => p.mouse.click(w / 2, h * 0.42); let k = 0;
 for (;;) {
@@ -22,4 +22,4 @@ for (;;) {
   if (c.si === c.S - 1 && c.bi === c.n - 1) { await tap(); await p.waitForTimeout(500); const e = await p.locator('.kb-end').count(); await snap(`${out}/end.jpg`); console.log(e ? 'end card ok' : 'NO_END_CARD'); break; }
   await tap(); await p.waitForTimeout(250); const c2 = await cur(); if (c2.si === c.si && c2.bi === c.bi) { await tap(); await p.waitForTimeout(250); }
 }
-console.log(errs.length ? `ERRORS ${errs.length}` : 'no errors'); await close();
+console.log(errs.length ? `ERRORS ${errs.length}` : 'no errors'); await report(p, n, 'play', errs); await close();

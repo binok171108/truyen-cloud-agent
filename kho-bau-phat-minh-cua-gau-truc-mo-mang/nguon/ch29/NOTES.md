@@ -24,3 +24,6 @@ facts/ch29.md (APS News, Scientific American, hmdb.org, Wikipedia "History of so
 - Bảng màu 4/4 màn đạt. world.glb 1693 KB, nhiều nhất 118 lượt vẽ một khung hình.
 - Đã xem ảnh từng câu ở màn hình ngang và các trò chơi ở màn hình dọc (390x844).
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Chỗ đứng của Cốm ở cảnh 1 lùi khỏi món đồ sát bên.

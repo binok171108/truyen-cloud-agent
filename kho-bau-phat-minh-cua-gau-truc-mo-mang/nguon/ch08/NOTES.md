@@ -9,3 +9,6 @@
 - **Nguồn:** facts/ch08.md (UCMP Berkeley, Today in Science, TU Delft, Lens on Leeuwenhoek, PMC, Whipple Museum).
 - **Làm đẹp (23/12):** nhà bên ao có kệ, rèm, áo mưa, ủng, ống ô, giàn hoa, chòi tám cạnh cuối cầu ao, ếch; tiệm vải có kệ vải gấp và vải cuộn, gạch men xanh trắng, bản đồ, nến, giỏ vải; phố có quầy phô mai, thùng gỗ, tuy líp; hồ có bò khoang, luống tuy líp, thùng, cần câu; chòi có rèm, tranh vẽ sinh vật tí hon. Cốm đứng cạnh gương phóng to để thấy rõ mặt khi nói.
 - **QA (23/12):** world.glb 1725 KB; tối đa 139 lệnh vẽ; bảng màu 4/4; chơi thử hết chương, thẻ kết hiện, 0 lỗi. Cổng kit: V9-0, 1, 2, 4, 6 đạt (chạy với giờ chờ dài hơn vì máy bận); V9-3 trượt vì WebGPU phần mềm của máy cloud tự đóng (chương 15 cũng vậy); V9-5 WebKit không chạy được ở đây.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Chỗ đứng của bác Leeuwenhoek ở cảnh 3 lùi khỏi món đồ sát bên.

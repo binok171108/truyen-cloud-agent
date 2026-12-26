@@ -28,3 +28,6 @@ facts/ch10.md (encyclopedia.com, Wikipedia "Alessandro della Spina", Ransom Cent
 - Bảng màu 4/4 cảnh đạt; world.glb 1748 KB; nhiều nhất 123 lượt vẽ một cảnh.
 - Cổng QA v9: V9-0, 1, 2, 4 đạt. V9-3 trượt: máy này báo WEBGPU_DEVICE_LOST lúc vừa mở truyện; chương 3 và 19 không sửa gì cũng báo y như vậy. V9-6 trượt đúng một mục xoay dọc (portraitRot); 0 đè, 0 lỗi, 0 thiếu tệp. V9-5 cần WebKit, máy không có.
 - Chưa kiểm trên iPhone/Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

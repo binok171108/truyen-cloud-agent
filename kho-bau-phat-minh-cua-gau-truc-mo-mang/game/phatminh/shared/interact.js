@@ -15,7 +15,7 @@ export function attachInteractive(api) {
   const scr = (p) => { const s = new pc.Vec3(); cam().worldToScreen(new pc.Vec3(p[0], p[1], p[2]), s); return [s.x, s.y, s.z]; };
   const beatKey = () => `${window.__story?.getSceneIdx?.()}_${window.__story?.getBeatIdx?.()}`;
   function whenArrived(fn) { const key = beatKey(), tick = () => { if (beatKey() !== key) return; if (world.camera.traveling) { setTimeout(tick, 120); return; } fn(); }; setTimeout(tick, 60); }
-  const driver = (list = []) => { const fs = list.map(([op, ref, to, from, x]) => DRIVE[op](ref, to, from, x)); return (k) => fs.forEach((f) => f(k)); };
+  const driver = (list = []) => { const fs = list.map(([op, ref, to, from, x]) => DRIVE[op](ref, to, from, x)); const d = (k) => fs.forEach((f) => f(k)); if (list.length) window.__drive = d; return d; };
 
   // common frame: a panel at the top (hint, optional extra control, help button), pads over objects, one finish()
   function frame(ctx, beat, it, { help = true, extra } = {}) {

@@ -8,6 +8,7 @@
 //   createPageBook   the notebook page and its erase step (re-exported from engine/phatminh-steps.js)
 //   createStarFx     little star sparkle
 //   createChoreography  runs the script's `do` commands, scene journeys, jumps (previous button / QA) and buttons
+import { installNavWalk } from '../shared/nav-walk.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
@@ -45,7 +46,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from '../shared/gpu-watch.js?v=4';
+export { installGpuWatchdog } from '../shared/gpu-watch.js?v=5';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }
@@ -468,6 +469,8 @@ export function createChoreography({ app, world, cast, script }, { holds = {}, c
       default: console.warn('unknown op', op);
     }
   }
+  world.run = (c, now) => run(c, now);
+  const way = world.way = installNavWalk({ cast, obstacles: () => world.obstacles, soft: world.soft || [], props: () => world.props, x0: -14.5, x1: 14.5 });
   function place(id, xz, face) {
     const act = cast.actors[id];
     if (!act || !xz) return;
@@ -493,8 +496,8 @@ export function createChoreography({ app, world, cast, script }, { holds = {}, c
       const last = () => { const c = corners.shift(); if (c) cast.walkTo(id, c[0], c[1], { speed: Math.max(settle, 1.9), poseOnArrive: 'idle', ignoreCollisions: true, onArrive: last }); else finish(); };
       if (dist > 2.5) {       // step into an own lane first, run along it, then settle: friends never run inside one another
         const dir = Math.sign(p.x - a.curX), z = LANES[lane % LANES.length];
-        cast.walkTo(id, a.curX + dir * 1.3, z, { speed, ignoreCollisions: true, onArrive: () =>
-          cast.walkTo(id, (corners[0]?.[0] ?? p.x) - dir * 0.7, z, { speed, ignoreCollisions: true, onArrive: last }) });
+        cast.walkTo(id, a.curX + dir * 1.3, way.openLane(a.curX + dir * 1.3, z), { speed, ignoreCollisions: true, onArrive: () =>
+          cast.walkTo(id, (corners[0]?.[0] ?? p.x) - dir * 0.7, way.openLane((corners[0]?.[0] ?? p.x) - dir * 0.7, z), { speed, ignoreCollisions: true, onArrive: last }) });
       }
       else last();
     });
@@ -583,7 +586,7 @@ export function createChoreography({ app, world, cast, script }, { holds = {}, c
   queueMicrotask(() => {      // QA / debug jumps through window.__story always snap into place
     const st = window.__story;
     if (!st) return;
-    const g = st.goToScene, gb = st.goToBeat;
+    const g = st.goToScene, gb = st.goToBeat; st.step = (s, b) => gb(s, b);
     st.goToScene = (idx, o = {}) => { forced = true; return g(idx, o); };
     st.goToBeat = (s, b, o) => { forced = true; return gb(s, b, o); };
   });

@@ -20,3 +20,6 @@ facts/ch17.md (Lemelson-MIT, Wikipedia, Smithsonian, Encyclopedia.com).
 - Chơi thử tự động từ đầu tới cuối: mọi trò chơi xong, hai câu hỏi xong, thẻ kết hiện, không lỗi, không ai đè lên ai. Đã soi ảnh từng câu thoại màn ngang và ba câu màn dọc.
 - Cổng kit: V9-0, 1, 2, 3, 4, 6 đạt (máy quá tải nên phải tăng thời gian chờ chụp ảnh của trình duyệt; không đổi mục kiểm hay ngưỡng nào). Phần WebKit/iPhone (V9-5) máy cloud không chạy được.
 - world.glb 1667 KB; nhiều nhất 117 lượt vẽ một cảnh trong ảnh thử.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

@@ -23,3 +23,6 @@ facts/ch21.md (trang lịch sử của hãng, TIME, Wikipedia).
 - Bảng màu 4/4 cảnh đạt; world.glb 1659 KB (trần của kit: 1800 KB); nhiều nhất 123 lượt vẽ.
 - Cổng QA v9: V9-0, 1, 2, 3, 4 đạt. V9-6 đạt (lần chạy được nới thời gian chờ ảnh, không đổi phép kiểm nào).
 - Chưa kiểm trên iPhone/Safari thật (máy không có WebKit).
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

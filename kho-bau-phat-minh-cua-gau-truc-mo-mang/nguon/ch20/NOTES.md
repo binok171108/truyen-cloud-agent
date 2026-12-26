@@ -20,3 +20,6 @@ facts/ch20.md (Library of Congress, ASME, National Park Service, NPR, Smithsonia
 - Chơi thử tự động từ đầu tới cuối: mọi trò chơi xong, hai câu hỏi xong, thẻ kết hiện, không lỗi, không ai đè lên ai. Đã soi ảnh từng câu thoại màn ngang và ba câu màn dọc.
 - Cổng kit: V9-0, 1, 2, 3, 4 đạt (máy quá tải nên phải tăng thời gian chờ chụp ảnh của trình duyệt; không đổi mục kiểm hay ngưỡng nào). V9-6: không đè, không lỗi, nhưng mục xoay dọc (portraitRot) trượt cả ba lần chạy vì cổng chỉ chờ 0,4 giây, còn máy này vẽ một khung hình lâu hơn thế; đo riêng thì ngay khung hình kế tiếp đã đúng 390x844. Nên chạy lại cổng khi máy rảnh. Phần WebKit/iPhone (V9-5) máy cloud không chạy được.
 - world.glb 1627 KB; nhiều nhất 121 lượt vẽ một cảnh trong ảnh thử.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Chú Edison, chú Kruesi và cô nhà báo đứng tránh trục máy hát, để tay quay không quét ngang mặt.

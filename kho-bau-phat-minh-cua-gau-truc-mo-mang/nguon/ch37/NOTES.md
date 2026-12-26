@@ -27,3 +27,6 @@ facts/ch37.md (Smithsonian, Thư viện Quốc hội Mỹ, Museums Victoria, Nat
 - Cổng v9: V9-0, 1, 2, 4 đạt. V9-3 trượt vì máy này mất thiết bị WebGPU (WEBGPU_DEVICE_LOST). V9-6 lúc đạt lúc chỉ trượt portraitRot (xoay máy); lần chạy cuối trượt. V9-5 không chạy được vì máy không có WebKit.
 - Đã xem ảnh từng câu ở màn hình ngang và ảnh các trò chơi ở màn hình dọc (390x844).
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

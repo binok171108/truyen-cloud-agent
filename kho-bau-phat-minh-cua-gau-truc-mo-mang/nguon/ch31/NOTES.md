@@ -31,3 +31,6 @@ facts/ch31.md (University of Texas, The Met, Discover, Smithsonian, Penn Museum,
 - Cổng kit: V9-0, V9-1, V9-2, V9-4 đạt. V9-3 TRƯỢT (WEBGPU_DEVICE_LOST destroyed, máy này chương nào cũng vậy). V9-6 TRƯỢT chỉ ở mục xoay dọc (portraitRot=false), không ai chồng lên đồ vật (overlaps=0). V9-5 chưa chạy được vì máy không có WebKit.
 - Màn hình dọc 390×844: đã xem các nhịp có hoạt động (trừ tẩy sổ và câu đố), vật cần chạm đều nằm trong khung.
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

@@ -8,3 +8,6 @@
 - **Lựa chọn tự quyết:** xe bốn bánh cho xóm Lưỡng Hà (theo PLAN); chưa có con vật kéo, người kéo và Cốm đẩy.
 - **Làm đẹp (23/12):** sân nặn gốm có thảm, rèm, đồng hồ, tranh, giá bát, bàn phơi gốm, củi cạnh lò, giàn hoa, cây cam, ghế; xóm gốm có chiếu dệt, giỏ đất, chùm hành khô, khung dệt, mái lau, vườn rau, dê; bến sông có dê, ruộng lúa mạch, giá phơi cá, vịt, chòi lúa đầy bình. Không đặt hoa chậu, xương rồng hay hàng rào trắng ở khu xưa. Người nói quay mặt ba phần tư về máy quay.
 - **QA (23/12):** world.glb 1744 KB; tối đa 124 lệnh vẽ; bảng màu 4/4; chơi thử hết chương, thẻ kết hiện, 0 lỗi. Cổng kit: V9-0, 1, 2, 4, 6 đạt (chạy với giờ chờ dài hơn vì máy bận); V9-3 trượt vì WebGPU phần mềm của máy cloud tự đóng (chương 15 cũng vậy); V9-5 WebKit không chạy được ở đây.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

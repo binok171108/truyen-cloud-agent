@@ -9,3 +9,6 @@
 - **Nguồn:** facts/ch09.md (National Geographic, History.com, Library of Congress NLS, Wikipedia: Charles Barbier).
 - **Làm đẹp (23/12):** thư viện có giàn tử đằng thật dày, rèm, thảm, gối ngồi, chồng sách, đèn treo, đài phun nước, luống oải hương; xưởng có giá dụng cụ, tấm da, da cuộn, bàn chỉ, bó oải hương khô, bánh xe, máng nước, gà, cỏ khô; trường có rèm, đèn, đồng hồ, khuông nhạc trên bảng (trường có dạy nhạc), ghế băng, áo học trò, đàn xen-lô; phố có xe hoa, bàn cà phê. Bố Louis nay đứng sau bàn, thấy rõ mặt. Mây đi vào ở câu hai cảnh bốn.
 - **QA (23/12):** world.glb 1742 KB; tối đa 120 lệnh vẽ; bảng màu 4/4; chơi thử hết chương, thẻ kết hiện, 0 lỗi. Cổng kit: V9-0, 1, 2, 4, 6 đạt (chạy với giờ chờ dài hơn vì máy bận); V9-3 trượt vì WebGPU phần mềm của máy cloud tự đóng (chương 15 cũng vậy); V9-5 WebKit không chạy được ở đây.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

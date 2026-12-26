@@ -24,3 +24,6 @@ facts/ch23.md (sách sữa và trang lịch sử của hãng bao bì, Wikipedia)
 - Bảng màu 4/4 cảnh đạt; world.glb 1771 KB (trần của kit: 1800 KB); nhiều nhất 106 lượt vẽ.
 - Cổng QA v9: V9-0, 1, 2, 3, 4 đạt. V9-6 đạt một lần; hai lần chạy khác hụt đúng mục xoay dọc (portraitRot) vì máy bận.
 - Chưa kiểm trên iPhone/Safari thật (máy không có WebKit).
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

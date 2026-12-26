@@ -22,3 +22,6 @@ facts/ch24.md (trang người sáng lập của hãng, nippon.com, Taipei Times,
 - Bảng màu 4/4 cảnh đạt; world.glb 1577 KB (trần của kit: 1800 KB); nhiều nhất 117 lượt vẽ.
 - Cổng QA v9: V9-0, 1, 2, 3, 4 đạt. V9-6 chưa đạt trên máy này, chỉ vì mục xoay dọc (portraitRot) hụt thời gian chờ khi máy bận; còn lại 0 đè, 0 lỗi, 0 thiếu tệp. Cần chạy lại trên máy thật.
 - Chưa kiểm trên iPhone/Safari thật (máy không có WebKit).
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

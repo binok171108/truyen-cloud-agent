@@ -22,3 +22,6 @@ facts/ch19.md (Harry Ransom Center, Wikipedia, History.com, The Met, IEEE Spectr
 - Đã soi ảnh từng câu thoại màn ngang và ba câu màn dọc.
 - Cổng kit: V9-0, 1, 2, 3, 4 đạt (máy quá tải nên phải tăng thời gian chờ chụp ảnh của trình duyệt; không đổi mục kiểm hay ngưỡng nào). V9-6: không đè, không lỗi, nhưng mục xoay dọc (portraitRot) trượt cả ba lần chạy vì cổng chỉ chờ 0,4 giây, còn máy này vẽ một khung hình lâu hơn thế; đo riêng thì ngay khung hình kế tiếp đã đúng 390x844. Nên chạy lại cổng khi máy rảnh. Phần WebKit/iPhone (V9-5) máy cloud không chạy được.
 - world.glb 1633 KB; nhiều nhất 126 lượt vẽ một cảnh trong ảnh thử.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

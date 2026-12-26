@@ -29,3 +29,6 @@ facts/ch41.md và facts của các chương có hiện vật.
 - Bảng màu 4/4 màn đạt. world.glb 1636 KB, nhiều nhất 149–150 lượt vẽ (cảnh mở đầu màn hai).
 - Đã xem ở màn hình dọc (390x844); cảnh pháo hoa có góc máy riêng cho màn hình dọc.
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Cốm đứng trước cột thay vì sau cột ở cảnh 3; khách sau bàn trưng bày đi vòng đầu bàn rộng.

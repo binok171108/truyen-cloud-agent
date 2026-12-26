@@ -6,7 +6,9 @@
 // Interactive / moving props are separate Blender-sculpted GLBs (models/props), real size, placed in the set.
 // Palette: kit preset a-day-out-meadow + storybook-shader.js on every mesh. Night and dawn are the same
 // garden re-lit by the shell's single static sun (no extra lights).
-import { installGpuWatchdog } from '../shared/gpu-watch.js?v=4';
+import { installGpuWatchdog } from '../shared/gpu-watch.js?v=5';
+import { installNavWalk } from '../shared/nav-walk.js?v=1';
+import { SOFT } from './soft.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { installSubtitleSafeFrame, bootMark } from '../engine/phatminh-fixes.js?v=2';
@@ -732,6 +734,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
 // ───────────────────────── choreography (the approved beat commands) ─────────────────────────
 export function createChapterActions({ app, world, cast, script, nextBeat }) {
   world.adoptCast(cast);
+  const way = world.way = installNavWalk({ cast, obstacles: () => world.obstacles, soft: SOFT, props: () => world.props, x0: -5, x1: 14.5 });
   const timers = [];
   const clearTimers = () => { while (timers.length) clearTimeout(timers.pop()); };
   const later = (ms, fn) => timers.push(setTimeout(fn, ms));
@@ -831,6 +834,8 @@ export function createChapterActions({ app, world, cast, script, nextBeat }) {
     }
   }
 
+  world.run = (c) => run(c);
+
   // scene entry: zone change (or a jump) teleports the cast into place, sets props, light and who is present
   // scene entry: a jump (QA / back button) snaps into place; walking forward into a new zone is a journey —
   // the camera glides along the stone path, the friends run over in a loose line and the light fades.
@@ -845,7 +850,8 @@ export function createChapterActions({ app, world, cast, script, nextBeat }) {
       const face = p.yaw !== undefined ? [p.x + Math.sin(p.yaw * Math.PI / 180), p.z + Math.cos(p.yaw * Math.PI / 180)] : null;
       const finish = () => cast.walkTo(id, p.x, p.z, { speed: speed * 0.55, facePos: face, poseOnArrive: 'idle' });
       // the long run happens in separate lanes of the path, so friends pass each other without shoving
-      if (far) cast.walkTo(id, p.x - Math.sign(p.x - a.curX) * 0.7, laneZ, { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish });
+      const x = p.x - Math.sign(p.x - a.curX) * 0.7;
+      if (far) cast.walkTo(id, x, way.openLane(x, laneZ), { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish });
       else finish();
     });
   }
@@ -940,7 +946,7 @@ export function createChapterActions({ app, world, cast, script, nextBeat }) {
   queueMicrotask(() => {
     const st = window.__story;
     if (!st) return;
-    const g = st.goToScene, gb = st.goToBeat;
+    const g = st.goToScene, gb = st.goToBeat; st.step = (s, b) => gb(s, b);
     st.goToScene = (idx, opts = {}) => { curJumpBeats.add(`${idx}_${opts.targetBeat ?? 0}`); curScene = -9; return g(idx, opts); };
     st.goToBeat = (s, b, opts) => { curJumpBeats.add(`${s}_${b}`); return gb(s, b, opts); };
   });

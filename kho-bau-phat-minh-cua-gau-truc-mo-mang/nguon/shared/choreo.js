@@ -1,7 +1,8 @@
 // Choreography: runs each beat's `do` commands, scene journeys (camera glide + friends running over) and jumps (previous button / QA).
 import { ease } from './stage.js';
-import { attachInteractive } from './interact.js';
+import { attachInteractive } from './interact.js?v=5';
 import { say } from './tts.js';
+import { installNavWalk } from './nav-walk.js';
 import { createStepGate } from '../engine/phatminh-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {
@@ -20,6 +21,9 @@ export function createChoreo({ app, world, cast, script }) {
   const nodeOf = (ref) => { const n = P.node(ref); if (!n) console.error('NO_NODE', ref); return n; };
   const rest = (n) => (n.__rest ||= { p: n.getLocalPosition().clone(), r: n.getLocalRotation().clone(), s: n.getLocalScale().clone() });
   const qa = new pc.Quat(), qb = new pc.Quat(), va = new pc.Vec3();
+  // every walk and run finds its way round walls, tables, trees and the big things that stand on the floor just now
+  const zx = Object.values(world.J.zones).filter(Number.isFinite), way = installNavWalk({ cast, obstacles: () => world.J.obstacles, soft: world.J.soft || [], props: () => world.props, x0: Math.min(...zx) - 5, x1: Math.max(...zx) + 5 });
+  world.way = way; world.run = (c, now) => run(c, now);
   // moving a part or a whole prop. `k` = 0..1 lets sliders and swipes drive the same moves by hand
   // opacity relative to the piece's own (glass stays glass)
   const solid = (m, o) => { m.__op0 ||= { o: m.opacity, b: m.blendType, d: m.depthWrite }; const B = m.__op0, full = o >= .999; m.opacity = B.o * o; m.blendType = full ? B.b : pc.BLEND_NORMAL; m.depthWrite = full ? B.d : false; m.update(); };
@@ -27,7 +31,7 @@ export function createChoreo({ app, world, cast, script }) {
   world.unfade = unfade;
   const DRIVE = {
     turn(ref, to, from) { const n = nodeOf(ref); if (!n) return () => {}; const r = rest(n), f = from || [0, 0, 0]; return (k) => { qa.setFromEulerAngles(f[0] + (to[0] - f[0]) * k, f[1] + (to[1] - f[1]) * k, f[2] + (to[2] - f[2]) * k); n.setLocalRotation(qb.mul2(r.r, qa)); }; },
-    move(ref, to, from) { const n = nodeOf(ref); if (!n) return () => {}; const r = rest(n), f = from || [0, 0, 0]; return (k) => n.setLocalPosition(r.p.x + f[0] + (to[0] - f[0]) * k, r.p.y + f[1] + (to[1] - f[1]) * k, r.p.z + f[2] + (to[2] - f[2]) * k); },
+    move(ref, to, from, arc = 0) { const n = nodeOf(ref); if (!n) return () => {}; const r = rest(n), f = from || [0, 0, 0]; return (k) => n.setLocalPosition(r.p.x + f[0] + (to[0] - f[0]) * k, r.p.y + f[1] + (to[1] - f[1]) * k + (arc && k < 1 ? Math.sin(Math.PI * k) * arc : 0), r.p.z + f[2] + (to[2] - f[2]) * k); },
     size(ref, to, from = 1) { const n = nodeOf(ref); if (!n) return () => {}; const r = rest(n), T = Array.isArray(to) ? to : [to, to, to], F = Array.isArray(from) ? from : [from, from, from]; return (k) => { n.enabled = true; n.setLocalScale(r.s.x * Math.max(.001, F[0] + (T[0] - F[0]) * k), r.s.y * Math.max(.001, F[1] + (T[1] - F[1]) * k), r.s.z * Math.max(.001, F[2] + (T[2] - F[2]) * k)); }; },
     glow(ref, to, from = 0, hex = '#ffe9b0') { const n = nodeOf(ref); if (!n) return () => {}; const c = new pc.Color().fromString(hex), mis = n.findComponents('render').flatMap((r) => r.meshInstances); n.__mats0 ||= mis.map((mi) => [mi, mi.material.emissive.clone()]); return (k) => { const g = from + (to - from) * k; for (const mi of mis) { mi.material.emissive = new pc.Color(c.r * g, c.g * g, c.b * g); mi.material.update(); } }; },
     fade(ref, to, from = 1) { const n = nodeOf(ref); if (!n) return () => {}; const mis = n.findComponents('render').flatMap((r) => r.meshInstances); return (k) => { const o = from + (to - from) * k; for (const mi of mis) solid(mi.material, o); n.__faded = o < .999; n.enabled = o > .01; }; },
@@ -77,13 +81,13 @@ export function createChoreo({ app, world, cast, script }) {
   }
 
   // ── a journey: friends run over in loose lanes of the path while the camera glides and the light changes
-  const LANES = [0.2, 0.65, 1.1, 0.42];
+  const LANES = [0.2, 0.65, 1.1, 0.42, 0.88];
   function runTo(id, p, lane, delay, ms) {
     later(delay, () => {
-      const a = cast.actors[id]; if (!a) return; const dist = Math.abs(a.curX - p.x), speed = Math.max(1.7, Math.min(6.2, dist / (ms * 0.00082)));
+      const a = cast.actors[id]; if (!a) return; const dist = Math.abs(a.curX - p.x), speed = Math.max(1.7, Math.min(6.2, dist / (ms * 0.00082))), pace = () => { a.walkSpeed = Math.max(1.7, Math.min(7, (a.navLen || dist) / (ms * 0.00082))); };
       if (a.spec.hover) { cast.flyTo(id, p.x, p.y ?? 1.5, p.z, { speed: speed * 1.05 }); return; }
       const face = p.yaw !== undefined ? [p.x + Math.sin(p.yaw * Math.PI / 180), p.z + Math.cos(p.yaw * Math.PI / 180)] : null, finish = () => cast.walkTo(id, p.x, p.z, { speed: Math.min(1.8, speed * 0.6), facePos: face, poseOnArrive: 'idle' });
-      if (dist > 2.5) cast.walkTo(id, p.x - Math.sign(p.x - a.curX) * 0.7, LANES[lane % 4], { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish }); else finish();
+      if (dist > 2.5) { const x = p.x - Math.sign(p.x - a.curX) * 0.7; cast.walkTo(id, x, way.openLane(x, LANES[lane % 5]), { speed, poseOnArrive: 'idle', ignoreCollisions: true, onArrive: finish }); pace(); } else finish();
     });
   }
   function runAll(list, ms) { const byZ = [...list].sort((u, v) => u[1].z - v[1].z), dx = ([id, p]) => Math.abs((cast.actors[id]?.curX ?? 0) - p.x); [...list].sort((u, v) => dx(v) - dx(u)).forEach(([id, p], k) => runTo(id, p, byZ.findIndex((e) => e[0] === id), k * 140, ms - k * 140)); }
@@ -134,7 +138,8 @@ export function createChoreo({ app, world, cast, script }) {
       if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); }
       last = { s, i }; pend = mine;
       if (!natural) {
-        enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; for (const c of [...(pb.do || []), ...(pb.interactive?.do || []), ...(pb.interactive?.onDone || [])]) run(c, true); }
+        enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; const it = pb.interactive, laid = ((it?.kind || it?.type) === 'drag' ? it.items : []).flatMap((m) => [['put', m.prop, m.to, m.rot, 0], ...(m.do || [])]);   // what the child laid in its place stays there
+          for (const c of [...(pb.do || []), ...(it?.do || []), ...laid, ...(it?.onDone || [])]) run(c, true); }
         world.camera.focus(shot(sc, b, i), true);
       } else if (i === 0) enterScene(s, false); else { arriveMs = 0; world.camera.focus(shot(sc, b, i)); }
       if (b.interactive) b.interactive.__done = false;
@@ -144,7 +149,7 @@ export function createChoreo({ app, world, cast, script }) {
       say(b, arriveMs);
     };
   }));
-  queueMicrotask(() => { const st = window.__story; if (!st) return; const g = st.goToScene, gb = st.goToBeat; st.goToScene = (x, o = {}) => { forced = true; return g(x, o); }; st.goToBeat = (x, y, o) => { forced = true; return gb(x, y, o); }; st.replay = () => { forced = true; g(0, { instant: true }); }; });
+  queueMicrotask(() => { const st = window.__story; if (!st) return; const g = st.goToScene, gb = st.goToBeat; st.step = (s, b) => gb(s, b); st.goToScene = (x, o = {}) => { forced = true; return g(x, o); }; st.goToBeat = (x, y, o) => { forced = true; return gb(x, y, o); }; st.replay = () => { forced = true; g(0, { instant: true }); }; });
   attachInteractive(api);
   return actions;
 }

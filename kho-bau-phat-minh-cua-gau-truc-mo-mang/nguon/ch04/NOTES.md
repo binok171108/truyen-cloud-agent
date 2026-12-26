@@ -9,3 +9,6 @@
 **Nguồn:** facts/ch04.md (Smithsonian, JSTOR Daily, History.com, Wikipedia).
 **Làm lại cho đẹp (23/12):** bếp nào cũng có tủ dài, rèm, kệ đầy bát đĩa, dây tỏi, rau thơm, đồng hồ, thảm; vườn thêm luống cà chua, cà rốt, đống củi, giếng bơm; hiên hồ thêm giỏ hoa treo, bàn đã bày, tủ bánh, nhà thuyền, lau sậy. Người nói luôn quay mặt về bé.
 **QA (23/12, máy cloud, vẽ bằng phần mềm):** chơi thử từ đầu đến cuối: mọi hoạt động xong, thẻ kết hiện, không lỗi, chạm bừa không bỏ qua bước. Bảng màu 4/4 cảnh đạt. world.glb 1749 KB; nhiều nhất 133 lượt vẽ. Cổng v9 chạy nguyên bản trên máy này dừng ở V9-3 (WebGPU phần mềm mất thiết bị) rồi hết giờ chụp ảnh; chương 24 chưa sửa cũng dừng y như vậy. Chạy lại trên bản sao với WebGPU tắt thì đạt đủ V9-0, 1, 2, 3, 4, 6. WebGPU thật và WebKit/iPhone chưa kiểm cho bản này.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

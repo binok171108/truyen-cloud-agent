@@ -24,3 +24,6 @@ facts/ch39.md (UCLA, ICANN, Internet Society, CERN, ITU, Nhân Dân, UNICEF Vi�
 - Bảng màu 4/4 màn đạt. world.glb 1745 KB, nhiều nhất 125 lượt vẽ.
 - Đã xem các trò chơi ở màn hình dọc (390x844).
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Dây cáp chạy ra từ bờ trái theo con tàu, trước đây nó phình ra từ giữa đảo.

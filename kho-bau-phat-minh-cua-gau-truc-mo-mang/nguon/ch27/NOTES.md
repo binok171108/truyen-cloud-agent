@@ -25,3 +25,6 @@ facts/ch27.md (trellis.net, japanfs.org, Wikipedia "500 Series Shinkansen", nipp
 - Đã xem ảnh từng câu ở màn hình ngang và các trò chơi ở màn hình dọc (390x844).
 - tools/qa/play.mjs có thể in SKIPPED_BY_TAP/NO_BUTTON ở s2b3: máy chạm tiếp khi chim còn đang bay về (nút bấm giữ cổng 2,3 giây). Bản máy chơi có chờ cổng mở thì sạch. Không phải lỗi của chương.
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

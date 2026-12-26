@@ -5,8 +5,9 @@
 import {
   installGpuWatchdog, loadContainer, loadWorld, filterMeadow, createPropBox, createLighting, createCamera,
   createStarFx, createPageBook, createChoreography, setStorybookTime,
-} from './chapter-kit.js?v=12';
+} from './chapter-kit.js?v=13';
 import { placeSet, softDot, discs, flatMat } from '../engine/phatminh-dressing.js?v=1';
+import { SOFT } from './soft.js?v=1';
 import { startPerfMonitor } from '../engine/world-helpers-v9.js';
 import { bootMark } from '../engine/phatminh-fixes.js?v=2';
 
@@ -249,7 +250,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
     root,
     palette: { preset: W.preset, SH, LT },
     heightFn: heightAt,
-    obstacles: [...OBSTACLES, ...dressed.obstacles],
+    obstacles: [...OBSTACLES, ...dressed.obstacles], soft: SOFT,
     props, book, camera, lighting, attachBurrs,
     get traveling() { return camera.traveling; },
     updateZoneVisibility() {},            // every zone stays drawn: the whole landscape is one view (draw budget checked in QA)

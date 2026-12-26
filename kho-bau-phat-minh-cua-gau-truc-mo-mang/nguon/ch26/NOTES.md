@@ -26,3 +26,6 @@ facts/ch26.md (VnExpress, Wikipedia "Hàn River Bridge" và "Dragon Bridge", Tu�
 - Đã xem ảnh từng câu ở màn hình ngang và các trò chơi ở màn hình dọc (390x844).
 - Màn 4 dùng ánh trăng sáng hơn màn 2 và 3 một chút (moods.trang) để cuốn sổ vẫn rõ khi cảnh tối đi lúc tẩy.
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

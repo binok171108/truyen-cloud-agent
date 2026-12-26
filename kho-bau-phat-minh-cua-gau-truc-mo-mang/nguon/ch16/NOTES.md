@@ -22,3 +22,6 @@ facts/ch16.md (Library of Congress, The Henry Ford, Federal Highway Administrati
 - Bảng màu 4/4 cảnh đạt; world.glb 1512 KB (trần của kit: 1800 KB); nhiều nhất 111 lượt vẽ mỗi khung hình.
 - Cổng QA v9: V9-0, 1, 2, 3, 4 đạt. V9-6 chạy hai lần, chỉ trượt mục xoay dọc (portraitRot): cổng chỉ chờ 0,4 giây mà máy đang bận nên vẽ không kịp; đo riêng khi không vẽ hình thì màn dọc phủ đủ sau dưới 0,1 giây. Còn lại 0 đè, 0 lỗi, 0 thiếu tệp.
 - Chưa kiểm trên iPhone/Safari thật (máy không có WebKit).
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

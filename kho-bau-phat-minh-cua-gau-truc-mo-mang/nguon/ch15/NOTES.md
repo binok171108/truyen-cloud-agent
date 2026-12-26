@@ -23,3 +23,6 @@ facts/ch15.md (National Park Service, National Museum of the US Air Force, NASA,
 - Bảng màu 4/4 cảnh đạt; world.glb 1741 KB (trần của kit: 1800 KB); nhiều nhất 117 lượt vẽ mỗi khung hình.
 - Cổng QA v9: V9-0, 1, 2, 3, 4 đạt. V9-6 chạy hai lần, chỉ trượt mục xoay dọc (portraitRot): cổng chỉ chờ 0,4 giây mà máy đang bận nên vẽ không kịp; đo riêng khi không vẽ hình thì màn dọc phủ đủ sau dưới 0,1 giây. Còn lại 0 đè, 0 lỗi, 0 thiếu tệp.
 - Chưa kiểm trên iPhone/Safari thật (máy không có WebKit).
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`). Bấm nút lùi về câu quay dây xích thì hai cánh quạt vẫn nằm trên khung, không rơi xuống gầm bàn.

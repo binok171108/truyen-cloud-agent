@@ -9,3 +9,6 @@
 **Nguồn:** facts/ch05.md (Oxford Cabinet, Wikipedia: Cai Lun, History of paper; Georgia Tech Paper Museum).
 **Làm lại cho đẹp (23/12):** chòi giấy có tủ màu vẽ, quạt giấy, hạc giấy, nón lá, đèn lồng, giàn bầu, chum nước; kho sách có màn lụa, tranh lụa, bình phong, chồng lụa, đèn đồng, thảm; xưởng có kệ chum, cọn nước trên suối, lưới cá cũ, bó sợi, nhà kho. Cọn nước và đồ bày trong kho là minh họa hợp lý, không có nguồn tả đúng nơi này. Tờ giấy vẽ nay nằm ở đầu trái bàn, cạnh chỗ Cốm đứng.
 **QA (23/12, máy cloud, vẽ bằng phần mềm):** chơi thử từ đầu đến cuối: mọi hoạt động xong, thẻ kết hiện, không lỗi, chạm bừa không bỏ qua bước. Bảng màu 4/4 cảnh đạt. world.glb 1749 KB; nhiều nhất 115 lượt vẽ. Cổng v9 chạy nguyên bản trên máy này dừng ở V9-3 (WebGPU phần mềm mất thiết bị) rồi hết giờ chụp ảnh; chương 24 chưa sửa cũng dừng y như vậy. Chạy lại trên bản sao với WebGPU tắt thì đạt V9-0, 1, 2, 3, 4; V9-6 chưa đạt chỉ vì mục xoay dọc (portraitRot) hụt thời gian chờ, còn lại 0 đè, 0 lỗi, 0 thiếu tệp. WebGPU thật và WebKit/iPhone chưa kiểm cho bản này.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

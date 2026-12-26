@@ -130,4 +130,5 @@ bale2(-2.35, -2.75, .55, '#5a9cb4'); crate2(-2.9, -2.65, .4, y=DY, c='#e8b880');
 W.add([box((-.25+.0*k,DY-.06-.13*k,-.24+.10*k), .42,.05,.06,.01) for k in range(2)], '#c8946c', 'prop', res=.3)
 sailship(W, -4.6, -11.5, -.2, .85, '#7c5470', '#f0d8b8', 6); W.bunting((x1+.05,2.62,-1.2), (4.95,1.7,-1.5), 4, .1) if 0 else None
 W.zone('all', 0); W.foot.append((6, 24, -20, 5)); W.foot.append((-20.5, -7, -20, 5)); W.orchard(('round','round','pine'), n=5); W.foot.pop(); W.foot.pop(); forest_dry(W, .75, ('round','pine','round')); W.mountains('soft', amp=.85)
-slim(W); W.finish(bake='nobake' not in sys.argv)
+slim(W); W.ramps = [[12.95, 13.75, [[0.06, 0.02], [-0.08, 0.14], [-0.19, 0.27], [-0.27, 0.5], [-0.36, 0.49], [-0.52, 0.28]]]]   # chỗ lên thuyền: hai bậc rồi bước qua mạn; bạn bè chỉ lên xuống ở đây
+W.finish(bake='nobake' not in sys.argv)

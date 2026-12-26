@@ -24,3 +24,6 @@ facts/ch40.md (Smithsonian, AARP, ETHW, Yale, WSU, Science Museum, UNICEF Việt
 - Bảng màu 4/4 màn đạt. world.glb 1688 KB, nhiều nhất 122 lượt vẽ.
 - Đã xem các trò chơi ở màn hình dọc (390x844).
 - Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

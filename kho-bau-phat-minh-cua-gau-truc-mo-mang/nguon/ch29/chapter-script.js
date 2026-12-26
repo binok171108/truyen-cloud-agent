@@ -50,7 +50,7 @@ export const CHAPTER_SCRIPT = {
         { voice: 'com', speaker: 'Cốm', text: 'Ơ kìa, quạt ngừng quay, đèn cũng tắt rồi! Ai phơi áo che kín tấm pin Mặt Trời của Cốm thế này?',
           do: [...AO.map((k, i) => ['delay', i * 160, ['show', k]]), ['hide', 'chauao/do'], QUAT(0), ['delay', 300, SANG(0, 500)], ['delay', 500, ['pose', 'com', 'gasp', [A - 0.2, 3], true]], ['face', 'gautruc', [A + 1.6, 1.4]]] },
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Oáp... Trang hai mươi chín sổ tôi ghi: tấm này chạy bằng hơi nóng, giống cái bếp vậy. Phơi áo lên cho mau khô, có sao đâu!',
-          do: [['hide', 'chauao'], ['walk', 'gautruc', [A + 2.05, -0.1], [A + 1.9, 3], 1.4], ['delay', 500, ['hold', 'gautruc', 'so']], ['delay', 600, ['pose', 'gautruc', 'holdShow', [A + 1.9, 3], true]], ['walk', 'com', [A + 0.15, -0.5], [A + 0.9, 1.4], 1.4]] },
+          do: [['hide', 'chauao'], ['walk', 'gautruc', [A + 2.05, -0.1], [A + 1.9, 3], 1.4], ['delay', 500, ['hold', 'gautruc', 'so']], ['delay', 600, ['pose', 'gautruc', 'holdShow', [A + 1.9, 3], true]], ['walk', 'com', [A + 0.19, -0.42], [A + 0.9, 1.4], 1.4]] },
         { voice: 'doozie', speaker: 'Doozie', text: 'Khoan đã! Sách bách khoa bảo pin Mặt Trời cần ánh sáng chiếu vào, chứ có phải hơi nóng đâu. Che mất nắng thì pin nghỉ liền!',
           do: [['hold', 'gautruc', 'so'], ['walk', 'doozie', [A - 0.75, -0.35], [A - 0.6, 3], 1.8], ['delay', 1000, ['hold', 'doozie', 'bachkhoa']], ['delay', 1050, ['pose', 'doozie', 'holdShow', [A - 0.6, 3], true]], ['face', 'com', [A - 0.2, 1.2]]] },
         { voice: 'sao', speaker: 'Sao Ước', text: 'Lấp lánh! Cả nhóm chạy theo ánh sao nhé. Mình tới một phòng thí nghiệm ở nước Mỹ, năm 1954, xem người ta bắt nắng làm ra điện!',

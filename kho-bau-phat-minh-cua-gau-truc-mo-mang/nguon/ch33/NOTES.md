@@ -25,3 +25,6 @@ facts/ch33.md (Bodleian, Wikipedia, History of Information, BnF, IEEE REACH, gut
 - WebGPU: 0 lỗi GPU, 0 lỗi JS.
 - Cổng v9: V9-0, 1, 2, 4 đạt, 0 đè nhau. V9-3 trượt vì máy này mất thiết bị WebGPU (chương nào cũng vậy); V9-5 cần WebKit; V9-6 chỉ trượt portraitRot.
 - Đã xem ảnh từng câu ở màn hình ngang và các trò chơi ở màn hình dọc (390x844). Chưa thử trên iPhone hay Safari thật.
+
+## Sửa 26/12/2026: không ai chạy xuyên nhà
+Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).

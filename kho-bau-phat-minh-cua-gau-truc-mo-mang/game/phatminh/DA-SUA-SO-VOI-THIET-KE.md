@@ -50,5 +50,20 @@ Bạn dặn: chi tiết nào chưa chuẩn thì tự sửa. Đây là danh sách
 - **40 Điện thoại di động (mới):** không nêu hãng. Có ông Engel nghĩ ra cách chia ô phủ sóng.
 - **41 Triển lãm:** ôn lại 40 trang sổ. Món sáng chế của Cốm là do truyện tự nghĩ.
 
+## Sửa 26/12/2026: nhân vật không chạy xuyên nhà
+Áp dụng cho cả 41 chương: mọi bước đi, chạy, ra vào cảnh tự tìm đường vòng quanh tường, cột, bàn ghế, cây, mặt nước và đồ đặt trên sàn, vẫn là một mạch chạy liền. Chạy ngược chiều nhau thì một bạn né sang bên.
+- **Chương 8:** Chỗ đứng của bác Leeuwenhoek ở cảnh 3 lùi khỏi món đồ sát bên.
+- **Chương 15:** Bấm nút lùi về câu quay dây xích thì hai cánh quạt vẫn nằm trên khung, không rơi xuống gầm bàn.
+- **Chương 20:** Chú Edison, chú Kruesi và cô nhà báo đứng tránh trục máy hát, để tay quay không quét ngang mặt.
+- **Chương 29:** Chỗ đứng của Cốm ở cảnh 1 lùi khỏi món đồ sát bên.
+- **Chương 30:** Doozie và bà giữ lửa đứng tránh đống củi ở cảnh 2.
+- **Chương 32:** Bạn bè lên xuống thuyền ở hai bậc gỗ rồi bước qua mạn, không chạy xuyên mạn thuyền.
+- **Chương 34:** Chỗ đứng của ông Jenner ở cảnh 2 lùi khỏi món đồ sát bên.
+- **Chương 36:** Chỗ đứng của chú Starley ở cảnh 3 lùi khỏi món đồ sát bên.
+- **Chương 38:** Chỗ đứng của cô Kathleen ở cảnh 2 lùi khỏi món đồ sát bên; chiếc tủ máy thu nhỏ thì nhấc lên cao rồi mới đáp xuống bàn, không chui qua mặt bàn.
+- **Chương 39:** Dây cáp chạy ra từ bờ trái theo con tàu, trước đây nó phình ra từ giữa đảo.
+- **Chương 41:** Cốm đứng trước cột thay vì sau cột ở cảnh 3; khách sau bàn trưng bày đi vòng đầu bàn rộng.
+- **Giữ nguyên có chủ ý:** chương 25, chú lái tàu bước xuống nước để chui vào tàu Con Rùa.
+
 ## Cần bạn để ý trước khi thu tiếng
 Chương 30 đọc số cứu hỏa 114. Chương 37 đọc 113, 114, 115 và 111. Có kế hoạch gộp số khẩn cấp về 113 từ năm 2027, nên kiểm lại ngay trước khi thu. Chỗ sửa: hằng `CUU_HOA` trong `ch30/chapter-script.js`, hằng `SO` và `CAU_SO` trong `ch37/chapter-script.js`.

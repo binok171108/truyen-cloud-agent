@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Bếp Quậy Hóa Học · Chương 19: Sữa chua lên men thần kỳ</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E" />
+  <link rel="modulepreload" href="../shared/stage.js?v=4" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1" />
+  <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
+  <link rel="stylesheet" href="../shared/chapter.css?v=1" />
+</head>
+<body>
+  <div id="app-shell">
+    <canvas id="pc-canvas"></canvas>
+    <div id="mode-badge">Chương 19 · Sữa chua lên men thần kỳ</div>
+    <div id="perf-pill">Đang đo hiệu năng...</div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1832"><div class="loader-badge">🥛</div><div class="loader-text">Đang mở chương 19: Sữa chua lên men thần kỳ</div></div>
+    <script src="../engine/boot-progress.js?v=1"></script>
+    <div id="action-zone" class="action-zone"></div>
+    <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
+    <footer class="subtitle-dock" aria-label="Lời dẫn và thoại truyện">
+      <button id="btn-prev" class="nav-btn" type="button" aria-label="Câu trước">‹</button>
+      <p class="sub-line"><span id="speaker-badge" class="speaker-badge">Dẫn truyện</span><span id="subtitle-text" class="subtitle-text">Đang tải...</span></p>
+      <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
+    </footer>
+  </div>
+  <script src="../shared/gpu-guard.js?v=4"></script>
+  <script src="../vendor/playcanvas.min.js?v=v9"></script>
+  <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/cunbo.glb=shared/models/cast/v2/cunbo.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/noi.glb=shared/models/cast/v2/noi.glb,../shared/models/props/gia.glb=shared/models/props/gia.glb,../shared/models/props/khan.glb=shared/models/props/khan.glb,../shared/models/props/kinh.glb=shared/models/props/kinh.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/basau.glb=ch19/models/cast/basau.glb,./models/cast/sarnai.glb=ch19/models/cast/sarnai.glb,./models/world.glb=ch19/models/world.glb ./late-props.bin|./models/props/banhcun.glb=ch19/models/props/banhcun.glb,./models/props/batmen.glb=ch19/models/props/batmen.glb,./models/props/bong.glb=ch19/models/props/bong.glb,./models/props/cau.glb=ch19/models/props/cau.glb,./models/props/changap.glb=ch19/models/props/changap.glb,./models/props/chanu.glb=ch19/models/props/chanu.glb,./models/props/chen.glb=ch19/models/props/chen.glb,./models/props/chua.glb=ch19/models/props/chua.glb,./models/props/dam.glb=ch19/models/props/dam.glb,./models/props/day.glb=ch19/models/props/day.glb,./models/props/duong.glb=ch19/models/props/duong.glb,./models/props/gio.glb=ch19/models/props/gio.glb,./models/props/giot.glb=ch19/models/props/giot.glb,./models/props/husua.glb=ch19/models/props/husua.glb,./models/props/mui.glb=ch19/models/props/mui.glb,./models/props/muong.glb=ch19/models/props/muong.glb,./models/props/naphu.glb=ch19/models/props/naphu.glb,./models/props/nhiet.glb=ch19/models/props/nhiet.glb,./models/props/nuoc.glb=ch19/models/props/nuoc.glb,./models/props/thungrac.glb=ch19/models/props/thungrac.glb,./models/props/vkchuoi.glb=ch19/models/props/vkchuoi.glb,./models/props/vkque.glb=ch19/models/props/vkque.glb,./models/props/xogo.glb=ch19/models/props/xogo.glb"></script>
+  <script type="module">
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.4';
+    import { setup } from '../shared/setup.js?v=1';
+    import { installBook } from '../shared/book.js';
+    if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');
+    installBook(setup(CHAPTER_SCRIPT));
+    bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: createChapterActions }).catch((err) => {
+      console.error('Story v9 boot error:', err); const m = document.querySelector('.loader-text'); if (m) m.textContent = 'Lỗi tải truyện: ' + err.message;
+    });
+  </script>
+</body>
+</html>

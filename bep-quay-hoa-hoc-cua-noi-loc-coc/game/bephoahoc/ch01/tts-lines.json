@@ -1,0 +1,209 @@
+{
+ "chapter": "bephoahoc-ch01",
+ "title": "Chương 1: Quả trứng biết xoay",
+ "lines": [
+  {
+   "id": "bephoahoc-ch01-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong bếp nhà Doozie có một chiếc nồi đồng biết nói. Đó là Nồi Lốc Cốc. Vui hay sốt ruột, nắp nồi đều kêu lốc cốc, lốc cốc!"
+  },
+  {
+   "id": "bephoahoc-ch01-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ba quả trứng này tớ luộc chín rồi, ba quả kia còn sống. Để tớ xếp riêng ra... hắt... hắt..."
+  },
+  {
+   "id": "bephoahoc-ch01-s1-b3",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Hắt-xì-cốc! Ôi, tớ quay đi kịp mà tay lại vung trúng rổ. Trứng lăn chung một chỗ mất rồi!"
+  },
+  {
+   "id": "bephoahoc-ch01-s1-b4",
+   "scene": "s1",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Sáu quả giống hệt nhau. Đập vỏ ra xem thì biết ngay, nhưng đập nhầm quả sống là hỏng mất, tiếc lắm!"
+  },
+  {
+   "id": "bephoahoc-ch01-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ đoán nhé! Quả nào lắc lư là do gà con bên trong đang đẩy. Tớ vẽ luôn lên Kính Mờ Bếp đây này!"
+  },
+  {
+   "id": "bephoahoc-ch01-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hay là mình làm thử để biết chắc? Cô Lành nuôi gà nên rành trứng lắm. Cả bếp mình sang hỏi cô nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b1",
+   "scene": "s2",
+   "voice": "colanh",
+   "speaker": "Cô Lành",
+   "text": "Chào các con! Cô để một quả chín và một quả sống nguội hẳn rồi mới đặt lên khay có thành. Trứng nóng thì để người lớn lo nhé."
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai quả nằm nghiêng y như nhau, mình chỉ xoay nhẹ thôi. Bé xoay quả có vòng cam trước nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b3",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Quả cam quay vù vù như con quay. Giờ tới quả vòng xanh, bé cũng xoay nhẹ như thế nha!"
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b4",
+   "scene": "s2",
+   "voice": "colanh",
+   "speaker": "Cô Lành",
+   "text": "Thử thêm một cách nữa! Khi trứng đang quay, chạm ngón tay cho dừng rồi buông ra ngay. Xem quả nào còn muốn quay tiếp?"
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b5",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ơ kìa! Quả xanh bị chạm dừng rồi mà vẫn tự quay tiếp. Đúng là có ai đẩy bên trong, tớ nói có sai đâu!"
+  },
+  {
+   "id": "bephoahoc-ch01-s2-b6",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Muốn biết ai đẩy thì phải nhìn vào bên trong. Nồi ơi, mở nắp cho bọn tớ xem hình thật to được không?"
+  },
+  {
+   "id": "bephoahoc-ch01-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Được chứ! Hơi nước của tớ biết phóng to mọi thứ. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch01-s3-b2",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Đây là trứng cắt đôi. Quả chín thì lòng trắng, lòng đỏ đều đặc, dính với vỏ thành một khối. Quả sống bên trong còn lỏng, sóng sánh như nước."
+  },
+  {
+   "id": "bephoahoc-ch01-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cùng xoay hai mâm nhé! Bé nhìn vạch đỏ: quả chín quay cả khối, còn quả sống thì vỏ chạy trước, phần lỏng ì lại phía sau."
+  },
+  {
+   "id": "bephoahoc-ch01-s3-b4",
+   "scene": "s3",
+   "voice": "colanh",
+   "speaker": "Cô Lành",
+   "text": "Giờ con giữ hai chiếc vỏ lại xem! Quả chín đứng yên cả khối. Quả sống thì phần lỏng còn quay thêm, đẩy vỏ quay theo."
+  },
+  {
+   "id": "bephoahoc-ch01-s3-b5",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, ra là phần lỏng còn trớn nên đẩy vỏ, chứ chẳng có chú gà con nào cả! Tớ đoán chưa trúng rồi, về sửa hình thôi!"
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem trong quả trứng thật sự có gì nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Rõ rồi nhé: bên trong đặc thì trứng xoay tít thật đều. Bên trong lỏng thì trứng lắc lư, chạm dừng rồi buông vẫn quay thêm."
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đã thử từng quả và buộc vòng màu làm dấu. Vòng cam là chín, vòng xanh là sống. Bé xếp trứng vào đúng rổ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b4",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Trứng sống có thể có vi khuẩn bé tí mà mắt không thấy được. Cầm trứng xong thì mình làm gì trước nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lớn bưng ra đĩa trứng luộc vàng ươm. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp đầu tiên nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả trứng nào xoay tít thật đều?"
+  },
+  {
+   "id": "bephoahoc-ch01-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bên trong đặc nên quay cả khối!"
+  },
+  {
+   "id": "bephoahoc-ch01-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ quả có vòng cam trên khay của cô Lành nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao trứng sống bị chạm dừng rồi vẫn quay thêm?"
+  },
+  {
+   "id": "bephoahoc-ch01-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Phần lỏng còn trớn nên đẩy vỏ!"
+  },
+  {
+   "id": "bephoahoc-ch01-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai chiếc vỏ khổng lồ và phần lỏng bên trong nhé!"
+  },
+  {
+   "id": "bephoahoc-ch01-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Lạ ghê, dưới nắp tớ cứ nhột nhột thế nào ấy! Mà thôi, hẹn bé chương sau: làm kem mát lạnh không cần tủ lạnh nhé!"
+  }
+ ]
+}

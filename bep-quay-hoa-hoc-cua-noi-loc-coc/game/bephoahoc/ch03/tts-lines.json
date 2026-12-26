@@ -1,0 +1,209 @@
+{
+ "chapter": "bephoahoc-ch03",
+ "title": "Chương 3: Kẹo đường pha lê lấp lánh",
+ "lines": [
+  {
+   "id": "bephoahoc-ch03-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tiệm kẹo của bà Kẹo Que sáng nào cũng thơm mùi đường. Trên bàn có ly nước đường mà Nồi Lốc Cốc để quên từ tuần trước."
+  },
+  {
+   "id": "bephoahoc-ch03-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Bà cho tớ ly nước đường, tớ gác que buộc dây lên, định quay lại uống liền. Thế mà tớ quên béng cả tuần! Nhấc que ra xem nào..."
+  },
+  {
+   "id": "bephoahoc-ch03-s1-b3",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ối! Nước đường của tớ mọc đá rồi! Cứng ngắc, lấp la lấp lánh, thế này thì tớ uống bằng cách nào đây?"
+  },
+  {
+   "id": "bephoahoc-ch03-s1-b4",
+   "scene": "s1",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Trông như viên ngọc ấy! Kẹo không dành cho cún nên tớ chỉ ngắm thôi. Mà ai gắn mấy viên này lên dây nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch03-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ đoán ra rồi! Đêm đêm có chú thợ tí hon bắc thang, dán từng viên đá quý lên dây. Tớ vẽ lên Kính Mờ Bếp đây này!"
+  },
+  {
+   "id": "bephoahoc-ch03-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Muốn biết có chú thợ thật không thì mình làm lại từ đầu! Bà Kẹo Que ơi, bà nấu giúp tụi cháu ít nước đường nhé?"
+  },
+  {
+   "id": "bephoahoc-ch03-s2-b1",
+   "scene": "s2",
+   "voice": "keoque",
+   "speaker": "Bà Kẹo Que",
+   "text": "Lên gác nào các cháu! Nước đường sôi mà dính tay là bỏng nặng lắm. Đun và rót là việc của bà, các cháu đứng sau dây đỏ nhé."
+  },
+  {
+   "id": "bephoahoc-ch03-s2-b2",
+   "scene": "s2",
+   "voice": "keoque",
+   "speaker": "Bà Kẹo Que",
+   "text": "Nước nóng ôm được nhiều đường hơn nước nguội. Bà khuấy tới khi không còn thấy hạt nào. Bé xoay ngón tay cho muỗng của bà quay theo nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-s2-b3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bà đã rót hai ly giống hệt nhau, giờ bớt nóng rồi. Mình chỉ đổi một điều: dây cam lăn qua đường, dây xanh để trơn. Bé lăn giúp nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-s2-b4",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Hai ly để cạnh cửa sổ, không ai được lắc. Giờ mình chờ thật nhiều ngày. Bé kéo cho mặt trời và mặt trăng đổi ca nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-s2-b5",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Dây có hạt mồi ra kẹo to hơn, dây trơn chỉ lưa thưa. Tớ canh cả tuần, có thấy chú thợ nào đâu! Mở nắp phóng to xem ngay!"
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Đêm trong hang pha lê đẹp quá! Mọi người lùi lại một chút nhé. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b2",
+   "scene": "s3",
+   "voice": "keoque",
+   "speaker": "Bà Kẹo Que",
+   "text": "Đây là nước đường phóng thật to. Viên gạch vàng là hạt đường, bi xanh là hạt nước. Lúc còn nóng, tất cả bơi nhanh vùn vụt!"
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b3",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Bé kéo cho nước nguội dần nhé! Nguội rồi, nước ôm không nổi nhiều đường như lúc nóng. Đường thừa phải rời ra, tìm chỗ bám vào."
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Còn bốn ô trống kìa! Bé đặt từng viên đường vào nhé. Viên nào cũng nằm cùng một chiều thì mới khớp khít với nhau."
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b5",
+   "scene": "s3",
+   "voice": "keoque",
+   "speaker": "Bà Kẹo Que",
+   "text": "Nước còn bay hơi từ từ, thế là thêm đường rời ra, bám tiếp. Hạt nối hạt, lớp nối lớp, nhiều không đếm xuể mới thành viên kẹo to."
+  },
+  {
+   "id": "bephoahoc-ch03-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, ra là hạt đường bám vào nhau thành hàng ngay ngắn, chẳng cần keo, cũng chẳng có chú thợ nào cả! Tớ về sửa hình thôi!"
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem kẹo pha lê thật sự mọc ra sao nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Nước nóng ôm nhiều đường. Nước nguội và bay hơi bớt thì đường thừa rời ra, bám vào hạt mồi, xếp lớp thành pha lê!"
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b3",
+   "scene": "s4",
+   "voice": "keoque",
+   "speaker": "Bà Kẹo Que",
+   "text": "Giờ nhấc que kẹo ra cho ráo nước. Bé giữ nút để nhấc thật chậm, tới vạch xanh thì buông, kẹo sẽ không rơi tõm xuống ly."
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b4",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Kẹo cứng thì ngồi yên mà ăn, và chưa dành cho em bé. Tớ có bánh quy của cún! Ăn ngọt xong, tối đến mình làm gì nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi bạn nếm một mẩu nhỏ, ngọt lịm và giòn tan. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp Pha Lê nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dây nào ra nhiều kẹo pha lê hơn?"
+  },
+  {
+   "id": "bephoahoc-ch03-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hạt mồi cho đường chỗ bám!"
+  },
+  {
+   "id": "bephoahoc-ch03-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ sợi dây cam bên cửa sổ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao đường rời nước rồi bám lên dây?"
+  },
+  {
+   "id": "bephoahoc-ch03-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Nước ôm không nổi đường thừa nữa!"
+  },
+  {
+   "id": "bephoahoc-ch03-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc bé kéo cho ly khổng lồ nguội dần nhé!"
+  },
+  {
+   "id": "bephoahoc-ch03-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Lần sau quên đồ, tớ sẽ quên đúng chỗ có kẹo! Hẹn bé chương tới: hai thứ ở chung một chai mà nhất định không chịu bắt tay nhau!"
+  }
+ ]
+}

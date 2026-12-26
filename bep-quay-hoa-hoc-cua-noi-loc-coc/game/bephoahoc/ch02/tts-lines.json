@@ -1,0 +1,209 @@
+{
+ "chapter": "bephoahoc-ch02",
+ "title": "Chương 2: Kem tươi không cần tủ lạnh",
+ "lines": [
+  {
+   "id": "bephoahoc-ch02-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa trưa hè bên bờ biển, tủ lạnh ở xe kem của cô Sương bỗng hỏng. Kem chưa kịp làm, mà quảng trường thì nóng hầm hập!"
+  },
+  {
+   "id": "bephoahoc-ch02-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Cô cứ để tớ! Gió làm mình mát, vậy quạt thật mạnh là sữa đông thành kem ngay. Bé quay chiếc quạt khổng lồ này giúp tớ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s1-b3",
+   "scene": "s1",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Quạt mỏi cả tay, sữa bắn đầy quầy mà vẫn lỏng toẹt. Cún nhìn mãi có thấy tí kem nào đâu!"
+  },
+  {
+   "id": "bephoahoc-ch02-s1-b4",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Chắc tại tớ quạt chưa đủ mạnh thôi! Tớ vẽ lên Kính Mờ Bếp đây: gió thật to thổi vào, thế là ra một cây kem!"
+  },
+  {
+   "id": "bephoahoc-ch02-s1-b5",
+   "scene": "s1",
+   "voice": "cosuong",
+   "speaker": "Cô Sương",
+   "text": "Ngày xưa chưa có tủ lạnh, người ta vẫn giữ được đá tới mùa hè đấy. Mình sang kho đá của bác Đông, rồi thử thật công bằng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b1",
+   "scene": "s2",
+   "voice": "bacdong",
+   "speaker": "Bác Đông",
+   "text": "Chào các cháu! Mùa đông, người ta cưa đá trên hồ thành khối, rồi vùi trong cỏ khô với mùn cưa. Nhờ thế, giữa hè kho này vẫn còn đá!"
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai chậu đá bằng nhau, hai túi sữa như nhau. Mình chỉ đổi đúng một thứ là muối thôi. Bé bỏ mỗi túi vào chậu cùng màu nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b3",
+   "scene": "s2",
+   "voice": "bacdong",
+   "speaker": "Bác Đông",
+   "text": "Khuân đá, đập đá là việc của người lớn. Bé cầm thìa rắc muối vào chậu cam, còn chậu xanh để nguyên. Đừng chạm tay trần vào đá muối nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b4",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lắc chung một khay thì hai chậu được lắc y như nhau. Bé giữ nút để lắc, kim chạy hết phần xanh là đủ năm phút, bé buông tay nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b5",
+   "scene": "s2",
+   "voice": "bacdong",
+   "speaker": "Bác Đông",
+   "text": "Bác lau sạch miệng túi rồi trút ra bát. Bên có muối: kem đặc, thìa đứng thẳng! Bên không muối: sữa vẫn lỏng. Nhiệt kế bên muối cũng thấp hơn."
+  },
+  {
+   "id": "bephoahoc-ch02-s2-b6",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ơ, chẳng có gió mà sữa vẫn thành kem! Tớ cắm nhiệt kế vào hũ muối, muối cũng đâu có lạnh. Vậy cái lạnh từ đâu ra? Để tớ phóng to xem!"
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Hơi nước ơi, phóng to viên đá và túi sữa giúp tớ! Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b2",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ôi, viên đá là rất nhiều hạt nước bé tí nắm tay nhau thành vòng sáu cạnh! Ngoài mặt có lớp nước mỏng, hạt nào cũng chạy lăng xăng."
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b3",
+   "scene": "s3",
+   "voice": "bacdong",
+   "speaker": "Bác Đông",
+   "text": "Rắc muối nào! Muối tan trong lớp nước mỏng, chứ không chui vào trong viên đá. Hạt nước ở mép buông tay ra với muối, thế là đá tan bớt."
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Muốn tan ra, đá phải lấy hơi ấm quanh nó, lấy cả của túi sữa bên cạnh. Bé kéo thanh cho những đốm hơi ấm chạy sang đá nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b5",
+   "scene": "s3",
+   "voice": "bacdong",
+   "speaker": "Bác Đông",
+   "text": "Sữa có đường thì phải lạnh hơn vạch không mới đông được. Đá thường chưa đủ lạnh, còn đá gặp muối lạnh hơn hẳn, nên sữa mới thành kem."
+  },
+  {
+   "id": "bephoahoc-ch02-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, chẳng phải nhờ gió, mà muối cũng không lạnh! Là đá tan đã lấy mất hơi ấm của sữa. Tớ đoán chưa trúng rồi, về sửa hình thôi!"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem nhờ đâu mà sữa thành kem nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Hình đúng đây rồi: muối làm đá tan, đá tan hút hơi ấm, sữa mất hơi ấm thì đông thành kem. Không cần tủ lạnh luôn!"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b3",
+   "scene": "s4",
+   "voice": "cosuong",
+   "speaker": "Cô Sương",
+   "text": "Cô khóa chặt túi sữa rồi bỏ vào túi đá muối. Đá muối làm da bỏng lạnh mà mình không hay đâu. Trước khi lắc, phải làm gì nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đeo găng xong rồi! Mình lắc thật đều khoảng năm, mười phút, kem chưa đặc thì lắc thêm một lúc nữa. Bé lắc cùng tớ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cô Sương lau sạch miệng túi rồi múc kem ra ly. Bạn nào dị ứng sữa nhớ báo người lớn nhé. Trả lời hai câu hỏi để nhận Thẻ Bí Kíp thứ hai nào!"
+  },
+  {
+   "id": "bephoahoc-ch02-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rắc muối vào đá thì đá thế nào?"
+  },
+  {
+   "id": "bephoahoc-ch02-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Vừa ướt hơn vừa lạnh hơn!"
+  },
+  {
+   "id": "bephoahoc-ch02-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ nhiệt kế ở chậu cam của bác Đông nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao sữa trong túi thành kem?"
+  },
+  {
+   "id": "bephoahoc-ch02-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Sữa mất hơi ấm nên đông lại!"
+  },
+  {
+   "id": "bephoahoc-ch02-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ những đốm hơi ấm chạy từ túi sữa sang đá nhé!"
+  },
+  {
+   "id": "bephoahoc-ch02-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Quạt của tớ để làm mát mọi người vậy! Còn món tiếp theo trong veo, lấp lánh như pha lê mà ăn được cơ. Bé đoán xem là gì nào?"
+  }
+ ]
+}

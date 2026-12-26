@@ -1,0 +1,157 @@
+// Chương 7 · Núi lửa giấm và muối nở (chất chua gặp muối nở sinh khí các-bô-níc). Nguồn: facts/ch07.md
+// Ba khu trên một lối cát: a kho gia vị cô Lụa (x -12,5) · b bãi cát bên suối (x 0) · c xưởng bong bóng khổng lồ (x 12,5)
+const A = -12.5, B = 0, C = 12.5;
+const BAN = (x, y, z) => ({ at: 'ban', d: [x, y, z] }), NUI = (x, y, z) => ({ at: 'bannui', d: [x, y, z] }), BI = (x, y, z) => ({ at: 'binh', d: [x, y, z] });
+const KINH = { target: [A - 2.6, 0.70, -0.5], yaw: 0, pitch: 5, dist: 2.9, fov: 40, up: 0.05 };
+const BANCAT = { target: [B, 0.72, -1.4], yaw: 0, pitch: 13, dist: 2.9, fov: 40 };
+const TO = { target: [C, 1.18, -1.4], yaw: 0, pitch: 5, dist: 4.1, fov: 41 }, RONG = { target: [C, 1.38, -1.2], yaw: 0, pitch: 5, dist: 5.6, fov: 41 };
+const LX = [-0.78, -0.26, 0.26, 0.78], HX = [-0.5, 0, 0.5], KX = [-0.46, 0, 0.46];
+const lo = (i) => BAN(LX[i], 0.10, -0.2), nhanTren = (i) => BAN(LX[i], 0.21, -0.088);
+// nhãn bay xuống sàn (chỗ rơi, góc) và chỗ nằm chờ dán ở cảnh 4 (xáo trộn)
+const ROI = [[A - 1.25, 0.066, -0.05, 20], [A + 0.1, 0.066, -0.42, -30], [A + 1.75, 0.066, -0.45, 40], [A + 0.75, 0.066, -0.12, -15]];
+const CHO = [2, 0, 3, 1].map((k) => BAN(LX[k], 0.012, 0.2));
+// một cặp hạt gặp nhau: bi trắng chuyền sang, khối xanh tách ra, bong bóng khí bay lên miệng bình
+const phanUng = (i, s) => [
+  ['move', `chua${i}/bi`, [-0.12, -0.12, 0.02], 420], ['delay', 450, ['emit', 'sparkle', `khoi${i}`, { n: 10 }]],
+  ['delay', 560, ['hide', `chua${i}`]], ['delay', 560, ['hide', `khoi${i}`]], ['delay', 560, ['show', `sp${i}`]], ['delay', 560, ['show', `khi${i}`]], ['delay', 570, ['size', `khi${i}`, 1, 420, 0.3]],
+  ['delay', 1150, ['put', `khi${i}`, BI(0, 1.22, 0.1), null, 1300]], ['delay', 2350, ['size', `khi${i}`, 0.4, 200, 1]], ['delay', 2560, ['hide', `khi${i}`]], ['delay', 2560, ['size', 'bongto/bong', s[1], 500, s[0]]], ['delay', 2560, ['emit', 'star', BI(0, 1.9, 0.3), { n: 4 }]],
+];
+const S = [[0.66, 0.30, 0.66], [0.70, 0.42, 0.70], [0.74, 0.54, 0.74], [0.80, 0.66, 0.80], [1, 1, 1]];
+const SANG = ['chua', 'khoi', 'sp', 'khi'].flatMap((k) => [1, 2, 3].map((i) => ['glow', k + i, 0.28, 0])).concat([['glow', 'khito/phan', 0.25, 0], ['glow', 'dam', 0.28, 0], ['glow', 'binh/khung', 0.22, 0], ['glow', 'bongto', 0.12, 0]]);   // hạt luôn sáng màu trong ánh chiều
+const daXong = [1, 2, 3].flatMap((i) => [['hide', `chua${i}`], ['hide', `khoi${i}`], ['hide', `khi${i}`]]);
+export const CHAPTER_SCRIPT = {
+  n: 7, id: 'bephoahoc-ch07', v: 1, icon: '🌋', title: 'Núi lửa giấm và muối nở',
+  lesson: 'Chất chua gặp muối nở thì sinh ra khí các-bô-níc, bọt phun phì phì. Bột nào cũng phải đọc nhãn trước nhé!',
+  cast: [['colua', 'Cô Lụa', 1.14]],
+  moods: { dusk: { ambient: [0.30, 0.27, 0.31], exposure: 1.08 } },
+  props: {
+    buc: { zone: 'a', at: BAN(0, 0, -0.2) },
+    ...Object.fromEntries(LX.map((_, i) => [`lo${i + 1}`, { zone: 'a', at: lo(i), off: ['day'] }])),
+    ...Object.fromEntries(LX.map((_, i) => [`nhan${i + 1}`, { zone: 'a', at: nhanTren(i) }])),
+    bat: { zone: 'a', at: BAN(0.02, 0, 0.13), off: ['bot', 'tran'] },
+    chaigiam: { zone: 'a', at: BAN(0.42, 0, 0.12) },
+    thia: { zone: 'a', at: BAN(-0.32, 0.02, 0.24), rot: [0, 180, 0], off: ['bot'] },
+    rau: { zone: 'a', at: BAN(0.86, 0, 0.14) },
+    duagop: { zone: 'a', at: BAN(0.02, 0, 0.13), hidden: true },
+    banhcun: { zone: 'a', at: [A + 1.62, 0.05, -0.12], scale: 1.3, hidden: true },
+    nui1: { zone: 'b', model: 'nui', at: NUI(-0.76, 0, -0.05), off: ['bot', 'c1', 'c2', 'c3', 'c4'] },
+    nui2: { zone: 'b', model: 'nui', at: NUI(0.76, 0, -0.05), off: ['bot', 'c1', 'c2', 'c3', 'c4'] },
+    canuoc: { zone: 'b', at: NUI(-0.15, 0, -0.16) }, cagiam: { zone: 'b', at: NUI(0.2, 0, -0.16) },
+    tm1: { zone: 'b', model: 'thia', at: NUI(-0.19, 0.02, 0.2), rot: [0, -90, 0], scale: 1.1 }, tm2: { zone: 'b', model: 'thia', at: NUI(0.19, 0.02, 0.2), rot: [0, -90, 0], scale: 1.1 },
+    dongnuoc: { zone: 'b', at: NUI(-0.76, 0.69, -0.05), hidden: true }, donggiam: { zone: 'b', at: NUI(0.76, 0.69, -0.05), hidden: true },
+    binh: { zone: 'c', at: 'binh', hidden: true }, bongto: { zone: 'c', at: BI(0, 1.52, 0), hidden: true },
+    ...Object.fromEntries([1, 2, 3].flatMap((i) => [[`chua${i}`, { zone: 'c', at: BI(HX[i - 1], 0.77, 0.24), scale: 1.15, hidden: true }], [`khoi${i}`, { zone: 'c', at: BI(KX[i - 1], 0.30, 0.24), scale: 1.15, hidden: true }],
+      [`sp${i}`, { zone: 'c', model: 'sp', at: BI(KX[i - 1], 0.29, 0.26), scale: 1.5, hidden: true }], [`khi${i}`, { zone: 'c', model: 'khi', at: BI(KX[i - 1], 0.46, 0.24), hidden: true }]])
+      .map(([k, d]) => [k, k.startsWith('chua') ? { ...d, model: 'chua' } : k.startsWith('khoi') ? { ...d, model: 'khoi' } : d])),
+    khito: { zone: 'c', model: 'khi', at: BI(0, 0.72, 0.28), scale: 1.7, hidden: true },
+    dam: { zone: 'c', at: 'binh', hidden: true },
+  },
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['xuongRong', -15.35, 1.24, -7, 0.93], ['gioTao', -9.53, 1.4, 14, 1.17], ['xuongRong', -15.21, -2.07, -22, 1.04], ['chauHoa', -16, -1.15, -34, 1.08], ['xuongRong', -17, -0.7, -4, 1.11], ['xuongRong', -7.48, -2.17, -5, 0.93], ['chauHoa', -8.73, -2.54, -14, 0.98], ['xuongRong', -3.3, 1.25, 32, 1.14], ['gioTao', 3.26, 1.29, 11, 0.94], ['xuongRong', 9.87, 1.25, -13, 0.98], ['gioTao', 16.04, 1.32, 18, 1.12], ['xuongRong', 8.14, -0.62, 18, 0.95], ['xuongRong', 16.29, -0.83, -3, 1.07], ['gioTao', 17.29, -0.85, 20, 0.98], ['xuongRong', 7.2, -0.75, -32, 0.98]],
+  butterflies: [['Vang', -13.55, 1.03, -0.4, 0.55, 0.7], ['Hong', -10.45, 1.06, -0.2, 0.55, 0.8], ['Hong', -1.29, 0.91, -0.39, 0.55, 1], ['Vang', 2.07, 0.87, -0.41, 0.55, 1], ['Vang', 9.7, 1.25, -0.5, 0.55, 0.7], ['Xanh', 15.75, 1.25, -0.4, 0.55, 0.7]],
+  scenes: [
+    { id: 's1', title: 'Bốn chiếc lọ mất nhãn', zone: 'a', light: 'morning',
+      camera: { target: [A + 0.1, 1.16, -0.5], yaw: 0, pitch: 6, dist: 6.1, fov: 41 }, close: { target: [A + 0.3, 0.86, -0.5], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { colua: { x: A + 1.95, z: -1.4, yaw: -12 }, noi: { x: A - 0.75, z: -0.35, yaw: 15 }, com: { x: A + 1.45, z: -0.25, yaw: -35 }, doozie: { x: A - 1.45, z: -0.1, yaw: 35 }, cunbo: { x: A + 2.25, z: 0.12, yaw: -40 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Giữa ốc đảo đầy nắng có kho gia vị thơm lừng của cô Lụa. Sáng nay cả nhóm sang học làm dưa góp chua chua, ngọt ngọt.',
+          do: [['pose', 'colua', 'wave', [A + 1, 3]], ['delay', 1200, ['pose', 'com', 'wave', [A + 0.8, 3]]], ['delay', 2200, ['pose', 'noi', 'cheer', [A - 0.4, 3]]], ['delay', 2400, ['rattle', 1000]], ['delay', 3000, ['pose', 'doozie', 'wave', [A - 0.8, 3]]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Giấm có rồi, giờ thêm một thìa đường thôi! Ối, nắp tớ lại nhột... Khăn đâu, khăn đâu... hắt... hắt...',
+          do: [['pose', 'noi', 'pointAt', [A - 0.1, 0.8], true], ['delay', 2600, ['rattle', 1800]], ['delay', 2700, ['pose', 'noi', 'gasp', [A - 0.5, 3], true]], ['face', 'com', [A + 0.4, 1.6]]],
+          focus: { target: [A + 0.2, 0.84, -0.6], yaw: 0, pitch: 6, dist: 4.1, fov: 41, up: 0.05 } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Hắt-xì-cốc! Tớ quay đi và che khăn kỹ rồi, thế mà nắp bật tung, gió thổi bay hết nhãn. Bốn lọ trắng giống hệt nhau!',
+          focus: { target: [A + 0.2, 0.74, -0.7], yaw: 0, pitch: 7, dist: 3.7, fov: 41, up: 0.05 },
+          do: [['sneeze', [A - 1.6, 1.2]], ...ROI.map(([x, y, z, r], i) => ['delay', 900 + i * 90, ['put', `nhan${i + 1}`, [x, y, z], [-90, r, 0], 950, 0.45]]), ['delay', 1100, ['pose', 'com', 'gasp', [A + 0.9, 2]]], ['delay', 1100, ['pose', 'doozie', 'gasp', [A - 0.9, 2]]], ['delay', 2300, ['pose', 'noi', 'gasp', [A - 0.5, 3], true]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Bột trắng mịn thế này chắc là đường! Một thìa vào bát giấm nhé... Ơ, nó sủi! Nó phồng! Nó trào ra bàn rồi!',
+          focus: { target: [A + 0.12, 0.70, -1.0], yaw: 0, pitch: 11, dist: 3.1, fov: 40, up: 0.05 },
+          do: [...ROI.map(([x, y, z, r], i) => ['put', `nhan${i + 1}`, [x, y, z], [-90, r, 0], 0]), ['walk', 'noi', [A - 1.05, -0.75], [A - 0.4, 0.6], 1.4], ['walk', 'com', [A + 1.62, -0.3], [A + 0.9, 1.5], 1.2], ['delay', 700, ['pose', 'noi', 'reachTouch', [A - 0.2, 0.6], true]], ['put', 'thia', BAN(-0.6, 0.44, -0.12), [0, 180, 0], 700, 0.12], ['delay', 800, ['show', 'thia/bot']], ['delay', 1700, ['put', 'thia', BAN(-0.03, 0.30, 0.13), [0, 180, 0], 800, 0.1]], ['delay', 2600, ['turn', 'thia', [55, 180, 0], 300, [0, 180, 0]]], ['delay', 2850, ['hide', 'thia/bot']], ['delay', 2850, ['emit', 'dust', BAN(0.02, 0.2, 0.13), { n: 5 }]],
+            ['delay', 3300, ['put', 'thia', BAN(-0.32, 0.02, 0.24), [0, 180, 0], 600, 0.1]], ['delay', 3100, ['show', 'bat/bot']], ['delay', 3110, ['size', 'bat/bot', 1.12, 1500, 0.15]], ['delay', 3100, ['emit', 'bubbles', BAN(0.02, 0.2, 0.13), { ms: 4500, rate: 14, area: [0.12, 0.02, 0.1] }]], ['delay', 4300, ['show', 'bat/tran']], ['delay', 4310, ['size', 'bat/tran', 1, 1300, [0.8, 0.2, 0.8]]], ['delay', 4300, ['pose', 'noi', 'gasp', [A - 0.5, 2], true]], ['delay', 4400, ['rattle', 1400]], ['delay', 4200, ['pose', 'com', 'gasp', [A + 0.8, 2]]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Y như núi lửa! Tớ đoán trong núi có chú rồng đang ngủ. Giấm làm chú tỉnh giấc nên chú phun phì phì. Tớ vẽ liền đây!',
+          focus: KINH,
+          do: [['show', 'bat/bot'], ['show', 'bat/tran'], ['walk', 'noi', [A - 1.85, -0.12], [A - 2.0, 3], 2.2], ['walk', 'doozie', [A - 3.35, 0.0], [A - 2.7, 3], 2.4], ['delay', 1300, ['pose', 'noi', 'pointAt', [A - 2.4, 1.1], true]], ['delay', 1600, ['kinh', 've']]] },
+        { voice: 'colua', speaker: 'Cô Lụa', text: 'Lọ đó là muối nở, không phải đường! Bột không có nhãn thì đừng nếm, cũng đừng đổ bừa. Còn chú rồng ấy à? Ra bãi cát thử là biết!',
+          do: [['walk', 'com', [A + 0.2, 0.05], [A + 0.4, 3], 1.6], ['walk', 'colua', [A + 1.15, -0.4], [A + 0.9, 3], 1.4], ['delay', 1200, ['pose', 'colua', 'wave', [A + 0.9, 3], true]], ['walk', 'noi', [A - 0.75, 0.15], [A - 0.4, 3], 1.5], ['delay', 1500, ['pose', 'noi', 'cheer', [A - 0.4, 3]]], ['delay', 3400, ['pose', 'com', 'cheer', [A + 0.4, 3]]]] },
+      ] },
+    { id: 's2', title: 'Hai ngọn núi cát', zone: 'b', light: 'day',
+      camera: { target: [B, 1.12, -0.6], yaw: 0, pitch: 6, dist: 6.1, fov: 41 }, close: { target: [B, 0.86, -0.6], yaw: 0, pitch: 7, dist: 4.3, fov: 41 },
+      startActors: { colua: { x: B - 1.95, z: -1.4, yaw: 20 }, com: { x: B - 2.05, z: -0.3, yaw: 40 }, noi: { x: B - 2.8, z: 0.05, yaw: 40 }, doozie: { x: B + 1.95, z: -0.35, yaw: -40 }, cunbo: { x: B + 2.7, z: 0.1, yaw: -40 } },
+      beats: [
+        { voice: 'colua', speaker: 'Cô Lụa', text: 'Hai ngọn núi cát to bằng nhau, chai nào cũng có một giọt màu đỏ. Giấm bắn vào mắt thì rát, nên cô đeo kính và cô rót nhé!',
+          // cô vòng ra sau bàn theo hai chặng thẳng (bộ tìm đường chung không vòng qua góc bàn dài)
+          do: [['walk', 'colua', [B - 1.92, -2.2], [B, -2.2], 1.5], ['delay', 850, ['walk', 'colua', [B + 0.02, -2.14], [B, 3], 1.6]], ['delay', 3000, ['pose', 'colua', 'wave', [B, 3], true]], ['delay', 600, ['pose', 'com', 'wave', [B - 1, 2]]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Muốn công bằng thì mọi thứ phải y như nhau. Bé cho vào mỗi ngọn núi một thìa muối nở bằng nhau nhé!',
+          do: [['pose', 'doozie', 'pointAt', [B + 1.2, 0.7], true], ['pose', 'colua', 'clap', [B, 3]]],
+          interactive: { type: 'drag', hint: '👆 Kéo mỗi thìa lên một miệng núi', focus: BANCAT, settleMs: 1300,
+            items: [1, 2].map((i) => ({ prop: `tm${i}`, to: { at: `nui${i}`, d: [0, 0.545, 0.03] }, rot: [0, -90, 0], size: 76, do: [['turn', `tm${i}`, [0, -90, 65], 300, [0, -90, 0]], ['delay', 220, ['hide', `tm${i}/bot`]], ['delay', 220, ['emit', 'dust', { at: `nui${i}`, d: [0, 0.52, 0] }, { n: 4 }]], ['delay', 900, ['hide', `tm${i}`]]] })),
+            onDone: [['hide', 'tm1'], ['hide', 'tm2']], doneText: '🥄 Một thìa, một thìa: bằng nhau!' } },
+        { voice: 'colua', speaker: 'Cô Lụa', text: 'Chỉ khác một điều thôi: núi bên này nhận nước, núi bên kia nhận giấm. Nước trước nhé! Bé chạm vào ca nước để cô rót.',
+          do: [['hide', 'tm1'], ['hide', 'tm2'], ['pose', 'colua', 'reachTouch', [B - 0.2, -1.0], true]],
+          interactive: { type: 'tap', hint: '👆 Chạm vào ca nước', focus: BANCAT, settleMs: 3600,
+            targets: [{ at: { at: 'canuoc', d: [0, 0.13, 0] }, size: 100, do: [['put', 'canuoc', { at: 'nui1', d: [-0.28, 0.69, 0] }, null, 700, 0.1], ['delay', 720, ['turn', 'canuoc', [0, 0, -70], 420, [0, 0, 0]]], ['delay', 1150, ['show', 'dongnuoc']], ['delay', 1200, ['emit', 'drops', { at: 'nui1', d: [0, 0.5, 0] }, { ms: 1300, rate: 6 }]], ['delay', 2600, ['hide', 'dongnuoc']], ['delay', 2600, ['turn', 'canuoc', [0, 0, 0], 350, [0, 0, -70]]], ['delay', 3000, ['put', 'canuoc', NUI(-0.15, 0, -0.16), null, 600, 0.08]], ['delay', 2700, ['emit', 'bubbles', { at: 'nui1', d: [0, 0.5, 0] }, { n: 3 }]]] }],
+            doneText: '🤫 Gần như im re, núi chẳng phun gì!' } },
+        { voice: 'com', speaker: 'Cốm', text: 'Giờ tới giấm, nhiều bằng nước lúc nãy. Bé giữ nút cho cô rót từ từ, tới vạch xanh thì buông tay ngay nhé!',
+          do: [['hide', 'dongnuoc'], ['put', 'canuoc', NUI(-0.15, 0, -0.16), [0, 0, 0], 0], ['put', 'cagiam', { at: 'nui2', d: [-0.28, 0.69, 0] }, [0, 0, 0], 800, 0.1], ['pose', 'colua', 'reachTouch', [B + 0.3, -1.2]], ['pose', 'com', 'pointAt', [B - 1.2, 0.8], true]],
+          interactive: { type: 'hold', label: '💧 Rót', hint: '👇 Giữ rồi buông ở vạch xanh', window: [0.55, 0.82], ms: 3300, focus: BANCAT, early: '🙂 Còn ít giấm quá, giữ lâu thêm chút nhé!', late: '😮 Nhiều hơn ca nước rồi, thử lại nào!',
+            during: [['emit', 'bubbles', { at: 'nui2', d: [0, 0.5, 0.02] }, { n: 2 }]], steps: [{ at: 0.04, do: [['turn', 'cagiam', [0, 0, -70], 260, [0, 0, 0]], ['delay', 240, ['show', 'donggiam']]] }],
+            onDone: [['hide', 'donggiam'], ['turn', 'cagiam', [0, 0, 0], 350, [0, 0, -70]], ['delay', 400, ['put', 'cagiam', NUI(0.2, 0, -0.16), [0, 0, 0], 600, 0.08]], ['show', 'nui2/bot'], ['size', 'nui2/bot', 1.35, 800, 0.15], ['emit', 'bubbles', { at: 'nui2', d: [0, 0.6, 0.02] }, { ms: 4200, rate: 26, area: [0.07, 0.02, 0.05] }],
+              ...['c1', 'c4', 'c2', 'c3'].flatMap((c, i) => [['delay', 350 + i * 220, ['show', `nui2/${c}`]], ['delay', 355 + i * 220, ['size', `nui2/${c}`, 1, 1500, 0.08]]]), ['delay', 700, ['pose', 'colua', 'cheer', [B, 3]]], ['delay', 600, ['pose', 'com', 'gasp', [B - 1, 1.5]]], ['delay', 600, ['pose', 'doozie', 'cheer', [B + 1, 2]]]], doneText: '🌋 Phì phì! Bọt trào xuống tận chân núi!' } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Rồng tỉnh rồi, phun phì phì kìa! Ơ... mà sao bọt lại im rồi? Rồng ngủ tiếp nhanh thế cơ à?',
+          do: [['hide', 'donggiam'], ['put', 'cagiam', NUI(0.2, 0, -0.16), [0, 0, 0], 0], ['show', 'nui2/bot'], ...['c1', 'c2', 'c3', 'c4'].map((c) => ['show', `nui2/${c}`]), ['size', 'nui2/bot', 0.45, 2600, 1.35], ['walk', 'noi', [B, 0.3], [B, 3], 1.9], ['delay', 1700, ['pose', 'noi', 'cheer', [B, 3], true]], ['delay', 3600, ['pose', 'noi', 'gasp', [B + 0.2, 2.5], true]], ['delay', 1500, ['rattle', 1100]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Mình chỉ đổi nước thành giấm mà khác hẳn nhau! Vậy trong đám bọt có gì nhỉ? Nồi ơi, mở nắp cho cả nhà xem hình thật to nhé!',
+          do: [['size', 'nui2/bot', 0.45, 0], ['walk', 'doozie', [B + 1.85, 0.05], [B + 1.2, 3], 1.5], ['delay', 900, ['pose', 'doozie', 'wave', [B + 1.2, 3], true]], ['delay', 2600, ['pose', 'noi', 'cheer', [B, 3]]], ['walk', 'colua', [B + 1.92, -2.18], [B + 3, -2.18], 1.4], ['delay', 1700, ['walk', 'colua', [B + 1.95, -1.4], [B + 1.6, 3], 1.4]]],
+          focus: { target: [B + 0.35, 0.84, -0.6], yaw: 0, pitch: 7, dist: 4.4, fov: 41, up: 0.05 } },
+      ] },
+    { id: 's3', title: 'Xưởng bong bóng khổng lồ', zone: 'c', light: 'dusk',
+      camera: { target: [C, 1.36, -0.8], yaw: 0, pitch: 5, dist: 6.2, fov: 41 }, close: { target: [C, 1.06, -0.8], yaw: 0, pitch: 5, dist: 4.8, fov: 41 },
+      startActors: { noi: { x: C, z: 0.14, yaw: 0 }, com: { x: C - 1.42, z: -1.05, yaw: 25 }, doozie: { x: C + 1.55, z: -0.85, yaw: -25 }, cunbo: { x: C - 2.95, z: 0.25, yaw: 40 }, colua: { x: C + 2.2, z: -1.35, yaw: -20 } },
+      setup: SANG,
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Tới xưởng bong bóng rồi! Hơi nước ơi, phóng to giọt giấm và muối nở lên nào. Lốc cốc, lốc cốc, to lên nào!',
+          do: [['pose', 'noi', 'cheer', [C, 3], true], ['rattle', 1300], ['delay', 1300, ['lid', 1, 350]], ['delay', 1400, ['emit', 'steam', 'noi/top', { ms: 2600, rate: 26 }]], ['delay', 1700, ['emit', 'steam', BI(0, 0.6, 0.2), { ms: 1800, rate: 30, area: [0.7, 0.4, 0.3] }]],
+            ['size', 'binh', 0.05, 0], ['delay', 2100, ['show', 'binh']], ['delay', 2150, ['size', 'binh', 1, 1100, 0.05]], ['size', 'bongto/bong', S[0], 0], ['delay', 3300, ['show', 'bongto']],
+            ...[1, 2, 3].flatMap((i) => ['chua', 'khoi'].flatMap((k, j) => [['delay', 3300 + i * 120 + j * 200, ['show', k + i]], ['delay', 3310 + i * 120 + j * 200, ['size', k + i, 1, 420, 0.1]]])), ['delay', 3500, ['fx', BI(0, 1.4, 0.4)]], ['delay', 3600, ['pose', 'com', 'gasp', [C - 1, 1.4]]], ['delay', 3600, ['pose', 'doozie', 'gasp', [C + 1, 1.6]]], ['delay', 4400, ['lid', 0, 500]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Đây là hình vẽ cho dễ hiểu thôi nhé. Hạt vàng là giấm, chất chua, cầm viên bi trắng. Khối xanh là muối nở, ôm quả bóng còn xẹp lép.',
+          focus: { ...TO, target: [C - 0.1, 0.98, -1.4], dist: 3.7, up: 0.05 },
+          do: [['walk', 'noi', [C - 1.98, -0.45], [C - 1.0, 2.5], 2.4], ['delay', 500, ['pose', 'com', 'pointAt', [C - 0.9, 0.8], true]], ['delay', 2600, ['emit', 'sparkle', 'chua2', { n: 6 }]], ['delay', 5200, ['emit', 'sparkle', 'khoi2', { n: 6 }]]] },
+        { voice: 'colua', speaker: 'Cô Lụa', text: 'Bé đưa từng hạt giấm xuống chạm khối muối nở nhé. Viên bi trắng chuyền sang tay nhau, rồi con xem cái gì bay lên!',
+          do: [['pose', 'colua', 'pointAt', [C + 1.1, 0.2], true]],
+          interactive: { type: 'drag', seq: true, hint: '👆 Kéo hạt vàng chạm khối xanh', focus: TO, settleMs: 3400,
+            items: [1, 2, 3].map((i) => ({ prop: `chua${i}`, to: { at: `khoi${i}`, d: [-0.02, 0.2, 0.04] }, size: 66, goalSize: 60, do: phanUng(i, [S[i - 1], S[i]]) })), doneText: '🎈 Khí bay lên, bóng phồng dần!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Hai bạn gặp nhau thì đổi thành ba thứ: nước, một chút muối tan trong nước, và khí các-bô-níc. Khí nhẹ nhàng nổi lên, thổi phồng quả bóng!',
+          focus: { ...TO, target: [C + 0.1, 0.98, -1.4], dist: 3.7, up: 0.05 },
+          do: [...daXong, ['show', 'sp1'], ['show', 'sp2'], ['show', 'sp3'], ['size', 'bongto/bong', S[3], 0], ['delay', 200, ['pose', 'doozie', 'pointAt', [C + 1.0, 0.9], true]], ['delay', 1200, ['show', 'khito']], ['delay', 1210, ['size', 'khito', 1, 700, 0.2]], ['delay', 1900, ['emit', 'bubbles', BI(0, 0.6, 0.2), { ms: 3500, rate: 9, area: [0.4, 0.1, 0.1] }]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Trong bình còn bao nhiêu hạt tí hon chưa gặp nhau kìa! Bé khuấy lên cho các bạn ấy gặp nhau, gom khí đầy quả bóng nhé!',
+          do: [...daXong, ['hide', 'khito'], ['hide', 'sp1'], ['hide', 'sp2'], ['hide', 'sp3'], ['size', 'bongto/bong', S[3], 0], ['show', 'dam'], ['size', 'dam', 1, 500, 0.3], ['pose', 'com', 'pointAt', [C - 0.9, 0.8], true]],
+          interactive: { type: 'swipe', hint: '👆 Vuốt qua lại để khuấy bình', at: BI(0, 0.6, 0.3), size: 210, need: 1300, focus: TO, settleMs: 1800, drive: [['turn', 'dam', [0, 300, 0], [0, 0, 0]], ['size', 'bongto/bong', S[4], S[3]]],
+            during: [['emit', 'bubbles', BI(0, 0.8, 0.2), { n: 7, area: [0.4, 0.25, 0.15] }]], duringMs: 160, steps: [[0.25, 'd1'], [0.5, 'd3'], [0.75, 'd2'], [0.96, 'd4']].map(([at, d]) => ({ at, do: [['hide', `dam/${d}`], ['emit', 'sparkle', BI(0, 0.6, 0.3), { n: 6, area: [0.35, 0.2, 0.05] }]] })),
+            onDone: [['hide', 'dam'], ['size', 'bongto/bong', S[4], 0], ['focus', RONG], ['delay', 700, ['fx', BI(0, 2.0, 0.4)]], ['pose', 'doozie', 'cheer', [C + 1, 3]]], doneText: '🎈 Bóng căng tròn! Hết hạt giấm, hết sủi!' } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'À, hết giấm thì hết sủi, chứ có ai ngủ đâu! Là khí các-bô-níc phun phì phì. Tớ đoán chưa trúng rồi, về sửa hình thôi!',
+          do: [['hide', 'dam'], ['hide', 'khito'], ['size', 'bongto/bong', S[4], 0], ['walk', 'noi', [C, 0.22], [C, 3], 1.9], ['delay', 1500, ['pose', 'noi', 'cheer', [C, 3], true]], ['delay', 700, ['rattle', 1100]], ['pose', 'com', 'clap', [C - 1.2, 3]], ['pose', 'doozie', 'cheer', [C + 1.4, 3]], ['pose', 'colua', 'clap', [C + 1.2, 3]], ['delay', 1200, ['emit', 'bubbles', BI(0, 0.7, 0.2), { n: 3 }]]], focus: { ...RONG, target: [C, 1.02, -1.2], dist: 5.3, up: 0.05 } },
+      ] },
+    { id: 's4', title: 'Mỗi lọ một chiếc nhãn', zone: 'a', light: 'day',
+      camera: { target: [A + 0.1, 1.08, -0.4], yaw: 0, pitch: 6, dist: 5.8, fov: 41 }, close: { target: [A + 0.3, 0.84, -0.4], yaw: 0, pitch: 6, dist: 4.3, fov: 41 },
+      startActors: { colua: { x: A + 1.95, z: -1.4, yaw: -12 }, noi: { x: A - 1.98, z: -0.16, yaw: -10 }, doozie: { x: A - 3.35, z: 0.0, yaw: 30 }, com: { x: A - 0.95, z: -0.15, yaw: 20 }, cunbo: { x: A + 1.9, z: 0.1, yaw: -35 } },
+      setup: [['hide', 'bat'], ['hide', 'chaigiam'], ['hide', 'thia'], ['hide', 'rau'], ...[1, 2, 3, 4].map((i) => ['show', `lo${i}/day`]), ...CHO.map((p, i) => ['put', `nhan${i + 1}`, p, [-34, 0, 0], 0])],
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Kính Mờ Bếp ơi, tớ về rồi đây! Bé lau lớp hơi nước giúp tớ, xem ai phun phì phì trong núi lửa nhé!',
+          focus: KINH, do: [['pose', 'noi', 'pointAt', [A - 2.4, 1.1], true], ['face', 'doozie', [A - 2.8, 2.5]]],
+          interactive: { type: 'erase', doneText: '🎈 Không phải rồng, là khí các-bô-níc!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Rõ rồi nhé: chất chua gặp muối nở thì sinh ra khí các-bô-níc. Khí làm bọt trào lên. Hết một trong hai thứ là bọt thôi sủi.',
+          focus: { ...KINH, dist: 2.7 }, do: [['kinh', 'ro'], ['pose', 'doozie', 'pointAt', [A - 2.7, 1.0], true], ['pose', 'noi', 'clap', [A - 1.9, 3]]] },
+        { voice: 'colua', speaker: 'Cô Lụa', text: 'Cô nhớ từng lọ nên đã buộc dây màu. Bé dán nhãn cùng màu giúp cô nhé! Muối nở và bột nở là hai thứ khác nhau, đừng dùng lẫn.',
+          do: [['kinh', 'ro'], ['pose', 'colua', 'pointAt', [A + 1.3, -0.4], true], ['walk', 'com', [A - 1.05, -0.75], [A - 0.4, 1.2], 1.2], ['walk', 'noi', [A - 1.6, 0.2], [A - 0.8, 3], 1.4]],
+          interactive: { type: 'drag', hint: '👆 Nhãn màu nào dán lọ dây màu đó', focus: { target: [A + 0.42, 0.68, -1.3], yaw: 0, pitch: 16, dist: 2.2, fov: 40 }, settleMs: 900,
+            items: [0, 1, 2, 3].map((i) => ({ prop: `nhan${i + 1}`, to: nhanTren(i), rot: [0, 0, 0], size: 72, goalSize: 60, do: [['emit', 'sparkle', nhanTren(i), { n: 5 }]] })), doneText: '🏷️ Lọ nào cũng có tên rồi!' } },
+        { voice: 'cunbo', speaker: 'Cún Bơ', text: 'Gâu! Bơ có khúc xương bánh riêng, không ăn đồ chua đâu. Đố bé nhé: gặp lọ bột trắng không có nhãn thì mình làm gì?',
+          do: [...[0, 1, 2, 3].map((i) => ['put', `nhan${i + 1}`, nhanTren(i), [0, 0, 0], 0]), ['show', 'banhcun'], ['walk', 'cunbo', [A + 1.15, 0.12], [A + 0.9, 3], 1.7], ['delay', 1200, ['pose', 'cunbo', 'wave', [A + 0.9, 3], true]]],
+          interactive: { type: 'pick', hint: '🔎 Lọ không có nhãn thì...', options: ['Nếm thử xem sao', 'Hỏi người lớn'], answer: 1, wrong: '🤔 Nếm bột lạ có thể đau bụng đấy. Chọn lại nhé!', doneText: '🙋 Đúng rồi! Hỏi người lớn, đọc nhãn rồi mới dùng!' } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Lần này Nồi đọc nhãn thật kỹ, múc đúng lọ đường. Dưa góp xong rồi! Bé trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp núi lửa nhé!',
+          do: [['show', 'duagop'], ['show', 'chaigiam'], ['delay', 500, ['emit', 'sparkle', { at: 'duagop', d: [0, 0.18, 0] }, { n: 12 }]], ['pose', 'com', 'cheer', [A - 0.6, 4]], ['pose', 'colua', 'clap', [A + 1.4, 4]], ['pose', 'noi', 'cheer', [A - 1.2, 4]], ['pose', 'doozie', 'cheer', [A - 2.6, 4]]],
+          interactive: { type: 'quiz', questions: [
+            { q: 'Giấm gặp muối nở thì sinh ra khí gì?', options: ['Khí các-bô-níc', 'Hơi thở của rồng', 'Khói bếp'], answer: 0, praise: '🎉 Đúng rồi! Khí các-bô-níc thổi phồng quả bóng!', hint: 'Nhớ bong bóng có một viên đen và hai viên đỏ nhé!' },
+            { q: 'Vì sao núi lửa sủi một lúc rồi im?', options: ['Vì núi lửa buồn ngủ', 'Vì cát đè lên bọt', 'Vì hết giấm hoặc hết muối nở'], answer: 2, praise: '🎉 Giỏi lắm! Hết một thứ là hết sủi ngay!', hint: 'Nhớ chiếc bình khổng lồ khi không còn hạt vàng nào nhé!' } ] } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Dưới nắp tớ lại nhột nhột rồi, che khăn sẵn cho chắc! Hẹn bé chương sau, gặp một thứ nước tím biết đổi màu nhé!',
+          do: [['show', 'duagop'], ['show', 'chaigiam'], ['walk', 'com', [A - 1.42, -0.1], [A - 1.0, 3], 1.4], ['walk', 'noi', [A - 0.72, 0.12], [A - 0.3, 3], 1.6], ['delay', 900, ['rattle', 1300]], ['delay', 2400, ['pose', 'noi', 'cheer', [A - 0.3, 3], true]], ['delay', 900, ['pose', 'com', 'clap', [A - 1.0, 3]]], ['pose', 'cunbo', 'cheer', [A + 0.9, 3]], ['delay', 1500, ['fx', [A + 0.2, 1.4, 0.3]]], ['delay', 1600, ['emit', 'confetti', [A + 0.2, 1.9, 0.1], { n: 26, area: [0.9, 0.1, 0.2] }]]] },
+      ] },
+  ],
+};

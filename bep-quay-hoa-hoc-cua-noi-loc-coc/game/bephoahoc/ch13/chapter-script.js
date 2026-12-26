@@ -1,0 +1,151 @@
+// Chương 13 · Mật ong ngàn năm không hỏng (rất ít nước, nhiều đường, hơi chua, đậy kín nên vi khuẩn không lớn lên được). Nguồn: facts/ch13.md
+// Ba khu trên một lối cát: a nhà mật giữa đồng hoa (x -12,5) · b kho hũ Ai Cập ngày xưa bên sông (x 0) · c vườn hũ mật khổng lồ (x 12,5)
+const A = -12.5, B = 0, C = 12.5;
+const ban = (x, y, z) => ({ at: 'ban', d: [x, y, z] }), kho = (x, y, z) => ({ at: 'bankho', d: [x, y, z] }), to = (x, y, z) => ({ at: 'to', d: [x, y, z] }), hu = (x, y, z) => ({ at: 'mohu', d: [x, y, z] });
+const KINH = { target: [A - 2.92, 0.70, -0.6], yaw: 0, pitch: 5, dist: 2.95, fov: 40, up: 0.05 };
+const TO = { target: [A + 3.72, 0.90, -1.0], yaw: 0, pitch: 6, dist: 2.35, fov: 41 };
+const KHO = { target: [B + 0.1, 0.99, -1.2], yaw: 0, pitch: 12, dist: 2.4, fov: 41 };
+const TRONG = { target: [C, 0.74, -1.15], yaw: 0, pitch: 5, dist: 2.3, fov: 41 };
+const NAP = { target: [C + 0.6, 0.74, -1.1], yaw: 0, pitch: 7, dist: 4.15, fov: 41 };
+const ONG = [1, 2, 3, 4], S = 1.25;   // S: cỡ hai hũ gốm và nắp
+const quat = (ms) => ONG.flatMap((k) => [['turn', `ong${k}/ca`, [0, 0, -26], ms, [0, 0, 22]], ['turn', `ong${k}/cb`, [0, 0, 26], ms, [0, 0, -22]]]);
+const SAP = [1, 2, 3, 4, 5, 6, 7];
+const VK = { 1: -0.53, 2: 0, 3: 0.53 }, vkAt = (k, dy = 0) => hu(VK[k], 0.33 + dy, 0.35);
+const NGU = (k, s = [0.8, 0.68, 0.82], ms = 0) => [['hide', `vk${k}/mo`], ['show', `vk${k}/ngu`], ['show', `vk${k}/zzz`], ['size', `vk${k}`, s, ms]];
+const THUC = (k, s, ms) => [['show', `vk${k}/mo`], ['hide', `vk${k}/ngu`], ['hide', `vk${k}/zzz`], ['size', `vk${k}`, s, ms]];
+const xin = (k) => [['put', `vk${k}`, vkAt(k, 0.06), null, 380], ['delay', 420, ['turn', `hu/c${k}`, [0, 0, 7], 130, [0, 0, 0]]], ['delay', 560, ['turn', `hu/c${k}`, [0, 0, -7], 180, [0, 0, 7]]], ['delay', 750, ['turn', `hu/c${k}`, [0, 0, 0], 150, [0, 0, -7]]], ['delay', 950, ['put', `vk${k}`, vkAt(k), null, 420]], ['delay', 1000, ['turn', `vk${k}`, [0, 0, 9], 160, [0, 0, 0]]], ['delay', 1170, ['turn', `vk${k}`, [0, 0, 0], 220, [0, 0, 9]]]];
+const NUOCRA = [['show', 'giotra'], ['show', 'giotra/g1'], ['show', 'giotra/g2'], ['show', 'giotra/g3'], ['move', 'giotra/g1', [-0.268, -0.02, -0.12], 0], ['move', 'giotra/g2', [0.268, -0.02, -0.12], 0], ['move', 'giotra/g3', [-0.268, 0.085, -0.12], 0], ['size', 'giotra/g1', 1, 0], ['size', 'giotra/g2', 1, 0], ['size', 'giotra/g3', 1, 0]];
+const HUB = [['hide', 'hub/mat'], ['show', 'hub/loang']], BOT = [...HUB, ['show', 'hub/bot'], ['show', 'hub/tran'], ['size', 'hub/bot', 1, 0], ['size', 'hub/tran', 1, 0]];
+const NAPXANH = ['put', 'nap', { at: 'hua', d: [0, 0.35, 0] }, [0, 0, 0], 0], BINH = ['put', 'binhnuoc', kho(-0.02, 0, -0.2), [0, 0, 0], 0];
+export const CHAPTER_SCRIPT = {
+  n: 13, id: 'bephoahoc-ch13', v: 1, icon: '🍯', title: 'Mật ong ngàn năm không hỏng',
+  lesson: 'Mật ong rất ít nước, nhiều đường, hơi chua nên vi khuẩn không lớn lên được. Nhớ đậy nắp kín. Em bé dưới một tuổi chưa ăn mật ong nhé!',
+  cast: [['comat', 'Cô Mật', 1.14], ['bachu', 'Bác Hũ', 1.14]],
+  props: {
+    banhmoc: { zone: 'a', at: ban(-0.42, 0, 0.08), rot: [0, 6, 0], scale: 1.15 },
+    humat: { zone: 'a', at: ban(0.56, 0, 0.04), rot: [0, -8, 0], scale: 1.15 },
+    tamong: { zone: 'a', at: 'to', off: ['sap1', 'sap2', 'sap3', 'sap4', 'sap5', 'sap6', 'sap7'] },
+    ong1: { zone: 'a', model: 'ongmau', at: to(-0.44, 1.17, 0.13), rot: [0, 0, -24] }, ong2: { zone: 'a', model: 'ongmau', at: to(0.44, 1.17, 0.13), rot: [0, 0, 24] },
+    ong3: { zone: 'a', model: 'ongmau', at: to(-0.44, 0.47, 0.13), rot: [0, 0, 18] }, ong4: { zone: 'a', model: 'ongmau', at: to(0.44, 0.47, 0.13), rot: [0, 0, -18] },
+    dan1: { zone: 'a', model: 'dan', at: [A - 4.4, 1.35, -1.5], scale: 1.3 }, dan2: { zone: 'a', model: 'dan', at: [A + 5.2, 1.5, -2.2], scale: 1.3 },
+    banhmoi: { zone: 'a', at: ban(0, 0, 0.1), scale: 1.2, hidden: true, off: ['mat'] }, que: { zone: 'a', at: ban(0.02, 0.48, 0.07), rot: [0, 0, -30], scale: 1.25, hidden: true }, soi: { zone: 'a', at: ban(0.02, 0.465, 0.07), scale: [1.3, 0.9, 1.3], hidden: true },
+    banhcun: { zone: 'a', at: [A + 1.55, 0.02, 0.42], hidden: true },
+    hua: { zone: 'b', at: kho(-0.5, 0, 0.04), scale: S, off: ['loang', 'bot', 'tran'] }, hub: { zone: 'b', at: kho(0.5, 0, 0.04), scale: S, off: ['loang', 'bot', 'tran'] },
+    nap: { zone: 'b', at: kho(0, 0, 0.17), scale: S }, binhnuoc: { zone: 'b', at: kho(-0.02, 0, -0.2), scale: 1.2 }, dongnuoc: { zone: 'b', at: kho(0.465, 0.64, 0.04), scale: 1.5, hidden: true },
+    vongngay: { zone: 'b', at: 'lich', scale: 0.84 },
+    hu: { zone: 'c', at: 'mohu', hidden: true }, naplon: { zone: 'c', at: hu(0, 1.29, 0), hidden: true },
+    vk1: { zone: 'c', at: vkAt(1), hidden: true, off: ['ngu', 'zzz'] }, vk2: { zone: 'c', at: vkAt(2), hidden: true, off: ['ngu', 'zzz'] }, vk3: { zone: 'c', at: vkAt(3), hidden: true, off: ['ngu', 'zzz'] },
+    giotra: { zone: 'c', at: hu(0, 0.272, 0.56), hidden: true }, giottren: { zone: 'c', at: hu(0, 1.10, 0), hidden: true },
+  },
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['tulip', -16.28, 1.26, -21, 1.09], ['camTuCau', -9.19, 1.29, -39, 0.95], ['chauHoa', -17.17, -0.79, -25, 1.06], ['huongDuong', -15.69, -2.67, -24, 0.97], ['tho', -15.1, -1.25, -33, 1.15], ['tho', -7.62, -2.67, 28, 0.96], ['chauHoa', -3.5, 1.32, 12, 1.05], ['tulip', 3.7, 1.3, -10, 1.05], ['camTuCau', 8.6, 1.3, 15, 1], ['chauHoa', 16.4, 1.32, -12, 1.1], ['tulip', 9.3, -0.4, 8, 0.95]],
+  butterflies: [['Vang', -17.6, 1.1, -0.9, 0.5, 0.9], ['Hong', -8.0, 1.15, -1.7, 0.4, 0.8], ['Hong', -5.2, 1.1, -0.6, 0.5, 0.8], ['Vang', 4.7, 1.15, -0.8, 0.5, 1], ['Vang', 7.7, 1.25, -1.0, 0.45, 0.9], ['Xanh', 17.6, 1.25, -1.1, 0.45, 1]],
+  scenes: [
+    { id: 's1', title: 'Bánh mọc râu, mật vẫn thơm', zone: 'a', light: 'day', glassYaw: 6,
+      camera: { target: [A + 0.3, 1.1, -0.5], yaw: 0, pitch: 6, dist: 6.0, fov: 41 }, close: { target: [A + 0.3, 0.86, -0.5], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      setup: [['spin', 'dan1/vong', 'y', 42], ['spin', 'dan2/vong', 'y', -36]],
+      startActors: { comat: { x: A + 1.8, z: -1.1, yaw: -20 }, com: { x: A + 2.75, z: 0.16, yaw: -25 }, noi: { x: A - 0.8, z: -0.28, yaw: 10 }, doozie: { x: A - 1.6, z: -0.3, yaw: 25 }, cunbo: { x: A + 3.45, z: 0.25, yaw: -30 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Cô Mật nuôi ong giữa đồng hoa thơm ngát. Sáng nay cả nhóm sang nhà cô, háo hức chờ món bánh mì phết mật ong.',
+          do: [['delay', 500, ['pose', 'comat', 'wave', [A + 1.6, 3]]], ['delay', 1500, ['pose', 'com', 'wave', [A + 1.2, 3]]], ['delay', 2300, ['pose', 'noi', 'cheer', [A - 0.5, 3]]], ['delay', 2400, ['rattle', 900]], ['delay', 3000, ['pose', 'cunbo', 'cheer', [A + 2, 3]]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Tớ có ổ bánh để dành năm ngày rồi đây! Ơ kìa, sao nó mọc râu xanh lè thế này? Cháu chào ông cụ bánh mì ạ!',
+          focus: { target: [A - 0.35, 0.80, -0.9], yaw: 0, pitch: 9, dist: 3.1, fov: 41 },
+          do: [['delay', 700, ['pose', 'noi', 'cheer', [A - 0.6, 3], true]], ['delay', 2500, ['pose', 'noi', 'gasp', [A - 0.7, 3], true]], ['delay', 2600, ['rattle', 1300]], ['delay', 2700, ['turn', 'banhmoc', [0, 6, 7], 200, [0, 6, 0]]], ['delay', 2920, ['turn', 'banhmoc', [0, 6, -7], 260, [0, 6, 7]]], ['delay', 3200, ['turn', 'banhmoc', [0, 6, 0], 240, [0, 6, -7]]], ['delay', 2800, ['pose', 'com', 'gasp', [A + 2.2, 3]]]] },
+        { voice: 'comat', speaker: 'Cô Mật', text: 'Bánh mốc thì mình bỏ, không ăn nhé. Còn hũ mật này cô cất từ hè năm ngoái, đậy thật kín, vẫn vàng óng và thơm lừng!',
+          focus: { target: [A + 1.45, 0.86, -0.9], yaw: 0, pitch: 9, dist: 3.2, fov: 41, up: 0.05 },
+          do: [['walk', 'doozie', [A - 3.72, -0.15], [A - 3.0, 2], 1.6], ['delay', 1900, ['pose', 'comat', 'reachTouch', [A + 1.0, -0.6], true]], ['delay', 2200, ['move', 'humat/nap', [0, 0.14, 0], 450, [0, 0, 0]]], ['delay', 2700, ['move', 'humat/nap', [-0.31, -0.27, 0.05], 600, [0, 0.14, 0]]], ['delay', 2900, ['emit', 'sparkle', ban(0.56, 0.36, 0.05), { n: 14 }]], ['delay', 3000, ['emit', 'hearts', ban(0.56, 0.4, 0.05), { n: 5 }]], ['delay', 3300, ['pose', 'comat', 'cheer', [A + 1.6, 3], true]], ['delay', 3400, ['pose', 'com', 'clap', [A + 2.0, 3]]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Bánh năm ngày đã hỏng, mật một năm vẫn thơm! Tớ biết rồi, hũ mật có bùa phép canh gác. Tớ vẽ lên Kính Mờ Bếp liền đây!',
+          focus: KINH, do: [['hide', 'banhmoc'], ['walk', 'noi', [A - 2.16, -0.22], [A - 2.4, 3], 1.7], ['walk', 'com', [A + 1.2, 0.05], [A + 1.2, 3], 1.7], ['walk', 'cunbo', [A + 1.85, 0.3], [A + 1.8, 3], 1.7], ['delay', 1300, ['pose', 'noi', 'pointAt', [A - 2.85, 0.8], true]], ['delay', 1500, ['kinh', 've']], ['delay', 3000, ['rattle', 800]]] },
+        { voice: 'comat', speaker: 'Cô Mật', text: 'Cô thì thấy các bạn ong chăm lắm. Mật hoa mới về loãng như nước, ong quạt cánh mãi cho nước bay bớt. Bé vuốt để quạt giúp nhé!',
+          do: [['walk', 'comat', [A + 2.88, -0.95], [A + 3.0, 3], 1.6], ['delay', 1300, ['pose', 'comat', 'pointAt', [A + 3.5, 0.2], true]], ...quat(260)],
+          interactive: { type: 'swipe', hint: '👆 Vuốt qua lại cho ong quạt cánh', at: to(0, 0.82, 0.1), size: 210, need: 1500, helpMs: 3000, focus: TO,
+            drive: [['fade', 'tamong/nhat', 0, 1]], during: [...quat(110), ['delay', 120, ['emit', 'steam', to(0, 0.95, 0.2), { n: 2 }]]], duringMs: 240,
+            steps: [{ at: 0.3, do: [['emit', 'steam', to(-0.1, 0.8, 0.2), { ms: 1500, rate: 12, area: [0.35, 0.25, 0.05] }]] }, { at: 0.7, do: [['emit', 'steam', to(0.1, 0.9, 0.2), { ms: 1500, rate: 10, area: [0.35, 0.25, 0.05] }]] }],
+            onDone: [['hide', 'tamong/nhat'], ...SAP.flatMap((k, i) => [['delay', 700 + i * 190, ['show', `tamong/sap${k}`]], ['delay', 700 + i * 190, ['fade', `tamong/sap${k}`, 1, 260, 0]]]), ['delay', 2200, ['emit', 'sparkle', to(0, 0.85, 0.25), { n: 14 }]], ['pose', 'comat', 'clap', [A + 3.0, 3]]], doneText: '🐝 Mật sánh lại, ong đậy nắp sáp!' } },
+        { voice: 'com', speaker: 'Cốm', text: 'Nước bay bớt thì mật sánh lại, ong mới đậy nắp sáp. Hay bí mật nằm ở chỗ ít nước? Mình sang kho hũ của bác Hũ thử nhé!',
+          do: [['hide', 'tamong/nhat'], ...SAP.map((k) => ['show', `tamong/sap${k}`]), ['delay', 400, ['pose', 'com', 'cheer', [A + 1.2, 3], true]], ['walk', 'noi', [A + 0.45, 0.15], [A + 0.5, 3], 2.6], ['walk', 'doozie', [A - 0.45, 0.0], [A + 0.1, 3], 2.6], ['delay', 2600, ['pose', 'noi', 'cheer', [A + 0.8, 3]]], ['delay', 2700, ['rattle', 900]]] },
+      ] },
+    { id: 's2', title: 'Hai hũ mật, một vòng ngày đêm', zone: 'b', light: 'golden',
+      camera: { target: [B + 0.1, 1.12, -0.6], yaw: 0, pitch: 6, dist: 6.1, fov: 41 }, close: { target: [B + 0.1, 0.88, -0.5], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { bachu: { x: B + 1.12, z: -1.95, yaw: -8 }, com: { x: B - 1.55, z: -0.35, yaw: 30 }, doozie: { x: B - 2.85, z: 0.1, yaw: 35 }, noi: { x: B + 1.6, z: -0.25, yaw: -25 }, cunbo: { x: B + 2.8, z: 0.2, yaw: -35 } },
+      setup: [['put', 'nap', kho(0, 0, 0.17), [0, 0, 0], 0], BINH],
+      beats: [
+        { voice: 'bachu', speaker: 'Bác Hũ', text: 'Chào mừng các cháu tới kho hũ ngày xưa! Người Ai Cập cổ đã biết nuôi ong. Họ cất mật trong hũ gốm, ghi chữ, vẽ con ong lên hũ.',
+          do: [['pose', 'bachu', 'wave', [B + 0.9, 3], true], ['delay', 2800, ['pose', 'bachu', 'pointAt', [B + 0.5, -0.8], true]], ['delay', 900, ['pose', 'com', 'wave', [B - 0.8, 3]]], ['delay', 1500, ['pose', 'noi', 'cheer', [B + 1.3, 3]]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Tớ đọc sách thấy người ta tìm được dấu vết mật ong mấy ngàn năm tuổi. Có người kể mật vẫn ăn được, nhưng chưa ai tìm ra ghi chép chắc chắn.',
+          focus: { target: [B - 2.75, 0.86, -0.6], yaw: 0, pitch: 5, dist: 3.1, fov: 41 },
+          do: [['walk', 'com', [B - 1.75, -0.2], [B - 2.2, 2], 1.3], ['pose', 'doozie', 'cheer', [B - 2.6, 3], true], ['delay', 2600, ['pose', 'doozie', 'pointAt', [B - 3.6, 1.0], true]], ['delay', 3800, ['pose', 'com', 'gasp', [B - 2.2, 2]]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Hai hũ này đều vẽ con ong, đúng là dấu bùa rồi! Bên trong cùng một loại mật đấy. Bé đậy thật kín hũ xanh giúp tớ nhé!',
+          do: [['walk', 'com', [B - 1.75, -0.45], [B - 1.0, 1.5], 1.4], ['pose', 'noi', 'pointAt', [B + 0.9, 0.8], true], ['delay', 1500, ['rattle', 700]]],
+          interactive: { type: 'drag', hint: '👆 Kéo nắp đậy lên hũ xanh', focus: KHO, settleMs: 900, items: [{ prop: 'nap', to: { at: 'hua', d: [0, 0.35, 0] }, rot: [0, 0, 0], size: 100, goalSize: 116 }],
+            onDone: [['emit', 'sparkle', kho(-0.5, 0.45, 0.1), { n: 12 }], ['pose', 'bachu', 'clap', [B + 0.9, 3]]], doneText: '🏺 Hũ xanh kín mít rồi!' } },
+        { voice: 'com', speaker: 'Cốm', text: 'Hũ cam cũng có hình ong, nhưng mình để hở và thêm chút nước. Bé giữ nút để rót, tới vạch xanh thì thả tay nhé!',
+          do: [NAPXANH, ['put', 'binhnuoc', kho(0.105, 0.62, 0.04), [0, 0, 0], 800, 0.1], ['pose', 'bachu', 'reachTouch', [B + 0.7, -1.0]], ['pose', 'com', 'pointAt', [B - 1.0, 0.6], true]],
+          interactive: { type: 'hold', label: '💧 Rót', hint: '👇 Giữ rồi thả ở vạch xanh', window: [0.5, 0.78], ms: 3200, focus: KHO, early: '🙂 Mới có vài giọt, giữ lâu thêm chút nhé!', late: '😮 Nhiều nước quá rồi, thử lại nào!',
+            steps: [{ at: 0.04, do: [['turn', 'binhnuoc', [0, 0, -70], 260, [0, 0, 0]], ['delay', 240, ['show', 'dongnuoc']]] }, { at: 0.3, do: [...HUB] }], during: [['emit', 'drops', kho(0.5, 0.36, 0.04), { n: 1 }]],
+            onDone: [...HUB, ['hide', 'dongnuoc'], ['turn', 'binhnuoc', [0, 0, 0], 350, [0, 0, -70]], ['delay', 400, ['put', 'binhnuoc', kho(-0.02, 0, -0.2), [0, 0, 0], 600, 0.1]], ['delay', 700, ['pose', 'bachu', 'clap', [B + 0.9, 3]]]], doneText: '💧 Hũ cam có thêm nước, lại không đậy nắp!' } },
+        { voice: 'bachu', speaker: 'Bác Hũ', text: 'Phải chờ nhiều ngày mới biết, nên bác tua nhanh nhé. Bé kéo cho vòng ngày đêm quay, rồi nhìn kỹ xem hũ nào đổi khác!',
+          do: [NAPXANH, ...HUB, ['hide', 'dongnuoc'], BINH, ['pose', 'bachu', 'pointAt', [B + 0.4, -1.0], true]],
+          interactive: { type: 'slider', hint: '👆 Kéo cho ngày đêm trôi qua', from: '☀️', to: '🌙', focus: KHO, drive: [['turn', 'vongngay/quay', [0, 0, -1800], [0, 0, 0]], ['size', 'hub/bot', 1, 0.08]],
+            steps: [{ at: 0.3, do: [['show', 'hub/bot'], ['emit', 'bubbles', kho(0.5, 0.38, 0.04), { n: 6 }]], hint: '🫧 Hũ cam bắt đầu sủi bọt kìa!' }, { at: 0.72, do: [['show', 'hub/tran'], ['size', 'hub/tran', 1, 900, 0.1], ['emit', 'bubbles', kho(0.5, 0.42, 0.06), { ms: 2500, rate: 12, area: [0.1, 0.02, 0.05] }]] }],
+            onDone: [...BOT, ['delay', 500, ['put', 'nap', { at: 'hua', d: [0, 0.5, 0] }, null, 320]], ['delay', 840, ['put', 'nap', kho(0, 0, 0.17), [0, 0, 0], 620, 0.02]], ['delay', 1300, ['emit', 'sparkle', kho(-0.5, 0.42, 0.06), { n: 16 }]], ['delay', 1300, ['pose', 'bachu', 'cheer', [B + 0.9, 3]]], ['delay', 1500, ['pose', 'com', 'gasp', [B - 1.0, 2]]]], doneText: '🏺 Hũ xanh vẫn sánh vàng, hũ cam sủi bọt!' } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Hũ cam chua nồng, chẳng ai được nếm! Cùng vẽ con ong mà một hũ hỏng, vậy đâu phải nhờ bùa? Để tớ mở nắp xem cho rõ!',
+          focus: { target: [B + 0.35, 0.84, -0.7], yaw: 0, pitch: 8, dist: 3.5, fov: 41, up: 0.05 },
+          do: [...BOT, ['put', 'nap', kho(0, 0, 0.17), [0, 0, 0], 0], BINH, ['walk', 'noi', [B + 1.45, 0.0], [B + 1.2, 3], 1.4], ['delay', 700, ['pose', 'noi', 'gasp', [B + 1.2, 3], true]], ['delay', 3200, ['pose', 'noi', 'cheer', [B + 1.2, 3], true]], ['delay', 3300, ['rattle', 1200]], ['pose', 'com', 'clap', [B - 1.0, 3]]] },
+      ] },
+    { id: 's3', title: 'Bên trong hũ mật', zone: 'c', light: 'day',
+      camera: { target: [C, 1.2, -0.7], yaw: 0, pitch: 6, dist: 6.2, fov: 41 }, close: { target: [C + 0.1, 1.0, -0.6], yaw: 0, pitch: 6, dist: 4.8, fov: 41 },
+      startActors: { noi: { x: C, z: 0.15, yaw: 0 }, com: { x: C - 1.75, z: -0.35, yaw: 40 }, doozie: { x: C + 1.85, z: 0.05, yaw: -35 }, cunbo: { x: C - 2.7, z: 0.3, yaw: 40 }, comat: { x: C + 2.95, z: -0.85, yaw: -30 } },
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Hơi nước ơi, phóng to hũ mật lên cho cả nhà cùng xem nào. Lốc cốc, lốc cốc, to lên nào!',
+          do: [['pose', 'noi', 'cheer', [C, 3], true], ['rattle', 1100], ['delay', 1100, ['lid', 1, 350]], ['delay', 1200, ['emit', 'steam', 'noi/top', { ms: 2600, rate: 26 }]], ['delay', 1500, ['emit', 'steam', hu(0, 0.6, 0.4), { ms: 1700, rate: 30, area: [0.7, 0.2, 0.2] }]],
+            ['size', 'hu', 0.05, 0], ['delay', 1900, ['show', 'hu']], ['delay', 1950, ['size', 'hu', 1, 1200, 0.05]], ['delay', 3150, ['show', 'naplon']], ['put', 'naplon', hu(0, 1.62, 0), null, 0], ['delay', 3160, ['put', 'naplon', hu(0, 1.29, 0), null, 420]],
+            ...[1, 2, 3].flatMap((k) => [['size', `vk${k}`, 0.05, 0], ['delay', 2900 + k * 160, ['show', `vk${k}`]], ['delay', 2910 + k * 160, ['size', `vk${k}`, 1, 450, 0.05]]]),
+            ['delay', 3700, ['fx', hu(0, 1.5, 0.5)]], ['delay', 3400, ['pose', 'com', 'gasp', [C - 1.1, 1]]], ['delay', 3500, ['pose', 'doozie', 'gasp', [C + 1.2, 1]]], ['delay', 3600, ['pose', 'comat', 'clap', [C + 2.3, 2]]], ['delay', 4200, ['lid', 0, 500]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Oa, bên trong hũ mật đây! Viên vàng là đường, đông ơi là đông. Giọt xanh là nước, ít xíu, giọt nào cũng bị đường ôm chặt.',
+          focus: { target: [C - 0.45, 0.94, -1.1], yaw: 0, pitch: 6, dist: 3.2, fov: 41 },
+          do: [['walk', 'noi', [C + 2.75, 0.3], [C + 2.0, 3], 2.5], ['delay', 700, ['pose', 'com', 'pointAt', [C - 1.1, 0.7], true]], ...[1, 2, 3].flatMap((k) => [['delay', 1600 + k * 700, ['size', `hu/c${k}`, 1.1, 260, 1]], ['delay', 1900 + k * 700, ['size', `hu/c${k}`, 1, 260, 1.1]]])] },
+        { voice: 'comat', speaker: 'Cô Mật', text: 'Có ba bạn vi khuẩn lạc vào hũ, bé tí mà khát nước lắm. Bé chạm từng bạn, xem bạn ấy có xin được giọt nước nào không!',
+          do: [['pose', 'comat', 'pointAt', [C + 2.0, 0.4], true]],
+          interactive: { type: 'tap', hint: '👆 Chạm từng bạn vi khuẩn khát nước', settleMs: 1700, focus: TRONG, targets: [1, 2, 3].map((k) => ({ at: vkAt(k), size: 104, do: xin(k) })), doneText: '🙅 Đường ôm nước, chẳng nhường giọt nào!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Chưa hết đâu! Đường còn kéo cả nước trong mình vi khuẩn ra ngoài. Bé kéo để hé cửa bụng bạn tím, xem chuyện gì xảy ra nhé!',
+          do: [['pose', 'doozie', 'pointAt', [C + 1.2, 0.9], true], ['show', 'giotra'], ['hide', 'giotra/g1'], ['hide', 'giotra/g2'], ['hide', 'giotra/g3'], ...[1, 2, 3].map((k) => ['put', `vk${k}`, vkAt(k), [0, 0, 0], 0])],
+          interactive: { type: 'slider', hint: '👆 Kéo cho nước chảy ra ngoài', from: '🚪', to: '💧', focus: { ...TRONG, target: [C, 0.64, -1.1], dist: 1.55 },
+            drive: [['size', 'vk2', [0.8, 0.68, 0.82], 1], ['size', 'vk1', [0.8, 0.68, 0.82], 1], ['size', 'vk3', [0.8, 0.68, 0.82], 1], ['move', 'giotra/g1', [-0.268, -0.02, -0.12], [0, 0, 0]], ['move', 'giotra/g2', [0.268, -0.02, -0.12], [0, 0, 0]], ['move', 'giotra/g3', [-0.268, 0.085, -0.12], [0, 0, 0]]],
+            steps: [{ at: 0.03, do: [['turn', 'vk2/cua', [98, 0, 0], 380, [0, 0, 0]]] }, { at: 0.16, do: [['show', 'giotra/g1'], ['size', 'giotra/g1', 1, 500, 0.2]] }, { at: 0.3, do: [['show', 'giotra/g2'], ['size', 'giotra/g2', 1, 500, 0.2]] }, { at: 0.45, do: [['show', 'giotra/g3'], ['size', 'giotra/g3', 1, 500, 0.2]], hint: '💧 Nước ra ngoài, bạn tím xẹp dần!' }],
+            onDone: [...NUOCRA, ['turn', 'vk2/cua', [0, 0, 0], 500, [98, 0, 0]], ...[2, 1, 3].flatMap((k, i) => NGU(k).map((c) => ['delay', 250 + i * 300, c])), ['delay', 1200, ['emit', 'notes', hu(0, 0.6, 0.6), { n: 4 }]]], doneText: '😴 Cạn nước rồi, các bạn ấy ngủ khò!' } },
+        { voice: 'comat', speaker: 'Cô Mật', text: 'Ối, nắp hũ bật ra rồi! Mật hút hơi nước trong không khí, vài bạn đã hé mắt kìa. Bé kéo nắp đậy lại thật kín giúp cô!',
+          do: [...NUOCRA, ['turn', 'vk2/cua', [0, 0, 0], 0], ...NGU(1), ...NGU(2), ...NGU(3), ['put', 'naplon', { at: 'chonap', d: [0, 0, 0] }, [0, 0, 0], 1000, 0.35], ['walk', 'noi', [C + 3.75, 0.2], [C + 2.6, 3], 1.6], ['walk', 'doozie', [C - 2.75, 0.4], [C - 1.6, 2], 2.8], ['walk', 'cunbo', [C - 3.5, 0.4], [C - 2.4, 3], 1.6], ['walk', 'com', [C - 1.8, -0.4], [C - 1.0, 2], 1.6], ['pose', 'comat', 'gasp', [C + 2.4, 2], true], ['delay', 1100, ['show', 'giottren']], ['size', 'giottren', 1, 0], ['delay', 900, ['emit', 'drops', hu(0, 1.7, 0.1), { ms: 1600, rate: 8, area: [0.4, 0.05, 0.2] }]], ...[1, 3].flatMap((k) => THUC(k, 0.92, 500).map((c) => ['delay', 1900, c]))],
+          interactive: { type: 'drag', hint: '👆 Kéo nắp lên đậy miệng hũ', focus: NAP, settleMs: 2300, items: [{ prop: 'naplon', to: hu(0, 1.29, 0), rot: [0, 0, 0], size: 120, goalSize: 150 }],
+            onDone: [['size', 'giottren', 0.05, 900, 1], ['delay', 920, ['hide', 'giottren']], ...[1, 3].flatMap((k) => NGU(k, [0.8, 0.68, 0.82], 500).map((c) => ['delay', 1000, c])), ['emit', 'sparkle', hu(0, 1.5, 0.5), { n: 16 }], ['delay', 1200, ['pose', 'comat', 'cheer', [C + 2.4, 3]]]], doneText: '🔒 Nắp kín rồi, ngủ tiếp thôi!' } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'À, ra là thiếu nước nên vi khuẩn không lớn lên được, chứ chẳng có bùa phép nào! Tớ đoán chưa trúng rồi, về sửa hình thôi!',
+          focus: { target: [C + 0.15, 0.96, -0.7], yaw: 0, pitch: 6, dist: 4.6, fov: 41, up: 0.05 }, do: [...NUOCRA, ['hide', 'giottren'], ...NGU(1), ...NGU(2), ...NGU(3), ['put', 'naplon', hu(0, 1.29, 0), [0, 0, 0], 0], ['walk', 'noi', [C + 1.45, 0.15], [C + 1.3, 3], 2.4], ['delay', 1200, ['pose', 'noi', 'cheer', [C + 1.3, 3], true]], ['delay', 800, ['rattle', 1000]], ['walk', 'doozie', [C - 2.4, 0.05], [C - 1.8, 3], 1.4, 'cheer'], ['pose', 'com', 'clap', [C - 1.4, 3]], ['delay', 1200, ['pose', 'comat', 'clap', [C + 2.4, 3]]]] },
+      ] },
+    { id: 's4', title: 'Bánh mì mật ong', zone: 'a', light: 'morning', glassYaw: 6,
+      camera: { target: [A - 0.1, 1.06, -0.5], yaw: 0, pitch: 6, dist: 5.9, fov: 41 }, close: { target: [A, 0.86, -0.5], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { comat: { x: A - 0.3, z: -1.85, yaw: 0 }, com: { x: A + 1.55, z: -0.5, yaw: -30 }, doozie: { x: A - 3.72, z: -0.15, yaw: 30 }, noi: { x: A - 2.16, z: -0.22, yaw: -10 }, cunbo: { x: A + 2.3, z: 0.2, yaw: -30 } },
+      setup: [['hide', 'banhmoc'], ['show', 'banhmoi'], ['hide', 'tamong/nhat'], ...SAP.map((k) => ['show', `tamong/sap${k}`]), ['move', 'humat/nap', [0, 0, 0], 0], ['spin', 'dan1/vong', 'y', 42], ['spin', 'dan2/vong', 'y', -36]],
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau hơi nước giúp tớ, xem điều gì thật sự giữ cho hũ mật thơm lâu nhé!',
+          focus: KINH, do: [['pose', 'noi', 'pointAt', [A - 2.85, 0.8], true], ['face', 'doozie', [A - 3.0, 1.5]]],
+          interactive: { type: 'erase', doneText: '🍯 Kính sáng rồi, chẳng thấy bùa đâu!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Rõ rồi nhé: mật ong rất ít nước, rất nhiều đường, lại hơi chua nữa. Vi khuẩn không lớn lên được nên mật để được rất lâu.',
+          focus: { ...KINH, dist: 2.75 }, do: [['kinh', 'ro'], ['pose', 'doozie', 'pointAt', [A - 3.0, 1.0], true], ['pose', 'noi', 'clap', [A - 2.4, 3]]] },
+        { voice: 'comat', speaker: 'Cô Mật', text: 'Bánh mới ra lò, có thêm mật ong đây! Que lấy mật phải sạch và khô. Bé xoay tròn ngón tay cho mật chảy xuống bánh nhé!',
+          do: [['kinh', 'ro'], ['walk', 'noi', [A - 1.25, -0.1], [A - 0.8, 3], 1.8], ['move', 'humat/nap', [0.0, 0.16, 0], 350, [0, 0, 0]], ['delay', 370, ['move', 'humat/nap', [0.32, -0.27, 0.05], 500, [0, 0.16, 0]]], ['delay', 500, ['show', 'que']], ['put', 'que', ban(0.56, 0.52, 0.04), [0, 0, -30], 0], ['delay', 700, ['put', 'que', ban(0.02, 0.48, 0.07), [0, 0, -30], 700, 0.08]], ['pose', 'comat', 'reachTouch', [A + 0.2, -1.0], true], ['walk', 'com', [A + 2.15, 0.35], [A + 1.4, 3], 1.6]],
+          interactive: { type: 'spin', hint: '👆 Xoay tròn ngón tay cho mật chảy', at: ban(0.02, 0.26, 0.1), size: 175, turns: 3, helpMs: 3000, focus: { target: [A + 0.3, 0.88, -1.05], yaw: 0, pitch: 16, dist: 2.0, fov: 41 },
+            drive: [['turn', 'que/que', [0, 1080, 0], [0, 0, 0]], ['size', 'banhmoi/mat', 1, 0.1]], steps: [{ at: 0.05, do: [['show', 'soi'], ['show', 'banhmoi/mat']] }], during: [['emit', 'sparkle', ban(0, 0.24, 0.2), { n: 1 }]], duringMs: 500,
+            onDone: [['hide', 'soi'], ['show', 'banhmoi/mat'], ['size', 'banhmoi/mat', 1, 0], ['emit', 'hearts', ban(0, 0.2, 0.15), { n: 8 }], ['delay', 500, ['put', 'que', ban(-0.42, 0.047, 0.2), [0, 0, 90], 800, 0.1]], ['delay', 900, ['move', 'humat/nap', [0, 0.16, 0], 450, [0.32, -0.27, 0.05]]], ['delay', 1380, ['move', 'humat/nap', [0, 0, 0], 350, [0, 0.16, 0]]], ['delay', 1500, ['pose', 'comat', 'cheer', [A - 0.2, 3]]]], doneText: '🍞 Mật vàng óng! Cô đậy nắp lại ngay!' } },
+        { voice: 'cunbo', speaker: 'Cún Bơ', text: 'Gâu! Nhà hàng xóm có em bé mới sáu tháng tuổi, nhìn bánh thèm ghê. Mình có cho em nếm mật ong không nhỉ?',
+          do: [['hide', 'que'], ['hide', 'soi'], ['show', 'banhmoi/mat'], ['size', 'banhmoi/mat', 1, 0], ['move', 'humat/nap', [0, 0, 0], 0], ['show', 'banhcun'], ['walk', 'cunbo', [A + 0.85, 0.3], [A + 0.7, 3], 1.8], ['delay', 1100, ['pose', 'cunbo', 'wave', [A + 0.7, 3], true]], ['walk', 'doozie', [A - 2.1, -0.1], [A - 1.4, 3], 2]],
+          interactive: { type: 'pick', hint: '👶 Em bé chưa tròn một tuổi thì...', options: ['Cho nếm một chút', 'Chưa được ăn mật ong'], answer: 1, wrong: '🤔 Chưa đâu! Dưới một tuổi thì chưa được. Chọn lại nhé!', doneText: '👶 Đúng rồi, chờ em lớn thêm đã nhé!' } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Bánh mì mật ong thơm lừng, Cún Bơ có đĩa bánh xương riêng. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp mật ong nhé!',
+          do: [['show', 'banhcun'], ['pose', 'com', 'cheer', [A + 1.2, 4]], ['pose', 'doozie', 'cheer', [A - 1.4, 4]], ['pose', 'noi', 'cheer', [A - 0.8, 4]]],
+          interactive: { type: 'quiz', questions: [
+            { q: 'Ong làm gì để mật hoa bớt nước?', options: ['Phơi hoa trên cát', 'Đọc bùa phép', 'Quạt cánh thật lâu'], answer: 2, praise: '🎉 Đúng rồi! Quạt mãi thì nước bay bớt!', hint: 'Nhớ bốn bạn ong gỗ trên khung tổ của cô Mật nhé!' },
+            { q: 'Vì sao hũ cam ở kho bác Hũ bị hỏng?', options: ['Vì để hở và có thêm nước', 'Vì quên vẽ con ong', 'Vì hũ màu cam'], answer: 0, praise: '🎉 Giỏi lắm! Thêm nước là vi khuẩn, nấm men thức dậy!', hint: 'Nhớ xem mình đã rót gì vào hũ cam nhé!' } ] } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Mật dính vào nắp tớ, kéo ra thành sợi dài ghê! Mà có món kéo sợi dài như dây thừng, ăn được luôn đó. Hẹn bé chương sau nhé!',
+          do: [['show', 'banhcun'], ['walk', 'noi', [A - 0.45, 0.2], [A - 0.4, 3], 1.5], ['delay', 900, ['rattle', 1300]], ['delay', 2400, ['pose', 'noi', 'cheer', [A - 0.4, 3], true]], ['pose', 'com', 'clap', [A + 1.2, 3]], ['pose', 'cunbo', 'cheer', [A + 0.8, 3]], ['delay', 1500, ['fx', [A, 1.4, 0.3]]], ['delay', 1600, ['emit', 'confetti', [A, 1.9, 0.1], { n: 26, area: [0.9, 0.1, 0.2] }]]] },
+      ] },
+  ],
+};

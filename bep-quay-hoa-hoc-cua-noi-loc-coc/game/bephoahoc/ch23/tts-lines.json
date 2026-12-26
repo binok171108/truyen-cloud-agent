@@ -1,0 +1,209 @@
+{
+ "chapter": "bephoahoc-ch23",
+ "title": "Chương 23: Đĩa xôi nhiều màu từ vườn nhà",
+ "lines": [
+  {
+   "id": "bephoahoc-ch23-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng sớm, ruộng bậc thang óng ánh nước. Trong căn bếp dưới nhà sàn, bà Nếp rủ cả nhóm nấu một đĩa xôi thật nhiều màu."
+  },
+  {
+   "id": "bephoahoc-ch23-s1-b2",
+   "scene": "s1",
+   "voice": "banep",
+   "speaker": "Bà Nếp",
+   "text": "Xôi nhà bà nhuộm bằng lá, bằng hoa, bằng quả trong vườn. Đây là lá cẩm bà đã rửa sạch. Bé giã đều tay giúp bà nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s1-b3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bà thêm chút nước ấm rồi gói lá vào khăn. Bé vặn khăn thật khéo, cho nước màu chảy xuống bát nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s1-b4",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Dễ ợt! Tớ làm màu đỏ đây: thả thịt gấc vào bát nước, khuấy tít thò lò... Ơ, sao nước vẫn nhạt thếch, gấc cứ vón cục thế này?"
+  },
+  {
+   "id": "bephoahoc-ch23-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "A, tớ đoán ra rồi! Cầu vồng đang đi tắm. Cậu tím nhảy ùm xuống nước, còn cậu đỏ sợ lạnh nên co ro một góc. Tớ vẽ lên kính đây!"
+  },
+  {
+   "id": "bephoahoc-ch23-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cầu vồng đi tắm nghe vui ghê! Nhưng mình phải thử mới biết. Anh Chõ đang ở vườn lá màu, cả nhóm ra đó đi!"
+  },
+  {
+   "id": "bephoahoc-ch23-s2-b1",
+   "scene": "s2",
+   "voice": "anhcho",
+   "speaker": "Anh Chõ",
+   "text": "Chào mấy em! Vườn màu của bà đây: lá cẩm, đậu biếc, gấc, nghệ, lá dứa. Cây lạ thì đừng tự hái, hỏi người lớn trước đã nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s2-b2",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Năm cây cho năm màu, anh Chõ chỉ tên từng cây rồi. Bé chạm để hái mỗi thứ một ít bỏ vào giỏ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s2-b3",
+   "scene": "s2",
+   "voice": "anhcho",
+   "speaker": "Anh Chõ",
+   "text": "Thử cho công bằng nhé: hai lọ y hệt nhau, nửa nước, nửa dầu ăn. Lọ này thêm nước lá cẩm, lọ kia thêm gấc nghiền. Bé lắc cả hai nào!"
+  },
+  {
+   "id": "bephoahoc-ch23-s2-b4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bây giờ phải kiên nhẫn. Bé giữ nút cho hai lọ đứng thật yên, chờ nước và dầu tách nhau ra nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s2-b5",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ồ! Lọ này nước tím, dầu vẫn vàng. Lọ kia thì dầu đỏ cam, nước vẫn nhạt. Màu cũng biết chọn chỗ à? Để tớ phóng to xem!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Cả nhà lùi lại một chút nào! Hơi nước của tớ phóng to được cả những thứ bé tí ti. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b2",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Đây là hạt màu, mình vẽ thêm mặt cho dễ nhớ. Bạn tím lá cẩm, bạn xanh đậu biếc có nhiều tay nhỏ, nắm được tay các giọt nước!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b3",
+   "scene": "s3",
+   "voice": "anhcho",
+   "speaker": "Anh Chõ",
+   "text": "Bạn gấc, bạn nghệ, bạn lá dứa thì mặc áo trơn, không nắm được nước. Bạn gấc nhảy thử vào bể nước kìa, màu chẳng lan ra tí nào!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy bạn nào nhiều tay thì vào bể nước, bạn nào áo trơn thì vào bể dầu. Bé đưa từng bạn về đúng chỗ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b5",
+   "scene": "s3",
+   "voice": "anhcho",
+   "speaker": "Anh Chõ",
+   "text": "Thế sao nước nghệ vẫn vàng? Nghệ giã nhỏ không tan, vụn chỉ lơ lửng trong nước rồi bám vào hạt gạo. Bé giã giúp anh nào!"
+  },
+  {
+   "id": "bephoahoc-ch23-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, chẳng có cầu vồng nào đi tắm cả! Có màu thích nước, có màu thích dầu. Tớ đoán chưa trúng rồi, về sửa hình thôi!"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Anh Chõ đang trông chõ xôi nóng, mình đứng xa ra nhé. Bé lau hơi nước trên kính giúp tớ, để tớ sửa lại hình nào!"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Rõ rồi nhé: lá cẩm, đậu biếc thích nước. Gấc, nghệ, lá dứa thích dầu. Muốn đi nhờ nước thì phải giã thật nhỏ!"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b3",
+   "scene": "s4",
+   "voice": "banep",
+   "speaker": "Bà Nếp",
+   "text": "Bà bóp gấc với chút dầu ăn, màu đỏ lan đều, hết vón cục. Xôi nguội bớt rồi, bé xếp năm màu thành bông hoa trên mâm nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b4",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Ngoài bờ ruộng có bông hoa lạ, màu đẹp ghê. Muốn hái về nhuộm xôi thì mình làm gì trước nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà quây quần bên mâm xôi năm màu thơm lừng. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp màu sắc nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Màu đỏ của gấc thích đi cùng thứ gì?"
+  },
+  {
+   "id": "bephoahoc-ch23-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Gấc gặp dầu là màu lan đều!"
+  },
+  {
+   "id": "bephoahoc-ch23-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lọ có dầu đỏ cam trên bàn anh Chõ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao nước nghệ vẫn có màu vàng?"
+  },
+  {
+   "id": "bephoahoc-ch23-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Vụn nhỏ lơ lửng rồi bám vào gạo!"
+  },
+  {
+   "id": "bephoahoc-ch23-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc bé giã củ nghệ khổng lồ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch23-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Nhuộm xôi vui quá, lốc cốc! Ơ, có cái vại đang ngủ ngon, bên trong thứ gì giòn giòn, chua chua thế nhỉ? Hẹn bé chương sau!"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "chapter": "bephoahoc-ch17",
+ "title": "Chương 17: Tủ lạnh giữ đồ tươi ra sao?",
+ "lines": [
+  {
+   "id": "bephoahoc-ch17-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đêm hè nóng hầm hập, đom đóm bay quanh bếp nhà Cốm. Cả nhóm ra uống nước thì nghe tiếng rì rì, rì rì trong góc bếp."
+  },
+  {
+   "id": "bephoahoc-ch17-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Lốc cốc! Tiếng gì mà rì rì thế nhỉ? Hình như ở trong chiếc tủ kia. Bé chạm vào tay nắm, mở cửa giúp tớ với!"
+  },
+  {
+   "id": "bephoahoc-ch17-s1-b3",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lạ ghê! Hai hũ sữa cùng mở lúc sáng. Hũ cất trong tủ còn mịn, vậy mà hũ bỏ quên trên bàn đã vón cục rồi!"
+  },
+  {
+   "id": "bephoahoc-ch17-s1-b4",
+   "scene": "s1",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Hũ trên bàn có mùi chua chua. Nhưng Cún chỉ đứng xa thôi nhé, nghi đồ hỏng là không nếm đâu!"
+  },
+  {
+   "id": "bephoahoc-ch17-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ biết rồi! Trong tủ có gấu tuyết canh gác. Ai đến phá sữa là gấu gầm rì rì đuổi đi. Tớ vẽ lên Kính Mờ Bếp đây!"
+  },
+  {
+   "id": "bephoahoc-ch17-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Rì rì là tiếng máy của tủ lạnh mà! Mình đóng cửa cho mát đã. Sáng mai, cả nhóm sang hỏi chú Băng giữ hầm băng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b1",
+   "scene": "s2",
+   "voice": "chubang",
+   "speaker": "Chú Băng",
+   "text": "Chào các cháu! Đây là hầm băng kiểu ngày xưa. Mùa đông, người ta cắt đá trên hồ, xếp xuống hầm rồi chèn rơm cho lâu tan."
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai hũ sữa giống hệt nhau, đều đậy nắp. Mình chỉ đổi một thứ là ấm hay lạnh. Bé đặt một hũ ngoài nắng, một hũ cạnh đá nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b3",
+   "scene": "s2",
+   "voice": "chubang",
+   "speaker": "Chú Băng",
+   "text": "Đá nặng, sàn trơn nên bưng đá là việc của chú. Các cháu đứng ngoài thềm nhé. Giờ bé kéo cho ngày đêm trôi, rồi nhìn hai hũ sữa!"
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b4",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Sữa như nhau, chỉ khác chỗ ấm với chỗ lạnh thôi! Hũ vón kia thì mình chỉ nhìn, rồi nhờ chú Băng đổ đi, không ai nếm cả."
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b5",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Khoan, tớ tìm gấu tuyết đã! Sau đống rơm, không có. Dưới tảng đá, cũng không. Chắc là cái lạnh tự diệt sạch thủ phạm rồi!"
+  },
+  {
+   "id": "bephoahoc-ch17-s2-b6",
+   "scene": "s2",
+   "voice": "chubang",
+   "speaker": "Chú Băng",
+   "text": "Lạnh không diệt hết đâu Nồi ạ. Thủ phạm là vi khuẩn, bé tí nên mắt thường chẳng thấy. Nồi phóng to lên là rõ ngay!"
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Được chứ! Hơi nước phóng to ơi, cho tớ xem vi khuẩn nào. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đây là cuộc đua xem làn nào đông nhanh hơn. Làn cam ấm như đêm hè, làn xanh mát như tủ lạnh. Mỗi làn bắt đầu với một vi khuẩn."
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b3",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Mỗi tiếng chuông là hai mươi phút trôi qua. Ở chỗ ấm, một vi khuẩn có thể tách thành hai. Bé gõ chuông sáu lần xem nào!"
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b4",
+   "scene": "s3",
+   "voice": "chubang",
+   "speaker": "Chú Băng",
+   "text": "Làn lạnh vẫn một bạn đang ngáp ngủ. Giờ bé kéo nhiệt kế làn cam xuống lạnh, xem có ai biến mất không nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b5",
+   "scene": "s3",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Chẳng bạn nào biến mất. Lạnh chỉ làm chúng lim dim, lớn thật chậm. Ấm lên là chúng mở mắt dậy ngay kìa!"
+  },
+  {
+   "id": "bephoahoc-ch17-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, vậy là không có gấu tuyết, mà lạnh cũng chẳng diệt hết vi khuẩn. Lạnh làm chúng chậm lại thôi! Tớ về sửa hình đây!"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem trong tủ lạnh thật sự có gì nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lạnh thì vi khuẩn chậm lại nên đồ ăn tươi lâu hơn. Nhưng trong tủ chúng vẫn lớn từ từ, nên mình ăn sớm trong vài ngày nhé."
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b3",
+   "scene": "s4",
+   "voice": "chubang",
+   "speaker": "Chú Băng",
+   "text": "Thịt sống, chú đậy kín để ngăn dưới cùng. Bé cất giúp ba món kia nhé: canh chín ngăn trên, sữa sâu bên trong, chai nước ở cánh cửa!"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhớ chừa chỗ trống cho khí lạnh đi quanh từng món nữa. Xong rồi, bé vuốt sang ngang để đóng cửa tủ thật kín nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b5",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Cún hứa không chui vào tủ lạnh, kể cả khi chơi trốn tìm, vì nguy hiểm lắm! Còn món để quên ngoài bàn, ngửi vẫn thơm thì sao?"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú Băng rót sữa mát mời cả nhóm, Cún Bơ có bát bánh riêng. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp chương này nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong tủ lạnh, vi khuẩn thế nào?"
+  },
+  {
+   "id": "bephoahoc-ch17-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chúng chỉ lim dim, chậm lại thôi!"
+  },
+  {
+   "id": "bephoahoc-ch17-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ làn đua lạnh: không bạn nào biến mất cả!"
+  },
+  {
+   "id": "bephoahoc-ch17-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lấy đồ trong tủ lạnh xong, mình làm gì?"
+  },
+  {
+   "id": "bephoahoc-ch17-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Cửa kín thì đồ ăn mới đủ lạnh!"
+  },
+  {
+   "id": "bephoahoc-ch17-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ lúc bé vuốt cho cánh cửa khép lại nhé!"
+  },
+  {
+   "id": "bephoahoc-ch17-s4-b7",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Đêm nay nghe rì rì, tớ sẽ nói: chúc tủ lạnh ngủ ngon! Chương sau có thứ bột lạ lắm, vừa rắn vừa lỏng. Bé đoán xem là gì?"
+  }
+ ]
+}

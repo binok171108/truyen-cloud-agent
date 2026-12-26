@@ -1,0 +1,216 @@
+{
+ "chapter": "bephoahoc-ch20",
+ "title": "Chương 20: Chiếc bánh phồng tôm nở gấp ba",
+ "lines": [
+  {
+   "id": "bephoahoc-ch20-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng sớm, cả nhóm ghé làng bánh bên sông. Xuồng trái cây qua lại rộn ràng, còn cô Út Phồng thì đã đỏ lửa bếp lò."
+  },
+  {
+   "id": "bephoahoc-ch20-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Bánh phồng tôm gì mà mỏng dính, cứng đơ, gõ nghe cốc cốc thế này? Chẳng phồng tí nào! Chắc cô Út phơi nhầm miếng gỗ rồi."
+  },
+  {
+   "id": "bephoahoc-ch20-s1-b3",
+   "scene": "s1",
+   "voice": "cout",
+   "speaker": "Cô Út Phồng",
+   "text": "Cô chiên lên là biết liền! Dầu nóng là việc của người lớn. Bé đưa các bạn ra đứng sau vạch vàng giúp cô nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s1-b4",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ối trời! Mới đếm một, hai, ba mà bánh đã to thế này! Khoan, tớ ngứa mũi, quay đi che khăn đã. Hắt-xì-cốc!"
+  },
+  {
+   "id": "bephoahoc-ch20-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ biết rồi nhé! Trong chảo có một bạn gió tí hon, phồng má thổi bánh như thổi bóng bay. Tớ vẽ lên Kính Mờ Bếp đây!"
+  },
+  {
+   "id": "bephoahoc-ch20-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếu bạn gió thổi thì miếng nào cũng phồng như nhau chứ nhỉ? Mình sang sân phơi của chú Ba Nắng, thử mấy miếng khác nhau nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b1",
+   "scene": "s2",
+   "voice": "banang",
+   "speaker": "Chú Ba Nắng",
+   "text": "Chào mấy đứa! Bột năng trộn thịt tôm xay, tráng thật mỏng, hấp cho chín, rồi chú trải lên giàn tre để phơi nắng."
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b2",
+   "scene": "s2",
+   "voice": "banang",
+   "speaker": "Chú Ba Nắng",
+   "text": "Mặt trên khô rồi mà mặt dưới còn ẩm. Bé chạm từng miếng để lật bánh giúp chú, cho cả hai mặt đều được tắm nắng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b3",
+   "scene": "s2",
+   "voice": "banang",
+   "speaker": "Chú Ba Nắng",
+   "text": "Phơi cũng phải khéo! Ít nắng thì bánh còn ướt, quá nắng thì khô kiệt. Bé giữ nút, thả ra khi mặt trời tới chỗ vừa khô nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử cho công bằng nha: ba miếng cùng mẻ bột, cùng cỡ, chỉ khác độ khô. Bé xếp mỗi miếng vào đúng đĩa của nó nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b5",
+   "scene": "s2",
+   "voice": "cout",
+   "speaker": "Cô Út Phồng",
+   "text": "Cô thả cả ba vào cùng một chảo, cùng một lúc. Dầu nóng để cô lo. Mấy đứa ra sau vạch vàng rồi hãy gọi cô nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s2-b6",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Lạ ghê! Miếng vừa khô nở to nhất, miếng ướt nở chút xíu, miếng khô kiệt nằm im. Bạn gió này kén chọn quá! Để tớ mở nắp, nhìn vào bên trong!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Hơi nước của tớ phóng to được mọi thứ. Mọi người đứng xa ra nào! Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đây là miếng bánh khô cắt đôi. Mấy búi dây trắng là tinh bột, cuộn chặt và cứng. Kẹt ở giữa là những giọt nước tí xíu!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b3",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Khi còn nguội, giọt nước chỉ lắc lư thôi. Bé kéo cho bếp nóng dần lên, rồi nhìn mấy búi dây bột đổi ra sao nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b4",
+   "scene": "s3",
+   "voice": "cout",
+   "speaker": "Cô Út Phồng",
+   "text": "Nóng lên, nước hóa thành hơi, đòi chui ra mà bột dẻo giữ lại. Bé chạm mỗi cột hai lần, xem hơi nước thổi phồng bánh nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Giờ mình quạt cho nguội! Hơi nước bay đi, vách bột cứng lại, để lại thật nhiều buồng trống. Vì thế bánh mới giòn rụm đó!"
+  },
+  {
+   "id": "bephoahoc-ch20-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, chẳng có bạn gió nào trong chảo cả! Chính giọt nước hóa thành hơi, thổi bánh từ bên trong. Hơi nước giống tớ mà tớ không nhận ra!"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa hình đây! Bé lau hơi nước giúp tớ, xem ai đã thổi phồng miếng bánh nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Giọt nước nhỏ gặp nóng thì hóa thành hơi, thổi bột dẻo phồng lên. Có miếng nở to gấp hai, gấp ba. Phải còn vừa đủ nước mới được!"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b3",
+   "scene": "s4",
+   "voice": "cout",
+   "speaker": "Cô Út Phồng",
+   "text": "Bánh nguội rồi, giờ mới cầm được. Bạn nào dị ứng tôm hay trứng thì nhớ hỏi người lớn trước. Bé chạm để bẻ bánh, nghe tiếng rắc nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b4",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Bánh này mặn nên Bơ có bát bánh riêng rồi. Lần sau thấy người lớn chiên bánh, mình nên đứng ở đâu nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn bên sông đã sáng, cả nhóm ăn bánh giòn rôm rốp. Bé trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp bánh phồng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái gì thổi miếng bánh phồng lên?"
+  },
+  {
+   "id": "bephoahoc-ch20-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hơi nước thổi bánh từ bên trong!"
+  },
+  {
+   "id": "bephoahoc-ch20-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ mấy giọt nước xanh trong miếng bánh khổng lồ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong ba miếng, miếng nào nở to nhất?"
+  },
+  {
+   "id": "bephoahoc-ch20-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Còn vừa đủ nước thì nở đẹp nhất!"
+  },
+  {
+   "id": "bephoahoc-ch20-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ ba chiếc đĩa ở sân phơi của chú Ba Nắng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch20-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Nghe nói vườn bên kia có món gì nâu nâu, vừa nằm trong lòng bàn tay đã tan chảy. Hẹn bé chương sau nhé, lốc cốc!"
+  }
+ ]
+}

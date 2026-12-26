@@ -1,0 +1,209 @@
+{
+ "chapter": "bephoahoc-ch06",
+ "title": "Chương 6: Bánh mì thở phì phò",
+ "lines": [
+  {
+   "id": "bephoahoc-ch06-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trời còn mờ sáng mà tiệm bánh bác Tơ đã sáng đèn. Cả nhóm dậy thật sớm để xem bác làm bánh mì, riêng Nồi Lốc Cốc vẫn còn ngáp."
+  },
+  {
+   "id": "bephoahoc-ch06-s1-b2",
+   "scene": "s1",
+   "voice": "bacto",
+   "speaker": "Bác Tơ",
+   "text": "Bác trộn bột mì, nước ấm, chút muối và một thìa men rồi. Cốm rửa tay sạch chưa? Bé cùng Cốm nhào cho cục bột thật dẻo nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s1-b3",
+   "scene": "s1",
+   "voice": "bacto",
+   "speaker": "Bác Tơ",
+   "text": "Bột dẻo rồi! Bột sống không được nếm, nhào xong mình rửa tay lại. Bác phủ khăn ẩm, để chỗ ấm chừng một giờ cho bột nở."
+  },
+  {
+   "id": "bephoahoc-ch06-s1-b4",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Hắt-xì-cốc! Tớ quay mặt ra cửa rồi mà tay lại vướng khăn. Ơ kìa, cục bột to gấp đôi, lại còn phì phò nữa!"
+  },
+  {
+   "id": "bephoahoc-ch06-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ biết rồi! Có chú chuột tí hon trốn trong bột, phồng má thổi phù phù. Tớ vẽ ngay lên Kính Mờ Bếp đây!"
+  },
+  {
+   "id": "bephoahoc-ch06-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhưng bác Tơ có bỏ chuột vào đâu, chỉ có một thìa men thôi. Mình sang cối xay gió, nhờ chú Lộng thử men xem sao nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s2-b1",
+   "scene": "s2",
+   "voice": "chulong",
+   "speaker": "Chú Lộng",
+   "text": "Chào các con! Gió đẩy cánh quạt, cánh quạt làm quay thớt đá, lúa mì nghiền ra thành bột. Các con đứng ngoài hàng rào cho an toàn nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s2-b2",
+   "scene": "s2",
+   "voice": "chulong",
+   "speaker": "Chú Lộng",
+   "text": "Hai chai bằng nhau, nước ấm bằng nhau, men bằng nhau. Chỉ chai vòng cam là có thêm đường. Con thả ba viên đường vào giúp chú!"
+  },
+  {
+   "id": "bephoahoc-ch06-s2-b3",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chú lồng bong bóng lên miệng chai rồi. Giờ phải chờ lâu ơi là lâu. Bé kéo cho kim phút chạy bốn mươi lăm phút nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s2-b4",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Chai có đường thổi phồng cả bong bóng, chai không đường vẫn xẹp lép! Hay là chú chuột của tớ thích ăn ngọt nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch06-s2-b5",
+   "scene": "s2",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Bơ ngửi kỹ rồi, trong chai chẳng có chú chuột nào. Vậy ai ăn đường rồi thổi khí nhỉ? Nồi ơi, phóng to cho bọn tớ xem!"
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Để đấy cho tớ! Hơi nước ơi, phóng to cục bột cho cả nhóm xem. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b2",
+   "scene": "s3",
+   "voice": "chulong",
+   "speaker": "Chú Lộng",
+   "text": "Đây là cục bột cắt đôi. Các bạn tròn tròn này là nấm men: sinh vật sống, nhỏ tới mức phải dùng kính hiển vi mới thấy."
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trong bột có chất như chiếc kéo tí hon, cắt tinh bột thành từng viên đường. Bé chạm vào các bạn nấm men để mời ăn đường nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b4",
+   "scene": "s3",
+   "voice": "chulong",
+   "speaker": "Chú Lộng",
+   "text": "Ăn đường xong, nấm men nhả ra khí các-bô-níc. Khí chui vào mấy bọt nhỏ có sẵn, thổi cho to dần, thế là cả cục bột phồng lên!"
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lạnh thì nấm men ngủ khò, nóng quá thì nấm men chịu không nổi. Bé giữ nút cho ấm vừa như nước tắm, rồi buông tay nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, chẳng có chuột nào cả! Chính nấm men ăn đường rồi nhả khí, phì phò, phì phò. Tớ đoán chưa trúng, về sửa hình thôi!"
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem ai mới là người thổi phồng cục bột nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Nấm men ăn đường rồi nhả khí, khí làm bọt trong bột phồng to. Vỏ bột dai như quả bong bóng nên giữ khí lại được."
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b3",
+   "scene": "s4",
+   "voice": "bacto",
+   "speaker": "Bác Tơ",
+   "text": "Bột chia ba, vo tròn rồi. Con đặt từng viên lên khay giúp bác. Lò nóng lắm, để bác tự đưa khay vào, các con đứng sau vạch đỏ!"
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b4",
+   "scene": "s4",
+   "voice": "bacto",
+   "speaker": "Bác Tơ",
+   "text": "Vào lò, bánh phồng thêm lần cuối rồi vỏ cứng lại. Bánh nguội, bác cắt ra đây: ruột toàn lỗ khí! Muốn bánh xốp thế này thì phải sao nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm xuýt xoa bên ổ bánh thơm phức, Cún Bơ cũng có phần riêng. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp nấm men nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai làm cho cục bột phồng lên?"
+  },
+  {
+   "id": "bephoahoc-ch06-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nấm men tí hon làm bột phồng!"
+  },
+  {
+   "id": "bephoahoc-ch06-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ các bạn tròn tròn trong cục bột khổng lồ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nấm men ăn đường rồi nhả ra gì?"
+  },
+  {
+   "id": "bephoahoc-ch06-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Đó là khí các-bô-níc!"
+  },
+  {
+   "id": "bephoahoc-ch06-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ cái gì đã thổi phồng quả bong bóng trên miệng chai nhé!"
+  },
+  {
+   "id": "bephoahoc-ch06-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Dưới nắp tớ vẫn còn nhột, lần sau tớ sẽ mang khăn để che! Hẹn bé chương sau, xem một ngọn núi lửa phun ngay trong bếp nhé!"
+  }
+ ]
+}

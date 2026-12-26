@@ -1,0 +1,230 @@
+{
+ "chapter": "bephoahoc-ch32",
+ "title": "Chương 32: Thạch dứa không chịu đông",
+ "lines": [
+  {
+   "id": "bephoahoc-ch32-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngày mai là sinh nhật Cún Bơ! Cả nhóm trang trí khu vườn cạnh biển, rồi làm thử món thạch dứa mát lạnh."
+  },
+  {
+   "id": "bephoahoc-ch32-s1-b2",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tối qua người lớn rót nước gelatin vào khuôn, tớ thả dứa tươi rồi cất tủ lạnh. Giờ bé vỗ nhẹ khuôn cho thạch ra đĩa nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s1-b3",
+   "scene": "s1",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Thạch đâu chẳng thấy, chỉ thấy một vũng nước vàng. Mấy miếng dứa còn bơi lềnh bềnh kìa!"
+  },
+  {
+   "id": "bephoahoc-ch32-s1-b4",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Tớ biết rồi! Trời nắng to, thạch bị cảm nắng nên đổ mồ hôi ròng ròng. Tớ vẽ liền lên Kính Mờ Bếp đây!"
+  },
+  {
+   "id": "bephoahoc-ch32-s1-b5",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Nhưng thạch nằm trong tủ lạnh cả đêm, có phơi nắng phút nào đâu! Hay là tại miếng dứa nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch32-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đoán mãi không bằng làm thử! Cô Rong Rêu ngoài bãi biển nấu thạch rất giỏi. Cả nhóm mình chạy sang nhờ cô nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b1",
+   "scene": "s2",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Chào các con! Có một loại thạch nấu từ rong đỏ dưới biển đấy, gọi là rau câu. Cô đang vớt rong đây."
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b2",
+   "scene": "s2",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Các con đứng trên cát cạnh cô, đừng tự lội xuống nước nhé. Bé kéo giúp cô ba chùm rong vào rổ nào!"
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b3",
+   "scene": "s2",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Rong rửa sạch, phơi khô rồi ngâm. Cô nấu cho tan, lọc qua vải, để nguội là đông thành rau câu. Nồi sôi thì để cô lo!"
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử cho công bằng! Ba ly nước gelatin, một ly nước rau câu, rót bằng nhau và đã nguội bớt. Bé thả trái vào ly nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bốn ly cùng nằm trong khay đá lạnh, chẳng ly nào phơi nắng cả. Bé kéo cho bốn giờ trôi qua nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b6",
+   "scene": "s2",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Giờ tới lúc xem kết quả! Bé chạm từng ly để nghiêng thử. Ly nào mặt nước còn chảy qua chảy lại là chưa đông."
+  },
+  {
+   "id": "bephoahoc-ch32-s2-b7",
+   "scene": "s2",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ơ, chỉ ly gelatin thả dứa tươi là lỏng! Dứa hộp không sao, rau câu cũng không sao. Dứa tươi giấu gì bên trong nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Để tớ phóng to miếng thạch và miếng dứa lên cho cả nhóm cùng xem! Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b2",
+   "scene": "s3",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Gelatin là chất đạm, lấy từ da và xương động vật. Lúc nguội, các sợi đạm nắm nhau thành lưới, giữ nước lại. Bé đan lưới giúp cô!"
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trong dứa tươi có men, một chất biết cắt đạm. Mình vẽ nó thành chiếc kéo vàng cho dễ hiểu. Bé thả kéo vào hai lưới xem!"
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b4",
+   "scene": "s3",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Lưới đạm đứt thì nước chảy hết ra ngoài. Còn sợi rau câu lấy từ rong, không phải đạm, nên chiếc kéo này cắt không được."
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Vậy sao dứa hộp không phá thạch? À, dứa hộp đã được đun nóng rồi! Bé giữ nút để Nồi phả hơi nóng vào chiếc kéo nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À, thạch đâu có cảm nắng! Dứa tươi cắt lưới gelatin nên nước mới chảy ra. Tớ đoán chưa trúng rồi, về sửa hình cho kịp sinh nhật thôi!"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Sáng sinh nhật rồi! Kính Mờ Bếp ơi, tớ về sửa hình đây. Bé lau lớp hơi nước giúp tớ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Rõ rồi nhé: men trong dứa tươi cắt lưới gelatin nên thạch cứ lỏng. Lưới rau câu thì nó cắt không được, thạch vẫn đông."
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b3",
+   "scene": "s4",
+   "voice": "corong",
+   "speaker": "Cô Rong Rêu",
+   "text": "Cô nấu sẵn hai khuôn: hồng là gelatin, xanh là rau câu. Dâu, cam vào khuôn hồng. Dứa, kiwi tươi thì vào khuôn xanh nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chỉ có gelatin mà thèm dứa thì sao? Dùng dứa hộp, hoặc nhờ người lớn đun dứa chừng năm phút. Dứa đông lạnh thì chưa được, vì men vẫn còn!"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b5",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Đến chiều thì thạch đông rồi, rung rinh mát rượi! Tớ có bánh xương riêng. Còn bé thì ăn thạch thế nào cho an toàn?"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn nào ăn chay thì ăn thạch rau câu, vì rau câu nấu từ rong. Bé trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao thạch gelatin thả dứa tươi không đông?"
+  },
+  {
+   "id": "bephoahoc-ch32-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Lưới đứt thì nước chảy ra!"
+  },
+  {
+   "id": "bephoahoc-ch32-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ chiếc kéo vàng và tấm lưới hồng khổng lồ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn làm thạch với dứa tươi thì dùng gì?"
+  },
+  {
+   "id": "bephoahoc-ch32-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Men dứa không cắt được lưới rau câu!"
+  },
+  {
+   "id": "bephoahoc-ch32-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ chùm rong bé vớt cùng cô Rong Rêu nhé!"
+  },
+  {
+   "id": "bephoahoc-ch32-s4-b7",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Chúc mừng sinh nhật Cún Bơ! Hẹn bé chương sau nhé: mấy hạt đậu bé xíu mà hóa thành cả tảng mềm trắng tinh!"
+  }
+ ]
+}

@@ -11,7 +11,7 @@ Truyện tương tác 41 chương cho game Cốm's world. Mọi tệp ở đây 
 ## Bắt đầu từ đâu
 
 1. Đưa truyện vào game: làm theo `game/phatminh/README-TICH-HOP.md`. Chỉ cần chép thư mục `game/phatminh/`.
-2. Dựng phần thưởng: đọc `thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md`, rồi `thiet-ke.md` trong thư mục của từng món. Ảnh để đưa vào AI tạo model 3D: trang phục dùng `chi-quan-ao`, `mu`, `giay`; pet và vật cưỡi dùng `du-10-goc`.
+2. Dựng phần thưởng: đọc `thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md`, rồi `thiet-ke.md` trong thư mục của từng món. Chỉ pet và vật cưỡi tạo model 3D bằng AI, dùng ảnh trong `du-10-goc`. Trang phục dừng ở thiết kế và ảnh, sau này may rập theo quy trình riêng.
 3. Sửa nội dung một chương: sửa trong `nguon/`, không sửa thẳng trong `game/`.
 
 ## Còn thiếu

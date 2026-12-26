@@ -1,0 +1,8 @@
+# Chương 27: Hải âu lớn lướt gió
+- **Đổi so với thiết kế:** không nói "không vỗ cánh" mà "có vỗ, chỉ là rất ít"; không nói "bay mãi không mỏi" mà "bay rất lâu, ít tốn sức vì mượn sức gió"; đường lượn có đủ bốn khúc leo, ngoặt, lao, ngoặt; hôm lặng gió thì bạn ấy phải vỗ hoặc đậu xuống biển nghỉ. Không nói loài này sống ở biển Đà Nẵng: truyện đặt trên một hòn đảo nhỏ giữa Nam Đại Dương.
+- **Tự chọn:** trạm đo gió là nhà vòm tròn neo dây; sân gió dựng trước một con sóng khổng lồ để chim trắng nổi lên; mô hình thổi gió sang trái, chim leo sang phải (ngược gió), lao sang trái (xuôi gió). Chim ở sườn đồi to hơn thật chừng một phần tư cho bé dễ thấy; ba cây gậy một mét canh theo ống kính xa nên đầu cánh vẫn thò ra khỏi ba mét.
+- **Trò chơi:** bấm giờ đếm số lần vỗ cánh, kéo ba cây gậy một mét lên trước ngực ba bạn để so sải cánh, giữ nút cho cánh dang tới khi gân vai giữ, kéo chong chóng từ mặt sóng lên cao, kéo cho chim lượn một vòng, lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Bưu thiếp số 5** của Thính Giả Số Một: "Bạn đã đếm xem chim vỗ cánh mấy lần chưa?" (cảnh 1, dẫn sang trò đếm ở cảnh 2).
+- **Mã riêng:** lệnh `['call','luot',…]` trong chapter-script.js đặt chim đúng đường lượn từng khung hình và tự nghiêng mình ở khúc ngoặt; dải gió và chong chóng cũng chạy từ đó.
+- **Nguồn:** facts/ch27.md.
+- **QA máy cloud:** world.glb 1525 KB, tối đa 80 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 94 đường đi không chạm vật gì, chạy thật 0 điểm xuyên. Cổng đạt V9-0, 1, 2, 4; V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; WebKit chưa chạy; chưa thử iPhone thật.

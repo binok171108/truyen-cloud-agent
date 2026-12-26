@@ -1,0 +1,7 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from bangtin import *
+def ve(d):   # chú lười chìm nghỉm dưới sóng, bong bóng, phao và dấu chấm than
+    d.mau('#9fd8ff'); d.line([(70+i*17, 196+(10 if i % 2 else -4)) for i in range(29)], 7); d.line([(90+i*17, 226+(8 if i % 2 else -4)) for i in range(26)], 4); [d.oval(x-r, y-r, x+r, y+r, 5) for x, y, r in ((322, 252, 9), (340, 232, 6), (306, 236, 5), (356, 262, 5))]
+    d.mau('#ffe0a8'); d.oval(150, 282, 286, 362, 9); d.oval(262, 262, 336, 328, 9); d.line([(166, 300), (118, 262), (112, 238)], 9); d.line([(262, 288), (240, 246), (232, 226)], 9); [d.line([(232, 226), (232+q, 206)], 4) for q in (-12, 0, 12)]; [d.line([(112, 238), (112+q, 218)], 4) for q in (-12, 0, 12)]
+    d.mau('#ffffff'); d.line([(288, 288), (302, 300)], 5); d.line([(302, 288), (288, 300)], 5); d.arc(290, 304, 318, 320, 200, 340, 4); d.mau('#ff9a88'); d.line([(470, 120), (466, 168)], 13); d.dot(465, 188, 9); d.text('cứu với?', 478, 262, 30); d.line([(430, 268), (352, 290)], 5); d.line([(366, 276), (350, 291), (370, 298)], 5); d.mau('#ffe08a'); d.text('chìm nghỉm!', 214, 384, 28)
+make('17', 'LƯỜI CHÌM NGHỈM!', [ve], [fn(lambda d: [d.poly([(52, 214), (396, 214), (396, 330), (52, 330)], '#bfe6f2', None), d.line([(52, 214), (396, 214)], '#4aa8dc', 5)]), shot('luoi', 222, 232, 196), text('mũi ngẩng', 330, 118, 19, '#2f7ab0'), text('bụng đầy hơi', 214, 312, 19, '#c8362c')], 'Bơi nhanh gấp chừng ba lần bò', ['Bụng nhiều hơi', 'Nổi như phao', 'Tay sải như chèo', 'Bò: một cọc', 'Bơi: ba cọc'])

@@ -1,0 +1,6 @@
+# Chương 3: Bạch tuộc ba trái tim
+- **Đổi so với thiết kế:** nói "một não ở đầu, tay nào cũng biết tự tìm tòi", không nói "chín bộ não"; chỉ nói "bờ biển đá Việt Nam", không nêu tên loài; bé chỉ vặn hờ nắp hũ lúc bạch tuộc còn ở xa; chuyện mở nắp mười lăm phút rồi hai phút kể là ở bể nuôi; "tim lớn tạm nghỉ" khi bơi, không nói "ngừng đập".
+- **Tự chọn:** bạch tuộc phóng to gấp ba cho bé dễ thấy; mô hình khổng lồ có cửa sổ tròn trên túi thân, nhìn thấy hai tim nhỏ, tim lớn, mang và dòng máu; tim vẽ màu hồng, thứ tự nhỏ, nhỏ, lớn là để minh họa; sân vỏ điệp sáng làm nền; hũ rỗng chỉ có vỏ ốc, không cho ăn; cô Rạn Đá dặn không chạm bạch tuộc nhỏ có độc.
+- **Trò chơi:** chạm đếm vỏ trước hang, xoay vặn hờ nắp hũ, kéo cho thời gian trôi nhanh, rê ống nhòm tìm ba tim, chạm tim theo nhịp, thả đồng và sắt vào hai giọt máu, lau bảng, sửa tít, chọn cách nhặt rác, 2 câu đố.
+- **Nguồn:** facts/ch03.md.
+- **QA máy cloud:** world.glb 1732 KB, tối đa 94 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 65 đường đi không chạm vật gì, 0 chỗ chạy xuyên đồ. Cổng đạt V9-0, 1, 2, 4; V9-3 báo lỗi thiết bị WebGPU, V9-6 rớt mục xoay dọc, V9-5 (WebKit) chưa chạy vì máy cloud không có; chưa thử iPhone thật.

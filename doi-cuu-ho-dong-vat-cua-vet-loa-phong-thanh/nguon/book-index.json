@@ -1,0 +1,610 @@
+{
+ "book": "dongvatla",
+ "title": "Đội Cứu Hộ Động Vật Của Vẹt Loa Phóng Thanh",
+ "count": 36,
+ "note": "map / minigame: tên theo bản thiết kế; phần thưởng theo danh sách chốt 26/12/2026; id trong game để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "title": "Chim ruồi, chiếc trực thăng bay giật lùi",
+   "topic": "Cánh xoay hình số 8",
+   "map": {
+    "name": "Bán đảo Sơn Trà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "title": "Tắc kè hoa đổi màu theo tâm trạng",
+   "topic": "Màu sắc để trò chuyện",
+   "map": {
+    "name": "Bán đảo Sơn Trà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "draw",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "title": "Bạch tuộc ba trái tim, máu màu xanh",
+   "topic": "Ba tim, máu xanh",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Bạch Tuộc Ba Tim",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "title": "Vũ điệu số tám chỉ đường của ong mật",
+   "topic": "Điệu lắc chỉ đường",
+   "map": {
+    "name": "Đồi hoa Bà Nà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "origami",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "title": "Tôm tít, võ sĩ đấm siêu tốc",
+   "topic": "Càng bật như lò xo",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "title": "Cá heo gọi tên nhau bằng tiếng huýt sáo",
+   "topic": "Tiếng huýt làm tên gọi",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Bộ Cứu Hộ Biển",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "title": "Cá chuồn biết lướt trên sóng",
+   "topic": "Lấy đà rồi xòe vây",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "race",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "title": "Cá nóc phồng tròn như quả bóng",
+   "topic": "Hút nước phồng bụng",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "title": "Sao biển mọc lại cánh tay mới",
+   "topic": "Tái sinh",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Vẹt Loa Phóng Thanh mini",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "title": "Báo gê-pa có chiếc đuôi bánh lái",
+   "topic": "Đuôi giữ thăng bằng",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "race",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "title": "Cá voi xanh, bạn khổng lồ của đại dương",
+   "topic": "Lớn nhất và ăn tôm lân",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "title": "Hươu cao cổ chỉ có bảy đốt sống cổ",
+   "topic": "Bảy đốt cổ dài",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "dochieu",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Hươu Cao Cổ Bảy Vòng",
+    "type": "thú cưỡi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "title": "Koala ngủ nghỉ gần hai mươi tiếng",
+   "topic": "Lá ít sức, ngủ nhiều",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "title": "Gấu Bắc Cực lông trong suốt, da màu đen",
+   "topic": "Lông rỗng, mỡ ấm",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "title": "Đàn ngỗng trời bay hình chữ V",
+   "topic": "Nhờ gió bạn bay trước",
+   "map": {
+    "name": "Vườn Khinh Khí Cầu",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "archery",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Bộ Đàn Ngỗng Trời",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "title": "Chim cú xoay đầu ra sau lưng",
+   "topic": "Cổ xoay 270 độ",
+   "map": {
+    "name": "Bán đảo Sơn Trà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "title": "Chú lười ba ngón bơi rất giỏi",
+   "topic": "Chậm trên đất, giỏi dưới nước",
+   "map": {
+    "name": "Sông Hàn",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "title": "Cá hề và hải quỳ, đôi bạn chung nhà",
+   "topic": "Cùng giúp nhau",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "draw",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Đầm Cá Hề",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "title": "Kangaroo không biết đi lùi?",
+   "topic": "Chân lò xo và đuôi",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "title": "Thú mỏ vịt, loài thú lạ đẻ trứng",
+   "topic": "Thú đẻ trứng, mỏ bắt điện",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "title": "Cá ngựa bố mang bầu",
+   "topic": "Chiếc túi của bố",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "origami",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Cá Ngựa Bố",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "title": "Rái cá biển nắm tay nhau khi ngủ",
+   "topic": "Quấn tảo để khỏi trôi",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "title": "Chuồn chuồn bốn cánh, bốn cần lái",
+   "topic": "Mỗi cánh một cần lái",
+   "map": {
+    "name": "Vườn Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "title": "Axolotl luôn mỉm cười",
+   "topic": "Mang lông vũ",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "doll",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Kỳ Nhông Mỉm Cười",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "title": "Chim bói cá lao xuống thật êm",
+   "topic": "Mỏ rẽ nước",
+   "map": {
+    "name": "Sông Hàn",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "title": "Mối xây tháp biết thở",
+   "topic": "Tổ thông gió",
+   "map": {
+    "name": "Đảo Thủ Công",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "title": "Hải âu lớn lướt gió ngàn cây số",
+   "topic": "Lướt gió không vỗ cánh",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Hải Âu Lớn Lướt Gió",
+    "type": "thú cưỡi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "title": "San hô, rừng hoa biết sống dưới biển",
+   "topic": "Động vật tí hon xây rạn",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "title": "Ếch gỗ ngủ đông cứng như viên đá",
+   "topic": "Đông cứng rồi tan ra",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "title": "Gấu nước tí hon ngủ khô chờ mưa",
+   "topic": "Khô thì co lại chờ nước",
+   "map": {
+    "name": "Vườn Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 31,
+   "dir": "ch31",
+   "title": "Hồng hạc ăn gì mà lông hồng?",
+   "topic": "Màu hồng từ thức ăn",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 32,
+   "dir": "ch32",
+   "title": "Bọ hung nhìn sao để đi thẳng",
+   "topic": "Dải Ngân Hà dẫn đường",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "race",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 33,
+   "dir": "ch33",
+   "title": "Thạch sùng đi trên trần nhà",
+   "topic": "Triệu sợi lông tí hon",
+   "map": {
+    "name": "Phố cổ Hội An",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 34,
+   "dir": "ch34",
+   "title": "Voi và chiếc vòi không có xương",
+   "topic": "Vòi khỏe mà khéo",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 35,
+   "dir": "ch35",
+   "title": "Tê tê cuộn tròn như quả bóng vảy",
+   "topic": "Áo giáp vảy",
+   "map": {
+    "name": "Bán đảo Sơn Trà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 36,
+   "dir": "ch36",
+   "title": "Đại hội kiểm lâm nhí",
+   "topic": "Ôn cả bộ, bản tin đúng đầu tiên",
+   "map": {
+    "name": "Bán đảo Sơn Trà",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "race",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Bộ Kiểm Lâm Nhí Sơn Trà",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  }
+ ]
+}

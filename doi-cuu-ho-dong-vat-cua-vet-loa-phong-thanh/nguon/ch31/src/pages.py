@@ -1,0 +1,6 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from bangtin import *
+def ve(d):   # chú hồng hạc bị quét sơn, thùng sơn nhỏ giọt
+    d.mau('#ff9ab4'); d.oval(250, 210, 390, 290); d.arc(330, 128, 420, 262, 250, 70) if 0 else None; d.line([(380, 232), (420, 200), (404, 164), (430, 142), (458, 150)], 9); d.line([(458, 150), (476, 176)], 11); d.mau('#ffffff'); d.dot(444, 146, 4); d.mau('#ff9ab4'); d.line([(312, 288), (306, 336), (314, 380)], 7); d.line([(340, 288), (346, 336), (340, 380)], 7)
+    d.mau('#ffe08a'); d.line([(120, 150), (232, 214)], 9); d.mau('#ff6f94'); d.line([(222, 200), (246, 236)], 20); d.mau('#9fd8ff'); d.line([(96, 300), (106, 374), (176, 374), (186, 300), (96, 300)], 7); d.arc(100, 262, 182, 336, 180, 360); d.mau('#ff6f94'); d.line([(104, 306), (178, 306)], 10); d.line([(176, 306), (176, 340)], 8); d.text('sơn!', 142, 236, 28)
+make('31', 'CÓ NGƯỜI SƠN HỒNG CHIM!', [ve], [shot('chimcon', 116, 246, 120), arrow(168, 236, 212, 236, '#e0506c', 9), shot('honghac', 300, 214, 236), text('vài năm', 190, 196, 20, '#c23a5c'), text('chim con', 116, 326, 20, '#6a6274')], 'Hồng từ thức ăn, theo từng lớp lông mới', ['Tảo có chất màu', 'Lông mới: hồng dần', 'Chim con: lông xám', 'Mỏ lọc như lược', 'Không ai sơn cả'])

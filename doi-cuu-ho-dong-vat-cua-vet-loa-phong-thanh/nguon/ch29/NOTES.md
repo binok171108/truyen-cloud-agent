@@ -1,0 +1,9 @@
+# Chương 29: Ếch gỗ
+- **Đổi so với thiết kế:** đường nằm TRONG tế bào, băng nằm NGOÀI (thiết kế ghi "lớp đường quanh tế bào"); hơi ấm đến từ mặt trời mùa xuân, không ai sưởi ấm hay chạm vào ếch; nói rõ bạn ấy vẫn sống, mọi thứ chỉ tạm dừng; tan theo thứ tự nội tạng, tim, thở, chân, "chừng một ngày sau mới nhảy khỏe".
+- **Tự chọn:** tin nhầm "hòn đá biết nhảy" vì ếch ngồi giữa mấy hòn đá bên vũng nước; phủi tuyết và lá chỉ làm trên khay mô hình với chú ếch nặn; người đứng sau hàng gỗ bạch dương thấp; dây chuông gió bằng băng tan mất ở cảnh 4. Cảnh 4 có thêm một nhịp "mấy ngày nắng trôi qua" để bé thấy sân trạm đổi từ tuyết sang xanh, nên chương có 25 nhịp.
+- **Tuyết:** mỗi khu là một tấm chăn gợn (`tuyeta/b/c`, node `tuyet`). Hạ node xuống 0,30 là tuyết rút từ mép vào, để lại từng mảng, lộ rêu và lá mục của nền; node `co` của `mama/mamc` là thảm cỏ hoa vươn lên theo.
+- **Mô hình to:** `echmo` (có ô cửa bên sườn, tim gan ruột băng là khớp), `suong` (áo sương phủ ngoài, mờ dần), `okinh` (kính ô cửa); tan xong thay bằng `ech` liền da, đúng cùng dáng ngồi nên không thấy vết thay.
+- **Trò chơi:** rê ống nhòm quanh vũng nước, phủi tuyết rồi lá, giữ yên nghe ếch gọi, rê ống nhòm tìm tim gan băng, kéo ba hạt đường vào tế bào, kéo mặt trời làm tan tuyết, giữ nút nghe tim đập, lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nói khéo:** không nêu số độ, số ngày; vì sao tim tự đập lại thì khoa học đang tìm hiểu; "chỉ vài loài mới có"; có câu dặn không cho con vật nào vào tủ đá. Ếch, trứng và tế bào phóng to cho bé dễ thấy, màu băng và hạt đường là tượng trưng.
+- **Nguồn:** facts/ch29.md.
+- **QA máy cloud:** world.glb 1601 KB, tối đa 101 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 66 đường đi không chạm vật gì, chạy giữa các khu 0 điểm xuyên. Cổng đạt V9-0, 1, 2, 4, errors=0 httpFails=0 overlaps=0; V9-3 (cần GPU thật) và WebKit chưa chạy được ở đây; chưa thử iPhone thật.

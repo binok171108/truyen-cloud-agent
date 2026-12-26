@@ -1,0 +1,6 @@
+# Chương 15: Đàn ngỗng trời bay hình chữ V
+- **Đổi so với thiết kế:** đặt ở hồ Bà Dương, Trung Quốc, đúng nơi ngỗng trán trắng về tránh rét; không nói đàn bay qua Đà Nẵng. Thêm điều ngược đời: ngay sau lưng bạn trước là chỗ gió đè xuống, phải lệch sang bên mới được gió nâng. Không nêu con số đỡ mệt bao nhiêu; chỉ nói "ai cũng có lúc bay đầu", không gọi bạn đầu là vua hay bố.
+- **Tự chọn:** chim phóng to gấp hai, ba lần cho bé dễ thấy; cả đàn ngả lưng về phía bé để rõ chữ V; sàn hình quạt giấy, phông là cuộn tranh trời; khinh khí cầu nằm trên đảo xa, không có diều; thói quen là lên thay khi bạn mệt.
+- **Trò chơi:** rê ống nhòm tìm trán trắng, bụng vằn, chân cam; kéo cho đàn bay và nhìn hình đổi; vuốt cho cánh vỗ ra hai xoáy gió; giữ nút tìm chỗ gió nâng (sớm quá thì gió đè, lâu quá thì hết gió); kéo ba bạn vào đội hình; chạm để đổi bạn bay đầu hai lượt; lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch15.md.
+- **QA máy cloud:** world.glb 1728 KB, tối đa 100 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 53 đường đi không chạm vật gì, chạy thật 0 điểm xuyên. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; WebKit chưa chạy; chưa thử iPhone thật.

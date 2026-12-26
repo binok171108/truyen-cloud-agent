@@ -1,0 +1,6 @@
+# Chương 18: Cá hề và hải quỳ
+- **Đổi so với thiết kế:** bỏ "miễn nhiễm với nọc": lớp nhầy che chở, cá làm quen với tua từ từ; "ít chất đường" chỉ nói là "các nhà khoa học nghĩ"; bỏ chuyện cá làm mồi nhử thức ăn cho hải quỳ; hải quỳ là con vật, họ hàng với sứa; cá hề không ở bình kính trong nhà.
+- **Tự chọn:** cả ba khu đều dưới biển, màu ấm (cát hồng kem, vườn hải quỳ nhiều màu) để khác chương 3, 5, 6; cá vẽ theo loài Amphiprion ocellaris (đúng ba vạch trắng viền đen mảnh, đuôi tròn), không theo nhân vật phim nào; cá mẹ to hơn bạn cá mới tới; hũ, sợi cuộn và nút bấm là hình minh họa phóng to; lớp nhầy vẽ mỏng và trong, chỉ phủ lên cá mô hình.
+- **Trò chơi:** soi vườn hải quỳ, kéo chậm cho cá làm quen, chạm tua đung đưa, kéo viên bi chạm nút cho sợi bật ra, vuốt lớp nhầy, đẩy cá chạm tua, xếp thẻ ai giúp việc nào, lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch18.md.
+- **QA máy cloud:** world.glb 1727 KB, tối đa 79 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 61 đường đi không chạm vật gì, chạy thật 0 điểm xuyên. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; WebKit chưa chạy; chưa thử iPhone thật. Màn hình dọc: hai biển "giúp" ở cảnh 3 bị cắt mép một chút, vẫn chơi được.

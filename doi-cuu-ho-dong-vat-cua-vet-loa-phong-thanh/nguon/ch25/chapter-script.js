@@ -1,0 +1,145 @@
+// Chương 25 · Chim bói cá lao xuống thật êm (cá thật nằm sâu hơn chỗ mắt thấy; mỏ nhọn rẽ nước; tổ trong đường hầm). Nguồn: facts/ch25.md
+// Ba khu ven một khúc sông: a nhà sàn, bến giặt (x -12,5) · b phên tre nấp ngắm, cành cây, bờ đất có hang (x 0) · c lát cắt khúc sông trước chiếc nong tre (x 12,5)
+const A = -12.5, B = 0, C = 12.5;
+const BANG = { target: [A + 2.62, 0.72, -0.5], yaw: 0, pitch: 5, dist: 2.9, fov: 40, up: 0.05 };
+const DAU = [B - 1.02, 0.834, -1.80], LAN = [[B - 0.80, 0.86, -1.80], [B - 0.47, 0.58, -1.80], [B - 0.20, 0.10, -1.80], [B - 0.05, -0.42, -1.80]];   // chỗ đậu · đường lao
+const CANH = { target: [B - 0.55, 0.78, -1.7], yaw: 0, pitch: 15, dist: 2.95, fov: 40, up: 0.02 };
+const CHAU = { target: [B + 2.10, 0.50, -0.5], yaw: 0, pitch: 23, dist: 2.2, fov: 40, up: 0.03 };
+const LAT = { target: [C - 0.45, 1.20, -1.45], yaw: 0, pitch: 5, dist: 4.1, fov: 41, up: 0.03 };
+const HAM = { target: [C + 1.42, 1.52, -1.25], yaw: 0, pitch: 4, dist: 2.15, fov: 41, up: 0.02 };
+const P0 = [C - 1.62, 1.285, -1.55], CA = [C + 0.02, 0.34, -1.50];
+const Z = 0.004, khep = (k) => [['flap', `${k}/moA`, 'x', 0], ['flap', `${k}/moB`, 'x', 0], ['size', `${k}/moA`, Z, 0], ['size', `${k}/moB`, Z, 0], ['size', `${k}/gapA`, 1, 0], ['size', `${k}/gapB`, 1, 0]];   // cánh khép
+const xoe = (k, a = 48, hz = 7) => [['size', `${k}/gapA`, Z, 0], ['size', `${k}/gapB`, Z, 0], ['size', `${k}/moA`, 1, 0], ['size', `${k}/moB`, 1, 0], ['flap', `${k}/moA`, 'x', a, hz], ['flap', `${k}/moB`, 'x', -a, hz]];   // cánh mở, vỗ
+const nam = (k, ms = 260) => [['turn', `${k}/than`, [0, 0, -40], ms], ['turn', `${k}/dau`, [0, 0, 40], ms]], dung = (k, ms = 260) => [['turn', `${k}/than`, [0, 0, 0], ms, [0, 0, -40]], ['turn', `${k}/dau`, [0, 0, 0], ms, [0, 0, 40]]];   // thân nằm theo mỏ khi bay · thân dựng khi đậu
+const nhamMat = (k, v, ms = 300) => [['size', `${k}/mangA`, v ? 1 : Z, ms, v ? [0.02, 1, 1] : 1], ['size', `${k}/mangB`, v ? 1 : Z, ms, v ? [0.02, 1, 1] : 1]];   // mí mắt thứ ba trượt ngang
+const goc = (k) => [...khep(k), ['size', `${k}/mangA`, Z, 0], ['size', `${k}/mangB`, Z, 0], ['size', `${k}/camo`, Z, 0]];
+const sau = (t, cs) => cs.map((c) => ['delay', t, c]);
+const veCanh = (t) => [...sau(t, xoe('chimb')), ['delay', t, ['path', 'chimb', [[B - 0.05, -0.42, -1.80], [B + 0.10, 0.35, -1.75], [B - 0.40, 0.95, -1.70], [B - 0.95, 0.98, -1.80]], 1000, { ease: false, pitch: 0.4 }]], ['delay', t + 60, ['emit', 'drops', [B - 0.02, -0.05, -1.75], { n: 5, area: [0.08, 0.02, 0.05] }]], ['delay', t + 1010, ['put', 'chimb', DAU, [0, 0, 0], 160, 0]], ...sau(t + 1010, [...khep('chimb'), ...dung('chimb', 160)])];   // trồi lên, bay về cành
+export const CHAPTER_SCRIPT = {
+  n: 25, id: 'dongvatla-ch25', v: 1, icon: '🐦', title: 'Chim bói cá lao xuống thật êm',
+  lesson: 'Dưới nước, cá nằm sâu hơn chỗ mắt thấy. Bói cá canh thật kỹ rồi mới lao, mình cũng nhìn kỹ rồi hãy kể nhé!',
+  cast: [['dongang', 'Chị Đò Ngang', 1.13]],
+  props: {
+    chim: { zone: 'a', model: 'boica', scale: 1.5, at: [A - 4.6, 2.3, -1.6], hidden: true },
+    chimb: { zone: 'b', model: 'boica', scale: 2.4, at: DAU, hidden: true },
+    chau: { zone: 'b', at: 'goc', scale: 1.1 },
+    que: { zone: 'b', at: [B + 1.56, 0.235, -0.38], scale: 1.1, rot: [0, 0, 10] },
+    quegay: { zone: 'b', at: 'goc', scale: 1.1, hidden: true },
+    nhom: { zone: 'c', at: 'nhom', rot: [0, 150, 0] },
+    bigchim: { zone: 'c', model: 'boica', scale: 3.8, at: P0, rot: [8, -10, 0], hidden: true },
+    ca: { zone: 'c', at: CA, scale: 0.85, hidden: true }, caao: { zone: 'c', at: [C + 0.02, 0.627, -1.50], scale: 0.85, glass: ['glassyca'], hidden: true },
+    vong: { zone: 'c', at: [C + 0.02, 0.627, -1.42], hidden: true }, tia: { zone: 'c', at: [C, 0, -1.45], hidden: true, off: ['that', 'thay'] },
+    tha: { zone: 'c', at: [C, 0, -1.42], hidden: true },
+    dat: { zone: 'c', at: [C, 0, 0] }, trung: { zone: 'c', at: 'trung', hidden: true },
+    chimd: { zone: 'c', model: 'boica', scale: 1.1, at: [C + 0.38, 1.37, -1.30], rot: [0, 0, 6.8], hidden: true },
+  },
+  moods: { morning: { glow: 0.95 }, day: { glow: 0.95 }, golden: { glow: 0.95 } },   // mặt nước cắt ở khu c tự sáng
+  flocks: [{ model: 'chim', at: [A + 3, 5.0, -15], r: [9, 0.5, 2], n: 5, v: 0.6, s: 1.5, kind: 'fly' }, { model: 'ca2', at: [C - 0.9, 0.50, -2.0], r: [0.75, 0.10, 0.10], n: 6, v: 0.25, s: 0.42, kind: 'swim' }],
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['duongXi', -15.44, 1.3, -32, 0.94], ['camTuCau', -9.99, 1.42, -7, 1.16], ['chauHoa', -7.26, -0.57, -14, 0.96], ['meo', -17.13, -2.09, 38, 0.98], ['duongXi', -11.11, -1.71, 10, 1.05], ['camTuCau', -13.75, -0.39, -20, 1.03], ['chauHoa', -17.68, -0.4, -4, 1.14], ['duongXi', -3.14, 1.4, 4, 1.11], ['camTuCau', 4.3, 1.28, -1, 1.11], ['meo', 5.34, -0.62, -25, 0.97], ['camTuCau', -5.24, -0.42, -37, 1.08], ['duongXi', 9.91, 1.39, 33, 0.95], ['camTuCau', 15.13, 1.34, 30, 0.97], ['chauHoa', 17.03, -1.82, -24, 0.95], ['meo', 7.78, -2.24, -5, 1.04], ['duongXi', 9.91, -2.74, 20, 0.97], ['camTuCau', 10.15, -0.77, -5, 1.02], ['chauHoa', 9.15, -1.42, -27, 0.95]],
+  butterflies: [['Vang', -13.63, 0.85, -0.49, 0.55, 0.8], ['Hong', -10.36, 0.91, -0.5, 0.55, 0.8], ['Hong', -1.28, 0.86, -0.18, 0.55, 1], ['Xanh', 16.9, 0.93, -0.5, 0.55, 0.9]],
+  scenes: [
+    { id: 's1', title: 'Vệt xanh bên nhà sàn', zone: 'a', light: 'morning',
+      camera: { target: [A + 0.35, 1.22, -0.5], yaw: 0, pitch: 6, dist: 6.4, fov: 41 }, close: { target: [A + 0.6, 0.86, -0.4], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { vet: { x: A - 0.75, z: 0.2, yaw: 12 }, com: { x: A + 0.35, z: 0.05, yaw: -10 }, doozie: { x: A + 1.2, z: -0.1, yaw: -18 }, cunkl: { x: A - 1.6, z: 0.4, yaw: 25 }, dongang: { x: A + 2.05, z: -0.85, yaw: -20 } },
+      setup: goc('chim'),
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Xe Tin Nóng lăn tới một khúc sông êm giữa rừng tre Việt Nam. Dưới chân nhà sàn, chị Đò Ngang vừa buộc đò xong, vẫy cả đội.',
+          do: [['pose', 'dongang', 'wave', [A + 1.6, 3]], ['delay', 1300, ['pose', 'com', 'wave', [A + 1.0, 2]]], ['delay', 1900, ['pose', 'doozie', 'wave', [A + 1.4, 2]]], ['delay', 2500, ['bay', 1300]]] },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Chào mấy đứa! Đường xuống bến trơn lắm, nhớ đi sát bên chị nhé. Sáng nay bến có vị khách áo xanh lạ lắm đấy!',
+          focus: { target: [A + 1.15, 1.02, -0.5], yaw: 0, pitch: 5, dist: 3.9, fov: 41, up: 0.05 },
+          do: [['walk', 'dongang', [A + 1.95, -0.55], [A + 1.6, 3], 1.2], ['delay', 900, ['pose', 'dongang', 'pointAt', [A + 2.6, 1.2], true]], ['walk', 'doozie', [A + 1.1, 0.1], [A + 1.7, 1.2], 1.4], ['delay', 1200, ['pose', 'com', 'cheer', [A + 0.9, 2.5]]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Ơ! Cái gì xanh lét vừa cắm đầu xuống sông vậy? Tõm một cái, tớ chưa kịp chớp mắt luôn!',
+          focus: { target: [A + 3.35, 1.02, -0.9], yaw: 0, pitch: 5, dist: 4.6, fov: 41, up: 0.03 },
+          do: [['walk', 'doozie', [A + 1.95, 0.35], [A + 2.6, 2], 2.2], ['walk', 'dongang', [A + 1.35, -0.75], [A + 2.2, 2], 1.4], ['walk', 'cunkl', [A + 3.85, 0.35], [A + 3.6, 3], 3.2], ...nam('chim', 0), ...xoe('chim', 45, 8), ['show', 'chim'], ['path', 'chim', [[A - 0.4, 2.5, -0.6], [A + 2.2, 2.15, -0.9], [A + 4.0, 1.85, -1.5]], 1500, { ease: false }], ...sau(1500, khep('chim')), ['delay', 1500, ['path', 'chim', [[A + 4.0, 1.85, -1.5], [A + 4.35, 1.45, -1.6], [A + 4.75, 0.55, -1.75], [A + 4.95, -0.45, -1.8]], 520, { ease: false, pitch: 1 }]], ['delay', 1950, ['emit', 'splash', [A + 4.9, -0.05, -1.75], { n: 7, area: [0.05, 0.02, 0.05] }]], ['delay', 1950, ['sfx', 'splash', 0.4]], ['delay', 2100, ['hide', 'chim']], ['delay', 2200, ['emit', 'ring', [A + 4.9, 0.0, -1.75], { n: 1 }]], ['delay', 2500, ['pose', 'doozie', 'pointAt', [A + 3.2, 1.6], true]], ['delay', 2300, ['pose', 'cunkl', 'gasp', [A + 3.9, 3]]]] },
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Tin nóng đây! Tên lửa xanh! Bói cá bắn tên lửa xuống sông! Để tớ viết lên bảng cho cả làng cùng biết!',
+          focus: BANG,
+          do: [['walk', 'vet', [A + 2.12, 0.10], [A + 2.4, 3], 2.6], ['walk', 'doozie', [A + 0.55, 0.15], [A + 1.7, 3], 2.0], ['walk', 'com', [A - 0.15, 0.15], [A + 1.2, 3], 1.6], ['walk', 'dongang', [A + 1.25, -0.80], [A + 1.9, 2], 1.3], ['walk', 'cunkl', [A + 3.95, 0.35], [A + 3.0, 3], 1.4], ['delay', 1700, ['pose', 'vet', 'pointAt', [A + 2.85, 0.9], true]], ['delay', 2000, ['kinh', 've']], ['delay', 3600, ['loa', 2600, [A + 2.2, 4]]]] },
+        { voice: 'cunkl', speaker: 'Cún Kiểm Lâm', text: 'Gâu! Tên lửa thì phải có khói chứ. Tớ ngửi rồi, chỉ có vài giọt nước dính trên mũi thôi. Cậu nhìn kỹ chưa đấy?',
+          focus: { target: [A + 3.15, 0.74, -0.2], yaw: 0, pitch: 4, dist: 3.1, fov: 41, up: 0.05 },
+          do: [['walk', 'cunkl', [A + 3.62, 0.50], [A + 3.4, 4], 1.6], ['walk', 'vet', [A + 2.35, 0.45], [A + 2.6, 4], 1.4], ['delay', 900, ['pose', 'cunkl', 'pointAt', [A + 3.1, 2.4], true]], ['delay', 1200, ['emit', 'drops', { at: 'cunkl', d: [0, 0.72, 0.25] }, { n: 4, area: [0.05, 0.02, 0.02] }]], ['delay', 2900, ['xu', 1800]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Tớ thấy nó xuống rồi lại bay vút lên cơ mà. Chị ơi, cho tụi em ra chỗ cành cây sát sông xem lại lần nữa nhé?',
+          focus: { target: [A + 0.75, 0.90, -0.4], yaw: 0, pitch: 5, dist: 3.6, fov: 41, up: 0.05 },
+          do: [['walk', 'com', [A + 0.20, 0.35], [A + 0.6, 3], 1.5], ['walk', 'vet', [A + 1.95, 0.40], [A + 1.2, 3], 1.4], ['delay', 900, ['pose', 'com', 'cheer', [A + 0.6, 3], true]], ['walk', 'doozie', [A - 0.50, 0.15], [A + 0.1, 3], 1.4], ['delay', 2400, ['pose', 'dongang', 'wave', [A + 1.0, 3]]]] },
+      ] },
+    { id: 's2', title: 'Nấp sau phên tre', zone: 'b', light: 'day',
+      camera: { target: [B + 0.0, 1.12, -0.5], yaw: 0, pitch: 7, dist: 6.2, fov: 41 }, close: { target: [B - 0.4, 0.92, -0.5], yaw: 0, pitch: 7, dist: 4.4, fov: 41 },
+      startActors: { dongang: { x: B - 2.35, z: 0.05, yaw: 25 }, cunkl: { x: B - 1.55, z: 0.4, yaw: 25 }, vet: { x: B + 0.35, z: 0.25, yaw: -10 }, com: { x: B + 1.15, z: 0.25, yaw: -20 }, doozie: { x: B + 2.75, z: 0.10, yaw: -30 } },
+      setup: [['show', 'chimb'], ...goc('chimb'), ['turn', 'chimb/than', [0, 0, 0], 0], ['turn', 'chimb/dau', [0, 0, 0], 0]],
+      beats: [
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Suỵt! Bạn áo xanh kia là bồng chanh, một loài bói cá nhỏ. Mình nấp sau phên tre, nói khẽ, không tới gần hang của bạn ấy nhé.',
+          do: [['pose', 'dongang', 'pointAt', [B - 1.7, 1.4], true], ['delay', 1200, ['turn', 'chimb/dau', [0, 0, -14], 400]], ['delay', 2200, ['turn', 'chimb/dau', [0, 0, 0], 400, [0, 0, -14]]], ['delay', 1700, ['pose', 'com', 'gasp', [B + 0.6, 2]]], ['delay', 2200, ['pose', 'vet', 'inspectGlasses', [B + 0.0, 2]]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Bạn ấy gật gù nhìn xuống nước, như đang đo đường vậy! Mỗi lần chạm là một cái gật. Bé chạm ba lần rồi xem nhé!',
+          focus: CANH, do: [['pose', 'com', 'pointAt', [B + 0.6, 1.5], true]],
+          interactive: { type: 'tap', hint: '👆 Chạm để đếm ba cái gật', focus: CANH, settleMs: 3600, targets: [{ at: { at: DAU, d: [0.14, 0.33, 0.08] }, times: 3, size: 96, each: [['turn', 'chimb/dau', [0, 0, -24], 170], ['delay', 200, ['turn', 'chimb/dau', [0, 0, 0], 200, [0, 0, -24]]], ['sfx', 'ding', 0.4]], do: [...sau(500, nam('chimb', 160)), ['delay', 600, ['path', 'chimb', [DAU, ...LAN], 650, { ease: false, pitch: 1 }]], ['delay', 1130, ['emit', 'splash', [B - 0.10, -0.06, -1.75], { n: 7, area: [0.05, 0.02, 0.05] }]], ['delay', 1130, ['sfx', 'splash', 0.4]], ...veCanh(1650)] }], doneText: '💧 Tõm! Nhưng mỏ trống trơn?' } },
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Ủa, bay lên mà chẳng có con cá nào? Bói cá cũng bắt trượt à? Tớ cứ tưởng tên lửa thì phải trúng phóc chứ!',
+          focus: { target: [B - 0.15, 0.86, -0.4], yaw: 0, pitch: 6, dist: 3.5, fov: 41, up: 0.05 },
+          do: [['put', 'chimb', DAU, [0, 0, 0], 0], ...khep('chimb'), ['turn', 'chimb/than', [0, 0, 0], 0], ['turn', 'chimb/dau', [0, 0, 0], 0], ['walk', 'vet', [B + 0.15, 0.50], [B + 0.3, 4], 1.4], ['walk', 'cunkl', [B - 0.75, 0.45], [B - 0.4, 4], 1.6], ['delay', 900, ['pose', 'vet', 'gasp', [B + 0.3, 4], true]], ['delay', 2600, ['pose', 'vet', 'inspectGlasses', [B + 0.0, 3]]], ['delay', 1600, ['turn', 'chimb/dau', [0, 40, 0], 500]], ['delay', 3000, ['turn', 'chimb/dau', [0, 0, 0], 500, [0, 40, 0]]]] },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Giỏi mấy cũng có lúc trượt, rồi lại canh tiếp thôi. Cú lao chỉ chừng hai giây, bé kéo thật chậm để theo kịp nhé!',
+          focus: CANH, do: [['turn', 'chimb/dau', [0, 0, 0], 0], ['delay', 900, ['turn', 'chimb/dau', [0, 0, -20], 300]], ['delay', 1300, ['turn', 'chimb/dau', [0, 0, 0], 300, [0, 0, -20]]]],
+          interactive: { type: 'slider', hint: '🐢 Kéo cho cú lao thật chậm', from: '🪵', to: '🐟', focus: CANH, drive: [['path', 'chimb', [DAU, ...LAN], null, { pitch: 1 }]], steps: [{ at: 0.04, hint: '🗡️ Người thẳng băng như mũi tên', do: nam('chimb', 220) }, { at: 0.80, hint: '💧 Mỏ chạm nước rồi!', do: [['emit', 'drops', [B - 0.12, -0.05, -1.72], { n: 7, area: [0.06, 0.02, 0.05] }], ['sfx', 'splash', 0.35]] }], doneText: '🐟 Lần này trúng rồi!', onDone: [['size', 'chimb/camo', 1, 0], ...veCanh(250), ['delay', 1500, ['sfx', 'ding']]] } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Cá ở ngay đó mà sao khó trúng thế nhỉ? Bé cắm que vào chậu nước rồi nhìn chếch, xem que có gì lạ không!',
+          focus: CHAU, do: [['put', 'chimb', DAU, [0, 0, 0], 0], ['size', 'chimb/camo', 1, 0], ...khep('chimb'), ['turn', 'chimb/than', [0, 0, 0], 0], ['turn', 'chimb/dau', [0, 0, 0], 0], ['walk', 'doozie', [B + 2.78, -0.62], [B + 2.4, 1.2], 1.5], ['walk', 'com', [B + 0.75, 0.30], [B + 1.4, 0.6], 1.5], ['walk', 'vet', [B - 0.20, 0.45], [B + 0.8, 1.2], 1.5], ['delay', 1600, ['pose', 'doozie', 'pointAt', [B + 2.35, 0.3], true]]],
+          interactive: { type: 'drag', hint: '🎋 Kéo que cắm vào chậu nước', focus: CHAU, settleMs: 1400, items: [{ prop: 'que', to: { at: 'goc', d: [0.045, 0.335, 0] }, rot: [0, 0, 0], size: 84, do: [['sfx', 'pop', 0.6], ['delay', 260, ['hide', 'que']], ['delay', 240, ['show', 'quegay']], ['delay', 260, ['emit', 'ring', { at: 'goc', d: [0, 0.14, 0] }, { n: 1 }]]] }], doneText: '😮 Que trông như bị gãy!', onDone: [['hide', 'que'], ['show', 'quegay'], ['pose', 'doozie', 'gasp', [B + 2.4, 2]]] } },
+      ] },
+    { id: 's3', title: 'Cá thật nằm ở đâu?', zone: 'c', light: 'golden',
+      camera: { target: [C + 0.0, 1.30, -0.6], yaw: 0, pitch: 6, dist: 6.5, fov: 41 }, close: { target: [C + 0.1, 0.95, -0.5], yaw: 0, pitch: 6, dist: 4.5, fov: 41 },
+      startActors: { vet: { x: C - 2.75, z: 0.10, yaw: 20 }, doozie: { x: C - 1.95, z: 0.40, yaw: 15 }, com: { x: C + 1.75, z: 0.35, yaw: -20 }, dongang: { x: C + 2.70, z: -0.20, yaw: -25 }, cunkl: { x: C + 3.45, z: 0.30, yaw: -35 } },
+      setup: [...goc('bigchim'), ...goc('chimd'), ['size', 'tha/dayA', [1, 0.49, 1], 0], ['size', 'tha/dayB', [1, 0.49, 1], 0]],
+      beats: [
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Khoan, cho tớ hỏi! Que đâu có gãy, vậy là nước đánh lừa mắt mình à? Ống Nhòm Soi Kỹ ơi, bói cá to lên nào!',
+          do: [['pose', 'vet', 'inspectGlasses', [C - 2.3, 2]], ['delay', 1500, ['loa', 2400, [C - 2.2, 3]]], ['delay', 2700, ['size', 'bigchim', 1, 1500, 0.05]], ['delay', 2650, ['sfx', 'whoosh']], ['delay', 3800, ['fx', { at: P0, d: [0.2, 0.7, 0.4] }]], ['delay', 4100, ['pose', 'doozie', 'gasp', [C - 1.7, 2]]], ['delay', 4200, ['pose', 'com', 'gasp', [C + 1.4, 2]]]] },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Ánh sáng qua mặt nước thì bẻ cong. Mắt thấy con cá mờ ở trên, còn cá thật nằm sâu hơn. Bé kéo vòng ngắm xuống cá thật nhé!',
+          focus: LAT, do: [['show', 'bigchim'], ['size', 'bigchim', 1, 0], ['show', 'ca'], ['show', 'caao'], ['show', 'vong'], ['show', 'tia'], ['show', 'tia/thay'], ['delay', 700, ['turn', 'bigchim/dau', [0, 0, -16], 500]], ['bob', 'ca', [0.012, 0.006, 0], 0.4], ['bob', 'caao', [0.012, 0.006, 0], 0.4]],
+          interactive: { type: 'slider', hint: '🎯 Kéo vòng ngắm xuống cá thật', from: '👁️', to: '🐟', focus: LAT, drive: [['move', 'vong', [0, -0.287, 0], [0, 0, 0]], ['size', 'tia/that', 1, 0.01]], steps: [{ at: 0.5, hint: '💡 Tia sáng gãy ở mặt nước kìa', do: [['sfx', 'pop', 0.5]] }], doneText: '🎯 Cá thật nằm sâu hơn!', onDone: [['fx', { at: CA, d: [0, 0, 0.2] }], ['glow', 'ca', 0.35, 400]] } },
+        { voice: 'com', speaker: 'Cốm', text: 'Vậy nên bạn ấy phải canh cho thật kỹ. Bé giữ nút để bạn ấy canh, tới vạch xanh thì buông tay cho bạn ấy lao!',
+          focus: LAT, do: [['show', 'bigchim'], ['show', 'ca'], ['glow', 'ca', 0, 200, 0.35], ['show', 'tia'], ['hide', 'vong'], ['turn', 'bigchim/dau', [0, 0, -16], 0]],
+          interactive: { type: 'hold', label: '👇 Giữ để canh', hint: '👀 Canh kỹ rồi buông tay', window: [0.58, 0.86], ms: 3000, focus: LAT, drive: [['turn', 'bigchim/than', [0, 0, -14], [0, 0, 0]], ['turn', 'bigchim/dau', [0, 0, -24], [0, 0, -16]]], early: '🙂 Canh thêm chút nữa nhé!', late: '😮 Lâu quá, cá bơi mất! Thử lại nhé!', doneText: '🐟 Chụp trúng rồi!',
+            onDone: [['hide', 'tia'], ['hide', 'caao'], ['turn', 'bigchim/than', [0, 0, -40], 260, [0, 0, -14]], ['turn', 'bigchim/dau', [0, 0, 40], 260, [0, 0, -24]], ['turn', 'bigchim', [0, 0, -58], 420], ['delay', 120, ['path', 'bigchim', [P0, [C - 1.46, 1.46, -1.55], [C - 1.24, 1.34, -1.55], [C - 0.90, 0.79, -1.55]], 720, { ease: false, face: false }]], ...sau(560, nhamMat('bigchim', true, 180)), ['delay', 690, ['emit', 'splash', [C - 0.42, 1.18, -1.40], { n: 9, area: [0.08, 0.02, 0.06] }]], ['delay', 690, ['sfx', 'splash', 0.45]], ['delay', 850, ['hide', 'ca']], ['delay', 850, ['size', 'bigchim/camo', 1, 0]], ['delay', 900, ['emit', 'bubbles', [C - 0.2, 0.55, -1.35], { n: 8 }]],
+              ['delay', 2500, ['path', 'bigchim', [[C - 0.90, 0.79, -1.55], [C - 1.25, 1.45, -1.55], P0], 900, { face: false }]], ['delay', 2500, ['turn', 'bigchim', [0, 0, 0], 700, [0, 0, -58]]], ...sau(2700, dung('bigchim', 600)), ...sau(3300, nhamMat('bigchim', false, 300))] } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Bạn ấy có thêm một mí mắt thứ ba, trong trong, trượt ngang che mắt lúc vào nước. Y như đeo sẵn kính bơi!',
+          focus: { target: [C - 1.12, 1.95, -1.45], yaw: 0, pitch: 3, dist: 1.75, fov: 41, up: 0.06 },
+          do: [['hide', 'tia'], ['hide', 'caao'], ['hide', 'ca'], ['hide', 'vong'], ['put', 'bigchim', P0, [8, -10, 0], 0], ['turn', 'bigchim/than', [0, 0, 0], 0], ['turn', 'bigchim/dau', [0, -14, 0], 0], ['size', 'bigchim/camo', Z, 0], ...sau(900, nhamMat('bigchim', true, 700)), ...sau(2500, nhamMat('bigchim', false, 500)), ...sau(3900, nhamMat('bigchim', true, 700)), ['delay', 900, ['sfx', 'pop', 0.4]]] },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Còn cái mỏ? Chị có hai mỏ gỗ: một nhọn dài, một ngắn tù. Bé quay tời kéo lên ngang nhau, rồi mình thả cùng lúc nhé!',
+          focus: { target: [C + 0.02, 1.38, -1.4], yaw: 0, pitch: 4, dist: 3.35, fov: 41, up: 0.03 },
+          do: [['show', 'tha'], ...nhamMat('bigchim', false, 200), ['turn', 'bigchim/dau', [0, 0, 0], 300]],
+          interactive: { type: 'spin', hint: '🪢 Xoay vòng để kéo hai mỏ lên', at: [C, 1.45, -1.35], size: 210, turns: 2.5, focus: { target: [C + 0.02, 1.38, -1.4], yaw: 0, pitch: 4, dist: 3.35, fov: 41, up: 0.03 }, during: [['sfx', 'click', 0.35]], duringMs: 420,
+            drive: [['move', 'tha/moA', [0, 0.40, 0], [0, 0, 0]], ['move', 'tha/moB', [0, 0.40, 0], [0, 0, 0]], ['size', 'tha/dayA', [1, 0.09, 1], [1, 0.49, 1]], ['size', 'tha/dayB', [1, 0.09, 1], [1, 0.49, 1]], ['turn', 'tha/tay', [0, 0, 175], [0, 0, 0]]], steps: [{ at: 0.6, hint: '🟢 Sắp tới vạch xanh rồi' }], doneText: '🗡️ Mỏ nhọn xuống sâu hơn!',
+            onDone: [['delay', 500, ['move', 'tha/moA', [0, -0.85, 0], 900, [0, 0.40, 0]]], ['delay', 500, ['size', 'tha/dayA', [1, 1.34, 1], 900, [1, 0.09, 1]]], ['delay', 500, ['move', 'tha/moB', [0, -0.50, 0], 900, [0, 0.40, 0]]], ['delay', 500, ['size', 'tha/dayB', [1, 0.99, 1], 900, [1, 0.09, 1]]], ['delay', 500, ['turn', 'tha/tay', [0, 0, 0], 900, [0, 0, 175]]], ['delay', 850, ['emit', 'splash', [C - 0.3, 1.18, -1.32], { n: 6, area: [0.05, 0.02, 0.05] }]], ['delay', 900, ['emit', 'splash', [C + 0.3, 1.18, -1.32], { n: 6, area: [0.05, 0.02, 0.05] }]], ['delay', 850, ['sfx', 'splash', 0.4]], ['delay', 1500, ['fx', [C - 0.3, 0.75, -1.25]]]] } },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Mỏ nhọn rẽ nước nên ít bị nước hãm. Cái mỏ ấy còn biết đào hang nữa! Bé vuốt qua vuốt lại giúp bạn ấy đào nhé.',
+          focus: HAM, do: [['hide', 'tha'], ['show', 'chimd'], ...khep('chimd'), ...nam('chimd', 0)],
+          interactive: { type: 'swipe', hint: '⛏️ Vuốt qua vuốt lại để đào', at: [C + 1.35, 1.58, -1.2], size: 230, need: 1500, helpMs: 4600, focus: HAM, drive: [['path', 'chimd', [[C + 0.38, 1.37, -1.30], [C + 0.965, 1.44, -1.30], [C + 1.55, 1.51, -1.30]], null, { face: false }]], during: [['emit', 'sand', [C + 0.70, 1.47, -1.18], { n: 5, area: [0.03, 0.02, 0.03] }], ['sfx', 'chalk', 0.35]], duringMs: 420,
+            steps: [0.05, 0.22, 0.39, 0.55, 0.72, 0.88].map((at, i) => ({ at, ...(i === 3 ? { hint: '🕳️ Hầm dài dần ra rồi' } : {}), do: [['size', `dat/d${i + 1}`, Z, 260]] })), doneText: '🥚 Cuối hầm là phòng để trứng!',
+            onDone: [...[1, 2, 3, 4, 5, 6].map((i) => ['size', `dat/d${i}`, Z, 0]), ['size', 'dat/d7', Z, 500], ['sfx', 'pop', 0.6], ['delay', 700, ['path', 'chimd', [[C + 1.55, 1.51, -1.30], [C + 0.965, 1.44, -1.30], [C + 0.38, 1.37, -1.30]], 2100, { face: false }]], ['delay', 1500, ['show', 'trung']], ['delay', 1500, ['size', 'trung', 1, 500, 0.05]], ['delay', 1700, ['sfx', 'ding', 0.6]]] } },
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Hầm hẹp quá, không quay đầu được nên phải lùi ra! Vậy là có người thợ lặn, thợ đào, chứ đâu có tên lửa. Đính chính, đính chính!',
+          focus: { target: [C - 0.95, 1.18, -0.5], yaw: 0, pitch: 5, dist: 4.9, fov: 41, up: 0.04 },
+          do: [['size', 'dat/d7', Z, 0], ['show', 'trung'], ['size', 'trung', 1, 0], ...xoe('chimd', 45, 7), ['path', 'chimd', [[C + 0.38, 1.37, -1.30], [C + 0.30, 1.85, -1.1], [C + 0.95, 2.15, -1.25]], 1000, { pitch: 0.2 }], ['delay', 1010, ['put', 'chimd', [C + 1.0, 2.045, -1.35], [0, -10, 0], 160, 0]], ...sau(1010, [...khep('chimd'), ...dung('chimd', 160)]), ['walk', 'vet', [C - 2.05, 0.45], [C - 1.7, 4], 1.5], ['walk', 'doozie', [C - 2.85, 0.30], [C - 2.2, 3], 1.5], ['walk', 'com', [C + 0.55, 0.35], [C + 0.2, 3], 1.5], ['walk', 'dongang', [C + 1.45, -0.05], [C + 0.9, 3], 1.5], ['delay', 1500, ['xu', 1200]], ['delay', 3600, ['loa', 2400, [C - 1.7, 4]]], ['delay', 3000, ['pose', 'com', 'clap', [C + 0.2, 3]]], ['delay', 3300, ['pose', 'doozie', 'clap', [C - 2.4, 3]]]] },
+      ] },
+    { id: 's4', title: 'Sửa tin bên bến sông', zone: 'a', light: 'day',
+      camera: { target: [A + 1.0, 1.20, -0.5], yaw: 0, pitch: 6, dist: 6.2, fov: 41 }, close: { target: [A + 1.2, 0.84, -0.4], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
+      startActors: { vet: { x: A + 2.12, z: 0.15, yaw: 10 }, com: { x: A + 1.30, z: 0.35, yaw: 12 }, cunkl: { x: A + 0.45, z: 0.40, yaw: 20 }, doozie: { x: A - 0.45, z: 0.15, yaw: 22 }, dongang: { x: A + 1.65, z: -0.80, yaw: 5 } },
+      beats: [
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Trời ơi, tớ còn vẽ cả lửa lẫn khói nữa chứ! Bé vuốt miếng lau giúp tớ, lau cho trong như nước sông nhé!',
+          do: [['pose', 'vet', 'pointAt', [A + 2.85, 0.9], true], ['delay', 800, ['pose', 'com', 'cheer', [A + 1.6, 3]]]],
+          interactive: { type: 'erase', doneText: '📰 Bản tin mới sạch bong!', onDone: [['pose', 'vet', 'cheer', [A + 2.2, 4]]] } },
+        { voice: 'com', speaker: 'Cốm', text: 'Dòng tít còn một khúc nói quá lên. Bé chạm vào đó, rồi thay bằng việc bói cá làm thật nhé!',
+          focus: BANG, do: [['kinh', 'ro'], ['pose', 'com', 'wave', [A + 1.6, 3], true]],
+          interactive: { type: 'tin', hint: '🖍️ Chạm vào khúc nói quá', words: ['Bói cá', 'bắn tên lửa', 'xuống sông'], wrongPart: 1, options: ['lái tàu ngầm', 'canh kỹ rồi lao'], answer: 1, wrong: '🤔 Nhớ lúc bé giữ nút cho bạn ấy canh nhé!', onDone: [['fx', 'kinh'], ['sfx', 'ding']] } },
+        { voice: 'dongang', speaker: 'Chị Đò Ngang', text: 'Gặp hang trong bờ đất, mình ngắm từ xa thôi, đừng chọc que hay che cửa. Có người chắn lối, bố mẹ không dám mang cá vào cho con.',
+          focus: { target: [A + 0.75, 0.98, -0.5], yaw: 0, pitch: 5, dist: 3.4, fov: 41, up: 0.05 },
+          do: [['walk', 'dongang', [A + 0.80, -0.50], [A + 0.9, 3], 1.4], ['walk', 'cunkl', [A - 0.05, 0.45], [A + 0.5, 3], 1.4], ['walk', 'doozie', [A - 0.85, 0.15], [A + 0.0, 3], 1.4], ['delay', 1400, ['pose', 'dongang', 'pointAt', [A + 1.4, 1.0], true]], ['delay', 2600, ['pose', 'com', 'cheer', [A + 1.2, 3]]]] },
+        { voice: 'cunkl', speaker: 'Cún Kiểm Lâm', text: 'Gâu! Nước có trong thì bói cá mới thấy cá. Đố bé: ăn bánh bên bến sông xong, giấy gói mình để đâu?',
+          focus: { target: [A + 0.25, 0.80, -0.3], yaw: 0, pitch: 5, dist: 3.5, fov: 41, up: 0.05 },
+          do: [['walk', 'cunkl', [A + 0.10, 0.60], [A + 0.2, 4], 1.4], ['delay', 900, ['pose', 'cunkl', 'wave', [A + 0.2, 4], true]]],
+          interactive: { type: 'pick', hint: '🗑️ Giấy gói bánh để đâu?', options: ['Mang về thùng rác', 'Thả trôi theo sông'], answer: 0, wrong: '🤔 Sông đục thì bạn áo xanh khó thấy cá lắm!', doneText: '💧 Sông trong, bói cá vui!', onDone: [['pose', 'cunkl', 'cheer', [A + 0.2, 4]], ['pose', 'doozie', 'cheer', [A - 0.5, 4]]] } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Thẻ Siêu Lạ số hai mươi lăm đang đung đưa trên ngọn tre. Bé giải hai câu đố là hái được ngay!',
+          do: [['pose', 'com', 'cheer', [A + 1.2, 3]]],
+          interactive: { type: 'quiz', questions: [
+            { q: 'So với chỗ mắt thấy, con cá thật nằm ở đâu?', options: ['Trên mặt nước', 'Sâu hơn', 'Trên cành cây'], answer: 1, praise: 'Đúng rồi! Cá thật nằm sâu hơn chỗ mắt thấy.', hint: 'Nhớ lúc bé kéo vòng ngắm xuống nhé!' },
+            { q: 'Bói cá làm tổ ở đâu?', options: ['Trên ngọn cây cao', 'Dưới đáy sông', 'Trong hầm ở bờ đất'], answer: 2, praise: 'Chính xác! Cuối hầm có phòng để trứng.', hint: 'Nhớ đường hầm bé vừa đào giúp nhé!' }] } },
+        { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Thẻ về tay rồi! Ủa, thính giả bên châu Phi nhắn: giữa đồng đất đỏ có tòa lâu đài cát biết thở! Lên xe thôi!',
+          focus: { target: [A - 0.3, 0.92, -0.4], yaw: 0, pitch: 5, dist: 4.2, fov: 41, up: 0.04 },
+          do: [['walk', 'vet', [A - 0.55, 0.60], [A - 0.4, 4], 2.4], ['walk', 'doozie', [A - 1.35, 0.30], [A - 0.7, 3], 1.5], ['walk', 'cunkl', [A + 0.25, 0.50], [A + 0.0, 4], 1.4], ['delay', 1500, ['loa', 3000, [A - 0.4, 4]]], ['delay', 3600, ['pose', 'doozie', 'gasp', [A - 0.9, 3]]], ['delay', 1200, ['emit', 'confetti', [A - 0.4, 1.9, -0.2], { n: 24, area: [0.8, 0.1, 0.2] }]]] },
+      ] },
+  ],
+};

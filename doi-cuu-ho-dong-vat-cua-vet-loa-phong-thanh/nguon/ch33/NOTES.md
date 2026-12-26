@@ -1,0 +1,7 @@
+# Chương 33: Thạch sùng đi trên trần nhà (phố cổ Hội An)
+- **Đổi so với thiết kế:** "nhấc nghiêng bàn chân" thành cuộn ĐẦU NGÓN trước rồi mới bong; tấm kính phải khô (bé lau sương trước khi ấn chân); số lông chỉ nói "nhiều không đếm xuể" vì chưa có số đo riêng cho thạch sùng; chỉ nói "ăn bớt muỗi", không hứa hết muỗi; lực van der Waals nói thành "áp thật sát thì hai bên hút nhau". Có câu "ở đây nhiều người gọi là thằn lằn".
+- **Tự chọn:** phố đèn lồng ban chiều, tiệm đèn trong nhà cổ tường vàng; sân trời và mái hiên trần gỗ, nhìn thẳng tường; bến hoa đăng ban đêm, bàn chân khổng lồ sau tấm kính trong khung cửa gỗ, vòng đèn lồng lớn làm kính lúp. Con ngươi dọc, không mí, bụng trắng, gốc đuôi có vòng gai.
+- **An toàn:** không leo trèo bắt chước (Cún nhắc Vẹt), không đuổi, không túm đuôi, đậy chum nước cho muỗi khỏi đẻ.
+- **Trò chơi:** rê ống nhòm tìm bốn bạn (soi), nhích khẽ rồi chụp muỗi (giữ), lau sương trên kính (vuốt), ấn chân cho bám (thanh kéo), phóng to bốn nấc (xoay), áp ba sợi lông vào tường (kéo), cuộn ngón cho bong (thanh kéo), đậy nắp chum (kéo), lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch33.md.
+- **QA máy cloud:** world.glb 1731 KB, tối đa 135 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 46 đường đi không chạm vật gì, chạy thật 0 điểm xuyên, không ai lồng vào ai (chạy thong thả và chạy vội đều 0). Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; WebKit chưa chạy; chưa thử iPhone thật.

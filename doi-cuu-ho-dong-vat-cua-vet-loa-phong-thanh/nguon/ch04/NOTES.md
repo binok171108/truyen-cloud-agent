@@ -1,0 +1,7 @@
+# Chương 4: Ong mật, vũ điệu số tám
+- **Đổi so với thiết kế:** thêm ý "trong tổ, phía trên tấm sáp là phía Mặt Trời"; sàn nhảy là tấm sáp dựng đứng; chỉ nói "lắc càng lâu, hoa càng xa", không nêu số giây ra số mét; nói "chỉ khá đúng, tới gần còn nhờ mùi hoa"; nơi là đồi hoa miền Trung, hoa trắng, hồng, vàng (không phải oải hương). Không giảng thụ phấn, không giảng ô sáu cạnh.
+- **Tự chọn:** ong nội (bụng sọc rõ), phóng to cho bé dễ thấy; cảnh 1 nhìn qua ô kính của một thùng gỗ; cảnh 3 là cầu ong khổng lồ nhấc khỏi thùng, bên cạnh là bản đồ đồi nhìn từ trên. Góc điệu lắc trên sáp luôn bằng góc mũi tên so với Mặt Trời trên bản đồ, cùng chiều (0 độ vườn trắng, 60 độ phải vườn hồng ở xa, 75 độ trái vườn vàng ở gần).
+- **Điệu nhảy trong mẫu:** đường chạy ghép từ bốn nhịp đưa trên các khớp x1 x3 x5 y2, thân xoay theo bằng h1 h3 h7, bụng chỉ lắc ở đoạn thẳng (b1 đến b5), khớp `huong` xoay cả điệu; xem hàm `nhay` trong chapter-script.js.
+- **Trò chơi:** treo dây rọi, vuốt vẽ hình số tám, kéo điệu lắc nghiêng, giữ để lắc tới vườn xa, kéo Mặt Trời đi, đọc điệu lắc chọn vườn, lau bảng, sửa tít, chọn thói quen chỉ đường, 2 câu đố.
+- **Nguồn:** facts/ch04.md.
+- **QA máy cloud:** world.glb 1743 KB, tối đa 89 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 54 đường đi không chạm vật gì, chạy giữa các khu 0 điểm xuyên. Cổng đạt V9-0, 1, 2, 4; V9-3 (cần GPU thật) và WebKit chưa chạy được ở đây; chưa thử iPhone thật.

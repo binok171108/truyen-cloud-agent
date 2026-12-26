@@ -1,0 +1,5 @@
+// node tools/qa/where.mjs NN scene beat [seconds] — where everybody stands and goes, twice a second, for one line of the story (the page's own clock)
+import { open } from './lib.mjs'; const [, , n, s, b, T = '6', pic] = process.argv, { p, snap, close } = await open(n, { clock: true }); await p.clock.pauseAt(new Date(Date.now() + 60000));
+await p.evaluate(([s, b]) => window.__story.goToScene(b ? s : s - 1, { instant: true, targetBeat: b ? b - 1 : window.__story.script.scenes[s - 1].beats.length - 1 }), [s - 1, b - 1]); await p.clock.runFor(1200); await p.evaluate(([s, b]) => window.__story.step(s, b), [s - 1, b - 1]);
+for (let t = 0; t < +T * 2; t++) { await p.clock.runFor(500); console.log(((t + 1) / 2).toFixed(1), await p.evaluate(() => Object.values(window.__story.cast.actors).filter((a) => a.wrap.enabled && !a.spec.hover).map((a) => `${a.spec.id} ${a.curX.toFixed(2)},${a.curZ.toFixed(2)}${a.waypoints?.length ? '>' + a.waypoints.map((w) => w.slice(0, 2).map((v) => v.toFixed(2))).join(' ') : ''}`).join(' | '))); if (pic) await snap(`/tmp/where${t}.jpg`); }
+await close();

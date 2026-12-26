@@ -1,0 +1,7 @@
+# Chương 9: Sao biển mọc lại cánh tay mới
+- **Đổi so với thiết kế:** nói "nhiều tháng mới có cánh tí hon, có khi hơn một năm mới gần bằng cánh cũ"; phải còn phần giữa thân; thêm câu người không mọc được tay mới và "bẻ cánh vẫn là làm hại"; thay "tưới nước cho vũng" bằng nhấc tấm ván trôi cho sóng biển tràn vào (chỉ nước biển).
+- **Tự chọn:** sao biển xanh phóng to cho bé dễ thấy; so ba bạn (khép tròn, nhú mầm, cánh tí hon) thay cho chờ nhiều tháng; chỗ cụt luôn tròn, lành, không có vết thương; không nhấc bạn nào khỏi nước, kể cả khi vũng vơi; mô hình khổng lồ đứng trên giá xoay trước mặt lịch mười hai tháng, mũi tên cam nghĩa là còn mọc tiếp; Vẹt đi xin keo dán.
+- **Bối cảnh:** bãi đá núi lửa đen phủ rêu, hải đăng trắng sọc đỏ, cổng đá, cột đá sáu cạnh. Lời chỉ nói "hòn đảo đá đen ngoài khơi miền Trung", không nêu tên đảo.
+- **Trò chơi:** kéo rác vào giỏ, giữ để nhấc ván cho sóng vào, rê kính tìm ba cánh khác thường, kéo thời gian trôi nhanh, xoay lật mặt dưới, vuốt bơm nước cho chân ống duỗi, kéo lịch mười hai tháng, lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch09.md.
+- **QA máy cloud:** world.glb 1749 KB, tối đa 90 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 56 đường đi không chạm vật gì, chạy thật 0 điểm xuyên. Cổng đạt V9-0, 1, 2, 4; V9-3 báo lỗi thiết bị WebGPU, V9-6 rớt mục xoay dọc, WebKit chưa chạy vì máy cloud không có; chưa thử iPhone thật.

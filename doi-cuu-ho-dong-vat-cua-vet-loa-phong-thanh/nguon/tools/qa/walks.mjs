@@ -1,0 +1,14 @@
+// node tools/qa/walks.mjs [NN ...] — follows every walk of the script (scene runs too) on paper with shared/nav.js and tells where somebody would touch a wall, table, tree
+import fs from 'node:fs'; import { createNav, clearance } from '../../shared/nav.js';
+const ids = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync('.').filter((d) => /^ch\d\d$/.test(d) && fs.existsSync(d + '/world.json')).map((d) => d.slice(2)); const LANES = [0.2, 0.65, 1.1, 0.42]; let bad = 0, all = 0, tmax = 0;
+for (const n of ids) {
+  const J = JSON.parse(fs.readFileSync(`ch${n}/world.json`)), S = (await import(`${process.cwd()}/ch${n}/chapter-script.js`)).CHAPTER_SCRIPT, _ = J.obstacles.push(...(J.soft || []).map((o) => ({ ...o, lim: 0 }))), nav = createNav(() => J.obstacles), at = {}, name = (o) => o.id; let first = true;
+  const go = (who, to, tag) => { const a = at[who]; if (!Array.isArray(to)) return; if (!a) { at[who] = [to[0], to[1]]; return; } const t0 = performance.now(), p = nav.route(a, to, [], Object.entries(at).filter(([k]) => k !== who).map(([, v]) => v)); tmax = Math.max(tmax, performance.now() - t0); all++;
+    let q = a, m = 9, w = null; for (const r of p) { const c = Math.max(1, Math.ceil(Math.hypot(r[0] - q[0], r[1] - q[1]) / .06)); for (let i = 0; i <= c; i++) { const x = q[0] + (r[0] - q[0]) * i / c, z = q[1] + (r[1] - q[1]) * i / c; for (const o of J.obstacles) { const d = clearance(x, z, [o]) + (o.lim === 0 ? .08 : 0); if (d < m) { m = d; w = [o.id, o.kind, o.x, o.z, o.hx ?? o.r, o.hz ?? '', 'at', x.toFixed(2), z.toFixed(2)]; } } } q = r; }
+    if (m < .1) { bad++; const g = clearance(to[0], to[1], J.obstacles), s = clearance(a[0], a[1], J.obstacles); console.log(`ch${n} ${tag} ${who} ${a.map((v) => v.toFixed(2))} > ${to.map((v) => v.toFixed(2))} clearance ${m.toFixed(2)} (start ${s.toFixed(2)}, goal ${g.toFixed(2)}) ${w.join(' ')}`); } at[who] = [to[0], to[1]]; };
+  S.scenes.forEach((sc, s) => {
+    const here = sc.startActors || {}; if (!first) Object.entries(here).forEach(([k, p], l) => { if (at[k] && Math.abs(at[k][0] - p.x) > 2.5) go(k, [p.x - Math.sign(p.x - at[k][0]) * .7, LANES[l % 4]], `s${s + 1} run`); go(k, [p.x, p.z], `s${s + 1} start`); }); first = false; for (const k of Object.keys(at)) if (!here[k]) delete at[k]; for (const [k, p] of Object.entries(here)) at[k] = [p.x, p.z];
+    sc.beats.forEach((b, i) => { const T = `s${s + 1}b${i + 1}`, each = (c) => { if (!Array.isArray(c)) return; if (c[0] === 'delay') return each(c[2]); if (c[0] === 'walk') go(c[1], c[2], T); if (c[0] === 'leave') { go(c[1], c[2], T + ' leave'); delete at[c[1]]; } if (c[0] === 'enter') at[c[1]] = c[2]; }; for (const c of [...(b.do || []), ...(b.interactive?.do || []), ...(b.interactive?.onDone || [])]) each(c); });
+  });
+}
+console.log(`${all} walks, ${bad} touch something, slowest search ${tmax.toFixed(1)} ms`);

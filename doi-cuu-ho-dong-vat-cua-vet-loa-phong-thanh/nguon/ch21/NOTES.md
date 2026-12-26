@@ -1,0 +1,7 @@
+# Chương 21: Cá ngựa bố mang bầu
+- **Đổi so với thiết kế:** bố "mang và nuôi trứng trong túi", không gọi là ấp; bố chăm tới lúc sinh, ra đời là các bé tự lo, trôi theo dòng nước (không dắt con, không cho con chui lại vào túi); túi ở dưới bụng, đầu đuôi; nói "vài trăm bé"; không nói "con vật duy nhất"; mẹ không lười, mẹ làm ra trứng.
+- **Tự chọn:** bạn cá ngựa ở cảnh 1 vướng lưới rách, cô Cỏ Biển (người của trạm) gỡ ra cho nghỉ một đêm rồi thả về, cảnh 4 bể trống; bố màu vàng, mẹ màu nâu cho bé dễ phân biệt; trứng màu cam, tám ô trong túi, vị trí khe túi là hình minh họa; mười tốp rút còn năm tốp cho vừa sức bé; cá phóng to hơn ngoài đời.
+- **Bối cảnh:** bãi cát vịnh lặng, trạm lợp bằng chiếc thuyền úp có mắt, khay ươm cỏ; thảm cỏ biển xanh (không san hô); sân khấu đồng tiền cát với rèm lá cỏ khổng lồ, hai mô hình quấn đuôi chung một cọng cỏ. Không nêu tên vịnh.
+- **Trò chơi:** kéo chậm vây lưng, xoay ngón tay cho đôi bạn lượn quanh cọng cỏ, soi túi tròn, bụng phẳng, đuôi quấn cỏ, kéo ba chùm trứng vào túi, giữ để nuôi trứng thành bé, chạm đếm năm tốp bé ra đời, lau bảng, sửa tít, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch21.md.
+- **QA máy cloud:** world.glb 1727 KB, tối đa 91 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, 60 đường đi không chạm vật gì, chạy thật 0 điểm xuyên. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; WebKit chưa chạy; chưa thử iPhone thật.

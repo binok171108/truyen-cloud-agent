@@ -1,0 +1,346 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn19",
+ "so": 19,
+ "ten": "Khi Bé Bị Điểm Kém",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Cleveland Clinic \"8 Tips for Talking About Bad Grades\" https://health.clevelandclinic.org/8-tips-for-talking-about-bad-grades (bình tĩnh mới nói chuyện được; để con kể chuyện gì đã xảy ra và lần sau có thể làm khác thế nào; cùng nhau tìm cách; đặt mục tiêu học tập vừa sức; điểm số chỉ là một thước đo). Chương không có nội dung sức khoẻ/an toàn. Người lớn không mắng, không phạt; Kính Lúp không biết ai giấu bài, Nobita tự kể.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chiều trên Ngọn núi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tan học, Cốm và Sao Ước lên Ngọn núi sau trường ngắm gió."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, kia là Nobita! Sao cậu ấy ngồi một mình cạnh tảng đá?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngồi bó gối, mặt buồn thiu."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi thấy một góc giấy thò ra dưới tảng đá. Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu có chuyện gì buồn à?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không… không có gì đâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: tờ giấy dưới tảng đá là gì nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một góc giấy dưới tảng đá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không có gì đâu…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu buồn à?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Tờ giấy dưới tảng đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita thở dài, rút tờ giấy ra khỏi tảng đá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đây là bài kiểm tra Toán của tớ. Tớ được ba điểm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ giấu ở đây để mẹ không biết."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giấu bài đi rồi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sợ mẹ buồn. Mà giấu rồi, tớ còn lo hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giấu bài đi thì điểm có biến mất không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không đâu. Mà mẹ cậu lại không biết để giúp cậu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bài kiểm tra Toán của tớ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sợ mẹ buồn."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Kính Lúp soi bài",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Để tớ soi bài nhé! Các câu cộng đều đúng cả."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Các câu sai đều là phép trừ có nhớ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Manh mối đây rồi! Điểm kém chỉ cho mình chỗ cần học thêm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống tấm bản đồ chỉ đường vậy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy tớ chỉ cần học thêm phép trừ có nhớ thôi à?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng rồi. Về nhà, cậu kể thật với mẹ, rồi nhờ mẹ giúp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Các cậu đi cùng tớ về nhà nhé?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Các câu sai là phép trừ có nhớ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Điểm kém chỉ chỗ cần học thêm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Như tấm bản đồ!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Trước cửa nhà Nobita",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các bạn tới hiên nhà Nobita. Nobita đứng lại trước cửa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hay là… tớ giấu thêm một hôm nữa thôi?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Càng để lâu, cậu càng lo. Nói thật ngay hôm nay sẽ nhẹ lòng hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cậu kể với mẹ là cậu sẽ học lại phép trừ nhé!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Thám tử dũng cảm là thám tử dám nói thật!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ. Tớ vào nói với mẹ đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita cầm bài kiểm tra, hít một hơi thật sâu, rồi đi vào nhà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ hơi sợ…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nói thật sẽ nhẹ lòng hơn."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Dám nói thật!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nói thật rồi!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lúc sau, Nobita chạy ra, mắt sáng lấp lánh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mẹ không mắng tớ! Mẹ cảm ơn tớ đã nói thật."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mẹ hỏi tớ sai chỗ nào. Tối nay mẹ con tớ cùng ôn phép trừ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tốt quá! Ôn chỗ sai rồi, lần sau cậu làm được thôi."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Điểm kém không đáng sợ. Giấu đi mới khó sửa. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Điểm kém thì nói thật, học lại chỗ sai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Trò Chơi nhà Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mẹ không mắng tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôn chỗ sai là được."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Giấu đi mới khó sửa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bị điểm kém, con làm gì?",
+   "luaChon": [
+    "Nói thật với ba mẹ",
+    "Giấu bài đi",
+    "Xé bài kiểm tra"
+   ],
+   "dung": "Nói thật với ba mẹ",
+   "goiY": "Nobita đã kể với ai?",
+   "khen": "Đúng rồi! Nói thật để ba mẹ giúp."
+  },
+  {
+   "cauHoi": "Điểm kém cho mình biết gì?",
+   "luaChon": [
+    "Chỗ cần học thêm",
+    "Mình không học được",
+    "Chẳng biết gì"
+   ],
+   "dung": "Chỗ cần học thêm",
+   "goiY": "Kính Lúp soi thấy câu nào sai?",
+   "khen": "Giỏi quá! Học thêm chỗ sai là được."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Bài Kiểm Tra!"
+}

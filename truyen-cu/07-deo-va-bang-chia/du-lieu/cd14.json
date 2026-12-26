@@ -1,0 +1,763 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd14",
+ "so": 14,
+ "ten": "Đêm Thời Trang Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ Catnip"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm nay nhà hát có buổi trình diễn thời trang. Trên sân khấu, cuốn vở mở sẵn cạnh bàn may."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp, bụp, bụp! Dẻo, Bé Dẻo rồi Dẻo em lần lượt bật ra khỏi vở."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Chào các cậu! Tớ là Cakey, người dẫn chương trình Đêm Thời Trang Dẻo tối nay!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tớ là nhà thiết kế. Đuôi tóc lò xo của tớ là cây thước đo!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Cakey ơi, em là người mẫu! Áo choàng của em dài nhất, dài hơn hết mọi người!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, áo choàng của em kéo lê tận sàn kìa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ đo áo đấy! Tay tớ dài, đo gì cũng được. Xem này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dọc bàn may. Tay giãn dài, dài mãi… rồi khựng lại, run run!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boing! Tay bật ngược về, Dẻo xoay tít mấy vòng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tay cậu là dây chun, lúc dài lúc ngắn! Bảo sao áo choàng dài quá."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Không cắt đâu! Áo dài nhất mới là áo đẹp nhất!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Việc đầu tiên: hai chiếc nơ buộc rèm. Ruy băng hồng dài tám đề-xi-mét, mỗi nơ bốn đề-xi-mét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám đề-xi-mét, mỗi nơ bốn đề-xi-mét. Được mấy nơ?",
+     "phepTinh": "8 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng! Đuôi tóc lò xo của Bé Dẻo bật dọc ruy băng, mỗi bước bốn: bốn, tám!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay bấm cây kéo lớn. Xoẹt! Hai đoạn ruy băng tự thắt thành hai chiếc nơ hồng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai nơ! Tám chia bốn bằng hai!",
+     "phepTinh": "8 : 4 = 2"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai chiếc nơ hồng nhảy vào giỏ nơ."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Còn cần nhiều nơ, khăn và cúc áo lắm! Cả nhóm sang xưởng may nào!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đi thôi! Em túm vạt áo lên kẻo vấp nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xưởng may treo đầy cuộn ruy băng. Cakey đọc to từng việc cần làm."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Một: nơ cài tóc. Ruy băng đỏ mười sáu đề-xi-mét, mỗi nơ hai đề-xi-mét."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ đo bằng tay cho nhanh!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Thôi thôi! Tay cậu lại giãn quá đà rồi. Để lò xo của tớ đo!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười sáu đề-xi-mét, mỗi nơ hai. Được mấy nơ?",
+     "phepTinh": "16 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng, tưng! Đuôi tóc lò xo đo từng bước hai: hai, bốn, sáu, tám."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười, mười hai, mười bốn, mười sáu! Vừa khít cuối dải ruy băng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay bấm kéo. Xoẹt, xoẹt! Mỗi đoạn tự thắt thành một chiếc nơ đỏ nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám nơ! Mười sáu chia hai bằng tám!",
+     "phepTinh": "16 : 2 = 8"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tám chiếc nơ đỏ nhảy vào giỏ nơ."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Hai: nơ cổ cho các chú gấu. Ruy băng xanh hai mươi tư đề-xi-mét, mỗi nơ bốn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi tư đề-xi-mét, mỗi nơ bốn. Mấy nơ, em?",
+     "phepTinh": "24 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng! Từng bước bốn: bốn, tám, mười hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười sáu, hai mươi, hai mươi tư! Hết dải ruy băng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xoẹt, xoẹt! Kéo cắt đúng từng vạch phấn. Sáu đoạn thắt thành sáu chiếc nơ xanh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Sáu nơ! Hai mươi tư chia bốn bằng sáu!",
+     "phepTinh": "24 : 4 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu chiếc nơ xanh nhảy vào giỏ nơ."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cuối cùng: nơ thắt lưng thật to. Ruy băng vàng bốn mươi đề-xi-mét, mỗi nơ tám."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi đề-xi-mét, mỗi nơ tám. Được mấy nơ?",
+     "phepTinh": "40 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng! Tám, mười sáu, hai mươi tư."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba mươi hai, bốn mươi! Vừa khít."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xoẹt, xoẹt, xoẹt, xoẹt! Năm đoạn dài thắt thành năm chiếc nơ vàng to."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Nơ to nhất! Chị ơi, phần em chiếc to hơn hết nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm chiếc bằng nhau tăm tắp, em ạ. Không ai có phần to hơn đâu!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm nơ! Bốn mươi chia tám bằng năm!",
+     "phepTinh": "40 : 8 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm chiếc nơ vàng nhảy vào giỏ. Giờ sang phòng gương cắt khăn!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phòng gương lấp lánh. Trên tấm thảm cắt trải một tấm vải xanh thẫm có mười hai ngôi sao."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Giờ là hai khăn choàng bằng nhau, cắt từ tấm vải này."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Muốn chia đôi thì gấp đôi! Dẻo ơi, giúp tớ gấp nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười hai sao chia hai khăn. Mỗi khăn mấy sao?",
+     "phepTinh": "12 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay giúp gấp. Phập! Nửa phải lật sang nửa trái. Mặt trên còn sáu ngôi sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo bật vào cây kéo lớn. Xoẹt theo nếp gấp! Hai chiếc khăn tách ra."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu sao! Mười hai chia hai bằng sáu!",
+     "phepTinh": "12 : 2 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Cakey ơi, em lấy chiếc khăn to hơn nhé!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Gấp đôi rồi mới cắt, nên hai chiếc khít nhau. Bằng nhau, em ạ!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tiếp: bốn khăn quàng cổ. Vải tím có hai mươi ngôi sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi sao chia bốn khăn. Mỗi khăn mấy sao?",
+     "phepTinh": "20 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gấp đôi: mặt trên còn mười sao. Gấp đôi lần nữa: còn năm sao!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Kéo lớn cắt xoẹt, xoẹt, xoẹt theo nếp gấp. Bốn chiếc khăn tách ra."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm sao! Hai mươi chia bốn bằng năm!",
+     "phepTinh": "20 : 4 = 5"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chia bốn là chia đôi hai lần: hai mươi, mười, năm!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cuối cùng: tám khăn túi áo. Vải xanh ngọc có hai mươi tư sao."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi tư sao chia tám khăn. Mỗi khăn mấy sao, em?",
+     "phepTinh": "24 : 8 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chia tám là gấp đôi ba lần! Em đếm nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gấp lần một: mặt trên còn mười hai sao. Gấp lần hai: còn sáu sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gấp lần ba: còn ba sao! Tấm vải chỉ còn một dải nhỏ, dày tám lớp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Kéo lớn cắt theo từng nếp gấp. Tám chiếc khăn nhỏ xếp thành hàng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba sao! Hai mươi tư chia tám bằng ba!",
+     "phepTinh": "24 : 8 = 3"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám chiếc khăn bằng nhau hết. Chẳng chiếc nào to hơn cả!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ đi dán áp phích nhé. Hẹn cả nhà ở buổi tổng duyệt!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà hát, giờ tổng duyệt. DJ Catnip bật nhạc thử. Bé Dẻo đứng cạnh bảng cúc áo."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Cakey dặn: áo gi-lê nhỏ, mỗi áo hai cúc. Hũ có mười tám cúc nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo bật nắp hũ. Mười tám chiếc cúc bay lên bảng, xếp hai hàng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mười tám cúc, mỗi áo hai cúc. May được mấy áo?",
+     "phepTinh": "18 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Bé Dẻo bật sợi dây phấn. Tách, tách, tách! Vạch phấn chia bảng thành từng cột hai cúc."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín cột! Mười tám chia hai bằng chín!",
+     "phepTinh": "18 : 2 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từng cột cúc nhảy vào hộp may, chờ khâu lên áo."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Áo gi-lê to hơn: mỗi áo bốn cúc. Lần này hai mươi tám cúc!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Hai mươi tám chiếc cúc bay lên bảng, xếp thành bốn hàng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi tám cúc, mỗi áo bốn. Mấy áo?",
+     "phepTinh": "28 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Tách, tách! Dây phấn chia bảng thành từng cột bốn cúc."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bảy cột! Hai mươi tám chia bốn bằng bảy!",
+     "phepTinh": "28 : 4 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy cột cúc nhảy vào hộp may."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Cuối cùng: áo khoác dài, mỗi áo tám cúc. Ba mươi hai cúc!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Ba mươi hai chiếc cúc bay lên bảng, xếp thành tám hàng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba mươi hai cúc, mỗi áo tám. Mấy áo, em?",
+     "phepTinh": "32 : 8 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Khoan! Anh DJ bật nhạc đi, em tập đi sàn diễn đã!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhạc nổi lên. Dẻo em vênh mặt sải bước ra trước, áo choàng dài kéo lê phía sau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em giẫm phải vạt áo choàng. Trượt chân! Ngã ngồi phịch. Cúc trên bảng nảy tưng tưng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Áo choàng dài gấp bốn lần áo vừa! Ai đo áo này thế?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ… đo bằng tay. Tay tớ giãn quá đà mất rồi."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi… áo dài nhất không phải áo đẹp nhất. Chị sửa cho em nhé?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Dài gấp bốn thì gấp đôi hai lần! Gấp đôi… gấp đôi nữa. Vừa khít!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Tách, tách, tách! Dây phấn chia bảng thành từng cột tám cúc. Cúc vẫn nằm ngay hàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn cột! Ba mươi hai chia tám bằng bốn!",
+     "phepTinh": "32 : 8 = 4"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn cột cúc nhảy vào hộp may. DJ hô: sắp đến giờ diễn rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, nhà hát chật kín khán giả. Đèn sân khấu bật sáng: Đêm Thời Trang Dẻo bắt đầu!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Xin mời người mẫu nhí Dẻo em, với chiếc áo choàng vừa khít!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em sải bước ra trước, xoay một vòng tạo dáng. Lần này không vấp chút nào!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, áo vừa vặn mới là áo đẹp nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng thế! Nơ, khăn, cúc áo hôm nay cũng chia đều, vừa khít."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cảm ơn các người mẫu! Tớ xuống hàng ghế đầu xem tiếp nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả buổi lên bảng: chia hai, chia bốn, chia tám!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mười hai chia hai bằng sáu. Cả bảng đều chia hết!",
+     "phepTinh": "12 : 2 = 6"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hàng thứ tư: tám chia bốn bằng hai!",
+     "phepTinh": "8 : 4 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hàng cuối cùng: bốn mươi chia tám bằng năm!",
+     "phepTinh": "40 : 8 = 5"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia tám là chia đôi ba lần: bốn mươi, hai mươi, mười, năm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh xin lỗi vì đo áo bằng tay nhé. Từ nay anh nhờ lò xo của Bé Dẻo!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Không sao ạ! Nhờ áo dài, em biết gấp đôi hai lần là chia bốn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau mình ôn chia ba, sáu, chín trong rừng, với ba chú gấu nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em sải bước như người mẫu lên vở, rồi biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bật đuôi tóc chào khán giả, rồi sải bước theo vào vở."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tạm biệt Cốm! Bước người mẫu… rồi trượt dẹp về vở!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có mười sáu đề-xi-mét, mỗi nơ hai đề-xi-mét. Được mấy nơ?",
+   "luaChon": [
+    "7",
+    "9",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Cứ hai đề-xi-mét là một nơ.",
+   "khen": "Đúng rồi! Mười sáu chia hai bằng tám."
+  },
+  {
+   "cauHoi": "Có mười hai sao chia đều vào hai khăn. Mỗi khăn mấy sao?",
+   "luaChon": [
+    "7",
+    "12",
+    "6"
+   ],
+   "dung": "6",
+   "goiY": "Chia lần lượt, mỗi khăn một sao.",
+   "khen": "Giỏi lắm! Mười hai chia hai bằng sáu."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng chín?",
+   "luaChon": [
+    "16 : 2",
+    "18 : 2",
+    "20 : 2"
+   ],
+   "dung": "18 : 2",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Mười tám chia hai bằng chín."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 8",
+   "luaChon": [
+    "2",
+    "1",
+    "3"
+   ],
+   "dung": "2",
+   "goiY": "Đếm thêm bốn đến tám.",
+   "khen": "Đúng! Bốn nhân hai bằng tám, nên tám chia bốn bằng hai."
+  },
+  {
+   "cauHoi": "Có hai mươi sao chia đều vào bốn khăn. Mỗi khăn mấy sao?",
+   "luaChon": [
+    "5",
+    "6",
+    "20"
+   ],
+   "dung": "5",
+   "goiY": "Chia lần lượt, mỗi khăn một sao.",
+   "khen": "Giỏi lắm! Hai mươi chia bốn bằng năm."
+  },
+  {
+   "cauHoi": "Có hai mươi tư đề-xi-mét, mỗi nơ bốn đề-xi-mét. Được mấy nơ?",
+   "luaChon": [
+    "6",
+    "7",
+    "5"
+   ],
+   "dung": "6",
+   "goiY": "Cứ bốn đề-xi-mét là một nơ.",
+   "khen": "Đúng rồi! Hai mươi tư chia bốn bằng sáu."
+  },
+  {
+   "cauHoi": "Mỗi áo bốn cúc. Có mấy áo?",
+   "luaChon": [
+    "8",
+    "6",
+    "7"
+   ],
+   "dung": "7",
+   "goiY": "Đếm số áo.",
+   "khen": "Đúng rồi! Hai mươi tám chia bốn bằng bảy.",
+   "hinh": {
+    "item": "🔘",
+    "each": 4,
+    "groups": 7,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bốn mươi chia tám bằng mấy? 8 × 5 = 40",
+   "luaChon": [
+    "8",
+    "5",
+    "40"
+   ],
+   "dung": "5",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bốn mươi chia tám bằng năm."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 24 : 8 = 3",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: tám nhân ba bằng mấy?",
+   "khen": "Chính xác! Hai mươi tư chia tám bằng ba."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 32 : 8 = ?",
+   "luaChon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Tám nhân mấy thì bằng ba mươi hai?",
+   "khen": "Đúng rồi! Ba mươi hai chia tám bằng bốn."
+  }
+ ]
+}

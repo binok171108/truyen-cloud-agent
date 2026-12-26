@@ -1,0 +1,359 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn04",
+ "so": 4,
+ "ten": "Lạc Đường Trong Siêu Thị",
+ "ghiChuNguon": "KidsHealth \"Preventing Abductions\" https://kidshealth.org/en/parents/abductions.html (\"Instruct kids to ask a cashier for help or stand near the registers…\"; \"they should never go to the parking lot to look for you\"; trẻ nhỏ cần biết tên, địa chỉ, số điện thoại); Kidpower \"What If I Get Lost?\" https://kidpower.org/library/article/getting-lost (trẻ bị lạc nên đứng yên để người lớn tìm thấy; nhờ người thu ngân gần nhất). Không dạy sợ người; cô thu ngân hiền, giúp gọi mẹ.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "nhanvien",
+   "ten": "Cô thu ngân"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bóng bay khủng long",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chủ nhật, mẹ đưa Cốm và bạn George đi siêu thị mua sữa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai con nhớ đi sát mẹ nhé. Siêu thị đông người lắm."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dạ! Ôi, quả bóng bay hình khủng long kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một quả bóng bay khủng long xanh lá bay lơ lửng về phía quầy đồ chơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "George chạy theo quả bóng. Cốm vội chạy theo bạn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "George ơi, đợi tớ với!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, cậu chưa nói với mẹ kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khủng long xanh dễ thương quá!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giỏ có sữa cho cả nhà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi sát mẹ nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mẹ đâu rồi?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở quầy đồ chơi, George ôm quả bóng khủng long, cười tít mắt."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cốm ơi, bóng đẹp không? Ơ… mẹ cậu đâu rồi?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn nhìn quanh. Chỉ thấy kệ hàng cao và nhiều người lạ đi qua."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tớ sợ quá! Mình chạy đi tìm mẹ cậu đi!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Khoan đã! Bị lạc thì đứng yên trước. Chạy lung tung càng xa mẹ đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: tìm mẹ! George ơi, mình đứng yên, nhìn quanh nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai cậu nắm tay nhau cho khỏi lạc nữa nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Bị lạc thì đứng yên trước!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Bóng khủng long của tớ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình bình tĩnh nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Quầy thu ngân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn đứng yên một lúc. Mẹ vẫn chưa thấy đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kính Lúp ơi, quanh đây có ai giúp được tụi mình không?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ thấy rồi! Cuối dãy kệ này có quầy thu ngân."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Cô đứng sau quầy mặc áo đồng phục siêu thị. Cô làm việc ở đó."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Hay mình ra ngoài bãi xe tìm mẹ cậu?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không đâu. Mình không ra bãi xe. Mình nhờ cô thu ngân giúp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quầy thu ngân ở ngay kia, đi vài bước thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Biển quầy thu ngân đây!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Mình đi cùng nhau nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nhờ cô thu ngân",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cô ơi, cháu và bạn bị lạc mẹ. Cô giúp chúng cháu với ạ."
+    },
+    {
+     "ai": "nhanvien",
+     "ten": "Cô thu ngân",
+     "loi": "Cô giúp ngay. Hai cháu đứng cạnh quầy với cô nhé."
+    },
+    {
+     "ai": "nhanvien",
+     "ten": "Cô thu ngân",
+     "loi": "Cháu có nhớ số điện thoại của ba mẹ không?"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cháu… cháu không nhớ ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc chậm từng số điện thoại của mẹ. Ở nhà, mẹ đã cùng Cốm tập đọc nhiều lần."
+    },
+    {
+     "ai": "nhanvien",
+     "ten": "Cô thu ngân",
+     "loi": "Cháu giỏi quá! Cô gọi cho mẹ cháu ngay đây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúng cháu cảm ơn cô ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lát sau, mẹ vội vàng chạy đến quầy thu ngân."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nhanvien",
+     "ten": "Cô thu ngân",
+     "loi": "Cô gọi mẹ cháu đây."
+    },
+    {
+     "ai": "nhanvien",
+     "ten": "Cô thu ngân",
+     "loi": "Cô ở quầy để giúp mọi người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm thuộc số của mẹ rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tìm thấy mẹ",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, George ơi! Mẹ lo quá. Các con đứng yên rồi nhờ cô thu ngân, làm đúng lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con xin lỗi. Con chạy theo George mà chưa nói với mẹ ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lần sau muốn đi đâu, con bảo mẹ trước nhé. Lỡ lạc thì không ra bãi xe tìm mẹ."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Về nhà, cháu sẽ học thuộc số điện thoại của ba mẹ ạ!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Đứng yên, nhờ cô thu ngân, đọc số của ba mẹ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi vào Sổ Thám Tử: Học thuộc số điện thoại ba mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía Công viên 1."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khủng long đi lạc cùng tớ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ thương hai con lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Về học thuộc số nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bị lạc ở siêu thị, con làm gì?",
+   "luaChon": [
+    "Đứng yên, nhờ thu ngân",
+    "Chạy ra bãi xe",
+    "Đi theo người lạ"
+   ],
+   "dung": "Đứng yên, nhờ thu ngân",
+   "goiY": "Cốm và George đã làm gì?",
+   "khen": "Đúng rồi! Đứng yên, nhờ cô thu ngân giúp."
+  },
+  {
+   "cauHoi": "Con nên học thuộc số gì?",
+   "luaChon": [
+    "Số điện thoại ba mẹ",
+    "Số trên kệ hàng",
+    "Số nhà bạn"
+   ],
+   "dung": "Số điện thoại ba mẹ",
+   "goiY": "George hứa học thuộc gì?",
+   "khen": "Giỏi quá! Thuộc số điện thoại ba mẹ."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Lạc Đường!"
+}

@@ -1,0 +1,424 @@
+{
+ "truyen": "traidat",
+ "chuong": "td24",
+ "so": 24,
+ "ten": "Những người đầu tiên trồng lúa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Lưỡng Hà, khoảng 11 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống vùng đất nằm giữa hai con sông lớn, gọi là Lưỡng Hà. Đồng hồ chỉ: cách đây khoảng mười một nghìn năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng tan đã lâu rồi, Cốm ạ. Trời giờ ấm áp và ổn định hơn thời băng hà nhiều."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, cánh đồng vàng óng kia là cây gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là lúa mì và lúa mạch. Lúc đầu chúng mọc hoang, người ta chỉ đi hái hạt về ăn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi có người nghĩ ra cách gieo hạt xuống đất và chờ chúng lớn lên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gieo hạt xuống đất mà cũng thành cây ăn được sao, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Nobita. Người ta còn chọn những hạt to nhất để gieo vụ sau, nên cây ngày càng nhiều hạt hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thế là người ta biết làm ruộng rồi! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ gặt lúa bằng liềm có lưỡi đá, rồi xay hạt thành bột trên phiến đá lớn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lúa vàng ươm, thơm mùi nắng ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nắng buổi sáng ấm quá, tớ lấp lánh luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Sông Dương Tử, khoảng 9 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian bay sang phương Đông, tới bên dòng sông Dương Tử ở đất nước Trung Quốc ngày nay. Đồng hồ chỉ: cách đây khoảng chín nghìn năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ruộng ở đây đầy nước! Cây gì mọc trong nước vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là lúa nước, Cốm ạ. Ở vùng ẩm ướt này, lúa hoang vốn mọc quanh những đầm nước."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người ta học cách giữ nước trong ruộng rồi trồng lúa vào đó. Hạt gạo chính là hạt lúa đã bóc vỏ đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hạt gạo tớ ăn mỗi ngày bắt nguồn từ thời đó sao, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Nobita. Bát cơm của chúng ta cũng bắt nguồn từ những ruộng lúa nước như thế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mầm lúa xanh non lớn dần, rồi vàng ươm, trĩu nặng bông."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Từ hạt thóc nhỏ xíu mà thành cả bông lúa nặng trĩu! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có lúa rồi, người ta không phải chạy khắp nơi kiếm đồ ăn nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mặt nước giữ cho cây lúa luôn đủ nước uống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích ăn cơm với canh nhất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ruộng nước phản chiếu cả bầu trời!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tây Á, khoảng 10 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng mười nghìn năm. Cạnh ruộng lúa có một khoảnh đất rào bằng cọc gỗ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ồ, có dê, cừu và bò ở trong hàng rào kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngày xưa người ta phải đi săn những con vật hoang này. Rồi họ thử giữ chúng ở gần nhà."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dê và cừu được nuôi từ khoảng mười một nghìn năm trước, còn bò thì khoảng mười nghìn năm trước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nuôi chúng như vậy có lợi gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người ta có thịt và sữa ngay gần nhà, không cần đi săn xa nữa, Nobita ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn dê nhìn tớ kìa! Mắt bạn ấy ngộ ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn cừu hiền quá, tớ muốn vuốt ve bạn ấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ruộng lúa, có đàn thú ngay bên nhà, người ta không cần đi lang thang nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn dê có râu như ông cụ vậy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn bò to quá, tớ hơi sợ một chút!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Be be! Tớ nghe thấy tiếng bạn cừu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Làng đầu tiên, khoảng 9 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đưa cả nhóm tới một ngôi làng ở Tây Á, cách đây khoảng chín nghìn năm. Những ngôi nhà đất sát vào nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhà làm bằng gạch đất à? Mà sao nhà không có cửa ở tường vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cửa nằm trên mái đấy, Cốm. Người ta leo thang lên mái rồi chui xuống nhà."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ôi, ra vào nhà mà phải leo thang sao!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh nhà có những chiếc chum vại làm bằng đất sét nung."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người ta nặn đất sét thành chum, vại rồi nung cho cứng, để đựng thóc, đựng nước và nấu ăn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn bên sông Dương Tử, người ta dựng nhà sàn trên cột gỗ, lợp mái cỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khoảng bảy nghìn năm trước, nhiều nhà sàn như thế mọc lên thành làng ven sông."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có đủ lương thực nên người ta ở lại một chỗ, không đi theo bầy thú hoang nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ở một chỗ có đông bạn bè, vui ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhà đất mát rượi, chắc ở thích lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sợ ngã khỏi thang lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khói bếp bay lên, thơm mùi cơm mới!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Làng đông dần, khoảng 6 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy thêm vài nghìn năm. Doraemon đặt xuống mô hình một ngôi làng nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ngày nào làng cũng thêm nhà. Sao làng đông nhanh thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có lúa, có thịt, có sữa nên ít người bị đói hơn, trẻ con lớn lên cũng khoẻ hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thêm nhà này, thêm nhà kia, ngôi làng lớn dần lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì thế số người trên Trái Đất tăng lên rất nhanh, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lúc đó họ có chữ viết và xe bánh tròn chưa, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa đâu, Nobita. Dụng cụ của họ chủ yếu vẫn làm bằng đá, gỗ, xương và đất sét."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chữ viết và bánh xe còn phải chờ thêm vài nghìn năm nữa mới có."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Người ta học trồng lúa và nuôi dê, cừu, bò. Làng mọc lên, số người tăng nhanh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng mưa ở nhiều nơi sắp ít dần. Chặng sau mình sẽ gặp một sa mạc rất lớn đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay quá, tớ mong tới chặng sau lắm! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi túp nhà nhỏ là một gia đình sống bên nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Làng đông vui thế này, tớ thích!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhiều nhà quá, tớ đếm không xuể!"
+    }
+   ],
+   "phim": [
+    "phim/ep22-bang-tan-bien-dang.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lúa mì được trồng đầu tiên ở đâu?",
+   "luaChon": [
+    "Vùng Lưỡng Hà",
+    "Nam Cực",
+    "Đáy biển"
+   ],
+   "dung": "Vùng Lưỡng Hà",
+   "goiY": "Giữa hai con sông lớn.",
+   "khen": "Giỏi quá! Cánh đồng lúa mì đầu tiên ở Lưỡng Hà."
+  },
+  {
+   "cauHoi": "Dê, cừu và bò cho người ta gì?",
+   "luaChon": [
+    "Thịt và sữa",
+    "Chữ viết",
+    "Bánh xe"
+   ],
+   "dung": "Thịt và sữa",
+   "goiY": "Người ta không cần đi săn xa nữa.",
+   "khen": "Đúng rồi! Có thịt và sữa ngay gần nhà."
+  },
+  {
+   "cauHoi": "Lúc đó người ta có chữ viết chưa?",
+   "luaChon": [
+    "Chưa có",
+    "Có rồi",
+    "Có cả máy tính"
+   ],
+   "dung": "Chưa có",
+   "goiY": "Chữ viết còn chờ vài nghìn năm nữa.",
+   "khen": "Giỏi lắm! Lúc đó chưa có chữ viết."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Những người đầu tiên trồng lúa!"
+}

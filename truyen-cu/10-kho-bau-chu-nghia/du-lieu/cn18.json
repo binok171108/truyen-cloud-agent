@@ -1,0 +1,382 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn18",
+ "so": 18,
+ "ten": "Kiến Tha Lâu Cũng Đầy Tổ",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Kiến tha lâu cũng đầy tổ': mỗi ngày làm một chút, lâu ngày sẽ thành nhiều. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Chú kiến chỉ tha hạt gạo nhỏ về tổ, không ai làm kiến đau.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đảo Nghỉ Ngơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười tám rơi xuống Đảo Nghỉ Ngơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú kiến nhỏ tha hạt gạo về chân bàn, nơi có cái tổ bé xíu."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cốm ơi! Mai tớ phải học cả trăm từ mới!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả trăm từ? Nhiều quá trời!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ học mãi mà rối tung lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xem chú kiến làm thế nào nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú kiến chăm quá."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Chum gạo nhà tớ đó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chum gạo còn trống",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú kiến tha một hạt, nghỉ một lát, rồi tha hạt nữa."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Một hạt bé xíu. Bao giờ mới đầy chum?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hạt giống nằm dưới đáy chum gạo kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chum còn trống trơn ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình giúp kiến tha gạo mỗi ngày nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi hạt gạo là công của một ngày."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kiến chăm chỉ quá."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mỗi ngày một hạt gạo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm hạt gạo là năm ngày. Chiếc chum còn trống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kéo từng hạt vào chum, ngày một hạt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày một, ngày hai, ngày ba... Gạo trong chum đầy dần lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đáy chum sáng lên, hạt giống hiện ra."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Ơ, chum đầy thật rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kiến giỏi quá, ngày nào cũng tha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi hạt là một ngày."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo từng hạt gạo vào chum nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Hạt gạo cần vào chum nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo hạt gạo tới miệng chum."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chum đầy rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mỗi ngày học một từ",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Kiến tha lâu cũng đầy tổ. Mỗi ngày một chút, lâu ngày sẽ thành nhiều."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Vậy mỗi ngày tớ học một từ thôi, được không?"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Được chứ. Một ngày một từ, một tháng đã ba mươi từ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm nay cháu học từ \"kiên trì\" ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình học cùng nhau nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Ừ, ngày nào tớ cũng học một từ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mỗi ngày một từ nhé."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ học từ đầu tiên đây!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười tám mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười tám hạt đã về. Còn mười hai hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm chăm chỉ như chú kiến!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới vườn nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười tám lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười tám hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười hai hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Kiến tha ___ cũng đầy ___",
+     "oTrong": [
+      {
+       "the": [
+        "nhanh",
+        "lâu",
+        "ngủ"
+       ],
+       "dung": "lâu"
+      },
+      {
+       "the": [
+        "tổ",
+        "bàn",
+        "mưa"
+       ],
+       "dung": "tổ"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Tha từng hạt, lâu thì sao?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Mỗi ngày một chút, lâu thì sao?",
+   "luaChon": [
+    "Thành nhiều",
+    "Vẫn trống",
+    "Mất hết"
+   ],
+   "dung": "Thành nhiều",
+   "goiY": "Chum gạo đầy thế nào?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Doozie hứa học mấy từ mỗi ngày?",
+   "luaChon": [
+    "Một từ",
+    "Cả trăm từ",
+    "Không từ nào"
+   ],
+   "dung": "Một từ",
+   "goiY": "Bác Cú khuyên gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Kiến tha lâu cũng đầy tổ!"
+}

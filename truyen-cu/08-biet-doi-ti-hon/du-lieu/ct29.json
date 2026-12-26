@@ -1,0 +1,347 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct29",
+ "so": 29,
+ "ten": "Đại Tiệc Hồi Phục",
+ "ghiChuNguon": "Ôn tập, không số mới. Nguồn: KidsHealth \"Lungs & Respiratory System\" (ôxi từ túi khí vào máu; khí thải ra theo hơi thở ra); KidsHealth \"Heart\", \"Digestive System\", \"All About the Brain & Nervous System\" (tim bơm máu, ruột non hút chất bổ, ruột già hút nước, não chỉ huy). Lối ra theo hơi thở ra từ phổi (bible quy tắc 7).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "pixiepup",
+   "ten": "Pixie Pup"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "loikhuan",
+   "ten": "Bé Lợi Khuẩn"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tiệc mừng Nobita khoẻ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Hồ sao ước. Bên bờ hồ có bàn tiệc dã ngoại, bóng bay đủ màu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chào cả nhà! Hôm nay mình mở tiệc mừng Nobita khoẻ lại nhé!"
+    },
+    {
+     "ai": "pixiepup",
+     "ten": "Pixie Pup",
+     "loi": "Bụi tiên ơi! Tớ rắc hoa lên bàn tiệc cho thật đẹp nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita kể chuyện hôm qua áo ướt đẫm mồ hôi. Bạn ấy cười to, cười mãi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ khoẻ re rồi! Các cậu vào chào cơ thể tớ một vòng nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chuyến cuối đây! Gabby ơi, cậu đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy chạy tới, run run xin đi cùng. Bé Lợi Khuẩn trên vai Cốm vẫy râu rối rít."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bóng bay nhảy múa kìa!"
+    },
+    {
+     "ai": "pixiepup",
+     "ten": "Pixie Pup",
+     "loi": "Bụi tiên lấp lánh nè!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ khoẻ re rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chào trạm bơm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu bay một vòng qua cơ thể. Trạm đầu tiên là trái tim, đang đập thình thịch."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Trong này hơi tối… Tớ run run, nhưng tớ vẫn đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pandy ơi, đừng sợ! Tớ sáng hơn cả đèn pin nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tim bơm máu đi khắp người. Phổi đưa ôxi vào máu, rồi tim chở ôxi đi."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tim với phổi là đôi bạn thân! Một bên bơm, một bên thở!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào trái tim! Chào lá phổi! Cảm ơn các cậu làm việc chăm chỉ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ dũng cảm lắm đó!"
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Tim đập vui ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ soi đường cho cả đội!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chào họ hàng Lợi Khuẩn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu tới nhà máy ruột già. Họ hàng nhà Bé Lợi Khuẩn ùa ra, râu vẫy rối rít."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Chào cả nhà! Tớ về thăm đây!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ruột non hút chất bổ, ruột già hút nước. Các bạn lợi khuẩn giúp bụng khoẻ."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ở đây vui ghê! Tớ hết run rồi nè!"
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Cả nhà ơi, tớ đi phiêu lưu với Cốm tiếp nhé! Hí hí!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tạm biệt các bạn lợi khuẩn! Nobita sẽ ăn thật nhiều rau!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Đó là chú của tớ!"
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Còn đây là em họ tớ!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hết run rồi nè!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cổng ra ôn bài",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trạm cuối là trung tâm chỉ huy. Não nhấp nháy như bầu trời đầy sao."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não chỉ huy mọi việc. Tim, phổi, ruột, xương, cơ đều nghe não báo tin."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cổng ra đang đóng! Phải trả lời đúng câu đố ôn bài mới mở!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình thử nhé! Răng, tim, phổi, rửa tay, giấc ngủ… tụi mình nhớ hết!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ cười to quá, thở ra phù phù nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cổng mở. Tàu bay xuống lá phổi, chờ hơi thở ra của Nobita."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả đội ơi, ra ngoài, chỗ rộng, mới bật đèn cam nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hơi thở ra sắp tới rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cười đau cả bụng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Câu đố dễ ợt!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mọi bộ phận cùng làm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phù! Hơi thở ra đưa tàu bay ra, đáp xuống bãi cỏ. Doraemon chiếu đầu cam, cả đội to trở lại."
+    },
+    {
+     "ai": "pixiepup",
+     "ten": "Pixie Pup",
+     "loi": "Bụi tiên ơi! Các cậu về rồi! Bánh vẫn còn nguyên nè!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cảm ơn các cậu! Tớ sẽ chăm cơ thể tớ mỗi ngày."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mọi người ơi, nâng cốc nước lọc mừng Nobita nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Mọi bộ phận cùng làm việc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía biển Mỹ Khê."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bánh còn nguyên, ăn thôi!"
+    },
+    {
+     "ai": "pixiepup",
+     "ten": "Pixie Pup",
+     "loi": "Bụi tiên ơi, vui quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả cơ thể cùng làm việc!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cơ thể khoẻ khi nào?",
+   "luaChon": [
+    "Mọi bộ phận cùng làm",
+    "Chỉ tim làm",
+    "Chỉ não làm"
+   ],
+   "dung": "Mọi bộ phận cùng làm",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Đúng rồi! Cả đội cùng làm việc."
+  },
+  {
+   "cauHoi": "Phổi đưa gì vào máu?",
+   "luaChon": [
+    "Ôxi",
+    "Cơm",
+    "Nước ngọt"
+   ],
+   "dung": "Ôxi",
+   "goiY": "Tim với phổi là đôi bạn.",
+   "khen": "Giỏi quá! Phổi lấy ôxi cho máu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đại tiệc!"
+}

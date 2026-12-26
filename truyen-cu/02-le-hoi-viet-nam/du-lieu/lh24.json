@@ -1,0 +1,409 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh24",
+ "so": 24,
+ "ten": "Lễ Giáng sinh",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cây thông đã lớn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối năm, hạt thông nhỏ xíu ngày nào của Cốm đã lớn thành một cái cây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt thông bé tí hồi đầu năm, giờ đã cao thế này rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vì ngày nào Cốm cũng tưới nước đó, Sao Ước!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sắp đến Giáng sinh, ngày 25 tháng 12 rồi đấy."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vào dịp Giáng sinh, nhiều nhà thường trang trí cây thông thật đẹp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông nhà mình có trang trí được không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Được chứ! Nhưng chiều nay, cả nhà mình đi thăm Nhà thờ Đức Bà trước nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông cao hơn cả Cốm rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhà thờ Đức Bà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm ấy ở Sài Gòn, cả nhà đến thăm Nhà thờ Đức Bà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhà thờ màu đỏ au, lại có hai ngọn tháp cao vút!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Gạch đỏ xây nhà thờ được chở sang từ tận nước Pháp đấy."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhà thờ được khởi công năm 1877 và xây xong vào năm 1880."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao trên tháp lại có giàn giáo thế hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vì nhà thờ đang được sửa chữa lại cho vững chắc hơn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trước sân nhà thờ có bức tượng Đức Mẹ màu trắng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đi xem hang đá Giáng sinh đi ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hai tháp chuông là nơi cao nhất của nhà thờ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bức tượng trắng đứng giữa sân."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hang đá Giáng sinh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần nhà thờ có một hang đá nhỏ xinh."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giáng sinh là ngày lễ mừng Chúa Giêsu ra đời."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Những người theo đạo Kitô vui mừng đón ngày 25 tháng 12."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Em bé nằm trong chiếc máng cỏ nhỏ xíu kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngôi sao trên mái hang sáng giống tớ vậy!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngôi sao ấy nhắc mọi người về ánh sáng và niềm vui."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ở Việt Nam, nhiều bạn nhỏ cũng vui vẻ đón Giáng sinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm khẽ cúi đầu chào hang đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà đứng lặng yên, trong lòng thấy thật ấm áp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hang đá được làm bằng rơm và gỗ."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cắt hình từ Sổ Ngày Vui",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối 24 tháng 12, Cốm mở cuốn Sổ Ngày Vui ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ cắt những hình đã vẽ trong sổ để treo lên cây thông!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có những hình gì thế? Cho tớ xem với!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có hoa mai ngày Tết, đèn hoa đăng, trái tim hồng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có cả trứng tô màu, bánh kem, đèn ông sao và bí ngô nữa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi hình là một ngày vui của con trong năm qua đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm treo từng hình lên những cành thông."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cây thông lung linh đủ sắc màu rồi này!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cuốn sổ ghi lại cả một năm vui của Cốm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bảy hình giấy được cắt thật khéo."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sao Ước làm ngôi sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây thông đã treo đầy hình vẽ, chỉ còn thiếu một ngôi sao trên ngọn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông cần có một ngôi sao trên đỉnh nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ là Sao Ước mà! Để tớ làm ngôi sao cho!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước bay vút lên, đậu ngay trên ngọn cây."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cả nhà cùng đếm ngược để bật đèn nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba, hai, một!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sáng nhất cây luôn, vui quá đi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đẹp như một ngôi sao thật trên trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một năm thật nhiều niềm vui, là nhờ có cả nhà mình!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn vàng nhấp nháy như sao!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hình giấy đung đưa trên cành."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Trang cuối của Sổ Ngày Vui",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang cuối cùng của Sổ Ngày Vui vẫn còn để trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ vẽ một ngôi sao thật lớn, và cả nhà mình nữa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Một năm trôi qua nhanh quá nhỉ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình cùng đếm xem có bao nhiêu ngày vui nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai... Cả năm có tất cả hai mươi bốn ngày vui!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sang năm mới, mình sẽ có thêm thật nhiều ngày vui nữa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúc bạn nhỏ một năm mới thật nhiều niềm vui!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hẹn gặp lại bạn vào năm sau nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông đã lớn lên cùng Cốm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang này Cốm vẽ cả nhà mình."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cây thông của Cốm lớn lên từ đâu?",
+   "luaChon": [
+    "Từ hạt thông",
+    "Từ quả cam",
+    "Từ cục đá"
+   ],
+   "dung": "Từ hạt thông",
+   "goiY": "Nhớ sáng ngày 1 tháng 1: Sao Ước tặng Cốm cuốn Sổ Ngày Vui và một thứ nhỏ xíu.",
+   "khen": "Đúng rồi! Hạt thông nhỏ xíu đã lớn thành cây."
+  },
+  {
+   "cauHoi": "Nhà thờ Đức Bà được xây bằng gạch màu gì?",
+   "luaChon": [
+    "Màu đỏ",
+    "Màu xanh lá",
+    "Màu tím"
+   ],
+   "dung": "Màu đỏ",
+   "goiY": "Nhớ lời Cốm reo khi vừa đến nơi: nhà thờ màu… au, lại có hai ngọn tháp cao vút!",
+   "khen": "Giỏi quá! Nhà thờ xây bằng gạch đỏ từ nước Pháp."
+  },
+  {
+   "cauHoi": "Giáng sinh là ngày lễ mừng ai ra đời?",
+   "luaChon": [
+    "Chúa Giêsu",
+    "Cô giáo",
+    "Chú mèo"
+   ],
+   "dung": "Chúa Giêsu",
+   "goiY": "Nhớ hang đá có em bé nằm trong chiếc máng cỏ. Ba kể Giáng sinh là lễ mừng ai ra đời?",
+   "khen": "Đúng rồi! Giáng sinh mừng Chúa Giêsu ra đời."
+  }
+ ],
+ "cauKet": "Bản đồ lễ hội có thêm: Nhà thờ Đức Bà!"
+}

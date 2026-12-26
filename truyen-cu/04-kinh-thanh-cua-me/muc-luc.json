@@ -1,0 +1,219 @@
+{
+ "ma": "kinhthanh",
+ "ten": "Cốm và Cuốn Kinh Thánh Của Mẹ",
+ "tenNgan": "Kinh Thánh của Mẹ",
+ "bieuTuong": "📜",
+ "mau": "#8a6a3f",
+ "chuong": [
+  {
+   "ma": "kt01",
+   "so": 1,
+   "ten": "Lúc khởi đầu",
+   "soTrang": 6,
+   "soCau": 51
+  },
+  {
+   "ma": "kt02",
+   "so": 2,
+   "ten": "Vườn Êđen",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt03",
+   "so": 3,
+   "ten": "Ông Nôê và con tàu lớn",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "kt04",
+   "so": 4,
+   "ten": "Ông Ápraham và lời hứa",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt05",
+   "so": 5,
+   "ten": "Giacóp và chiếc thang",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "kt06",
+   "so": 6,
+   "ten": "Giuse và chiếc áo dài tay",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "kt07",
+   "so": 7,
+   "ten": "Cậu bé trong chiếc giỏ",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "kt08",
+   "so": 8,
+   "ten": "Lễ Vượt Qua và Biển Đỏ",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "kt09",
+   "so": 9,
+   "ten": "Trong sa mạc",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt10",
+   "so": 10,
+   "ten": "Vào Đất Hứa",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt11",
+   "so": 11,
+   "ten": "Cậu bé Samuen và chàng chăn chiên",
+   "soTrang": 5,
+   "soCau": 49
+  },
+  {
+   "ma": "kt12",
+   "so": 12,
+   "ten": "Vua Đavít và vua Salômôn",
+   "soTrang": 5,
+   "soCau": 46
+  },
+  {
+   "ma": "kt13",
+   "so": 13,
+   "ten": "Ngôn sứ Êlia",
+   "soTrang": 5,
+   "soCau": 48
+  },
+  {
+   "ma": "kt14",
+   "so": 14,
+   "ten": "Ông Giôna và con cá lớn",
+   "soTrang": 5,
+   "soCau": 48
+  },
+  {
+   "ma": "kt15",
+   "so": 15,
+   "ten": "Chờ Đấng Cứu Thế",
+   "soTrang": 5,
+   "soCau": 46
+  },
+  {
+   "ma": "kt16",
+   "so": 16,
+   "ten": "Sứ thần Gabrien",
+   "soTrang": 5,
+   "soCau": 49
+  },
+  {
+   "ma": "kt17",
+   "so": 17,
+   "ten": "Đêm Giáng Sinh",
+   "soTrang": 6,
+   "soCau": 54
+  },
+  {
+   "ma": "kt18",
+   "so": 18,
+   "ten": "Ngôi sao và cậu bé mười hai tuổi",
+   "soTrang": 5,
+   "soCau": 49
+  },
+  {
+   "ma": "kt19",
+   "so": 19,
+   "ten": "Bên sông Giođan",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt20",
+   "so": 20,
+   "ten": "Những người bạn đầu tiên",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt21",
+   "so": 21,
+   "ten": "Bài giảng trên núi",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "kt22",
+   "so": 22,
+   "ten": "Những phép lạ",
+   "soTrang": 5,
+   "soCau": 48
+  },
+  {
+   "ma": "kt23",
+   "so": 23,
+   "ten": "Những dụ ngôn",
+   "soTrang": 5,
+   "soCau": 50
+  },
+  {
+   "ma": "kt24",
+   "so": 24,
+   "ten": "Chúa yêu trẻ em",
+   "soTrang": 5,
+   "soCau": 49
+  },
+  {
+   "ma": "kt25",
+   "so": 25,
+   "ten": "Bữa Tiệc Ly",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "kt26",
+   "so": 26,
+   "ten": "Con đường Thập giá",
+   "soTrang": 6,
+   "soCau": 54
+  },
+  {
+   "ma": "kt27",
+   "so": 27,
+   "ten": "Chúa sống lại",
+   "soTrang": 6,
+   "soCau": 53
+  },
+  {
+   "ma": "kt28",
+   "so": 28,
+   "ten": "Lên Trời và Hiện Xuống",
+   "soTrang": 5,
+   "soCau": 43
+  },
+  {
+   "ma": "kt29",
+   "so": 29,
+   "ten": "Tin Mừng lan xa",
+   "soTrang": 5,
+   "soCau": 49
+  },
+  {
+   "ma": "kt30",
+   "so": 30,
+   "ten": "Trời mới đất mới",
+   "soTrang": 5,
+   "soCau": 42
+  }
+ ]
+}

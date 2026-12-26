@@ -1,0 +1,331 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct16",
+ "so": 16,
+ "ten": "Hồ Chứa Của Thận",
+ "ghiChuNguon": "SGK TNXH 2 (Chân trời sáng tạo) bài 23 Cơ quan bài tiết nước tiểu (thận lọc máu tạo nước tiểu; ống dẫn xuống bóng đái; bóng đái chứa nước tiểu) và bài 24 (uống đủ nước, không nhịn đi tiểu, không ăn quá mặn); KidsHealth \"Urinary System & Kidneys\" (hai quả thận làm ra nước tiểu; uống đủ nước). Nước tiểu vàng nhạt là uống đủ nước: lời khuyên chung.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "tanaka",
+   "ten": "Bác Tanaka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Húp sạch nước dùng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới quán mì của Bác Tanaka, đậu cạnh quầy gỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ăn hết bát mì, rồi bưng bát húp sạch cả nước dùng. Sùm sụp!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bác Tanaka ơi, mì của bác ngon nhất! Nhưng sao cháu khát khô cổ thế ạ?"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nước dùng của bác đậm đà, có muối đấy cháu. Ăn sợi mì cho no, nước dùng nếm vừa thôi nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác Tanaka ơi, cháu muốn vào xem cơ thể Nobita làm gì với muối. Bác đi cùng tụi cháu không ạ?"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ồ, đi chứ! Bác nấu nước dùng bao năm, giờ mới được xem bên trong. Đi thôi các cháu!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bát mì nóng hổi, thơm phức!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mì của Bác Tanaka ngon tuyệt!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bác lọc nước dùng bằng rây đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Hai hạt đậu sau lưng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu xanh. Nobita há miệng kêu khát, Tàu Hạt Đậu vù vào theo, rồi bay tới sau lưng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trước mặt cả đội là hai khối hồng nâu, cong cong, nằm hai bên sau lưng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, hai khối đó giống hệt Tàu Hạt Đậu của mình!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Đó là hai quả thận, hình hạt đậu, cỡ nắm tay. Hai quả thận lọc máu cả ngày lẫn đêm."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Lọc máu à? Giống cái rây bác lọc nước dùng mỗi sáng nhỉ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Bác Tanaka ạ. Máu chảy qua thận, thận giữ lại thứ cần, lọc ra thứ thừa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hai quả thận làm việc chăm chỉ!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Rây lọc của cơ thể đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thì hình ngôi sao nha!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hồ chứa và hạt muối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu lượn vào trong quả thận. Ở đây có rất nhiều lưới lọc tí hon, và một hồ chứa nhỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máu đi qua lưới lọc. Chất bổ được giữ lại, nước thừa và chất thừa chảy xuống hồ chứa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước trong hồ chứa gọi là nước tiểu. Nước tiểu xuống một cái túi. Túi đầy, buồn đi vệ sinh thì đi ngay, đừng nhịn nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, hạt trắng lấp lánh rơi vào hồ nhiều quá! Hồ vàng sẫm lại rồi!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Hạt muối đấy cháu ạ! Nobita húp hết nước dùng, nên muối vào nhiều."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Muối nhiều mà nước ít, thận phải làm thêm việc. Cơ thể đòi thêm nước, nên Nobita khát khô cổ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Muối lấp lánh như hạt cát."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lưới lọc giữ chất bổ lại."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nước dùng ngon, nếm vừa thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Uống nước lọc mát",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu uống một cốc nước lọc nhé! Uống từng ngụm thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ rót nước lọc ở bình trên quầy rồi. Ực, ực!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dòng nước mát chảy tới. Thận đưa muối thừa xuống hồ chứa, nước pha loãng, hồ nhạt màu dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hồ chứa trong dần, vàng nhạt như nắng sớm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước tiểu vàng nhạt là uống đủ nước. Vàng sẫm là cơ thể đang nhắc mình uống thêm."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Từ nay bát mì của bác sẽ kèm một cốc nước lọc mát. Mời cả nhà nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước lọc mát quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hồ chứa vàng nhạt rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Muối thừa xuống hồ chứa."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mì ngon, nước lọc mát",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại giữa quán mì."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bác Tanaka ơi, cháu hết khát rồi ạ! Nước lọc mát ghê!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Cháu ăn sợi mì cho no, nước dùng nếm vài thìa là vừa nhé. Mai lại ghé bác!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Ăn nhạt vừa, uống nước lọc đều."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía nhà sách lớn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Mì nóng hổi, mời các cháu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ực ực, nước lọc mát!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thận cảm ơn cậu đó!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thận làm việc gì?",
+   "luaChon": [
+    "Lọc máu",
+    "Nhai cơm",
+    "Nghe nhạc"
+   ],
+   "dung": "Lọc máu",
+   "goiY": "Giống rây lọc của Bác Tanaka.",
+   "khen": "Đúng rồi! Hai quả thận lọc máu cả ngày."
+  },
+  {
+   "cauHoi": "Ăn mặn thấy khát, em uống gì?",
+   "luaChon": [
+    "Nước lọc",
+    "Nước ngọt có ga",
+    "Thêm muối"
+   ],
+   "dung": "Nước lọc",
+   "goiY": "Cốc nước trong veo, mát lạnh.",
+   "khen": "Giỏi quá! Nước lọc giúp thận đỡ mệt."
+  },
+  {
+   "cauHoi": "Buồn đi vệ sinh, em làm gì?",
+   "luaChon": [
+    "Đi ngay",
+    "Cố nhịn",
+    "Chờ tới tối"
+   ],
+   "dung": "Đi ngay",
+   "goiY": "Túi đầy thì đi ngay.",
+   "khen": "Đúng rồi! Không nhịn tiểu nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Thận lọc nước!"
+}

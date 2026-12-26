@@ -1,0 +1,421 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh01",
+ "so": 1,
+ "ten": "Tết Dương lịch",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tờ lịch cuối năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều 31 tháng 12, Cốm đứng ngẩn ngơ trước cuốn lịch treo tường, giờ chỉ còn mỏng dính một tờ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, lịch chỉ còn đúng một tờ cuối cùng thôi này!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ con, qua hết hôm nay là mình bước sang năm mới rồi đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Năm mới tức là Tết hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi! Ngày mai, ngày 1 tháng 1, là Tết Dương lịch."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lịch dương được tính theo vòng Trái Đất quay quanh Mặt Trời."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi năm có 12 tháng con ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế còn Tết Nguyên Đán thì sao hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tết Nguyên Đán tính theo lịch âm, dựa vào Mặt Trăng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nên mỗi năm Tết lại rơi vào một ngày khác,"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "thường là cuối tháng 1 hoặc trong tháng 2 đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy tối nay mình ra phố cùng đếm ngược đón năm mới nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tờ lịch cuối cùng của năm cũ đây con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa thơm quá, nhà mình sẵn sàng đón năm mới rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Năm mới sắp đến rồi đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Phố Doraemon đêm cuối năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm cuối năm, phố Doraemon sáng rực ánh đèn, người người kéo nhau ra phố đông vui như hội."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tháp đồng hồ cao quá, Cốm phải ngửa cổ lên mới nhìn thấy!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Khi hai kim đồng hồ cùng chỉ vào số mười hai lúc nửa đêm,"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "là mình bước sang năm mới đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mọi người đứng đợi gì mà đông thế, Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đợi cùng nhau đếm ngược đấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đêm nay, ở rất nhiều nước trên thế giới, mọi người cũng đang chờ đón năm mới như mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ đội lên đầu Cốm một chiếc mũ giấy nhọn xinh xinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mũ đẹp quá! Lại còn có cả kèn giấy nữa này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Toe toe! Toe toe! Tiếng kèn giấy vang lên rộn ràng khắp góc phố."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tích tắc, tích tắc, tích tắc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bóng bay nhẹ như mây, cứ muốn bay lên trời!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mũ giấy và kèn giấy là đồ để đón năm mới đấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cây điều ước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong công viên có một cây điều ước nho nhỏ, trên cành treo đầy những ngôi sao giấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi người sẽ viết một điều ước cho năm mới, rồi treo lên cây con ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm ước năm mới Cốm sẽ thật chăm và thật ngoan!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ đọc sách mỗi ngày, và giúp Mẹ làm việc nhà nữa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Điều ước hay lắm! Ước rồi thì cả nhà mình cùng cố gắng thực hiện nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ tên là Sao Ước mà lại chẳng biết nên ước gì cả!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con thử ước một điều tốt đẹp cho mọi người xem nào."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "A, tớ ước ai ai cũng vui vẻ và khoẻ mạnh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi sao giấy được treo lên cành, khẽ đung đưa trong gió, lấp lánh dưới ánh đèn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi ngôi sao giấy là một điều ước đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngồi ghế đá ngắm sao thích ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Nhớ ước điều tốt đẹp nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đếm ngược và pháo hoa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần mười hai giờ rồi. Cả phố im lặng, ai cũng ngước nhìn lên tháp đồng hồ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nào, cả nhà mình cùng đếm ngược nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười! Chín! Tám!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bảy! Sáu! Năm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bốn! Ba! Hai!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một! Kim đồng hồ chỉ đúng số mười hai."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúc mừng năm mới!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đùng! Đoàng! Pháo hoa bừng nở, rực rỡ khắp bầu trời đêm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thế là một năm mới vui vẻ đã bắt đầu rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười hai giờ rồi, năm mới đến rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pháo hoa lấp lánh như những ngôi sao vậy!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chúc cả nhà năm mới vui vẻ, khoẻ mạnh!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sáng ngày 1 tháng 1",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng ngày 1 tháng 1, nắng vàng tràn vào khắp nhà."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là ngày lễ, cả nước được nghỉ đấy con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nào, mình cùng treo cuốn lịch mới lên nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lịch mới tinh! Tờ đầu tiên là ngày 1 này."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước tặng Cốm một cuốn Sổ Ngày Vui và một hạt thông nhỏ xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm nay, cứ mỗi ngày vui, Cốm sẽ vẽ lại vào một trang sổ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hạt thông sẽ lớn dần lên, đến cuối năm là thành một cái cây đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chẳng bao lâu nữa là đến Tết Nguyên Đán. Cốm háo hức lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tờ lịch đầu tiên của năm mới, ngày 1!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm nhớ tưới nước cho hạt thông mỗi ngày nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Năm mới, cả nhà mình cùng cố gắng nhé."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tết Dương lịch là ngày nào?",
+   "luaChon": [
+    "Ngày 1 tháng 1",
+    "Ngày 1 tháng 6",
+    "Ngày 2 tháng 9"
+   ],
+   "dung": "Ngày 1 tháng 1",
+   "goiY": "Ngày đầu tiên của năm mới.",
+   "khen": "Đúng rồi! Ngày 1 tháng 1 là Tết Dương lịch."
+  },
+  {
+   "cauHoi": "Một năm có bao nhiêu tháng?",
+   "luaChon": [
+    "12 tháng",
+    "10 tháng",
+    "7 tháng"
+   ],
+   "dung": "12 tháng",
+   "goiY": "Tờ lịch bàn có từ tháng 1 đến 12.",
+   "khen": "Giỏi quá! Một năm có 12 tháng."
+  },
+  {
+   "cauHoi": "Lịch dương được tính theo gì?",
+   "luaChon": [
+    "Mặt Trời",
+    "Mặt Trăng",
+    "Ngôi sao"
+   ],
+   "dung": "Mặt Trời",
+   "goiY": "Ba kể: Trái Đất quay một vòng quanh nó là hết một năm. Mặt Trăng là của lịch âm cơ!",
+   "khen": "Đúng rồi! Lịch dương tính theo Mặt Trời, có 12 tháng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Phố Doraemon, nơi đón năm mới!"
+}

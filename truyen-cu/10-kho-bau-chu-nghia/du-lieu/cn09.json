@@ -1,0 +1,379 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn09",
+ "so": 9,
+ "ten": "Lửa Thử Vàng, Gian Nan Thử Sức",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Lửa thử vàng, gian nan thử sức': gặp khó khăn mới biết sức mình. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Bé chỉ nhìn lửa trong lò kính, không chạm.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sườn núi sau trường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ chín rơi xuống sườn núi sau trường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm, Jaian và Carlita leo dốc cỏ cùng nhau."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Dốc cao quá, chân tớ mỏi rồi!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mình đi chậm thôi, nghỉ rồi leo tiếp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trên đá có chiếc lò nung kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cùng xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Lò kín, lửa ấm bên trong."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Chân tớ mỏi quá."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Lò nung và ba thỏi vàng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong lò có lửa ấm. Bên cạnh là ba thỏi vàng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Chỉ một thỏi là vàng thật."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nhìn mấy thỏi y hệt nhau!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Lửa thử vàng, gian nan thử sức!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lửa sẽ cho mình biết thỏi nào thật."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình chỉ nhìn thôi, không chạm lửa nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Gặp khó mới biết sức mình."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Lửa trong lò kín thôi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hơ thử ba thỏi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba thỏi vàng nằm cạnh miệng lò."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm một thỏi để hơ thử nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai thỏi giả xỉn đen đi. Thỏi thật vẫn vàng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Vàng thật không gỉ, không xỉn đâu."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Ồ, như tụi mình leo dốc vậy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gặp khó mới biết mình mạnh. Hạt giống sáng lên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Thỏi này sáng nhất."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Thỏi này lạ lạ."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm để hơ thử. Chạm nữa để chọn!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Thỏi này xỉn rồi. Chọn thỏi khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Vàng thật hơ lửa vẫn sáng."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đúng thỏi vàng thật rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thử thêm một lần",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bài này khó quá, tớ làm sai rồi."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Thử thêm một lần nữa đi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thử lại cùng cậu nhé."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lần này đúng rồi! Vui ghê!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Khó thì thử thêm một lần nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Jaian giỏi lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Thử thêm một lần nữa."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ làm được rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ chín mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chín hạt đã về. Còn hai mươi mốt hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm không ngại khó, giỏi quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới giếng làng ở trang trại Peppa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có chín lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Chín hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi mốt hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Lửa thử vàng, gian nan thử ___",
+     "oTrong": [
+      {
+       "the": [
+        "sức",
+        "đồng",
+        "nước"
+       ],
+       "dung": "sức"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Gặp khó mới biết mình có gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lửa thử vàng để biết gì?",
+   "luaChon": [
+    "Vàng thật hay giả",
+    "Màu của vàng",
+    "Giá của vàng"
+   ],
+   "dung": "Vàng thật hay giả",
+   "goiY": "Thỏi giả hơ lửa sao?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Gặp bài khó, mình làm gì?",
+   "luaChon": [
+    "Thử thêm lần nữa",
+    "Bỏ ngay",
+    "Khóc"
+   ],
+   "dung": "Thử thêm lần nữa",
+   "goiY": "Jaian làm lại bài thế nào?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Lửa thử vàng, gian nan thử sức!"
+}

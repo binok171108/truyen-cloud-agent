@@ -1,0 +1,455 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt11",
+ "so": 11,
+ "ten": "Cậu bé Samuen và chàng chăn chiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "samuen",
+   "ten": "Samuen"
+  },
+  {
+   "ma": "eli",
+   "ten": "Êli"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "giese",
+   "ten": "Giesê"
+  },
+  {
+   "ma": "goliat",
+   "ten": "Gôliát"
+  },
+  {
+   "ma": "david",
+   "ten": "Đavít"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ai gọi Samuen?",
+   "nguon": "khung truyện; 1 Sm 3,1-8",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một trang giấy cũ bay nhẹ xuống, đậu ngay trên đầu gối Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang cũ của Mẹ này! Tớ đọc được tên một cậu bé: Samuen!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cậu bé Samuen phụng sự Chúa. Cụ Êli, một người đã già, trông nom cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngọn đèn của Chúa chưa tắt. Samuen đang ngủ trong đền thờ Chúa."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Samuen! Samuen!"
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Dạ, con đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cậu chạy vội đến chỗ cụ Êli."
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Dạ, con đây! Thầy gọi con ạ?"
+    },
+    {
+     "ai": "eli",
+     "ten": "Êli",
+     "loi": "Thầy không gọi con đâu. Con về ngủ đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chuyện ấy xảy ra lần thứ hai, rồi lần thứ ba."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngọn đèn của Chúa chưa tắt."
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Dạ, con đây!"
+    },
+    {
+     "ai": "eli",
+     "ten": "Êli",
+     "loi": "Thầy không gọi con đâu. Con về ngủ đi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Xin Ngài phán",
+   "nguon": "1 Sm 3,8-10.19-20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến lần thứ ba, cụ Êli hiểu ra: chính Thiên Chúa đang gọi cậu bé."
+    },
+    {
+     "ai": "eli",
+     "ten": "Êli",
+     "loi": "Con về ngủ đi. Nếu có ai gọi, con hãy thưa:"
+    },
+    {
+     "ai": "eli",
+     "ten": "Êli",
+     "loi": "Lạy Đức Chúa, xin Ngài phán, vì tôi tớ Ngài đang lắng nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Samuen về nằm xuống. Đức Chúa đến, đứng đó và gọi như những lần trước."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Samuen! Samuen!"
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Xin Ngài phán, vì tôi tớ Ngài đang lắng nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Samuen lớn lên, và Đức Chúa ở cùng ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả dân Ítraen biết rằng Samuen là ngôn sứ của Đức Chúa."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ngôn sứ là người nói lời Chúa cho dân nghe."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "eli",
+     "ten": "Êli",
+     "loi": "Con hãy thưa: xin Ngài phán."
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Xin Ngài phán, vì tôi tớ Ngài đang lắng nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Samuen lớn lên, và Đức Chúa ở cùng ông."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đavít được xức dầu",
+   "nguon": "1 Sm 16,1-13",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa sai Samuen đến Bêlem, nhà ông Giesê, để chọn một người làm vua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giesê cho bảy người con đi qua. Chúa không chọn ai trong họ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đừng xét theo hình dáng và vóc người cao lớn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Người phàm chỉ thấy điều mắt thấy, còn Ta thấy tận đáy lòng."
+    },
+    {
+     "ai": "samuen",
+     "ten": "Samuen",
+     "loi": "Các con ông có mặt đầy đủ chưa?"
+    },
+    {
+     "ai": "giese",
+     "ten": "Giesê",
+     "loi": "Còn cháu út nữa, nó đang chăn chiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít được gọi về: tóc hung, mắt đẹp, mặt xinh xắn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đứng dậy, xức dầu cho nó đi! Chính nó đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Samuen xức dầu cho Đavít. Từ hôm ấy, Thần khí Đức Chúa ở cùng cậu."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Xức dầu là dấu Chúa chọn một người cho việc quan trọng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giese",
+     "ten": "Giesê",
+     "loi": "Còn cháu út nữa, nó đang chăn chiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Samuen xức dầu cho Đavít."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít đang chăn chiên khi được gọi về."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Người khổng lồ Gôliát",
+   "nguon": "1 Sm 17,1-11.16-20.26.32-40",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quân Philitinh kéo đến giao chiến với dân Ítraen. Bên họ có Gôliát, một chiến sĩ cao lớn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hắn mặc áo giáp bằng đồng, tay cầm cây giáo thật nặng."
+    },
+    {
+     "ai": "goliat",
+     "ten": "Gôliát",
+     "loi": "Hãy chọn một người xuống đây đấu với ta!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chiều hắn thách thức như thế, suốt bốn mươi ngày. Ai cũng sợ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít mang thức ăn ra cho các anh, và nghe thấy tiếng thách thức."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Hắn là ai mà dám thách thức hàng ngũ của Thiên Chúa hằng sống?"
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Xin đừng ai ngã lòng vì hắn. Con sẽ ra đấu với hắn."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Chúa đã giật con khỏi vuốt sư tử, vuốt gấu. Người cũng sẽ cứu con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Saun mặc áo giáp cho Đavít. Cậu bước thử, nhưng không quen nên cởi ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cậu chỉ cầm gậy, chọn năm hòn đá cuội dưới suối, và cầm dây ném đá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "goliat",
+     "ten": "Gôliát",
+     "loi": "Hãy chọn một người xuống đây đấu với ta!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít không quen mặc áo giáp nên cởi ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít chọn năm hòn đá cuội dưới suối."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đavít và Gôliát",
+   "nguon": "1 Sm 17,41-52; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gôliát nhìn thấy Đavít thì khinh thường, vì cậu còn quá trẻ."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Ông mang gươm giáo đến đánh tôi. Còn tôi đến nhân danh Đức Chúa."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Không phải nhờ gươm giáo mà Chúa ban chiến thắng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít chạy tới, đặt hòn đá vào dây rồi vung lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hòn đá bay trúng trán Gôliát. Hắn ngã sấp mặt xuống đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quân Philitinh thấy dũng sĩ của mình ngã, liền bỏ chạy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Samuen nghe Chúa gọi. Sao con không nghe thấy Chúa gọi, Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chúa nói qua Lời Chúa, qua Ba Mẹ, và trong lòng con khi cầu nguyện."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin phán, con đang nghe."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cậu chăn chiên sau này làm vua đó! Mình đọc tiếp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đavít đặt hòn đá vào dây rồi vung lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hòn đá trúng trán, Gôliát ngã xuống."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Tôi đến nhân danh Đức Chúa."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cậu bé Samuen đang làm gì?",
+   "luaChon": [
+    "Đang ngủ",
+    "Đang hát",
+    "Đang ăn"
+   ],
+   "dung": "Đang ngủ",
+   "goiY": "Ngọn đèn Chúa chưa tắt, Samuen đang nằm trong đền.",
+   "khen": "Đúng rồi! Samuen đang ngủ thì nghe Chúa gọi."
+  },
+  {
+   "cauHoi": "Đavít lúc ấy đang chăn con gì?",
+   "luaChon": [
+    "Bò",
+    "Dê",
+    "Chiên"
+   ],
+   "dung": "Chiên",
+   "goiY": "Đavít được gọi về từ đồng cỏ có đàn gì?",
+   "khen": "Giỏi quá! Đavít chăn chiên."
+  },
+  {
+   "cauHoi": "Đavít ném gì trúng Gôliát?",
+   "luaChon": [
+    "Quả bóng",
+    "Hòn đá",
+    "Cây giáo"
+   ],
+   "dung": "Hòn đá",
+   "goiY": "Đavít chọn năm vật nhặt dưới suối.",
+   "khen": "Chính xác! Hòn đá bay trúng Gôliát."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đồng chiên Bêlem!"
+}

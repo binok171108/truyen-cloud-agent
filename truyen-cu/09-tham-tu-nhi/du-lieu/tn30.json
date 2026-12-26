@@ -1,0 +1,411 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn30",
+ "so": 30,
+ "ten": "Lễ Trao Huy Hiệu Thám Tử Vàng",
+ "ghiChuNguon": "(chương cuối). Ôn lại, không thêm sự thật mới; mỗi lời hứa khớp nguồn đã mở ở chương trước: (1) không đi theo, không nhận quà của người lạ — KidsHealth https://kidshealth.org/en/parents/abductions.html (tn28); (2) qua đường ở vạch trắng, nắm tay người lớn — Luật 36/2024/QH15 Điều 30 https://hethongphapluat.com/luat-trat-tu-an-toan-giao-thong-duong-bo-2024/dieu-30 + UNICEF Việt Nam https://www.unicef.org/vietnam/vi/loi-khuyen-an-toan-giao-thong-duong-bo (tn25); (3) chỉ chơi gần nước khi có người lớn — CDC https://www.cdc.gov/drowning/prevention/index.html (tn17); (4) thấy khói lửa ra ngoài, báo người lớn — GOV.UK https://www.gov.uk/government/publications/fire-safety-for-parents-and-child-carers/fire-safety-for-parents-and-child-carers-accessible-version + KidsHealth https://kidshealth.org/en/kids/fire-safety.html (tn16); (5) chuyện sợ, khó chịu thì kể ba mẹ, kể thì không bị mắng — AAP https://aap.org/en/news-room/news-releases/health--safety-tips/10-tips-for-parents-to-teach-children-about-body-safety-and-boundaries + Childhelp https://childhelp.org/safe-vs-unsafe-secrets-how-to-talk-to-kids-about-the-difference/ (tn08, tn26). Năm câu quiz = bé tự chọn năm lời hứa (không UI mới).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Lễ trao huy hiệu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều Chủ nhật, Ba Mẹ đưa Cốm tới bậc đá Ngũ Hành Sơn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chào thám tử nhí! Hôm nay là Lễ trao Huy hiệu Thám Tử Vàng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vụ án cuối cùng: thám tử đã học được những gì?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Thám Tử. Trang nào cũng có một câu Cốm tự ghi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhiều vụ án quá! Cậu nhớ hết không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cậu hãy chọn năm lời hứa an toàn, rồi đọc thật to nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án cuối cùng bắt đầu!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Thám Tử của tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chọn năm lời hứa nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ ở đây với con."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Lời hứa một, hai",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các bạn chạy tới, ai cũng muốn giúp Cốm."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi Sổ rồi! Nói thật, hít sâu, khen bạn… Manh mối nhiều lắm!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hôm ở cổng trường, tụi mình không đi theo chú lạ đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lời hứa thứ nhất: Không đi theo người lạ, không nhận quà."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Còn hôm qua đường, Ba Cốm dắt tụi mình ở vạch trắng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lời hứa thứ hai: Qua đường ở vạch trắng, nắm tay người lớn."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối rồi. Còn ba lời hứa nữa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Không đi theo người lạ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đi ở vạch trắng!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối nhiều lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lời hứa ba, bốn",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Có lần tớ rủ Nobita ra chỗ nước sâu. Giờ tớ biết rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lời hứa thứ ba: Chỉ chơi gần nước khi có người lớn."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Còn hôm chảo bốc khói ở quán mì, cậu làm gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lời hứa thứ tư: Thấy khói lửa, ra ngoài và báo người lớn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cốm giỏi quá! Còn một lời hứa nữa thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lời hứa thứ năm là gì nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lật Sổ. Điều nào cũng quan trọng, Cốm không biết chọn điều nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Gần nước phải có người lớn!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ra ngoài, báo người lớn!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cố lên Cốm!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lời hứa thứ năm",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, nhiều điều quá. Con sợ chọn sai ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Không sao đâu con. Điều nào trong Sổ cũng đúng cả."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con nghĩ xem, khi gặp chuyện khó, điều gì giúp con?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhớ lại: lúc bị lạc, gặp người lạ, bạn đau bụng… lần nào cũng có người lớn giúp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lời hứa thứ năm: Gặp chuyện sợ hay khó chịu, con kể ba mẹ ngay."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba mẹ luôn lắng nghe con. Con kể thì không bao giờ bị mắng."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Năm lời hứa đủ rồi! Vụ án cuối cùng giải xong!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Điều nào cũng đúng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba luôn lắng nghe con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm lời hứa của tớ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Thám Tử Vàng",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thám tử Cốm ơi, mời cậu nhận Huy hiệu Thám Tử Vàng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Huy hiệu ngôi sao vàng sáng lấp lánh trên áo Cốm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ tự hào về con lắm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba mẹ sẽ cùng con giữ năm lời hứa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi trang cuối Sổ Thám Tử: Tớ giữ năm lời hứa an toàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Thám Tử gập lại, sáng vàng rực rỡ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Học Viện Thám Tử Nhí chúc mừng Thám Tử Vàng. Hẹn gặp lại!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Huy hiệu Thám Tử Vàng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ giữ năm lời hứa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ tự hào về con."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Người lạ rủ đi, cho quà?",
+   "luaChon": [
+    "Không đi, không nhận",
+    "Đi theo một chút",
+    "Nhận quà rồi đi"
+   ],
+   "dung": "Không đi, không nhận",
+   "goiY": "Lời hứa thứ nhất là gì?",
+   "khen": "Đúng rồi! Không đi theo người lạ."
+  },
+  {
+   "cauHoi": "Muốn sang đường, con làm gì?",
+   "luaChon": [
+    "Đi vạch trắng, nắm tay",
+    "Chạy thật nhanh",
+    "Đi chỗ nào cũng được"
+   ],
+   "dung": "Đi vạch trắng, nắm tay",
+   "goiY": "Lời hứa thứ hai là gì?",
+   "khen": "Giỏi quá! Vạch trắng, nắm tay người lớn."
+  },
+  {
+   "cauHoi": "Bạn rủ ra hồ, không có người lớn?",
+   "luaChon": [
+    "Không đi, nói không",
+    "Đi một mình",
+    "Lội thử một chút"
+   ],
+   "dung": "Không đi, nói không",
+   "goiY": "Lời hứa thứ ba là gì?",
+   "khen": "Đúng rồi! Gần nước phải có người lớn."
+  },
+  {
+   "cauHoi": "Thấy khói bốc lên trong bếp?",
+   "luaChon": [
+    "Ra ngoài, báo người lớn",
+    "Tự dập lửa",
+    "Trốn vào tủ"
+   ],
+   "dung": "Ra ngoài, báo người lớn",
+   "goiY": "Lời hứa thứ tư là gì?",
+   "khen": "Giỏi lắm! Ra ngoài, báo người lớn."
+  },
+  {
+   "cauHoi": "Có chuyện làm con sợ, khó chịu?",
+   "luaChon": [
+    "Kể ba mẹ ngay",
+    "Giấu một mình",
+    "Cố quên đi"
+   ],
+   "dung": "Kể ba mẹ ngay",
+   "goiY": "Lời hứa thứ năm là gì?",
+   "khen": "Đúng rồi! Ba mẹ luôn lắng nghe con."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử đủ 30 vụ án! Chúc mừng Thám Tử Vàng!"
+}

@@ -1,0 +1,361 @@
+{
+ "truyen": "traidat",
+ "chuong": "td05",
+ "so": 5,
+ "ten": "Cơn mưa dài và đại dương đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 4 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thời gian trôi thật lâu. Cánh cổng đưa cả nhóm tới một nơi mới."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng hồ chỉ: cách đây khoảng bốn tỉ năm. Trái Đất đã nguội đi nhiều."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đá không còn đỏ rực nữa rồi! Chỉ còn vài vết nứt cam thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ, có khói trắng bốc lên từ mặt đất kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là hơi nước, không phải khói đâu. Đất còn ấm nên nước bốc hơi bay lên trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, hơi nước bay lên trời để làm gì thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hơi nước bay lên cao, gặp lạnh sẽ đọng lại thành mây. Xem tiếp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đá nguội rồi, nhưng chắc vẫn còn ấm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hơi nước trắng xoá bay lên trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hơi nước bay như làn khói!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mây dày che trời",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hơi nước bay lên mãi, đặc quánh thành những đám mây dày."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mây dày che kín cả bầu trời, tối sầm như sắp có mưa lớn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mây to quá! Mình có bị ướt không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, bong bóng bảo vệ giữ cho mình khô ráo mà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thích mưa lắm! Mong mưa rơi thật sớm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nghe thấy tiếng tí tách rồi kìa! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tách… tách… những giọt mưa đầu tiên bắt đầu rơi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hơi nước gặp lạnh sẽ thành mây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thích nghe tiếng mưa rơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có bong bóng thì mình không ướt."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cơn mưa rơi mãi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa rơi, mưa rơi, rơi mãi không ngừng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơn mưa này kéo dài rất, rất lâu, có thể hàng nghìn năm đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nước mưa trượt quanh bong bóng, tay tớ vẫn khô ráo này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mưa đẹp quá, mỗi giọt lấp lánh như sao nhỏ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mưa lâu thế thì nước đi đâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn kìa, nước chảy xuống chỗ trũng và đọng lại thành vũng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vũng nước càng lúc càng to này!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giọt mưa rơi tí tách xuống đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vũng nước to dần lên rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tay tớ vẫn khô ráo nè!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đại dương đầu tiên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước mưa chảy từ khắp nơi, đổ dồn về chỗ trũng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vũng nước thành hồ, hồ thành biển, biển thành đại dương."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là đại dương đầu tiên của Trái Đất đó, các cậu ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, nước xanh biếc mênh mông! Đẹp quá, Doraemon ơi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cho tớ xuống bơi một vòng được không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không được đâu, Nobita. Chỉ nhìn, không chạm, nhớ quy tắc chứ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhìn từ xa vẫn đẹp mà! Sóng cuộn trắng xoá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đại dương đầu tiên xanh biếc!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ ngắm thôi, không chạm đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đại dương chứa nước mưa của bao năm."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Biển mặn dần",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mưa rơi xuống đá, nước chảy qua đá và mang theo muối."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Muối trong đá tan ra, trôi theo nước về biển. Biển mặn dần lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vì vậy nước biển mới mặn chát! Hồi đi chơi biển, tớ nếm thử rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ra là muối từ đá tan ra hả? Hay quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Biển có muối, có sóng, có nắng…"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ còn thiếu các bạn nhỏ sống trong biển thôi! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chuyến sau, mình sẽ gặp sự sống đầu tiên đang đợi trong biển đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Nước mưa gom lại thành đại dương."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Những hạt trắng này là muối từ đá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước biển mặn dần theo năm tháng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Biển mặn là do muối đó nha!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nước mưa gom lại thành gì?",
+   "luaChon": [
+    "Đại dương",
+    "Sa mạc",
+    "Núi lửa"
+   ],
+   "dung": "Đại dương",
+   "goiY": "Nước chảy xuống chỗ trũng, thành vũng rồi thành gì?",
+   "khen": "Đúng rồi! Nước mưa gom lại thành đại dương."
+  },
+  {
+   "cauHoi": "Vì sao nước biển mặn?",
+   "luaChon": [
+    "Muối từ đá tan ra",
+    "Có nhiều đường",
+    "Có nhiều bột"
+   ],
+   "dung": "Muối từ đá tan ra",
+   "goiY": "Doraemon nói nước chảy qua đá mang theo gì?",
+   "khen": "Giỏi quá! Muối từ đá tan ra làm biển mặn."
+  },
+  {
+   "cauHoi": "Hơi nước bay lên cao thành gì?",
+   "luaChon": [
+    "Mây",
+    "Đá",
+    "Cát"
+   ],
+   "dung": "Mây",
+   "goiY": "Hơi nước gặp lạnh đọng lại thành đám trắng trên trời.",
+   "khen": "Chính xác! Hơi nước đọng lại thành mây."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đại dương đầu tiên!"
+}

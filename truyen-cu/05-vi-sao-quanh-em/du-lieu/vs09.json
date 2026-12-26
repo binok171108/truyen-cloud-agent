@@ -1,0 +1,334 @@
+{
+ "truyen": "visao",
+ "chuong": "vs09",
+ "so": 9,
+ "ten": "Nước nóng dưới chân núi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Suối nước nóng ở Nhật",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ chín bay lên ngôi đền trên đồi. Nobita đang kể chuyện đi chơi Nhật Bản."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ở Nhật, tớ được tắm suối nước nóng giữa núi. Nước ấm sực luôn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai đun nước suối vậy Nobita? Chắc phải có cái bếp to lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng không biết! Doraemon ơi, ai đun nước suối vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không có bếp nào cả. Người đun nước suối là lòng đất đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang sổ này hỏi đúng câu đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thùng gỗ tắm suối nước nóng của tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lòng đất ấm lắm đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ chín đây rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dưới đất rất nóng",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Càng đi sâu xuống dưới đất thì càng nóng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở vài nơi, đá nóng tới mức chảy lỏng ra, gọi là magma."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Magma đỏ rực như nước cam nóng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Magma và khí nóng tìm khe nứt trong đá để len dần lên trên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống kem đánh răng bị bóp trồi lên miệng ống!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Magma nằm sâu dưới đất đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nóng quá, nóng quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đá mà cũng chảy được!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Núi lửa",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khi magma trào ra ngoài mặt đất, ta có núi lửa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có núi lửa cho dung nham đỏ chảy thành dòng. Có núi lửa phun ra rất nhiều tro bụi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dung nham nguội đi thì thành gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dung nham nguội đi, đông cứng thành đá mới. Như viên đá đen có nhiều lỗ nhỏ này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy núi lửa làm ra đá mới cho Trái Đất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhớ nhé: núi lửa thật chỉ ngắm từ xa, theo lối an toàn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mô hình thôi, núi lửa thật rất nóng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Viên đá này từng là dung nham đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đá mới ra đời!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Suối nóng và mạch phun",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước mưa thấm sâu xuống đất, gặp đá nóng thì nóng lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước nóng trồi ngược lên mặt đất, thành suối nước nóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một cột nước trắng phun vọt lên cao, rồi lại hạ xuống!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ồ! Suối biết phun nước nữa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là mạch phun. Nước nóng dồn lại dưới đất, đủ sức thì phun vọt lên theo từng đợt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy suối nước nóng được sưởi bằng đá nóng dưới đất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mạch phun sắp phun nữa đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hơi nước bốc lên trắng xóa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phụt! Lên cao rồi!"
+    }
+   ],
+   "phim": [
+    "phim/ep09-the-gioi-nong-duoi-mat-dat.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ chín",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao trước cổng đền đỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Hơi nóng trong lòng đất sưởi nước suối."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ chín hiện lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở suối nóng, mình chỉ đi theo lối an toàn. Có chỗ nước nóng bỏng đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần sau tớ sẽ đọc biển chỉ dẫn trước khi xuống tắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang tiếp theo bay về phố cổ Hội An rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba Mẹ đang ở Hội An! Mình đi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín tem rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tạm biệt Cốm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đi Hội An vui nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Suối nước nóng được sưởi bằng gì?",
+   "luaChon": [
+    "Đá nóng dưới đất",
+    "Bếp lửa",
+    "Nắng trưa"
+   ],
+   "dung": "Đá nóng dưới đất",
+   "goiY": "Doraemon nói ai đun nước suối?",
+   "khen": "Đúng rồi! Đá nóng dưới đất sưởi nước suối."
+  },
+  {
+   "cauHoi": "Đá nóng chảy dưới đất gọi là gì?",
+   "luaChon": [
+    "Magma",
+    "Cát",
+    "Băng"
+   ],
+   "dung": "Magma",
+   "goiY": "Phần màu cam trong mô hình gọi là gì?",
+   "khen": "Giỏi quá! Đá nóng chảy gọi là magma."
+  },
+  {
+   "cauHoi": "Dung nham nguội đi thành gì?",
+   "luaChon": [
+    "Đá mới",
+    "Nước",
+    "Mây"
+   ],
+   "dung": "Đá mới",
+   "goiY": "Viên đá đen có lỗ nhỏ từ đâu ra?",
+   "khen": "Đúng rồi! Dung nham nguội thành đá mới."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Suối nước nóng!"
+}

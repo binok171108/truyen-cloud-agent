@@ -1,0 +1,385 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn10",
+ "so": 10,
+ "ten": "Cái Khó Ló Cái Khôn",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Cái khó ló cái khôn': gặp khó khăn thì nghĩ ra cách hay. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Gàu rơi xuống hố nông, không phải giếng sâu.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Giếng làng trang trại",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười rơi xuống giếng làng ở trang trại Peppa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "George làm rơi cái gàu xuống hố nông bên giếng."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Ôi, gàu nhà em rơi rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Đừng lo, mình nghĩ cách nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quai gàu thò lên một chút kìa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Với tay không tới. Phải làm sao?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Gàu của em đó."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Mình nghĩ ra cách mà."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cành cây và sợi dây",
+   "loi": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tay mình ngắn quá, không với tới."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em thử lấy cành cây nhé?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên hàng rào có một cành cây và sợi dây gai."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cái khó ló cái khôn! Nghĩ thêm cách nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghép cành với dây thành gậy móc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gậy móc nghe hay đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cành cây khá dài đó."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Sợi dây gai chắc lắm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ghép gậy, móc gàu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cành cây, dây gai và cái gàu nằm gần giếng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ghép cành với dây, rồi móc gàu lên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cành và dây thành gậy móc. Cốm móc quai gàu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gàu nhấc lên khỏi hố nông. Hạt giống sáng lên!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cảm ơn mọi người, gàu về rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Nghĩ ra cách hay thật!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gậy móc mới ghép."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Gàu lên rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ghép cành với dây, rồi móc gàu!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chưa đúng chỗ. Thử lại nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cành và dây ghép thành gậy móc."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Gàu lên khỏi hố rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nghĩ ba cách",
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em không mở được hộp bánh!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Dừng lại nào. Mình nghĩ ba cách."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cách một: xoay nắp. Cách hai: kéo nhẹ."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cách ba: nhờ người lớn giúp."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Mở được rồi! Em nghĩ cách giỏi chưa?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Gặp khó thì dừng, nghĩ ba cách nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Dừng lại, nghĩ ba cách."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em mở được rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào hai ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười hạt đã về. Còn hai mươi hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm gặp khó biết dừng lại nghĩ cách!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới phòng thủ công nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Cái ___ ló cái ___",
+     "oTrong": [
+      {
+       "the": [
+        "khó",
+        "vui"
+       ],
+       "dung": "khó"
+      },
+      {
+       "the": [
+        "khôn",
+        "đẹp"
+       ],
+       "dung": "khôn"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Khó thì ló ra điều gì hay?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gàu rơi xuống hố, Cốm làm gì?",
+   "luaChon": [
+    "Ghép gậy móc",
+    "Khóc to",
+    "Bỏ đi"
+   ],
+   "dung": "Ghép gậy móc",
+   "goiY": "Cành với dây ghép thành gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Gặp khó, mình nghĩ mấy cách?",
+   "luaChon": [
+    "Ba cách",
+    "Không cách nào",
+    "Một cách"
+   ],
+   "dung": "Ba cách",
+   "goiY": "Peppa bảo nghĩ mấy cách?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Cái khó ló cái khôn!"
+}

@@ -1,0 +1,412 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt05",
+ "so": 5,
+ "ten": "Giacóp và chiếc thang",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "giacop",
+   "ten": "Giacóp"
+  },
+  {
+   "ma": "nguoiay",
+   "ten": "Người ấy"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Hai anh em sinh đôi",
+   "nguon": "khung truyện; St 25,24-34",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trưa Chúa Nhật, cả nhà ăn cơm xong. Cốm mở trang giấy thứ năm bên bàn ăn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này có hai anh em giống nhau như đúc!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Họ là anh em sinh đôi, con trai ông Isaác và bà Rêbecca."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh ra trước, tên là Êsau. Em ra sau, tay nắm gót chân anh, tên là Giacóp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau giỏi đi săn, hay rong ruổi ngoài đồng. Giacóp thì hiền lành, ở trong lều."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, Êsau từ ngoài đồng về, mệt lả. Giacóp đang nấu cháo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau xin ăn. Giacóp bảo: anh hãy bán quyền con trưởng cho em trước đã."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Quyền con trưởng là phần quý của người anh cả trong nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau đồng ý bán. Anh ăn uống xong rồi đứng dậy bỏ đi, chẳng nghĩ gì đến quyền ấy nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau mệt lả, bán quyền con trưởng để đổi lấy cháo đậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau ra trước, Giacóp ra sau, tay nắm gót anh."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Anh em ruột phải biết thương nhau, con nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Giacóp trốn đi",
+   "nguon": "St 27,1-4.15-29.41-45",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Isaác già rồi, mắt loà không thấy nữa. Ông muốn chúc phúc cho Êsau, con cả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Rêbecca nghe được, liền lo cho Giacóp đến gặp cha trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp mặc áo của Êsau và nói mình là Êsau. Ông Isaác không nhận ra, và chúc phúc cho cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau biết chuyện thì giận lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Rêbecca lo cho Giacóp, nên bảo cậu đi trốn sang nhà bác Laban ở xa."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Giacóp nói dối cha, như vậy là sai phải không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ con, nói dối là sai. Nhưng Chúa vẫn không bỏ Giacóp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp mặc áo của Êsau, nói mình là Êsau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Isaác già rồi, mắt loà không thấy nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp rời nhà, đi một quãng đường rất xa."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Giấc mơ chiếc thang",
+   "nguon": "St 28,10-17",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mặt trời lặn, Giacóp dừng lại nghỉ đêm. Cậu lấy một hòn đá làm gối, rồi ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cậu mơ thấy một chiếc thang dựng dưới đất, đầu thang chạm tới trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các sứ thần của Thiên Chúa đi lên đi xuống trên chiếc thang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đức Chúa đứng bên trên và phán với Giacóp."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta là Thiên Chúa của ông Ápraham và ông Isaác."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Này Ta ở với con. Con đi bất cứ nơi nào, Ta sẽ giữ gìn con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp tỉnh giấc, phát sợ."
+    },
+    {
+     "ai": "giacop",
+     "ten": "Giacóp",
+     "loi": "Quả thật, có Đức Chúa ở nơi này mà tôi không biết!"
+    },
+    {
+     "ai": "giacop",
+     "ten": "Giacóp",
+     "loi": "Đây là nhà của Thiên Chúa, là cửa trời."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc thang dựng dưới đất, đầu thang chạm tới trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các sứ thần đi lên đi xuống trên chiếc thang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp lấy một hòn đá làm gối nằm ngủ."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tên mới: Ítraen",
+   "nguon": "St 32,23-33",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều năm sau, Giacóp trên đường về quê, cùng gia đình và đàn gia súc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm nọ, ông đưa mọi người qua sông, rồi ở lại một mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có một người đến vật lộn với ông cho đến lúc rạng đông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp không chịu buông. Ông xin người ấy chúc phúc cho mình."
+    },
+    {
+     "ai": "nguoiay",
+     "ten": "Người ấy",
+     "loi": "Người ta sẽ không gọi con là Giacóp nữa, mà là Ítraen."
+    },
+    {
+     "ai": "nguoiay",
+     "ten": "Người ấy",
+     "loi": "Vì con đã đấu với Thiên Chúa và với người ta, và con đã thắng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ấy chúc phúc cho ông. Giacóp đi khập khiễng vì bị trật xương hông."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ítraen là gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là tên mới của Giacóp. Con cháu ông sau này gọi là dân Ítraen."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm ấy, Giacóp ở lại một mình bên bờ sông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuộc vật lộn kéo dài đến rạng đông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp đi khập khiễng vì bị trật xương hông."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hai anh em làm lành",
+   "nguon": "St 33,1-4.10; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp ngước mắt lên. Êsau đang đi tới, có nhiều người đi cùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giacóp đi lên trước, cúi xuống đất lạy anh bảy lần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng Êsau chạy lại đón em, ôm chầm lấy em, hôn em. Hai anh em cùng khóc."
+    },
+    {
+     "ai": "giacop",
+     "ten": "Giacóp",
+     "loi": "Thấy mặt anh, em như thấy mặt Thiên Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Êsau không còn giận Giacóp nữa hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ, họ làm lành rồi. Cốm nhớ nói \"xin lỗi\" và \"con tha cho bạn\" nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin giúp con làm lành với bạn khi con giận."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang kế có hình một chiếc áo thật đẹp!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êsau chạy đến ôm em và hôn em."
+    },
+    {
+     "ai": "giacop",
+     "ten": "Giacóp",
+     "loi": "Thấy mặt anh, em như thấy mặt Thiên Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con sẽ nói \"xin lỗi\" khi con làm bạn buồn."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Êsau bán cho Giacóp thứ gì?",
+   "luaChon": [
+    "Chiếc áo",
+    "Con chiên",
+    "Quyền con trưởng"
+   ],
+   "dung": "Quyền con trưởng",
+   "goiY": "Mẹ nói đó là phần quý của anh cả.",
+   "khen": "Đúng rồi! Êsau bán quyền con trưởng."
+  },
+  {
+   "cauHoi": "Giacóp mơ thấy gì?",
+   "luaChon": [
+    "Chiếc thang",
+    "Con cá lớn",
+    "Cái giếng"
+   ],
+   "dung": "Chiếc thang",
+   "goiY": "Đầu nó chạm tới trời.",
+   "khen": "Giỏi quá! Giacóp mơ thấy chiếc thang."
+  },
+  {
+   "cauHoi": "Giacóp gối đầu bằng gì?",
+   "luaChon": [
+    "Cái gối",
+    "Hòn đá",
+    "Quả bóng"
+   ],
+   "dung": "Hòn đá",
+   "goiY": "Cậu lấy một vật cứng dưới đất.",
+   "khen": "Đúng rồi! Giacóp gối đầu bằng hòn đá."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chiếc thang!"
+}

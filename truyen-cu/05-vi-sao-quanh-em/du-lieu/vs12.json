@@ -1,0 +1,359 @@
+{
+ "truyen": "visao",
+ "chuong": "vs12",
+ "so": 12,
+ "ten": "Ong và bông hoa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "fairy",
+   "ten": "Kitty Fairy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đồng hoa giấc mơ, dưới một cây to",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Theo chú ong, trang Sổ Vì Sao bay tới Đồng hoa giấc mơ. Kitty Fairy đang tưới hoa dưới một cây to."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Chào Cốm! Cây này là nhà của rất nhiều bạn đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kitty Fairy ơi, đó là nhà của những ai vậy?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Dưới rễ có giun đào đất. Trên thân, kiến bò lên bò xuống, Cốm ạ."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Trên lá có sâu ăn lá. Trên tán cây có chim làm tổ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một cây mà nuôi cả một xóm! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế các bạn ấy có giúp lại cây không, Kitty Fairy?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Có chứ! Mình đi xem các bạn ong làm gì nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Lá cây che nắng cho các bạn nhỏ bên dưới."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Tớ chăm vườn hoa này mỗi ngày!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có tiếng chim hót trên tán cây kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Giữa đồng hoa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa đồng, một bông hoa vàng nở to. Một chú ong bay vù tới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kitty Fairy ơi, ong vào hoa làm gì thế?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Trong hoa có mật ngọt. Ong tới hút mật đấy, Cốm ạ."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Lúc ong chui vào, phấn hoa vàng dính đầy người ong."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ong bay sang bông hoa khác, mang theo phấn hoa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, ong đưa phấn hoa từ hoa này sang hoa kia!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Đúng rồi! Có phấn hoa, hoa mới kết quả, kết hạt được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn bướm cũng giúp hoa như thế đấy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phấn hoa vàng như bột nghệ!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Ong là bạn thân của hoa đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vo ve, vo ve!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Thùng ong ở bìa đồng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở bìa đồng có mấy thùng ong. Kitty Fairy đưa ra một khung tổ cho cả nhóm xem."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Mình chỉ đứng xa nhìn thôi, không chọc ong nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tổ ong có nhiều ô nhỏ xếp sát nhau quá!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Ong mang mật hoa về, cất vào các ô sáp này, Cốm ạ."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Mật hoa còn nhiều nước lắm. Ong quạt cánh cho nước bay bớt đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mật đặc lại thành mật ong. Ong đóng nắp sáp lên ô cho mật khỏi hỏng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Các bạn ong chăm chỉ ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Mật ong vàng óng, thơm mùi hoa."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Ong chỉ đốt khi bị chọc phá thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ đứng xa, không làm ong sợ!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đồng hoa lộng gió bên suối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió thổi qua đồng hoa. Những hạt nhỏ bay lên trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kitty Fairy ơi, hạt bay đi đâu thế?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Hạt bồ công anh có túm lông như chiếc dù, bay theo gió thật xa."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Quả ké có gai móc, bám vào lông thú để đi nhờ, Cốm ạ."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Chim ăn quả mọng rồi thả hạt ở nơi khác. Quả dừa thì trôi theo nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế hạt nào cũng mọc thành cây hết hả?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Không đâu, Cốm. Chỉ hạt rơi đúng chỗ có đất, nước và nắng mới mọc được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi hạt một chuyến phiêu lưu! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phù! Hạt bồ công anh bay mất rồi!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Gió là người đưa thư của hạt đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng muốn bay theo gió!"
+    }
+   ],
+   "phim": [
+    "phim/ep12-cay-nuoi-muon-loai.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đồng hoa lúc chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, lá vàng rụng dưới gốc cây."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Lá rụng mục ra thành chất bổ nuôi đất. Rễ cây lại hút chất bổ ấy, Cốm ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế là cây nuôi muôn loài, muôn loài lại giúp cây!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Cây nuôi muôn loài, muôn loài giúp cây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang sổ sau rơi ở Khu vườn nhà Gabby đấy!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Mình đi cùng nhé! Ở đó có một bạn sâu đang chờ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thêm một con tem vàng nữa!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Hẹn gặp Cốm ở Khu vườn nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá vàng rơi như mưa sao!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ong giúp hoa làm gì?",
+   "luaChon": [
+    "Mang phấn để kết quả",
+    "Tưới nước cho hoa",
+    "Hái lá"
+   ],
+   "dung": "Mang phấn để kết quả",
+   "goiY": "Phấn hoa vàng dính trên người ong.",
+   "khen": "Giỏi quá! Ong mang phấn giúp hoa kết quả."
+  },
+  {
+   "cauHoi": "Hạt bồ công anh đi xa nhờ gì?",
+   "luaChon": [
+    "Nhờ gió",
+    "Nhờ bánh xe",
+    "Nhờ đào đất"
+   ],
+   "dung": "Nhờ gió",
+   "goiY": "Hạt có túm lông như chiếc dù.",
+   "khen": "Đúng rồi! Gió đưa hạt bồ công anh đi xa."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ong và bông hoa!"
+}

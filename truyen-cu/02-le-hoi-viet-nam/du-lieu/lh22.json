@@ -1,0 +1,415 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh22",
+ "so": 22,
+ "ten": "Sinh nhật Ba",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ Catnip"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Điều bất ngờ cho Ba",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 17 tháng 11, Ba đã đi làm từ sớm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, hôm nay là ngày gì vậy ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay là sinh nhật Ba đấy con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sinh nhật Ba! Mình tặng Ba gì bây giờ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình cùng chuẩn bị một điều bất ngờ cho Ba nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ viết ba việc cần làm lên tấm bảng kế hoạch."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Một là làm bánh quy, hai là làm quà, ba là hát tặng Ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm biết hát mà! Cốm sẽ hát tặng Ba!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con đã có ba tầng lá rồi, đẹp ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bảng ghi ba việc cho ngày của Ba."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông cao hơn hồi đầu năm nhiều rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bánh quy ngôi sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bếp, Mẹ và Cốm cùng làm bánh quy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cán bột thật mỏng, còn con cắt hình nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ cắt hình ngôi sao tặng Ba!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cái khuôn này giống tớ quá! Hi hi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một, hai, ba... sáu ngôi sao bột màu vàng nhạt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ cho khay bánh vào lò, chẳng mấy chốc mùi bánh đã thơm lừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ting! Những chiếc bánh quy vàng ươm đã ra lò."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thơm quá! Cho tớ nếm một cái được không?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đợi bánh nguội đã, kẻo nóng tay đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm đợi được mà. Bánh này để dành tặng Ba."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bột mịn, mềm như bông."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khuôn ngôi sao bằng sắt sáng bóng!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chiếc bàn gỗ này là Ba tự đóng đấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Món quà Cốm tự làm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm muốn tự tay làm một món quà tặng Ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba hay để bút lung tung. Cốm sẽ làm cho Ba một cái lọ cắm bút!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ý hay đấy! Con dùng cái vỏ hộp cũ này nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm dán giấy màu xanh quanh vỏ hộp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thêm một ngôi sao vàng giống tớ nữa nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Được chứ! Cốm vẽ một ngôi sao vàng thật to."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xong rồi! Một chiếc lọ cắm bút màu xanh, có ngôi sao vàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Món quà tự tay làm chứa đựng cả tình thương của con đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm hồi hộp quá, mong Ba về nhà!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vỏ hộp cũ vẫn dùng lại được đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giấy xanh, vàng, hồng đẹp ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lọ này đựng được cả hộp bút luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cốm hát tặng Ba",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm sang phòng nhạc để tập hát tặng Ba."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Chào Cốm! Hôm nay em muốn hát bài gì nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm tự nghĩ ra một bài hát để tặng Ba."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Tuyệt quá! Em hát thử một câu xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, Ba ơi, con thương Ba nhiều lắm."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Giọng em trong veo như tiếng chuông vậy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Để tớ gõ nhịp cho Cốm nhé!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Nhớ hát chậm thôi, và nhìn vào mắt Ba khi hát nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ hát thật to, thật vui!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Phím trắng, phím đen kêu tinh tinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Micro làm giọng Cốm to hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bùm bùm! Loa kêu to ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ba về nhà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, Ba mở cửa bước vào nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúc mừng sinh nhật Ba!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ôi, Ba bất ngờ quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm trao cho Ba chiếc lọ cắm bút và đĩa bánh quy ngôi sao."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Quà con tự làm, Ba thích nhất đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đứng thẳng người, cất tiếng hát tặng Ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, Ba ơi, con thương Ba nhiều lắm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba cũng thương con và Mẹ nhiều lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ chiếc lọ cắm bút vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba ngày nữa là đến Ngày Nhà giáo Việt Nam!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh quy ngôi sao thơm mùi bơ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lọ bút có ngôi sao vàng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thông con xanh mướt ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cốm tự làm quà gì tặng Ba?",
+   "luaChon": [
+    "Lọ cắm bút",
+    "Con diều",
+    "Mũ len"
+   ],
+   "dung": "Lọ cắm bút",
+   "goiY": "Ba hay để bút lung tung đó. Cốm dán giấy màu xanh quanh một cái vỏ hộp cũ.",
+   "khen": "Đúng rồi! Cốm làm lọ cắm bút có ngôi sao vàng."
+  },
+  {
+   "cauHoi": "Mẹ và Cốm cắt bánh quy thành hình gì?",
+   "luaChon": [
+    "Ngôi sao",
+    "Con cá",
+    "Trái tim"
+   ],
+   "dung": "Ngôi sao",
+   "goiY": "Nhớ lúc Sao Ước reo lên: \"Cái khuôn này giống tớ quá!\"",
+   "khen": "Giỏi quá! Bánh quy ngôi sao vàng ươm tặng Ba."
+  },
+  {
+   "cauHoi": "Món quà tự tay làm có thêm điều gì?",
+   "luaChon": [
+    "Tình thương",
+    "Tiếng ồn",
+    "Giá tiền"
+   ],
+   "dung": "Tình thương",
+   "goiY": "Nhớ lời Mẹ khi lọ cắm bút làm xong: món quà tự tay làm chứa đựng cả… của con.",
+   "khen": "Đúng rồi! Quà tự tay làm chứa cả tình thương."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: lọ bút sao vàng của Ba!"
+}

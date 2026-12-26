@@ -1,0 +1,323 @@
+{
+ "truyen": "com",
+ "chuong": "ch01",
+ "so": 1,
+ "ten": "Tấm bản đồ trắng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật. Nắng tràn qua rèm cửa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cộc, cộc, cộc! Ai gõ cửa sổ thế nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, dậy đi! Tớ có quà này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước! Quà gì thế, cho tớ xem với!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một bác bạn già nhờ tớ mang đến."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác nào thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật! Bác dặn tớ không được kể."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giường êm quá, tớ muốn nhảy lên!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gấu bông ơi, chào buổi sáng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bóng bay hồng đung đưa nè!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, lông chim của ai nhỉ?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cởi nơ. Cuộn giấy từ từ trải ra…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, bản đồ trắng tinh, chẳng có gì cả!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đây là Bản Đồ Kỳ Thú đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cậu đến đâu giúp bạn, bản đồ vẽ nơi đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thật á? Tớ muốn bản đồ kín hết!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhưng đi đâu trước? Tớ chưa biết đường."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi ba cậu thử xem!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gấu bông cũng muốn đi cùng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bóng bay tím bay lơ lửng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sách của tớ toàn truyện hay!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ôm bản đồ, chạy ào xuống bếp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, đường nào tới nhà các bạn ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con xem chiếc la bàn của ba này."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Kim đỏ luôn chỉ hướng Bắc."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bắc ở trên, Nam ở dưới."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đông bên phải, Tây bên trái."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhà Gabby ở hướng Đông đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hướng Đông! Con đi ngay đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vèo! Cốm chạy vụt ra cửa, quên chào mẹ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ấm nóng đấy, con đừng chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba quả ngon!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tủ lạnh có sữa cho con đấy."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ra tới cổng, Cốm nghe tiếng mẹ gọi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, con đi đâu thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, cậu chưa báo mẹ à?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, con quên mất! Con xin lỗi mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con sang nhà Gabby chơi, được không mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Được con. Đi đâu cũng nhớ báo mẹ nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con nhớ rồi ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ ôm Cốm thật chặt, rồi vẫy tay chào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng tấm bản đồ sáng lên lấp lánh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nét mực tự vẽ ngôi nhà nhỏ của Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nơi đầu tiên là nhà cậu đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi thôi! Sang nhà Gabby nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhà mình đây, đi nhớ về nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây xanh rì rào trong gió!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá cây xào xạc, nghe vui tai!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trước khi đi chơi, Cốm cần làm gì?",
+   "luaChon": [
+    "Báo cho ba mẹ biết",
+    "Chạy đi thật nhanh",
+    "Đợi trời tối"
+   ],
+   "dung": "Báo cho ba mẹ biết",
+   "goiY": "Mẹ dặn Cốm điều gì nhỉ?",
+   "khen": "Đúng rồi! Đi đâu cũng báo mẹ."
+  },
+  {
+   "cauHoi": "Kim đỏ của la bàn chỉ hướng nào?",
+   "luaChon": [
+    "Bắc",
+    "Nam",
+    "Đông"
+   ],
+   "dung": "Bắc",
+   "goiY": "Ba bảo kim đỏ luôn chỉ hướng gì?",
+   "khen": "Giỏi quá! Kim đỏ chỉ hướng Bắc."
+  }
+ ],
+ "cauKet": "Nơi đầu tiên trên bản đồ: Nhà Cốm!"
+}

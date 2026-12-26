@@ -1,0 +1,335 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct03",
+ "so": 3,
+ "ten": "Dòng Sông Nước Bọt",
+ "ghiChuNguon": "KidsHealth \"Taste\" (5 vị ngọt, mặn, chua, đắng, umami; mọi vùng lưỡi nếm đủ 5 vị; nước bọt hoà tan thức ăn để nụ vị giác nếm được; mũi giúp nếm).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Món ăn không có vị",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay vào bếp nhà Gabby, đậu cạnh tủ lạnh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey bày một khay món nếm thử: chuối, muối vừng, chanh, mướp đắng và nước dùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ăn vội từng miếng, nhai hai cái là nuốt ngay."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cakey ơi, sao món nào tớ cũng thấy nhạt thế nhỉ?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Nhạt á? Nobita ơi, tớ nêm vừa lắm mà!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem lưỡi Nobita đi! Cakey đi cùng nhé?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi! Tớ há miệng đây. A…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Năm đĩa, năm vị khác nhau đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ đậu cạnh tủ lạnh!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ mê nấu ăn nhất trên đời!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dòng sông nước bọt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu đáp xuống mặt lưỡi hồng. Một dòng nước trong chảy róc rách quanh tàu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, dòng sông này ở đâu ra vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là nước bọt, Sao Ước ạ. Nước bọt làm thức ăn mềm ra, dễ nuốt hơn."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Ơ, trên lưỡi có những cụm nhỏ xíu như cây nấm kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là nụ vị giác. Nước bọt hoà tan thức ăn, nụ vị giác mới nếm được vị."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, Nobita nhai vội quá, thức ăn chưa kịp tan trong nước bọt!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nụ vị giác nhỏ xíu, nếm được vị!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu êm trên mặt lưỡi."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Nước bọt giúp món ăn mềm ra!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Năm vị trên lưỡi",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lưỡi nếm được năm vị: ngọt, mặn, chua, đắng và vị ngọt thịt."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Vị ngọt thịt là vị của nước dùng ninh xương, tớ hay nấu lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thế đầu lưỡi nếm vị ngọt, cuống lưỡi nếm vị đắng, đúng không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, Sao Ước! Chỗ nào trên lưỡi cũng nếm được đủ năm vị."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy mình chỉ cần nhai chậm, để món ăn đi khắp lưỡi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey gật đầu thật mạnh, chiếc mũ đầu bếp rung rinh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Ngọt, mặn, chua, đắng, ngọt thịt!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả lưỡi đều nếm được năm vị!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nhầm rồi, hì hì!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nhai chậm, nếm kỹ",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nhai chậm một miếng táo nhé! Đếm tới mười rồi mới nuốt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Một, hai, ba… tớ nhai thật chậm đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Miếng táo nát dần, hoà vào dòng nước bọt, chảy khắp mặt lưỡi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các nụ vị giác sáng lên lấp lánh, từng cụm một."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ôi, táo ngọt quá! Lại hơi chua chua nữa!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Đó, tớ nói rồi mà! Món ngon phải nhai chậm mới thấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Táo vừa ngọt vừa chua đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang đếm tới mười nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nụ vị giác sáng lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mũi cũng giúp nếm",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn một bí mật nữa: cái mũi cũng giúp mình nếm. Mùi thơm bay lên mũi khi mình nhai."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hèn gì lúc nghẹt mũi, ăn gì cũng thấy nhạt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại, đứng giữa bếp nhà Gabby."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cakey ơi, món nào cũng ngon hết! Cảm ơn cậu nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Nhai chậm, lưỡi nếm đủ năm vị."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt ra công viên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hết một giờ rồi, mình ra thôi!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Lần sau tớ nấu cho cả đội nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cái mũi cũng biết nếm, hay ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lưỡi nếm được mấy vị?",
+   "luaChon": [
+    "Năm vị",
+    "Một vị",
+    "Mười vị"
+   ],
+   "dung": "Năm vị",
+   "goiY": "Ngọt, mặn, chua, đắng và…",
+   "khen": "Đúng rồi! Lưỡi nếm được năm vị."
+  },
+  {
+   "cauHoi": "Muốn thấy món ăn ngon, em làm gì?",
+   "luaChon": [
+    "Nhai thật chậm",
+    "Nuốt thật nhanh",
+    "Uống nước ngọt"
+   ],
+   "dung": "Nhai thật chậm",
+   "goiY": "Nobita đếm tới mười rồi mới nuốt.",
+   "khen": "Giỏi quá! Nhai chậm thì nếm kỹ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cái lưỡi!"
+}

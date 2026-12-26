@@ -1,0 +1,390 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn29",
+ "so": 29,
+ "ten": "Học Ăn, Học Nói, Học Gói, Học Mở",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Học ăn, học nói, học gói, học mở': việc gì cũng phải học, từ cách ăn nói đến cách làm việc, cư xử cho lễ phép. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). KIỂM LẠI nghĩa trước khi thu giọng.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "mot",
+   "ten": "Bé Mọt Giấy"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân đá trên đỉnh núi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi chín rơi xuống sân đá trên đỉnh núi sau trường."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Tớ là Bé Mọt Giấy! Tớ biết hết thành ngữ, cậu có biết không?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cậu thách bọn tớ à? Thú vị đó!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mình thử xem nào, Cốm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm dưới năm bức tranh kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhận lời thách đố!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Tớ thách các cậu đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Năm bức tranh nhỏ."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Năm bức tranh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm bức tranh nằm thành hàng, mỗi bức một chuyện."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Nối mỗi tranh với một thành ngữ. Sai thì cứ thử lại!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tranh bạn khóc hợp với câu nào nhỉ?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Nối từng cặp nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhớ lại năm chương đã đọc nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nối từng thẻ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nhớ câu diều!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nối tranh với thành ngữ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm thẻ thành ngữ chờ được nối với năm bức tranh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kéo từng thẻ tới đúng tranh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả năm cặp đều đúng. Năm bức tranh sáng lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống dưới bức tranh cuối sáng lên."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Cậu nối đúng hết! Tớ phục cậu lăn quay!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm nhớ giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Năm tranh đều sáng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo thẻ thành ngữ tới đúng tranh nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Thẻ này chưa hợp tranh. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Tranh nào kể chuyện nào?"
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Năm cặp đúng hết rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nói đúng chỗ, đúng lúc",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Học ăn, học nói, học gói, học mở. Việc gì cũng phải học dần."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn khóc mà tớ nói câu về diều thì sai chỗ rồi!"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đúng. Biết thành ngữ còn phải nói đúng chỗ, đúng lúc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu sẽ nói nhẹ và đúng chuyện, không khoe ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nói đúng lúc, bạn mới vui!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ nói đúng chỗ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Nói đúng chỗ, đúng lúc."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nhớ rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi chín mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi chín hạt đã về. Còn một hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm nhớ và dùng đúng, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới Hội Thơ, nơi treo đèn lồng đỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi chín lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi chín hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Học ăn, học ___, học gói, học ___",
+     "oTrong": [
+      {
+       "the": [
+        "nói",
+        "hát",
+        "chạy"
+       ],
+       "dung": "nói"
+      },
+      {
+       "the": [
+        "đóng",
+        "mở",
+        "ngủ"
+       ],
+       "dung": "mở"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Việc gì cũng phải học."
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Học ăn, học nói nghĩa là gì?",
+   "luaChon": [
+    "Việc gì cũng phải học",
+    "Chỉ học ăn",
+    "Không cần học"
+   ],
+   "dung": "Việc gì cũng phải học",
+   "goiY": "Bác Cú nói gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Nói thành ngữ, Cốm cần gì?",
+   "luaChon": [
+    "Đúng chỗ, đúng lúc",
+    "Nói thật to",
+    "Nói thật nhanh"
+   ],
+   "dung": "Đúng chỗ, đúng lúc",
+   "goiY": "Nobita nói sai chỗ nào?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Học ăn, học nói, học gói, học mở!"
+}

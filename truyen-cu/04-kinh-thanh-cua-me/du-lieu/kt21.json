@@ -1,0 +1,433 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt21",
+ "so": 21,
+ "ten": "Bài giảng trên núi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "ba_v",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chúa ngồi dạy trên núi",
+   "nguon": "khung truyện; Mt 5,1-3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay Cốm mang về một trang giấy thơm mùi hoa dại."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để Ba đọc cho. Trang này kể Chúa Giêsu dạy người ta trên núi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thấy đám đông, Chúa Giêsu lên núi và ngồi xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ đến gần bên, và Người mở miệng dạy họ:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai có tâm hồn nghèo khó,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "vì Nước Trời là của họ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Phúc thay nghĩa là: ai như thế thật hạnh phúc."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tâm hồn nghèo khó là biết mình cần Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu lên núi và ngồi xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ đến gần bên Người."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai có tâm hồn nghèo khó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Các Mối Phúc",
+   "nguon": "Mt 5,4-9",
+   "loi": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai hiền lành, vì họ sẽ được Đất Hứa làm gia nghiệp."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai sầu khổ, vì họ sẽ được Thiên Chúa ủi an."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai khát khao nên người công chính,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "vì họ sẽ được Thiên Chúa cho thoả lòng."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai xót thương người, vì họ sẽ được Thiên Chúa xót thương."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai có tâm hồn trong sạch, vì họ sẽ được nhìn thấy Thiên Chúa."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai xây dựng hoà bình, vì họ sẽ được gọi là con Thiên Chúa."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Con muốn làm người xây dựng hoà bình!"
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Ừ. Hoà bình bắt đầu từ lúc con làm lành với bạn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai hiền lành."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai xót thương người."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay ai xây dựng hoà bình."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Muối và ánh sáng",
+   "nguon": "Mt 5,13-16",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu nói với các môn đệ:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chính anh em là muối cho đời."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chính anh em là ánh sáng cho trần gian."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Một thành xây trên núi không tài nào che giấu được."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chẳng ai thắp đèn rồi để dưới cái thùng, mà đặt trên đế,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "và đèn soi chiếu cho mọi người trong nhà."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cũng vậy, ánh sáng của anh em phải chiếu giãi trước mặt thiên hạ,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "để họ thấy những việc tốt đẹp anh em làm,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "mà tôn vinh Cha của anh em, Đấng ngự trên trời."
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Muối làm món ăn đậm đà. Ánh sáng giúp mọi người thấy đường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chính anh em là muối cho đời."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Một thành xây trên núi không tài nào che giấu được."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Đèn soi chiếu cho mọi người trong nhà."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Kinh Lạy Cha",
+   "nguon": "Mt 6,9-13",
+   "loi": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em hãy cầu nguyện như thế này:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha chúng con là Đấng ngự trên trời,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "xin làm cho danh thánh Cha vinh hiển,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "triều đại Cha mau đến, ý Cha thể hiện dưới đất cũng như trên trời."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Xin Cha cho chúng con hôm nay lương thực hằng ngày;"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "xin tha tội cho chúng con"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "như chúng con cũng tha cho những người có lỗi với chúng con;"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "xin đừng để chúng con sa chước cám dỗ,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "nhưng cứu chúng con cho khỏi sự dữ."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Kinh Lạy Cha nhà mình đọc mỗi tối là từ lời Chúa dạy đây con."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha chúng con là Đấng ngự trên trời."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Xin Cha cho chúng con hôm nay lương thực hằng ngày."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Xin tha tội cho chúng con như chúng con tha người khác."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chim trời và hoa huệ",
+   "nguon": "Mt 6,25-29; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu dạy các môn đệ đừng lo lắng chuyện ăn, chuyện mặc."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hãy xem chim trời: chúng không gieo, không gặt, không thu tích vào kho."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thế mà Cha anh em trên trời vẫn nuôi chúng."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em lại chẳng quý giá hơn chúng sao?"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hãy ngắm xem hoa huệ ngoài đồng: chúng không làm lụng, không kéo sợi."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ngay cả vua Salômôn, dù vinh hoa tột bậc,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "cũng không mặc đẹp bằng một bông hoa ấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con hay lo bài kiểm tra lắm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chúa biết con cần gì. Con cứ cố gắng, rồi cậy trông nơi Người."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau có cơn bão trên biển. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cha trên trời vẫn nuôi chim trời."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hoa huệ ngoài đồng không làm lụng, không kéo sợi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con tin Chúa biết con cần gì."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chúa Giêsu ngồi dạy ở đâu?",
+   "luaChon": [
+    "Bên bờ sông",
+    "Trên núi",
+    "Trong lớp"
+   ],
+   "dung": "Trên núi",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Chúa Giêsu dạy trên núi."
+  },
+  {
+   "cauHoi": "Loài nào không gieo không gặt mà vẫn được nuôi?",
+   "luaChon": [
+    "Chim trời",
+    "Cá biển",
+    "Gà nhà"
+   ],
+   "dung": "Chim trời",
+   "goiY": "Trang cuối có chim và hoa ngoài đồng.",
+   "khen": "Đúng rồi! Cha trên trời vẫn nuôi chim trời."
+  },
+  {
+   "cauHoi": "Chúa bảo môn đệ là ánh sáng và gì?",
+   "luaChon": [
+    "Đường",
+    "Nước",
+    "Muối"
+   ],
+   "dung": "Muối",
+   "goiY": "Con xem lại trang thứ ba nhé.",
+   "khen": "Đúng rồi! Anh em là muối cho đời."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Núi giảng dạy!"
+}

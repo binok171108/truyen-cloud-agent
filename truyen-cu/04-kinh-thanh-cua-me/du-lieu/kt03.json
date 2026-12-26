@@ -1,0 +1,404 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt03",
+ "so": 3,
+ "ten": "Ông Nôê và con tàu lớn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "sao_v",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ông Nôê đóng tàu",
+   "nguon": "khung truyện; St 6,5-9.13-14.22",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời mưa rả rích. Cốm ngồi cạnh Mẹ, cầm trang giấy mới vừa tìm thấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hình trên trang này là một con tàu thật lớn. Mẹ đọc cho con nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa thấy người ta làm nhiều điều xấu khắp mặt đất. Người buồn lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng có một người sống ngay lành, được Người thương. Đó là ông Nôê."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Nôê, con hãy làm cho mình một chiếc tàu bằng gỗ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con hãy lấy nhựa trám cả trong lẫn ngoài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Nôê làm đúng như Thiên Chúa đã truyền cho ông."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa rơi rả rích ngoài cửa sổ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Nôê sống ngay lành, được Thiên Chúa thương."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Nôê, con hãy làm cho mình một chiếc tàu bằng gỗ."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Muông thú vào tàu",
+   "nguon": "St 6,18-20; 7,1-16",
+   "loi": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con hãy vào tàu cùng vợ, các con trai và các nàng dâu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các loài thú và loài chim cũng đến với ông Nôê, từng đôi một, đực và cái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúng vào tàu để được giữ cho sống, như Thiên Chúa đã truyền."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tất cả đã vào hết. Chính Thiên Chúa đóng cửa tàu lại sau lưng ông."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Cả nhà ông Nôê và bao nhiêu con thú ở chung một tàu hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Thiên Chúa muốn giữ cho họ được an toàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi mưa đổ xuống đất, nước từ lòng đất trào lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước dâng cao dần, nâng chiếc tàu nổi lên trên mặt nước."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Muông thú vào tàu từng đôi, một đực một cái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chính Thiên Chúa đóng cửa tàu lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước dâng lên, nâng chiếc tàu nổi trên mặt nước."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nước rút dần",
+   "nguon": "St 7,17-20; 8,1-5.15-19",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước dâng cao, phủ lấp cả những ngọn núi cao nhất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con tàu lênh đênh trên mặt nước. Bên trong, ông Nôê và muông thú vẫn ở cùng nhau."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Họ có sợ không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Sách không kể con ạ. Nhưng Thiên Chúa không quên họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa nhớ đến ông Nôê. Người cho gió thổi ngang qua mặt đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước rút dần, rút dần. Con tàu đậu lại trên một ngọn núi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Nôê, con hãy ra khỏi tàu, và đưa mọi con vật ra với con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Nôê, gia đình ông và muôn thú lần lượt bước ra, đặt chân lên đất khô."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con tàu đậu lại trên một ngọn núi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cho gió thổi qua mặt đất, nước rút dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Muông thú lần lượt bước ra khỏi tàu."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cầu vồng giao ước",
+   "nguon": "St 8,8-12; 9,8-17",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong lúc còn ở trên tàu, ông Nôê thả một con bồ câu bay đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bồ câu không tìm được chỗ đậu, nên bay về lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đợi thêm rồi thả lần nữa. Buổi chiều, bồ câu về, ngậm một nhành ô liu tươi."
+    },
+    {
+     "ai": "sao_v",
+     "ten": "Sao Ước",
+     "loi": "Nhành ô liu tươi! Vậy là nước đã rút bớt rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về sau, Thiên Chúa lập một giao ước với ông Nôê và muôn loài."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Giao ước là một lời hứa thật chắc chắn, con ạ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta hứa: sẽ không còn nước hồng thuỷ nào huỷ diệt muôn loài nữa."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta gác cây cung của Ta lên mây, làm dấu cho lời hứa ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây cung ấy chính là cầu vồng. Người nhìn thấy nó sẽ nhớ lại lời hứa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bồ câu về, ngậm một nhành ô liu tươi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta gác cây cung lên mây, làm dấu cho lời hứa ấy."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Cầu vồng nhắc mình nhớ Thiên Chúa luôn giữ lời."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ngọn tháp Babel",
+   "nguon": "St 11,1-9; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuở ấy, cả thế giới chỉ nói một thứ tiếng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta đúc gạch, nung lửa, rồi bàn nhau xây một thành phố."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ muốn xây một cái tháp cao chọc trời, để làm cho tên mình lẫy lừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa xuống xem. Người làm cho tiếng nói của họ xáo trộn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không ai hiểu ai nữa, nên họ thôi không xây, rồi tản ra khắp mặt đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thành ấy được đặt tên là Babel."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, nếu người ta không hiểu nhau thì buồn lắm hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Nên mình phải biết lắng nghe nhau."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sắp tới, Thiên Chúa sẽ gọi một người tên là Ápraham."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, nhờ cầu vồng, con nhớ Chúa luôn giữ lời. Amen."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ muốn xây một cái tháp cao chọc trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta đúc gạch và nung lửa để xây thành."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con sẽ ráng lắng nghe bạn nói."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ông Nôê đóng tàu bằng gì?",
+   "luaChon": [
+    "Sắt",
+    "Giấy",
+    "Gỗ"
+   ],
+   "dung": "Gỗ",
+   "goiY": "Chúa dặn làm tàu bằng một loại vật liệu.",
+   "khen": "Đúng rồi! Tàu của ông Nôê làm bằng gỗ."
+  },
+  {
+   "cauHoi": "Ai đóng cửa tàu lại?",
+   "luaChon": [
+    "Ông Nôê",
+    "Chính Thiên Chúa",
+    "Con voi"
+   ],
+   "dung": "Chính Thiên Chúa",
+   "goiY": "Trang hai kể: có một Đấng đóng cửa.",
+   "khen": "Giỏi quá! Chính Thiên Chúa đóng cửa tàu."
+  },
+  {
+   "cauHoi": "Chim bồ câu mang gì về?",
+   "luaChon": [
+    "Nhành ô liu",
+    "Một con cá",
+    "Hạt gạo"
+   ],
+   "dung": "Nhành ô liu",
+   "goiY": "Bồ câu ngậm một thứ xanh tươi.",
+   "khen": "Đúng rồi! Bồ câu ngậm nhành ô liu tươi."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Tàu ông Nôê!"
+}

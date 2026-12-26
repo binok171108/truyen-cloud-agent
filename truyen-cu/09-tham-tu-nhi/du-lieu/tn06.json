@@ -1,0 +1,368 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn06",
+ "so": 6,
+ "ten": "Chiếc Bút Mất Tích",
+ "ghiChuNguon": "Kỹ năng sống (không kết tội khi chưa có bằng chứng; tìm đồ bình tĩnh; cất đồ đúng chỗ) — chương không có sự thật sức khoẻ, an toàn nên không cần nguồn. Không ai bị phạt; Suneo tự xin lỗi; Doozie hỏi cảm xúc bạn.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bút sao mất tích",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giờ ra chơi ở góc sân trường, Suneo lục tung cặp sách."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Bút sao xanh của tớ mất rồi! Bút mới mua hôm qua đấy!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Hôm qua Nobita khen bút đẹp. Chắc Nobita lấy rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không lấy! Tớ chỉ khen thôi mà…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita cúi đầu, mắt đỏ hoe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã, Suneo! Chưa có bằng chứng thì chưa nói bạn lấy được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án Chiếc Bút! Mình cùng tìm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Hộp bút của tớ trống trơn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Áo khoác ai treo đó nhỉ?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không lấy thật mà."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Tờ tranh vẽ dở",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Lúc nãy, Suneo ngồi vẽ ở ghế đá góc sân này đấy."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ thấy một tờ tranh vẽ dở. Ngôi sao trong tranh tô màu xanh."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Để tớ soi! Nét bút còn mới, màu xanh giống hệt bút sao."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Bút từng ở đây, nhưng giờ ở đâu?"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối: Suneo vẽ ở ghế đá, bằng bút xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy mình tìm quanh chỗ Suneo ngồi vẽ trước đã."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tìm từ từ, từng chỗ một nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Ngôi sao tô màu xanh."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình cùng tìm nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tìm bình tĩnh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo vội vàng lật tung mọi thứ. Sách vở rơi lung tung khắp ghế."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Suneo ơi, tìm vội càng khó thấy. Mình tìm bình tĩnh, từng chỗ một nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm tìm dưới ghế, trong bồn cây, rồi từng ngăn cặp. Vẫn chưa thấy bút."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Không thấy đâu cả! Chắc chắn Nobita giấu rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Suneo ơi, lúc vẽ xong, cậu làm gì tiếp?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ… tớ vội chạy đi đá bóng. Tớ không nhớ nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thêm một manh mối mới rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tìm từng ngăn một."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Áo khoác của Suneo đây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bình tĩnh là tìm thấy!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chấm mực xanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngồi một mình ở góc sân, buồn thiu."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Nobita ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ buồn lắm. Tớ không lấy mà bạn cứ nói tớ lấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, mình cùng tìm sự thật nhé. Đừng buồn quá."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi thấy rồi! Túi áo khoác treo ở ghế có một chấm mực xanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie nhìn kỹ. Từ túi áo khoác của Suneo, thò ra một đầu bút có ngôi sao xanh!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tìm thấy rồi! Có lẽ Suneo cất bút vào túi áo lúc vội chạy đi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Đầu bút ngôi sao xanh!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn kỹ là thấy manh mối."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cảm ơn các cậu nhé."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Lời xin lỗi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vào lớp, các bạn đưa Suneo xem túi áo khoác."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đúng rồi! Lúc vội chạy đi đá bóng, tớ nhét bút vào túi áo."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Nobita ơi, tớ xin lỗi. Tớ nói cậu lấy bút khi chưa có bằng chứng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không sao đâu. Lần sau cậu hỏi tớ trước nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dùng xong, mình cất bút vào hộp bút. Đồ có chỗ, tìm là thấy ngay."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Từ giờ, vẽ xong tớ cất bút vào hộp liền!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn kỹ, hỏi han, tìm bình tĩnh. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Cất đồ đúng chỗ. Chưa chắc thì chưa trách bạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Bút sao nằm trong hộp rồi!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn kỹ, hỏi han, bình tĩnh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chưa chắc thì chưa trách bạn!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chưa có bằng chứng, mình nên làm gì?",
+   "luaChon": [
+    "Hỏi và tìm thêm",
+    "Đổ lỗi cho bạn",
+    "Mắng bạn ngay"
+   ],
+   "dung": "Hỏi và tìm thêm",
+   "goiY": "Cốm nói gì với Suneo?",
+   "khen": "Đúng rồi! Chưa chắc thì chưa trách bạn."
+  },
+  {
+   "cauHoi": "Dùng bút xong, con cất ở đâu?",
+   "luaChon": [
+    "Vào hộp bút",
+    "Trong túi áo",
+    "Bỏ trên ghế"
+   ],
+   "dung": "Vào hộp bút",
+   "goiY": "Suneo hứa cất bút vào đâu?",
+   "khen": "Giỏi quá! Đồ có chỗ, tìm là thấy."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Chiếc Bút!"
+}

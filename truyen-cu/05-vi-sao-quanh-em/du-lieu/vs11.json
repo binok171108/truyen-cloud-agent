@@ -1,0 +1,373 @@
+{
+ "truyen": "visao",
+ "chuong": "vs11",
+ "so": 11,
+ "ten": "Hạt đậu thành cây đậu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ruộng trang trại nhà Peppa, buổi sáng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao thứ mười một bay về ruộng trang trại nhà Peppa. Peppa và George đang hái đậu."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, George vừa hái được một quả đậu to nè!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Đậu! Đậu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình bóc quả đậu ra xem bên trong có gì nhé, George!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong lòng quả có ba hạt đậu nằm thẳng hàng."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, hạt đậu bé tí thế này, làm sao thành cả cây đậu được?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tớ phóng to một hạt đậu cho các cậu xem nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Peppa ơi, hạt có lớp vỏ bọc ngoài. Bên trong là hai lá mầm to, chứa thức ăn cho cây con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn ở giữa có một cây mầm tí hon đang nằm ngủ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Đậu xanh! Đậu xanh!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ thích nhảy vũng bùn, nhưng hôm nay tớ trồng đậu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nắng sáng ấm quá, tớ lấp lánh luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Khay đất có mặt kính",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm gieo hạt đậu vào khay đất có mặt kính, rồi tưới nước."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, sao phải tưới nước cho hạt đậu?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hạt đậu uống nước thì nở to ra, Peppa ạ. Rồi lớp vỏ nứt ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mấy ngày sau, nhìn qua mặt kính thấy một cái rễ trắng nhỏ chui ra."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Rễ! Rễ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng rồi, George! Rễ mọc xuống trước, bám chặt vào đất và hút nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sau đó thân mới vươn lên, chui khỏi mặt đất. Leng keng!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Rễ đi xuống, thân đi lên. Hay quá, Cốm nhỉ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn qua mặt kính thấy cả rễ trong đất!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tưới! Tưới!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt đậu ơi, mau lớn nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Luống đậu có nắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thân non đội đất nhô lên, mang theo hai lá mầm dày."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Peppa ơi, nhìn kìa! Hai lá mầm đã mở ra rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi ở giữa, những chiếc lá thật xanh mướt xoè ra."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, cây đậu ăn gì mà lớn nhanh thế?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rễ hút nước từ đất lên, còn lá thì hứng ánh nắng, Peppa ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá dùng ánh nắng, nước và không khí để tự làm thức ăn cho cây đấy."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Nắng! Nắng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vì thế cây non cần chỗ có nắng, các cậu ạ. Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Lá non mềm và mát quá!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cây! Cây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá xanh thích tắm nắng giống tớ!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Giàn đậu leo nở hoa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây đậu leo lên cọc tre, cao dần, ra thêm nhiều lá."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, cây đậu nở hoa tím xinh quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa không chỉ để ngắm đâu, Peppa. Hoa là nơi sinh ra quả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phấn hoa chạm tới nhuỵ hoa. Hoa tàn dần, bầu hoa lớn lên."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Đậu! Đậu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bầu hoa dài ra thành quả đậu đấy, George! Hạt bên trong cũng lớn dần."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quả già thì khô lại, hạt bên trong cứng và chắc. Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây đậu quấn quanh cọc tre để leo lên cao!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Hoa đậu bé xíu mà xinh ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa tím, quả xanh, đẹp quá!"
+    }
+   ],
+   "phim": [
+    "phim/ep11-tu-hat-dau-den-qua-dau.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ruộng đậu lúc chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, quả đậu già khô lại, vỏ quả tách ra."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, hạt rơi xuống đất thì sao?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hạt gặp đất ẩm sẽ lại nảy mầm, thành một cây đậu mới, Peppa ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt thành cây, cây lại cho hạt. Thành một vòng tròn đó! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ Vì Sao nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Hạt thành cây, cây lại cho hạt."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, có chú ong bay qua kìa! Ong đi đâu thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ tiếp theo bay về Đồng hoa giấc mơ. Mình theo chú ong nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Vì Sao có thêm một con tem!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Ong! Ong!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiều vàng ươm như hạt đậu chín!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hạt nảy mầm, phần nào mọc ra trước?",
+   "luaChon": [
+    "Rễ",
+    "Lá",
+    "Hoa"
+   ],
+   "dung": "Rễ",
+   "goiY": "Nó mọc xuống đất trước tiên.",
+   "khen": "Giỏi quá! Rễ mọc xuống trước, thân lên sau."
+  },
+  {
+   "cauHoi": "Lá dùng gì để làm thức ăn cho cây?",
+   "luaChon": [
+    "Nắng, nước và không khí",
+    "Đất và đá",
+    "Kẹo ngọt"
+   ],
+   "dung": "Nắng, nước và không khí",
+   "goiY": "Lá hứng thứ chiếu từ Mặt Trời.",
+   "khen": "Đúng rồi! Lá làm thức ăn từ nắng, nước, không khí."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Hạt đậu thành cây đậu!"
+}

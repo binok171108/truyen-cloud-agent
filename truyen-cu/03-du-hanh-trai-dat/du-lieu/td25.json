@@ -1,0 +1,431 @@
+{
+ "truyen": "traidat",
+ "chuong": "td25",
+ "so": 25,
+ "ten": "Sa mạc lớn và những thành phố đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bắc Phi, khoảng 5 500 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống Bắc Phi, cách đây khoảng năm nghìn năm trăm năm. Cát vàng trải dài tới tận chân trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, chỉ có cát thôi! Nơi xanh mát mình thấy lần trước đâu rồi?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mưa ít dần, Cốm ạ. Trái Đất đổi độ nghiêng rất chậm, nên gió mang mưa tới đây yếu đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hồ nước nhỏ lại, cỏ vàng đi, cát tràn vào."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế người và thú ở đây đi đâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ để lại tranh vẽ trên đá. Nhìn này, có cả hươu cao cổ và bò đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hươu cao cổ ở giữa sa mạc ư? Lạ ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồi đó nơi này còn là đồng cỏ xanh. Rồi nó khô lại thành Sa mạc Sahara như ngày nay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy mọi người đi đâu để có nước uống ạ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ tìm tới những dòng sông lớn. Mình đi theo họ tới sông Nin nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ao nước nhỏ dần, tớ thấy thương quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nắng ở đây chói chang, tớ lấp lánh luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Sông Nin, khoảng 5 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian bay về phía sông Nin. Hai bên bờ xanh mướt, còn ngoài xa chỉ toàn cát vàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, sông Nin đẹp quá! Mà sao nhiều người sống ở đây vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì đây là nơi còn nhiều nước, Cốm ạ. Mỗi năm sông Nin dâng nước một lần, mang theo lớp bùn đen màu mỡ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước tràn qua ruộng, rồi rút đi, để lại lớp bùn đen mịn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bùn thì có ích gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bùn màu mỡ làm lúa mì và lúa mạch mọc tốt. Vì thế người ta tụ về đây ngày một đông."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhiều người sống bên sông, chắc thuyền đi lại tấp nập lắm! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Thuyền cói có buồm đón gió."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở Lưỡng Hà, bên hai con sông lớn cũng vậy. Người ta tụ về rất đông và lập nên những thành phố đầu tiên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Con sông nuôi sống cả một vùng đất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ muốn đi thuyền buồm trên sông!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sông xanh giữa cát vàng, đẹp như tranh!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Thành phố Uruk, khoảng 5 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đưa cả nhóm tới thành phố Uruk ở Lưỡng Hà, cách đây khoảng năm nghìn năm. Giữa thành phố có một ngôi đền cao hình bậc thang."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, thành phố này đông người quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Uruk là một trong những thành phố đầu tiên trên thế giới. Có tới hàng chục nghìn người sống ở đây."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có nhiều nghề mới: thợ gốm, thợ dệt, thợ xây và cả người buôn bán nữa, Cốm ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chiếc xe bốn bánh gỗ đặc lăn qua phố, chở đầy chum hạt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bánh xe tròn thế này chắc đi nhanh lắm hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bánh xe mới được chế ra khoảng năm nghìn năm trăm năm trước, giúp chở hàng đi xa dễ hơn nhiều."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thợ kim loại ở góc phố trộn đồng với thiếc, đúc ra đồ đồng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng pha thiếc cứng hơn đồng thường, nên người ta làm rìu, dao và giáo từ đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy là thời đại đồ đồng bắt đầu rồi! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngôi đền cao nhất thành phố, trắng tinh trên đỉnh!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chưa thấy thành phố nào to thế này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh xe lăn tròn, tớ cũng muốn lăn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chữ viết đầu tiên, khoảng 5 200 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Lưỡng Hà, người ta cần nhớ số hạt thóc và số con cừu. Họ khắc dấu lên một bảng đất sét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, những dấu nhọn nhọn này là gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Là chữ viết đầu tiên, Cốm ạ. Người ta ấn cây bút lau xuống đất sét ướt, tạo thành hình cái nêm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì vậy nó được gọi là chữ hình nêm, có từ khoảng năm nghìn hai trăm năm trước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Có chữ rồi thì để làm gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để ghi nhớ và gửi tin cho nhau. Điều gì viết xuống cũng không bị quên, Nobita ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cùng lúc ấy, ở Ai Cập, người ta sáng tạo ra chữ tượng hình. Về sau họ viết lên giấy làm từ cây cói."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chữ con mắt và con chim đẹp quá! Giống như tranh vẽ vậy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Cốm. Chữ tượng hình dùng hình vẽ để diễn tả từng điều."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng muốn viết một chữ để tặng Cốm! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi dấu nêm là một nét chữ ấn bằng cây bút lau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ viết bài tập bằng bút chì, dễ hơn nhiều!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chữ xưa trông như những con chim nhỏ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Kim tự tháp Giza, khoảng 4 500 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng bốn nghìn năm trăm năm. Trước mặt cả nhóm là một ngọn núi đá vuông vức, khổng lồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa! Doraemon ơi, đó là kim tự tháp phải không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Cốm. Đây là Kim tự tháp Khufu ở Giza, nơi vua Ai Cập được an nghỉ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó cao gần một trăm bốn mươi bảy mét, được xây bằng hơn hai triệu khối đá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không có máy móc thì làm sao họ chuyển được đá nặng như vậy, Doraemon?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều người cùng kéo một khối đá lên chiếc xe trượt gỗ, rưới nước lên cát cho trượt dễ hơn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ xây mất cả hàng chục năm, bằng sức người và công cụ làm từ đá và đồng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Công trình lớn thế mà người ta làm được từ bốn nghìn năm trăm năm trước!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ có làng, có thành phố và chữ viết, con người làm được những việc rất lớn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Sahara khô thành sa mạc, người ta dồn về bên sông, lập thành phố, có chữ viết, bánh xe, đồ đồng và xây kim tự tháp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng sắp có một trận hạn hán lớn làm nhiều thành phố suy sụp. Mình đi xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kim tự tháp to như một quả núi bằng đá!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ mà phải kéo đá thì mệt lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đỉnh tháp nhọn hoắt như chạm tới mây!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao Sahara thành sa mạc?",
+   "luaChon": [
+    "Mưa ít dần",
+    "Có băng phủ",
+    "Có núi lửa"
+   ],
+   "dung": "Mưa ít dần",
+   "goiY": "Gió mang mưa yếu đi.",
+   "khen": "Giỏi quá! Mưa ít dần nên Sahara khô đi."
+  },
+  {
+   "cauHoi": "Chữ hình nêm được ấn lên gì?",
+   "luaChon": [
+    "Bảng đất sét",
+    "Tấm kính",
+    "Tờ báo"
+   ],
+   "dung": "Bảng đất sét",
+   "goiY": "Cây bút lau ấn xuống đất ướt.",
+   "khen": "Đúng rồi! Chữ hình nêm ấn trên bảng đất sét."
+  },
+  {
+   "cauHoi": "Kim tự tháp Khufu ở nước nào?",
+   "luaChon": [
+    "Ai Cập",
+    "Việt Nam",
+    "Nhật Bản"
+   ],
+   "dung": "Ai Cập",
+   "goiY": "Gần dòng sông Nin.",
+   "khen": "Giỏi lắm! Kim tự tháp Khufu ở Ai Cập."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Thành phố đầu tiên!"
+}

@@ -1,0 +1,371 @@
+{
+ "truyen": "traidat",
+ "chuong": "td29",
+ "so": 29,
+ "ten": "Cốm giúp Trái Đất",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vườn nhà Cốm, hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống vườn nhà Cốm, hôm nay. Nắng đẹp, chim hót vui, và Doraemon cầm một cây non nhỏ xíu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, trước khi về nhà, mình giúp Trái Đất vài việc nhỏ nhé! Việc đầu tiên là trồng cây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây cũng giúp được Trái Đất hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có chứ, Cốm. Cây hút khí xê ô hai trong không khí để lớn lên, lại cho mình bóng mát và không khí trong lành."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm tưới nước cho cây. Cây non vươn cao dần, lá xanh phình ra."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng muốn trồng một cây trước nhà tớ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây lớn lên thật nhanh, đẹp quá! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây non xinh quá, tớ sẽ tưới nước mỗi ngày!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trồng cây vui hơn chơi điện tử đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá xanh lấp lánh dưới nắng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trong nhà, hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm vào trong nhà. Đèn bàn còn sáng, vòi nước thì nhỏ giọt tí tách."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, chẳng có ai trong phòng mà đèn vẫn sáng này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm giỏi quá! Ra khỏi phòng thì tắt đèn đi, như vậy tiết kiệm điện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bấm công tắc, đèn tắt. Cốm vặn chặt vòi nước, hết nhỏ giọt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tắt đèn với vặn vòi nước thì giúp được Trái Đất thật sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có chứ, Nobita. Điện nhiều khi làm từ than đá, nên tiết kiệm điện thì ít đốt than hơn. Nước sạch cũng quý lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Việc nhỏ cũng làm Trái Đất vui! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ra khỏi phòng thì nhớ tắt đèn nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ nhớ tắt đèn mỗi tối!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thích đèn, nhưng không thích phí điện!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trên đường, hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm ra đường. Đường làng râm mát, có hàng cây xanh hai bên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, đi xa thì mình đi bằng gì để giúp Trái Đất?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đi bộ hoặc đi xe đạp nhé, Cốm. Xe máy và ô tô chạy bằng xăng, thả nhiều khói và khí xê ô hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đạp xe đạp một vòng. Hai bánh xe quay đều, nhẹ nhàng, không có khói."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đi xe đạp vừa vui vừa khoẻ nữa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Nobita. Đường gần thì đi bộ, đường xa hơn thì đi xe đạp hoặc xe buýt đông người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm đạp xe, tớ bay theo cậu nhé! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xe đạp chạy êm, không có khói!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đạp xe tới trường mỗi ngày nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió mát thổi qua khi tớ bay theo xe!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Công viên, hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm tới công viên. Có ba thùng rác nhiều màu, và vài món đồ bỏ đi nằm dưới đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, sao lại có ba thùng rác vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để phân loại rác, Cốm ạ. Giấy một thùng, rác thức ăn một thùng, nhựa một thùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhặt tờ giấy, vỏ chuối và chai nhựa, bỏ vào đúng thùng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phân loại rác rồi thì để làm gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giấy và nhựa được đem đi dùng lại, rác thức ăn thành phân bón. Như vậy rác ít đi và đỡ phải làm đồ mới."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rác cũng có nhà của mình! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi loại rác về đúng nhà của nó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ tập phân loại rác ở nhà!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thùng xanh, thùng vàng sáng lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cánh đồng điện gió, hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối cùng, cả nhóm tới một cánh đồng có cột điện gió cao và những tấm pin mặt trời xanh sẫm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, những cánh quạt khổng lồ này làm gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gió quay cánh quạt để làm ra điện, Cốm ạ. Tấm pin thì lấy điện từ ánh nắng. Cả hai không đốt than."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dùng điện gió, điện mặt trời thì Trái Đất đỡ nóng lên hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Nobita. Dùng nhiều điện sạch, trồng cây, tiết kiệm và tái chế, Trái Đất sẽ khoẻ hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy từ túi thần kỳ ra quả địa cầu nhỏ. Cả nhóm nhìn lại hành trình vừa qua."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bốn tỉ sáu trăm triệu năm: từ đám mây bụi tới Mặt Trăng, đại dương, sự sống, ôxy, biển cá, rừng than đá, khủng long, thú nhỏ, và loài người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trái Đất lâu đời mà đẹp quá! Cốm yêu Trái Đất lắm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giờ mình lên máy thời gian xem lại cả hành trình, rồi về nhà nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Về nhà thôi, tớ nhớ giường lắm! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gió thổi, cánh quạt quay, ra điện sạch."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích ngắm cánh quạt quay vòng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cánh quạt quay vù vù như tớ!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ra khỏi phòng nên làm gì với đèn?",
+   "luaChon": [
+    "Tắt đèn",
+    "Bật to hơn",
+    "Để đó"
+   ],
+   "dung": "Tắt đèn",
+   "goiY": "Như vậy tiết kiệm điện.",
+   "khen": "Giỏi quá! Ra khỏi phòng thì tắt đèn."
+  },
+  {
+   "cauHoi": "Cây giúp hút khí gì trong không khí?",
+   "luaChon": [
+    "Khí xê ô hai",
+    "Khói đen",
+    "Hơi nước nóng"
+   ],
+   "dung": "Khí xê ô hai",
+   "goiY": "Cây hút khí này để lớn lên.",
+   "khen": "Đúng rồi! Cây hút khí xê ô hai."
+  },
+  {
+   "cauHoi": "Điện gió dùng gì để quay cánh quạt?",
+   "luaChon": [
+    "Gió",
+    "Than đá",
+    "Xăng"
+   ],
+   "dung": "Gió",
+   "goiY": "Cánh quạt quay khi trời có gió.",
+   "khen": "Giỏi lắm! Gió quay cánh quạt làm ra điện."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cốm giúp Trái Đất!"
+}

@@ -1,0 +1,383 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn08",
+ "so": 8,
+ "ten": "Học Thầy Không Tày Học Bạn",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Học thầy không tày học bạn': bạn bè cũng dạy mình nhiều điều hay; học từ bạn rất có ích. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Không ai bị chê.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bàn đọc nhà sách nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ tám rơi xuống bàn đọc trong nhà sách nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita cắn bút, nhìn một bài toán khó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ba quả táo, thêm bốn quả nữa. Là mấy nhỉ?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cậu thử nghĩ cùng tớ nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bài toán nằm trong khung lớn kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghép đáp án giúp Nobita nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Khung này còn hai chỗ trống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang nghĩ đây."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Hai mảnh ghép",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ vẽ ba quả táo cho cậu nhìn nè."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nhớ số bốn. Nhưng chưa biết ghép sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka và Nobita mỗi người giữ một mảnh."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Học thầy không tày học bạn đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghép hai mảnh vào khung nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mảnh nào cũng cần hết!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Bạn cũng dạy mình hay."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hình táo tớ vẽ đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ghép mảnh vào khung",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mảnh ghép nằm trên bàn đọc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kéo cả hai mảnh vào khung nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mảnh khít vào khung. Số bảy hiện lên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ba quả thêm bốn quả là bảy quả!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tụi mình giải xong rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng lên kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hình ba quả táo."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Số bốn của tớ."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo hai mảnh vào khung nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Mảnh này chưa vào được. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Mảnh nào cũng vào khung."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Hai mảnh khít rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hỏi bạn, chỉ bạn",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby ơi, tớ chưa hiểu cách gấp thuyền."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Để tớ chỉ cậu từng bước nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, hiểu rồi! Cảm ơn cậu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ hỏi bạn cũng học được nhiều."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chưa hiểu thì hỏi. Bạn hỏi thì chỉ giúp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi và chỉ nhau, vui ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hỏi bạn không có gì xấu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mình chỉ bạn cũng học thêm."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ tám mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tám hạt đã về. Còn hai mươi hai hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm hỏi bạn và chỉ bạn, hay quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới sườn núi sau trường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có tám lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Tám hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi hai hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Học thầy không tày học ___",
+     "oTrong": [
+      {
+       "the": [
+        "bạn",
+        "sách",
+        "bài"
+       ],
+       "dung": "bạn"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Shizuka và Nobita cùng làm gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chưa hiểu bài, Cốm làm gì?",
+   "luaChon": [
+    "Hỏi bạn",
+    "Giấu đi",
+    "Bỏ bài"
+   ],
+   "dung": "Hỏi bạn",
+   "goiY": "Cốm hỏi Gabby điều gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Ba quả táo thêm bốn quả là?",
+   "luaChon": [
+    "Bảy quả",
+    "Năm quả",
+    "Chín quả"
+   ],
+   "dung": "Bảy quả",
+   "goiY": "Hai mảnh ghép nói gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Học thầy không tày học bạn!"
+}

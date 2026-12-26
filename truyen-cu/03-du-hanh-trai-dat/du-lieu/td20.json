@@ -1,0 +1,437 @@
+{
+ "truyen": "traidat",
+ "chuong": "td20",
+ "so": 20,
+ "ten": "Nam Cực đóng băng, đồng cỏ lan rộng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Biển phía nam, cách đây khoảng 34 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tiếp qua hàng chục triệu năm. Đồng hồ chỉ: cách đây khoảng ba mươi bốn triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, lần này mình tới đâu vậy? Tớ chẳng thấy bạn thú nào cả!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lần này mình nhìn cả Trái Đất, Nobita ạ. Chiếc bản đồ nhỏ này cho thấy vùng cực nam."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở giữa là Nam Cực. Lúc này trời còn ấm, trên Nam Cực có cả rừng cây xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nam Cực có rừng thật hả Doraemon? Bây giờ chỉ thấy băng thôi mà!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm ạ. Hồi ấy Nam Cực nằm rất gần châu Nam Mỹ, hai vùng đất gần như dính vào nhau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi hai vùng đất từ từ trôi xa nhau. Nước biển len vào khoảng trống ở giữa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Biển ở giữa ngày càng rộng. Cuối cùng, nước biển chảy được vòng quanh Nam Cực."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một dòng hải lưu khổng lồ, là dòng nước chảy trong biển, chạy vòng quanh Nam Cực như một chiếc vòng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dòng nước ấy chặn nước ấm từ phương bắc lại, nên nước ấm không tới được Nam Cực nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy Nam Cực sẽ lạnh dần phải không, Doraemon? Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mũi tên trắng chạy vòng quanh Nam Cực kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Dòng nước xoay vòng vòng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nam Cực, cách đây khoảng 34 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khoảng ba mươi bốn triệu năm trước, dòng nước lạnh bao quanh Nam Cực. Trời ở đây lạnh dần, lạnh dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuyết rơi xuống và không tan nữa. Tuyết chồng lên tuyết, dày lên thành lớp băng trắng xoá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Băng phủ kín Nam Cực rồi! Cây cối ở đó đâu hết rồi, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rừng ở Nam Cực không chịu nổi giá lạnh nên mất dần, Cốm ạ. Từ đó, phần lớn Nam Cực luôn phủ đầy băng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nam Cực lạnh thì các nơi khác trên Trái Đất có lạnh theo không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học thấy rằng, thời gian này nhiều nơi khác cũng mát hơn và khô hơn, Nobita ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trời khô hơn thì cây cối sẽ ra sao, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rừng sẽ thưa dần, Sao Ước ạ. Chỗ trống ấy, cỏ sẽ mọc lan ra. Mình đi xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng trắng hắt nắng lại, Nam Cực càng thêm lạnh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhìn băng thôi mà tớ đã thấy lạnh rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Băng lấp lánh như kim cương!"
+    }
+   ],
+   "phim": [
+    "phim/ep17-nam-cuc-dong-bang.mp4"
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đồng cỏ, cách đây khoảng 20 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng hai mươi triệu năm. Một khu rừng xanh thẫm hiện ra trước mắt cả nhóm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm này qua năm khác, trời cứ mát và khô dần. Cây thưa đi, cỏ mọc lan ra khắp nơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rừng biến thành đồng cỏ rồi! Rộng mênh mông luôn, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng cỏ lan rộng ra như thế đấy, Cốm ạ. Nhiều vùng đất của Trái Đất thành đồng cỏ vào thời này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, có một bạn đang cúi xuống gặm cỏ kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là một tổ tiên của loài ngựa. Bạn ấy lớn hơn nhiều so với bạn ngựa nhỏ như chú chó mà mình đã gặp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngựa nhỏ ngày xưa ăn lá cây trong rừng. Bạn ngựa này thì ăn cỏ ngoài đồng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cỏ mềm thế kia, ăn có gì khó đâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khó đấy, Nobita. Trong cỏ có nhiều hạt cứng li ti. Mình xem răng của bạn ngựa nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cỏ vàng xanh lay nhẹ theo gió!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ngựa nhai cỏ nhóp nhép."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cỏ thơm quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đồng cỏ, cách đây khoảng 15 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon đặt hai chiếc răng lên bệ gỗ. Một chiếc của bạn ngựa ăn lá, một chiếc của bạn ngựa ăn cỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong cỏ có những hạt cứng li ti. Ăn cỏ mãi, răng sẽ bị mài mòn dần."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ối, răng mòn hết thì lấy gì mà nhai nữa hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nên răng ngựa ăn cỏ cao hơn nhiều, lại có nhiều nếp để nghiền cỏ. Mòn dần vẫn còn răng để nhai."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Răng cao thế này, bạn ngựa nhai cỏ cả đời cũng bền nhỉ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng bạn ngựa nghe thấy tiếng động lạ. Bạn ấy giật mình, phóng chạy trên đồng cỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao bạn ấy chạy nhanh thế, Doraemon? Có ai đuổi theo sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng cỏ rộng, ít chỗ để trốn. Ngựa phải chạy thật nhanh mới thoát khỏi thú săn mồi, Sao Ước ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chân ngựa dài ra, ngón giữa to dần thành một chiếc móng cứng, nên chạy vừa nhanh vừa bền."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thì ra chạy nhanh cũng là một cách để sống sót!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng cao nhiều nếp là răng của bạn ngựa ăn cỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Răng tớ mòn là mất luôn, ngựa sướng thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Bạn ngựa chạy vù vù!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Biển, từ 23 đến 3,6 triệu năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống mặt biển. Bỗng một cái bóng khổng lồ ngoi lên khỏi mặt nước!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối! Bạn ấy có hàm răng nhọn hoắt, Cốm ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là cá mập megalodon, một trong những loài cá mập lớn nhất từng sống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy sống ở biển từ khoảng hai mươi ba triệu năm trước, cho tới khoảng ba triệu sáu trăm nghìn năm trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu hình một chiếc xe buýt ra bên cạnh để so cho dễ thấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Megalodon dài tới khoảng mười lăm mét, dài hơn cả chiếc xe buýt này."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy ăn gì mà to dữ vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy săn cá voi nhỏ và nhiều con vật lớn ở biển, Nobita ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon đặt xuống một chiếc răng hoá thạch của megalodon. Nó to cỡ bàn tay một người lớn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "May quá, tớ chỉ đứng nhìn trong bong bóng bảo vệ thôi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Megalodon biến mất cách đây khoảng ba triệu sáu trăm nghìn năm. Các nhà khoa học nghĩ có lẽ vì biển lạnh dần và con mồi ít đi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chặng sau, mình sẽ đến châu Phi để gặp tổ tiên của loài người. Cả nhóm chuẩn bị nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn cá mập khổng lồ quá!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ nhìn thôi, không dám lại gần!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Biển to và sâu ghê!"
+    }
+   ],
+   "phim": [
+    "phim/ep18-dong-co-va-gio-mua.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nước ấm không tới được Nam Cực. Nam Cực sẽ ra sao?",
+   "luaChon": [
+    "Lạnh dần",
+    "Nóng lên",
+    "Mưa rào"
+   ],
+   "dung": "Lạnh dần",
+   "goiY": "Nước ấm giữ cho nơi đó ấm.",
+   "khen": "Giỏi quá! Nam Cực lạnh dần rồi đóng băng, khoảng ba mươi bốn triệu năm trước."
+  },
+  {
+   "cauHoi": "Răng ngựa ăn cỏ khác răng ngựa ăn lá thế nào?",
+   "luaChon": [
+    "Cao, nhiều nếp",
+    "Thấp hơn",
+    "Nhỏ xíu"
+   ],
+   "dung": "Cao, nhiều nếp",
+   "goiY": "Cỏ làm răng mòn, nên răng phải bền.",
+   "khen": "Đúng rồi! Răng cao và nhiều nếp giúp ngựa nghiền cỏ mà không mòn hết."
+  },
+  {
+   "cauHoi": "Cá mập megalodon dài hơn gì?",
+   "luaChon": [
+    "Xe buýt",
+    "Con mèo",
+    "Quả bóng"
+   ],
+   "dung": "Xe buýt",
+   "goiY": "Doraemon chiếu hình một chiếc xe.",
+   "khen": "Giỏi lắm! Megalodon dài khoảng mười lăm mét, hơn cả một chiếc xe buýt."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đồng cỏ!"
+}

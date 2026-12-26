@@ -1,0 +1,401 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh19",
+ "so": 19,
+ "ten": "Quốc khánh 2 tháng 9",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Treo cờ trước nhà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng ngày 2 tháng 9, Cốm dậy từ rất sớm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, hôm nay nhà mình treo cờ nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ, ngày Quốc khánh, nhà nhà đều treo cờ đỏ sao vàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lá cờ có nền màu đỏ, ở giữa là ngôi sao vàng năm cánh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Năm cánh! Để tớ đếm nhé: một, hai, ba, bốn, năm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng có một lá cờ giấy nhỏ này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba cắm cờ lên ban công, lá cờ bay phấp phới trong gió."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay cả nước vui mừng, vì đây là ngày sinh nhật của đất nước mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau đó, cả nhà lên đường đi Hà Nội xem lễ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ban công nhà mình có cờ bay rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cờ đỏ sao vàng bay phấp phới!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá cờ giấy nhỏ xíu của Cốm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Quảng trường Ba Đình",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà đến Quảng trường Ba Đình ở thủ đô Hà Nội."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quảng trường rộng quá, cờ bay ở khắp nơi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đây là Lăng Chủ tịch Hồ Chí Minh."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mọi người đến viếng Lăng để tỏ lòng biết ơn Bác Hồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngày xưa, ở đây đã có chuyện gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày 2 tháng 9 năm 1945, chính tại nơi này, Bác Hồ đã đọc bản Tuyên ngôn Độc lập."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tuyên ngôn Độc lập là gì thế?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là lời tuyên bố cho cả thế giới biết: nước Việt Nam đã được độc lập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhắm mắt lại, tưởng tượng về ngày hôm ấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lăng có nhiều cột trắng cao cao!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cờ bay trong gió, đẹp ghê!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Quảng trường lúc nào cũng có cờ đỏ tung bay."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ngày 2 tháng 9 năm 1945",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm tưởng tượng mình đang ở ngày 2 tháng 9 năm 1945."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm ấy, quảng trường đông nghịt người, ai cũng cầm cờ trên tay."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trên lễ đài, Chủ tịch Hồ Chí Minh bước đến trước micro."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bác đọc bản Tuyên ngôn Độc lập."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đang đọc, Bác dừng lại hỏi: \"Tôi nói đồng bào nghe rõ không?\""
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả quảng trường đồng thanh đáp: \"Có!\""
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bản Tuyên ngôn nói gì vậy, Ba ơi?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bản Tuyên ngôn nói rằng nước Việt Nam có quyền được hưởng tự do và độc lập."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Từ hôm ấy, nước Việt Nam Dân chủ Cộng hoà ra đời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm biết rồi, đây là ngày sinh nhật của đất nước mình!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "A lô! Mọi người có nghe Cốm nói rõ không?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lễ đài làm bằng gỗ, treo vải đỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cuộn giấy này ghi lời Tuyên ngôn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lễ chào cờ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lễ chào cờ bắt đầu, mọi người đều đứng nghiêm trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ đứng nghiêm, mắt hướng lên lá cờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bài Quốc ca \"Tiến quân ca\" vang lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm hát theo, giọng nhỏ nhưng thật rõ ràng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá cờ đỏ bay trên nền trời xanh, đẹp quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lá cờ đỏ sao vàng là biểu tượng của Tổ quốc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tổ quốc là đất nước Việt Nam của mình, đúng không Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi. Yêu Tổ quốc là yêu gia đình, yêu quê hương và yêu mọi người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm yêu Tổ quốc Việt Nam!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cờ giấy tuy nhỏ, nhưng ngôi sao vẫn vàng tươi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các bạn nhỏ vẫy cờ giấy chào mừng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tối ngày vui",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, pháo hoa nở rực rỡ trên bầu trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bùm! Bùm! Pháo hoa giống như những bông hoa vàng!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Quốc khánh là ngày cả nước cùng vui đấy con."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chăm học và ngoan ngoãn cũng là cách thể hiện tình yêu Tổ quốc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ chăm học và giúp đỡ mọi người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ lá cờ đỏ sao vàng vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con lại lớn thêm một chút rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rằm tháng Tám là Tết Trung Thu. Cốm sẽ được đi rước đèn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thông con xanh hơn rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cờ giấy vẫy chào ngày vui."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Quốc khánh nước ta là ngày nào?",
+   "luaChon": [
+    "2 tháng 9",
+    "1 tháng 5",
+    "30 tháng 4"
+   ],
+   "dung": "2 tháng 9",
+   "goiY": "Bác Hồ đọc Tuyên ngôn Độc lập vào đúng ngày này năm 1945. Còn 30 tháng 4 là ngày thống nhất cơ!",
+   "khen": "Đúng rồi! Ngày 2 tháng 9 là sinh nhật đất nước."
+  },
+  {
+   "cauHoi": "Bác Hồ đọc Tuyên ngôn Độc lập ở đâu?",
+   "luaChon": [
+    "Quảng trường Ba Đình",
+    "Đền Hùng",
+    "Hội An"
+   ],
+   "dung": "Quảng trường Ba Đình",
+   "goiY": "Nhớ nơi cả nhà đến ở thủ đô Hà Nội: quảng trường rộng, có Lăng Bác và cờ bay khắp nơi.",
+   "khen": "Giỏi quá! Bác Hồ đọc Tuyên ngôn ở Quảng trường Ba Đình."
+  },
+  {
+   "cauHoi": "Ngôi sao trên lá cờ có mấy cánh?",
+   "luaChon": [
+    "Năm cánh",
+    "Ba cánh",
+    "Tám cánh"
+   ],
+   "dung": "Năm cánh",
+   "goiY": "Nhớ lúc Sao Ước đếm từng cánh sao vàng trên lá cờ: một, hai, ba…",
+   "khen": "Đúng rồi! Lá cờ có ngôi sao vàng năm cánh."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ba Đình, nơi nước ta ra đời!"
+}

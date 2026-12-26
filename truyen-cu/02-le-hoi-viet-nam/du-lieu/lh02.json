@@ -1,0 +1,411 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh02",
+ "so": 2,
+ "ten": "Tết Nguyên Đán",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chợ hoa ngày giáp Tết",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tết đến gần rồi! Chợ hoa đông nghịt người, hoa nở rực rỡ khắp các lối đi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ai cũng nói Tết, Tết. Tết là gì vậy, Cốm ơi?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Là Tết Nguyên Đán, ngày đầu tiên của năm âm lịch đó!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tết là dịp cả nhà sum họp, cùng nhau đón mùa xuân mới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, nhà mình mua một cành mai nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ, mai vàng là hoa Tết quen thuộc của miền Trung và miền Nam đấy con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn ở miền Bắc, nhà nhà lại thích chưng một cành đào hồng thắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi miền một loài hoa, mà hoa nào cũng đẹp!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa mai vàng rực như nắng!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cây quất sai trĩu quả, mong năm mới nhiều lộc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Chúc mừng năm mới!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Gói bánh chưng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi chín Tết, cả nhà ngồi quây quần bên nhau gói bánh chưng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để gói bánh chưng, mình cần lá dong, gạo nếp, đậu xanh và thịt lợn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao bánh chưng lại có hình vuông hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, vua Hùng có một người con tên là Lang Liêu."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chàng làm bánh chưng hình vuông tượng trưng cho đất."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh giầy hình tròn tượng trưng cho trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, vậy bánh chưng là tượng trưng cho đất!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm thử gói một chiếc: lá dong xanh bọc lấy gạo nếp, đậu xanh và thịt."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ở miền Nam, người ta còn gói bánh tét, dài và tròn như một khúc cây đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh vuông hay bánh dài, tớ cũng muốn ăn thử hết!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gạo nếp trắng tinh, dẻo thơm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đậu xanh bùi bùi, ngon lắm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lá dong giúp bánh có màu xanh đẹp mắt."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mâm ngũ quả",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều ba mươi Tết, Mẹ bày mâm ngũ quả lên bàn thờ tổ tiên."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mâm ngũ quả thể hiện mong ước một năm mới đủ đầy, sung túc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trong mâm có những loại quả gì hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thường có chuối, bưởi, quýt, hồng, lựu. Mỗi nhà lại bày một kiểu."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trong miền Nam, người ta hay bày mãng cầu, dừa, đu đủ và xoài."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cầu, dừa, đủ, xoài… đọc lên nghe như \"cầu vừa đủ xài\"!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hi hi! Nghe vui tai ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mâm quả thế nào cũng được, quan trọng nhất là cả nhà mình được ở bên nhau."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba, bốn, năm loại quả!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh chưng vuông vắn, xanh mướt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa mai vàng óng, vàng như sao!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đêm Giao thừa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm Giao thừa là thời khắc năm cũ qua đi, năm mới bắt đầu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên trời pháo hoa rực rỡ, còn ngoài sân, nồi bánh chưng vẫn sôi lục bục."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao bánh chưng phải nấu lâu thế hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh chưng phải nấu suốt đêm, giữ lửa nhỏ liu riu thì bánh mới chín đều và dẻo."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Oáp… Tớ buồn ngủ quá rồi…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để Cốm kể chuyện cho Sao Ước đỡ buồn ngủ nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ, mình vừa canh nồi bánh vừa kể chuyện cho nhau nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà ngồi quây quần bên bếp lửa ấm áp trong đêm xuân."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nồi đang sôi nóng lắm, con đừng chạm vào nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn lồng đỏ mang lại may mắn đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn vàng sáng lấp lánh như tớ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sáng mùng Một",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng mùng Một Tết, Cốm mặc bộ quần áo mới tinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con chúc Ba Mẹ năm mới mạnh khoẻ, vui vẻ ạ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba Mẹ chúc con năm mới ngoan ngoãn, chóng lớn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ lì xì mừng tuổi con này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn Ba Mẹ ạ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn tớ thì sao? Tớ cũng muốn có một bao lì xì!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có chứ! Bao lì xì đỏ mang theo lời chúc may mắn cho cả năm đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tết là những ngày cả nhà sum họp, yêu thương và biết ơn nhau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong chậu nhỏ, hạt thông đã nhú lên hai lá mầm xanh non."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một bông mai vàng vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mùng sáu Tết này, đền Sóc mở hội Gióng đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bao lì xì màu đỏ, đẹp quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hoa mai nở đúng vào sáng mùng Một."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đèn lồng treo lên cho nhà thêm vui."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bánh chưng có hình gì?",
+   "luaChon": [
+    "Hình vuông",
+    "Hình tròn",
+    "Hình tam giác"
+   ],
+   "dung": "Hình vuông",
+   "goiY": "Ba nói bánh chưng tượng trưng cho đất.",
+   "khen": "Đúng rồi! Bánh chưng vuông như đất."
+  },
+  {
+   "cauHoi": "Ai làm ra bánh chưng, bánh giầy?",
+   "luaChon": [
+    "Lang Liêu",
+    "Thánh Gióng",
+    "Sơn Tinh"
+   ],
+   "dung": "Lang Liêu",
+   "goiY": "Chàng hoàng tử con vua Hùng.",
+   "khen": "Giỏi quá! Lang Liêu dâng vua Hùng."
+  },
+  {
+   "cauHoi": "Bao lì xì thường có màu gì?",
+   "luaChon": [
+    "Màu đỏ",
+    "Màu đen",
+    "Màu xám"
+   ],
+   "dung": "Màu đỏ",
+   "goiY": "Màu của đèn lồng may mắn.",
+   "khen": "Đúng rồi! Màu đỏ mang may mắn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: TP. Hồ Chí Minh, rực rỡ mai vàng!"
+}

@@ -1,0 +1,445 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt04",
+ "so": 4,
+ "ten": "Ông Ápraham và lời hứa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "ba_v",
+   "ten": "Ba"
+  },
+  {
+   "ma": "sao_v",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "xara",
+   "ten": "Xara"
+  },
+  {
+   "ma": "isaac",
+   "ten": "Isaác"
+  },
+  {
+   "ma": "apraham",
+   "ten": "Ápraham"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Lên đường theo tiếng Chúa",
+   "nguon": "khung truyện; St 12,1-5; 17,5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay trời đầy sao. Cốm nằm dài trên bãi cỏ cùng Ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, trang này có hình một ông già đang bước đi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lúc ấy ông tên là Ápram."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Về sau Chúa đổi tên ông thành Ápraham. Ba đọc nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, Thiên Chúa phán với ông Ápraham."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con hãy rời bỏ quê hương, họ hàng và nhà cha con."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy đến miền đất Ta sẽ chỉ cho con."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta sẽ làm cho con thành một dân lớn, và chúc phúc cho con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Ápraham ra đi, đúng như Đức Chúa đã phán, cùng với vợ là bà Xara."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cháu ông là Lót cũng đi theo, cùng với các gia nhân và tài sản của ông."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Ápraham lên đường theo lời Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đi cùng vợ, cháu, các gia nhân và tài sản."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đêm nay sao nhiều quá, nhìn mãi không hết."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đếm sao trời",
+   "nguon": "St 15,1-6",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Ápraham chưa có con. Ông thưa với Thiên Chúa là ông buồn lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Thiên Chúa đưa ông ra ngoài, dưới bầu trời đầy sao."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con hãy ngước mắt lên trời."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Thử đếm các vì sao xem có đếm nổi không."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Dòng dõi con sẽ như thế đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Ápraham ngước nhìn lên. Sao nhiều vô kể, làm sao đếm cho hết?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông tin Thiên Chúa. Vì thế, Người coi ông là người công chính, nghĩa là người đẹp lòng Chúa."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ba ơi, giống bầu trời đêm nay quá!"
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Ừ. Ông Ápraham tin Chúa dù chưa thấy gì."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy ngước mắt lên trời và thử đếm các vì sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa đưa ông Ápraham ra ngoài, dưới trời đầy sao."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Con đếm một, hai, ba... nhiều quá đếm không nổi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ba vị khách",
+   "nguon": "St 18,1-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa trưa nóng, Đức Chúa hiện ra với ông Ápraham. Ông đang ngồi trước lều, gần cụm sồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ngước lên, thấy ba người đứng gần đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông chạy ra đón, cúi chào và mời họ nghỉ chân."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Xara làm bánh. Ông Ápraham chọn một con bê mềm và ngon để đãi khách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một vị khách nói rằng sang năm, bà Xara sẽ có một con trai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Xara đang nghe ở cửa lều, phía sau. Bà cười thầm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đức Chúa hỏi: có điều gì kỳ diệu vượt sức Đức Chúa không?"
+    },
+    {
+     "ai": "sao_v",
+     "ten": "Sao Ước",
+     "loi": "Chúa làm được hết, đúng không Ba?"
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Đúng đó. Không có gì vượt sức Chúa cả."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ngồi trước lều, gần cụm sồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Xara làm bánh mời khách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba vị khách đến nghỉ chân trước lều ông Ápraham."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Isaác chào đời",
+   "nguon": "St 21,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa giữ đúng lời Người đã hứa với bà Xara."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà có thai, và sinh cho ông Ápraham một con trai, đúng thời kỳ Chúa đã hứa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đặt tên con là Isaác."
+    },
+    {
+     "ai": "xara",
+     "ten": "Xara",
+     "loi": "Thiên Chúa đã làm cho tôi cười."
+    },
+    {
+     "ai": "xara",
+     "ten": "Xara",
+     "loi": "Ai nghe tin này cũng sẽ cười."
+    },
+    {
+     "ai": "xara",
+     "ten": "Xara",
+     "loi": "Ai dám báo trước là tôi sẽ cho con bú?"
+    },
+    {
+     "ai": "xara",
+     "ten": "Xara",
+     "loi": "Vậy mà tôi đã sinh con cho ông!"
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ba ơi, Isaác nghĩa là gì ạ?"
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Tên ấy gần với chữ \"cười\", con ạ. Chúa giữ lời, nên bà vui lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Isaác là con trai ông Ápraham và bà Xara."
+    },
+    {
+     "ai": "xara",
+     "ten": "Xara",
+     "loi": "Thiên Chúa đã làm cho tôi cười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa giữ đúng lời Người đã hứa."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Thử thách trên núi",
+   "nguon": "St 22,1-14; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa muốn thử lòng tin của ông Ápraham."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông vâng lời, đưa Isaác lên một ngọn núi ở miền Môrigia."
+    },
+    {
+     "ai": "isaac",
+     "ten": "Isaác",
+     "loi": "Thưa cha, có lửa, có củi đây, nhưng con chiên đâu ạ?"
+    },
+    {
+     "ai": "apraham",
+     "ten": "Ápraham",
+     "loi": "Con ơi, chính Thiên Chúa sẽ liệu con chiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng sứ thần của Đức Chúa từ trời gọi ông Ápraham: đừng làm hại đứa trẻ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ngước mắt nhìn, thấy một con cừu đực mắc sừng trong bụi cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông bắt con cừu ấy dâng lên thay cho Isaác."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chúa không để Isaác bị hại đâu con. Ông tin Chúa, và Chúa lo liệu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, con tin Chúa, dù có lúc con chưa hiểu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Này Cốm, trang tiếp theo có hình một chiếc thang!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai cha con lên một ngọn núi ở miền Môrigia."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con cừu đực mắc sừng trong bụi cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sứ thần của Đức Chúa gọi ông Ápraham từ trời."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ông Ápraham đếm gì trên trời?",
+   "luaChon": [
+    "Hạt cát",
+    "Các vì sao",
+    "Đám mây"
+   ],
+   "dung": "Các vì sao",
+   "goiY": "Chúa bảo ông ngước lên và đếm.",
+   "khen": "Đúng rồi! Ông đếm các vì sao."
+  },
+  {
+   "cauHoi": "Ông đãi ba vị khách món gì?",
+   "luaChon": [
+    "Cá nướng",
+    "Kem và kẹo",
+    "Bánh và thịt bê"
+   ],
+   "dung": "Bánh và thịt bê",
+   "goiY": "Bà Xara làm bánh, ông chọn thịt bê.",
+   "khen": "Giỏi quá! Ông đãi bánh và thịt bê."
+  },
+  {
+   "cauHoi": "Con trai bà Xara tên là gì?",
+   "luaChon": [
+    "Isaác",
+    "Lót",
+    "Êsau"
+   ],
+   "dung": "Isaác",
+   "goiY": "Tên ấy gần với chữ \"cười\".",
+   "khen": "Đúng rồi! Con trai bà Xara tên là Isaác."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lều ông Ápraham!"
+}

@@ -1,0 +1,477 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt01",
+ "so": 1,
+ "ten": "Lúc khởi đầu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Trang giấy cũ rơi ra",
+   "nguon": "khung truyện (không phải cảnh Kinh Thánh); câu trích St 1,1",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm Giáng sinh, Cốm vừa đọc xong chuyện hang đá Bêlem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gấp sách lại. Bỗng một trang giấy cũ trượt ra, chao chao rơi xuống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, trang gì thế này? Giấy vàng ố, mép sờn hết rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có một dòng chữ to. \"Lúc khởi đầu, Thiên Chúa sáng tạo trời đất.\""
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trời ơi, trang đầu cuốn Kinh Thánh của Mẹ đây mà!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hồi Mẹ bằng con, Bà ngoại tặng Mẹ cuốn sách ấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sách cũ quá, gáy bung ra, các trang lạc đi đâu hết."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ đọc cho con nghe đi Mẹ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ. Chúa Giêsu ra đời là ở giữa câu chuyện."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình đọc lại từ đầu, từ lúc chưa có gì cả nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang giấy cũ mà vẫn còn thơm mùi sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quyển Lễ hội giấu trang này lâu lắm rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cuốn sách này Mẹ đọc mỗi tối hồi bé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Phải có ánh sáng",
+   "nguon": "St 1,1-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc khởi đầu, Thiên Chúa sáng tạo trời đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đất còn trống rỗng, chưa có hình dạng. Bóng tối bao trùm khắp nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thần khí Thiên Chúa bay lượn trên mặt nước."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Phải có ánh sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Liền có ánh sáng. Thiên Chúa thấy ánh sáng tốt đẹp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người gọi ánh sáng là \"ngày\", gọi bóng tối là \"đêm\"."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Qua một buổi chiều và một buổi sáng: đó là ngày thứ nhất."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa chỉ nói một câu mà có ánh sáng luôn hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi con. Lời Chúa nói ra là thành sự thật."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc ấy chưa có gì cả, chỉ có bóng tối và nước."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Phải có ánh sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thần khí Thiên Chúa bay lượn trên mặt nước."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trời, đất, biển và cây cỏ",
+   "nguon": "St 1,6-13",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ hai, Thiên Chúa làm ra cái vòm ở giữa khối nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người gọi cái vòm ấy là \"trời\"."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ ba, Thiên Chúa phán:"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Nước phía dưới trời phải tụ lại một nơi, để chỗ cạn lộ ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chỗ cạn là \"đất\", nước tụ lại là \"biển\"."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi đất trổ sinh cỏ xanh tươi, và cây ra trái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong mỗi trái có hạt giống, để cây mọc lên mãi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa thấy thế là tốt đẹp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ hai có bầu trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước tụ lại thành biển, chỗ cạn thành đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong trái có hạt giống, gieo xuống lại mọc thành cây."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mặt trời, mặt trăng, cá và chim",
+   "nguon": "St 1,14-23",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ tư, Thiên Chúa làm ra hai vầng sáng lớn trên vòm trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vầng lớn hơn điều khiển ngày. Vầng nhỏ hơn điều khiển đêm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người cũng làm ra các ngôi sao."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Vầng sáng lớn là mặt trời, vầng nhỏ là mặt trăng phải không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Chúa đặt chúng lên trời để soi sáng mặt đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ năm, nước đầy sinh vật lúc nhúc, và chim bay lượn trên trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người làm ra cả những thuỷ quái khổng lồ dưới nước."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy sinh sôi nảy nở thật nhiều, cho đầy biển."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vầng sáng lớn hơn để điều khiển ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cũng làm ra các ngôi sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới nước có thuỷ quái khổng lồ, trên trời có chim bay."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Con người giống hình ảnh Thiên Chúa",
+   "nguon": "St 1,24-31; 2,7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ sáu, đất sinh ra gia súc, dã thú và các loài bò sát."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Chúng ta hãy làm ra con người theo hình ảnh chúng ta, giống như chúng ta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa lấy bụi đất nặn ra con người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người thổi sinh khí vào lỗ mũi, và con người trở nên một sinh vật."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa sáng tạo con người có nam có nữ, và chúc phúc cho họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người cho con người làm chủ cá biển, chim trời và muôn thú."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa thấy mọi sự Người đã làm ra quả là rất tốt đẹp!"
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Con cũng giống hình ảnh Chúa hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Con biết yêu thương, biết cầu nguyện: Chúa ở trong con đó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ sáu, đất có gia súc và dã thú."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa thổi sinh khí vào, con người được sống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mọi sự Chúa làm ra đều rất tốt đẹp!"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Ngày thứ bảy",
+   "nguon": "St 2,1-3; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thế là trời đất và muôn vật đã hoàn tất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ bảy, Thiên Chúa nghỉ ngơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người chúc phúc cho ngày thứ bảy và làm cho ngày ấy nên thánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúa nghỉ ngơi, giống con nghỉ ngày Chúa Nhật hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ con. Chúa Nhật là ngày Chúa Giêsu sống lại, nên cả nhà đi lễ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, cảm ơn Chúa đã làm ra trời, biển, cây và cả con nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, trang sau còn thiếu! Trang thứ hai lạc đâu rồi nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ bảy, Thiên Chúa nghỉ ngơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn Chúa đã làm ra con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sẽ giúp Cốm tìm hết các trang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai tặng Mẹ cuốn sách ấy?",
+   "luaChon": [
+    "Bà ngoại",
+    "Ông nội",
+    "Cô giáo"
+   ],
+   "dung": "Bà ngoại",
+   "goiY": "Mẹ kể: Bà ngoại đã tặng Mẹ.",
+   "khen": "Giỏi quá! Bà ngoại tặng Mẹ cuốn sách."
+  },
+  {
+   "cauHoi": "Chúa lấy gì nặn ra con người?",
+   "luaChon": [
+    "Nước biển",
+    "Bụi đất",
+    "Lá cây"
+   ],
+   "dung": "Bụi đất",
+   "goiY": "Trang truyện nói Chúa lấy thứ gì dưới đất.",
+   "khen": "Đúng rồi! Chúa lấy bụi đất nặn ra con người."
+  },
+  {
+   "cauHoi": "Ngày thứ nhất Chúa làm ra gì?",
+   "luaChon": [
+    "Mây trắng",
+    "Cá và chim",
+    "Ánh sáng"
+   ],
+   "dung": "Ánh sáng",
+   "goiY": "Ngày đầu tiên có thứ gì sáng lên?",
+   "khen": "Đúng rồi! Ngày thứ nhất có ánh sáng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lúc khởi đầu!"
+}

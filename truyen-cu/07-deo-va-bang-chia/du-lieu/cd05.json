@@ -1,0 +1,617 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd05",
+ "so": 5,
+ "ten": "Cửa hàng của Bé Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "tanaka",
+   "ten": "Bác Tanaka"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chợ sáng đông vui. Trên nền gạch trước sạp bác Tanaka, cuốn vở ô li của Cốm rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo nhảy ra trước. Bộp, bộp! Dẻo em và Bé Dẻo lộn nhào theo, ngay giữa chợ."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Chào các cháu! Bác bán bóng bay và đồ chơi ở chợ này."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bác ơi, cháu muốn mở cửa hàng! Cháu bán kẹo mút, hoa giấy và sao giấy."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bác cho cháu mượn góc chợ này. Bán hàng thì phải sòng phẳng nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cộp! Cửa hàng của Bé Dẻo khai trương! Món nào cũng năm nghìn, không mặc cả!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, em trả bằng lá cây được không? Hôm qua em hỏi rồi mà!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Không! Chị chỉ nhận xu năm nghìn. Lá cây không phải tiền!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chia cho năm là xem có mấy lần năm. Mỗi đồng xu đúng năm nghìn đấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm xu theo năm: năm, mười, mười lăm. Tớ còn biết tung hứng xu nữa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sạp của Bé Dẻo mở cửa. Trước sạp có ba khay trả tiền, khay nào cũng cắm cờ năm nghìn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mời khách! Món nào cũng năm nghìn. Một xu năm nghìn đổi một món!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ có năm nghìn. Tớ mua được mấy món?",
+     "phepTinh": "5 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bước lên, đặt một đồng xu năm nghìn vào khay thứ nhất. Keng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Một xu là năm nghìn. Năm chia năm bằng một: một món!",
+     "phepTinh": "5 : 5 = 1"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cộp! Bán! Một cây kẹo mút cho cậu."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bác có mười nghìn. Cháu bán cho bác mấy bông hoa giấy?",
+     "phepTinh": "10 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác Tanaka đặt từng đồng xu vào khay giữa: năm nghìn, mười nghìn."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Hai xu: năm, mười. Mười chia năm bằng hai. Bác mua hai bông!",
+     "phepTinh": "10 : 5 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, em mua ba món! Em trả bằng lá cây nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cộp! Lá cây không phải tiền. Không mặc cả với chị!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế cúc áo thì sao bác? Cúc tròn tròn y như xu!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ha ha! Cúc để cài áo, không để trả tiền đâu cháu."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, cho em mượn tiền đi mà!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh cho em mượn mười lăm nghìn, toàn xu năm nghìn đấy!",
+     "phepTinh": "15 : 5 = ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Nhưng xem tớ làm xiếc đã! Thần tung hứng ra tay đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay dài của Dẻo nhón ba xu trong hai khay, thêm ba xu của mình. Sáu đồng xu bay vòng vòng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Á! Tiền của khách đấy! Trả về đúng khay ngay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lộp độp! Xu rơi như mưa, Dẻo em ôm đầu. Đồng nào về đúng khay nấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thấy chưa? Khay giữa vẫn hai xu. Mười chia năm vẫn bằng hai!",
+     "phepTinh": "10 : 5 = 2"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Khay em ba xu: năm, mười, mười lăm. Mười lăm chia năm bằng ba!",
+     "phepTinh": "15 : 5 = 3"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em mua kẹo, hoa và sao giấy! Mai em trả anh bằng cúc áo nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Có bốn gói quà khách ở xa đặt mua. Mình ra bưu điện gửi đi thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bưu điện mát rượi. Trên sàn có cái thang gỗ nằm dài, mỗi bậc gắn một thẻ giá."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Tớ là bưu tá Carlita. Đây là thang cước, mỗi con tem năm nghìn."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đặt gói quà lên bậc giá. Dán một tem, gói lùi một bậc. Về số không là đủ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Gói đầu gửi Gabby, cước hai mươi nghìn. Cần mấy con tem?",
+     "phepTinh": "20 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay dài của Dẻo đặt gói quà lên bậc hai mươi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita dán từng con tem. Gói quà nhảy lùi: mười lăm, mười, năm, không!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn bước nhảy, bốn con tem. Hai mươi chia năm bằng bốn!",
+     "phepTinh": "20 : 5 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Carlita ơi, gói sau bớt cho em một bậc nhé!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Thang cước không biết mặc cả đâu em!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Gói thứ hai gửi Pandy, cước hai mươi lăm nghìn.",
+     "phepTinh": "25 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cộp, cộp! Mỗi con tem, gói quà lùi một bậc, từ hai mươi lăm về không."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm bước nhảy, năm con tem. Hai mươi lăm chia năm bằng năm!",
+     "phepTinh": "25 : 5 = 5"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gói thứ ba gửi Peppa, cước ba mươi nghìn.",
+     "phepTinh": "30 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita dán tem liền tay. Gói quà nhảy lùi từng bậc, về đến số không."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Sáu bước nhảy, sáu con tem. Ba mươi chia năm bằng sáu!",
+     "phepTinh": "30 : 5 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, em bé tí, vừa một thùng quà. Gửi em sang nhà chị Gabby đi!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Không gửi em đâu! Gửi em đi rồi ai mặc cả với chị?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gói cuối gửi George, cước ba mươi lăm nghìn. Gói to nhất đấy!",
+     "phepTinh": "35 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cộp, cộp, cộp! Gói quà nhảy lùi bảy bậc, từ ba mươi lăm về không."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy bước nhảy, bảy con tem. Ba mươi lăm chia năm bằng bảy!",
+     "phepTinh": "35 : 5 = 7"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Xong cả bốn gói! Chiều nay tớ bán bóng bay ở công viên, ghé chơi nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều ở công viên. Ba sạp bóng bay đứng cạnh nhau: của Carlita, bác Tanaka và Bé Dẻo."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, ba sạp cùng bán một chùm bóng. Mua sạp nào rẻ nhất?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mời mỗi sạp xếp giá bằng xu năm nghìn. Sạp nào ít xu nhất là rẻ nhất!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Chùm bóng của chị giá bốn mươi nghìn.",
+     "phepTinh": "40 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita xếp từng đồng xu năm nghìn vào khay, đủ bốn mươi nghìn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Năm, mười, mười lăm… bốn mươi! Tám xu. Bốn mươi chia năm bằng tám!",
+     "phepTinh": "40 : 5 = 8"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Chùm bóng của bác giá bốn mươi lăm nghìn, cháu ạ.",
+     "phepTinh": "45 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác Tanaka xếp xu vào khay giữa, từng đồng một, đủ bốn mươi lăm nghìn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín xu. Bốn mươi lăm chia năm bằng chín!",
+     "phepTinh": "45 : 5 = 9"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Còn chị? Chùm bóng của chị giá bao nhiêu?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cộp! Bóng của chị là bóng xịn: năm mươi nghìn. Không mặc cả!",
+     "phepTinh": "50 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo xếp xu vào khay, đồng nào cũng đặt thật mạnh, đủ năm mươi nghìn."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười xu, hết cột rồi! Năm mươi chia năm bằng mười!",
+     "phepTinh": "50 : 5 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám xu, chín xu, mười xu. Sạp chị đắt nhất! Sạp chị Carlita rẻ nhất!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hừm! Đếm xu thì chị thua thật. Mai chị bán bốn mươi thôi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Carlita ơi, em mua chùm này! Em trả… bằng lá cây nhé?"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp! Lá cây không mua được bóng đâu em!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Thôi, chị khao em chùm bóng rẻ nhất. Ai bảo em đếm giỏi thế!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nắng sắp tắt rồi. Mình ra bãi cỏ viết lại bảng chia năm nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắng chiều vàng trên bãi cỏ. Bé Dẻo nhún tóc lò xo: cộp, cộp, cửa hàng đóng cửa!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hôm nay tớ học được: đếm xu năm nghìn, đếm tem, đều là chia cho năm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình viết cả ngày hôm nay thành bảng chia năm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm chia năm bằng một, mười chia năm bằng hai, cứ thế đến năm mươi chia năm bằng mười.",
+     "phepTinh": "5 : 5 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân năm hôm cứu sao biển: năm nhân bảy bằng ba mươi lăm!",
+     "phepTinh": "35 : 5 = 7"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Xu, tem, bóng bay: em đếm giỏi nhất! Em là khách hàng số một!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Khách số một mà toàn trả bằng lá cây với cúc áo!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mai về nông trại đếm trứng nhé chị Cốm! Em sẽ trốn vào khay trứng cho vui!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo trượt dẹp lép vào vở ô li trên bãi cỏ. Cốm vẫy tay: Mai gặp ở nông trại!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 20 : 5 = ?",
+   "luaChon": [
+    "5",
+    "3",
+    "4"
+   ],
+   "dung": "4",
+   "goiY": "Năm nhân mấy thì bằng hai mươi?",
+   "khen": "Đúng rồi! Hai mươi chia năm bằng bốn."
+  },
+  {
+   "cauHoi": "Có bốn mươi nghìn chia đều vào năm xu. Mỗi xu mấy nghìn?",
+   "luaChon": [
+    "40",
+    "9",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Chia lần lượt, mỗi xu một nghìn.",
+   "khen": "Giỏi lắm! Bốn mươi chia năm bằng tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 25",
+   "luaChon": [
+    "6",
+    "5",
+    "4"
+   ],
+   "dung": "5",
+   "goiY": "Đếm thêm năm đến hai mươi lăm.",
+   "khen": "Đúng! Năm nhân năm bằng hai mươi lăm, nên hai mươi lăm chia năm bằng năm."
+  },
+  {
+   "cauHoi": "Có bốn mươi lăm nghìn, mỗi xu năm nghìn. Được mấy xu?",
+   "luaChon": [
+    "8",
+    "10",
+    "9"
+   ],
+   "dung": "9",
+   "goiY": "Cứ năm nghìn là một xu.",
+   "khen": "Đúng rồi! Bốn mươi lăm chia năm bằng chín."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 50 : 5 = 10",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: năm nhân mười bằng mấy?",
+   "khen": "Chính xác! Năm mươi chia năm bằng mười."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy năm chia năm bằng mấy? 5 × 1 = 5",
+   "luaChon": [
+    "3",
+    "1",
+    "5"
+   ],
+   "dung": "1",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Năm chia năm bằng một."
+  },
+  {
+   "cauHoi": "Từ mười lăm nhảy lùi, mỗi bước năm, về số không. Mấy bước?",
+   "luaChon": [
+    "2",
+    "4",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Mỗi bước bớt năm, đếm số bước.",
+   "khen": "Giỏi quá! Mười lăm chia năm bằng ba."
+  },
+  {
+   "cauHoi": "Mỗi xu năm nghìn. Có mấy xu?",
+   "luaChon": [
+    "3",
+    "1",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Đếm số xu.",
+   "khen": "Đúng rồi! Mười chia năm bằng hai.",
+   "hinh": {
+    "item": "🪙",
+    "each": 5,
+    "groups": 2,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 35",
+   "luaChon": [
+    "6",
+    "8",
+    "7"
+   ],
+   "dung": "7",
+   "goiY": "Đếm thêm năm đến ba mươi lăm.",
+   "khen": "Đúng! Năm nhân bảy bằng ba mươi lăm, nên ba mươi lăm chia năm bằng bảy."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng sáu?",
+   "luaChon": [
+    "25 : 5",
+    "35 : 5",
+    "30 : 5"
+   ],
+   "dung": "30 : 5",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Ba mươi chia năm bằng sáu."
+  }
+ ]
+}

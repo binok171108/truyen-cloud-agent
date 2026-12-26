@@ -1,0 +1,325 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct23",
+ "so": 23,
+ "ten": "Phản Xạ Chớp Nhoáng",
+ "ghiChuNguon": "SUNY Anatomy & Physiology \"Somatic Reflexes\" (chạm bếp nóng thì rụt tay; tủy sống có thể làm trung tâm phản xạ); KidsHealth \"What to Do About Burns\" (xả nước mát, không lạnh, lên chỗ bỏng); WHO \"Burns\" (làm mát vết bỏng ngay bằng nước mát đang chảy). Đồ nóng để xa mép bàn, người lớn rót nước nóng: lời khuyên an toàn chung. Không dùng con số.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "puggie",
+   "ten": "Puggie Paws"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ối, cốc nóng quá!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Đảo Nghỉ Ngơi nhà Doozie, đậu cạnh bàn trà thấp."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… Nobita ơi, tớ nhờ người lớn rót trà ấm rồi. Ngồi nghỉ với tớ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốc trà nóng đặt sát mép bàn. Nobita với tay lấy bánh, ngón tay chạm vào cốc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vụt! Nobita rụt tay lại ngay, nhanh hơn cả lúc kịp nghĩ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ối, nóng! Puggie ơi, sao tay tớ tự rụt lại nhanh thế nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem tin “Nóng!” chạy đường nào nhé! Puggie đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… đi chứ! Tớ cũng muốn biết lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hơi nóng bốc lên đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tay tớ rụt nhanh ghê!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… ngồi nghỉ nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Tin Nóng chạy thật nhanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita hít một hơi thật sâu. Tàu Hạt Đậu bay vào mũi, lượn xuống tới Dây Cáp Tủy Sống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, có một tia sáng cam chạy vụt qua kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao Ước ơi, đó là tin “Nóng!” chạy từ ngón tay vào tủy sống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tủy sống ra lệnh ngay: “Rụt tay!”. Thế là tay rụt lại liền."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… nhanh hơn cả lúc Nobita kịp nghĩ hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Puggie. Việc cơ thể tự làm thật nhanh như thế gọi là phản xạ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tin Nóng chạy vụt qua!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… nhanh quá trời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhanh như tia chớp!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Phản xạ bảo vệ mình",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bay chậm dọc sợi cáp. Những tia sáng nhỏ chạy qua chạy lại rất nhanh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, phản xạ giúp mình tránh nguy hiểm trong tích tắc."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bụi bay tới thì mắt tự chớp. Sặc nước thì cổ tự ho."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thế hôm trước Nobita hắt hơi cũng là phản xạ hả, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Sao Ước! Cơ thể tự bảo vệ mình rất nhanh."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… phản xạ giống chú chó canh cửa, chủ chưa kịp gọi đã sủa báo rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tủy sống ra lệnh ngay!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Gâu! Sủa báo trước nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chớp mắt cũng là phản xạ!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đồ nóng xa mép bàn",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối! Nobita lại với tay lấy bánh. Ấm trà nóng đang ở sát mép bàn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu đẩy ấm trà vào giữa bàn nhé! Đồ nóng phải để xa mép bàn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ đẩy ấm vào giữa rồi. Cốc nóng cũng vào trong luôn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả đội canh từng tia trên cáp: tia “Nóng!” thì tủy sống rụt tay ngay, tia “Mát” thì để yên."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… Nobita ơi, lần sau muốn rót nước nóng, mình nhờ người lớn nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, lỡ bị bỏng thì báo người lớn ngay, rồi xả nước mát lên chỗ đó nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tia xanh Mát, để yên!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đồ nóng vào giữa bàn rồi!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Nhờ người lớn rót nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nhanh hơn cả nghĩ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống tấm thảm rộng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại cạnh bàn trà."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Nobita ơi, từ nay tớ đặt cốc nóng vào giữa bàn. Hì hì… mình ngồi nghỉ thôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Phản xạ bảo vệ mình rất nhanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Giấc Mơ Ngọt Ngào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Cốc nóng ở giữa bàn rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thổi nguội rồi mới uống!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đảo Nghỉ Ngơi ấm áp quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chạm cốc nóng, tay làm gì?",
+   "luaChon": [
+    "Rụt lại ngay",
+    "Cầm thật chặt",
+    "Đợi thật lâu"
+   ],
+   "dung": "Rụt lại ngay",
+   "goiY": "Vụt! Nhanh hơn cả nghĩ.",
+   "khen": "Đúng rồi! Phản xạ rụt tay ngay."
+  },
+  {
+   "cauHoi": "Đồ nóng nên để ở đâu?",
+   "luaChon": [
+    "Giữa bàn",
+    "Sát mép bàn",
+    "Dưới sàn"
+   ],
+   "dung": "Giữa bàn",
+   "goiY": "Nobita đẩy ấm trà vào đâu?",
+   "khen": "Giỏi quá! Đồ nóng xa mép bàn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Phản xạ chớp nhoáng!"
+}

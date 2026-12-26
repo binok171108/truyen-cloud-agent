@@ -1,0 +1,528 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc13",
+ "so": 13,
+ "ten": "Kho báu của Ông Rùa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ongrua",
+   "ten": "Ông Rùa"
+  },
+  {
+   "ma": "besao",
+   "ten": "Bé Sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm bên suối đá trong rừng, Cốm và Bé Sao tìm thấy một tấm bản đồ cũ."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Các cháu ơi! Hồi nhỏ, ông chôn một rương báu ở công viên. Đó là bản đồ của ông."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Rương khoá ba số. Bản đồ có ba chặng: suối đá, gành cua và cầu trượt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang vở ô li bên bờ suối rung rinh. Bộp! Dẻo rơi xuống, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đi tìm kho báu hả? Cho tớ đi với! Mà suối này qua kiểu gì?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, có ba hàng đá, hòn nào cũng có số. Bờ bên kia là hai mươi tư."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Câu đố thứ nhất: hàng đá to, mỗi bước tám. Mấy bước thì tới hai mươi tư?",
+     "phepTinh": "8 × ? = 24"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ông ơi, để cháu! Chân cao su của cháu dài ra như cà kheo, bước đá to vừa khít ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhảy từng bước trên đá to: tám, mười sáu, hai mươi tư! Ba bước là tới bờ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đà mạnh quá, tớ nhảy thêm một bước nữa: ba mươi hai!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bõm! Chỗ ba mươi hai là bãi bùn. Dẻo dẹp lép như tờ giấy, trượt một vệt dài rồi phồng lại."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Bờ là hai mươi tư thôi cháu. Thêm một bước tám là lọt bùn đấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hì hì, cháu nhớ rồi ạ! Ba bước tám là hai mươi tư. Tám nhân ba bằng hai mươi tư.",
+     "phepTinh": "8 × 3 = 24"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, số đầu tiên của khoá là ba!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tới lượt tụi mình! Tớ đi hàng đá vừa, mỗi bước sáu. Mấy bước nhỉ?",
+     "phepTinh": "6 × ? = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bước từng hòn: sáu, mười hai, mười tám, hai mươi tư. Bốn bước là sang tới bờ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu nhân bốn bằng hai mươi tư. Cậu sang đi, Bé Sao!",
+     "phepTinh": "6 × 4 = 24"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Chân tớ ngắn, tớ đi hàng sỏi nhỏ, mỗi bước ba thôi. Ba nhân mấy bằng hai mươi tư?",
+     "phepTinh": "3 × ? = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao nhảy tí tách trên sỏi: ba, sáu, chín, mười hai… hai mươi mốt, hai mươi tư!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Ông ơi, cháu nhảy tám bước ạ! Ba nhân tám bằng hai mươi tư.",
+     "phepTinh": "3 × 8 = 24"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Giỏi lắm các cháu! Ba hàng đá, ba cách bước, đều tới hai mươi tư. Ra biển thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chặng hai: gành cua trên bãi biển. Dưới cát có tiếng lách cách, lách cách."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Nhà các bạn cua đấy. Câu đố thứ hai: có mấy bạn cua đang trốn dưới cát?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từng đôi càng thò lên khỏi cát, kẹp lách cách. Bạn cua nào cũng có hai càng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ đếm theo đôi: hai, bốn, sáu, tám, mười, mười hai, mười bốn. Mười bốn cái càng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi bạn hai càng, tất cả mười bốn càng. Hai nhân mấy bằng mười bốn?",
+     "phepTinh": "2 × ? = 14"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy bạn cua chui lên khỏi cát, giơ càng chào. Hai nhân bảy bằng mười bốn!",
+     "phepTinh": "2 × 7 = 14"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, số thứ hai của khoá là bảy!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Các bạn cua bảo: muốn qua gành, phải tặng vỏ sò. Ông có ba mươi lăm vỏ sò đây."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Câu đố thứ ba: phát đều ba mươi lăm vỏ sò cho bảy bạn cua. Mỗi bạn mấy cái?",
+     "phepTinh": "? × 7 = 35"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ phát! Mỗi lượt, mỗi bạn cua nhận một vỏ sò."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo dài ra như sợi mì. Lượt thứ nhất: mỗi bạn cua một vỏ sò."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một lượt phát bảy vỏ sò. Bảy nhân một bằng bảy.",
+     "phepTinh": "7 × 1 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt hai, lượt ba, lượt bốn, lượt năm. Phát xong ba mươi lăm vỏ sò!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mỗi lượt bảy vỏ: bảy, mười bốn, hai mươi mốt, hai mươi tám, ba mươi lăm. Năm lượt!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy nhân năm bằng ba mươi lăm. Đủ hết số vỏ sò của ông!",
+     "phepTinh": "7 × 5 = 35"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông ơi, mỗi bạn cua có năm vỏ sò ạ! Năm nhân bảy bằng ba mươi lăm.",
+     "phepTinh": "5 × 7 = 35"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Đếm từng bạn cua: năm, mười, mười lăm, hai mươi, hai mươi lăm, ba mươi, ba mươi lăm!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đúng rồi! Năm lượt bảy vỏ, hay bảy bạn năm vỏ, đổi chỗ vẫn là ba mươi lăm.",
+     "phepTinh": "7 × 5 = 5 × 7"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, số cuối của khoá là năm! Ba, bảy, năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các bạn cua vui quá, nhảy múa lạch xạch, giơ càng chỉ lối qua gành."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cảm ơn các bạn cua! Mình tới cầu trượt ở công viên thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống ở công viên. Dưới chân cầu trượt có một ụ đất đánh chữ X đỏ."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đúng chỗ này! Hồi bằng tuổi các cháu, ông chôn rương ở đây."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ông ơi, để cháu đào ạ! Tay cao su của cháu đào nhanh lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay đào, đất bay tung toé. Rương báu trồi lên, khoá có ba bánh xe số."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh thứ nhất: mỗi bước tám, ba bước tới hai mươi tư. Số ba!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Bánh thứ hai: mười bốn cái càng, mỗi bạn cua hai càng. Số bảy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bánh thứ ba: mỗi bạn cua năm vỏ sò. Số năm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Nắp rương bật mở. Đồng vàng và ngọc trai sáng lấp lánh!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Ba mươi sáu đồng vàng, phát đều cho bốn túi: Cốm, Dẻo, Bé Sao và ông.",
+     "phepTinh": "? × 4 = 36"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, mỗi lượt thả một đồng vào mỗi túi. Bốn, tám, mười hai…"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "…hai mươi tám, ba mươi hai, ba mươi sáu! Chín lượt là đủ ba mươi sáu đồng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm từng túi: chín, mười tám, hai mươi bảy, ba mươi sáu. Bốn túi như nhau!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi túi chín đồng vàng ạ! Chín nhân bốn bằng ba mươi sáu.",
+     "phepTinh": "9 × 4 = 36"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Ông ơi, trong rương còn hai mươi tám viên ngọc trai ạ. Mình làm gì đây?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Mình gói quà cảm ơn các bạn cua. Mỗi túi nhỏ bốn viên ngọc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn nhân mấy bằng hai mươi tám? Mình gói thử từng túi nhé!",
+     "phepTinh": "4 × ? = 28"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay, thả bốn viên ngọc vào túi thứ nhất, rồi bốn viên vào túi thứ hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Túi thứ ba, thứ tư, thứ năm, thứ sáu, thứ bảy. Vừa hết ngọc trai!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Bốn, tám, mười hai, mười sáu, hai mươi, hai mươi tư, hai mươi tám. Bảy túi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn nhân bảy bằng hai mươi tám. Bảy túi, vừa đủ bảy bạn cua ạ!",
+     "phepTinh": "4 × 7 = 28"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đúng rồi! Tối nay ông mang quà ra gành cua rồi về biển. Cảm ơn các cháu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, hôm nay mình tìm ra số thiếu ở suối đá, ở biển và ở công viên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hoàng hôn đỏ rực. Dẻo dẹp lép như tờ giấy, trượt một mạch vào trang vở ô li."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tạm biệt Dẻo! Mai tụi mình lại đi tìm kho báu nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 24",
+   "luaChon": [
+    "4",
+    "3",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Lấy tám mấy lần thì được hai mươi tư?",
+   "khen": "Đúng! Tám nhân ba bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 24",
+   "luaChon": [
+    "5",
+    "4",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Lấy sáu mấy lần thì được hai mươi tư?",
+   "khen": "Đúng! Sáu nhân bốn bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Có tám bước, mỗi bước ba viên sỏi. Tất cả mấy viên sỏi?",
+   "luaChon": [
+    "27",
+    "24",
+    "8"
+   ],
+   "dung": "24",
+   "goiY": "Ba nhân tám.",
+   "khen": "Giỏi lắm! Ba nhân tám bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Mười bốn cái càng thò lên, mỗi bạn cua hai càng. Mấy bạn cua?",
+   "luaChon": [
+    "7",
+    "6",
+    "12"
+   ],
+   "dung": "7",
+   "goiY": "Hai nhân mấy bằng mười bốn?",
+   "khen": "Đúng rồi! Hai nhân bảy bằng mười bốn."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 7 × 5 = ?",
+   "luaChon": [
+    "35",
+    "34",
+    "42"
+   ],
+   "dung": "35",
+   "goiY": "Lấy bảy, năm lần.",
+   "khen": "Đúng rồi! Bảy nhân năm bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 5 × 7 = 40",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại năm nhân bảy xem nào.",
+   "khen": "Đúng là sai rồi! 5 × 7 = 35. Năm nhân bảy bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Đếm thêm bốn: số tiếp theo là? 16, 20, 24, ?",
+   "luaChon": [
+    "32",
+    "28",
+    "29"
+   ],
+   "dung": "28",
+   "goiY": "Lấy số cuối cộng thêm bốn.",
+   "khen": "Đúng rồi! Bốn nhân bảy bằng hai mươi tám."
+  },
+  {
+   "cauHoi": "Ba mươi sáu đồng vàng phát đều bốn túi. Mỗi túi mấy đồng?",
+   "luaChon": [
+    "8",
+    "9",
+    "32"
+   ],
+   "dung": "9",
+   "goiY": "Mấy nhân bốn bằng ba mươi sáu?",
+   "khen": "Giỏi lắm! Chín nhân bốn bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 27?",
+   "luaChon": [
+    "9 × 3",
+    "9 × 2",
+    "9 × 4"
+   ],
+   "dung": "9 × 3",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Chín nhân ba bằng hai mươi bảy."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 7 × 8  ?  7 × 4",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "7 × 8 = 56. Còn 7 × 4?",
+   "khen": "Đúng rồi! 56 > 28."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 4 + 4 + 4",
+   "luaChon": [
+    "3 × 3",
+    "4 × 4",
+    "4 × 3"
+   ],
+   "dung": "4 × 3",
+   "goiY": "Có mấy số bốn cộng với nhau?",
+   "khen": "Đúng rồi! Lấy bốn, ba lần. Bốn nhân ba bằng mười hai."
+  }
+ ]
+}

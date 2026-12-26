@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn26",
+ "so": 26,
+ "ten": "Bí Mật Của Bạn Thân",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Childhelp \"Safe vs. Unsafe Secrets\" https://childhelp.org/safe-vs-unsafe-secrets-how-to-talk-to-kids-about-the-difference/ (\"A surprise is something that makes people happy and doesn’t stay hidden forever.\"; \"Safe surprises have a happy ending, are temporary, and don’t make anyone feel scared or uncomfortable.\"; \"Unsafe secrets make children feel uncomfortable, confused, scared, or guilty, and are meant to stay hidden.\"; \"You won’t get into trouble for telling the truth.\"; \"If you’re worried about something, I want to know.\"). KidsHealth \"Stomachaches\" https://kidshealth.org/en/parents/stomachaches-sheet.html (gọi bác sĩ khi đau thường xuyên, tăng dần hoặc dữ dội). Cleveland Clinic https://health.clevelandclinic.org/stomach-aches-5-things-parents-should-know/ (\"Stomachaches in children are common\"). KidsHealth \"Medicines: Using Them Safely\" https://kidshealth.org/en/parents/medication-safety.html (\"talk with your doctor or pharmacist before giving them to your child\"; \"Never give a child a medicine that is meant for adults.\"). Truyện không nêu nguyên nhân đau bụng, không tả bệnh; người lớn chăm ngay, không tự cho uống thuốc, gọi mẹ bạn tới đón.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "creampup",
+   "ten": "Cream Pup"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bí mật bánh bất ngờ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Ba, Mẹ đưa Cốm và Cakey sang Đảo Ngon Miệng làm bánh với Cream Pup."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Mình làm bánh cupcake tặng Doozie. Suỵt, bí mật bất ngờ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hay quá! Doozie sẽ vui lắm đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai cũng xúm vào trang trí bánh. Riêng Cakey ngồi im một góc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cakey thích làm bánh nhất mà. Sao hôm nay lạ thế?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ… tớ chỉ muốn ngồi thôi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: vì sao Cakey ngồi im?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Suỵt! Bí mật nhé!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ ngồi đây thôi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các con làm bánh vui nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cái nhăn mặt",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Cakey ôm bụng, thỉnh thoảng lại nhăn mặt."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Cakey xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey, cậu thấy thế nào?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bụng tớ đau từ sáng. Cậu giữ bí mật nhé, đừng nói với ai."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ sợ mẹ lo, không cho tớ đi chơi nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật này có nên giữ không nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để tớ nghĩ đã."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Cakey ôm bụng!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Đừng nói ai nhé…"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có nên giữ không?"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hai loại bí mật",
+   "loi": [
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Bánh tặng Doozie là bí mật vui. Mai tặng xong, ai cũng cười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cream Pup phủ khăn lên khay bánh, giữ bất ngờ cho Doozie."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Còn bí mật làm bạn đau, làm mình lo lắng thì phải kể người lớn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey đau bụng từ sáng. Đây không phải bí mật vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy mình báo người lớn ngay!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Nhưng cậu hứa với tớ rồi mà…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thương cậu, nên tớ phải nói."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Bí mật vui đấy!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Bạn đau thì kể người lớn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thương cậu mà."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Kể với Mẹ",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, Cakey đau bụng từ sáng mà không dám nói ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cảm ơn con đã kể với mẹ. Kể ra là đúng rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ ngồi xuống cạnh Cakey, nói thật nhẹ nhàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cháu không bị mắng đâu. Cháu đau ở chỗ nào, chỉ bác xem nào?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Đau ở đây ạ. Cháu sợ mẹ cháu lo."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cháu thương cháu, mẹ muốn biết ngay. Bác gọi mẹ cháu tới đón nhé."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối đây: bạn đau thì báo người lớn ngay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cảm ơn con đã kể."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Đau ở đây ạ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Báo người lớn ngay!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ngồi nghỉ chờ mẹ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ cho Cakey ngồi nghỉ chỗ mát, rồi gọi điện cho mẹ Cakey."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bác không tự cho cháu uống thuốc. Mẹ cháu sẽ hỏi bác sĩ nhé."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cảm ơn Cốm. Nói ra rồi, tớ thấy đỡ lo hơn."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Còn bí mật bánh tặng Doozie, mình vẫn giữ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Bạn đau thì báo người lớn ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, lấp lánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Phòng thủ công nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Mai tặng Doozie nhé!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cảm ơn Cốm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cháu ngồi nghỉ nhé."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bí mật nào nên giữ?",
+   "luaChon": [
+    "Bánh tặng bất ngờ",
+    "Bạn bị đau",
+    "Bạn gặp nguy"
+   ],
+   "dung": "Bánh tặng bất ngờ",
+   "goiY": "Cream Pup giữ bí mật gì?",
+   "khen": "Đúng rồi! Bí mật vui thì giữ."
+  },
+  {
+   "cauHoi": "Bạn đau mà bảo giấu, con làm gì?",
+   "luaChon": [
+    "Báo người lớn ngay",
+    "Giữ bí mật mãi",
+    "Đưa bạn thuốc"
+   ],
+   "dung": "Báo người lớn ngay",
+   "goiY": "Cốm đã kể với ai?",
+   "khen": "Giỏi quá! Báo người lớn ngay."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Bí Mật Của Cakey!"
+}

@@ -1,0 +1,401 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh08",
+ "so": 8,
+ "ten": "Cá tháng Tư",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng ngày 1 tháng 4",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay nắng vàng rực rỡ, nhà Cốm rộn ràng tiếng cười."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, hôm nay có gì vui không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là ngày 1 tháng 4, ngày Cá tháng Tư đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá tháng Tư á? Con cá đó có biết bay không?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Không phải con cá thật đâu. Đây là ngày mọi người bày trò đùa vui với nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đùa vui là đùa thế nào hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là những trò đùa nho nhỏ, để ai nghe xong cũng bật cười."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay quá! Tớ cũng muốn bày một trò đùa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tờ lịch khoanh tròn ngày mùng 1."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa thơm quá, sáng nay vui ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Hôm nay mình đùa vui nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Làm cá giấy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ lấy giấy màu ra để làm cá tháng Tư."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ở nước Pháp, vào ngày này, các bạn nhỏ hay cắt những chú cá bằng giấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rồi các bạn lén dán cá giấy lên lưng áo nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rồi sao nữa hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Khi bạn kia phát hiện ra, mọi người cùng reo lên: \"Cá tháng Tư!\""
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mà sao lại là con cá hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chuyện đó đến giờ vẫn chưa ai biết chắc đâu con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ tô chú cá màu xanh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai chú cá giấy xinh xắn đã nằm sẵn trên bàn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cá hồng bơi trên giấy nè!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bút màu để Cốm tô cá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thích cá nhiều màu!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cá trên áo Ba",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba vừa treo chiếc áo khoác lên cây treo đồ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Suỵt! Mình dán cá giấy lên áo Ba đi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hi hi, Ba chưa biết gì đâu!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ơ, sao mọi người cứ nhìn Ba cười thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba nhìn sau lưng áo kìa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ôi, có một con cá trên áo Ba!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cá tháng Tư!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba bị lừa mất rồi! Ha ha ha!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà cười vang, ai cũng vui, chẳng ai buồn cả."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Áo khoác màu xanh của Ba."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba cười mãi không dừng được!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cùng cười với nhau mới vui, đúng không?"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hạt thông biến mất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước nghĩ ra một trò đùa nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chậu hạt thông biến mất rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi! Chậu thông của Cốm đâu rồi?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lo lắng quá, mắt rưng rưng sắp khóc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá tháng Tư! Chậu thông đang nấp sau cái kệ kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phù, may quá! Cốm giật cả mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ xin lỗi vì đã làm Cốm lo nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không sao đâu, giờ thì Cốm cười được rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đùa xong mà biết nói lời xin lỗi là giỏi lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chậu thông trốn đi đâu rồi nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ giấu chậu thông sau lưng kệ đó."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đã là đùa vui thì ai cũng phải thấy vui."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ba điều khi đùa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, cả nhà ngồi quây quần bên nhau."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Muốn đùa cho vui, con nhớ ba điều này nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Một là: không đùa làm ai bị đau hay sợ hãi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai là: đùa xong thì phải nói thật ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba là: cùng nhau cười, nếu bạn buồn thì phải xin lỗi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhớ rồi! Mình chỉ đùa thật tử tế thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một chú cá vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông cũng lớn thêm rồi này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài hôm nữa là Tết Hàn Thực, ngày ăn bánh trôi, bánh chay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhớ tưới nước cho cây thông nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba thích những trò đùa tử tế."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cá tháng Tư là ngày nào?",
+   "luaChon": [
+    "1 tháng 4",
+    "1 tháng 5",
+    "1 tháng 6"
+   ],
+   "dung": "1 tháng 4",
+   "goiY": "Tờ lịch tháng 4 khoanh ngày đầu tiên.",
+   "khen": "Đúng rồi! Cá tháng Tư là ngày 1 tháng 4."
+  },
+  {
+   "cauHoi": "Sau trò đùa vui, cả nhà làm gì?",
+   "luaChon": [
+    "Cùng nhau cười",
+    "Giận nhau",
+    "Bỏ đi luôn"
+   ],
+   "dung": "Cùng nhau cười",
+   "goiY": "Nhớ lúc Ba thấy con cá giấy sau lưng áo: Ba bị lừa rồi, cả nhà thế nào nhỉ?",
+   "khen": "Giỏi quá! Đùa vui là để cả nhà cùng cười."
+  },
+  {
+   "cauHoi": "Nếu bạn buồn vì trò đùa thì mình làm gì?",
+   "luaChon": [
+    "Xin lỗi bạn",
+    "Đùa tiếp",
+    "Cười to hơn"
+   ],
+   "dung": "Xin lỗi bạn",
+   "goiY": "Nhớ lúc Cốm rưng rưng vì không thấy chậu thông. Sao Ước đã nói gì với Cốm?",
+   "khen": "Đúng rồi! Bạn buồn thì mình xin lỗi ngay."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: chú cá giấy Cá tháng Tư!"
+}

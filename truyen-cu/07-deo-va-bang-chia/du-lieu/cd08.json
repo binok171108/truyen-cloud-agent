@@ -1,0 +1,666 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd08",
+ "so": 8,
+ "ten": "Tiệm Giặt Tám Tay",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "babybox",
+   "ten": "Baby Box"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thủy cung buổi sáng. Cạnh bể cát của các bạn bạch tuộc, cuốn vở ô li rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra. Bộp, bộp! Dẻo em, Bé Dẻo lăn theo. Bịch! Cả thau tất đầy tuyết rơi xuống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào các cậu! Cả núi tất đầy tuyết sau chuyến cắm trại. Ai giúp giặt nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phụt, phụt, phụt! Ba bạn bạch tuộc nhô lên khỏi cát: Tuộc hồng, chị Tuộc Cam và em Tuộc Tím."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đây là Tuộc, bạn tớ ở biển! Mùa đông nhà Tuộc sang thủy cung ở."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi bạn có tám tay! Giặt tất chắc nhanh hơn Dẻo hai tay nhiều."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai tay cao su của tớ dài lắm đấy nhé! Nhưng… đúng là chỉ có hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Baby Box chạy tới, ôm một tấm bìa gấp to và cuộn băng dính."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Tớ làm Nhà Gia Đình Số bằng bìa! Mái có ba số, thân có bốn cửa sổ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Baby Box ơi, cửa sổ nào to nhất là của em nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia cho tám là xem có mấy nhóm tám. Tám chiếc tất là một nhóm tám!"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Tớ dựng nhà xong thì chạy ra biển, làm thêm một máy bìa bí mật!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thủy cung, giữa trưa. Nhà Gia Đình Số của Baby Box đã dựng xong cạnh bể cát."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mái nhà có ba ô số. Ba số ấy là một gia đình, sống chung một nhà!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi bạn bạch tuộc xỏ tám chiếc tất, mỗi tay một chiếc. Vừa khít!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn tớ chỉ xỏ được hai chiếc tất vào hai tay. Ghen tị quá đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài tới thau, tung tám chiếc tất xanh bạc hà. Tuộc xỏ vèo vèo, mỗi tay một chiếc!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám chiếc tất, một bạn Tuộc. Tám chia tám bằng một!",
+     "phepTinh": "8 : 8 = 1"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chị mở nhà nhé! Tám nhân một bằng tám, nên tám chia tám bằng một."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười sáu chiếc tất, mỗi bạn tám chiếc. Đủ cho mấy bạn?",
+     "phepTinh": "16 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo tung tiếp tám chiếc tất xanh dương. Chị Tuộc Cam xỏ một lèo, tám tay tám chiếc!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hai bạn, mỗi bạn tám chiếc. Mười sáu chia tám bằng hai!",
+     "phepTinh": "16 : 8 = 2"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nhà mới: tám, hai, mười sáu. Tám nhân hai, hai nhân tám đều bằng mười sáu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cửa sổ dưới thì có phép chia: mười sáu chia tám bằng hai, mười sáu chia hai bằng tám."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, em cũng muốn xỏ tất! Cho em chiếc tất to nhất cơ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tất to nhất là của anh Pandy, to bằng cái chăn. Đang chờ giặt ở bếp đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi bốn chiếc tất thì đủ cho mấy bạn bạch tuộc?",
+     "phepTinh": "24 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tám chiếc tất vàng cuối cùng bay ra, thau trống trơn. Em Tuộc Tím xỏ đủ tám tay!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba bạn, mỗi bạn tám chiếc. Hai mươi bốn chia tám bằng ba!",
+     "phepTinh": "24 : 8 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nhà mới: tám, ba, hai mươi bốn. Hai mươi bốn chia ba cũng bằng tám!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm ở biển, tớ đếm tay ba bạn này: tám nhân ba, hai mươi bốn cánh tay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em lon ton chạy đi tìm chiếc tất to nhất. Còn găng tay phải mang về bếp nhà Pandy giặt."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bếp nhà Pandy. Tuộc đội mũ theo về, nhảy tọt vào lồng máy giặt, tám tay cầm tám bàn chải."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chào các cậu! Thau này ba mươi hai chiếc găng. Mỗi túi lưới tám chiếc, cho Tuộc mỗi tay chà một chiếc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh máy giặt, chiếc tất khổng lồ của Pandy bỗng… ngọ nguậy. Chẳng ai để ý cả."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba mươi hai chiếc găng, mỗi túi tám chiếc. Được mấy túi?",
+     "phepTinh": "32 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, nhồi tám chiếc găng đỏ vào mỗi túi lưới, thắt nút chặt. Thau vơi dần."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn túi, mỗi túi tám chiếc. Ba mươi hai chia tám bằng bốn!",
+     "phepTinh": "32 : 8 = 4"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo ném bốn túi vào máy giặt. Ù ù! Tuộc chà chà. Bé Dẻo đổ thêm bốn mươi chiếc găng vào thau."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Lạ nhỉ, tất của tớ vừa nhúc nhích. Hay nó cũng muốn được giặt?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn mươi chiếc găng, mỗi túi tám. Đủ mấy túi hả Pandy?",
+     "phepTinh": "40 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhồi tiếp găng xanh dương: tám chiếc một túi, thắt nút, thêm túi nữa. Thau trống trơn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Năm túi, mỗi túi tám chiếc. Bốn mươi chia tám bằng năm!",
+     "phepTinh": "40 : 8 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm túi bay vào máy, ù ù. Bé Dẻo đổ nốt bốn mươi tám chiếc găng xanh lá vào thau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi tám chiếc găng thì đầy mấy túi lưới?",
+     "phepTinh": "48 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhồi, thắt nút, nhồi, thắt nút… Sáu túi lưới căng phồng nằm thẳng hàng trên ghế."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Còn chiếc tất khổng lồ của tớ. Tất to quá, phải giặt riêng một mẻ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc lò xo của Bé Dẻo hất chiếc tất bay tọt vào máy, bấm nút. Ù ù ù!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ kìa! Trong cửa kính có hai sợi tóc xoăn xanh đang quay vòng vòng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tóc của Dẻo em! Em ấy chui vào chiếc tất to nhất rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo thò tay cao su vào cứu. Ối! Tay Dẻo xoắn với tám tay Tuộc thành một cái nơ to!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy giặt rung bần bật, nhảy tưng tưng, bọt xà phòng phì phì! Sáu túi trên ghế nảy lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cứu tớ với! Bé Dẻo ơi, bấm nút đỏ cho máy dừng lại!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo bật trúng nút đỏ. Cửa bật mở, nơ bung ra, chiếc tất phóng ra ngoài!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em… em sạch bong rồi ạ, anh Pandy! Thơm phức mùi xà phòng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Phù! Sáu túi vẫn nằm yên. Bốn mươi tám chia tám bằng sáu!",
+     "phepTinh": "48 : 8 = 6"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cảm ơn các cậu! Giờ mang hết ra biển phơi. Baby Box đang đợi ở đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bãi biển lộng gió. Baby Box đứng cạnh một cỗ máy bìa: phễu trên, rẽ nhánh giữa, tám ống dưới."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Máy Chia Kẹp đây! Kẹp phơi đổ vào phễu, chia đôi ba lần là rơi đều vào tám ống."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, Tuộc đang chờ kẹp để đi phơi đồ đấy! Tám ống, tám tay, vừa khít!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia đều cho tám ống là chia tám. Mỗi ống mấy chiếc thì là kết quả!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Baby Box dốc túi năm mươi sáu chiếc kẹp gỗ vào phễu. Rào rào!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Năm mươi sáu chiếc kẹp chia đều tám ống. Mỗi ống mấy chiếc?",
+     "phepTinh": "56 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kẹp tuôn xuống: chia đôi còn hai mươi tám, chia đôi mười bốn, chia đôi nữa… bảy!"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Ống nào cũng bảy chiếc. Năm mươi sáu chia tám bằng bảy!",
+     "phepTinh": "56 : 8 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc tám tay ôm hết kẹp đi phơi. Baby Box dốc túi sáu mươi tư chiếc kẹp vào phễu."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu mươi tư chiếc kẹp, tám ống. Mỗi ống mấy chiếc?",
+     "phepTinh": "64 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rào rào! Sáu mươi tư chia đôi ba mươi hai, rồi mười sáu, rồi tám."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi ống tám chiếc. Sáu mươi tư chia tám bằng tám!",
+     "phepTinh": "64 : 8 = 8"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo nhún tưng tưng định hất túi kẹp. Vèo! Đuôi tóc quấn luôn vào eo Dẻo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ xoay người gỡ ra… Ối, càng xoay càng quấn chặt!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hai người thành cuộn dây phơi rồi! Phơi luôn tất lên đó nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bung nơ. Tuộc ôm kẹp cũ đi phơi, đuôi tóc hất túi bảy mươi hai chiếc vào phễu."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Bảy mươi hai chiếc kẹp, tám ống. Mỗi ống mấy chiếc em?",
+     "phepTinh": "72 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rào rào! Bảy mươi hai chia đôi ba mươi sáu, rồi mười tám, rồi chín."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ống nào cũng chín chiếc. Bảy mươi hai chia tám bằng chín!",
+     "phepTinh": "72 : 8 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc lại ôm kẹp đi phơi. Bé Dẻo hất túi cuối cùng: tám mươi chiếc kẹp đổ ào vào phễu."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám mươi chiếc kẹp, tám ống. Mỗi ống mấy chiếc?",
+     "phepTinh": "80 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rào rào! Tám mươi chia đôi bốn mươi, rồi hai mươi, rồi mười. Ống nào cũng đầy ắp!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi ống mười chiếc. Tám mươi chia tám bằng mười. Hết cột!",
+     "phepTinh": "80 : 8 = 10"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia đôi, chia đôi, chia đôi nữa: ba lần chia đôi là chia tám đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc ôm mẻ kẹp cuối đi phơi. Hoàng hôn xuống, đồ phơi bay phần phật sau đồi cát."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hoàng hôn trên bãi biển. Đồ phơi đã khô thơm phức, Baby Box ôm máy bìa về trước."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tất xỏ tay bạch tuộc, găng nhồi túi lưới, kẹp chia đôi ba lần: toàn là chia cho tám!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình viết cả ngày giặt giũ thành bảng chia tám nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám chia tám bằng một, mười sáu chia tám bằng hai, cứ thế đến tám mươi chia tám bằng mười.",
+     "phepTinh": "8 : 8 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân tám ở biển: tám nhân ba bằng hai mươi bốn cánh tay bạch tuộc!",
+     "phepTinh": "24 : 8 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba nhân tám cũng bằng hai mươi bốn. Y như Nhà Gia Đình Số: ba số, bốn phép tính!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hôm nay em chui vào chiếc tất to nhất. Phần của em to nhất nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ừ, phần to nhất: em được giặt sạch nhất, quay vòng nhiều nhất!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mà trong tất anh Pandy có chiếc chìa khóa tí hon. Nó mở cánh cửa nào nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chìa tí hon thì chắc mở cánh cửa tí hon. Lần sau mình đi tìm nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo nhảy lên vở, xoay tít như máy giặt vắt đồ rồi xoáy tọt vào trang giấy. Cốm vẫy tay!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 80 : 8 = ?",
+   "luaChon": [
+    "9",
+    "10",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Tám nhân mấy thì bằng tám mươi?",
+   "khen": "Đúng rồi! Tám mươi chia tám bằng mười."
+  },
+  {
+   "cauHoi": "Có mười sáu chiếc găng chia đều vào tám túi. Mỗi túi mấy chiếc găng?",
+   "luaChon": [
+    "2",
+    "16",
+    "3"
+   ],
+   "dung": "2",
+   "goiY": "Chia lần lượt, mỗi túi một chiếc găng.",
+   "khen": "Giỏi lắm! Mười sáu chia tám bằng hai."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 40",
+   "luaChon": [
+    "5",
+    "4",
+    "6"
+   ],
+   "dung": "5",
+   "goiY": "Đếm thêm tám đến bốn mươi.",
+   "khen": "Đúng! Tám nhân năm bằng bốn mươi, nên bốn mươi chia tám bằng năm."
+  },
+  {
+   "cauHoi": "Có bốn mươi tám chiếc găng, mỗi túi tám chiếc găng. Được mấy túi?",
+   "luaChon": [
+    "6",
+    "5",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Cứ tám chiếc găng là một túi.",
+   "khen": "Đúng rồi! Bốn mươi tám chia tám bằng sáu."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 32 : 8 = 4",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: tám nhân bốn bằng mấy?",
+   "khen": "Chính xác! Ba mươi hai chia tám bằng bốn."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bảy mươi hai chia tám bằng mấy? 8 × 9 = 72",
+   "luaChon": [
+    "72",
+    "9",
+    "8"
+   ],
+   "dung": "9",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bảy mươi hai chia tám bằng chín."
+  },
+  {
+   "cauHoi": "Từ sáu mươi tư nhảy lùi, mỗi bước tám, về số không. Mấy bước?",
+   "luaChon": [
+    "7",
+    "8",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Mỗi bước bớt tám, đếm số bước.",
+   "khen": "Giỏi quá! Sáu mươi tư chia tám bằng tám."
+  },
+  {
+   "cauHoi": "Mỗi túi tám chiếc găng. Có mấy túi?",
+   "luaChon": [
+    "4",
+    "3",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số túi.",
+   "khen": "Đúng rồi! Hai mươi tư chia tám bằng ba.",
+   "hinh": {
+    "item": "🧤",
+    "each": 8,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 8",
+   "luaChon": [
+    "1",
+    "8",
+    "2"
+   ],
+   "dung": "1",
+   "goiY": "Đếm thêm tám đến tám.",
+   "khen": "Đúng! Tám nhân một bằng tám, nên tám chia tám bằng một."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng bảy?",
+   "luaChon": [
+    "48 : 8",
+    "56 : 8",
+    "64 : 8"
+   ],
+   "dung": "56 : 8",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Năm mươi sáu chia tám bằng bảy."
+  }
+ ]
+}

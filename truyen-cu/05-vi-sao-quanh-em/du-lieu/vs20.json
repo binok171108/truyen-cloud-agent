@@ -1,0 +1,348 @@
+{
+ "truyen": "visao",
+ "chuong": "vs20",
+ "so": 20,
+ "ten": "Những kiến trúc sư tí hon",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "babybox",
+   "ten": "Baby Box"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng thủ công nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao rơi vào giỏ len ở Phòng thủ công. Baby Box đang đan len."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Cốm ơi, giúp mình giữ cuộn len này với!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Baby Box ơi, đan len giống chim chích bông khâu lá làm tổ quá!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Muôn loài cũng là những kiến trúc sư tí hon đấy, Cốm ạ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Mỗi loài xây bằng vật liệu riêng của mình."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby ơi, vậy tổ nào cũng giống nhau à?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Không đâu! Mình cùng xem nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Bắt đầu thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Len mềm như mây!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Phòng thủ công là chỗ tớ thích nhất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cuộn len lăn xa rồi kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bàn thủ công có mô hình tổ chim",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Baby Box đặt lên bàn mô hình một tổ chim đan cành."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Chim tha từng cành nhỏ về, đan vòng lại thành tổ, Cốm ạ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bên trong, chim lót lông và cỏ mềm để giữ ấm cho trứng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi loài chim làm tổ một kiểu, Gabby nhỉ?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đúng rồi! Có tổ khâu lá, có tổ đan cành, có tổ trát bùn như chim én."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chim là thợ đan giỏi ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Mình sẽ đan một cái tổ len!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tổ chim chỉ để ngắm, không lấy về nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba quả trứng xanh xinh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đồng hoa có tổ ong",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm ra đồng hoa, xem một tấm sáp tổ ong."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Cốm ơi, đếm thử xem mỗi ô có mấy cạnh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba, bốn, năm, sáu. Sáu cạnh, Baby Box ạ!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ong thợ tự tiết ra sáp từ bụng, rồi xây thành các ô sáu cạnh."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Các ô xếp khít nhau, không hở chỗ nào."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ô sáp để nuôi ong con và chứa mật, Cốm ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ong khéo hơn cả thợ xây! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu cạnh, sáu cạnh!"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Mình muốn cắt giấy hình sáu cạnh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vo ve, ong đang xây ô mới!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bên suối ở xứ lạnh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên suối, giữa hai cành cây có một tấm lưới nhện lấp lánh."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhện kéo các sợi khung trước, rồi giăng sợi xoắn dính quanh, Cốm ạ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gabby ơi, nhện ngồi giữa lưới làm gì thế?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhện cảm nhận lưới rung. Có ruồi chạm vào là nó biết ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới suối, một bạn hải ly tha cành về, xếp thành đập chắn nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby ơi, hải ly có sống ở nước mình không?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Không đâu, Cốm. Hải ly sống ở những xứ lạnh xa lắm."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Đập giữ nước lại thành hồ, làm chỗ ở an toàn cho hải ly."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Lưới rung rinh, nhện biết ngay!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hải ly có cái đuôi dẹt như mái chèo!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Suối lạnh trong veo!"
+    }
+   ],
+   "phim": [
+    "phim/ep20-cong-trinh-cua-dong-vat.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Phòng thủ công lúc tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, cả nhóm quay về Phòng thủ công."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Mỗi công trình có việc riêng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Lưới nhện để bắt mồi, đập để giữ nước. Không phải cái nào cũng là nhà để ngủ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Mình sẽ đan một cái tổ len thật xinh cho Sổ Vì Sao!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hàng Muôn loài đủ tem rồi! Trang sau bay tới sông Hàn, nơi có những con tàu sắt. Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình mạng nhện lấp lánh!"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Kéo, giấy, len, mình có đủ cả!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn bàn ấm áp quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ô sáp tổ ong có mấy cạnh?",
+   "luaChon": [
+    "Sáu cạnh",
+    "Bốn cạnh",
+    "Ba cạnh"
+   ],
+   "dung": "Sáu cạnh",
+   "goiY": "Cốm đã đếm từ một tới sáu.",
+   "khen": "Giỏi quá! Ô sáp có sáu cạnh."
+  },
+  {
+   "cauHoi": "Nhện giăng lưới để làm gì?",
+   "luaChon": [
+    "Để bắt mồi",
+    "Để ngủ",
+    "Để phơi đồ"
+   ],
+   "dung": "Để bắt mồi",
+   "goiY": "Ruồi chạm vào là dính.",
+   "khen": "Đúng rồi! Lưới nhện để bắt mồi."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Những kiến trúc sư tí hon!"
+}

@@ -1,0 +1,386 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh20",
+ "so": 20,
+ "ten": "Tết Trung Thu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phố biển Phan Thiết",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều rằm tháng Tám, cả nhà đến thành phố biển Phan Thiết."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Phan Thiết nổi tiếng với lễ hội rước đèn Trung Thu rất lớn đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhiều đèn quá! Có cả đèn ông sao nữa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn ông sao có hình ngôi sao năm cánh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn chiếc đèn cá chép kia có cả bánh xe để kéo đi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trung Thu là Tết của các bạn nhỏ đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng muốn có một chiếc đèn!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vậy cả nhà mình cùng làm đèn ông sao nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn ông sao đỏ vàng, đẹp quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá chép đỏ có hai bánh xe nhỏ!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Làm đèn ông sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba mang nan tre và giấy màu ra để làm đèn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bước một: ghép những nan tre thành khung hình ngôi sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một cánh, hai cánh… đủ năm cánh rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bước hai: dán giấy kính màu lên khung."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giấy vàng sáng như ánh trăng nhỏ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bên trong, Ba gắn một bóng đèn điện nhỏ, vừa sáng lại vừa an toàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gắn thêm tua giấy vàng, thế là chiếc đèn ông sao đã xong!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn của Cốm sáng lên rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Khung tre nhẹ mà chắc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn ông sao của Cốm đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Rước đèn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời tối dần, các bạn nhỏ cầm đèn đi rước khắp phố."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn ông sao của Cốm lung linh quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếc đèn cá chép lăn bánh theo sau kìa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con đi chậm thôi, nắm chặt tay Mẹ nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng ạ! Cốm hát bài rước đèn nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng hát của các bạn nhỏ vang lên dưới ánh trăng rằm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trẻ em rước đèn đi khắp xóm cho vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả phố sáng rực, như có sao rơi xuống vậy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn ông sao đung đưa theo bước chân."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá chép lăn bánh xe tròn tròn!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chiếc đèn xanh của bạn nhỏ kia cũng đẹp."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Múa lân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tùng! Tùng! Tùng! Tiếng trống vang lên rộn ràng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú lân đỏ nhún nhảy tiến ra giữa sân."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Con lân to ghê! Mắt lân tròn xoe!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc đầu Cốm hơi giật mình, nhưng chú lân hiền lắm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Múa lân mang niềm vui và may mắn đến cho mọi nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy Cốm chào chú lân nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú lân cúi đầu chào lại Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả sân cười vang vì chú lân dễ thương quá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tùng tùng! Cốm gõ trống nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lân có sừng vàng và râu trắng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Phá cỗ dưới trăng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà ngồi phá cỗ dưới ánh trăng rằm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh nướng thì tròn và màu nâu, còn bánh dẻo thì tròn và màu trắng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh nào cũng tròn như ông trăng trên trời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rằm tháng Tám, trăng tròn và sáng nhất năm!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ kể con nghe truyền thuyết về chú Cuội nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chú Cuội ngồi dưới gốc cây đa trên cung trăng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế còn chị Hằng ở đâu ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Truyền thuyết kể rằng chị Hằng cũng sống trên cung trăng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ chiếc đèn ông sao vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con đã cao hơn nhiều rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối 31 tháng 10 là lễ Halloween. Cốm sẽ được hoá trang!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh nướng thơm mùi mứt hạt sen!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mâm quả có bưởi, hồng và nho."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn ông sao đứng canh mâm cỗ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thông con lớn nhanh quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tết Trung Thu vào ngày nào?",
+   "luaChon": [
+    "Rằm tháng Tám",
+    "Mùng 1 Tết",
+    "Mùng 5 tháng 5"
+   ],
+   "dung": "Rằm tháng Tám",
+   "goiY": "Nhớ đêm trăng tròn nhất.",
+   "khen": "Đúng rồi! Rằm tháng Tám âm lịch."
+  },
+  {
+   "cauHoi": "Đèn ông sao có hình gì?",
+   "luaChon": [
+    "Ngôi sao năm cánh",
+    "Hình vuông",
+    "Hình tam giác"
+   ],
+   "dung": "Ngôi sao năm cánh",
+   "goiY": "Nhớ lại đèn Cốm vừa làm.",
+   "khen": "Giỏi quá! Ngôi sao năm cánh."
+  },
+  {
+   "cauHoi": "Chú Cuội ngồi dưới gốc cây gì?",
+   "luaChon": [
+    "Cây đa",
+    "Cây dừa",
+    "Cây chuối"
+   ],
+   "dung": "Cây đa",
+   "goiY": "Mẹ kể chuyện ở cung trăng.",
+   "khen": "Đúng rồi! Gốc cây đa trên cung trăng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Phan Thiết, thành phố biển!"
+}

@@ -1,0 +1,407 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt25",
+ "so": 25,
+ "ten": "Bữa Tiệc Ly",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "dan1",
+   "ten": "Dân chúng"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "phero",
+   "ten": "Phêrô"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vào thành Giêrusalem",
+   "nguon": "khung truyện; Mt 21,1-11",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều nay Cốm tìm được thêm một trang giấy cũ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này có hình một chú lừa con!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ đọc cho con nghe nhé. Chúa Giêsu sắp vào thành Giêrusalem đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu sai hai môn đệ vào làng, dắt về một con lừa mẹ và một con lừa con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông trải áo choàng lên lưng lừa, và Chúa Giêsu cưỡi lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng đông lắm. Người ta trải áo xuống đường, người ta chặt cành lá rải lối đi."
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Hoan hô Con vua Đavít! Chúc tụng Đấng ngự đến nhân danh Đức Chúa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả thành náo động. Người ta hỏi nhau: \"Ông này là ai vậy?\""
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Ngôn sứ Giêsu, người Nadarét, xứ Galilê đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ dắt về lừa mẹ và lừa con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng trải áo choàng xuống mặt đường."
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Hoan hô Con vua Đavít!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bữa ăn Vượt Qua",
+   "nguon": "Lc 22,14-16",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi giờ đã đến, Chúa Giêsu vào bàn ăn tiệc Vượt Qua cùng các Tông Đồ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, tiệc Vượt Qua là tiệc gì ạ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là bữa ăn mừng ngày Chúa cứu dân Ítraen khỏi Ai Cập, con nhớ không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu nhìn các ông và nói:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy những khát khao mong mỏi ăn lễ Vượt Qua này với anh em"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "trước khi chịu khổ hình."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy sẽ không ăn lễ Vượt Qua này nữa,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "cho đến khi lễ này nên trọn vẹn trong Nước Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu vào bàn với các Tông Đồ."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy khát khao ăn lễ Vượt Qua này với anh em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các Tông Đồ quây quần quanh bàn tiệc."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Rửa chân",
+   "nguon": "Ga 13,4-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bữa ăn, Chúa Giêsu đứng dậy, cởi áo ngoài và lấy khăn thắt lưng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người đổ nước vào chậu, rồi bắt đầu rửa chân cho các môn đệ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến chỗ ông Phêrô, ông thưa:"
+    },
+    {
+     "ai": "phero",
+     "ten": "Phêrô",
+     "loi": "Thưa Thầy! Thầy mà lại rửa chân cho con sao?"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Việc Thầy làm, bây giờ anh chưa hiểu, nhưng sau này anh sẽ hiểu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rửa xong, Chúa Giêsu mặc áo vào, về chỗ và nói:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Nếu Thầy là Chúa, là Thầy, mà còn rửa chân cho anh em,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "thì anh em cũng phải rửa chân cho nhau."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy đã nêu gương cho anh em, để anh em cũng làm như Thầy đã làm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu đổ nước vào chậu để rửa chân cho môn đệ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người lấy khăn thắt lưng mà lau chân cho các ông."
+    },
+    {
+     "ai": "phero",
+     "ten": "Phêrô",
+     "loi": "Thưa Thầy! Thầy mà lại rửa chân cho con sao?"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bánh và chén",
+   "nguon": "Lc 22,19-20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Chúa Giêsu cầm lấy bánh, dâng lời tạ ơn, bẻ ra, trao cho các ông và nói:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Đây là mình Thầy, hiến tế vì anh em."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em hãy làm việc này, mà tưởng nhớ đến Thầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối bữa ăn, Người cũng cầm chén và nói:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chén này là Giao Ước Mới, lập bằng máu Thầy,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "máu đổ ra vì anh em."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Giao ước là gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là lời hứa thật lớn của Chúa: Người luôn ở cùng chúng ta."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cầm lấy bánh, dâng lời tạ ơn, bẻ ra."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chén này là Giao Ước Mới, lập bằng máu Thầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các Tông Đồ lắng nghe từng lời của Chúa."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hãy yêu thương nhau",
+   "nguon": "Ga 13,34; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bữa ăn cuối cùng, Chúa Giêsu còn dặn các bạn của Người một điều nữa."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy ban cho anh em một điều răn mới:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "anh em hãy yêu thương nhau, như Thầy đã yêu thương anh em."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, bánh Chúa bẻ ra hôm đó, nhà mình có gặp không?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có chứ con! Trong Thánh Lễ, bánh thánh chính là Mình Thánh Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, con muốn yêu thương mọi người như Chúa dặn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau buồn hơn một chút. Mình sẽ đọc thật nhẹ nhàng nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hãy yêu thương nhau, như Thầy đã yêu thương anh em."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh thánh là Mình Thánh Chúa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nghe rõ lời Chúa dặn rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chúa Giêsu cưỡi con gì vào thành?",
+   "luaChon": [
+    "Con ngựa",
+    "Con lừa",
+    "Con voi"
+   ],
+   "dung": "Con lừa",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Chúa Giêsu vào thành trên con lừa."
+  },
+  {
+   "cauHoi": "Dân chúng trải gì trên đường?",
+   "luaChon": [
+    "Áo và cành lá",
+    "Thảm đỏ",
+    "Gối bông"
+   ],
+   "dung": "Áo và cành lá",
+   "goiY": "Trang đầu có áo choàng và cành lá.",
+   "khen": "Đúng rồi! Dân chúng trải áo và cành lá."
+  },
+  {
+   "cauHoi": "Chúa Giêsu rửa gì cho môn đệ?",
+   "luaChon": [
+    "Tóc",
+    "Tay",
+    "Chân"
+   ],
+   "dung": "Chân",
+   "goiY": "Con xem lại trang có cái chậu nhé.",
+   "khen": "Đúng rồi! Chúa rửa chân cho các môn đệ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Phòng Tiệc Ly!"
+}

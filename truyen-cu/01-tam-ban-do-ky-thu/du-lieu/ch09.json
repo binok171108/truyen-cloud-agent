@@ -1,0 +1,394 @@
+{
+ "truyen": "com",
+ "chuong": "ch09",
+ "so": 9,
+ "ten": "Robot Bin bị lạc lệnh",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "rua",
+   "ten": "Ông Rùa"
+  },
+  {
+   "ma": "bin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "besao",
+   "ten": "Bé Sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bến Cảng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Bến Cảng, Thuyền Cầu Vồng đã chờ sẵn."
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Chào… cháu… Cốm. Hôm nay ta chở cháu ra đảo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông Rùa ơi, mình đi Đảo Khởi Đầu ạ?"
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Ừ. Robot Bin ở Xưởng Tí Hon đang cần giúp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu đã báo mẹ rồi ạ. Đi thôi!"
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Từ… từ… thôi cháu. Mặc áo phao đã."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mặc áo phao, rồi bước lên thuyền."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thuyền có đủ bảy màu cầu vồng!"
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Đi thuyền phải mặc áo phao."
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Chậm… mà… chắc… cháu ạ."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trên Thuyền Cầu Vồng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuyền lướt qua từng lớp sóng xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sóng nhấp nhô, thuyền cũng nhấp nhô!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ú oà! Cá chuồn nhảy qua sóng kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Rùa nhìn chiếc lông ở mũi thuyền, mỉm cười."
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Ông bạn già của ta gửi lời hỏi thăm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông bạn nào thế ạ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật! Bí mật!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đảo Khởi Đầu hiện ra phía trước."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim đậu ở mũi thuyền!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sóng gần to, sóng xa nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá chuồn nhảy khỏi mặt nước một lúc!"
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Biển hôm nay hiền lắm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xưởng Tí Hon trên Đảo Khởi Đầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong Xưởng Tí Hon, Robot Bin đi vòng vòng."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Bin muốn nhặt sao, mà cứ quay vòng!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Thẻ lệnh của Bin bị xếp lộn xộn rồi."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Phát hiện lông chim lạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim nào? Thôi, sửa lệnh cho Bin đã!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mình xếp lại thẻ lệnh cho đúng thứ tự."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lần đầu, hai bạn xếp: rẽ phải, tiến 2 bước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bin rẽ phải, tiến hai bước… cộp! Đâm vào thùng!"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp… bíp… Bin bị cộc đầu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sai rồi thì sửa. Mình không nản!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Bíp!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Ngôi sao ở trên kệ bên phải."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Thùng cứng quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi ô là một bước của Bin."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Xưởng Tí Hon, bảng lệnh",
+   "loi": [
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Bin đang nhìn về phía Bắc. Sao ở đâu nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao ở trên kệ, bên phải ô thứ hai."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thẻ một: tiến 2 bước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thẻ hai: rẽ phải. Như la bàn, phải là hướng Đông!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Thẻ ba: nhặt sao trên kệ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bin chạy lại: tiến, tiến, rẽ phải… nhặt!"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Bin nhặt được sao rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng thứ tự thì Bin đi đúng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mặt hướng Bắc, rẽ phải là sang Đông."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Tiến 2 bước: đi thẳng hai ô."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Rẽ phải: Bin quay sang bên phải."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Nhặt sao: Bin với tay lấy sao."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mũi Hải Đăng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, cả nhóm ra Mũi Hải Đăng."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Tặng Cốm ngọn hải đăng tí hon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngọn hải đăng tí hon nháy đèn xoay tròn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Bin! Tớ sẽ đặt nó lên bàn học."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Làm từng bước một, việc khó cũng xong."
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Sai thì sửa. Ông đi chậm cả đời vẫn tới nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ hòn đảo có hải đăng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đảo Khởi Đầu lên bản đồ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Đèn quay, đèn sáng!"
+    },
+    {
+     "ai": "rua",
+     "ten": "Ông Rùa",
+     "loi": "Hải đăng soi đường cho thuyền ban đêm."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Cảm ơn Cốm và Bé Sao!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thẻ lệnh của Robot Bin cần xếp thế nào?",
+   "luaChon": [
+    "Đúng thứ tự từng bước",
+    "Lộn xộn",
+    "Úp hết xuống"
+   ],
+   "dung": "Đúng thứ tự từng bước",
+   "goiY": "Thẻ nào Bin phải làm trước tiên?",
+   "khen": "Đúng rồi! Từng bước theo thứ tự."
+  },
+  {
+   "cauHoi": "Đang nhìn hướng Bắc, rẽ phải là hướng nào?",
+   "luaChon": [
+    "Hướng Đông",
+    "Hướng Tây",
+    "Hướng Nam"
+   ],
+   "dung": "Hướng Đông",
+   "goiY": "Nhớ la bàn của Ba: Đông bên phải.",
+   "khen": "Giỏi quá! Rẽ phải là sang Đông."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Đảo Khởi Đầu!"
+}

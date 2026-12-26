@@ -1,0 +1,330 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct26",
+ "so": 26,
+ "ten": "Chiến Dịch Rửa Tay 6 Bước",
+ "ghiChuNguon": "Trạm Y tế xã Bình Mỹ (medinet.gov.vn) \"Hướng dẫn 6 bước rửa tay bằng xà phòng\" (6 bước: lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay; mỗi lần rửa tối thiểu 30 giây; rửa sau khi đi vệ sinh); CDC \"About Handwashing\" (rửa trước và sau khi ăn, sau khi đi vệ sinh; chà xà phòng ít nhất 20 giây); KidsHealth \"Hand Washing\". Nước không thì chưa đủ, xà phòng giúp gỡ vi khuẩn cho nước cuốn trôi.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "sequin",
+   "ten": "Sequin"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Định bốc bánh ăn ngay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Đảo Bong Bóng nhà Doozie, đậu trên mép bồn tắm bọt."
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Lấp lánh quá! Cốm ơi, Nobita ơi, ra xem bong bóng của tớ đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita vừa đào đất trồng cây xong. Bạn ấy chạy tới, định bốc ngay một chiếc bánh quy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sequin ơi, tớ phủi hết đất rồi, tay sạch rồi mà!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Khoan đã, Nobita! Tay trông sạch chưa chắc đã sạch đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình thu nhỏ xuống đầu ngón tay Nobita xem nhé! Sequin đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Đi chứ! Tớ mang theo cả bọt xà phòng lấp lánh!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bánh quy thơm quá!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Lấp lánh quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bọt xà phòng óng ánh!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Rãnh vân tay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita xòe tay ra. Tàu Hạt Đậu vẫn bọc Bong Bóng Êm, đáp xuống đầu ngón tay trỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, toàn đồi với rãnh cong cong! Đây là đâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là vân tay, Sao Ước. Nhìn kỹ trong rãnh kìa, vi khuẩn đang bám đầy."
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Ơ, chúng còn nhăn mặt với tớ kìa! Sao tay trông sạch mà nhiều vi khuẩn thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vi khuẩn nhỏ lắm, mắt thường không thấy được. Chúng bám vào tay khi mình chơi đất, sờ đồ vật."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nếu bốc bánh ăn ngay, vi khuẩn theo bánh vào bụng, dễ làm đau bụng đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vi khuẩn trốn trong rãnh!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Vân tay như đồi cát!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu trên đầu ngón tay."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nước và xà phòng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một dòng nước chảy ào qua. Nobita đang dội tay dưới vòi nước cạnh bồn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, vi khuẩn vẫn bám chặt trong rãnh! Nước không thì chưa sạch sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Nước không thì chưa đủ, phải có xà phòng nữa."
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Bọt xà phòng của tớ đây! Bọt ôm lấy vi khuẩn, rồi nước cuốn trôi đi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rửa tay có sáu bước: lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chà ít nhất 30 giây. Rửa trước khi ăn và sau khi đi vệ sinh nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Bọt ôm vi khuẩn đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước không chưa đủ!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Lấp lánh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chà mãi, chà mãi!",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu rửa tay bằng xà phòng nhé! Sequin đọc từng bước cho cậu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ xoa xà phòng rồi, bọt trắng xoá cả tay đây."
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Nobita ơi, lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay. Chà mãi, chà mãi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bọt lấp lánh tràn qua rãnh vân tay. Phì! Phì! Vi khuẩn xì hơi, trôi theo dòng nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tàu nổi trên bọt như chiếc thuyền nhỏ! Vui quá đi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đầu ngón tay sạch bong rồi! Giờ Nobita ăn bánh được rồi đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Sáu bước, chà mãi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bọt trắng xoá cả tay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phì! Xì hơi rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tay thơm phức",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu rời đầu ngón tay, bay vút lên cao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đáp xuống mép bồn tắm rộng. Doraemon chiếu đầu cam, cả đội to trở lại."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tay tớ thơm phức rồi! Giờ tớ ăn bánh quy nhé!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Lấp lánh quá! Nobita ơi, lần sau cậu nhớ rửa đủ sáu bước nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Rửa tay xà phòng sáu bước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Phòng ba mẹ Cốm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giờ ăn bánh được rồi!"
+    },
+    {
+     "ai": "sequin",
+     "ten": "Sequin",
+     "loi": "Lấp lánh quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tay sạch, bụng vui!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Rửa tay bằng gì là sạch?",
+   "luaChon": [
+    "Xà phòng và nước",
+    "Chỉ lau áo",
+    "Thổi phù phù"
+   ],
+   "dung": "Xà phòng và nước",
+   "goiY": "Bọt xà phòng của Sequin.",
+   "khen": "Đúng rồi! Xà phòng và nước cuốn vi khuẩn đi."
+  },
+  {
+   "cauHoi": "Khi nào cần rửa tay?",
+   "luaChon": [
+    "Trước khi ăn",
+    "Chỉ khi tắm",
+    "Không bao giờ"
+   ],
+   "dung": "Trước khi ăn",
+   "goiY": "Nobita định bốc bánh.",
+   "khen": "Giỏi quá! Rửa tay trước khi ăn nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đầu ngón tay!"
+}

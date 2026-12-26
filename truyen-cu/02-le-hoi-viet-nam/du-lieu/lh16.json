@@ -1,0 +1,391 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh16",
+ "so": 16,
+ "ten": "Tết Đoan Ngọ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bến sông Cần Thơ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng mùng 5 tháng 5 âm lịch, cả nhà đến thành phố Cần Thơ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sông rộng quá! Nước mênh mông luôn!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là Tết Đoan Ngọ đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tết Đoan Ngọ là Tết gì vậy ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là Tết giữa năm, vào mùng 5 tháng 5 âm lịch, lúc trời đã vào hè."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Người ta còn gọi ngày này là Tết diệt sâu bọ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hả? Sâu bọ ơi, tớ đi trốn đây!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình đi ghe ra chợ nổi nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoan hô! Cốm chưa đi chợ nổi bao giờ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây dừa nhiều quả xanh ghê!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bến gỗ này là nơi khách lên ghe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ghe có mui che nắng nè!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chợ nổi Cái Răng và cây bẹo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chợ nổi Cái Răng có thật nhiều ghe thuyền buôn bán ngay trên sông."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ghe nào cũng dựng một cây sào thật cao!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cây sào đó gọi là cây bẹo. Ghe treo món gì lên bẹo thì bán món đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ghe này treo dứa, còn ghe kia treo mận!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chỉ cần nhìn cây bẹo là biết ghe bán gì rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống như tấm biển hiệu thật to giữa sông nhỉ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những cây bẹo khẽ đung đưa theo gió sông."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình ghé vào ghe bán trái cây nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ghe này bán dứa vàng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ghe này bán mận đỏ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ghe nhà mình chở cả nhà đi chợ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trái cây chua đầu mùa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ mua mận, vải và dứa đầu mùa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ngày Tết Đoan Ngọ, người ta hay ăn các loại trái cây chua."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, ông bà mình tin rằng ăn đồ chua sẽ diệt được sâu bọ trong người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ ăn thử quả mận đỏ trước nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chua quá! Sao Ước nhăn tít cả mặt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vải ngọt hơn mận nhiều, Cốm thích vải!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ăn nhiều trái cây sẽ giúp con khoẻ mạnh."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhưng nhớ rửa sạch trái cây rồi mới ăn nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mận, vải, dứa xếp đẹp ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Dứa vàng thơm lừng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vải đỏ nhìn thích quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bánh ú tro",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chiếc ghe nhỏ chèo đến, bán những chiếc bánh ú tro."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh ú tro được gói bằng lá, rồi buộc lại bằng dây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cởi dây ra nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lớp lá mở ra, bên trong là chiếc bánh vàng trong, thơm mùi lá."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Gạo nếp được ngâm với nước tro nên bánh mới có màu vàng trong như thế."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bên trong có nhân gì không Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có loại không nhân, có loại nhân đậu xanh ngọt bùi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh ú ngon quá! Cốm cảm ơn Ba Mẹ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu chiếc bánh ú gói lá xanh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh vàng trong như viên ngọc!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngồi ăn bánh trên ghe thích thật."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hoàng hôn về bến",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, ghe quay về bến, mặt sông óng ánh sắc vàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm nay Cốm được thấy bao nhiêu điều mới lạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nào là cây bẹo, nào là bánh ú!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một chiếc bánh ú vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con nhớ nhé, Tết Đoan Ngọ là ngày mùng 5 tháng 5 âm lịch."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Suỵt! Tháng Tám này là sinh nhật Mẹ đấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai ba con thì thầm gì với nhau thế?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, không có gì đâu ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày 11 tháng 8 là sinh nhật Mẹ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc bánh ú xanh của Cốm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hàng dừa đứng đón ghe về."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ghe ơi, hẹn hôm sau lại đi chơi nhé."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tết Đoan Ngọ vào ngày nào?",
+   "luaChon": [
+    "Mùng 5 tháng 5 âm lịch",
+    "Mùng 1 tháng Giêng",
+    "Rằm tháng Tám"
+   ],
+   "dung": "Mùng 5 tháng 5 âm lịch",
+   "goiY": "Giữa mùa hè, tháng năm.",
+   "khen": "Đúng rồi! Mùng 5 tháng 5 âm lịch."
+  },
+  {
+   "cauHoi": "Cây bẹo trên ghe cho mình biết điều gì?",
+   "luaChon": [
+    "Ghe bán gì",
+    "Ghe đi đâu",
+    "Ghe của ai"
+   ],
+   "dung": "Ghe bán gì",
+   "goiY": "Nhớ lời Ba ở chợ nổi: ghe treo món gì lên cây sào cao thì…",
+   "khen": "Giỏi quá! Treo món gì lên cây bẹo thì bán món đó."
+  },
+  {
+   "cauHoi": "Bánh ú tro được gói bằng gì?",
+   "luaChon": [
+    "Lá",
+    "Giấy báo",
+    "Túi nhựa"
+   ],
+   "dung": "Lá",
+   "goiY": "Cốm cởi dây rồi mở lá xanh.",
+   "khen": "Đúng rồi! Bánh ú gói bằng lá."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cần Thơ, chợ nổi và bánh ú!"
+}

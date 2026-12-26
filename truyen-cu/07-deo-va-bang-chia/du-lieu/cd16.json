@@ -1,0 +1,916 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd16",
+ "so": 16,
+ "ten": "Siêu Đố Chia",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "besao",
+   "ten": "Bé Sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong vườn kính trên trạm vũ trụ, hai bàn chuông nhấp nháy. Cuốn vở của Cốm nằm giữa sân khấu."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Chào mừng đến với Siêu Đố Chia! Tớ là Robot Bin, người dẫn chương trình."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Tớ là Bé Sao, tớ giữ điểm. Đội của cậu còn thiếu bạn đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, Bé Dẻo ơi, Dẻo em ơi! Ra thi đố chia nào!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Bụp! Bụp! Ba bạn Dẻo bật ra khỏi vở, rơi đúng sau hai bàn chuông."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đội Dẻo có Dẻo và Dẻo em. Đội Bé Dẻo có Bé Dẻo và Cốm!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, mình phải thắng đội chị Bé Dẻo!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Còn lâu nhé! Đuôi tóc của chị bấm chuông nhanh nhất!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin bấm nút. Cuốn vở biến mất, Máy Mưa Sao hiện ra giữa sân khấu."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng một! Câu một: tớ đổ mười lăm quả cầu vào máy, rồi mở năm làn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Chia đều vào năm làn, mỗi làn mấy quả? Bấm chuông!",
+     "phepTinh": "15 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nhảy lên đập chuông! Robot Bin bấm nút Xả, quả cầu lăn vào từng làn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi làn ba quả! Mười lăm chia năm bằng ba!",
+     "phepTinh": "15 : 5 = 3"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Đúng rồi! Mỗi câu đúng, tớ thắp một sao trên bàn đội đó."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đảo cho Đội Bé Dẻo: mỗi làn ba quả, có mấy làn?",
+     "phepTinh": "15 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo đập chuông. Cốm đếm từng làn: một, hai, ba, bốn, năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm làn! Mười lăm chia ba bằng năm!",
+     "phepTinh": "15 : 3 = 5"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu hai! Hai mươi mốt quả cầu, bảy làn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mỗi làn mấy quả? Bấm chuông!",
+     "phepTinh": "21 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Bé Dẻo đập chuông trước. Robot Bin bấm nút Xả."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi làn ba quả! Hai mươi mốt chia bảy bằng ba!",
+     "phepTinh": "21 : 7 = 3"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh ơi, đội chị ấy bấm nhanh quá!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đảo cho Đội Dẻo: mỗi làn ba quả, có mấy làn?",
+     "phepTinh": "21 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài bấm chuông, rồi đếm từng làn: một, hai… bảy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy làn! Hai mươi mốt chia ba bằng bảy!",
+     "phepTinh": "21 : 3 = 7"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu ba! Bốn mươi quả cầu, tám làn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mỗi làn mấy quả? Bấm chuông!",
+     "phepTinh": "40 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nhảy lên đập chuông! Robot Bin bấm nút Xả."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi làn năm quả! Bốn mươi chia tám bằng năm!",
+     "phepTinh": "40 : 8 = 5"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đảo cho Đội Bé Dẻo: mỗi làn năm quả, có mấy làn?",
+     "phepTinh": "40 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bấm chuông thật nhanh, rồi đếm từng làn: một, hai… tám."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám làn! Bốn mươi chia năm bằng tám!",
+     "phepTinh": "40 : 5 = 8"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Hết vòng một: mỗi đội ba sao, hòa nhau!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Nghỉ quảng cáo một chút. Vòng hai còn gay cấn hơn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hết quảng cáo, vòng hai bắt đầu. Hai bàn chuông lại nhấp nháy."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng hai, câu bốn! Năm mươi tư quả cầu, chín làn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mỗi làn mấy quả? Bấm chuông!",
+     "phepTinh": "54 : 9 = ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lần này anh bấm trước! Xem anh nhún lò xo đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún bật cao như trên bạt lò xo… rồi tiếp đất cái BỊCH! Cả trường quay rung lên."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp… bíp… bịp? Tớ bị rung… rè rè…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tia lửa lóe ra. Biển tên hai bàn chớp chớp, rồi đổi chỗ cho nhau!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không ai để ý. Dẻo em nhảy lên đập chuông bàn mình."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đèn bàn Đội Bé Dẻo sáng! Mời Đội Bé Dẻo trả lời!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ơ? Tớ có bấm đâu… Nhưng tớ biết làm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo bật trúng nút Xả. Quả cầu lăn vào chín làn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi làn sáu quả! Năm mươi tư chia chín bằng sáu!",
+     "phepTinh": "54 : 9 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ơ kìa! Sao của chị Bé Dẻo lại sáng trên bàn mình!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đảo! Mỗi làn sáu quả, có mấy làn? Bấm chuông!",
+     "phepTinh": "54 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Bé Dẻo đập chuông bàn mình. Nhưng đèn lại sáng dưới biển Đội Dẻo!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Đội Dẻo bấm trước! Mời Đội Dẻo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo ngơ ngác, nhưng vẫn vươn tay dài chỉ từng làn: một, hai… chín."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín làn! Năm mươi tư chia sáu bằng chín!",
+     "phepTinh": "54 : 6 = 9"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã! Hai đội đang bấm chuông của nhau!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Nhìn kìa: biển tên hai bàn bị đổi chỗ! Robot Bin bị lỗi rồi!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp… rè… Tớ không… tự sửa… được…"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Bé Dẻo ơi, đuôi tóc của chị bật mạnh nhất. Chị thử đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo gõ trúng đầu Robot Bin. Cạch! Robot Bin quay một vòng, khởi động lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ting! Biển tên hai bàn lật về đúng chỗ. Tia lửa tắt hẳn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Robot Bin chạy ngon rồi! Cảm ơn Bé Dẻo nhé!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mỗi đội vẫn đúng một câu, nên mỗi đội bốn sao. Hòa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Xin lỗi cậu, tại tớ nhún mạnh quá!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh nói lại nhé: năm mươi tư chia sáu bằng chín!",
+     "phepTinh": "54 : 6 = 9"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Vòng ba ở Hành tinh Vành Khuyên: Hộp Bí Ẩn! Đi thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vòng ba quay ở Hành tinh Vành Khuyên. Trên sân khấu có hai hộp bí ẩn in hình sao."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Kẹo trong mỗi hộp đã đóng thành gói bằng nhau. Mỗi đội mở một hộp!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Hộp trái ghi chín nhân mấy bằng bốn mươi lăm. Hộp phải ghi hai nhân mấy bằng mười."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đội tớ lấy hộp bốn mươi lăm! Nhiều kẹo hơn thì chắc nhiều gói hơn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Để xem đã! Đếm số gói mới biết."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đội Dẻo: mỗi gói chín viên. Bốn mươi lăm viên được mấy gói?",
+     "phepTinh": "45 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao mở nắp hộp trái. Dẻo vươn tay dài lôi từng gói kẹo ra kệ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm gói! Bốn mươi lăm chia chín bằng năm!",
+     "phepTinh": "45 : 9 = 5"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đội Bé Dẻo: mỗi gói hai viên. Mười viên được mấy gói?",
+     "phepTinh": "10 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin mở nắp hộp phải. Tưng tưng! Đuôi tóc Bé Dẻo bật từng gói ra kệ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm gói! Mười chia hai bằng năm!",
+     "phepTinh": "10 : 2 = 5"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ơ! Hộp nhiều kẹo, hộp ít kẹo, mà số gói bằng nhau!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mỗi đội một điểm! Hòa nhau!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh ơi, lần này lấy hộp gói nhỏ! Gói nhỏ thì chắc nhiều gói hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin và Bé Sao cất gói vào hộp, rồi đổi phép tính trên hai hộp."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đội Dẻo: mỗi gói bốn viên. Hai mươi bốn viên được mấy gói?",
+     "phepTinh": "24 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao mở nắp. Dẻo em nhảy lên reo, anh Dẻo lôi từng gói ra kệ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Sáu gói! Hai mươi bốn chia bốn bằng sáu!",
+     "phepTinh": "24 : 4 = 6"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Đội Bé Dẻo: mỗi gói tám viên. Bốn mươi tám viên được mấy gói?",
+     "phepTinh": "48 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin mở nắp. Tưng tưng tưng! Đuôi tóc Bé Dẻo bật sáu gói ra kệ."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu gói! Bốn mươi tám chia tám bằng sáu!",
+     "phepTinh": "48 : 8 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lại hòa! Gói nhỏ của em và gói to của chị đều được sáu gói!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Vòng ba: mỗi đội hai điểm! Sang tiểu hành tinh chơi vòng Độc Đắc!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vòng bốn quay trên tiểu hành tinh. Máy Độc Đắc đứng cạnh bãi đáp, cần gạt cao vút."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Kéo cần gạt, máy sẽ đổ xu. Cứ mười đồng xu xếp thành một thẻ!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cần cao quá, em nhảy mãi không với tới. Anh Dẻo ơi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún bật thật cao, chộp cần gạt kéo xuống. Leng keng! Bốn mươi đồng xu đổ ra khay."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bốn mươi đồng xu, mỗi thẻ mười xu. Được mấy thẻ hả em?",
+     "phepTinh": "40 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vươn tay vốc xu trong khay, xếp mười đồng một thẻ: một, hai, ba, bốn thẻ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bốn thẻ! Bốn mươi chia mười bằng bốn!",
+     "phepTinh": "40 : 10 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Kéo nữa đi anh! Em muốn thêm xu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo lại bật lên kéo cần. Leng keng! Thêm bốn mươi đồng xu nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng! Đuôi tóc Bé Dẻo hất xu vào bốn thẻ mới: năm, sáu, bảy, tám."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bảng tổng ghi tám mươi xu. Mỗi thẻ mười xu, được mấy thẻ?",
+     "phepTinh": "80 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Số không trên bảng tổng rơi xuống. Tám mươi chỉ còn tám."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám thẻ! Tám mươi chia mười bằng tám!",
+     "phepTinh": "80 : 10 = 8"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Bé Dẻo ơi, anh Dẻo kéo cần, nên đội em lấy phần to hơn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Không được! Tám thẻ chia đều cho hai đội. Mỗi đội mấy thẻ?",
+     "phepTinh": "8 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao chia thẻ thành hai phần: thảm cam cho Đội Dẻo, thảm hồng cho Đội Bé Dẻo."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi đội bốn thẻ! Tám chia hai bằng bốn!",
+     "phepTinh": "8 : 2 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế trong đội mình, ai được phần to hơn hả anh?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn bạn chơi chia đều tám thẻ. Mỗi bạn mấy thẻ?",
+     "phepTinh": "8 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao xếp lại thành bốn thảm, mỗi bạn một thảm."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi bạn hai thẻ! Tám chia bốn bằng hai!",
+     "phepTinh": "8 : 4 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hai thẻ của em bằng hai thẻ của anh. Chia đều thì chẳng ai thiệt!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Vòng bốn: mỗi đội hai điểm! Về vườn kính đếm sao nào!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về lại vườn kính. Bé Sao thắp sao cho hai vòng vừa rồi: mỗi đội thêm bốn sao."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Tám sao, tám sao! Hai đội vẫn hòa!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Câu hỏi phụ! Bốn mươi hai quả cầu, bảy làn."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mỗi làn mấy quả? Ai bấm trước sẽ thắng!",
+     "phepTinh": "42 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nhảy, Bé Dẻo bật đuôi tóc. Bộp! Hai chuông kêu cùng một lúc!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Hai đèn cùng sáng! Hai đội cùng trả lời nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin bấm nút Xả. Quả cầu lăn vào bảy làn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi làn sáu quả! Bốn mươi hai chia bảy bằng sáu!",
+     "phepTinh": "42 : 7 = 6"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chị cũng ra sáu! Hai đội cùng đúng, mỗi đội một sao!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đảo! Mỗi làn sáu quả, có mấy làn?",
+     "phepTinh": "42 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay, Cốm bấm thật nhanh: hai chuông lại kêu cùng lúc! Cả bốn bạn đếm làn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy làn! Bốn mươi hai chia sáu bằng bảy!",
+     "phepTinh": "42 : 6 = 7"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mười sao, mười sao! Lại hòa nữa rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy Mưa Sao lui vào hậu trường. Một chiếc cúp vàng hiện ra giữa sân khấu."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Cả hai đội cùng vô địch! Một cúp chung cho bốn bạn!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Bé Dẻo ơi, cúp chung còn vui hơn thắng một mình!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đúng đấy! Chẳng đội nào thua cả!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún mừng, lần này thật khẽ. Trường quay không rung chút nào!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Hết giờ phát sóng! Tớ với Bé Sao cất hai bàn chuông. Các cậu ôn bài nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo và Dẻo em bước vào giữa. Cuốn vở của Cốm mở ra cạnh chiếc cúp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả trận lên bảng: chín bảng chia, mỗi bảng một hàng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hàng đầu: mười chia hai bằng năm, câu của Cốm!",
+     "phepTinh": "10 : 2 = 5"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hàng sáu: bốn mươi hai chia bảy bằng sáu!",
+     "phepTinh": "42 : 7 = 6"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hàng cuối: tám mươi chia mười bằng tám!",
+     "phepTinh": "80 : 10 = 8"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau mình rước đèn ở bến cảng, cùng Mẹ và Gabby nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chạy tót vào vở, rồi biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bật đuôi tóc chào, rồi chạy theo vào vở."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tạm biệt Cốm! Dẻo trượt dẹp về vở đây!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 10 : 2 = ?",
+   "luaChon": [
+    "6",
+    "5",
+    "4"
+   ],
+   "dung": "5",
+   "goiY": "Hai nhân mấy thì bằng mười?",
+   "khen": "Đúng rồi! Mười chia hai bằng năm."
+  },
+  {
+   "cauHoi": "Có tám thẻ chia đều vào hai đội. Mỗi đội mấy thẻ?",
+   "luaChon": [
+    "4",
+    "8",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Chia lần lượt, mỗi đội một thẻ.",
+   "khen": "Giỏi lắm! Tám chia hai bằng bốn."
+  },
+  {
+   "cauHoi": "Mỗi làn ba quả cầu. Có mấy làn?",
+   "luaChon": [
+    "4",
+    "5",
+    "6"
+   ],
+   "dung": "5",
+   "goiY": "Đếm số làn.",
+   "khen": "Đúng rồi! Mười lăm chia ba bằng năm.",
+   "hinh": {
+    "item": "🔮",
+    "each": 3,
+    "groups": 5,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Có hai mươi tư viên kẹo chia đều vào bốn gói. Mỗi gói mấy viên kẹo?",
+   "luaChon": [
+    "6",
+    "7",
+    "24"
+   ],
+   "dung": "6",
+   "goiY": "Chia lần lượt, mỗi gói một viên kẹo.",
+   "khen": "Giỏi lắm! Hai mươi tư chia bốn bằng sáu."
+  },
+  {
+   "cauHoi": "Có bốn mươi quả cầu, mỗi làn năm quả cầu. Được mấy làn?",
+   "luaChon": [
+    "8",
+    "7",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Cứ năm quả cầu là một làn.",
+   "khen": "Đúng rồi! Bốn mươi chia năm bằng tám."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng chín?",
+   "luaChon": [
+    "60 : 6",
+    "54 : 6",
+    "48 : 6"
+   ],
+   "dung": "54 : 6",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Năm mươi tư chia sáu bằng chín."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 21 : 7 = ?",
+   "luaChon": [
+    "3",
+    "2",
+    "4"
+   ],
+   "dung": "3",
+   "goiY": "Bảy nhân mấy thì bằng hai mươi mốt?",
+   "khen": "Đúng rồi! Hai mươi mốt chia bảy bằng ba."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 48",
+   "luaChon": [
+    "7",
+    "6",
+    "5"
+   ],
+   "dung": "6",
+   "goiY": "Đếm thêm tám đến bốn mươi tám.",
+   "khen": "Đúng! Tám nhân sáu bằng bốn mươi tám, nên bốn mươi tám chia tám bằng sáu."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bốn mươi lăm chia chín bằng mấy? 9 × 5 = 45",
+   "luaChon": [
+    "9",
+    "45",
+    "5"
+   ],
+   "dung": "5",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bốn mươi lăm chia chín bằng năm."
+  },
+  {
+   "cauHoi": "Có tám mươi đồng xu, mỗi thẻ mười đồng xu. Được mấy thẻ?",
+   "luaChon": [
+    "8",
+    "7",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Cứ mười đồng xu là một thẻ.",
+   "khen": "Đúng rồi! Tám mươi chia mười bằng tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 42 : 7 = 6",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: bảy nhân sáu bằng mấy?",
+   "khen": "Chính xác! Bốn mươi hai chia bảy bằng sáu."
+  }
+ ]
+}

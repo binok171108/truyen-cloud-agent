@@ -1,0 +1,406 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh11",
+ "so": 11,
+ "ten": "Ngày Trái Đất",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ngày 22 tháng 4 ở nhà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 22 tháng 4, Ba mang về nhà một quả địa cầu."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm xem này, đây là Trái Đất, nơi tất cả chúng ta đang sống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất to hơn cả nhà mình hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "To hơn rất, rất nhiều! Mọi người và muôn loài đều sống chung trên đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống như một ngôi nhà chung phải không Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi! Và hôm nay chính là Ngày Trái Đất."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày này bắt đầu từ năm 1970, ở nước Mỹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngày Trái Đất để làm gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để nhắc mọi người cùng nhau chăm sóc và bảo vệ Trái Đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng sẽ làm những việc nhỏ để giúp Trái Đất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất quay tròn như thế này nè!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chăm sóc Trái Đất bắt đầu từ những việc nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Trái Đất là ngôi nhà chung!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhặt rác ở công viên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ra công viên, Cốm thấy có mấy thứ nằm lẫn trên bãi cỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, có rác nằm dưới cỏ này Mẹ ơi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình cùng nhặt rác bỏ vào thùng nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhặt chai nhựa trước!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nhặt vỏ lon giúp cho!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn cả mảnh giấy vụn này nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bãi cỏ sạch rồi, mấy chú chim sẻ chắc thích lắm!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bỏ rác đúng chỗ thì đất đai sẽ sạch đẹp hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chỉ một việc nhỏ thôi cũng giúp được Trái Đất rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thùng rác giúp mình bỏ rác đúng chỗ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ nhặt rác cùng Cốm nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Công viên sạch thì ai cũng vui!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tắt đèn, tiết kiệm điện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Buổi trưa, nắng chiếu vào làm phòng khách sáng trưng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, đèn bàn vẫn còn đang sáng này."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nắng đã đủ sáng rồi, mình tắt đèn đi con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm tắt đèn đây! Tách!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tắt đèn là tiết kiệm điện đấy!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi khi ra khỏi phòng, nhớ tắt đèn và tắt quạt nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đánh răng xong cũng phải khoá vòi nước lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Điện và nước đều quý lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiết kiệm điện, tiết kiệm nước cũng là đang giúp Trái Đất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tắt đèn rồi mà phòng vẫn sáng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mình chỉ dùng vừa đủ thôi, con nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ánh nắng là chiếc đèn miễn phí đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nước rửa rau tưới cây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ rửa rau xong, nước trong chậu vẫn còn trong lắm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nước rửa rau này đừng vội đổ đi nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm lấy nước này tưới cho cây thông!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chậu thông cũng cần được ra chỗ có nắng nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bê chậu thông ra đặt trên bệ cửa sổ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông được tắm nắng rồi, tớ vui quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nào, uống nước đi nhé, cây thông!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Dùng lại nước như thế, mình sẽ đỡ lãng phí nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông trông xanh hơn rồi này!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rau xanh được rửa trong chậu này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông thích nắng lắm đó."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ tiết kiệm nước mỗi ngày."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trồng một cây non",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều đến, cả nhà cùng nhau trồng một cây non."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba đào hố xong rồi, giờ Cốm đặt cây xuống nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây non bé xíu, Cốm phải thật nhẹ tay."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cây xanh cho mình bóng mát và không khí trong lành."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây xanh là người bạn tốt của Trái Đất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngày nào Cốm cũng sẽ tưới nước cho cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ cái cây vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài hôm nữa là ngày 30 tháng 4, ngày thống nhất đất nước."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây non ơi, lớn thật nhanh nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông cũng thích nắng chiều."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày Trái Đất là ngày nào?",
+   "luaChon": [
+    "22 tháng 4",
+    "1 tháng 5",
+    "2 tháng 9"
+   ],
+   "dung": "22 tháng 4",
+   "goiY": "Ba nói ngày hai mươi hai tháng tư.",
+   "khen": "Đúng rồi! Ngày Trái Đất là 22 tháng 4."
+  },
+  {
+   "cauHoi": "Nước rửa rau còn trong thì mình làm gì?",
+   "luaChon": [
+    "Tưới cây",
+    "Đổ đi ngay",
+    "Để cho bẩn"
+   ],
+   "dung": "Tưới cây",
+   "goiY": "Mẹ dặn nước rửa rau đừng vội đổ đi. Cốm mang nước ấy cho ai uống nhỉ?",
+   "khen": "Giỏi quá! Dùng lại nước rửa rau để tưới cây thông."
+  },
+  {
+   "cauHoi": "Phòng đã đủ nắng thì mình nên làm gì?",
+   "luaChon": [
+    "Tắt đèn",
+    "Bật thêm đèn",
+    "Đóng hết cửa"
+   ],
+   "dung": "Tắt đèn",
+   "goiY": "Buổi trưa nắng chiếu sáng trưng mà đèn bàn vẫn sáng. Cốm làm gì mà nghe \"Tách!\"?",
+   "khen": "Đúng rồi! Nắng đủ sáng thì tắt đèn cho đỡ tốn điện."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: Trái Đất và cây non!"
+}

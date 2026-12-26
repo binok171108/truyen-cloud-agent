@@ -1,0 +1,482 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc20",
+ "so": 20,
+ "ten": "Thám tử Dẻo và vụ trộm cá khô",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "catrat",
+   "ten": "Catrat"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều mưa ở thư viện. Cốm đang đọc truyện thám tử, cuốn vở ô li mở trên sàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bộp! Dẻo rơi ra khỏi vở, dẹp lép như cái bánh tráng rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Từ hôm nay tớ là thám tử Dẻo! Cổ tớ vươn cao như kính tiềm vọng, chẳng gì lọt qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cửa bật mở. Catrat chạy ào vào, mặt mếu máo. Robot Bin lăn theo sau, đèn đỏ nhấp nháy."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Thám tử ơi, cứu tớ! Cá khô của tớ ở bến cảng bị trộm. Ai cũng bảo tại tớ là mèo."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Sổ ghi của tớ chép: mèo đứng gần cá nhất. Vậy thủ phạm là cậu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mỗi bảng nhân có quy luật riêng. Số nào sai luật là số giả, thám tử sẽ nhận ra."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Vụ án mở! Bảng hồ sơ còn một dấu hỏi to. Cả nhóm ra bến cảng thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bến cảng lộng gió. Giàn phơi cá của Catrat trống trơn, mỗi hàng có một móc gỉ gãy ở cuối."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Hôm nay tớ phơi mẻ cá mới. Mỗi hàng chín con, vì móc thứ mười gãy rồi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tay tớ dài, tớ treo ba hàng trên cao. Cậu treo ba hàng dưới nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat kiễng chân treo nốt ba hàng dưới. Hàng nào treo xong, móc gãy lại đeo một tấm thẻ số."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Sáu hàng, mỗi hàng mười móc. Sổ ghi: sáu mươi con cá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sai rồi! Móc gãy không treo cá. Sáu mươi là tính cả sáu cái móc gãy.",
+     "phepTinh": "9 × 6 + 6 = 60"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng chín con, có sáu hàng. Chín nhân sáu bằng năm mươi tư!",
+     "phepTinh": "9 × 6 = 54"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn thẻ số kìa: chín, mười tám, hai mươi bảy… Chữ số hàng chục tăng một, hàng đơn vị giảm một."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, cộng hai chữ số trên mỗi thẻ, lúc nào cũng được chín. Năm cộng bốn, chín!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm xuống. Thám tử Dẻo rình sau giàn, cổ vươn cao như kính tiềm vọng… rồi ngủ gật."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vụt! Một bóng trắng sà xuống, quắp sạch cá ở hai hàng trên cùng rồi bay mất."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Dậy đi thám tử! Sổ ghi: còn ba mươi bảy con. Mèo ăn mất mười bảy con!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba cộng bảy bằng mười, không phải chín. Ba mươi bảy là số giả! Còn bốn hàng, mỗi hàng chín con.",
+     "phepTinh": "9 × 4 = 36"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mất hai hàng trên, thẻ hàng hai ghi mười tám. Chín nhân hai bằng mười tám con bị trộm.",
+     "phepTinh": "9 × 2 = 18"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chỉ mất hai hàng cao nhất, mà cậu thì thấp tịt. Lông trắng trên giàn: kẻ trộm biết bay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lông trắng rơi lác đác dẫn ra cầu cảng. Cả nhóm rón rén lần theo."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên cầu cảng có tám thùng gỗ lót đá lạnh. Thám tử Dẻo bày kế: làm bẫy cá mồi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Robot Bin, cho cá trượt xuống mỗi thùng năm con thôi. Nửa thùng trông ngon hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máng trượt của Robot Bin kêu rè rè. Từng con cá khô trượt vào hàng trước của mỗi thùng."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Tám thùng, mỗi thùng năm con. Sổ ghi: bốn mươi hai con!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Số giả! Bảng năm lúc nào cũng tận cùng bằng không hoặc năm. Bốn mươi hai tận cùng là hai."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi thùng năm con, có tám thùng. Năm nhân tám bằng bốn mươi!",
+     "phepTinh": "5 × 8 = 40"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Tớ có mẹo: tám thùng đầy là tám mươi con. Mỗi thùng chỉ đầy một nửa, nên được nửa của tám mươi!",
+     "phepTinh": "5 × 8 + 5 × 8 = 80"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thám tử Dẻo trượt dẹp lép tới cạnh thùng cuối, rồi đứng im giả làm một con cá khô to."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vụt! Bóng trắng lại sà xuống. Một con mòng biển sà trên cao, quắp lấy chỏm tóc “cá” Dẻo, kéo thật mạnh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dãn dài như sợi dây chun rồi bật tưng! Cá trong tám thùng bay tung lên, rơi đúng chỗ cũ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ôi chóng mặt quá. Năm nhân tám vẫn bằng bốn mươi, không con nào rơi ra ngoài!",
+     "phepTinh": "5 × 8 = 40"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Con mòng biển bay về phía thủy cung. Đuổi theo thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong thủy cung, trên mỏm đá có một cái tổ to. Chín chú chim non há mỏ kêu chíp chíp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mòng biển mẹ bay về, đậu xuống tổ. Mỏ nó trống trơn, chẳng còn con cá nào."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thì ra kẻ trộm là một bà mẹ. Chín đứa con đói meo, mẹ phải đi kiếm cá."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Tội nghiệp chưa. Mỗi chú chim non ăn năm con cá là no. Mình chia cá mồi cho chúng đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin đổ cá mồi ra tám thùng, mỗi thùng năm con, nằm thẳng hàng phía trước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám thùng là bốn mươi con. Nhưng có tới chín chú chim non cơ!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Tớ góp thêm năm con cá của tớ vào thùng thứ chín!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn mươi thêm năm là bốn mươi lăm. Vậy là đủ chín nhóm năm rồi!",
+     "phepTinh": "5 × 8 + 5 = 45"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín thùng, mỗi thùng năm con. Năm nhân chín bằng bốn mươi lăm, tận cùng là năm, đúng luật!",
+     "phepTinh": "5 × 9 = 45"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chín thùng đầy là chín mươi con. Mỗi thùng chỉ đầy một nửa, nên được nửa của chín mươi.",
+     "phepTinh": "5 × 9 + 5 × 9 = 90"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chín chú chim non lần lượt kêu chíp chíp cảm ơn. Mòng biển mẹ vỗ cánh mừng rỡ."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Sổ ghi sai rồi. Xin lỗi Catrat, cậu không phải kẻ trộm!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Không sao! Nhờ thám tử Dẻo mà tớ được minh oan."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về lại thư viện, thám tử Dẻo viết báo cáo vụ án. Đầu tiên là mẹo bàn tay của bảng chín."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gập ngón thứ năm. Bên trái bốn ngón là bốn chục, bên phải năm ngón là năm đơn vị."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn chục với năm đơn vị. Chín nhân năm bằng bốn mươi lăm!",
+     "phepTinh": "9 × 5 = 45"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bàn tay cất đi. Dẻo ghim lên bảng hồ sơ từng tấm thẻ của bảng chín."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn chữ số màu cam: chín, tám, bảy… giảm dần. Chữ số màu xanh thì tăng dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi đến bảng năm. Dẻo ghim tiếp mười tấm thẻ ở hàng dưới."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Bảng năm dễ nhất: số cuối lúc là năm, lúc là không. Nhớ chưa, Robot Bin?"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Đã sửa sổ ghi. Số nào tận cùng khác không và năm là số giả!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai manh mối cùng chỉ vào một số: chín nhân năm và năm nhân chín đều là bốn mươi lăm!",
+     "phepTinh": "5 × 9 = 45"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án khép lại! Thám tử Dẻo về nghỉ thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, trượt vèo vào cuốn vở ô li. Hẹn vụ án sau!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có sáu hàng, mỗi hàng chín con cá. Tất cả mấy con cá?",
+   "luaChon": [
+    "63",
+    "54",
+    "6"
+   ],
+   "dung": "54",
+   "goiY": "Chín nhân sáu.",
+   "khen": "Giỏi lắm! Chín nhân sáu bằng năm mươi tư."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 5 × 8 = ?",
+   "luaChon": [
+    "39",
+    "45",
+    "40"
+   ],
+   "dung": "40",
+   "goiY": "Lấy năm, tám lần.",
+   "khen": "Đúng rồi! Năm nhân tám bằng bốn mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 36",
+   "luaChon": [
+    "5",
+    "4",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Lấy chín mấy lần thì được ba mươi sáu?",
+   "khen": "Đúng! Chín nhân bốn bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 5 × 9  ?  5 × 3",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "5 × 9 = 45. Còn 5 × 3?",
+   "khen": "Đúng rồi! 45 > 15."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 18?",
+   "luaChon": [
+    "9 × 3",
+    "9 × 2",
+    "9 × 1"
+   ],
+   "dung": "9 × 2",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Chín nhân hai bằng mười tám."
+  },
+  {
+   "cauHoi": "Đếm thêm năm: số tiếp theo là? 20, 25, 30, ?",
+   "luaChon": [
+    "36",
+    "35",
+    "40"
+   ],
+   "dung": "35",
+   "goiY": "Lấy số cuối cộng thêm năm.",
+   "khen": "Đúng rồi! Năm nhân bảy bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 5 + 5 + 5 + 5",
+   "luaChon": [
+    "5 × 4",
+    "4 × 4",
+    "5 × 5"
+   ],
+   "dung": "5 × 4",
+   "goiY": "Có mấy số năm cộng với nhau?",
+   "khen": "Đúng rồi! Lấy năm, bốn lần. Năm nhân bốn bằng hai mươi."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 9 × 5 = 54",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại chín nhân năm xem nào.",
+   "khen": "Đúng là sai rồi! 9 × 5 = 45. Chín nhân năm bằng bốn mươi lăm."
+  },
+  {
+   "cauHoi": "Có sáu thùng, mỗi thùng năm con cá. Tất cả mấy con cá?",
+   "luaChon": [
+    "6",
+    "30",
+    "35"
+   ],
+   "dung": "30",
+   "goiY": "Năm nhân sáu.",
+   "khen": "Giỏi lắm! Năm nhân sáu bằng ba mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 72",
+   "luaChon": [
+    "8",
+    "7",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Lấy chín mấy lần thì được bảy mươi hai?",
+   "khen": "Đúng! Chín nhân tám bằng bảy mươi hai."
+  }
+ ]
+}

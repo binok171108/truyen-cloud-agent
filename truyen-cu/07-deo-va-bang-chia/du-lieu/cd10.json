@@ -1,0 +1,677 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd10",
+ "so": 10,
+ "ten": "Tàu Mười Lên Mặt Trăng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Buồng lái Tàu Mười, sắp đến giờ bay. Trên sàn, cuốn vở ô li rung lên: ba, hai, một!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bật ra trước. Dẻo em theo sau, đầu đội vương miện giấy. Bộp! Dẻo lăn ra cuối cùng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô, a lô! Chào phi hành đoàn. Tớ là Gabby, kỹ sư bay. Mời chỉ huy Bé Dẻo!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chỉ huy xin báo: Tàu Mười bay lên Mặt Trăng, chở về một trăm viên đá trăng!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lần trước em là chìa khóa. Lần này em là cơ phó, có cả vương miện nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cơ phó giữ chặt vương miện vào. Lên vũ trụ, đồ đạc hay bay lung tung lắm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Trên Tàu Mười, cái gì cũng theo chục: đèn mười giây, bó mười que, thùng mười viên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế thì chia cho mười là xem có mấy chục!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ tập bay rồi đấy! Xem này: tay xoay như cánh quạt…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhấc lên được một tẹo, rồi rơi bịch xuống sàn, mắt quay mòng mòng. Cả buồng lái cười ồ!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô! Mời chỉ huy kiểm tra bảng đếm ngược. Thử máy trước khi bay nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trước ghế lái là bảng đếm ngược: một màn số và mười ô đèn. Mỗi ô đèn là mười giây."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô! Lần thử một: đếm ngược mười giây. Cứ qua mười giây là một đèn sáng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tưng! Mười giây, mỗi đèn mười giây. Mấy đèn sáng?",
+     "phepTinh": "10 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màn số chạy: mười… không! Một ô đèn bừng sáng vàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một đèn sáng. Mười chia mười bằng một!",
+     "phepTinh": "10 : 10 = 1"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cho em bấm nút đỏ to nhất! Phần to nhất là của cơ phó!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nút đỏ là nút cất cánh. Đếm ngược lần thật xong mới được bấm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô! Lần thử hai: đếm ngược hai mươi giây!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tưng! Đèn cũ tắt. Hai mươi giây thì mấy đèn sáng?",
+     "phepTinh": "20 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi… mười… không! Hai ô đèn sáng vàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai đèn. Hai mươi chia mười bằng hai!",
+     "phepTinh": "20 : 10 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mười giây một đèn, hai mươi giây hai đèn. Bỏ số không là ra số đèn!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô! Máy ổn rồi. Lần thật: đếm ngược ba mươi giây, hết giờ là cất cánh!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tưng! Đèn cũ tắt. Ba mươi giây thì mấy đèn sáng?",
+     "phepTinh": "30 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba mươi… hai mươi… mười… không! Ba ô đèn sáng vàng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba đèn! Ba mươi chia mười bằng ba!",
+     "phepTinh": "30 : 10 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đúng giờ rồi. Cơ phó, bấm nút to nhất đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chạy tới, nhảy tưng lên, bấm nút đỏ. Bụp!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Rừm rừm! Bảng đèn rung bần bật. Tàu Mười cất cánh rồi, bám chắc vào!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "A lô! Ra tới vũ trụ rồi. Cậu và các Dẻo xuống khoang hàng nạp nhiên liệu hạ cánh nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khoang hàng Tàu Mười. Bên trái là giá nhiên liệu mười chỗ, bên phải là thùng kính đầy que năng lượng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Tớ là xe tự hành Carlita, ngủ dưới khoang này. Ba động cơ hạ cánh đang đói nhiên liệu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Que phải gom thành bó mười que mới cắm vừa giá. Em đếm bó nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Động cơ một cần bốn mươi que. Được mấy bó mười que?",
+     "phepTinh": "40 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay vốc từng nắm mười que. Tách! Chun bật quanh, bó que cắm lên giá: một, hai, ba, bốn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bốn bó! Bỏ số không: bốn mươi chia mười bằng bốn!",
+     "phepTinh": "40 : 10 = 4"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xì! Bốn bó trượt xuống bình. Đèn động cơ một bật xanh."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp! Máng đổ tiếp năm mươi que cho động cơ hai."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm mươi que, mỗi bó mười que. Mấy bó?",
+     "phepTinh": "50 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vốc nhanh tay, chun bật tách tách: năm bó que đứng thẳng trên giá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm bó. Bỏ số không: năm mươi chia mười bằng năm!",
+     "phepTinh": "50 : 10 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xì! Năm bó trượt xuống bình. Đèn động cơ hai bật xanh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, nút vàng to tướng kia là nút gì? To nhất khoang luôn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máng đổ xuống sáu mươi que cho động cơ ba. Bé Dẻo dặn: không ai được đụng nút vàng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu mươi que, mỗi bó mười que. Mấy bó?",
+     "phepTinh": "60 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vốc thoăn thoắt. Tách, tách, tách… sáu bó que đứng thẳng trên giá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em lén chạy tới nút vàng to nhất… và bấm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phụt! Trọng lực tắt. Sáu bó que bay lơ lửng. Dẻo em nhẹ nhất cũng bay lên, vương miện bay mất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đừng sợ! Tớ tập bay rồi mà. Để tớ đuổi theo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo xoay tay như cánh quạt, bay vù lên, lùa ba bó về giá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù thêm vòng nữa: ba bó cuối về chỗ. Dẻo chụp luôn vương miện, thả lên đầu Dẻo em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vội bấm lại nút vàng. Trọng lực bật, đèn nút xanh trở lại."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cơ phó ơi, nút to nhất chưa chắc là phần của em đâu!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu bó đủ cả. Sáu mươi chia mười bằng sáu!",
+     "phepTinh": "60 : 10 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xì! Sáu bó trượt xuống bình. Ba đèn động cơ đều xanh. Tàu Mười hạ cánh xuống Mặt Trăng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mặt Trăng! Tàu Mười đáp êm. Carlita kéo ra một xe moóc mười thùng rỗng, cạnh một đống đá trăng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Mỗi thùng chứa đúng mười viên đá trăng. Ai xúc giúp tớ nào?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chỉ huy xúc! Đuôi tóc tớ là cái xẻng, mỗi cú tưng hất đúng mười viên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Carlita ơi, em lấy viên đá to nhất mang về nhé!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đá trăng viên nào cũng bé xíu, em ạ. Mười viên mới đầy một thùng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đống này bảy mươi viên, mỗi thùng mười viên. Đầy mấy thùng?",
+     "phepTinh": "70 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng, tưng! Mỗi cú hất mười viên bay lững lờ vào một thùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng! Thêm ba thùng đầy. Đống đá hết sạch."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bảy thùng đầy. Bảy mươi chia mười bằng bảy!",
+     "phepTinh": "70 : 10 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Bảy thùng đầy bay về tàu, mười thùng rỗng xếp lại. Carlita đổ đống mới: tám mươi viên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám mươi viên, mười viên một thùng. Mấy thùng hả chị?",
+     "phepTinh": "80 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng, tưng! Bốn thùng đầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng, tưng! Thêm bốn thùng nữa. Hết đống!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám thùng! Bỏ số không: tám mươi chia mười bằng tám!",
+     "phepTinh": "80 : 10 = 8"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Tám thùng bay về tàu, thùng rỗng lại xếp hàng. Carlita đổ đống mới: chín mươi viên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín mươi viên thì đầy mấy thùng? Cậu xúc, tớ đếm!",
+     "phepTinh": "90 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng năm cú liền: năm thùng đầy ắp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đuôi tóc Bé Dẻo mỏi rồi, tưng chậm hẳn: thêm bốn thùng nữa. Hết đống!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín thùng đầy. Chín mươi chia mười bằng chín!",
+     "phepTinh": "90 : 10 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Chín thùng về tàu. Carlita đổ đống cuối, to nhất: một trăm viên!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đống to nhất! Anh Dẻo ơi, đống này phải là phần của em!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Em đếm nhé: một trăm viên, mười viên một thùng. Mấy thùng?",
+     "phepTinh": "100 : 10 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng, tưng, tưng! Năm thùng đầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng thêm năm cú nữa! Mười thùng đầy kín xe, đống đá hết sạch."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mười thùng! Một trăm chia mười bằng mười. Hết cột!",
+     "phepTinh": "100 : 10 = 10"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Đủ một trăm viên đá trăng. Nhiệm vụ hoàn thành!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên Mặt Trăng, cả nhóm đứng ngắm Trái Đất tròn xanh treo lơ lửng trên trời."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đèn mười giây, bó mười que, thùng mười viên: toàn là chia cho mười!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả chuyến bay thành bảng chia mười nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười chia mười bằng một, hai mươi chia mười bằng hai, cứ thế đến một trăm chia mười bằng mười.",
+     "phepTinh": "10 : 10 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân mười: đuôi diều của Pillow có bảy đoạn, mỗi đoạn mười xăng-ti-mét!",
+     "phepTinh": "70 : 10 = 7"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mười nhân bảy, bảy nhân mười đều bảy mươi. Bảy mươi chia bảy cũng bằng mười!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chia cho mười dễ ợt: bỏ số không ở cuối là xong!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, hôm nay phần nào to nhất là của em?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Kia, Trái Đất to tròn trên trời, phần của em đấy! Nhớ giữ chặt vương miện nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xong cả mười bảng chia rồi! Lần sau mình trộn các bảng lại, ôn cho thật chắc nhé."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lần sau bay tới hành tinh kẹo nhé! Em sẽ ăn mỗi lần mấy cái liền!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ôn bài ở hành tinh kẹo à? Tuyệt! Giờ về vở đã, đi kiểu Mặt Trăng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo đi lùi kiểu Mặt Trăng lên vở, chào kiểu phi hành gia, rồi biến vào trang giấy."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 40 : 10 = ?",
+   "luaChon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Mười nhân mấy thì bằng bốn mươi?",
+   "khen": "Đúng rồi! Bốn mươi chia mười bằng bốn."
+  },
+  {
+   "cauHoi": "Có sáu mươi que chia đều vào mười bó. Mỗi bó mấy que?",
+   "luaChon": [
+    "6",
+    "60",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Chia lần lượt, mỗi bó một que.",
+   "khen": "Giỏi lắm! Sáu mươi chia mười bằng sáu."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 30",
+   "luaChon": [
+    "4",
+    "3",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Đếm thêm mười đến ba mươi.",
+   "khen": "Đúng! Mười nhân ba bằng ba mươi, nên ba mươi chia mười bằng ba."
+  },
+  {
+   "cauHoi": "Có tám mươi que, mỗi bó mười que. Được mấy bó?",
+   "luaChon": [
+    "7",
+    "9",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Cứ mười que là một bó.",
+   "khen": "Đúng rồi! Tám mươi chia mười bằng tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 50 : 10 = 5",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: mười nhân năm bằng mấy?",
+   "khen": "Chính xác! Năm mươi chia mười bằng năm."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy mười chia mười bằng mấy? 10 × 1 = 10",
+   "luaChon": [
+    "1",
+    "3",
+    "10"
+   ],
+   "dung": "1",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Mười chia mười bằng một."
+  },
+  {
+   "cauHoi": "Từ bảy mươi nhảy lùi, mỗi bước mười, về số không. Mấy bước?",
+   "luaChon": [
+    "7",
+    "6",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Mỗi bước bớt mười, đếm số bước.",
+   "khen": "Giỏi quá! Bảy mươi chia mười bằng bảy."
+  },
+  {
+   "cauHoi": "Mỗi bó mười que. Có mấy bó?",
+   "luaChon": [
+    "2",
+    "3",
+    "1"
+   ],
+   "dung": "2",
+   "goiY": "Đếm số bó.",
+   "khen": "Đúng rồi! Hai mươi chia mười bằng hai.",
+   "hinh": {
+    "item": "🥢",
+    "each": 10,
+    "groups": 2,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 100",
+   "luaChon": [
+    "10",
+    "11",
+    "9"
+   ],
+   "dung": "10",
+   "goiY": "Đếm thêm mười đến một trăm.",
+   "khen": "Đúng! Mười nhân mười bằng một trăm, nên một trăm chia mười bằng mười."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng chín?",
+   "luaChon": [
+    "80 : 10",
+    "100 : 10",
+    "90 : 10"
+   ],
+   "dung": "90 : 10",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Chín mươi chia mười bằng chín."
+  }
+ ]
+}

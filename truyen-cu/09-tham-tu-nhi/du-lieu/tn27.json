@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn27",
+ "so": 27,
+ "ten": "Học Cách Khen Ngợi",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Child Mind Institute \"Does It Matter How I Praise My Child?\" https://childmind.org/article/does-it-matter-how-i-praise-my-child/ (\"The more descriptive your praise is, the better.\"; \"praising effort is not the same as praising success\"; \"Finally, praise should be genuine.\"). KidsHealth \"Your Child's Self-Esteem\" https://kidshealth.org/en/parents/self-esteem.html (\"Praise effort and ban harsh criticism.\"). Bài học kỹ năng xã hội: khen thật lòng, nói rõ điều bạn làm tốt, khen cố gắng; góp ý nhẹ nhàng sau. Cakey không bị chê, chỉ nói chưa khéo rồi xin lỗi.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chiếc thuyền giấy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật, Cakey đã khoẻ, sang Phòng thủ công nhà Gabby chơi cùng các bạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy gấp xong một chiếc thuyền giấy nhỏ, có ngôi sao vàng ở mạn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Các cậu xem này, thuyền của tớ đấy!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thuyền gì mà bé tí. Chẳng đẹp gì cả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy đặt thuyền xuống, cúi đầu, không gấp nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pandy buồn rồi. Chuyện gì vừa xảy ra thế?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: vì sao Pandy không muốn gấp nữa?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Thuyền của tớ!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bé tí à…"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Pandy sao thế?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nếp gấp thẳng tắp",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Nếp gấp thẳng tắp, ngôi sao tô rất cẩn thận."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hỏi các bạn xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pandy, cậu thấy thế nào?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ gấp mãi mới xong. Nghe bạn chê, tớ buồn lắm."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ chỉ muốn thuyền to hơn thôi mà. Tớ không định làm Pandy buồn."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "À, Cakey muốn góp ý, nhưng nói chưa khéo."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Góp ý thế nào cho khéo nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Ngôi sao tô kỹ ghê!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ gấp mãi đấy."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ không định thế."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Khen trước, góp ý sau",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hôm qua tớ vẽ tranh. Pandy khen màu trời của tớ đẹp quá."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Rồi Pandy bảo: mình thử vẽ thêm ông mặt trời nhé? Tớ vui, vẽ thêm ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "À! Khen trước, góp ý nhẹ sau!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Khen thật lòng, nói rõ bạn làm tốt điều gì nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khen cả cố gắng của bạn nữa. Pandy gấp mãi mới xong mà."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Nhưng tớ không biết nói thế nào…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu nhìn kỹ thuyền xem, Pandy làm tốt điều gì?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Pandy khen tranh tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn kỹ thuyền nào."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khen trước nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lời xin lỗi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey ngượng đỏ mặt, đứng im một lúc."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Pandy ơi, tớ xin lỗi. Lúc nãy tớ nói làm cậu buồn."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Nếp gấp của cậu thẳng tắp. Ngôi sao vàng xinh ghê!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Thật hả? Cảm ơn Cakey nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy ngẩng lên, mỉm cười, cầm thuyền lên."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối đây: lời khen cụ thể làm bạn vui!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Giờ Cakey góp ý nhẹ nhàng được rồi đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ xin lỗi nhé."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cảm ơn Cakey!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Khen thật lòng nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hai chiếc thuyền",
+   "loi": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Mình gấp thêm một chiếc to hơn, cho thuyền có bạn nhé?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hay quá! Cậu gấp cùng tớ nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn cùng gấp. Chiếc thuyền to đứng cạnh chiếc thuyền nhỏ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Khen thật lòng trước, góp ý nhẹ nhàng sau. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Khen cụ thể trước, góp ý nhẹ sau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Cổng Trường học Nobita."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thuyền to đây!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hai thuyền là bạn!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Giỏi quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bạn khoe đồ tự làm, con nói gì trước?",
+   "luaChon": [
+    "Khen điều bạn làm tốt",
+    "Chê ngay",
+    "Không nói gì"
+   ],
+   "dung": "Khen điều bạn làm tốt",
+   "goiY": "Cakey khen nếp gấp thế nào?",
+   "khen": "Đúng rồi! Khen cụ thể trước."
+  },
+  {
+   "cauHoi": "Muốn góp ý, con nói thế nào?",
+   "luaChon": [
+    "Nhẹ nhàng: Mình thử…",
+    "Nói to: Xấu quá!",
+    "Giật đồ làm lại"
+   ],
+   "dung": "Nhẹ nhàng: Mình thử…",
+   "goiY": "Pandy góp ý tranh Gabby thế nào?",
+   "khen": "Giỏi quá! Góp ý thật nhẹ nhàng."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Chiếc Thuyền Giấy!"
+}

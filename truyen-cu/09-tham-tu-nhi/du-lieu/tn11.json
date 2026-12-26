@@ -1,0 +1,351 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn11",
+ "so": 11,
+ "ten": "Quái Vật Trì Hoãn",
+ "ghiChuNguon": "Nemours KidsHealth \"Help Your Child Get Organized\" https://kidshealth.org/en/kids/organize-focus.html (bài lớn chia thành từng bước nhỏ như ví dụ làm bài đọc sách; chọn một việc làm trước; dùng danh sách, xong việc nào đánh dấu việc đó; nghỉ một chút để duỗi người rồi làm tiếp là được; lên kế hoạch chơi sau khi làm xong việc). Chương kỹ năng học tập: không có sự thật y tế.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Góc đọc Nhà sách nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ Bảy, Cốm gặp Dẻo em ở góc đọc của Nhà sách nhỏ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cô giáo giao bài: đọc một truyện, rồi vẽ một bức tranh về truyện đó."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thứ Hai phải nộp rồi. Mà tớ chưa làm gì cả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em đẩy cuốn truyện sang một bên, mở hộp xếp hình."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Để lát nữa! Tớ xếp hình trước đã."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lát nữa rồi lại lát nữa, bao giờ mới làm?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: Quái vật “Lát Nữa” đang trốn ở đây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bài này to quá…"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Xếp hình vui hơn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lát nữa là bao giờ?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Truyện chưa mở",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Cuốn truyện còn mới tinh, chưa mở trang nào."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tờ giấy vẽ cũng trắng tinh. Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo em ơi, vì sao cậu chưa muốn làm?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bài to quá. Tớ sợ làm mãi không xong."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thì ra Dẻo em không lười. Việc trông to quá, nên Dẻo em ngại bắt đầu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Việc to thế, làm sao cho nhỏ lại được?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ biết! Mình chia việc lớn thành mấy việc nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giấy vẽ còn trắng tinh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ sợ không xong…"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bốn việc nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lấy một tờ giấy, vẽ bốn ô nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Việc một: đọc truyện. Việc hai: kể lại cho tớ nghe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Việc ba: vẽ nét bút chì. Việc bốn: tô màu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình làm việc một trước. Xong việc nào, đánh dấu việc đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em mở truyện ra đọc. Truyện kể về một chú mèo con đi lạc."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ kể nhé: mèo con nghe tiếng chuông nhà, rồi tìm về được!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em đánh dấu hai ô: đọc xong, kể xong."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn ô, bốn việc nhỏ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mèo con đi lạc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Từng việc một nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Làm bài trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vẽ nét chì được một nửa thì mỏi tay."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ xếp hình một tí, rồi vẽ tiếp được không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu duỗi tay, nghỉ một chút thôi. Rồi vẽ nốt nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Làm bài trước, chơi sau. Hộp xếp hình vẫn chờ cậu mà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ còn hai ô nữa thôi! Cố lên, Dẻo em!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em duỗi tay, hít một hơi, rồi vẽ tiếp: mèo con, ngôi nhà, cái chuông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Dẻo em tô màu: mèo cam, nhà xanh, chuông vàng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Xong cả bốn ô rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mèo cam, nhà xanh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xếp hình chờ cậu nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mấy ô nữa?"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Xong rồi mới chơi",
+   "loi": [
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Việc to hoá ra là bốn việc nhỏ. Không khó như tớ nghĩ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em cất bài vào cặp, để thứ Hai nộp cô."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giờ thì mình chơi xếp hình thôi!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Việc lớn chia nhỏ, làm từng việc một. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn xếp một ngôi nhà, có mèo con ngồi trên mái."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Việc lớn chia nhỏ, làm bài rồi mới chơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay khẽ sang Nhà sách lớn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Nhà có mèo con!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Không khó như tớ nghĩ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Làm xong, chơi thôi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bài to quá, con làm sao?",
+   "luaChon": [
+    "Chia thành việc nhỏ",
+    "Để lát nữa",
+    "Bỏ không làm"
+   ],
+   "dung": "Chia thành việc nhỏ",
+   "goiY": "Cốm vẽ mấy ô?",
+   "khen": "Đúng rồi! Chia nhỏ, làm từng việc."
+  },
+  {
+   "cauHoi": "Làm bài hay chơi trước?",
+   "luaChon": [
+    "Làm bài trước",
+    "Chơi trước",
+    "Chơi mãi"
+   ],
+   "dung": "Làm bài trước",
+   "goiY": "Dẻo em làm gì trước?",
+   "khen": "Giỏi quá! Làm bài trước, chơi sau."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Lát Nữa!"
+}

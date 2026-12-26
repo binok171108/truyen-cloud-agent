@@ -1,0 +1,219 @@
+{
+ "ma": "visao",
+ "ten": "Cốm và Những Câu Hỏi Vì Sao",
+ "tenNgan": "Vì sao quanh em?",
+ "bieuTuong": "🔍",
+ "mau": "#3d8fb8",
+ "chuong": [
+  {
+   "ma": "vs01",
+   "so": 1,
+   "ten": "Vũng nước đi đâu?",
+   "soTrang": 5,
+   "soCau": 43
+  },
+  {
+   "ma": "vs02",
+   "so": 2,
+   "ten": "Giọt nước ngoài cốc đá",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "vs03",
+   "so": 3,
+   "ten": "Gió từ đâu đến?",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "vs04",
+   "so": 4,
+   "ten": "Đếm từ chớp tới sấm",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "vs05",
+   "so": 5,
+   "ten": "Bầu trời đổi màu",
+   "soTrang": 5,
+   "soCau": 34
+  },
+  {
+   "ma": "vs06",
+   "so": 6,
+   "ten": "Sóng biển và sóng thần",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs07",
+   "so": 7,
+   "ten": "Ai khoét hang trong núi?",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "vs08",
+   "so": 8,
+   "ten": "Đất dưới chân từ đâu ra?",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "vs09",
+   "so": 9,
+   "ten": "Nước nóng dưới chân núi",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "vs10",
+   "so": 10,
+   "ten": "Mùa nước nổi ở phố cổ",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "vs11",
+   "so": 11,
+   "ten": "Hạt đậu thành cây đậu",
+   "soTrang": 5,
+   "soCau": 40
+  },
+  {
+   "ma": "vs12",
+   "so": 12,
+   "ten": "Ong và bông hoa",
+   "soTrang": 5,
+   "soCau": 38
+  },
+  {
+   "ma": "vs13",
+   "so": 13,
+   "ten": "Sâu thành bướm, nòng nọc thành ếch",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs14",
+   "so": 14,
+   "ten": "Chú chim tập bay",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "vs15",
+   "so": 15,
+   "ten": "Ao có những ai?",
+   "soTrang": 5,
+   "soCau": 34
+  },
+  {
+   "ma": "vs16",
+   "so": 16,
+   "ten": "Một ngày trong tổ kiến",
+   "soTrang": 5,
+   "soCau": 34
+  },
+  {
+   "ma": "vs17",
+   "so": 17,
+   "ten": "Khu rừng khi đêm xuống",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "vs18",
+   "so": 18,
+   "ten": "Trốn hay chạy?",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "vs19",
+   "so": 19,
+   "ten": "Nóng quá, lạnh quá, khát quá",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs20",
+   "so": 20,
+   "ten": "Những kiến trúc sư tí hon",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs21",
+   "so": 21,
+   "ten": "Thuyền sắt sao nổi được?",
+   "soTrang": 5,
+   "soCau": 38
+  },
+  {
+   "ma": "vs22",
+   "so": 22,
+   "ten": "Không khí đẩy được không?",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "vs23",
+   "so": 23,
+   "ten": "Gương, bóng và màu",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs24",
+   "so": 24,
+   "ten": "Trống kêu vì đâu?",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "vs25",
+   "so": 25,
+   "ten": "Kim la bàn chỉ đường",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "vs26",
+   "so": 26,
+   "ten": "Cầu Rồng sáng đèn",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "vs27",
+   "so": 27,
+   "ten": "Đường đi đâu mất?",
+   "soTrang": 5,
+   "soCau": 34
+  },
+  {
+   "ma": "vs28",
+   "so": 28,
+   "ten": "Bong bóng bảy màu",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "vs29",
+   "so": 29,
+   "ten": "Bánh răng và chiếc xe đạp",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "vs30",
+   "so": 30,
+   "ten": "Bếp của Bác Tanaka",
+   "soTrang": 5,
+   "soCau": 37
+  }
+ ]
+}

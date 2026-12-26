@@ -1,0 +1,364 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn05",
+ "so": 5,
+ "ten": "Vụ Án Chai Nước Lạ",
+ "ghiChuNguon": "KidsHealth \"Preventing Poisoning\" https://kidshealth.org/en/parents/safety-poisoning.html (\"Remind kids not to eat plants they find inside or outside\"; \"Never tell a child that medicine tastes like candy\"; giữ nước tẩy rửa trong chai gốc); NHS \"Poisoning\" https://www.nhs.uk/conditions/poisoning/ (giữ nước tẩy rửa, hoá chất trong chai gốc kẻo bị nhầm là đồ uống; \"do not try to make someone sick if you think they've swallowed something harmful\"; nghi trẻ nuốt phải thứ độc hại thì gọi cấp cứu hoặc đến bệnh viện). Không cảnh ai bị ngộ độc, không nếm thử để điều tra; không nói về nấm (nguồn đã mở không nêu); không ghi số điện thoại cấp cứu.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chai nước không nhãn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều chủ nhật, Cốm, Nobita và Carlita chơi đuổi bắt trên bãi cỏ Công viên 1."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ Cốm ngồi đọc sách ở ghế đá gần đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ôi, tớ khát quá! Có chai nước dưới gốc cây kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đó là một chai nhựa nhỏ, không có nhãn. Nước bên trong màu xanh nhạt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chai nước trông mát ghê. Tớ uống một ngụm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã, Nobita! Chai này của ai? Vụ án mới đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đồ lạ thì đừng vội uống nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chai này không có nhãn."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bụi cây có quả đỏ kìa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bãi cỏ rộng ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chai của ai?",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Để tớ soi! Chai không có nhãn, cũng không có tên ai cả."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ chỉ soi được bên ngoài. Tớ không biết bên trong là nước gì đâu."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Có khi là nước lau nhà, ai đó đổ sang chai cũ đấy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy tớ nếm thử một chút là biết ngay mà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không được đâu! Thám tử không nếm đồ lạ để điều tra."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đúng rồi. Không biết là gì thì mình không uống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình mang chai đến hỏi mẹ Cốm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Không có nhãn, không biết là gì."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chờ hỏi người lớn."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Quả đỏ lạ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên đường đi, Nobita thấy một bụi cây có những quả đỏ mọng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Quả đỏ đẹp quá! Chắc ngọt lắm. Tớ hái một quả nhé?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi. Quả trông ngon chưa chắc đã ăn được đâu."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Có những loại cây, quả ăn vào sẽ làm mình ốm đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây, lá, quả nhặt ngoài vườn thì mình không ăn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ nhỉ. Tớ không hái nữa. Mình đi hỏi mẹ Cốm thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đồ lạ thì hỏi người lớn trước!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Quả lạ thì không hái ăn."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn ngon chưa chắc ăn được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi người lớn trước nha!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hỏi mẹ Cốm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm đến ghế đá. Cốm cầm chai nước lạ, không mở nắp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, tụi con thấy chai nước không nhãn dưới gốc cây ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các con làm đúng lắm. Không biết trong chai là gì thì không được uống."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có người đổ nước lau nhà sang chai cũ. Trông giống nước uống, nhưng uống vào rất nguy hiểm."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Thưa cô, nếu bạn nào lỡ uống thì sao ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lỡ ăn, uống phải đồ lạ thì báo người lớn ngay. Đừng tự làm cho nôn ra."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Người lớn sẽ gọi cấp cứu hoặc đưa con đến bệnh viện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ cất chai vào túi, để không bạn nhỏ nào cầm nhầm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Không biết là gì thì không uống."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cất chai lạ vào túi rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi mẹ là đúng nhất!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nước lọc của nhà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ rót nước lọc từ bình của nhà cho cả ba bạn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước lọc mát quá! Cháu cảm ơn cô ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thuốc cũng vậy nhé. Thuốc không phải là kẹo, các con không tự lấy ăn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cháu hiểu rồi! Đồ lạ thì không ăn, không uống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Muốn ăn uống gì lạ, mình hỏi người lớn trước."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Không ai uống nhầm chai nước lạ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi vào Sổ Thám Tử: Đồ lạ không ăn uống, hỏi người lớn trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía trường học."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Khát thì uống nước lọc của nhà."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các con giỏi lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đồ lạ hỏi người lớn nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thấy chai nước không nhãn, con làm gì?",
+   "luaChon": [
+    "Hỏi người lớn",
+    "Nếm thử một chút",
+    "Uống hết luôn"
+   ],
+   "dung": "Hỏi người lớn",
+   "goiY": "Cốm mang chai đi đâu?",
+   "khen": "Đúng rồi! Đồ lạ thì hỏi người lớn."
+  },
+  {
+   "cauHoi": "Lỡ ăn phải đồ lạ, con làm gì?",
+   "luaChon": [
+    "Báo người lớn ngay",
+    "Giấu không nói",
+    "Tự làm cho nôn"
+   ],
+   "dung": "Báo người lớn ngay",
+   "goiY": "Mẹ Cốm dặn thế nào?",
+   "khen": "Giỏi quá! Báo người lớn ngay nhé."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Chai Nước Lạ!"
+}

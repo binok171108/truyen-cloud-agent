@@ -1,0 +1,392 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh15",
+ "so": 15,
+ "ten": "Ngày Quốc tế Thiếu nhi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy Paws"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng Ngày Thiếu nhi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 1 tháng 6, nắng vàng rực rỡ chiếu vào phòng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dậy đi Cốm ơi! Hôm nay có gì vui thế nhỉ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay là Ngày Quốc tế Thiếu nhi đấy, con yêu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Là ngày dành cho các bạn nhỏ hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Trẻ em ở khắp nơi trên thế giới đều mừng ngày này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, có tấm thiệp mời trên bàn kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby mời Cốm ra vườn chơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chong chóng quay vù vù!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thiệp mời của Gabby đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con lớn thêm rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Quyền được vui chơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài vườn, Gabby và Pandy đã đứng chờ sẵn."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chào Cốm! Tụi mình cùng chơi bập bênh nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoan hô! Cốm thích chơi bập bênh lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc bập bênh nhấp nhô lên xuống, vui ơi là vui."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Trẻ em có quyền được vui chơi đấy!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vui chơi giúp tụi mình khoẻ mạnh và vui vẻ hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ bay một vòng thật đẹp cho các bạn xem nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Được chơi cùng bạn bè là vui nhất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bập bênh lên, bập bênh xuống!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Chong chóng quay tít luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây to che nắng mát lắm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Quyền được học",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lát sau, Doraemon và Shizuka cũng đến chơi."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình mang theo giá vẽ và bộ khối xếp hình này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vừa chơi vừa học là vui nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ xếp một cái tháp khối thật cao!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tháp khối cứ cao dần, cao dần, cao dần lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ đếm được sáu khối rồi này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trẻ em có quyền được đi học đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Được học thêm điều mới vui lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ông mặt trời Shizuka vẽ đẹp ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba khối màu: đỏ, vàng, xanh!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Một, hai, ba, bốn, năm, sáu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Quyền được yêu thương",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Buổi chiều, cả nhà trải khăn ngồi trên bãi cỏ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để Ba thả diều cho Cốm xem nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc diều bay vút lên cao, đuôi nơ bay phấp phới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Diều bay cao quá! Cốm vui ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ ôm con nào. Trẻ em có quyền được yêu thương đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng yêu Ba Mẹ nhiều thật nhiều!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Từ năm 1950, rất nhiều nước trên thế giới đã cùng mừng ngày này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả thế giới đều đang vui cùng Cốm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh quy Mẹ làm đó, con ăn đi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Diều màu đỏ vàng, đuôi có ba chiếc nơ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba thả diều giỏi quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sổ Ngày Vui",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tối, những quả bóng bay đủ màu bay quanh khu vườn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay là ngày vui nhất từ đầu năm đến giờ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ vẽ ngày hôm nay vào sổ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một quả bóng bay vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay con được vui chơi, được học và được yêu thương."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây thông con cũng xanh thêm một chút."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tuần sau cả nhà mình đi Cần Thơ nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mùng 5 tháng 5 âm lịch là Tết Đoan Ngọ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quả bóng bay màu đỏ của Cốm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thông con xanh mướt ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bóng bay nhẹ như mây."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày Quốc tế Thiếu nhi là ngày nào?",
+   "luaChon": [
+    "1 tháng 6",
+    "1 tháng 1",
+    "2 tháng 9"
+   ],
+   "dung": "1 tháng 6",
+   "goiY": "Ngày đầu tiên của tháng sáu.",
+   "khen": "Đúng rồi! Là ngày 1 tháng 6."
+  },
+  {
+   "cauHoi": "Được chơi bập bênh ngoài vườn là quyền gì của trẻ em?",
+   "luaChon": [
+    "Được vui chơi",
+    "Phải ngồi yên",
+    "Không được chơi"
+   ],
+   "dung": "Được vui chơi",
+   "goiY": "Nhớ lời Pandy khi chiếc bập bênh nhấp nhô lên xuống: trẻ em có quyền được…?",
+   "khen": "Giỏi quá! Trẻ em có quyền được vui chơi."
+  },
+  {
+   "cauHoi": "Mẹ ôm Cốm và nói về quyền gì?",
+   "luaChon": [
+    "Được yêu thương",
+    "Được đi chợ",
+    "Được lái xe"
+   ],
+   "dung": "Được yêu thương",
+   "goiY": "Nhớ lúc Ba thả diều trên bãi cỏ, Mẹ ôm Cốm vào lòng. Cái ôm ấy nói lên điều gì?",
+   "khen": "Đúng rồi! Trẻ em có quyền được yêu thương."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: ngày vui của thiếu nhi!"
+}

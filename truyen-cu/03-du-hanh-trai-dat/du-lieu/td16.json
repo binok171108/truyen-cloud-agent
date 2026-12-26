@@ -1,0 +1,404 @@
+{
+ "truyen": "traidat",
+ "chuong": "td16",
+ "so": 16,
+ "ten": "Kỷ của những người khổng lồ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 150 triệu năm: kỷ Jura",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian đáp xuống một khu rừng xanh um. Đồng hồ chỉ: cách đây khoảng một trăm năm mươi triệu năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là kỷ Jura. Khí hậu lúc này ấm và ẩm, nên rừng thông, cây tuế và dương xỉ mọc xanh um."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cây này trông giống cây dừa nhỏ ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là cây tuế đấy, Nobita. Nó có từ rất lâu rồi, và bây giờ vẫn còn trên Trái Đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, cậu có nghe tiếng rầm rầm ở xa không?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có chứ! Mặt đất rung rung như có ai đang bước vậy! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng sợ nhé. Mình ở trong bong bóng bảo vệ, chỉ nhìn, không chạm, không mang gì về."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ giữa đám cây cao, một cái đầu nhỏ xíu ló ra trên chiếc cổ dài thật dài."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian đang nghỉ ngơi một chút."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lá cây tuế cứng như cái lược!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Rừng này xanh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Khủng long cổ dài",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm ngước lên: một chú khủng long cổ dài khổng lồ đang bước chậm rãi tới."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trời ơi, to quá! Cao bằng nhà mấy tầng ấy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Brachiosaurus, đọc là Bra-ki-ô-sau-rơ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy là khủng long cổ dài, cao khoảng mười hai mét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy đang ăn gì vậy Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy ăn lá cây trên ngọn cao. Khủng long cổ dài ăn rất nhiều lá, nhưng hiền lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cổ dài là để với tới lá cây cao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng đúng vậy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ hàng của bạn ấy là Diplodocus còn dài hơn: khoảng hai mươi lăm mét, bằng hai chiếc xe buýt nối nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hai chiếc xe buýt nối nhau luôn! Dài thật là dài!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy ăn lá cây trên ngọn cao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá tuế mềm lay lay trong gió."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cổ bạn ấy dài hơn cả cầu thang!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Khủng long lưng có mai",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếp theo, một chú khủng long khác bước ra, trên lưng mọc những tấm xương lớn như chiếc quạt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy có mấy tấm to đùng trên lưng kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Stegosaurus, đọc là Stê-gô-sau-rơ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Những tấm xương lớn xếp thành hàng trên lưng bạn ấy, nhìn như chiếc mai."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Những tấm ấy để làm gì hả Doraemon? Để làm đẹp hay để đỡ nóng?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học vẫn đang tìm hiểu. Có thể là cả hai đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cái đuôi có gai nhọn kìa! Bạn ấy có đáng sợ không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gai ở đuôi để bạn ấy tự vệ thôi. Bạn ấy ăn lá cây và hiền lành lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy tụi mình vẫy tay chào bạn ấy nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tấm xương xếp thành hai hàng đẹp quá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích cái đuôi có gai của bạn ấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Mai to như cánh quạt!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chú chim đầu tiên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên một cành cây, có một sinh vật nhỏ bằng con quạ, đôi cánh phủ đầy lông vũ, đang ngó nghiêng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Là một chú chim! Cậu ấy có bay được không nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Archaeopteryx, đọc là Ác-kê-ốp-tê-rích, nghĩa là cánh cổ xưa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học xem bạn ấy là một trong những loài chim đầu tiên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhưng bạn ấy có đuôi dài như thằn lằn, và hình như còn có răng nhỏ nữa này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm quan sát giỏi quá! Đúng vậy, bạn ấy vừa giống chim, vừa giống khủng long nhỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy bay như chim thật hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng bạn ấy biết lượn từ cành này sang cành kia."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú chim đầu tiên dang rộng đôi cánh, lượn nhẹ nhàng sang cái cây bên cạnh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chú chim lượn nhẹ như chiếc lá!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cành bên kia là chỗ chim đậu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tớ cũng muốn lượn thử!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hoàng hôn kỷ Jura",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, cả đàn khủng long cổ dài chậm rãi đi qua dưới ánh hoàng hôn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đẹp quá, Doraemon ơi! Tớ chưa thấy cảnh nào đẹp như thế này."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Kỷ Jura được gọi là kỷ của những người khổng lồ, vì có rất nhiều khủng long to lớn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cao như nhà mấy tầng mà chỉ ăn lá cây, hiền ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn cả chú chim đầu tiên nữa chứ! Hôm nay tớ vui quá! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn một chuyến nữa trong thời khủng long. Mình đi tiếp nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Khủng long cổ dài khổng lồ ăn lá cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian sáng lên, sẵn sàng đưa cả nhóm đi tiếp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả đàn đang đi về phía mặt trời lặn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi bài đầy đủ nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy sắp đưa mình đi tiếp rồi!"
+    }
+   ],
+   "phim": [
+    "phim/ep13-khung-long-khong-lo.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khủng long cổ dài ăn gì?",
+   "luaChon": [
+    "Lá cây",
+    "Cá",
+    "Bánh kẹo"
+   ],
+   "dung": "Lá cây",
+   "goiY": "Cổ dài để với tới ngọn cao.",
+   "khen": "Giỏi quá! Khủng long cổ dài ăn lá cây."
+  },
+  {
+   "cauHoi": "Chú chim đầu tiên có gì trên cánh?",
+   "luaChon": [
+    "Lông vũ",
+    "Vảy",
+    "Gai"
+   ],
+   "dung": "Lông vũ",
+   "goiY": "Doraemon nói bạn ấy phủ đầy lông.",
+   "khen": "Đúng rồi! Cánh chim có lông vũ."
+  },
+  {
+   "cauHoi": "Kỷ Jura thời tiết thế nào?",
+   "luaChon": [
+    "Ấm và ẩm",
+    "Lạnh băng",
+    "Rất khô"
+   ],
+   "dung": "Ấm và ẩm",
+   "goiY": "Rừng thông, tuế và dương xỉ mọc xanh um.",
+   "khen": "Giỏi lắm! Kỷ Jura ấm và ẩm."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Kỷ Jura!"
+}

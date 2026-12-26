@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn19",
+ "so": 19,
+ "ten": "Tay Làm Hàm Nhai",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Tay làm hàm nhai': chăm chỉ làm việc thì có cái ăn, cái mặc (vế sau: tay quai miệng trễ). Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Rau thật lớn mất nhiều ngày; truyện thu gọn và nói rõ \"nhiều ngày\".",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Luống rau nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười chín rơi xuống vườn rau nhà Gabby."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa ngồi cạnh luống đất trống, tay ôm bụng."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ đói quá! Bao giờ mới có canh rau?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Luống này còn trống, chưa có rau đâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay mình ngồi chờ rau mọc?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ủa, chờ thì rau có mọc không nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Luống đất còn trống."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bụng tớ kêu rồi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Việc làm vườn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa nhìn bình tưới, nhìn hạt rau, rồi gãi đầu."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Muốn có rau thì làm sao? Tớ chưa biết."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hạt giống nằm trong luống đất kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có năm việc từ hạt rau tới nồi canh. Xếp thử nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình làm từng việc một nhé!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ừ! Tớ giúp một tay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Mình làm thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Từ hạt rau tới nồi canh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có năm việc, từ gieo hạt tới nồi canh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kéo từng việc vào đúng ô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều ngày sau, hạt nảy mầm, rau lớn xanh mướt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nồi canh bốc khói thơm lừng. Hạt giống sáng lên."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Thơm quá! Mình tự làm ra đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm và Peppa giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Canh thơm quá đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "order",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xếp việc theo thứ tự nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Thử xếp lại thứ tự nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Hạt có rồi mới tưới được."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Canh bốc khói rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Giúp mẹ nhặt rau",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Tay làm hàm nhai. Chăm làm thì có cái ăn, cái mặc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu vừa trồng rau, vừa được ăn canh ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giờ con giúp mẹ nhặt rau nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng ạ! Con nhặt lá úa bỏ riêng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con giỏi quá, bếp có thêm một đôi tay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình giúp mẹ một việc mỗi ngày!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cảm ơn con nhiều."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Chăm làm là có ăn."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười chín mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười chín hạt đã về. Còn mười một hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm chăm làm giỏi quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới Phòng Cốm, bên cái vali nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười chín lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười chín hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười một hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Tay ___ hàm ___",
+     "oTrong": [
+      {
+       "the": [
+        "nghỉ",
+        "ngủ",
+        "làm"
+       ],
+       "dung": "làm"
+      },
+      {
+       "the": [
+        "hát",
+        "nhai",
+        "cười"
+       ],
+       "dung": "nhai"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Tay làm việc, miệng làm gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn có canh rau, Cốm làm sao?",
+   "luaChon": [
+    "Trồng và chăm rau",
+    "Ngồi chờ",
+    "Đi chơi"
+   ],
+   "dung": "Trồng và chăm rau",
+   "goiY": "Có năm việc đó.",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Cốm giúp mẹ việc gì?",
+   "luaChon": [
+    "Nhặt rau",
+    "Xem phim",
+    "Ngủ"
+   ],
+   "dung": "Nhặt rau",
+   "goiY": "Bếp nhà Cốm cần gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Tay làm hàm nhai!"
+}

@@ -1,0 +1,349 @@
+{
+ "truyen": "visao",
+ "chuong": "vs22",
+ "so": 22,
+ "ten": "Không khí đẩy được không?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vườn khinh khí cầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ bay vòng qua những khinh khí cầu, rồi đáp xuống bãi cỏ của Vườn khinh khí cầu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Câu hỏi của Suneo đây: \"Không khí đẩy được không?\""
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Không khí đâu có nhìn thấy, cũng chẳng cầm được. Làm sao nó đẩy được gì chứ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thử xem nhé! Mình nhét một nhúm giấy hồng vào đáy cốc, rồi úp ngược cốc xuống chậu nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốc chìm sâu xuống chậu, nhưng nước chỉ lấp được một chút ở miệng cốc."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giờ nhấc cốc lên. Suneo sờ thử tờ giấy xem."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ, giấy vẫn khô cong! Nước không vào được!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì trong cốc đầy không khí. Không khí chiếm chỗ nên nước không vào được."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tờ giấy hồng của tớ vẫn khô!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ thích ngắm khinh khí cầu lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không khí ở khắp quanh mình đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bơm xe đạp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh bãi cỏ có một chiếc bơm xe đạp và một bánh xe."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm bịt kín đầu ống bơm rồi ấn mạnh tay bơm xuống thử nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, tay bơm cứ bật ngược lên đẩy tay tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không khí trong ống bị ép chật lại, nên nó đẩy ngược trở ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nối ống bơm vào bánh xe, bơm thêm vài lần, lốp căng phồng lên."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Lốp xe căng được là nhờ không khí bị nén bên trong à?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Suneo. Không khí nén đỡ cả chiếc xe lẫn người ngồi trên đó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phì phì! Không khí vào lốp rồi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Xe đạp của tớ lốp căng tròn luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Gió đẩy thuyền, bóng chạy trên dây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon đặt một khay nước có chiếc thuyền buồm nhỏ, đầu khay là một chiếc quạt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bật quạt nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gió đẩy buồm, thuyền chạy rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon tắt quạt, thuyền chậm dần rồi đứng yên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gió chính là không khí đang chuyển động, nên nó đẩy được buồm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo thổi căng một quả bóng dài, gắn vào ống hút luồn qua sợi dây, rồi thả tay."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ồ, không khí phụt ra phía sau, bóng lao vút về phía trước!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bóng chạy như tên lửa tí hon! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Quạt thổi không khí đi thành gió."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Thả tay ra là bóng vèo đi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ai rơi chậm nhất?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên ghế đẩu có một tờ giấy phẳng, một cục giấy vo tròn và một chiếc dù đồ chơi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cùng thả rơi một lúc nhé. Đoán xem cái nào chạm đất trước?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cục giấy vo rơi nhanh nhất! Tờ giấy phẳng chao qua chao lại, còn chiếc dù thì rơi chậm ơi là chậm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mặt càng rộng thì không khí cản càng nhiều. Vì thế dù giúp người nhảy dù đáp xuống nhẹ nhàng."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Thế còn khinh khí cầu, sao nó bay lên được hả Doraemon?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người lớn đun nóng không khí bên trong chiếc khinh khí cầu giấy. Khí cầu căng ra rồi bay lên hết sợi dây buộc."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không khí nóng nhẹ hơn không khí mát bên ngoài, nên nó nâng cả khí cầu lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lửa thì chỉ người lớn được đun thôi nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc dù đáp xuống êm ru!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Khí cầu bay mà vẫn buộc dây, không lạc đâu!"
+    }
+   ],
+   "phim": [
+    "phim/ep22-khong-khi-vo-hinh.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao, dán tem trả lời thứ hai mươi hai."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem này là của Suneo đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Không khí chiếm chỗ, đẩy và cản.\""
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Không khí vô hình mà làm được bao nhiêu việc. Tớ phục rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió lại cuốn trang sổ mới bay về nhà Gabby, phòng của Ba Mẹ Cốm kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Về nhà thôi, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tem trả lời lấp lánh ghê!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ sẽ kể cho Jaian nghe chuyện cái cốc úp!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao dù giúp rơi chậm?",
+   "luaChon": [
+    "Không khí cản dù",
+    "Dù rất nhẹ",
+    "Dù có cánh"
+   ],
+   "dung": "Không khí cản dù",
+   "goiY": "Mặt dù rộng, không khí cản nhiều.",
+   "khen": "Giỏi quá! Không khí cản làm dù rơi chậm."
+  },
+  {
+   "cauHoi": "Giấy trong cốc úp sao vẫn khô?",
+   "luaChon": [
+    "Không khí chiếm chỗ",
+    "Giấy không thấm nước",
+    "Nước sợ giấy"
+   ],
+   "dung": "Không khí chiếm chỗ",
+   "goiY": "Trong cốc có gì vô hình?",
+   "khen": "Đúng rồi! Không khí giữ chỗ, nước không vào được."
+  },
+  {
+   "cauHoi": "Khinh khí cầu bay nhờ gì?",
+   "luaChon": [
+    "Không khí nóng nhẹ hơn",
+    "Có cánh quạt",
+    "Có nam châm"
+   ],
+   "dung": "Không khí nóng nhẹ hơn",
+   "goiY": "Người lớn đun nóng bên trong.",
+   "khen": "Đúng! Khí nóng nhẹ hơn khí mát bên ngoài."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Không khí!"
+}

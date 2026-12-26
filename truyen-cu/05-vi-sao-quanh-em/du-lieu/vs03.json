@@ -1,0 +1,369 @@
+{
+ "truyen": "visao",
+ "chuong": "vs03",
+ "so": 3,
+ "ten": "Gió từ đâu đến?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chong chóng quay tít",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ ba bay lên đỉnh đồi sau trường. Nobita và Suneo đang cắm chong chóng giấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù vù! Chong chóng quay tít, lá cây lay động."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ai thổi vậy nhỉ? Tớ có thấy ai đâu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chắc là ông gió! Mà ông gió ở đâu hả Cốm?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ này hỏi: Gió từ đâu đến?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không ai thổi cả! Gió là không khí đang chuyển động."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không khí ở khắp quanh mình mà vô hình. Khi nó chạy đi, mình thấy chong chóng quay."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Chong chóng của tớ quay nhanh nhất!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gió mát quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ thứ ba đây rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Gió biển thổi vào",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ đỉnh đồi, các bạn nhìn thấy biển xanh phía xa. Sao Ước làm phép ra một mô hình nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ban ngày, nắng làm đất nóng nhanh hơn nước biển."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không khí trên đất nóng lên, nhẹ đi và bốc lên cao."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không khí mát trên biển tràn vào thế chỗ. Thế là có gió thổi từ biển vào đất liền."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hèn gì trưa ra biển, gió thổi mát rượi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Vậy gió là không khí nóng, lạnh đổi chỗ cho nhau hả Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng vậy, Suneo! Chỗ nóng, chỗ lạnh khác nhau làm không khí chuyển động."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lên cao, sang biển, chìm xuống, thổi vào!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ hiểu rồi, dễ ợt!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gió biển mát rượi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cơn bão trên biển",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xa xa trên biển có một đám mây xoáy khổng lồ. Sao Ước làm phép ra mô hình cơn bão."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bão sinh ra trên biển ấm. Hơi nước bốc lên rất nhiều, làm thành những đám mây giông."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả vùng mây xoáy tròn, rộng tới hàng trăm cây số."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ở giữa có một chấm tròn. Đó là gì vậy Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đó là mắt bão. Ở mắt bão lại lặng gió, nhưng xung quanh gió rất mạnh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bão vào nước mình từ đâu hả Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bão thường từ Biển Đông đi vào đất liền nước ta, Nobita ạ."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "May quá, hôm nay trời đẹp, bão còn ở xa tít!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mây xoáy quanh mắt bão!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mắt bão lặng gió, lạ ghê!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Bão ở xa thôi, mình an toàn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lốc xoáy trong chai",
+   "loi": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nghe nói có lốc xoáy. Lốc xoáy là bão nhỏ hả Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không phải đâu, Nobita. Lốc xoáy là một cột gió xoáy hẹp, sinh ra từ đám mây giông rất mạnh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lốc thường chỉ kéo dài vài phút, nhưng gió xoáy cực mạnh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo lắc tròn chai nước. Giữa chai hiện ra một phễu nước xoáy tít."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Nhìn này! Lốc xoáy tí hon trong chai của tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xoáy hẹp mà quay nhanh ghê! Lốc xoáy thật còn mạnh hơn nhiều."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bão thì to, đi chậm, kéo dài nhiều ngày. Lốc xoáy thì hẹp và đến rất nhanh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Lắc tròn tròn là thấy xoáy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phễu nước xoáy đẹp quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xoay xoay như lốc tí hon!"
+    }
+   ],
+   "phim": [
+    "phim/ep03-gio-bao-va-loc-xoay.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ ba",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao ngay trên bãi cỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Gió là không khí chuyển động."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ ba hiện lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn một lời dặn nữa: khi có tin bão, mình ở trong nhà chắc chắn và nghe lời người lớn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhà tớ có túi đồ để sẵn: đèn pin, nước uống. Mẹ tớ chuẩn bị đó!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Chong chóng ơi, mai quay tiếp nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang tiếp theo bay đi đâu?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Về Phòng Cốm! Ti vi đang báo sắp có giông đó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba tem rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Túi đồ chuẩn bị bão của mẹ tớ đấy!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tạm biệt Cốm!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gió là gì?",
+   "luaChon": [
+    "Không khí chuyển động",
+    "Hơi thở của cây",
+    "Khói bay"
+   ],
+   "dung": "Không khí chuyển động",
+   "goiY": "Chong chóng quay vì cái gì chạy qua?",
+   "khen": "Đúng rồi! Gió là không khí chuyển động."
+  },
+  {
+   "cauHoi": "Ở mắt bão, gió thế nào?",
+   "luaChon": [
+    "Lặng gió",
+    "Mạnh nhất",
+    "Có tuyết rơi"
+   ],
+   "dung": "Lặng gió",
+   "goiY": "Chấm tròn giữa cơn bão ra sao?",
+   "khen": "Giỏi quá! Mắt bão lặng gió, xung quanh gió rất mạnh."
+  },
+  {
+   "cauHoi": "Có tin bão, em nên làm gì?",
+   "luaChon": [
+    "Ở trong nhà chắc chắn",
+    "Ra biển chơi",
+    "Lên đồi thả diều"
+   ],
+   "dung": "Ở trong nhà chắc chắn",
+   "goiY": "Sao Ước dặn ở đâu cho an toàn?",
+   "khen": "Đúng rồi! Ở trong nhà chắc chắn và nghe người lớn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chong chóng gió!"
+}

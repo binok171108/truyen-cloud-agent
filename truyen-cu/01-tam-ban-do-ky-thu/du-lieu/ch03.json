@@ -1,0 +1,418 @@
+{
+ "truyen": "com",
+ "chuong": "ch03",
+ "so": 3,
+ "ten": "Pillow Cat sợ bóng tối",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow Cat"
+  },
+  {
+   "ma": "babybox",
+   "ten": "Baby Box"
+  },
+  {
+   "ma": "kitty",
+   "ten": "Kitty Fairy"
+  },
+  {
+   "ma": "catnip",
+   "ten": "DJ Catnip"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng Pillow Cat",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối thứ Bảy, Cốm được mẹ cho ngủ lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phòng Pillow Cat tối om, chỉ có ánh trăng."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Oáp… tớ buồn ngủ, mà không dám nhắm mắt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao thế, Pillow Cat?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Phòng tối quá. Tớ sợ lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng ngoài cửa sổ hiện hai con mắt tròn!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Á! Có ai nhìn tớ kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đừng sợ, đừng sợ! Có tụi tớ ở đây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ở cạnh cậu. Mình nghĩ cách nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey gửi bánh ngủ ngon cho cậu nè!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Đèn ngủ bé xíu, sáng yếu quá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai con mắt tròn chớp chớp."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Oáp… buồn ngủ quá…"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Phòng thủ công",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm sang phòng thủ công tìm Baby Box."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Muốn hết sợ tối hả? Mình gấp đèn sao nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gấp sao bằng giấy á? Tớ muốn thử!"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gấp đôi tờ giấy, miết thật phẳng nào."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gấp tiếp năm cánh, rồi mở nhẹ ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một ngôi sao giấy vàng nở bung ra!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Đẹp quá! Nhưng ngôi sao này đâu có sáng."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Đặt sao trước đèn ngủ, sẽ thấy điều thú vị!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình mang ngôi sao về phòng nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gấp đôi, miết phẳng, rồi gấp tiếp."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gấp giấy cần kiên nhẫn đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngôi sao có năm cánh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, lông chim ở bàn gấp giấy?"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Phòng Pillow Cat",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kitty Fairy bay vào, đôi cánh lấp lánh."
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Tớ rắc hạt sáng cho đèn ngủ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn ngủ sáng hơn, ấm như nắng chiều."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Nhưng hai con mắt kia vẫn còn đó…"
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "À, bạn ấy không đáng sợ đâu."
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Bạn ấy thức đêm canh cho mình đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Canh cho mình á? Bạn ấy là ai thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật! Rồi cậu sẽ biết."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai con mắt tròn chớp chớp, rồi biến mất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Hạt sáng bé xíu mà ấm lắm!"
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Ánh sáng làm bóng tối lùi lại!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Đèn sáng rồi, tớ đỡ sợ hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đôi mắt tròn như hai cái kính."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Phòng Pillow Cat (DJ Catnip từ Phòng nhạc ghé sang)",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "DJ Catnip ôm cây đàn nhỏ ghé qua."
+    },
+    {
+     "ai": "catnip",
+     "ten": "DJ Catnip",
+     "loi": "Ngủ thì phải có bài ru, đúng không nào?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tính tang, tính tang… tiếng đàn thật êm."
+    },
+    {
+     "ai": "catnip",
+     "ten": "DJ Catnip",
+     "loi": "Đàn nhỏ thôi, cho tai được nghỉ."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Oáp… êm quá. Mắt tớ díp lại rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giờ mình đặt ngôi sao trước đèn nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "catnip",
+     "ten": "DJ Catnip",
+     "loi": "Phím bên trái trầm, phím bên phải cao."
+    },
+    {
+     "ai": "catnip",
+     "ten": "DJ Catnip",
+     "loi": "Nhạc êm giúp mình dễ ngủ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nốt nhạc bay lên như bong bóng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Phòng Pillow Cat",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt ngôi sao giấy trước đèn ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên tường hiện ra một bóng sao thật to!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Ôi! Sao lại có bóng ngôi sao?"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Ngôi sao chắn ánh đèn, nên sau nó có bóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đưa sao lại gần đèn, bóng to hơn kìa!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Phòng mình không còn đáng sợ nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow Cat ôm gối, ngủ khò khò."
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Suỵt! Bạn ấy ngủ rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm bản đồ khẽ sáng, vẽ thêm vầng trăng nhỏ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Cốm mang một đèn sao về nhà nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Baby Box! Tớ sẽ giữ thật kỹ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Gần đèn thì bóng to, xa đèn thì bóng nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng có hình giống vật chắn sáng."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Khò… khò…"
+    },
+    {
+     "ai": "kitty",
+     "ten": "Kitty Fairy",
+     "loi": "Không có đèn thì không có bóng đâu."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao trên tường có bóng ngôi sao?",
+   "luaChon": [
+    "Ngôi sao chắn ánh đèn",
+    "Vì trời mưa",
+    "Vì Cốm vẽ lên"
+   ],
+   "dung": "Ngôi sao chắn ánh đèn",
+   "goiY": "Ngôi sao đứng giữa đèn và bức tường đó.",
+   "khen": "Đúng rồi! Vật chắn sáng thì có bóng."
+  },
+  {
+   "cauHoi": "Khi bạn sợ, mình nên làm gì?",
+   "luaChon": [
+    "Ở cạnh và giúp bạn",
+    "Cười bạn",
+    "Bỏ đi chỗ khác"
+   ],
+   "dung": "Ở cạnh và giúp bạn",
+   "goiY": "Cốm đã làm gì khi Pillow Cat sợ?",
+   "khen": "Giỏi quá! Bạn sợ thì mình ở cạnh."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Phòng Pillow Cat!"
+}

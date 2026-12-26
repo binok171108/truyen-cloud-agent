@@ -1,0 +1,441 @@
+{
+ "truyen": "traidat",
+ "chuong": "td23",
+ "so": 23,
+ "ten": "Băng tan, biển dâng, Sahara xanh",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bờ biển phía bắc, cách đây khoảng 11 700 năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tiếp, qua hết kỷ băng hà, tới cách đây khoảng mười một nghìn bảy trăm năm. Trời đã ấm lên!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nắng ấm quá, Doraemon ơi! Băng tan hết rồi hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng đang tan dần, Nobita ạ. Các nhà khoa học gọi thời kỳ ấm áp bắt đầu từ lúc này là Hô-lô-xen, và chúng ta vẫn đang sống trong thời kỳ ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Băng trên núi tan thành dòng suối nhỏ. Suối chảy ra biển, nước biển dâng lên từng chút một."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Băng tan thành nước chảy ra biển, nên biển đầy lên đúng không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Cốm. Nhìn chiếc phao đỏ trên thước đo nhé, nó nhích lên theo mực nước đấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Từ lúc băng bắt đầu tan, nước biển dâng lên gần một trăm hai mươi mét, cao bằng một toà nhà bốn mươi tầng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ối! Biển dâng cao thế thì những nơi thấp ven biển ra sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đất thấp bị nước biển nuốt mất, Nobita ạ. Mình đi xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dòng suối nhỏ chảy tí tách ra biển!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Nắng ấm làm băng lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Châu Á, châu Mỹ và Đông Nam Á, khoảng 11 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bật hai chiếc bản đồ nhỏ. Bản đồ thứ nhất là vùng nằm giữa châu Á và châu Mỹ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồi kỷ băng hà, nước biển thấp nên giữa hai châu có một dải đất nối liền, tên là Bê-rinh-gi-a."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học cho rằng nhiều người xưa và nhiều con thú đã đi qua dải đất này để sang châu Mỹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi nước biển dâng lên, phủ kín dải đất. Khoảng mười một nghìn năm trước, biển đã ngăn cách hai châu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn bản đồ thứ hai thì sao hả Doraemon? Cốm thấy có nhiều đảo quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là vùng Đông Nam Á. Ngày xưa nước biển thấp, đất liền nối với các đảo Xu-ma-tra, Gia-va và Bô-nê-ô."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm thấy chiếc ghim đỏ không? Đó là nước Việt Nam của chúng ta đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước biển dâng lên, nhấn chìm vùng đất thấp ở giữa. Chỉ còn lại đất liền và các hòn đảo lớn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thì ra các hòn đảo bây giờ ngày xưa nối liền nhau, Cốm nhỉ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước dâng kéo dài hàng nghìn năm. Đến khoảng tám nghìn năm trước, biển gần như đã lên tới mực như bây giờ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dải đất giữa hai châu chìm hẳn dưới nước rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc ghim đỏ là nước Việt Nam của mình!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Biển lên cao quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sahara, châu Phi, khoảng 9 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới Sahara, châu Phi, cách đây khoảng chín nghìn năm. Trên khay nhỏ, Doraemon cho xem Sahara ngày nay: toàn cát và đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Doraemon xoay đồng hồ ngược về thời xưa. Mưa kéo về, hồ nước hiện ra, cỏ và cây mọc lên xanh mướt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sahara từng xanh như thế này sao, Doraemon? Cốm không tin nổi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thật đấy, Cốm. Thời ấy Sahara có mưa, có nhiều hồ nước, đồng cỏ và cây cối."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tại sao Sahara lại có mưa nhiều vậy hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học cho rằng Trái Đất nghiêng hơi khác bây giờ, nên gió mùa mang mưa vào tận Sahara, Nobita ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú hươu cao cổ đến bên hồ, cúi cái cổ dài xuống uống nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, dưới hồ có một bạn to đùng đang ngáp kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là hà mã, Sao Ước ạ. Hồi ấy Sahara có hươu cao cổ, hà mã, voi, cá sấu và cả cá nữa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bây giờ Sahara toàn cát, vậy các bạn ấy đi đâu hết rồi hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rất lâu sau, mưa ít dần và Sahara khô lại. Mình sẽ gặp lại Sahara ở một chặng sau nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hồ nước xanh trong vắt giữa sa mạc!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hươu cao cổ cúi xuống uống nước đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cỏ xanh mướt ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sahara, bên vách đá, khoảng 9 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian dừng bên một vách đá ở Sahara xanh. Chiều tà, nắng vàng chiếu lên vách đá đỏ nâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trên vách đá có hình vẽ kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từng bức tranh hiện ra: hai người cầm cung, một chú hươu cao cổ, một chú linh dương và một bàn tay in."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người xưa vẽ những điều họ thấy mỗi ngày. Họ là người săn bắt hái lượm, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Người săn bắt hái lượm là người thế nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ đi săn thú, câu cá, hái quả và hạt để ăn. Họ chưa biết làm ruộng, cũng chưa xây nhà bằng gạch."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh vách đá có một chiếc giỏ đựng quả mọng, quả hạch và một con cá, cùng một ngọn giáo mũi đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Họ sống ở đâu hả Doraemon? Họ có nhà không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ thường ở trong lều đơn giản hoặc dưới mái đá, rồi dời đi nơi khác khi thức ăn ít đi, Cốm ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tranh vẽ giúp họ kể chuyện cho nhau nghe nhỉ, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Sao Ước ạ. Nhờ những bức tranh ấy, hàng nghìn năm sau chúng ta biết họ đã sống thế nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tranh vẽ trên đá đã bao nhiêu nghìn năm rồi đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng muốn để lại tranh của mình!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Hình bàn tay in đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đảo Wrangel, Bắc Băng Dương, khoảng 4 000 năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian bay về phương bắc, tới đảo Wrangel giữa biển lạnh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, có voi ma mút kìa! Bạn ấy vẫn còn sống ở đây sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là một trong những đàn voi ma mút cuối cùng, Cốm ạ. Trời ấm lên, đồng cỏ lạnh của voi ma mút thu hẹp dần."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng người đi săn có lẽ cũng góp phần, nên voi ma mút ít dần ở nhiều nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi nước biển dâng, đảo Wrangel tách khỏi đất liền. Một đàn voi ma mút bị kẹt lại trên đảo này."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy bạn ấy sống ở đó bao lâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rất lâu, Nobita ạ! Đàn voi trên đảo sống tới khoảng bốn nghìn năm trước. Sau đó thì không còn nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tại sao vậy, Doraemon? Tớ muốn gặp bạn ấy nữa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa ai biết chắc vì sao, Sao Ước ạ. Từ đó, voi ma mút chỉ còn lại trong hoá thạch và trong băng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ nhớ mãi bạn voi ma mút lông xù."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chặng sau, mình sẽ gặp những người đầu tiên biết gieo hạt trồng lúa. Cả nhóm chuẩn bị nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Voi ma mút trên đảo bước đi chậm mà chắc."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ nhìn thôi, không dám lại gần!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Biển lạnh lấp lánh ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Băng tan thì nước biển thế nào?",
+   "luaChon": [
+    "Dâng lên",
+    "Rút xuống",
+    "Đóng băng"
+   ],
+   "dung": "Dâng lên",
+   "goiY": "Nước từ băng tan chảy ra biển.",
+   "khen": "Giỏi quá! Băng tan, nước biển dâng gần một trăm hai mươi mét."
+  },
+  {
+   "cauHoi": "Sahara xanh có những bạn thú nào?",
+   "luaChon": [
+    "Hươu cao cổ, hà mã",
+    "Gấu Bắc Cực",
+    "Khủng long"
+   ],
+   "dung": "Hươu cao cổ, hà mã",
+   "goiY": "Các bạn ấy uống nước bên hồ.",
+   "khen": "Đúng rồi! Sahara xanh có hươu cao cổ, hà mã, voi và cá sấu."
+  },
+  {
+   "cauHoi": "Voi ma mút cuối cùng sống ở đâu?",
+   "luaChon": [
+    "Đảo Wrangel",
+    "Sa mạc Sahara",
+    "Rừng nhiệt đới"
+   ],
+   "dung": "Đảo Wrangel",
+   "goiY": "Một hòn đảo giữa biển lạnh.",
+   "khen": "Giỏi lắm! Đàn cuối cùng sống trên đảo Wrangel tới khoảng bốn nghìn năm trước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Băng tan!"
+}

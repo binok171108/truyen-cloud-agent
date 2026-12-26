@@ -1,0 +1,344 @@
+{
+ "truyen": "visao",
+ "chuong": "vs07",
+ "so": 7,
+ "ten": "Ai khoét hang trong núi?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Núi đá nhiều hang",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ bảy rơi xuống chân Ngũ Hành Sơn, Đà Nẵng. Những ngọn núi đá trắng xám có rất nhiều hang."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ai đào cái hang to thế kia hả Doraemon? Chắc phải có máy xúc khổng lồ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không có máy nào cả, Nobita. Người đào hang chính là nước!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nước mà đào được núi ạ? Sao Ước ơi, trang sổ hỏi đúng chuyện này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước làm việc chậm lắm, trong rất rất nhiều năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình đi xem nước làm việc thế nào nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ bảy đây rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hang to như cái nhà!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước kiên nhẫn lắm đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Suối và thác",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước mưa chảy theo dốc. Khe nhỏ gộp lại thành suối, suối gộp lại thành sông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gặp bậc đá, dòng suối đổ xuống thành thác trắng xóa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ầm ầm! Thác mạnh ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước cuốn theo sỏi, cát. Chúng cọ vào đá, mài đá mòn dần từng chút một."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Như mình lấy giấy nhám chà gỗ vậy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước chở sỏi cát đi mài đá!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hạt nước bắn mát lạnh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Róc rách, róc rách!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nước bồi đất",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỗ khúc sông cong, nước chảy chậm lại. Cát bùn nặng nên lắng xuống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lâu dần thành bãi bồi. Cửa sông cũng có bãi bồi như vậy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm thử lắc một lọ nước có bùn, rồi đặt yên trên đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bùn chìm dần xuống đáy. Nước phía trên trong trở lại."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hay quá! Nước chảy chậm thì đất cát lắng xuống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước mài đá, nước chở cát, rồi nước bồi đất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lắc lên là đục, để yên là trong!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bùn chìm xuống đáy rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bãi bồi làm từ cát bùn lắng đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nước khoét hang",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon dẫn các bạn vào trong hang. Ánh nắng rọi xuống từ một khe trên trần."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi này là đá vôi. Nước mưa hơi chua, thấm vào khe đá và hòa tan đá từng chút."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rất nhiều năm sau, khe nhỏ rộng dần thành hang lớn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Những cột nhọn rủ từ trần xuống là gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là nhũ đá. Mỗi giọt nước nhỏ xuống lại để lại một chút đá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dưới nền mọc lên là măng đá. Nhũ đá và măng đá gặp nhau thành cột đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tách, tách! Giọt nước đang xây cột đá đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhớ nhé: trong hang chỉ ngắm thôi, không bẻ nhũ đá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhũ đá rủ xuống, măng đá mọc lên!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trong hang mát quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tách, tách, giọt nước rơi!"
+    }
+   ],
+   "phim": [
+    "phim/ep07-song-thac-va-hang-dong.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ bảy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ra khỏi hang, Cốm mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Nước chậm rãi đổi hình mặt đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ bảy hiện lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi ở đây vốn là đá vôi, lâu ngày biến thành đá cẩm thạch đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước chậm mà giỏi thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang tiếp theo bay về bãi đất trống có ống cống rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chỗ đó tụi tớ hay chơi! Jaian và Suneo chắc đang ở đó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy tem rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Về bãi đất trống thôi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá cẩm thạch trắng đẹp ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nhũ đá mọc ở đâu trong hang?",
+   "luaChon": [
+    "Rủ từ trần hang",
+    "Mọc từ nền",
+    "Trôi trên nước"
+   ],
+   "dung": "Rủ từ trần hang",
+   "goiY": "Cột nhọn chĩa xuống từ trên trần là gì?",
+   "khen": "Đúng rồi! Nhũ đá rủ từ trần, măng đá mọc từ nền."
+  },
+  {
+   "cauHoi": "Ai khoét hang trong núi đá vôi?",
+   "luaChon": [
+    "Nước",
+    "Máy xúc",
+    "Con kiến"
+   ],
+   "dung": "Nước",
+   "goiY": "Doraemon nói người đào hang là ai?",
+   "khen": "Giỏi quá! Nước hoà tan đá vôi thành hang."
+  },
+  {
+   "cauHoi": "Để lọ nước bùn yên, bùn đi đâu?",
+   "luaChon": [
+    "Lắng xuống đáy",
+    "Bay lên trời",
+    "Biến mất"
+   ],
+   "dung": "Lắng xuống đáy",
+   "goiY": "Lọ nước của Cốm trong lại thế nào?",
+   "khen": "Đúng rồi! Bùn lắng xuống đáy."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Hang đá!"
+}

@@ -1,0 +1,339 @@
+{
+ "truyen": "visao",
+ "chuong": "vs23",
+ "so": 23,
+ "ten": "Gương, bóng và màu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng Ba Mẹ, buổi tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về tới nhà Gabby, trang sổ bay vào phòng Ba Mẹ, dừng ngay trước chiếc gương."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang sổ hỏi: \"Ánh sáng đi đâu khi gặp đồ vật?\" Mẹ giải thích cho con với ạ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ con mình thử nhé. Ba đèn pin chiếu qua ba tấm: kính trong, giấy mờ và ván gỗ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sau tấm kính có đốm sáng rõ, sau tờ giấy chỉ sáng lờ mờ, còn sau ván gỗ thì tối thui!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Kính trong cho ánh sáng đi qua. Giấy mờ cho qua một ít. Gỗ chặn hẳn lại, nên phía sau có bóng tối."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cô ơi, thế bóng của cháu là chỗ ánh sáng bị cháu chặn lại ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi, Sao Ước ạ. Cháu thông minh quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba đốm sáng khác hẳn nhau!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ dừng trước gương để soi đấy!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con nhớ đừng chiếu đèn vào mắt nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bóng chú thỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba đặt chú thỏ gỗ trước bức tường trắng, rồi bật đèn bàn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm thấy bóng thỏ trên tường không? Bóng luôn nằm phía bên kia vật so với đèn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, con dời đèn lại gần chú thỏ thử nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, bóng thỏ to ra rồi, tai dài ngoẵng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn càng gần vật thì bóng càng to. Đèn dời sang bên nào, bóng ngả sang phía ngược lại."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú ơi, buổi trưa bóng cháu ngắn, buổi chiều bóng dài là vì Mặt Trời đổi chỗ ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng thế đấy cháu. Mặt Trời thấp thì bóng dài ra."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng thỏ vẫy tai kìa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lấy tay làm bóng con chó cũng vui lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Gương và kính tiềm vọng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ nghiêng chiếc gương bàn trang điểm. Một đốm sáng nhảy lên trần nhà."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Gương hắt ánh sáng lại, Cốm ạ. Nhờ thế mình mới nhìn thấy mặt mình trong gương."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, cái hộp dài có hai lỗ kia là gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó là kính tiềm vọng Ba làm. Bên trong có hai chiếc gương đặt nghiêng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ánh sáng vào lỗ trên, dội xuống gương dưới, rồi đi ra lỗ dưới tới mắt Cốm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con đứng thấp mà vẫn nhìn được qua bậu cửa sổ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hai gương đã đưa ánh sáng vòng qua góc đấy con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhớ là không chiếu gương vào mắt người khác nhé, chói lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Gương sáng bóng như mặt hồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn qua kính tiềm vọng như làm thám tử!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lăng kính và hai cách pha màu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chiếu một tia sáng trắng vào chiếc lăng kính thuỷ tinh hình tam giác."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, ánh sáng trắng tách ra thành cả dải cầu vồng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ánh sáng trắng gồm nhiều màu. Lăng kính bẻ mỗi màu lệch đi một chút, nên các màu tách ra."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn đây là hai cách pha màu. Bên trái, ba đèn đỏ, xanh lá, xanh dương chiếu chồng lên nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chỗ ba đèn chồng lên nhau lại thành màu trắng ạ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn bên phải, trộn ba màu sơn đỏ, xanh lá, xanh dương thì ra màu nâu sẫm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pha ánh sáng thì sáng hơn, pha sơn thì tối hơn. Lạ ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lăng kính tách ánh sáng thành bảy sắc."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai cách pha, hai kết quả khác nhau."
+    }
+   ],
+   "phim": [
+    "phim/ep23-anh-sang-bong-guong-mau.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngồi cạnh Ba Mẹ, mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con dán tem trả lời đây ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Ánh sáng xuyên, bị chặn, dội lại hay đổi hướng.\""
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con giỏi lắm. Mẹ thơm con một cái nào!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ơ kìa, có tiếng trống từ Phòng nhạc vọng sang. Trang sổ mới bay sang đó rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú ơi, cháu với Cốm đi tìm ngay ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sổ đã có hai mươi ba tem rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba thích nhất là trò kính tiềm vọng!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ánh sáng gặp gương thì sao?",
+   "luaChon": [
+    "Dội lại",
+    "Biến mất",
+    "Thành bóng"
+   ],
+   "dung": "Dội lại",
+   "goiY": "Nhờ đó mình soi được mặt.",
+   "khen": "Giỏi quá! Gương hắt ánh sáng lại."
+  },
+  {
+   "cauHoi": "Đèn lại gần vật, bóng thế nào?",
+   "luaChon": [
+    "Bóng to ra",
+    "Bóng nhỏ đi",
+    "Bóng biến mất"
+   ],
+   "dung": "Bóng to ra",
+   "goiY": "Nhớ cái bóng tai dài của thỏ.",
+   "khen": "Đúng rồi! Đèn gần vật thì bóng to."
+  },
+  {
+   "cauHoi": "Lăng kính làm gì với ánh sáng trắng?",
+   "luaChon": [
+    "Tách thành nhiều màu",
+    "Biến thành đen",
+    "Làm tắt đèn"
+   ],
+   "dung": "Tách thành nhiều màu",
+   "goiY": "Có cả một dải cầu vồng.",
+   "khen": "Đúng! Ánh sáng trắng gồm nhiều màu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Gương và bóng!"
+}

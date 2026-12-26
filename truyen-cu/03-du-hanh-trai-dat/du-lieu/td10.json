@@ -1,0 +1,394 @@
+{
+ "truyen": "traidat",
+ "chuong": "td10",
+ "so": 10,
+ "ten": "Biển đông vui kỳ lạ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 540 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống một vùng biển trong vắt. Đồng hồ chỉ: cách đây khoảng năm trăm bốn mươi triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, đông vui quá! Có biết bao nhiêu là bạn lạ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thời này người ta gọi là kỷ Cam-bri."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Biển bỗng có rất nhiều loài động vật mới."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hình dáng bạn nào cũng lạ ghê, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Nhưng tất cả đều sống trong biển, còn đất liền thì trống trơn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế thì mình đi làm quen từng bạn một đi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Được thôi, Nobita. Nhớ là chỉ nhìn, không chạm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cái ống màu vàng này trông như ống hút!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bong bóng bảo vệ vẫn bao quanh cả nhóm mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Biển hôm nay đông vui quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bọ ba thuỳ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới đáy cát, có một chú bọ nhỏ đang bò chầm chậm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn này có vỏ cứng giống như cái mai!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là bọ ba thuỳ, một bạn rất nổi tiếng của kỷ Cam-bri."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sao lại gọi là ba thuỳ hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì vỏ bạn ấy chia thành ba phần: một phần ở giữa và hai phần hai bên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống ba dải vỏ xếp cạnh nhau, Cốm ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vỏ cứng che chở cho cơ thể bạn ấy, như một bộ áo giáp vậy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bọ ba thuỳ ơi, bạn cứ bò tiếp nhé, tớ chỉ nhìn thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bọ ba thuỳ lột vỏ để lớn lên, như thay áo mới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thích bọ ba thuỳ, trông như đội mũ giáp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba phần vỏ xếp thật đều!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sinh vật năm mắt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một sinh vật dài và mềm bơi chầm chậm lại gần."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa! Bạn này có tới năm con mắt! Một, hai, ba, bốn, năm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cái vòi dài phía trước để làm gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy tên là Ô-pa-bi-ni-a."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ cái vòi dùng để gắp thức ăn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhiều mắt như vậy chắc nhìn được rất rộng nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có thể lắm, Sao Ước."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người ta tìm thấy hoá thạch của bạn ấy, tức là dấu vết còn lại trong đá. Nhờ đó, họ đếm được đúng năm mắt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy lạ mà dễ thương ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vòi dài của bạn ấy như cái ống hút khổng lồ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ô-pa-bi-ni-a sống hơn năm trăm triệu năm trước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Năm mắt! Tớ đếm hoài không chán!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hải miên và sứa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới đáy biển có những cái ống nhiều màu mọc thành cụm, còn trên cao có một chú sứa trôi lững lờ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mấy cái ống này đẹp quá! Có phải hoa dưới biển không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không phải hoa đâu, Cốm. Đó là hải miên, một loài động vật đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Động vật mà không biết chạy hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hải miên bám yên một chỗ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy hút nước vào để lọc lấy thức ăn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn bạn mềm mềm, trong veo kia là ai hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là sứa. Sứa bơi bằng cách co cái dù lại rồi mở ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hải miên ngồi yên, còn sứa bơi lững lờ. Mỗi bạn một kiểu vui ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn sứa mềm mại như một chiếc dù nhỏ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hải miên không có miệng hay chân, chỉ có nhiều lỗ nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sứa bơi nhẹ như bay!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đất liền còn trống trơn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngẩng lên nhìn về phía bờ. Đất liền chỉ có đá và cát, trống trơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, trên bờ không có cây, cũng không có con vật nào hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Lúc này mọi sự sống đều ở trong biển."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy biển là ngôi nhà của tất cả các bạn nhỏ nhỉ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rồi một ngày nào đó, các bạn sẽ lên bờ chứ? Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình sẽ cùng xem chuyện đó ở những chặng sau, Sao Ước nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Cách đây khoảng 540 triệu năm, biển có rất nhiều loài động vật lạ, như bọ ba thuỳ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tạm biệt biển đông vui nhé! Mình đi tiếp thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồi đó đất liền chỉ có đá và cát."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Máy thời gian sẵn sàng bay tiếp rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Biển đông vui lắm nhé!"
+    }
+   ],
+   "phim": [
+    "phim/ep06-bung-no-su-song.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bọ ba thuỳ sống ở đâu?",
+   "luaChon": [
+    "Trong biển",
+    "Trên núi cao",
+    "Trên mây"
+   ],
+   "dung": "Trong biển",
+   "goiY": "Lúc đó đất liền còn trống trơn.",
+   "khen": "Giỏi quá! Bọ ba thuỳ sống trong biển."
+  },
+  {
+   "cauHoi": "Ô-pa-bi-ni-a có mấy con mắt?",
+   "luaChon": [
+    "Năm",
+    "Hai",
+    "Một"
+   ],
+   "dung": "Năm",
+   "goiY": "Nobita đếm một, hai, ba, bốn, năm.",
+   "khen": "Đúng rồi! Ô-pa-bi-ni-a có năm mắt."
+  },
+  {
+   "cauHoi": "Hải miên sống thế nào?",
+   "luaChon": [
+    "Bám yên một chỗ",
+    "Bay trên trời",
+    "Chạy trên cát"
+   ],
+   "dung": "Bám yên một chỗ",
+   "goiY": "Hải miên không biết chạy, nhớ không?",
+   "khen": "Giỏi lắm! Hải miên bám yên một chỗ và lọc thức ăn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Biển Cam-bri!"
+}

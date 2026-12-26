@@ -1,0 +1,411 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc06",
+ "so": 6,
+ "ten": "Đổi chỗ vẫn bằng nhau",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "babybox",
+   "ten": "Baby Box"
+  },
+  {
+   "ma": "catrat",
+   "ten": "Catrat"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ bảy, lớp Cốm đi dã ngoại ở công viên. Cốm mở vở ô li ra xem bài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kính coong! Baby Box và Catrat bước vào, khệ nệ ôm một chiếc hộp bất ngờ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Hộp có ba ổ khóa, mỗi ổ là một câu đố. Giải đủ ba câu mới mở được hộp!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Câu đố thứ nhất: ba nhân bốn với bốn nhân ba, cái nào nhiều hơn?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ô li trong vở rung rinh. Bộp! Dẻo nhảy ra, đáp xuống sàn nhà."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Câu đố hay quá! Mình giải bằng bánh: xếp theo hàng, rồi đếm theo cột."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ đã mang bánh ra công viên cho cả lớp. Mình ra đó giải câu đố thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở công viên, trên bàn dã ngoại có một khay bánh còn trống. Baby Box đặt hộp bất ngờ cạnh bàn."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Bánh trốn trong hộp đấy. Mỗi lần gõ nắp, một hàng bốn chiếc nhảy vào khay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gõ nắp hộp. Cốc! Bốn chiếc bánh nhảy tót vào hàng phía trong."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng là một nhóm bốn chiếc. Catrat gõ tiếp đi!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Cốc cốc! Hàng thứ hai nhảy vào, cũng đủ bốn chiếc."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hàng thứ ba để tớ! Tay tớ dài, gõ tới tận nắp hộp."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm từng hàng nhé: bốn, tám, mười hai!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng bốn chiếc, có ba hàng. Bốn nhân ba bằng mười hai: lấy bốn, ba lần.",
+     "phepTinh": "4 × 3 = 12"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn ba nhân bốn thì sao? Câu đố hỏi cả hai phép mà."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dễ ợt! Tớ xoay cái khay sang ngang là thấy ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo xoay mạnh quá, khay quay tít như chong chóng. Bánh bay vọt lên trời!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hú hồn! Tớ hứng lại đủ cả rồi. Chiếc nào cũng về đúng chỗ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, khay nằm ngang rồi! Giờ mỗi hàng chỉ có ba chiếc."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm lại từng hàng nào: ba, sáu, chín, mười hai!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng ba chiếc, có bốn hàng. Ba nhân bốn bằng mười hai: lấy ba, bốn lần.",
+     "phepTinh": "3 × 4 = 12"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bánh vẫn là mười hai chiếc ấy. Bốn nhân ba bằng ba nhân bốn!",
+     "phepTinh": "4 × 3 = 3 × 4"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Đúng rồi! Ổ khóa thứ nhất bật mở. Mình vào bìa rừng ăn trưa, giải tiếp nào!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở bìa rừng, các bạn trải khăn ăn trưa. Giữa khăn là két sữa chua còn trống."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Câu đố thứ hai: mỗi hàng năm hũ, có hai hàng. Đếm hai cách, có bằng nhau không?"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Dẻo ơi, hứng nhé! Tớ tung từng hũ sữa chua một."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat tung năm hũ lên cao. Dẻo vươn tay hứng, thả gọn vào hàng phía trong."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thêm năm hũ nữa bay lên. Dẻo hứng gọn, xếp kín hàng thứ hai."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm theo hàng nhé: năm, mười! Mỗi hàng năm hũ, có hai hàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm nhân hai bằng mười: lấy năm, hai lần.",
+     "phepTinh": "5 × 2 = 10"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, thử đếm theo cột xem. Mỗi cột có mấy hũ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi cột hai hũ: hai, bốn, sáu, tám, mười!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi cột hai hũ, có năm cột. Hai nhân năm bằng mười: lấy hai, năm lần.",
+     "phepTinh": "2 × 5 = 10"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giống hai bàn tay tớ: năm ngón lấy hai lần, hay hai ngón lấy năm lần, đều là mười!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống khay bánh lúc sáng! Năm nhân hai bằng hai nhân năm.",
+     "phepTinh": "5 × 2 = 2 × 5"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Ổ khóa thứ hai bật mở! Câu đố cuối ở lớp, chiều nay cả lớp liên hoan."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều về lớp, cả lớp liên hoan. Baby Box dán hai tờ ô li cho câu đố cuối."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Cốm tô tờ bên trái, mỗi hàng năm ô. Catrat tô tờ bên phải, mỗi hàng ba ô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm tô từng hàng, mỗi hàng năm ô, đủ ba hàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm từng hàng nào: năm, mười, mười lăm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng năm ô, có ba hàng. Năm nhân ba bằng mười lăm: lấy năm, ba lần.",
+     "phepTinh": "5 × 3 = 15"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat tô tờ bên phải. Hàng nào cũng ba ô, tô đủ năm hàng."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Ba, sáu, chín, mười hai, mười lăm! Hình của tớ cao hơn hình của cậu."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hàng ba ô, có năm hàng. Ba nhân năm bằng mười lăm: lấy ba, năm lần.",
+     "phepTinh": "3 × 5 = 15"
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Câu đố cuối: hình nằm với hình đứng, hình nào nhiều ô hơn?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ dựng hình nằm đứng lên nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hình nằm quay lên, đứng y hệt hình của Catrat. Hai hình to bằng nhau!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, năm nhân ba bằng ba nhân năm. Đổi chỗ, vẫn mười lăm ô!",
+     "phepTinh": "5 × 3 = 3 × 5"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chẳng hình nào nhiều hơn! Năm nhân ba bằng ba nhân năm, như ba nhân bốn bằng bốn nhân ba."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối buổi liên hoan, cả ba ổ khóa đều mở. Baby Box mở nắp hộp bất ngờ."
+    },
+    {
+     "ai": "babybox",
+     "ten": "Baby Box",
+     "loi": "Trong hộp là năm tấm bảng nhân. Đọc đúng bảng nào, bảng ấy là quà của cậu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai, bốn, sáu, tám, mười, mười hai, mười bốn, mười sáu, mười tám, hai mươi."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Ba, sáu, chín, mười hai, mười lăm, mười tám, hai mươi mốt, hai mươi tư, hai mươi bảy, ba mươi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn, tám, mười hai, mười sáu, hai mươi, hai mươi tư, hai mươi tám, ba mươi hai, ba mươi sáu, bốn mươi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm, mười, mười lăm, hai mươi, hai mươi lăm, ba mươi, ba mươi lăm, bốn mươi, bốn mươi lăm, năm mươi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cốm ơi, bảng năm có năm nhân ba, bảng ba có ba nhân năm. Cùng là mười lăm!",
+     "phepTinh": "5 × 3 = 3 × 5"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đổi chỗ giúp Cốm nhớ nhanh gấp đôi. Biết một phép là biết luôn phép kia."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai mình học bảng sáu nhé. Hẹn gặp cậu trong vở ô li!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở. Một chiếc giày cam còn thò ra vẫy chào."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Phép nào bằng 4 × 3?",
+   "luaChon": [
+    "3 × 4",
+    "3 + 4",
+    "4 + 4",
+    "5 × 3"
+   ],
+   "dung": "3 × 4",
+   "goiY": "Xoay khay bánh, đổi chỗ hai số.",
+   "khen": "Đúng rồi! Bốn nhân ba bằng ba nhân bốn."
+  },
+  {
+   "cauHoi": "Khay có ba hàng, mỗi hàng bốn bánh. Tất cả mấy bánh?",
+   "luaChon": [
+    "7",
+    "12",
+    "16"
+   ],
+   "dung": "12",
+   "goiY": "Bốn nhân ba bằng mấy?",
+   "khen": "Giỏi quá! Bốn nhân ba bằng mười hai."
+  },
+  {
+   "cauHoi": "Phép nào bằng 5 × 3?",
+   "luaChon": [
+    "5 + 3",
+    "3 × 5",
+    "3 + 3",
+    "5 × 5"
+   ],
+   "dung": "3 × 5",
+   "goiY": "Dựng hình nằm đứng lên.",
+   "khen": "Đúng rồi! Năm nhân ba bằng ba nhân năm."
+  }
+ ]
+}

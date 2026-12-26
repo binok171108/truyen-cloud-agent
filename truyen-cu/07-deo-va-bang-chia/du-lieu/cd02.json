@@ -1,0 +1,607 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd02",
+ "so": 2,
+ "ten": "Phiên tòa chia đôi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "ongrua",
+   "ten": "Ông Rùa"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau, trên nhà cây, cuốn vở ô li nằm giữa sàn gỗ. Vở rung bần bật."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Lần này Dẻo em bật ra trước, mặt hầm hầm. Dẻo và Bé Dẻo rơi theo sau."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo! Hôm qua anh hứa chia đồ với em. Phần em phải to hơn cơ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chia đôi là chia thành hai phần bằng nhau em ạ. Chẳng có phần nào to hơn đâu."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế thì em kiện anh! Em kiện ra tòa luôn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Được! Chị làm thẩm phán. Tóc lò xo của chị là cái búa của tòa. Boing!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa leo thang lên nhà cây, ôm một cuốn sổ to và cây bút chì."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ làm thư kí tòa! Ai nói gì tớ cũng ghi hết vào biên bản. Ụt ịt!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chia đôi là chia cho hai người, hai phần phải bằng nhau. Tòa sẽ cân thật kĩ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bé Dẻo ơi, thế tòa xử ở đâu?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ở sân cát! Cái bập bênh ở đó sẽ làm cân công lý. Cả tòa xuất phát!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sân cát hóa thành phòng xử án. Cái bập bênh mang hai cái khay, thành cân công lý."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Tòa xử vụ thứ nhất: giỏ sáu cái xô đồ chơi. Người đi kiện muốn gì?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thưa chị thẩm phán, khay bên phải là của em. Em muốn khay em nhiều hơn ạ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để tớ chia vòng cho công bằng: một cái cho Dẻo em, một cái cho Dẻo, cứ thế đến hết."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhặt một cái xô bỏ vào khay Dẻo em. Cân nghiêng! Thêm một cái vào khay Dẻo. Cân thăng bằng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai cái xô chia cho hai anh em, mỗi người một cái. Hai chia hai bằng một!",
+     "phepTinh": "2 : 2 = 1"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em rón rén đặt một ngón tay lên khay của mình. Cân nghiêng ngay về phía em!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thấy chưa chị! Cân nghiêng về em, phần em to hơn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bỏ tay ra! Ngón tay của em đâu phải cái xô. Boing!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ ghi biên bản: người đi kiện ăn gian bằng một ngón tay. Ụt ịt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt hai: một cái xô cho Dẻo em, cân nghiêng. Một cái cho Dẻo, cân lại thăng bằng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn cái xô chia đôi, mỗi khay hai cái. Bốn chia hai bằng hai!",
+     "phepTinh": "4 : 2 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em bé tí thế này, ngồi lên cân cũng chẳng nặng gì đâu…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nhảy phốc lên đầu bập bênh. RẦM! Bên em đập đất, bên Dẻo vọt lên, xô nảy tưng tưng!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thấy chưa! Cân nghiêng hẳn về em. Phần em to hơn rồi nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Em đứng lên cân thì cân em chứ đâu phải cân xô! Xuống ngay! Boing!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo duỗi thẳng tắp như một cây cầu, đỡ bập bênh về lại thăng bằng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Không cái xô nào rơi ra ngoài. Mỗi khay vẫn hai cái: bốn chia hai bằng hai.",
+     "phepTinh": "4 : 2 = 2"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bé Dẻo ơi, giỏ còn hai cái cuối. Sáu cái chia đôi thì mỗi khay mấy cái?",
+     "phepTinh": "6 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt ba: một cái cho Dẻo em, một cái cho Dẻo. Giỏ trống trơn, cân thăng bằng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em ba cái, anh ba cái. Sáu chia hai bằng ba… bằng nhau thật!",
+     "phepTinh": "6 : 2 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Vụ một xử xong! Tòa dời sang vườn rau, nhân chứng Ông Rùa đang chờ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tòa dời sang vườn rau. Trên bãi cỏ có bốn tấm thớt gỗ nhỏ xếp thành một hàng."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Thưa… cháu thẩm phán… hôm qua… ông cho… hai anh em… bốn thanh sô-cô-la."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Rùa nói chậm ơi là chậm. Dẻo em ngáp một cái thật dài."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Ông dặn… mỗi thanh… bẻ đôi… theo rãnh giữa… mỗi đứa… một nửa."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Dậy đi em! Mời em đặt thanh sô-cô-la thứ nhất lên thớt."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, hai hàng, mỗi hàng bốn ô. Em sẽ bẻ lệch cho phần em to hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em bẻ thật mạnh. Rắc! Thanh sô-cô-la vẫn gãy đúng ngay rãnh giữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai nửa, mỗi nửa bốn ô. Tám chia hai bằng bốn!",
+     "phepTinh": "8 : 2 = 4"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để anh làm cái đòn cân. Tay anh duỗi thẳng qua hai nửa: dài bằng nhau tăm tắp!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Phản đối! Ơ… nhưng hai nửa bằng nhau thật. Em rút lại phản đối ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt thanh thứ hai lên thớt rồi bẻ đôi. Rắc!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cốm ơi, mười ô chia đôi, mỗi nửa năm ô. Mười chia hai bằng năm.",
+     "phepTinh": "10 : 2 = 5"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ ghi biên bản: thanh một bốn với bốn, thanh hai năm với năm. Ụt ịt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo đặt thanh thứ ba, chặt nhẹ một nhát tay cao su vào rãnh giữa. Rắc!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh sáu ô, em sáu ô. Mười hai chia hai bằng sáu.",
+     "phepTinh": "12 : 2 = 6"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Thanh cuối… là của ông… ông đặt… đây."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cốm ơi, thanh cuối có mười bốn ô. Chia đôi thì mỗi nửa mấy ô?",
+     "phepTinh": "14 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Rùa bẻ… thật… chậm. Cả vườn nín thở. Rắc!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông ơi, cháu đếm được mỗi nửa bảy ô ạ. Mười bốn chia hai bằng bảy!",
+     "phepTinh": "14 : 2 = 7"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sô-cô-la chia xong, nửa nào cũng bằng nhau. Còn vật chứng cuối: giỏ tất trên nhà cây!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tòa về lại nhà cây. Hai cái giá phơi dọc hai bên tường vẫn còn trống trơn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thưa chị thẩm phán, anh Dẻo có nhiều tất hơn em. Không công bằng ạ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Ghép tất thành từng đôi rồi phơi lên giá. Giá trái của Dẻo, giá phải của Dẻo em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay cao su của Dẻo vươn dài, phơi bốn đôi tất lên giá trái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em ghép tám chiếc tất bé tí thành bốn đôi, với tay phơi lên giá phải."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tất của em bé tí, nhưng mỗi giá đều có bốn đôi, tám chiếc. Bằng nhau nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mười sáu chiếc tất chia cho hai anh em, mỗi người tám chiếc. Mười sáu chia hai bằng tám!",
+     "phepTinh": "16 : 2 = 8"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, giống hôm cậu đếm giày từng đôi! Tám đôi, mỗi đôi hai chiếc: hai nhân tám bằng mười sáu.",
+     "phepTinh": "2 × 8 = 16"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đúng rồi! Mười sáu chiếc xếp thành tám đôi, mỗi đôi hai chiếc. Mười sáu chia tám bằng hai!",
+     "phepTinh": "16 : 8 = 2"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai người, mỗi người tám chiếc: tám nhân hai bằng mười sáu. Hai, tám, mười sáu là một nhà!",
+     "phepTinh": "8 × 2 = 16"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Phản đối! Ơ… em hết lí do phản đối rồi chị ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo vung tóc lò xo một cái. Boing! Đôi tất của Bé Dẻo bay lên giá phải."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thêm hai chiếc là mười tám chiếc, thành chín đôi. Mười tám chia hai bằng chín!",
+     "phepTinh": "18 : 2 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cởi đôi tất của mình, đem phơi nốt ô cuối của giá trái."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai mươi chiếc tất, mười đôi, đầy cả hai giá. Hai mươi chia hai bằng mười, hết cột!",
+     "phepTinh": "20 : 2 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, sao chia đôi cái gì cũng ra hai phần bằng nhau thế?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Vì chia đôi nghĩa là thế đấy em ạ! Ra vườn nghe tòa tuyên án nào."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống trên vườn rau. Cuốn vở ô li nằm trên bãi cỏ, Peppa ôm sổ biên bản đứng chờ."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Thư kí Peppa ơi, cậu đọc lại biên bản cho cả tòa nghe nhé!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Xô đồ chơi, sô-cô-la, tất: lần nào chia đôi cũng được hai phần bằng nhau. Ụt ịt!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cốm ơi, mình viết lại thành bảng chia hai nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai chia hai bằng một, bốn chia hai bằng hai, cứ thế đến hai mươi chia hai bằng mười.",
+     "phepTinh": "2 : 2 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chia hai đi ngược bảng nhân hai: hai nhân mười bằng hai mươi, nên hai mươi chia hai bằng mười.",
+     "phepTinh": "20 : 2 = 10"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Tòa tuyên án: chia đôi là hai phần bằng nhau. Không ai có phần to hơn!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em thua kiện rồi… Nhưng anh Dẻo ơi, chia bằng nhau thì chẳng ai phải buồn cả."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đúng thế! Mai mình chia cho ba người nhé, thêm cả Bé Dẻo nữa."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba đứa mình vừa đủ một đội thuyền! Mai ra bến cảng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba anh em Dẻo trượt dẹp lép vào vở ô li trên cỏ. Peppa ghi dòng cuối: Hết phiên tòa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 4 : 2 = ?",
+   "luaChon": [
+    "3",
+    "1",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Hai nhân mấy thì bằng bốn?",
+   "khen": "Đúng rồi! Bốn chia hai bằng hai."
+  },
+  {
+   "cauHoi": "Có hai mươi cái xô chia đều vào hai khay. Mỗi khay mấy cái xô?",
+   "luaChon": [
+    "10",
+    "20",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Chia lần lượt, mỗi khay một cái xô.",
+   "khen": "Giỏi lắm! Hai mươi chia hai bằng mười."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 2 × ? = 12",
+   "luaChon": [
+    "6",
+    "5",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Đếm thêm hai đến mười hai.",
+   "khen": "Đúng! Hai nhân sáu bằng mười hai, nên mười hai chia hai bằng sáu."
+  },
+  {
+   "cauHoi": "Có tám cái xô, mỗi khay hai cái xô. Được mấy khay?",
+   "luaChon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Cứ hai cái xô là một khay.",
+   "khen": "Đúng rồi! Tám chia hai bằng bốn."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 10 : 2 = 5",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: hai nhân năm bằng mấy?",
+   "khen": "Chính xác! Mười chia hai bằng năm."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy mười tám chia hai bằng mấy? 2 × 9 = 18",
+   "luaChon": [
+    "9",
+    "18",
+    "2"
+   ],
+   "dung": "9",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Mười tám chia hai bằng chín."
+  },
+  {
+   "cauHoi": "Từ mười sáu nhảy lùi, mỗi bước hai, về số không. Mấy bước?",
+   "luaChon": [
+    "9",
+    "7",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Mỗi bước bớt hai, đếm số bước.",
+   "khen": "Giỏi quá! Mười sáu chia hai bằng tám."
+  },
+  {
+   "cauHoi": "Mỗi khay hai cái xô. Có mấy khay?",
+   "luaChon": [
+    "7",
+    "8",
+    "6"
+   ],
+   "dung": "7",
+   "goiY": "Đếm số khay.",
+   "khen": "Đúng rồi! Mười bốn chia hai bằng bảy.",
+   "hinh": {
+    "item": "🪣",
+    "each": 2,
+    "groups": 7,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 2 × ? = 6",
+   "luaChon": [
+    "3",
+    "4",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Đếm thêm hai đến sáu.",
+   "khen": "Đúng! Hai nhân ba bằng sáu, nên sáu chia hai bằng ba."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng một?",
+   "luaChon": [
+    "4 : 2",
+    "2 : 1",
+    "2 : 2"
+   ],
+   "dung": "2 : 2",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Hai chia hai bằng một."
+  }
+ ]
+}

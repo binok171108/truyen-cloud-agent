@@ -1,0 +1,535 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd01",
+ "so": 1,
+ "ten": "Vua Tí Hon chia cho một",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey Cat"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau tiệc trăm ngày, cuốn vở ô li trên sàn phòng Cốm rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra trước. Bộp, bộp! Dẻo em và Bé Dẻo rơi theo."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, hôm nay là ngày đầu tiên em ra khỏi vở. Em muốn làm vua một ngày!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Được thôi! Chị gấp cho em một cái vương miện giấy nè."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ta là Vua Tí Hon! Lệnh thứ nhất của ta: cái gì cũng chia cho một người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chia cho một người à? Thế người đó là ai hả em?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Là ta chứ còn ai nữa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chia là chia thành các phần bằng nhau. Chia cho một thì chỉ có đúng một phần thôi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tâu bệ hạ, tiệc mừng vua đã dọn ở phòng tiệc. Dẻo xin làm thảm đỏ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nằm dẹp lép như tấm thảm. Vua Tí Hon ưỡn ngực, bước đi thật oai."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phòng tiệc treo đầy cờ. Cakey bưng ra một khay sáu chiếc bánh nướng nhỏ thơm phức."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Tâu bệ hạ, bánh chín rồi ạ. Bệ hạ muốn chia thế nào?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh chia vòng nhé: một cái cho em, một cái cho chị Cốm, một cái cho Cakey…"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Không được! Lệnh vua: chia cho một người thôi. Ba khay trên bàn đều là của ta!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Món thứ nhất: một chiếc bánh. Tay cao su của Dẻo vươn dài, đặt bánh vào khay đầu của vua."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một chiếc bánh chia cho một người, người đó được một chiếc. Một chia một bằng một!",
+     "phepTinh": "1 : 1 = 1"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Tí Hon nhón chân mãi vẫn không thấy mặt bàn. Bé quá! Vua bật lò xo lên xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Món thứ hai: hai chiếc bánh. Tay Dẻo chuyền từng chiếc vào khay thứ hai."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Hai chiếc bánh mà chỉ có một phần, phần của bệ hạ. Hai chia một bằng hai ạ!",
+     "phepTinh": "2 : 1 = 2"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, chia cho một thì chẳng ai được chia cùng ai cả!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Món thứ ba: ba chiếc bánh cuối cùng. Khay của Cakey trống trơn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba chiếc bánh chia cho một người, ta được cả ba! Ba chia một bằng ba!",
+     "phepTinh": "3 : 1 = 3"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Bệ hạ ăn hết sáu chiếc một mình ạ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một người nhận hết thì phải ôm hết đấy, bệ hạ. Giờ ra ga, lên tàu hoàng gia nào!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở ga, đoàn tàu hoàng gia chờ sẵn. Trên sàn có bảy phong bì trống xếp thành một hàng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chị là thư kí của vua. Chị có bốn vé tàu, mỗi phong bì bỏ một vé. Cần mấy phong bì?",
+     "phepTinh": "4 : 1 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Tí Hon chạy dọc hàng, nhét vào mỗi phong bì một vé: một, hai, ba, bốn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn vé, mỗi phong bì một vé, vừa đủ bốn phong bì. Bốn chia một bằng bốn!",
+     "phepTinh": "4 : 1 = 4"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn vé này em mời ai thế?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mời ta! Ta ngồi toa một, rồi toa hai, rồi toa ba, rồi toa bốn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua đòi thêm một vé nữa, để có một toa riêng mà ngủ trưa."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm vé, mỗi phong bì một vé, thành năm phong bì. Năm chia một bằng năm.",
+     "phepTinh": "5 : 1 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi thêm một vé nữa, cho một toa riêng để ăn bánh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu vé, sáu phong bì, phong bì nào cũng ghi tên em. Sáu chia một bằng sáu!",
+     "phepTinh": "6 : 1 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vé cuối cùng cho một toa riêng để chơi bi. Cả bảy phong bì đều gửi Vua Tí Hon."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bảy vé, mỗi phong bì một vé, thành bảy phong bì. Bảy chia một bằng bảy.",
+     "phepTinh": "7 : 1 = 7"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bốn, năm, sáu, bảy, đem chia cho một thì số nào cũng giữ nguyên!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy toa mà chỉ có một hành khách bé xíu. Em không thấy buồn à?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tàu sắp dừng ở cửa hàng đồ chơi của Pandy. Mình đi theo vua thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu dừng trước cửa hàng đồ chơi. Pandy vẫy tay, ba cái khay trống nằm sẵn trên sàn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chào em! Anh có quà mừng vua đây: bi ve, bi ve và bi ve!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tám viên bi, chia cho một vị vua. Vua được mấy viên nào?",
+     "phepTinh": "8 : 1 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám! Lệnh vua rồi: chia cho một thì giữ nguyên, khỏi cần đếm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy đổ từng viên vào khay đầu. Lóc cóc, lóc cóc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đếm thử nhé: đúng tám viên! Tám chia một bằng tám, vì một nhân tám bằng tám.",
+     "phepTinh": "8 : 1 = 8"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Còn đây là chín viên, chia cho một vị…"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chín! Ta nói trước khi anh nói hết câu rồi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy lại đổ bi. Lóc cóc lóc cóc, chín viên nằm gọn trong khay giữa."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chín viên mà chỉ có một phần. Chín chia một bằng chín.",
+     "phepTinh": "9 : 1 = 9"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Quà của ta, ta tự bê hết! Không ai được giúp!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Tí Hon cố nhấc khay chín viên. Nặng quá! Ạch! Vua bẹp dí như cái bánh tráng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Để chị cứu em! Tóc lò xo của chị bật một cái là xong!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bi không rơi viên nào. Tám chia một vẫn là tám, chín chia một vẫn là chín.",
+     "phepTinh": "9 : 1 = 9"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, một mình bê hết mệt quá. Mà chẳng ai chơi cùng em cả."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Khay cuối có mười viên. Chia cho một người thì sao hả em?",
+     "phepTinh": "10 : 1 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy đổ mười viên bi vào khay cuối, thành hai hàng, mỗi hàng năm viên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mười chia một bằng mười, hết cột rồi! Một người được hết, vì một nhân mười bằng mười.",
+     "phepTinh": "10 : 1 = 10"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chia cho một là một người ôm hết đấy em. Ra sân cát, mình nghĩ cách khác nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở sân cát, Vua Tí Hon ngồi phịch xuống. Vương miện giấy lệch hẳn sang một bên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dẻo em ơi, hôm nay em tìm ra một luật hay lắm. Viết lên cát thành bảng chia một nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một chia một bằng một, hai chia một bằng hai, cứ thế đến mười chia một bằng mười.",
+     "phepTinh": "1 : 1 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Số nào chia cho một cũng giữ nguyên, Cốm ạ. Ngược với bảng nhân một hôm bánh của Cô đấy!",
+     "phepTinh": "10 : 1 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Làm vua một mình chán lắm. Em không muốn chia cho một nữa đâu!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Thế thì chia cho nhiều bạn hơn! Bắt đầu từ hai người nhé?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, mai mình chia bi với nhau nhé. Nhưng phần em phải to hơn!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chia đôi thì hai phần phải bằng nhau chứ! Ai phân xử cho hai anh em đây?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba anh em Dẻo trượt dẹp lép vào vở ô li trên cát. Cốm vẫy tay: Hẹn mai nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 8 : 1 = ?",
+   "luaChon": [
+    "8",
+    "7",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Một nhân mấy thì bằng tám?",
+   "khen": "Đúng rồi! Tám chia một bằng tám."
+  },
+  {
+   "cauHoi": "Có bốn chiếc bánh chia đều vào một khay. Mỗi khay mấy chiếc bánh?",
+   "luaChon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Chia lần lượt, mỗi khay một chiếc bánh.",
+   "khen": "Giỏi lắm! Bốn chia một bằng bốn."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 1 × ? = 3",
+   "luaChon": [
+    "4",
+    "2",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Đếm thêm một đến ba.",
+   "khen": "Đúng! Một nhân ba bằng ba, nên ba chia một bằng ba."
+  },
+  {
+   "cauHoi": "Có chín chiếc bánh, mỗi khay một chiếc bánh. Được mấy khay?",
+   "luaChon": [
+    "8",
+    "9",
+    "10"
+   ],
+   "dung": "9",
+   "goiY": "Cứ một chiếc bánh là một khay.",
+   "khen": "Đúng rồi! Chín chia một bằng chín."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 7 : 1 = 6",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Thử lại: một nhân sáu bằng mấy?",
+   "khen": "Đúng là sai rồi! 7 : 1 = 7. Bảy chia một bằng bảy."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy năm chia một bằng mấy? 1 × 5 = 5",
+   "luaChon": [
+    "5",
+    "7",
+    "1"
+   ],
+   "dung": "5",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Năm chia một bằng năm."
+  },
+  {
+   "cauHoi": "Từ mười nhảy lùi, mỗi bước một, về số không. Mấy bước?",
+   "luaChon": [
+    "11",
+    "9",
+    "10"
+   ],
+   "dung": "10",
+   "goiY": "Mỗi bước bớt một, đếm số bước.",
+   "khen": "Giỏi quá! Mười chia một bằng mười."
+  },
+  {
+   "cauHoi": "Mỗi khay một chiếc bánh. Có mấy khay?",
+   "luaChon": [
+    "3",
+    "1",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Đếm số khay.",
+   "khen": "Đúng rồi! Hai chia một bằng hai.",
+   "hinh": {
+    "item": "🧁",
+    "each": 1,
+    "groups": 2,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 1 × ? = 1",
+   "luaChon": [
+    "3",
+    "2",
+    "1"
+   ],
+   "dung": "1",
+   "goiY": "Đếm thêm một đến một.",
+   "khen": "Đúng! Một nhân một bằng một, nên một chia một bằng một."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng sáu?",
+   "luaChon": [
+    "6 : 1",
+    "7 : 1",
+    "5 : 1"
+   ],
+   "dung": "6 : 1",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Sáu chia một bằng sáu."
+  }
+ ]
+}

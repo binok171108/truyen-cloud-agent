@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn13",
+ "so": 13,
+ "ten": "Khi Bạn Bè Cãi Nhau",
+ "ghiChuNguon": "Chương kỹ năng ứng xử (bạn bè cãi nhau: nghe từng bạn, hỏi bạn thấy thế nào, cùng tìm cách): không có sự thật sức khoẻ/an toàn. Tham khảo đã mở 27/11: PBS KIDS for Parents \"5 Strategies to Help Kids Resolve Conflict\" https://www.pbs.org/parents/thrive/5-strategies-to-help-kids-resolve-conflict (lắng nghe và thấu cảm giúp trẻ thấy được hiểu; tìm cách giải quyết hợp cho cả hai bạn). Kính Lúp chỉ soi khối dưới cùng, không phán ai có lỗi; không ai bị mắng; hai bạn tự xin lỗi nhau.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tháp khối đổ rồi!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ Bảy, Cốm sang nhà Gabby chơi. Ở Phòng khách, Gabby và Pandy đang xếp một tháp khối thật cao."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thêm một khối nữa là tháp cao nhất nhà luôn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby đặt khối cuối cùng lên đỉnh. Tháp lắc lư… rồi đổ ụp xuống thảm."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tại Gabby đấy! Cậu xếp cao quá!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Không phải! Tại Pandy chạm vào tháp!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn quay lưng lại với nhau, mặt phụng phịu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: vì sao tháp đổ, vì sao hai bạn giận nhau?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khối xếp đổ tung khắp thảm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hừm! Tớ đang giận đấy."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ không cố ý mà…"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nghe từng bạn một",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie chạy vào, tay cầm Sổ Manh Mối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình nghe từng bạn một nhé. Bạn này nói xong, bạn kia mới nói."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Gabby ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ buồn lắm. Tớ muốn tháp thật cao để khoe cả nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy định nói chen vào. Cốm khẽ giơ tay: chờ Gabby nói xong đã."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby muốn tháp thật cao, đúng không?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đúng rồi. Cảm ơn cậu đã nghe tớ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy thế nào?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ muốn tháp thật cao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khối xếp nằm lộn xộn."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đến lượt Pandy",
+   "loi": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Pandy ơi, còn cậu thấy thế nào?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ cũng buồn. Tớ bảo đặt khối to ở dưới cho chắc, mà Gabby không nghe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pandy muốn tháp thật chắc, đúng không?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đúng! Tớ không cố ý làm đổ đâu."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Khối nằm dưới cùng là một khối bé xíu."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hai bạn tự nói với nhau đã."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghe cả hai bạn mới biết chuyện đầy đủ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ muốn tháp thật chắc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khối dưới cùng bé xíu."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ai thắng, ai thua?",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vậy là Pandy đúng, tớ sai à? Thôi, tớ không chơi nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby khoanh tay, quay mặt đi. Pandy cũng cúi mặt, im lặng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không phải ai thắng ai thua đâu. Hai cậu đều muốn một cái tháp đẹp mà."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Gabby muốn tháp cao. Pandy muốn tháp chắc. Mình làm tháp vừa cao vừa chắc nhé?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ừ nhỉ… Pandy ơi, tớ xin lỗi vì đã không nghe cậu."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ cũng xin lỗi vì đã nói tại cậu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hết giận rồi! Giờ mình cùng xếp lại nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ xin lỗi cậu nhé."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Mình làm lành nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Vừa cao vừa chắc!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tháp vừa cao vừa chắc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy đặt những khối to ở dưới. Gabby xếp những khối nhỏ lên trên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tháp mới cao gần bằng Gabby mà vẫn đứng thật vững."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hai đứa cùng làm, tháp đẹp hơn hẳn!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nghe từng bạn, hỏi bạn thấy thế nào, rồi cùng tìm cách. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối: hai bạn đã làm lành."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Nghe cả hai bạn, rồi cùng tìm cách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay khẽ về phía Phòng nhạc."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tháp này vững ghê!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Khối to ở dưới nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Làm lành vui ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hai bạn cãi nhau, con làm gì?",
+   "luaChon": [
+    "Nghe từng bạn",
+    "Bênh một bạn",
+    "Bỏ đi chỗ khác"
+   ],
+   "dung": "Nghe từng bạn",
+   "goiY": "Cốm đã làm gì?",
+   "khen": "Đúng rồi! Nghe từng bạn một."
+  },
+  {
+   "cauHoi": "Muốn biết bạn buồn gì, con hỏi gì?",
+   "luaChon": [
+    "Cậu thấy thế nào?",
+    "Tại cậu đấy!",
+    "Thôi kệ cậu"
+   ],
+   "dung": "Cậu thấy thế nào?",
+   "goiY": "Doozie hay hỏi gì?",
+   "khen": "Giỏi quá! Hỏi bạn thấy thế nào."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Tháp Khối!"
+}

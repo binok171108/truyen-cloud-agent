@@ -1,0 +1,361 @@
+{
+ "truyen": "traidat",
+ "chuong": "td02",
+ "so": 2,
+ "ten": "Đám mây bụi khổng lồ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 4,6 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Cánh cổng đưa cả nhóm tới một nơi tối đen, đầy sao."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng hồ chỉ: cách đây khoảng bốn tỉ sáu trăm triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, Trái Đất đâu rồi? Tớ chẳng thấy gì cả!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa có Trái Đất đâu, Cốm ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc này, ngay cả Mặt Trời cũng chưa có."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy mình đang ở giữa vũ trụ trống rỗng hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không trống đâu. Nhìn kìa, có một đám mây khổng lồ đang trôi tới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xa xa, một đám mây khí và bụi lấp lánh hiện ra."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đám mây này xoay tròn như chong chóng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian đậu lơ lửng giữa các vì sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vũ trụ rộng mênh mông, đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đám mây khí và bụi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến gần hơn, đám mây thật là khổng lồ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là đám mây khí và bụi của vũ trụ, rộng mênh mông luôn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nó đang xoay tròn kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi. Đám mây xoay thật chậm, và càng xoay càng dồn lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xoay mãi như thế, đám mây có chóng mặt không, Doraemon ơi?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ha ha, khí và bụi thì đâu biết chóng mặt, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Rồi sau đó thì sao hả Doraemon? Đám mây sẽ thành gì?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khí và bụi xoay vòng, rộng mênh mông."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xoay xoay, tớ nhìn mà hoa cả mắt!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng biết xoay vòng nè!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mặt Trời ra đời",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Phần giữa đám mây dồn lại, nén chặt, và nóng lên thật nhiều."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi bùng lên một quả cầu sáng rực rỡ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Mặt Trời mới sinh! Mặt Trời là một ngôi sao đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một ngôi sao ư? Cốm ơi, đó là họ hàng của tớ! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, họ hàng của cậu to thật đấy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nó vừa to vừa nóng, nhưng nhìn từ đây đẹp thật!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt Trời là họ hàng của tớ đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ chỉ là ngôi sao nhỏ xíu thôi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mặt Trời là ngôi sao gần Trái Đất nhất."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bụi vón thành đá",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Quanh Mặt Trời còn rất nhiều bụi và những hạt sỏi nhỏ xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Những hạt bé tí này làm gì được hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chúng va vào nhau, dính lại với nhau, rồi lớn dần lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt bụi dính thành sỏi, sỏi dính thành những tảng đá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống nặn đất sét ấy, Cốm ơi: nặn mãi thì thành khối to."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ừ, nhỏ nhỏ góp lại thành to to! Tớ hiểu rồi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Những tảng đá lớn dần thành các quả cầu khổng lồ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là các hành tinh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá nhỏ dính lại thành đá lớn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt Trời đứng giữa cho cả nhà sưởi ấm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bụi sao lấp lánh nè!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trái Đất ra đời",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sau thật lâu, các hành tinh cứ thế quay quanh Mặt Trời."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn quả cầu này kìa. Sau này, nó sẽ thành Trái Đất xanh của chúng mình đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đẹp quá! Nhưng bây giờ nó còn bé xíu thôi nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất cũng quay quanh Mặt Trời, giống tớ quay quanh Cốm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy là Trái Đất sinh ra từ khí và bụi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Mặt Trời là một ngôi sao. Trái Đất sinh ra từ khí và bụi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giỏi lắm! Giờ mình tới xem Trái Đất lúc mới sinh nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Quả cầu này sau sẽ thành Trái Đất xanh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mặt Trời là một ngôi sao, tớ nhớ rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sau này Trái Đất sẽ xanh đẹp lắm!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Mặt Trời là gì?",
+   "luaChon": [
+    "Một ngôi sao",
+    "Một hành tinh",
+    "Một đám mây"
+   ],
+   "dung": "Một ngôi sao",
+   "goiY": "Sao Ước nói Mặt Trời là họ hàng của nó.",
+   "khen": "Đúng rồi! Mặt Trời là một ngôi sao."
+  },
+  {
+   "cauHoi": "Trái Đất sinh ra từ gì?",
+   "luaChon": [
+    "Khí và bụi",
+    "Nước và cá",
+    "Kẹo và bánh"
+   ],
+   "dung": "Khí và bụi",
+   "goiY": "Doraemon bảo đám mây khổng lồ gồm khí và gì nữa?",
+   "khen": "Giỏi quá! Trái Đất sinh ra từ khí và bụi."
+  },
+  {
+   "cauHoi": "Đám mây bụi lúc đầu làm gì?",
+   "luaChon": [
+    "Xoay tròn",
+    "Đứng yên",
+    "Chạy thẳng"
+   ],
+   "dung": "Xoay tròn",
+   "goiY": "Sao Ước thấy nó giống chiếc chong chóng.",
+   "khen": "Chính xác! Đám mây xoay chậm rãi rồi dồn lại."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đám mây bụi khổng lồ!"
+}

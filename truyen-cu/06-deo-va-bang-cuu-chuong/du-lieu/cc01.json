@@ -1,0 +1,346 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc01",
+ "so": 1,
+ "ten": "Bánh của Mẹ và bạn Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay Cốm ngồi học bảng cửu chương. Nhiều số quá, Cốm nhìn trang vở mà thở dài."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, bảng nhân khó quá! Tớ chẳng nhớ nổi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng các ô li trên trang vở sáng lên. Một chú người đen nhảy vọt ra, bộp xuống sàn!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Cốm! Tớ là Dẻo. Tớ sống trong ô li vở của cậu đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, tay cậu mềm như sợi mì vậy à?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mềm lắm! Mai tớ giúp cậu học phép nhân, bằng những thứ thật trong nhà nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau, Mẹ nướng mấy chiếc bánh quy to thơm phức. Trên bàn có ba cái đĩa trống."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, giúp Mẹ xếp bánh nhé. Mỗi đĩa một chiếc thôi con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con đặt một chiếc vào đĩa đầu tiên ạ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ đặt đĩa giữa! Tay tớ với tới tận đây."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn đĩa cuối, cô đặt nốt nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba đĩa, đĩa nào cũng có một chiếc bánh. Ba nhóm bằng nhau!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhìn đĩa bánh, bụng kêu ọc ọc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay cao su thật dài, nhón chiếc bánh ở đĩa cuối. Măm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ kìa Dẻo! Đĩa này trống trơn rồi. Các đĩa không bằng nhau nữa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ối, tớ xin lỗi! Tớ xin thêm một chiếc, đặt lại ngay đây."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giờ mình đếm xem có bao nhiêu chiếc bánh nhé. Đếm theo từng đĩa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đĩa thứ nhất: một chiếc."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đĩa thứ hai: thêm một chiếc, là hai."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đĩa thứ ba: thêm một chiếc nữa, là ba!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, một cộng một cộng một bằng ba đấy.",
+     "phepTinh": "1 + 1 + 1 = 3"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba nhóm, mỗi nhóm một chiếc. Viết gọn là một nhân ba bằng ba: lấy một, ba lần.",
+     "phepTinh": "1 × 3 = 3"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, tớ hiểu rồi! Nhân là cộng những nhóm bằng nhau!",
+     "phepTinh": "1 × 3 = 3"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều nay các bạn của Cốm đến chơi. Cốm muốn tặng mỗi bạn một chậu hoa. Ngoài vườn có mười chậu đất trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, mình cắm vào mỗi chậu một bông hoa nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cắm chậu đầu tiên. Một chậu có một bông: một nhân một bằng một.",
+     "phepTinh": "1 × 1 = 1"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo cắm tiếp chậu thứ hai, rồi chậu thứ ba. Một nhân hai bằng hai. Một nhân ba bằng ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo ơi, nhanh lên! Các bạn sắp đến rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai tay cao su của Dẻo vung ra như sợi mì, cắm hoa vào bảy chậu còn lại. Vèo vèo!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười chậu, mỗi chậu một bông. Một nhân mười bằng mười!",
+     "phepTinh": "1 × 10 = 10"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, một nhân số nào cũng bằng chính số đó. Dễ ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, Cốm ghi vào vở: nhân là cộng những nhóm bằng nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Dẻo nhé! Mai cậu lại ra chơi chứ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chắc chắn rồi! Mai mình học bảng hai, bằng đôi dép của cậu đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở. Cái lò xo trên đầu còn vẫy vẫy chào."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 1 × 10 = ?",
+   "luaChon": [
+    "9",
+    "10",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Lấy một, mười lần.",
+   "khen": "Đúng rồi! Một nhân mười bằng mười."
+  },
+  {
+   "cauHoi": "Có bảy đĩa, mỗi đĩa một chiếc bánh. Tất cả mấy chiếc bánh?",
+   "luaChon": [
+    "6",
+    "8",
+    "7"
+   ],
+   "dung": "7",
+   "goiY": "Một nhân bảy.",
+   "khen": "Giỏi lắm! Một nhân bảy bằng bảy."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 1 × ? = 3",
+   "luaChon": [
+    "3",
+    "2",
+    "4"
+   ],
+   "dung": "3",
+   "goiY": "Lấy một mấy lần thì được ba?",
+   "khen": "Đúng! Một nhân ba bằng ba."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 1 + 1 + 1 + 1 + 1 + 1",
+   "luaChon": [
+    "6 × 6",
+    "1 × 6",
+    "1 × 7"
+   ],
+   "dung": "1 × 6",
+   "goiY": "Có mấy số một cộng với nhau?",
+   "khen": "Đúng rồi! Lấy một, sáu lần. Một nhân sáu bằng sáu."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 1 × 8 = 10",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại một nhân tám xem nào.",
+   "khen": "Đúng là sai rồi! 1 × 8 = 8. Một nhân tám bằng tám."
+  },
+  {
+   "cauHoi": "Đếm thêm một: số tiếp theo là? 6, 7, 8, ?",
+   "luaChon": [
+    "9",
+    "10",
+    "8"
+   ],
+   "dung": "9",
+   "goiY": "Lấy số cuối cộng thêm một.",
+   "khen": "Đúng rồi! Một nhân chín bằng chín."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 5?",
+   "luaChon": [
+    "1 × 4",
+    "1 × 6",
+    "1 × 5"
+   ],
+   "dung": "1 × 5",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Một nhân năm bằng năm."
+  },
+  {
+   "cauHoi": "Có hai chậu, mỗi chậu một bông hoa. Tất cả mấy bông hoa?",
+   "luaChon": [
+    "1",
+    "3",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Một nhân hai.",
+   "khen": "Giỏi lắm! Một nhân hai bằng hai."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 1 × ? = 4",
+   "luaChon": [
+    "5",
+    "4",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Lấy một mấy lần thì được bốn?",
+   "khen": "Đúng! Một nhân bốn bằng bốn."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 1 × 1  ?  1 × 5",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "1 × 1 = 1. Còn 1 × 5?",
+   "khen": "Đúng rồi! 1 < 5."
+  }
+ ]
+}

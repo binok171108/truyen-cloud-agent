@@ -1,0 +1,320 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct20",
+ "so": 20,
+ "ten": "Dây Cáp Tủy Sống",
+ "ghiChuNguon": "KidsHealth \"All About the Brain & Nervous System\" (tủy sống chạy từ não xuống dọc lưng; dây thần kinh đưa tin nhắn qua lại giữa não và cơ thể); SGK TNXH 3 bài Cơ quan thần kinh (não, tủy sống, dây thần kinh; tủy sống được bảo vệ trong cột sống); NHS \"Physical activity guidelines for children\" (ngồi lâu thì xen vận động). Tê chân khi ngồi đè lâu: vận động thì hết. Không số liệu.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chân tê như kiến bò",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Phòng Thí Nghiệm AI trên Đảo Khởi Đầu, đậu trên bàn của Robot Bin."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Cốm xem này! Bó dây cáp này nối đầu tớ với tay, với chân đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngồi xếp bằng, lưng cong như con tôm, chơi máy tính bảng đã lâu lắm rồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, chân tớ tê rần như kiến bò! Ngón chân chẳng chịu ngọ nguậy nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Người cũng có dây cáp đó, Robot Bin! Doraemon ơi, mình vào xem dây cáp của Nobita nhé!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Người cũng có dây cáp à? Cho tớ đi cùng với!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Dây xanh, dây cam, dây vàng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chân tớ rần rần quá!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Chào Cốm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dây cáp chính",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngáp một cái. Tàu Hạt Đậu bay vào miệng, rồi lượn tới một đường hầm dài sau lưng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là ống xương sống. Các đốt xương xếp chồng lên nhau như một chuỗi hạt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa đường hầm có một sợi cáp to, mềm, sáng lấp lánh, chạy từ trên đầu xuống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là tủy sống, dây cáp chính nối não với cả cơ thể."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Giống hệt dây cáp của tớ! Nhưng dây của Nobita mềm hơn nhiều!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vì sao dây cáp phải nằm trong ống xương vậy, Doraemon?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tủy sống là dây cáp chính!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Dây này mềm ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đốt xương như chuỗi hạt!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tin nhắn chạy vút",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì xương cứng như chiếc ống bọc, giữ cho dây cáp mềm luôn an toàn đấy, Sao Ước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ tủy sống tỏa ra rất nhiều dây nhỏ, chạy tới từng ngón tay, ngón chân."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là dây thần kinh. Não gửi tin nhắn xuống tủy sống, rồi theo dây nhỏ tới đúng chỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Một tia sáng chạy dọc dây cáp, nhanh như chớp."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Tin nhắn chạy nhanh quá! Tớ chưa kịp đếm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tin nhắn chạy nhanh như chớp!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Tớ đếm lại nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dây nào cũng sáng lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Dẫn tin xuống ngón chân",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, dây xuống chân Nobita sáng yếu quá! Tin nhắn đi chậm rì!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ngồi đè lên chân lâu quá, nên tin nhắn khó đi qua. Vì thế chân tê như kiến bò."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu duỗi chân ra, đứng dậy đi lại một chút nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ duỗi chân, đứng dậy rồi. Rần rần… nhưng đỡ dần rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Tia sáng chạy từ não xuống tủy sống, rẽ vào dây chân, tới tận ngón chân."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Tin nhắn tới nơi rồi! Ngón chân Nobita ngọ nguậy kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Rẽ xuống dây chân nào!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đi lại quanh phòng đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tia sáng về đích rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ngồi thẳng, đội mũ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trong Phòng Thí Nghiệm AI."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chân tớ hết tê rồi! Từ nay tớ ngồi thẳng lưng, chơi một lúc lại đứng dậy."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Lát đạp xe về, Nobita đội mũ bảo hiểm này nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, ngồi thẳng giúp giữ gìn xương sống. Đội mũ bảo hiểm giúp giữ an toàn cho não."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Não nhắn tin qua tủy sống. Ngồi thẳng lưng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đồi Máy Sao."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mũ vừa khít đầu tớ!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Lưng thẳng tắp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng ngồi thẳng nè!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Dây cáp chính trong lưng là gì?",
+   "luaChon": [
+    "Tủy sống",
+    "Ruột non",
+    "Mạch máu"
+   ],
+   "dung": "Tủy sống",
+   "goiY": "Chạy trong ống xương sống.",
+   "khen": "Đúng rồi! Tủy sống nối não với cơ thể."
+  },
+  {
+   "cauHoi": "Ngồi lâu bị tê chân, em làm gì?",
+   "luaChon": [
+    "Duỗi chân, đi lại",
+    "Ngồi đè thêm",
+    "Ngủ luôn"
+   ],
+   "dung": "Duỗi chân, đi lại",
+   "goiY": "Nobita làm gì qua bộ đàm?",
+   "khen": "Giỏi quá! Vận động là tin nhắn chạy lại."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Dây cáp tủy sống!"
+}

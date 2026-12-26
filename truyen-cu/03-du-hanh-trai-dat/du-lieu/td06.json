@@ -1,0 +1,328 @@
+{
+ "truyen": "traidat",
+ "chuong": "td06",
+ "so": 6,
+ "ten": "Sự sống đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 3,5 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc máy thời gian đáp xuống đáy một vùng biển nông, nắng xuyên qua nước lung linh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mọi người nhìn đồng hồ nhé. Hôm nay mình ở cách đây khoảng ba tỉ rưỡi năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ở đây có những chú cá bơi không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa đâu, Cốm. Lúc này chưa có cá, chưa có cây, cũng chưa có con thú nào cả."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy trong biển có gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có những sinh vật bé xíu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bé đến mức mắt thường không nhìn thấy được."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bé xíu như vậy thì tớ nhìn bằng cách nào?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng lo, Nobita. Tớ có kính hiển vi bỏ túi đây rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả nhóm vẫn ở trong bong bóng, không ướt đâu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hòn đá nằm im dưới đáy biển rất lâu rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước biển lấp lánh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhìn qua kính hiển vi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita đặt mắt lên kính, còn Doraemon chiếu hình phóng to lên một màn tròn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, có những chấm nhỏ xíu đang bơi lung tung này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, cậu thấy không? Nhiều chấm nhỏ quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thấy rồi! Chúng nhỏ xíu mà bơi vui ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là vi khuẩn, một trong những sinh vật sống đầu tiên của Trái Đất đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi con vi khuẩn to bao nhiêu vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhỏ xíu lắm, Cốm ạ. Mỗi con chỉ là một tế bào, bé tí tẹo."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả cơ thể của bạn ấy gói gọn trong đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thì ra sự sống bắt đầu từ những bạn nhỏ xíu thế này."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hình phóng to nhiều lần, ngoài đời nhỏ hơn hạt bụi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Kính của Doraemon thần kỳ thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Các bạn nhỏ xíu đang nhảy múa!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Vi khuẩn chia đôi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chấm nhỏ nào cũng bận rộn. Cốm chăm chú nhìn một bạn vi khuẩn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn vi khuẩn này đang dài ra. Bạn ấy làm gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy đang lớn lên đấy, Cốm ạ. Bạn ấy ăn những chất bổ trong nước biển."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ăn xong thì bạn ấy làm gì nữa hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy tự chia đôi. Một con thành hai con, hai con thành bốn con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giờ có hai bạn rồi này, Cốm ơi! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy vi khuẩn có thật nhiều bạn nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi. Cứ thế, biển có thêm thật nhiều vi khuẩn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chia đôi! Giống hai quả bóng dính nhau rồi tách ra!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vi khuẩn không có tay chân, vẫn biết ăn và lớn lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ chào các bạn vi khuẩn nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Dấu vết trong đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhìn quanh. Biển rộng mênh mông mà chưa thấy một chú cá nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, vậy chắc phải rất lâu nữa mới có cá phải không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Phải đợi thêm rất, rất lâu nữa, tới hàng tỉ năm cơ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, vì sao người ta biết chuyện xa xưa thế này?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học tìm thấy dấu vết của vi khuẩn trong những hòn đá rất xưa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hòn đá giữ bí mật giỏi thật đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita lấy vở ra, nắn nót viết một dòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Sự sống đầu tiên là vi khuẩn bé xíu trong biển."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá nhiều lớp như bánh kem, lớp nào cũng giữ chuyện xưa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ viết thật đẹp để cô giáo khen!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sự sống bé xíu mà giỏi ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Sự sống đầu tiên trên Trái Đất rất thế nào?",
+   "luaChon": [
+    "Nhỏ bé",
+    "Khổng lồ",
+    "To như cá"
+   ],
+   "dung": "Nhỏ bé",
+   "goiY": "Doraemon phải dùng kính hiển vi mới thấy.",
+   "khen": "Giỏi quá! Sự sống đầu tiên rất nhỏ bé, chỉ là vi khuẩn."
+  },
+  {
+   "cauHoi": "Vi khuẩn lớn lên rồi làm gì?",
+   "luaChon": [
+    "Chia đôi",
+    "Mọc cánh",
+    "Biến thành cá"
+   ],
+   "dung": "Chia đôi",
+   "goiY": "Một con thành hai con, nhớ không?",
+   "khen": "Đúng rồi! Vi khuẩn tự chia đôi để có thêm bạn."
+  },
+  {
+   "cauHoi": "Sự sống đầu tiên sống ở đâu?",
+   "luaChon": [
+    "Trong biển",
+    "Trên núi",
+    "Trong rừng"
+   ],
+   "dung": "Trong biển",
+   "goiY": "Máy thời gian đáp xuống đâu nhỉ?",
+   "khen": "Giỏi lắm! Sự sống đầu tiên bắt đầu từ biển."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Sự sống đầu tiên!"
+}

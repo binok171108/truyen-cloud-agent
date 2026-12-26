@@ -1,0 +1,343 @@
+{
+ "truyen": "visao",
+ "chuong": "vs16",
+ "so": 16,
+ "ten": "Một ngày trong tổ kiến",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy Paws"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bãi cỏ trước nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao rơi trên bãi cỏ trước nhà Gabby. Pandy làm rơi một mẩu bánh quy."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Cốm ơi, có bạn kiến tới rồi kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một con kiến thợ dùng râu chạm chạm vào vụn bánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, kiến chạm râu để làm gì?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Râu giúp kiến ngửi và sờ, Cốm ạ. Kiến đang xem đây có phải đồ ăn không."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Ơ, bạn ấy chạy đi mất rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy về tổ báo cho cả đàn đấy, Pandy. Chờ xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Bạn kiến bé mà khoẻ ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ngồi yên, đừng giẫm lên kiến nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh quy thơm quá, kiến thích là phải!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đường kiến trên bãi cỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lúc sau, cả hàng kiến kéo tới."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Doraemon ơi, sao các bạn kiến biết đường tới đây?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trên đường về, kiến đầu tiên để lại một vệt mùi trên mặt đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các bạn kiến khác ngửi vệt mùi đó mà đi theo, Pandy ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, có hòn sỏi chắn đường thì sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đàn kiến tìm lối khác đi vòng, vệt mùi cũng đổi theo lối mới."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vệt mùi như sợi chỉ dẫn đường! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Các bạn kiến đi thẳng hàng như xếp hàng vào lớp!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Pandy không ngửi thấy vệt mùi gì cả!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba, bốn, năm bạn kiến!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trong tổ kiến, ngồi trong bong bóng bảo vệ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bật Đèn pin thu nhỏ. Cả nhóm ngồi trong bong bóng bảo vệ, theo kiến xuống tổ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, trong tổ có nhiều đường hầm và căn phòng quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Phòng này nuôi trứng và kiến con, phòng kia cất đồ ăn, Cốm ạ."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Còn phòng có vụn xám kia là gì?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là phòng chứa rác. Kiến giữ tổ sạch lắm, Pandy ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vụn bánh to quá, nhiều kiến cùng khiêng, hoặc chia nhỏ ra mang về."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ nhìn thôi, không đụng vào các bạn kiến nhé! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đường hầm nối các phòng như hành lang nhà mình."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Trong tổ mát và tối quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ toả sáng soi đường cho cả nhóm!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Phòng trứng trong tổ kiến, trời sắp mưa",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Kiến lớn lên qua bốn chặng: trứng, ấu trùng, nhộng rồi thành kiến."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, kiến chúa ra lệnh cho cả đàn hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, Cốm. Kiến chúa chỉ đẻ trứng thôi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các bạn kiến làm việc chung nhờ mùi và chạm râu với nhau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng trên mặt đất, trời tối sầm, sắp mưa."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Ơ, các bạn kiến vội bịt cửa tổ, chuyển trứng đi kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kiến biết giữ nhà khô ráo đó! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trứng, ấu trùng, nhộng, kiến!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Kiến chuyển trứng nhanh thoăn thoắt!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ầm ầm, có tiếng sấm xa xa!"
+    }
+   ],
+   "phim": [
+    "phim/ep16-mot-ngay-trong-to-kien.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bãi cỏ trước nhà Gabby lúc chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm lớn lại như cũ, ngồi trên bãi cỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Kiến làm việc chung nhờ mùi và râu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng phá tổ kiến nhé, Cốm. Có loài kiến đốt đau lắm đấy."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Pandy nhớ rồi! Mình chỉ ngồi xa xem thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trời tối rồi. Trang sau ở phòng Pillow Cat, nơi các bạn ban đêm thức dậy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình con kiến đỏ!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy Paws",
+     "loi": "Pandy sẽ không làm rơi bánh nữa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mưa tạnh rồi, cỏ thơm quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Kiến tìm đường về bằng gì?",
+   "luaChon": [
+    "Vệt mùi",
+    "Bản đồ",
+    "Đèn pin"
+   ],
+   "dung": "Vệt mùi",
+   "goiY": "Kiến ngửi được nó trên mặt đất.",
+   "khen": "Giỏi quá! Kiến lần theo vệt mùi."
+  },
+  {
+   "cauHoi": "Kiến chúa làm việc gì?",
+   "luaChon": [
+    "Đẻ trứng",
+    "Ra lệnh cho đàn",
+    "Đi săn mồi"
+   ],
+   "dung": "Đẻ trứng",
+   "goiY": "Kiến chúa không ra lệnh đâu.",
+   "khen": "Đúng rồi! Kiến chúa chỉ đẻ trứng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Một ngày trong tổ kiến!"
+}

@@ -1,0 +1,348 @@
+{
+ "truyen": "visao",
+ "chuong": "vs13",
+ "so": 13,
+ "ten": "Sâu thành bướm, nòng nọc thành ếch",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "fairy",
+   "ten": "Kitty Fairy"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Khu vườn nhà Gabby, cạnh hoa hồng phát sáng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao rơi cạnh bông hoa hồng phát sáng trong Khu vườn nhà Gabby."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm ơi, nhìn chiếc lá này nè! Có mấy chấm vàng li ti."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Đó là trứng bướm đấy, Gabby. Bướm mẹ đẻ trứng trên lá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn trứng ếch thì nằm trong nước, có lớp thạch mềm bao quanh. Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kitty Fairy ơi, trứng nở ra có giống bố mẹ không?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Không giống chút nào, Cốm ạ! Mình cùng chờ xem nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Trứng bướm bé như hạt vừng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trứng ếch trong veo, có chấm đen ở giữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa hồng phát sáng đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Lá cây và ao nhỏ trong vườn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài ngày sau, trứng nở ra một con sâu xanh nhỏ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bạn sâu ăn lá nhiều quá! Bạn ấy lớn nhanh ghê."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Sâu lớn tới đâu thì lột lớp da cũ tới đó, nhiều lần lắm, Gabby ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới nước, trứng ếch nở ra những chú nòng nọc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nòng nọc có đuôi, bơi như con cá vậy!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Nòng nọc bơi bằng đuôi và thở bằng mang giống cá đấy, Cốm ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chẳng giống bố mẹ ếch tí nào! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn sâu gặm lá rồn rột!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bạn sâu ơi, ăn ngoan mau lớn nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nòng nọc vẫy đuôi tinh nghịch ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cành cây trong vườn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sâu ăn no, treo mình dưới cành rồi hoá thành con nhộng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Kitty Fairy ơi, nhộng đang ngủ à?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Không phải ngủ đâu, Gabby. Bên trong nhộng, cơ thể sâu đang đổi khác hoàn toàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi một ngày, nhộng tách ra. Một con bướm chui ra!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cánh bướm còn ướt và nhăn nheo kìa!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Bướm phải phơi cánh cho khô và cứng lại rồi mới bay được, Cốm ạ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Từ con sâu bò chậm thành bướm bay. Lạ quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lạ mà có thật đấy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Nhộng có viền vàng như đeo vòng cổ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bạn bướm ơi, cánh khô rồi bay nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cánh cam viền đen, đẹp như tranh!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bên ao có lá súng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên ao, nòng nọc cũng đang lớn lên từng ngày."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Nhìn này, nòng nọc mọc hai chân sau trước, rồi mới tới hai chân trước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kitty Fairy ơi, cái đuôi đi đâu mất rồi?"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Đuôi ngắn dần vì cơ thể thu đuôi lại để lớn, Cốm ạ."
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Ếch con có phổi để thở không khí, nên nhảy được lên bờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ếch con nhảy tót lên lá súng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chào bạn ếch con!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nòng nọc ở dưới nước, ếch con lên bờ! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ộp ộp! Ếch con nhảy giỏi ghê!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Lá súng là chiếc bè của ếch con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ đếm được bốn bậc lớn lên!"
+    }
+   ],
+   "phim": [
+    "phim/ep13-nhung-man-bien-hinh-buom-va-ech.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Khu vườn lúc hoàng hôn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, bướm đậu trên hoa, ếch con kêu ộp ộp bên ao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Có loài lớn lên bằng cách biến hình."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bướm lại đẻ trứng, ếch lại đẻ trứng. Thế là vòng mới bắt đầu!"
+    },
+    {
+     "ai": "fairy",
+     "ten": "Kitty Fairy",
+     "loi": "Ở Hồ sao ước còn nhiều nòng nọc lắm đấy, Cốm ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng trang sổ sau mắc ở Công viên, gần một tổ chim. Mình đi thôi! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bướm ơi, đừng bay vội nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình con bướm xinh quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trời hồng như má bạn Gabby!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nòng nọc lớn lên thành con gì?",
+   "luaChon": [
+    "Ếch",
+    "Cá",
+    "Bướm"
+   ],
+   "dung": "Ếch",
+   "goiY": "Con này kêu ộp ộp bên ao.",
+   "khen": "Giỏi quá! Nòng nọc thành ếch con."
+  },
+  {
+   "cauHoi": "Sâu thành bướm phải qua lúc nào?",
+   "luaChon": [
+    "Lúc làm nhộng",
+    "Lúc làm nòng nọc",
+    "Lúc làm hạt"
+   ],
+   "dung": "Lúc làm nhộng",
+   "goiY": "Sâu treo mình dưới cành.",
+   "khen": "Đúng rồi! Trong nhộng, sâu biến thành bướm."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Sâu thành bướm, nòng nọc thành ếch!"
+}

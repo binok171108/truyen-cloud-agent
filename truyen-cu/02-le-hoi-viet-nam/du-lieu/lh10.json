@@ -1,0 +1,411 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh10",
+ "so": 10,
+ "ten": "Giỗ Tổ Hùng Vương",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chân núi Nghĩa Lĩnh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hôm nay, Cốm theo Ba Mẹ lên núi Nghĩa Lĩnh ở Phú Thọ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình mang cả chậu thông theo cho nó ngắm núi nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, hôm nay là ngày gì vậy ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là mùng mười tháng Ba âm lịch, ngày Giỗ Tổ Hùng Vương."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giỗ Tổ là ngày giỗ của ai hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là ngày giỗ các vua Hùng, những người đã dựng nên nước Văn Lang."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Có một câu ca dao mà Ba vẫn hay đọc cho con nghe."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dù ai đi ngược về xuôi,"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhớ ngày Giỗ Tổ mùng mười tháng ba."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cổng đền cao ghê, mái cong cong!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cờ đỏ sao vàng bay phấp phới!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cây đại nở hoa trắng, thơm thoang thoảng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thông con lớn lên một chút rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Truyền thuyết bọc trăm trứng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên đường đi, Mẹ kể cho Cốm nghe truyền thuyết về nguồn cội của người Việt."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ngày xửa ngày xưa, có Lạc Long Quân và bà Âu Cơ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bà Âu Cơ sinh ra một cái bọc, trong bọc có một trăm quả trứng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Một trăm quả trứng nở ra một trăm người con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một trăm bạn nhỏ! Nhà đông vui ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rồi các người con đi đâu hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Năm mươi người theo cha xuống biển, năm mươi người theo mẹ lên núi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vì vậy, người Việt mình gọi nhau là \"đồng bào\"."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, đồng bào nghĩa là cùng chung một bọc!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cái bọc to ghê, quả trứng nào cũng tròn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tùng tùng! Trống đồng vang xa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cây đại toả bóng mát cả sân."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Leo bậc đá lên đền",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà bắt đầu leo những bậc đá dẫn lên đền."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, Cốm mỏi chân quá, Ba ơi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ bay nên chẳng mỏi chút nào, hi hi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Khu Đền Hùng có ba ngôi đền: đền Hạ, đền Trung và đền Thượng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mình cứ đi từng bước một, rồi sẽ đến nơi thôi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, Cốm sẽ cố gắng từng bước một!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm leo chậm thôi, nhưng không hề bỏ cuộc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn kìa, đền Hạ đẹp quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giỏi lắm! Đền Thượng còn ở trên cao nhất cơ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba… bảy bậc đá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đây là đền Hạ, mái ngói đỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá đại xào xạc như đang chào mình!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bánh chưng, bánh giầy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đền Trung, có một mâm bánh chưng, bánh giầy bày ngay ngắn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh chưng thì vuông, còn bánh giầy thì sao hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh giầy tròn tượng trưng cho trời, bánh chưng vuông tượng trưng cho đất."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Truyền thuyết kể rằng chàng Lang Liêu đã làm ra hai loại bánh này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh vuông là bánh trời, đúng không?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chưa đúng đâu. Bánh tròn mới là trời cơ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vua Hùng nếm thử, khen bánh của Lang Liêu ngon và ý nghĩa nhất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cũng dâng bánh lên các vua Hùng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt bánh lên mâm, lòng đầy biết ơn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh chưng vuông vắn, gói lá xanh."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mâm đỏ viền vàng để dâng lên vua Hùng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh giầy trắng tròn như trăng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đền Thượng trên đỉnh núi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lên đến đền Thượng, Cốm và Ba cùng thắp hương."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Năm 1954, Bác Hồ đã về thăm Đền Hùng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bác dặn: \"Các vua Hùng đã có công dựng nước,"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bác cháu ta phải cùng nhau giữ lấy nước.\""
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giữ nước cũng là yêu nước, và yêu nước bắt đầu từ những việc nhỏ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Năm 2012, UNESCO đã ghi danh tín ngưỡng thờ cúng Hùng Vương là di sản của nhân loại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhớ rồi: uống nước phải nhớ nguồn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối về, Cốm vẽ ngôi đền vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày 22 tháng 4 sắp tới là Ngày Trái Đất. Cốm sẽ trồng cây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đền Thượng nằm trên đỉnh núi cao nhất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kiệu này để rước lễ vật lên đền!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khói hương thơm, Cốm chắp tay vái."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Giỗ Tổ Hùng Vương vào ngày nào?",
+   "luaChon": [
+    "Mùng 10 tháng 3 âm lịch",
+    "Mùng 3 tháng 3",
+    "Rằm tháng 8"
+   ],
+   "dung": "Mùng 10 tháng 3 âm lịch",
+   "goiY": "Nhớ câu ca dao Ba đọc: \"Dù ai đi ngược về xuôi…\" Còn mùng ba tháng Ba là Tết Hàn Thực cơ!",
+   "khen": "Đúng rồi! Giỗ Tổ là mùng mười tháng Ba âm lịch."
+  },
+  {
+   "cauHoi": "Bọc trăm trứng nở ra những gì?",
+   "luaChon": [
+    "Trăm người con",
+    "Trăm chú chim",
+    "Trăm bông hoa"
+   ],
+   "dung": "Trăm người con",
+   "goiY": "Mẹ kể bà Âu Cơ sinh ra một cái bọc. Vì thế người Việt mình gọi nhau là \"đồng bào\".",
+   "khen": "Giỏi quá! Bọc trăm trứng nở ra trăm người con."
+  },
+  {
+   "cauHoi": "Bánh giầy tròn tượng trưng cho gì?",
+   "luaChon": [
+    "Trời",
+    "Đất",
+    "Biển"
+   ],
+   "dung": "Trời",
+   "goiY": "Sao Ước đoán nhầm bánh vuông là trời đó. Ba bảo bánh chưng vuông tượng trưng cho đất cơ!",
+   "khen": "Đúng rồi! Bánh giầy tròn tượng trưng cho trời."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đền Hùng, nhớ ngày Giỗ Tổ!"
+}

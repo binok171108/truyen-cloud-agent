@@ -1,0 +1,401 @@
+{
+ "truyen": "traidat",
+ "chuong": "td30",
+ "so": 30,
+ "ten": "Về nhà: dòng thời gian Trái Đất",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đường hầm thời gian, bay về hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian lao vào đường hầm sáng xanh. Lần này, kim đồng hồ quay về phía hôm nay."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trên đường về, mình cùng nhìn lại cả hành trình nhé! Đây là tháp xoắn thời gian."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chân tháp là chuyện xưa nhất, càng lên cao càng gần hôm nay. Trên đỉnh là Trái Đất của chúng mình."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ nhớ rồi! Đầu tiên là đám mây bụi khổng lồ, rồi Trái Đất nóng như lửa, rồi Mặt Trăng ra đời."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sau đó trời mưa rất lâu thành đại dương. Những bạn vi khuẩn bé xíu làm ra ôxy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rồi Trái Đất lạnh cóng như một quả cầu tuyết! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rồi biển đầy cá, rừng dương xỉ hoá thành than đá, khủng long đi khắp nơi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sau khủng long là các bạn thú, voi ma mút lông dày, và cuối cùng là loài người."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giỏi lắm! Tính từ đám mây bụi, cả hành trình dài khoảng bốn tỉ sáu trăm triệu năm đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trên đỉnh tháp là Trái Đất hôm nay đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Máy đang bay về phòng tớ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Mỗi vòng tháp một màu, đẹp ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Một ngày của Trái Đất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bật lại chiếc đồng hồ một ngày của Trái Đất, như hôm mới lên đường."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm nhớ không? Gói cả đời Trái Đất vào một ngày hai mươi bốn giờ. Nửa đêm là lúc Trái Đất ra đời."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khủng long xuất hiện lúc gần mười một giờ đêm, rồi biến mất lúc mười một giờ bốn mươi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn loài người chỉ có khoảng sáu giây cuối cùng thôi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế còn máy hơi nước đốt than đá thì sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy hơi nước của ông Giêm Oát mới có khoảng hai trăm năm mươi năm. Trên đồng hồ này, nó ngắn hơn một cái chớp mắt!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỉ trong chớp mắt ấy, loài người đã làm Trái Đất ấm lên. Vì vậy mình phải chăm sóc Trái Đất thật kỹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất già thế, còn mình là khách mới đến! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi dòng cuối vào vở: Trái Đất khoảng bốn tỉ rưỡi năm tuổi, loài người mới đến rất gần đây."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Kim chạy một vòng là hết một ngày Trái Đất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bài tập của tớ sắp xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sắp về tới nhà rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Sao trên trời lấp lánh ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Phòng Nobita, chiều chủ nhật hôm ấy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngăn kéo bàn học sáng lên. Cỗ máy thời gian bay ra, đưa cả nhóm về phòng Nobita."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, đồng hồ trên tường mới chỉ bốn giờ chiều! Vẫn là chiều chủ nhật hôm ấy sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Máy thời gian đưa mình về ngay sau lúc vừa đi, chỉ mất vài phút thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hay quá! Bài tập của tớ xong rồi. Tớ đọc cho cả nhóm nghe nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trái Đất khoảng bốn tỉ rưỡi năm tuổi. Từ quả cầu lửa, Trái Đất có biển, có sự sống, rồi mới có chúng mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay quá, Nobita! Cô giáo sẽ khen cậu cho xem! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cũng nhớ hết rồi. Đây là chuyến đi thích nhất của tớ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài cửa sổ, nắng chiều vẫn vàng ươm, như chưa có chuyện gì xảy ra."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngăn kéo này là cửa về nhà đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần đầu tớ làm bài tập vui thế này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn máy thời gian nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Về nhà rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lời hứa giữ Trái Đất xanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hoàng hôn nhuộm cam cửa sổ. Doraemon đặt quả địa cầu lên bàn học, quay nhẹ một vòng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất đã nuôi sự sống gần bốn tỉ năm. Giờ đến lượt mình chăm sóc Trái Đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cùng hứa giữ Trái Đất xanh nhé! Tớ hứa trồng cây và tưới cây mỗi ngày."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tớ hứa tắt đèn khi ra khỏi phòng và khoá chặt vòi nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ hứa đi bộ, đi xe đạp tới trường, và phân loại rác."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ hứa nhắc mọi người nhớ lời hứa! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn trái tim đỏ lần lượt hiện lên trên bảng lời hứa xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trái Đất ơi, chúng tớ yêu cậu lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Việt Nam ở chỗ ghim đỏ này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi trái tim là một lời hứa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ giữ lời hứa thật đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tim đỏ lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trước nhà Nobita, buổi tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời tối dần, trăng lưỡi liềm lên cao. Trước cổng, Nobita vừa trồng một cây non như đã hứa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, cậu tưới nước giúp tớ nhé. Cây ơi, lớn nhanh lên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm tưới nước cho cây. Lá non khẽ rung trong gió đêm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ phải về nhà rồi. Ba Mẹ đang chờ tớ ăn cơm tối."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mai gặp lại nhé, Cốm. Nhớ lời hứa của mình đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất ơi, chúc cậu ngủ ngon! Các bạn ơi, chúc ngủ ngon nhé! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên trời, các vì sao lấp lánh. Cốm mỉm cười: Trái Đất còn bao điều kỳ diệu đang chờ Cốm khám phá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cây non của tớ đấy! Mai tớ lại tưới."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chúc Cốm ngủ ngon!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Trăng đêm nay xinh quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trái Đất khoảng bao nhiêu tuổi?",
+   "luaChon": [
+    "Bốn tỉ rưỡi năm",
+    "Một trăm năm",
+    "Mười nghìn năm"
+   ],
+   "dung": "Bốn tỉ rưỡi năm",
+   "goiY": "Nobita đã ghi dòng cuối vào vở.",
+   "khen": "Đúng rồi! Trái Đất khoảng bốn tỉ rưỡi năm tuổi."
+  },
+  {
+   "cauHoi": "Trong một ngày của Trái Đất, loài người có mặt lúc nào?",
+   "luaChon": [
+    "Sáu giây cuối cùng",
+    "Lúc nửa đêm",
+    "Giữa trưa"
+   ],
+   "dung": "Sáu giây cuối cùng",
+   "goiY": "Loài người là khách đến muộn nhất.",
+   "khen": "Giỏi quá! Loài người chỉ ở khoảng sáu giây cuối."
+  },
+  {
+   "cauHoi": "Việc nào giúp giữ Trái Đất xanh?",
+   "luaChon": [
+    "Trồng và tưới cây",
+    "Để đèn sáng cả ngày",
+    "Vứt rác bừa bãi"
+   ],
+   "dung": "Trồng và tưới cây",
+   "goiY": "Nhớ lời hứa của Cốm nhé.",
+   "khen": "Giỏi lắm! Trồng cây giúp Trái Đất xanh hơn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Về nhà, trọn vẹn dòng thời gian Trái Đất!"
+}

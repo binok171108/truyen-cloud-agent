@@ -1,0 +1,343 @@
+{
+ "truyen": "visao",
+ "chuong": "vs15",
+ "so": 15,
+ "ten": "Ao có những ai?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bờ Hồ sao ước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao trôi trên mặt Hồ sao ước. Nobita nhìn xuống nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, dưới hồ có những ai sống thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình xuống xem tận nơi nhé! Đèn pin thu nhỏ đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm bé lại như hạt đậu, ngồi trong một bong bóng bảo vệ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhớ nhé: chỉ nhìn, không chạm vào các bạn dưới nước, không mang gì về."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lặn xuống thôi! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, tớ thấy mặt nước, rồi tới rong xanh, dưới cùng là bùn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đèn pin thu nhỏ chỉ chiếu khi cần thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ hơi sợ nước, nhưng có bong bóng rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa súng nở trên mặt hồ kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dưới nước, trong bong bóng bảo vệ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú cá rô bơi ngang qua bong bóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, cá há miệng liên tục để làm gì?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cá cho nước chảy vào miệng, rồi ra qua mang, Cốm ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mang lấy khí ôxy tan trong nước. Cá thở bằng mang đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế vây với đuôi để làm gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đuôi đẩy cá đi tới, còn vây giúp cá giữ thăng bằng và rẽ hướng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá bơi giỏi quá! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nắp mang mở ra, khép vào đều đều!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng muốn bơi giỏi như cá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bọt nước lăn tăn quanh bong bóng!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Giữa đám rong dưới hồ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bong bóng trôi vào giữa đám rong."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ôi, rong như một khu rừng dưới nước!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rong là chỗ trốn của cá con đấy, Nobita ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kìa, bạn ốc đang gặm lớp rêu trên đá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn bạn tôm nhỏ đang tìm mồi dưới đáy bùn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ai đây? Một bạn nòng nọc có chân sau! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy giống nòng nọc ở vườn nhà Gabby đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rong lay lay như vẫy tay chào."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ốc chậm như tớ đi học muộn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn tôm có hai cái càng bé xíu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mép ao, chỗ cò kiếm ăn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon xếp các bạn trong ao thành một hàng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nòng nọc ăn tảo. Cá ăn nòng nọc. Cò ăn cá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ai ăn ai nối thành một chuỗi dài!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế lá rơi xuống ao thì đi đâu?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Những con vi khuẩn bé tí làm lá mục ra, thành chất nuôi rong, Nobita ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không có gì bị bỏ phí cả! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mũi tên chỉ ai được ăn!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn cò chân dài, đứng lâu không mỏi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ao nhỏ mà nhiều chuyện ghê!"
+    }
+   ],
+   "phim": [
+    "phim/ep15-mot-ao-nuoc-co-nhung-ai.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bờ Hồ sao ước lúc chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm lớn lại như cũ, ngồi trên bờ hồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Ao là ngôi nhà chung của nhiều loài."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhớ đừng đổ rác hay thức ăn thừa xuống ao nhé, Cốm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước bẩn sẽ thiếu ôxy, cá không thở được."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ hứa! Ơ, có đàn kiến đang bò thành hàng kìa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sau ở sân trước nhà Gabby, chỗ có tổ kiến đấy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình con cá xanh!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ nhặt rác quanh hồ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt hồ lấp lánh như gương!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cá thở bằng gì?",
+   "luaChon": [
+    "Mang",
+    "Mũi",
+    "Vây"
+   ],
+   "dung": "Mang",
+   "goiY": "Nước chảy ra qua chỗ này.",
+   "khen": "Giỏi quá! Cá thở bằng mang."
+  },
+  {
+   "cauHoi": "Có nên đổ rác xuống ao không?",
+   "luaChon": [
+    "Không nên",
+    "Nên đổ nhiều",
+    "Đổ ban đêm"
+   ],
+   "dung": "Không nên",
+   "goiY": "Nước bẩn thì cá thiếu ôxy.",
+   "khen": "Đúng rồi! Giữ ao sạch cho cá thở."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ao có những ai?"
+}

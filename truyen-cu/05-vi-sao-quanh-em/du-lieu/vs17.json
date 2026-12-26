@@ -1,0 +1,338 @@
+{
+ "truyen": "visao",
+ "chuong": "vs17",
+ "so": 17,
+ "ten": "Khu rừng khi đêm xuống",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow Cat"
+  },
+  {
+   "ma": "catrat",
+   "ten": "CatRat"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Mép đảo lúc chạng vạng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao bay qua cửa mèo, ra mép đảo lúc chạng vạng."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Cốm ơi, ra đây ngắm trời tối dần nè. Tớ thích giờ này nhất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đàn chim bay về tổ. Chim mẹ đậu xuống bên trứng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pillow Cat ơi, ai cũng đi ngủ hết rồi à?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Chưa đâu, Cốm! Có bao nhiêu bạn bây giờ mới thức dậy."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "CatRat cũng thích thức đêm! Hì hì."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình nói nhỏ thôi để nghe tiếng rừng nhé. Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chim mẹ về ủ ấm trứng rồi."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Suỵt, CatRat rón rén đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trời đỏ cam rồi tím dần kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cành khô trong rừng đêm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên cành khô, một chú cú mèo mở to đôi mắt vàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pillow Cat ơi, mặt bạn cú tròn như cái đĩa vậy!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Cái mặt tròn ấy hứng tiếng động vào tai, Cốm ạ. Cú nghe rất thính."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Chuột nhắt kêu khẽ, cú cũng nghe thấy hả?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Đúng thế, CatRat! Mép lông cánh cú rất mềm, nên cú bay gần như không có tiếng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bay êm như chiếc gối bông của Pillow! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Cú quay đầu được rất xa đấy."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "CatRat nín thở, không dám kêu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ú ù! Bạn cú chào mọi người!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bầu trời đêm có trăng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên trời, một chú dơi chao qua chao lại."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Trời tối om, sao dơi không đâm vào cành cây?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Dơi kêu những tiếng rất cao, tai mình không nghe được đâu, CatRat."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Tiếng kêu đập vào cành, vào muỗi rồi dội lại. Dơi nghe tiếng vọng mà biết đường."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống như mình hét trong hang, rồi nghe tiếng vọng lại!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dơi tìm đường bằng tai! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dơi bắt muỗi giúp mình đấy!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Tai dơi to và thính lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trăng sáng soi cả khu rừng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bụi cây có đom đóm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bụi cây, những đốm sáng xanh vàng nhấp nháy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đom đóm kìa! Pillow Cat ơi, đom đóm có đèn à?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Bụng đom đóm tự phát sáng, Cốm ạ. Chúng nháy đèn để gọi nhau."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Mỗi loài đom đóm nháy một nhịp riêng đấy."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Thế mắt mèo cũng tự phát sáng hả?"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Không đâu, CatRat. Mắt mèo chỉ loé lên khi có ánh đèn chiếu vào thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh đó, một bông hoa quỳnh trắng từ từ nở trong đêm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa quỳnh chỉ nở về đêm! Thơm quá, leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáng, tắt, sáng rồi nghỉ!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Đom đóm ơi, cho CatRat ngắm với!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng sáng, nhưng tớ là sao!"
+    }
+   ],
+   "phim": [
+    "phim/ep17-khu-rung-khi-dem-xuong.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mép đảo dưới trời sao",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ Vì Sao nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Đêm cũng là lúc nhiều loài thức."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Mình đừng soi đèn thẳng vào các bạn thú nhé, các bạn sẽ sợ."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Cũng đừng bắt đom đóm nhốt vào lọ nhé, Cốm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ tiếp theo bay tít tới rừng Sơn Trà ở Đà Nẵng. Leng keng!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Chúc Cốm ngủ ngon, mai rồi lên đường nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình cú mèo mắt tròn!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow Cat",
+     "loi": "Oáp, tớ buồn ngủ rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trời đầy sao, tớ có nhiều bạn quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Dơi tìm đường trong đêm bằng gì?",
+   "luaChon": [
+    "Nghe tiếng vọng",
+    "Mắt đèn pin",
+    "Ngửi hoa"
+   ],
+   "dung": "Nghe tiếng vọng",
+   "goiY": "Dơi kêu rồi nghe tiếng dội lại.",
+   "khen": "Giỏi quá! Dơi nghe tiếng vọng để tìm đường."
+  },
+  {
+   "cauHoi": "Vì sao đom đóm nháy sáng?",
+   "luaChon": [
+    "Để gọi nhau",
+    "Để sưởi ấm",
+    "Để nấu ăn"
+   ],
+   "dung": "Để gọi nhau",
+   "goiY": "Mỗi loài nháy một nhịp riêng.",
+   "khen": "Đúng rồi! Đom đóm nháy sáng để gọi nhau."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Khu rừng khi đêm xuống!"
+}

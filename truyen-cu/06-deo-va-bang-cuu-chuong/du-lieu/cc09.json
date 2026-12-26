@@ -1,0 +1,474 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc09",
+ "so": 9,
+ "ten": "Tám tay bạch tuộc thi tay với Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ongrua",
+   "ten": "Ông Rùa"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chủ nhật, bãi biển mở Hội thi Tay. Robot Bin làm trọng tài. Cuốn vở ô li nằm trên cát."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Hôm nay Dẻo thi tay với bạn bạch tuộc Tuộc. Thi ba vòng, ở ba nơi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang vở ô li rung rinh. Bộp! Dẻo bật ra, vươn hai cánh tay dài ngoằng như sợi mì."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cháu chào ông Rùa ạ! Tay cháu dài nhất bãi biển. Bạn Tuộc ở đâu ạ?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Nhà Tuộc ở dưới ba lỗ cát kia. Tuộc ngủ ở lỗ giữa. Cháu gõ cửa gọi đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay thật dài, gõ cộc cộc xuống lỗ cát giữa. Tuộc trồi lên, giơ tám cái tay chào."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một bạn bạch tuộc, tám cái tay. Tám nhân một bằng tám: lấy tám, một lần.",
+     "phepTinh": "8 × 1 = 8"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chị gái Tuộc ngủ ở lỗ bên trái. Cháu gọi chị ấy ra cổ vũ nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạy tới, gõ cộc cộc. Chị Tuộc Cam trồi lên, tám cái tay vẫy vẫy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai bạn bạch tuộc: tám tay, thêm tám tay nữa. Tám nhân hai bằng mười sáu!",
+     "phepTinh": "8 × 2 = 16"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng một: kéo co bằng tay! Dẻo và Tuộc, chuẩn bị... Bắt đầu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay quấn lấy tay Tuộc. Hai bên kéo qua kéo lại, xoắn qua xoắn lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ối! Tay Dẻo và tám tay Tuộc thắt vào nhau thành một cái nơ khổng lồ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông Rùa ơi, hai bạn rối vào nhau rồi! Làm sao bây giờ ạ?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đừng vội, các cháu. Cùng xoay một vòng ngược lại là gỡ ra ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo xoay tít như vắt khăn, Tuộc cũng xoay. Bụp! Nơ bung ra, Tuộc vẫn đủ tám tay."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ gọi nốt em trai Tuộc ở lỗ bên phải. Lần này tớ gõ thật khẽ thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cộc, cộc. Em Tuộc Tím trồi lên, ngáp một cái, rồi giơ tám cái tay."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm cách tám nhé: tám, mười sáu, hai mươi bốn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tám cộng tám cộng tám bằng hai mươi bốn đấy.",
+     "phepTinh": "8 + 8 + 8 = 24"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba bạn bạch tuộc, mỗi bạn tám tay. Tám nhân ba bằng hai mươi bốn ạ!",
+     "phepTinh": "8 × 3 = 24"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Kéo co hòa! Vòng hai ở trạm vũ trụ của tớ. Tuộc đội mũ bong bóng, cả nhà lên tàu nào!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vèo! Tàu của Robot Bin đáp xuống trạm vũ trụ. Bảy sợi tơ bạc treo dưới bảy ngôi sao."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Trên sao có các bạn nhện sao. Giật nhẹ sợi tơ là bạn ấy tuột xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin bấm nút. Ba sợi tơ đầu tiên rung rinh, ba bạn nhện sao tuột xuống."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba bạn nhện, mỗi bạn tám chân: hai mươi bốn chân. Bằng số tay ba bạn bạch tuộc!",
+     "phepTinh": "8 × 3 = 24"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng hai: ai đón được nhiều bạn nhện hơn? Tuộc đi trước nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc vươn một cái tay thật cao, giật nhẹ sợi tơ thứ tư. Bạn nhện thứ tư tuột xuống."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn bạn nhện. Tám nhân bốn bằng ba mươi hai chân!",
+     "phepTinh": "8 × 4 = 32"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đến lượt cháu! Tay cháu dài tới tận ngôi sao luôn ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay lên tít trên cao, giật sợi tơ thứ năm. Bạn nhện thứ năm tuột xuống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm bạn nhện, tám nhân năm bằng bốn mươi chân!",
+     "phepTinh": "8 × 5 = 40"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc lại vươn tay, giật sợi tơ thứ sáu. Bạn nhện thứ sáu đung đưa rồi tuột xuống."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Sáu bạn nhện. Tám nhân sáu bằng bốn mươi tám chân, cháu nhỉ.",
+     "phepTinh": "8 × 6 = 48"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sợi tơ cuối cùng cao nhất. Dẻo và Tuộc cùng vươn tay, giật một lượt."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy bạn nhện. Tám nhân bảy bằng năm mươi sáu chân!",
+     "phepTinh": "8 × 7 = 56"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng hai cũng hòa! Vòng ba ở xưởng của tớ: thi xếp bút màu."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xưởng của Robot Bin đầy bánh răng. Trên sàn có mười hộp bút màu xếp thành một hàng."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Máy của tớ đã xếp xong bảy hộp. Hộp nào cũng tám cây bút màu."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy hộp: tám nhân bảy bằng năm mươi sáu cây. Bằng số chân bảy bạn nhện sao!",
+     "phepTinh": "8 × 7 = 56"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Vòng ba: xếp ba hộp cuối. Ai xếp nhanh hơn thì thắng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc cầm tám cây bút bằng tám cái tay, thả vào hộp thứ tám cùng một lúc. Xoẹt!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tuộc nhanh quá! Tám hộp: tám nhân tám bằng sáu mươi tư cây!",
+     "phepTinh": "8 × 8 = 64"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ chỉ có hai tay, nhưng tay tớ nhanh như chớp. Xem này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay vèo vèo, thả từng cây bút vào hộp thứ chín. Đủ tám cây!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chín hộp: tám nhân chín bằng bảy mươi hai cây bút đấy, cháu ạ.",
+     "phepTinh": "8 × 9 = 72"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hộp cuối, hai bạn cùng xếp đi! Dẻo bốn cây, Tuộc bốn cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo thả bốn cây hàng trước, Tuộc thả bốn cây hàng sau. Hộp thứ mười đầy ắp!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn cây với bốn cây là tám. Mười hộp: tám nhân mười bằng tám mươi. Mười nhóm là hết cột!",
+     "phepTinh": "8 × 10 = 80"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Tay dài cùng tay nhiều, xếp nhanh nhất! Cả hai cùng thắng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tám mươi cây bút màu là phần thưởng chung. Cả nhóm cùng đọc lại bảng tám."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám, mười sáu, hai mươi bốn, ba mươi hai, bốn mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi tám, năm mươi sáu, sáu mươi tư, bảy mươi hai, tám mươi!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Ông có mẹo nhỏ: bảng tám là gấp đôi bảng bốn đấy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hộp có bốn cây hàng trước, bốn cây hàng sau. Bốn gấp đôi là tám!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bốn nhân sáu bằng hai mươi bốn. Gấp đôi lên: tám nhân sáu bằng bốn mươi tám!",
+     "phepTinh": "8 × 6 = 48"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuộc vẫy cả tám cái tay chào, hẹn năm sau lại thi tay với Dẻo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lần sau mình ra chợ gặp chú mèo chín mạng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở trên sàn xưởng. Trang vở khẽ rung rinh."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 8 × 4 = ?",
+   "luaChon": [
+    "32",
+    "40",
+    "31"
+   ],
+   "dung": "32",
+   "goiY": "Lấy tám, bốn lần.",
+   "khen": "Đúng rồi! Tám nhân bốn bằng ba mươi hai."
+  },
+  {
+   "cauHoi": "Có năm con bạch tuộc, mỗi con bạch tuộc tám tay. Tất cả mấy tay?",
+   "luaChon": [
+    "40",
+    "48",
+    "5"
+   ],
+   "dung": "40",
+   "goiY": "Tám nhân năm.",
+   "khen": "Giỏi lắm! Tám nhân năm bằng bốn mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 8",
+   "luaChon": [
+    "1",
+    "8",
+    "2"
+   ],
+   "dung": "1",
+   "goiY": "Lấy tám mấy lần thì được tám?",
+   "khen": "Đúng! Tám nhân một bằng tám."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 8 + 8 + 8 + 8 + 8 + 8",
+   "luaChon": [
+    "8 × 6",
+    "8 × 7",
+    "6 × 6"
+   ],
+   "dung": "8 × 6",
+   "goiY": "Có mấy số tám cộng với nhau?",
+   "khen": "Đúng rồi! Lấy tám, sáu lần. Tám nhân sáu bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 8 × 8 = 64",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại tám nhân tám xem nào.",
+   "khen": "Chính xác! Tám nhân tám bằng sáu mươi tư."
+  },
+  {
+   "cauHoi": "Đếm thêm tám: số tiếp theo là? 48, 56, 64, ?",
+   "luaChon": [
+    "80",
+    "73",
+    "72"
+   ],
+   "dung": "72",
+   "goiY": "Lấy số cuối cộng thêm tám.",
+   "khen": "Đúng rồi! Tám nhân chín bằng bảy mươi hai."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 56?",
+   "luaChon": [
+    "8 × 8",
+    "8 × 7",
+    "8 × 6"
+   ],
+   "dung": "8 × 7",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Tám nhân bảy bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Có ba con nhện, mỗi con nhện tám chân. Tất cả mấy chân?",
+   "luaChon": [
+    "3",
+    "24",
+    "32"
+   ],
+   "dung": "24",
+   "goiY": "Tám nhân ba.",
+   "khen": "Giỏi lắm! Tám nhân ba bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 80",
+   "luaChon": [
+    "11",
+    "9",
+    "10"
+   ],
+   "dung": "10",
+   "goiY": "Lấy tám mấy lần thì được tám mươi?",
+   "khen": "Đúng! Tám nhân mười bằng tám mươi."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 8 × 2  ?  8 × 9",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "8 × 2 = 16. Còn 8 × 9?",
+   "khen": "Đúng rồi! 16 < 72."
+  }
+ ]
+}

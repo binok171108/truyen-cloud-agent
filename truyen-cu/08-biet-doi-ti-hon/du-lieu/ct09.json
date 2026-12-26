@@ -1,0 +1,325 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct09",
+ "so": 9,
+ "ten": "Trạm Bơm Trái Tim",
+ "ghiChuNguon": "KidsHealth \"Heart\" (tim cỡ nắm tay; 4 ngăn, van một chiều; tim bơm máu đi khắp cơ thể; vận động thì tim đập nhanh, nghỉ thì chậm lại).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tim đập thình thịch",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Khu tốc độ, đậu trên lá cờ vạch xuất phát."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Nobita ơi, chạy thi một vòng với tớ không? Một, hai, ba, chạy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn chạy hết một vòng. Nobita về đích, thở hổn hển, tay đặt lên ngực."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tim tớ đập thình thịch, nhanh quá! Có phải tim tớ hỏng rồi không?"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tim tớ cũng đập nhanh mà! Mình vào xem tim Nobita đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, cho Carlita đi cùng nhé! Nobita ngồi nghỉ, há miệng nào."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi. Tớ ngồi nghỉ đây."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Vạch xuất phát đây! Sẵn sàng chưa?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phù, phù! Mệt mà vui!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ là tay đua nhanh nhất!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trạm bơm cỡ nắm tay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bơi theo dòng máu, tới một căn phòng cứ phồng lên rồi xẹp xuống. Thình, thịch! Thình, thịch!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là trái tim. Tim của Nobita chỉ to bằng nắm tay của bạn ấy."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Nhỏ thế mà đập khoẻ thế! Tim làm việc gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tim là trạm bơm. Mỗi lần co lại, tim đẩy máu đi khắp cơ thể, từ đầu tới ngón chân."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tim bơm cả ngày lẫn đêm, không nghỉ chút nào luôn sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi! Cả lúc Nobita ngủ, tim vẫn đập đều đều."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thình, thịch! Tim bơm máu đi khắp nơi!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tim nhỏ mà khoẻ ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nhảy theo nhịp tim nè!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bốn căn phòng, bốn cánh cửa",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong tim có bốn ngăn, như bốn căn phòng. Giữa các phòng có cửa van."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cửa van mở ra cho máu chảy vào, rồi đóng lại. Cạch, cạch!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cửa chỉ mở một chiều, để máu không chảy ngược lại, đúng không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Cốm! Tiếng thình thịch chính là tiếng cửa van đóng lại đó."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Như cửa xoay ở vạch đích, chỉ cho đi một chiều thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cạch, cạch! Cửa van đóng lại!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Một chiều thôi, không đi ngược!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu cạnh cửa van."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nhanh rồi chậm",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc chạy, cơ bắp cần nhiều máu hơn. Tim đập nhanh để đưa máu tới kịp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy tim Nobita đập nhanh là vì bạn ấy vừa chạy, không phải bị hỏng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu cứ ngồi nghỉ, hít thở chậm thôi. Tim cậu khoẻ lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ hít vào… thở ra… Ơ, tim tớ chậm lại rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kim đồng hồ nhịp tim quay về chỗ chậm. Thình… thịch… thình… thịch."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng nếu đau ngực hay chóng mặt, phải dừng lại và báo người lớn ngay nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chạy thì nhanh, nghỉ thì chậm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang hít thở thật chậm đây!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tim tớ cũng chậm lại rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tim khoẻ nhờ vận động",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại bên vạch xuất phát."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chạy nhảy mỗi ngày giúp tim khoẻ hơn. Tim cũng giống cơ bắp, càng tập càng khoẻ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hay quá! Vậy mai tớ lại chạy với Carlita, nhưng chạy chậm hơn chút."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Được! Mình chạy vừa sức, mệt thì nghỉ nhé, Nobita!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Chạy nhảy giúp tim khoẻ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay xa tít về phía Đà Nẵng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mai mình chạy tiếp nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tim ơi, cố lên!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tim khoẻ thì chạy xa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tim to bằng gì?",
+   "luaChon": [
+    "Nắm tay",
+    "Quả dưa hấu",
+    "Hạt đậu"
+   ],
+   "dung": "Nắm tay",
+   "goiY": "Nắm tay của chính em đó.",
+   "khen": "Đúng rồi! Tim cỡ nắm tay."
+  },
+  {
+   "cauHoi": "Vì sao chạy thì tim đập nhanh?",
+   "luaChon": [
+    "Để đưa máu kịp",
+    "Vì tim bị hỏng",
+    "Vì tim buồn ngủ"
+   ],
+   "dung": "Để đưa máu kịp",
+   "goiY": "Cơ bắp cần nhiều máu hơn.",
+   "khen": "Giỏi quá! Tim đập nhanh để đưa máu kịp."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Trái tim!"
+}

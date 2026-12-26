@@ -1,0 +1,356 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct01",
+ "so": 1,
+ "ten": "Lệnh Thu Nhỏ",
+ "ghiChuNguon": "KidsHealth/Nemours \"Your Body\" (cơ thể có hàng nghìn tỉ tế bào; nhiều tế bào họp thành cơ quan).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bụng Nobita kêu ục ục",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Bảy, Cốm và Sao Ước sang chơi nhà Nobita. Nobita đang ngồi trên hiên, hai tay ôm bụng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trưa nay Nobita ăn liền ba que kem và uống hai lon nước ngọt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, bụng tớ kêu ục ục. Mẹ tớ cho tớ uống nước ấm rồi, bảo tớ nằm nghỉ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nobita ơi, trong bụng cậu đang có chuyện gì vậy nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ước gì mình nhìn được vào bên trong cơ thể!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, có cách đấy! Để tớ lục túi bảo bối nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần sau tớ ăn một que kem thôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc gối êm cho Nobita nằm nghỉ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bụng ơi, đừng kêu nữa nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đèn Pin Tí Hon",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đèn Pin Tí Hon đây!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chiếu đầu xanh thì mọi thứ nhỏ lại, bé bằng hạt bụi. Chiếu đầu cam thì trở lại như cũ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhỏ bằng hạt bụi á? Doraemon ơi, tớ vốn đã nhỏ xíu rồi mà!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm bật cười. Nobita cũng cười, quên cả đau bụng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, cho tụi tớ vào xem bụng cậu nhé? Bong Bóng Êm sẽ bọc tàu, cậu không thấy đau đâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Doraemon! Tớ đồng ý. Các cậu xem giúp tớ nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Muốn vào xem người bạn, mình phải hỏi bạn trước. Nobita đã gật đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đầu xanh thu nhỏ, đầu cam phóng to!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cho phép các cậu vào đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sẽ soi đường cho cả đội!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lắp Tàu Hạt Đậu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy ra một chiếc tàu nhỏ màu xanh, tròn như hạt đậu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Tàu Hạt Đậu. Cốm ơi, cậu làm thuyền trưởng nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ làm thuyền trưởng á? Hay quá! Mình lắp tàu thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lắp cửa kính tròn, chân vịt và đèn pha. Sao Ước thổi Bong Bóng Êm bọc quanh tàu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bong bóng lấp lánh cầu vồng kìa! Tàu đẹp quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mọi người đứng sát vào tàu nhé. Tớ chiếu đầu xanh đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù! Ánh sáng xanh trùm lên cả đội. Cốm thấy mọi thứ quanh mình to dần, to dần."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu của tớ có ba cửa kính tròn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bong Bóng Êm mềm như bông!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỉ chiếu đèn cam ở chỗ rộng thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Rừng cỏ khổng lồ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả đội nhỏ lại, bé bằng hạt bụi. Ngọn cỏ sân nhà Nobita cao như những cây tre."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, giọt sương trên lá to như quả bóng kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú kiến đi ngang qua. Với cả đội lúc này, chú to như một con voi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào bạn kiến! Bạn đi cẩn thận nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đúng lúc đó, Nobita ngáp một cái thật to. Tàu Hạt Đậu bay vút vào miệng bạn ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đây là chuyện tưởng tượng. Nhưng mọi điều bên trong cơ thể là thật."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỉ tàu phép của tớ mới vào được. Các bạn nhỏ thật không bỏ đồ vật nhỏ vào miệng, mũi hay tai nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kiến khoẻ ghê, khiêng được mẩu bánh to!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giọt sương soi thấy mặt tớ nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tàu đã sẵn sàng bay rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Thành phố tế bào",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong miệng Nobita tối om. Sao Ước toả sáng, soi đường cho cả đội."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, ở đây ấm và ướt quá! Đây là đâu vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình đang ở trong miệng Nobita. Cơ thể Nobita giống một thành phố lớn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thành phố ấy có hàng nghìn tỉ tế bào. Mỗi tế bào như một ngôi nhà nhỏ xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhiều ngôi nhà giống nhau họp lại thì thành gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thành một cơ quan, như dạ dày hay trái tim. Giống nhiều nhà họp thành một khu phố đó, Cốm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita, đáp xuống sân."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại, đứng giữa sân."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Cơ thể mình có rất nhiều tế bào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi tế bào là một ngôi nhà nhỏ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một chuyến đi dài đúng một giờ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sáng như cây đèn nhỏ!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cơ thể em được làm từ gì?",
+   "luaChon": [
+    "Rất nhiều tế bào",
+    "Đá nhỏ",
+    "Bông gòn"
+   ],
+   "dung": "Rất nhiều tế bào",
+   "goiY": "Doraemon nói mỗi tế bào giống gì?",
+   "khen": "Đúng rồi! Cơ thể có hàng nghìn tỉ tế bào."
+  },
+  {
+   "cauHoi": "Muốn xem người bạn, mình phải làm gì?",
+   "luaChon": [
+    "Hỏi bạn trước",
+    "Cứ làm luôn",
+    "Giấu bạn"
+   ],
+   "dung": "Hỏi bạn trước",
+   "goiY": "Doraemon đã hỏi Nobita điều gì?",
+   "khen": "Giỏi quá! Mình luôn hỏi ý bạn trước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cái miệng!"
+}

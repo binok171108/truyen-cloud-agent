@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn24",
+ "so": 24,
+ "ten": "Quái Vật Nghiện Màn Hình",
+ "ghiChuNguon": "Nguồn đã mở 27/11: KidsHealth \"Media Use Guidelines: Big Kids\" https://kidshealth.org/en/parents/screentime-bigkids.html (\"Make sure your child has plenty of chances to play, read, spend time outdoors, enjoy hobbies, and be active every day.\"; \"Use parental controls and set time limits on apps and devices.\"; \"Screentime before bed — especially exciting games or videos — can make it harder to fall asleep and stay asleep.\"; \"Turn off devices at least an hour before bedtime.\"; trẻ khó rời máy là lúc đặt giới hạn mới). AAP HealthyChildren \"How to Make a Family Media Plan\" https://www.healthychildren.org/English/family-life/media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx (\"Create rules for media and technology that work for your family.\"; \"Discuss them with your kids.\"; giờ không màn hình trước khi ngủ; thay bằng đọc sách, chơi ngoài trời). AAP \"Kids and Screen Time: 5 Cs\" https://www.healthychildren.org/English/family-life/Media/Pages/kids-and-screen-time-5-cs-questions-for-school-age-children.aspx (\"Put devices away at bedtime\"). Máy chơi game chỉ để chơi một mình, không nhắn tin với ai; chỉ là chơi quá lâu. Không nêu số giờ cụ thể trong lời truyện (ba mẹ cùng con hẹn).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "puggie",
+   "ten": "Puggie Paws"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Màn hình sáng mãi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ Bảy, Cốm sang Đảo Nghỉ Ngơi rủ Suneo ra chơi bóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo nằm trên nệm, mắt dán vào máy chơi game cầm tay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Suneo ơi, ra bãi cỏ chơi bóng với tớ đi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đợi tí! Tớ đang chơi dở mà."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… Suneo chơi từ sáng sớm rồi đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có quái vật nào giữ Suneo trong màn hình à?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: Quái Vật Màn Hình ở đâu?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ đang chơi dở!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ra chơi bóng đi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cái ngáp",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Suneo dụi mắt, ngáp liền ba cái."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Suneo xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Suneo, cậu buồn ngủ à?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tối qua tớ chơi game trên giường, mãi mới ngủ được."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… Tớ cũng ngáp nè, vì tớ vừa ngủ trưa dậy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chơi máy sát giờ đi ngủ thì khó ngủ đấy, Suneo."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quái Vật Màn Hình lấy mất giấc ngủ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Ngáp liền ba cái!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Buồn ngủ quá…"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Ngủ trưa thích lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Thêm năm phút",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình tắt máy, ra ngoài chơi nhé?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Thêm năm phút nữa thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm phút trôi qua. Rồi thêm năm phút nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quả bóng của Cốm lăn tới chân Suneo. Suneo chẳng nhìn thấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Suneo không thấy bọn mình luôn kìa."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì… Cả buổi sáng Suneo chưa đứng dậy lần nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình không giật máy của bạn. Mình nói nhẹ nhàng thôi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng lăn kìa!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Năm phút nữa thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nói nhẹ nhàng nhé."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Dừng lại khó lắm",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Suneo ơi, mắt cậu mỏi rồi. Mình nghỉ máy nhé."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cậu đừng làm phiền! Tớ sắp qua màn rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo nói to, rồi im lặng. Suneo lại dụi mắt."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi Cốm. Tớ cáu vì không muốn dừng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không sao đâu. Dừng lại khó lắm, tớ hiểu mà."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối đây: chơi lâu quá, không hẹn giờ, đó là Quái Vật Màn Hình!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ở nhà, ba mẹ và tớ cùng hẹn giờ chơi máy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhớ hẹn giờ nhé!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ hiểu mà."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ra ngoài chơi",
+   "loi": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Về nhà, tớ sẽ cùng ba mẹ hẹn giờ. Tối thì cất máy trước giờ ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo tắt máy, đặt lên kệ sách cạnh đèn vàng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm chạy ra bãi cỏ, chuyền bóng cười vang."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Hẹn giờ cùng ba mẹ, ra ngoài chơi. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Hẹn giờ màn hình cùng ba mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Phố Đảo Doraemon."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Chuyền bóng nào!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Hì hì, vui quá!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Máy nghỉ rồi."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai cùng con hẹn giờ chơi máy?",
+   "luaChon": [
+    "Ba mẹ",
+    "Không cần ai",
+    "Bạn trong game"
+   ],
+   "dung": "Ba mẹ",
+   "goiY": "Sổ Thám Tử ghi gì?",
+   "khen": "Đúng rồi! Cùng ba mẹ hẹn giờ."
+  },
+  {
+   "cauHoi": "Sắp đi ngủ, máy chơi game để đâu?",
+   "luaChon": [
+    "Tắt, cất đi",
+    "Mang lên giường",
+    "Chơi thêm chút"
+   ],
+   "dung": "Tắt, cất đi",
+   "goiY": "Vì sao Suneo khó ngủ?",
+   "khen": "Giỏi quá! Cất máy thì dễ ngủ hơn."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Quái Vật Màn Hình!"
+}

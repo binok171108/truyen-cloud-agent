@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn25",
+ "so": 25,
+ "ten": "An Toàn Giao Thông Cổng Trường",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Luật Trật tự, an toàn giao thông đường bộ 2024 (Luật 36/2024/QH15) Điều 30 https://hethongphapluat.com/luat-trat-tu-an-toan-giao-thong-duong-bo-2024/dieu-30 (\"Phải đi trên vỉa hè, lề đường, đường dành riêng cho người đi bộ\"; \"Chỉ được qua đường ở những nơi có đèn tín hiệu, có vạch kẻ đường hoặc có cầu vượt, hầm dành cho người đi bộ\"; \"Trẻ em dưới 07 tuổi khi đi qua đường phải có người lớn dẫn dắt\"). Điều 11 khoản 4 https://hethongphapluat.com/luat-trat-tu-an-toan-giao-thong-duong-bo-2024/dieu-11 (\"Tín hiệu đèn màu xanh là được đi\"; \"Tín hiệu đèn màu đỏ là cấm đi.\"). UNICEF Việt Nam \"Những lời khuyên về an toàn giao thông đường bộ\" https://www.unicef.org/vietnam/vi/loi-khuyen-an-toan-giao-thong-duong-bo (\"luôn nắm tay người lớn\"; \"Quan sát cả hai phía\"; không để trẻ dưới 7 tuổi đi gần lòng đường một mình). Nhân Dân trích UNICEF https://nhandan.vn/uu-tien-an-toan-cho-tre-khi-tham-gia-giao-thong-post851040.html (\"Dừng lại, quan sát và lắng nghe trước khi đi qua đường\"). Không tả tai nạn, không cảnh bị thương; muộn học thì người lớn lo, an toàn trước.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cổng trường bên kia đường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ Hai, Ba dắt Cốm, Shizuka và Nobita đi học trên vỉa hè Phố Đảo Doraemon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cổng trường ở ngay bên kia đường. Xe cộ chạy qua lại."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cổng trường kia rồi! Tớ chạy thẳng qua đây cho nhanh!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nobita, cháu đứng lại trên vỉa hè chờ cả nhóm nhé."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đường đông xe lắm, Nobita ơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi qua đường ở chỗ nào mới an toàn nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: lối qua đường an toàn ở đâu?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn hình người kìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sắp muộn rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đứng trên vỉa hè nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vạch trắng",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Phía trước có những vạch trắng kẻ ngang đường."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Ba Cốm xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, vạch trắng kia để làm gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó là vạch sang đường. Người đi bộ qua đường ở chỗ có vạch trắng hoặc có đèn, con ạ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cột đèn kia có hình người nhỏ nữa kìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy mình đi thêm mấy bước tới vạch trắng nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lối qua đường an toàn ở đây rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Vạch trắng kẻ ngang đường!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Có hình người nhỏ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đi tới vạch trắng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hình người màu đỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm tới chỗ vạch trắng. Đèn hình người đang sáng màu đỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đèn đỏ rồi. Sao mình phải đứng chờ ạ, bác?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn đỏ là chưa được đi. Đèn xanh mới được đi, cháu ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Qua đường thì các cháu nắm tay bác nhé."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cháu nắm tay bác rồi ạ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con nắm tay bên này ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình đứng trên vỉa hè, chờ đèn xanh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn đỏ: đứng chờ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nắm tay bác nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con chờ đèn xanh."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sắp muộn rồi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trống trường vang lên: tùng, tùng, tùng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Muộn mất rồi! Đèn vẫn đỏ, mình chạy nhanh qua thôi!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nobita ơi, nắm tay tớ. Mình chờ đèn xanh đã."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Muộn một chút, bác sẽ nói với cô giáo. Đi an toàn mới là quan trọng nhất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita thở ra một hơi, rồi đứng yên chờ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối đây: đèn đỏ thì đứng chờ, dù đang vội!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vội mấy cũng không chạy qua đường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Đèn đỏ thì đứng chờ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chờ mà."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "An toàn là trước hết."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đèn xanh rồi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn hình người chuyển sang màu xanh."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Các cháu nhìn bên trái, nhìn bên phải xem có xe đang tới không nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm nắm tay Ba, đi trên vạch trắng sang bên kia đường."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Vạch trắng, đèn xanh, nhìn hai bên, nắm tay người lớn. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Qua đường ở vạch trắng, nắm tay người lớn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, lấp lánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Đảo Ngon Miệng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn xanh rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhìn hai bên đã!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tới cổng trường rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Qua đường ở chỗ nào?",
+   "luaChon": [
+    "Chỗ có vạch trắng",
+    "Chỗ nào cũng được",
+    "Giữa hai xe"
+   ],
+   "dung": "Chỗ có vạch trắng",
+   "goiY": "Kính Lúp soi thấy gì?",
+   "khen": "Đúng rồi! Qua đường ở vạch trắng."
+  },
+  {
+   "cauHoi": "Đèn hình người màu đỏ, con làm gì?",
+   "luaChon": [
+    "Đứng chờ",
+    "Chạy nhanh qua",
+    "Nhảy qua vạch"
+   ],
+   "dung": "Đứng chờ",
+   "goiY": "Nobita chờ đến khi nào?",
+   "khen": "Giỏi quá! Đèn đỏ thì đứng chờ."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Lối Qua Đường!"
+}

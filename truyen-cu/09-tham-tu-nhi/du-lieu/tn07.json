@@ -1,0 +1,355 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn07",
+ "so": 7,
+ "ten": "Bóng Ma Trong Phòng Tối",
+ "ghiChuNguon": "Cleveland Clinic \"Tips if Your Child is Afraid of the Dark\" https://health.clevelandclinic.org/tips-to-overcome-nighttime-fears/ (đèn ngủ hoặc đèn rất mờ cho trẻ thấy an toàn; người lớn sang phòng an ủi; hỏi trẻ điều gì làm sợ, không coi nhẹ nỗi sợ; thú bông/chăn quen; lục tủ tìm quái vật dễ làm trẻ sợ thêm — nên Ba chỉ bật đèn cho thấy vật thật, không 'đuổi ma'); Children's Hospital Colorado \"Helping Kids Overcome a Fear of the Dark\" https://www.childrenscolorado.org/just-ask-childrens/articles/fear-of-the-dark/ (một đèn ngủ mờ; công nhận cảm xúc rồi tỏ ra tin trẻ làm được; thú bông yêu thích). Bóng do ánh trăng chiếu vào ghế: vật chắn sáng thì có bóng (đã dạy ở quyển com ch03).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bóng lạ trên tường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối thứ Bảy, Pandy ngủ lại nhà Cốm. Hai bạn trải nệm ở Phòng Mèo Gối."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ngủ ở đây vui quá! Cốm ơi, tắt đèn nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn tắt. Bỗng trên tường hiện ra một cái bóng to, có hai tai nhọn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài cửa sổ, gió thổi vù vù. Cái bóng lắc lư. Cót két, cót két…"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Á! Bóng ma! Cốm ơi, tớ sợ lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đám mây tím nhỏ phồng lên trên đầu Pandy. Đó là Mây Sợ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pandy ơi, có tụi tớ ở đây mà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bóng gì mà to thế?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ run run, tím ngắt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có tụi tớ ở đây!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mây Sợ",
+   "loi": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ trốn vào chăn đây. Tớ không dám nhìn nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cũng hơi sợ. Nhưng thám tử thì tìm hiểu trước đã."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Cái bóng có hai tai nhọn, mà chân nó đứng yên một chỗ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Mình chưa biết nó là gì."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phòng tối quá, mình nhìn không rõ gì cả."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sợ thì mình gọi người lớn, rồi cùng xem cho rõ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ vẫn phồng to, run run trên đầu Pandy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ run lên trong bóng tối."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cậu ở cạnh tớ nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Gọi Ba",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi! Ba sang phòng tụi con một chút được không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba đây. Hai đứa sao thế?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Dạ… trên tường có bóng ma ạ. Nó còn kêu cót két nữa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bác biết cháu đang sợ. Ai cũng có lúc sợ tối, Pandy ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mình cùng bật đèn xem nhé. Ba ở ngay cạnh hai đứa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy nắm chặt tay Ba Cốm. Cốm đứng sát bên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba… bật đèn nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bật đèn lên nào."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba ở ngay đây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bóng ma là gì?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn bật sáng. Ở góc phòng là chiếc ghế trứng tai mèo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên ghế có chiếc chăn trắng Pandy vắt lên lúc tối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng ma chính là bóng của chiếc ghế và cái chăn!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ánh trăng chiếu qua cửa sổ, rọi vào ghế, nên trên tường có bóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió lùa qua cửa sổ, ghế đu nhẹ. Cót két, cót két."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "À ra thế! Tiếng cót két là ghế đu đưa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba đóng cửa sổ lại nhé. Ghế hết đu rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ nhỏ dần, nhỏ dần."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ghế đu kêu cót két!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng của ghế thôi mà."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ánh trăng tạo ra bóng đấy."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đèn ngủ nhỏ",
+   "loi": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba để một đèn ngủ nhỏ nhé. Sáng dịu thôi, cho dễ ngủ."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Cháu ôm chiếc gối bông này. Cháu hết sợ rồi ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lần sau sợ, hai đứa cứ gọi ba mẹ nhé. Ba tin hai đứa ngủ ngon được."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Sợ thì gọi người lớn, cùng xem cho rõ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ tan thành mưa bụi lấp lánh, rồi biến mất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Sợ tối thì gọi ba mẹ, bật đèn ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay khẽ sang Phòng Cốm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn ngủ sáng dịu thôi."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ôm gối bông, hết sợ rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngủ ngon nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Sợ tối giữa đêm, con làm gì?",
+   "luaChon": [
+    "Gọi ba mẹ",
+    "Trốn mãi trong chăn",
+    "Chạy ra ngoài"
+   ],
+   "dung": "Gọi ba mẹ",
+   "goiY": "Cốm đã gọi ai?",
+   "khen": "Đúng rồi! Sợ thì gọi ba mẹ."
+  },
+  {
+   "cauHoi": "Bóng ma trên tường là gì?",
+   "luaChon": [
+    "Bóng chiếc ghế",
+    "Con ma thật",
+    "Mây Sợ"
+   ],
+   "dung": "Bóng chiếc ghế",
+   "goiY": "Đèn bật lên, mình thấy gì?",
+   "khen": "Giỏi quá! Chỉ là bóng chiếc ghế."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Bóng Ma!"
+}

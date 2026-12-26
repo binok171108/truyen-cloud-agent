@@ -1,0 +1,477 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc14",
+ "so": 14,
+ "ten": "Diều bay một trăm mét",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow"
+  },
+  {
+   "ma": "tien",
+   "ten": "Cô Tiên"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay lớp Cốm có Ngày hội diều. Cô Tiên bày quầy bán đồ làm diều ngay giữa lớp."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Cốm ơi, đêm qua tớ mơ diều của tớ bay chạm tới mây. Chiều nay bãi biển có hội thả diều!"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Diều nào bay tới lá cờ trên đỉnh cột một trăm mét thì thắng, các cháu ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên sàn lớp rung rinh. Tưng! Dẻo bật ra như một cái lò xo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Pillow! Muốn thả diều thì phải có diều đã. Mình ra quầy mua đồ nhé!"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Ở quầy của cô, món nào cũng giá mười nghìn. Mua mấy món thì trả bấy nhiêu tờ mười nghìn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow mua một bộ khung diều. Cậu đưa một tờ mười nghìn, Cô Tiên đặt vào khay."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một món giá mười nghìn, trả một tờ. Mười nhân một bằng mười!",
+     "phepTinh": "10 × 1 = 10"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Diều muốn bay thật cao thì cần thật nhiều dây. Cô bán cho cháu ba cuộn dây ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba cuộn dây, mỗi cuộn mười nghìn. Pillow đưa từng tờ, Cô Tiên xếp vào khay: một, hai, ba."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm cách mười nào: mười, hai mươi, ba mươi! Ba tờ là ba chục nghìn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mười nhân ba bằng ba mươi. Ba chục thì viết số ba, rồi thêm số không.",
+     "phepTinh": "10 × 3 = 30"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, diều của cậu còn thiếu đuôi! Không có đuôi, diều sẽ lộn vòng vòng đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow mua thêm hai gói ruy băng làm đuôi diều, đưa Cô Tiên hai tờ mười nghìn."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Hai gói ruy băng, hai tờ mười nghìn. Mười nhân hai bằng hai mươi, đúng không cô?",
+     "phepTinh": "10 × 2 = 20"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Đúng rồi! Giờ các cháu sang phòng thủ công làm diều nhé. Nhớ đo thật đúng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở phòng thủ công có một chiếc bàn dài. Pillow mở bộ khung diều ra: hai que tre, một dài, một ngắn."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Cô Tiên dặn: que dọc dài sáu mươi xăng-ti-mét, que ngang bốn mươi. Nhưng tớ không có thước!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thước à? Có tớ đây! Tay cao su của tớ kéo dài thành thước dây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thước dây của Dẻo chia thành từng đốt. Mỗi đốt dài đúng mười xăng-ti-mét."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt que tre dài lên bàn, đầu que chạm vào tay Dẻo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Que dài sáu đốt thước: mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu đốt, mỗi đốt mười xăng-ti-mét. Mười nhân sáu bằng sáu mươi. Đây là que dọc!",
+     "phepTinh": "10 × 6 = 60"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cất que dọc. Pillow đặt que tre ngắn lên bàn, đầu que cũng chạm vào tay Dẻo."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Que này chỉ dài tới đốt thứ tư. Mười nhân bốn bằng bốn mươi, đúng que ngang rồi!",
+     "phepTinh": "10 × 4 = 40"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thấy không Cốm? Mười nhân mấy là mấy chục: sáu chục là sáu mươi, bốn chục là bốn mươi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm buộc hai que chéo nhau rồi dán giấy. Khung diều mèo đã xong!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Nhưng diều chưa có đuôi. Mình đo đuôi diều nào!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ruy băng trong hai gói đã cắt sẵn thành từng đoạn. Mỗi đoạn dài đúng một đốt thước."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Cô Tiên dặn đuôi diều phải dài bảy mươi xăng-ti-mét. Tớ buộc năm đoạn trước nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đuôi dài năm đốt thước. Mười nhân năm bằng năm mươi xăng-ti-mét.",
+     "phepTinh": "10 × 5 = 50"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm mươi chưa đủ bảy mươi đâu! Đuôi ngắn thì diều sẽ chao đảo."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Bảy mươi là bảy chục. Vậy tớ cần bảy đoạn, buộc thêm hai đoạn nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow buộc thêm đoạn thứ sáu, rồi đoạn thứ bảy. Nút nơ nào cũng thắt thật chặt."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy đốt thước! Mười nhân bảy bằng bảy mươi. Đuôi dài vừa đúng!",
+     "phepTinh": "10 × 7 = 70"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow gắn đuôi vào diều. Diều mèo vẫy bảy chiếc nơ, sẵn sàng ra biển!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió chiều lên rồi! Ra bãi biển thả diều thôi các bạn."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều, bãi biển lộng gió. Cột mốc cao vút, mỗi ô là mười mét, trên đỉnh có lá cờ mây."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Diều chạm ô một trăm là thắng. Thả diều đi, Pillow!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow chạy, Dẻo tung diều lên. Mỗi cơn gió thổi, diều nhảy lên thêm một ô, mười mét."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám cơn gió, mỗi cơn mười mét. Mười, hai mươi, … tám mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười nhân tám bằng tám mươi. Diều cao tám chục mét rồi, Pillow ơi!",
+     "phepTinh": "10 × 8 = 80"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thêm một cơn gió nữa. Diều nhảy lên một ô, cao thêm đúng mười mét."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tám mươi thêm mười là chín mươi. Mười nhân chín bằng chín mươi!",
+     "phepTinh": "10 × 9 = 90"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một cơn gió thật to thổi tới. Dẻo đang giữ dây, bị nhấc bổng lên như cái đuôi diều!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Á á! Tớ thành đuôi diều rồi! Pillow ơi, giữ chặt dây nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cơn gió to đẩy diều lên ô cuối cùng. Dẻo rơi phịch xuống cát, cười khì khì."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười cơn gió, mỗi cơn mười mét. Mười nhân mười bằng một trăm. Mười nhóm là hết cột!",
+     "phepTinh": "10 × 10 = 100"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Diều của cháu chạm cờ mây rồi! Pillow thắng hội thả diều!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hoàng hôn trên biển. Cả nhóm đọc lại cột mốc, từ ô thấp nhất lên tới ô cao nhất."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cốm nhìn chữ số cuối của mỗi ô xem. Ô nào cũng tận cùng là chữ số không!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười nhân mấy là mấy chục. Cứ viết số đó, rồi thêm một chữ số không!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đố Cốm: mười nhân sáu, như que tre dọc lúc sáng?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu, thêm không: sáu mươi! Mười nhân sáu bằng sáu mươi.",
+     "phepTinh": "10 × 6 = 60"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Còn ba cuộn dây của tớ: ba, thêm không, ba mươi nghìn! Mười nhân ba bằng ba mươi.",
+     "phepTinh": "10 × 3 = 30"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đọc cả cột với tớ nào: mười, hai mươi, ba mươi… một trăm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow đi tới đứng cạnh diều mèo, ngáp một cái thật to, rồi nằm ngủ khò ngay trên cát."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai gặp lại nhé, Cốm! Nhớ bảng mười: thêm một chữ số không là xong!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, trượt vào cuốn vở ô li trên cát. Trang vở khẽ rung rinh."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 10 × 8 = ?",
+   "luaChon": [
+    "80",
+    "79",
+    "90"
+   ],
+   "dung": "80",
+   "goiY": "Lấy mười, tám lần.",
+   "khen": "Đúng rồi! Mười nhân tám bằng tám mươi."
+  },
+  {
+   "cauHoi": "Có năm tờ, mỗi tờ mười nghìn. Tất cả mấy nghìn?",
+   "luaChon": [
+    "5",
+    "60",
+    "50"
+   ],
+   "dung": "50",
+   "goiY": "Mười nhân năm.",
+   "khen": "Giỏi lắm! Mười nhân năm bằng năm mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 40",
+   "luaChon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Lấy mười mấy lần thì được bốn mươi?",
+   "khen": "Đúng! Mười nhân bốn bằng bốn mươi."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 10 + 10",
+   "luaChon": [
+    "10 × 3",
+    "2 × 2",
+    "10 × 2"
+   ],
+   "dung": "10 × 2",
+   "goiY": "Có mấy số mười cộng với nhau?",
+   "khen": "Đúng rồi! Lấy mười, hai lần. Mười nhân hai bằng hai mươi."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 10 × 1 = 11",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại mười nhân một xem nào.",
+   "khen": "Đúng là sai rồi! 10 × 1 = 10. Mười nhân một bằng mười."
+  },
+  {
+   "cauHoi": "Đếm thêm mười: số tiếp theo là? 30, 40, 50, ?",
+   "luaChon": [
+    "61",
+    "60",
+    "70"
+   ],
+   "dung": "60",
+   "goiY": "Lấy số cuối cộng thêm mười.",
+   "khen": "Đúng rồi! Mười nhân sáu bằng sáu mươi."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 70?",
+   "luaChon": [
+    "10 × 8",
+    "10 × 6",
+    "10 × 7"
+   ],
+   "dung": "10 × 7",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Mười nhân bảy bằng bảy mươi."
+  },
+  {
+   "cauHoi": "Có mười đốt, mỗi đốt mười xăng-ti-mét. Tất cả mấy xăng-ti-mét?",
+   "luaChon": [
+    "10",
+    "100",
+    "110"
+   ],
+   "dung": "100",
+   "goiY": "Mười nhân mười.",
+   "khen": "Giỏi lắm! Mười nhân mười bằng một trăm."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 90",
+   "luaChon": [
+    "8",
+    "10",
+    "9"
+   ],
+   "dung": "9",
+   "goiY": "Lấy mười mấy lần thì được chín mươi?",
+   "khen": "Đúng! Mười nhân chín bằng chín mươi."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 10 × 3  ?  10 × 1",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "10 × 3 = 30. Còn 10 × 1?",
+   "khen": "Đúng rồi! 30 > 10."
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn09",
+ "so": 9,
+ "ten": "Cơn Bão Ghen Tị",
+ "ghiChuNguon": "Kỹ năng cảm xúc, không có sự thật sức khoẻ/an toàn. Đối chiếu: KidsHealth \"Sibling Rivalry\" https://kidshealth.org/en/parents/sibling-rivalry.html (người lớn giúp trẻ gọi tên điều mình đang cảm thấy bằng lời phù hợp — mẫu câu “Tớ thấy… khi…”); Kaiser Permanente \"Sibling Rivalry: Reducing Conflict and Jealousy\" https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.te6311 (không so sánh các con với nhau vì dễ sinh ganh đua, hờn dỗi — lời Cốm “không cần so ai hơn ai”). Không ai bị mắng; Peppa tự nói ra cảm xúc.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Quả trứng to nhất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật, Cốm sang trang trại Peppa nhặt trứng gà cùng Peppa và em George."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Nhìn này! Em nhặt được quả trứng to nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "George giỏi quá! Quả trứng to thật đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoan hô George!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Hừ! Trứng thì có gì đâu. Tớ không chơi nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa quay lưng đi. Một đám mây xanh lá phồng lên trên đầu bạn. Đó là Mây Ghen."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, Peppa sao thế nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Trứng to nhất của em!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen phồng má, xanh lè."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Hừ! Tớ không chơi nữa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mây Ghen",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie vừa tới. Peppa ngồi một mình cạnh chuồng gà, má phồng lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: vì sao Peppa giận dỗi?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Giỏ của Peppa cũng đầy trứng. Peppa nhặt nhiều lắm."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Phải hỏi Peppa mới biết."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối: giỏ đầy trứng, mà chưa ai khen."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen phồng to hơn nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen càng lúc càng to."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hỏi Peppa",
+   "loi": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Peppa ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Kệ tớ! George lúc nào cũng được khen."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Peppa ơi, cậu thử nói thế này nhé: Tớ thấy… khi…"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Như là: Tớ thấy vui khi được ăn bánh!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ thấy… buồn, khi mọi người chỉ khen George."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vừa nói xong, Mây Ghen nhỏ đi một chút."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nói ra, mây nhỏ đi."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ thấy… buồn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thấy vui khi ăn bánh!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chị em Peppa",
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị Peppa ơi, chị giận em à?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Không… Chị chỉ muốn được khen một chút thôi."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Peppa ơi, giỏ của cậu đầy trứng. Cậu nhặt nhẹ tay, không quả nào vỡ!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị dạy em cầm trứng bằng hai tay mà. Nhờ thế em mới nhặt được."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Thật à? Chị vui quá, George ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen nhỏ dần, nhỏ dần."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Không quả nào vỡ cả!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị dạy em đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen nhỏ dần."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hết ghen tị",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa ôm George thật chặt. Hai chị em cười tít mắt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi bạn giỏi một kiểu. Không cần so ai hơn ai."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Lần sau buồn, tớ sẽ nói ra, không giận dỗi nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen tan thành mưa bụi lấp lánh, rồi biến mất."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nói ra cảm xúc thật, ai cũng hiểu nhau hơn. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Nói “Tớ thấy… khi…”, không giận dỗi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vút về phía sân chơi Công viên 2."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Buồn thì tớ nói ra!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị Peppa giỏi nhất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ai cũng giỏi một kiểu!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thấy ghen tị, con nói thế nào?",
+   "luaChon": [
+    "Tớ thấy… khi…",
+    "Tớ không chơi nữa",
+    "Kệ tớ!"
+   ],
+   "dung": "Tớ thấy… khi…",
+   "goiY": "Peppa đã nói thế nào?",
+   "khen": "Đúng rồi! Nói ra cảm xúc thật."
+  },
+  {
+   "cauHoi": "Mây Ghen nhỏ đi khi nào?",
+   "luaChon": [
+    "Peppa nói ra cảm xúc",
+    "Peppa quay lưng đi",
+    "George khóc"
+   ],
+   "dung": "Peppa nói ra cảm xúc",
+   "goiY": "Mây nhỏ đi lúc Peppa làm gì?",
+   "khen": "Giỏi quá! Nói ra thì nhẹ lòng."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Mây Ghen!"
+}

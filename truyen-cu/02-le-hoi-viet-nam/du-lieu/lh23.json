@@ -1,0 +1,357 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh23",
+ "so": 23,
+ "ten": "Ngày Nhà giáo Việt Nam",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bó hoa tặng cô",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 20 tháng 11, Cốm ôm một bó hoa đến lớp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con chúc mừng cô nhân Ngày Nhà giáo ạ!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cô cảm ơn con! Hoa đẹp quá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngày Nhà giáo là ngày gì thế cô?"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Là ngày để mọi người bày tỏ lòng biết ơn các thầy cô giáo."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Từ năm 1982, nước ta đã chọn ngày 20 tháng 11 làm Ngày Nhà giáo Việt Nam."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm biết ơn cô đã dạy Cốm thật nhiều điều hay."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Hôm nay cô sẽ dẫn cả lớp đi thăm Văn Miếu nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa hướng dương vàng như nắng!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Bàn cô có sách và phấn trắng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bình hoa làm sáng cả góc lớp!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cổng Văn Miếu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô dẫn cả lớp đến thăm Văn Miếu ở Hà Nội."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đây là Văn Miếu, được xây dựng từ năm 1070."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lâu quá! Vậy là gần một nghìn năm rồi hả cô?"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đúng rồi! Đến năm 1076, nơi đây có thêm Quốc Tử Giám."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Quốc Tử Giám chính là trường đại học đầu tiên của nước ta."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngày xưa, các học trò học chữ ở đây ạ?"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đúng vậy, các học trò đã chăm chỉ học tập ở nơi này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng là học trò nè. Mình vào thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cổng có mái ngói cong và bốn trụ lớn."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bia tiến sĩ trên lưng rùa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong sân có những tấm bia đá đặt trên lưng những chú rùa đá."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Ở đây có tất cả tám mươi hai tấm bia đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rùa đá cõng cả tấm bia, khoẻ ghê!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Trên bia có khắc tên các vị tiến sĩ đã đỗ đạt ngày xưa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tên được khắc trên đá thì sẽ được nhớ mãi mãi nhỉ!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Các con chỉ đứng ngắm thôi, đừng sờ vào bia nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng ạ, để sau này các bạn khác vẫn còn được ngắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đứng ngắm những tấm bia thật kỹ, hai tay để ngoan phía sau."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Bia đá xám khắc chữ chi chít."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rùa đá đang nhìn tớ kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rùa đá nằm im thật ngoan."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Khuê Văn Các",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phía trước là Khuê Văn Các, một ngôi gác hai tầng."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Gác này được dựng vào năm 1805, mái ngói cong cong."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cửa sổ tròn có những nan gỗ toả ra như ngôi sao!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Người xưa coi sao Khuê là ngôi sao tượng trưng cho việc học hành."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng là ngôi sao! Tớ giúp được ai học giỏi nhỉ?"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Sao Ước có thể cổ vũ các bạn chăm học mỗi ngày."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Ông bà ta có câu: \"Tôn sư trọng đạo\"."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Nghĩa là phải kính trọng thầy cô và quý trọng những điều hay lẽ phải."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ nhớ: tôn sư trọng đạo!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cửa sổ tròn sáng như ngôi sao vàng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Lời cảm ơn thầy cô",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô cho cả lớp ngồi nghỉ dưới tán cây."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Hôm nay các con rất ngoan và chăm chú lắng nghe."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Có câu ca dao rằng: \"Muốn con hay chữ thì yêu lấy thầy\"."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm yêu cô, và yêu tất cả các thầy cô trong trường!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao Ước ước cô lúc nào cũng vui vẻ và khoẻ mạnh!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cô cảm ơn các con. Cô vui lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối về, Cốm vẽ Khuê Văn Các vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm tuần nữa là đến lễ Giáng sinh, ngày 25 tháng 12!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tán cây mát như một chiếc ô thật to!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá cây xào xạc nghe vui tai."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày Nhà giáo Việt Nam là ngày nào?",
+   "luaChon": [
+    "20 tháng 11",
+    "1 tháng 6",
+    "2 tháng 9"
+   ],
+   "dung": "20 tháng 11",
+   "goiY": "Cốm tặng hoa cô vào buổi sáng.",
+   "khen": "Đúng rồi! Ngày 20 tháng 11."
+  },
+  {
+   "cauHoi": "Trường đại học đầu tiên của nước ta tên là gì?",
+   "luaChon": [
+    "Quốc Tử Giám",
+    "Nhà hát lớn",
+    "Chợ Bến Thành"
+   ],
+   "dung": "Quốc Tử Giám",
+   "goiY": "Cô kể năm 1076, Văn Miếu có thêm một ngôi trường cho các học trò ngày xưa.",
+   "khen": "Giỏi quá! Quốc Tử Giám là trường đại học đầu tiên."
+  },
+  {
+   "cauHoi": "Bia tiến sĩ được đặt trên lưng con gì?",
+   "luaChon": [
+    "Rùa đá",
+    "Ngựa đá",
+    "Voi đá"
+   ],
+   "dung": "Rùa đá",
+   "goiY": "Nhớ lời Cốm trong sân Văn Miếu: con vật bằng đá cõng cả tấm bia, khoẻ ghê!",
+   "khen": "Đúng rồi! Bia tiến sĩ đặt trên lưng rùa đá."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Văn Miếu – Quốc Tử Giám!"
+}

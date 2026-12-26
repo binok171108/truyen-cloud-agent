@@ -1,0 +1,373 @@
+{
+ "truyen": "visao",
+ "chuong": "vs04",
+ "so": 4,
+ "ten": "Đếm từ chớp tới sấm",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ti vi báo giông",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ tư bay về Phòng Cốm, đậu ngay trước ti vi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ti vi đang báo tin: chiều nay có giông. Ngoài cửa sổ, mây xây cao như tòa tháp, đáy tối sầm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm ơi, đám mây kia vừa to vừa cao quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó là mây giông đấy con. Cả nhà mình ở trong nhà nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ đóng cửa sổ rồi. Ở trong nhà là an toàn, con ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, trang sổ hỏi: đếm từ chớp tới sấm để làm gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Câu hỏi hay lắm! Lát nữa có chớp, Ba chỉ con cách đếm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tin thời tiết giúp cả nhà chuẩn bị đó con!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mây giông cao như núi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ở trong nhà là an toàn nhất, con nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Điện trong mây",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, tia chớp từ đâu ra vậy ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trong mây giông có rất nhiều hạt băng và giọt nước va vào nhau."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Va chạm làm chúng tách ra điện. Điện nhiều quá thì phóng thành tia chớp sáng lóa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cho con xem điện nhỏ xíu nhé. Mẹ chà quả bóng bay vào áo len."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những mẩu giấy vụn nhảy lên, dính vào quả bóng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ồ, quả bóng hút được giấy! Cô ơi, đó cũng là điện ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi, cháu. Đó là điện rất nhỏ, an toàn. Điện trong mây thì mạnh vô cùng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cô ơi, cháu nhớ rồi ạ: tia chớp là điện trong mây phóng ra!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Giấy vụn bay lên kìa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chà bóng vào áo len là thấy ngay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Điện tí hon thôi, không sao đâu!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đếm từ chớp tới sấm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lóe! Một tia chớp sáng rực ngoài cửa sổ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tia chớp nung không khí nóng lên rất nhanh. Không khí giãn ra đột ngột, nổ thành tiếng sấm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, sao con thấy chớp trước, rồi mới nghe sấm ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vì ánh sáng đi nhanh hơn âm thanh rất nhiều, con ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nào, cả nhà cùng đếm từ lúc thấy chớp nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một, hai, ba, bốn, năm, sáu... Ầm ầm!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đếm được sáu giây. Lấy sáu chia cho ba, giông cách nhà mình chừng hai cây số."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Số giây chia cho ba là ra số cây số. Dễ nhớ quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tích tắc! Đếm từng giây nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chớp trước, sấm sau!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ầm ầm! Tớ bịt tai rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lũ quét trên núi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa mỗi lúc một to. Mẹ bày một khay cát làm núi, ở giữa có khe hẹp."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mưa lớn trên núi dồn hết xuống khe hẹp. Nước ào xuống rất nhanh, gọi là lũ quét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, nước chảy xiết quá! Còn ở sông thì sao ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nước sông dâng lên chậm hơn, rồi tràn bờ làm ngập nhà cửa, ruộng vườn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vì vậy khi mưa lớn, mình tránh xa suối và không đi qua dòng nước đang chảy."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chú ơi, cháu nhớ rồi ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nước dồn vào khe hẹp là chảy rất mạnh!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mưa to thì tránh xa suối!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không lội qua dòng nước chảy!"
+    }
+   ],
+   "phim": [
+    "phim/ep04-giong-chop-sam-va-lu.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ tư",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cơn giông qua đi. Cốm mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi nhé: Nghe sấm là vào nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ tư hiện lên."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thêm một điều nữa: khi có giông, không trú dưới cây cao, con nhớ chưa?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mưa lớn thì tránh xa suối, không lội qua dòng nước đang chảy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú ơi, Cô ơi, trời quang rồi ạ! Trang sổ tiếp theo lại bay đi rồi."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bay đi đâu thế, Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bay tới Cầu Vàng ở Bà Nà, Đà Nẵng! Ở đó bầu trời đẹp lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn tem rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giỏi lắm con!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Trời quang rồi, vui quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khi giông, mình thấy gì trước?",
+   "luaChon": [
+    "Tia chớp",
+    "Tiếng sấm",
+    "Cùng một lúc"
+   ],
+   "dung": "Tia chớp",
+   "goiY": "Cái gì đi nhanh hơn: ánh sáng hay âm thanh?",
+   "khen": "Đúng rồi! Ánh sáng nhanh nên thấy chớp trước."
+  },
+  {
+   "cauHoi": "Đếm được sáu giây, giông cách bao xa?",
+   "luaChon": [
+    "Khoảng hai cây số",
+    "Sáu cây số",
+    "Ngay trên đầu"
+   ],
+   "dung": "Khoảng hai cây số",
+   "goiY": "Lấy số giây chia cho ba nhé.",
+   "khen": "Giỏi quá! Sáu chia ba là khoảng hai cây số."
+  },
+  {
+   "cauHoi": "Khi có giông, nên ở đâu?",
+   "luaChon": [
+    "Trong nhà",
+    "Dưới cây cao",
+    "Bên bờ suối"
+   ],
+   "dung": "Trong nhà",
+   "goiY": "Ba Mẹ Cốm cho cả nhà ở đâu?",
+   "khen": "Đúng rồi! Nghe sấm là vào nhà."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chớp và sấm!"
+}

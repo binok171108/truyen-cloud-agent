@@ -1,0 +1,320 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct21",
+ "so": 21,
+ "ten": "Trung Tâm Chỉ Huy Não",
+ "ghiChuNguon": "KidsHealth \"All About the Brain & Nervous System\" (não điều khiển suy nghĩ, cảm xúc, học, nhớ, cử động, nói; não có hàng tỉ tế bào thần kinh; thử thách não học điều mới để tạo thêm kết nối mới).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Câu đố khó quá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Đồi Máy Sao trên Đảo Khởi Đầu, đậu cạnh một hộp câu đố."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita xoay hộp câu đố mãi mà không mở được. Bạn ấy gãi đầu, thở dài."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Shizuka ơi, tớ chịu thôi! Đầu tớ chẳng nghĩ ra được gì cả."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nobita ơi, đừng nản! Mình thử từng bước, tớ ghi lại giúp cậu nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem bộ não của Nobita làm việc nhé! Shizuka đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đi chứ! Tớ mang sổ theo để ghi chép."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mặt này xoay sang đâu nhỉ?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi từng bước nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Máy Sao quay tít kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bầu trời trong đầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita thở dài, há miệng. Tàu Hạt Đậu bay vào, lượn lên cao, tới một vòm rộng lấp lánh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, đẹp quá! Có phải mình lạc lên bầu trời đầy sao không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, Sao Ước. Đây là não, trung tâm chỉ huy của cơ thể."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não có hàng tỉ tế bào thần kinh. Chúng nhấp nháy, nhắn tin cho nhau suốt ngày đêm."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nhiều tin nhắn thế! Tớ ghi không kịp mất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tế bào nhắn tin cho nhau!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ vẽ lại chòm sao này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sáng như một tế bào!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Não chỉ huy mọi việc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bay chậm qua vòm sao. Chỗ nào cũng có đốm sáng nhấp nháy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não chỉ huy mọi việc: nhìn, nghe, chạy nhảy, cả lúc mình suy nghĩ nữa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita muốn xoay hộp, não liền nhắn tin xuống tay. Thế là tay xoay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, vậy lúc giải câu đố, não làm gì?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não nghĩ, thử, rồi nhớ cách làm, Cốm ạ. Não rất thích học điều mới. Học điều mới, tế bào lại nối thêm đường."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Giống đường mòn trên đồi! Đi nhiều lần, đường càng rõ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não chỉ huy mọi việc!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi: não thích học!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vùng nào cũng sáng đẹp!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thử từng bước một",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, các đốm sáng nhấp nháy lung tung! Nobita đang rối quá!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nobita ơi, cậu hít thở chậm, rồi thử lại từng bước nhé. Tớ đọc to từng bước cho cậu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Shizuka! Tớ thở chậm rồi. Tớ nghe cậu đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita nhìn kỹ hình trên hộp, nghe Shizuka đọc từng bước. Các đốm sáng bớt rối, nhấp nháy nhịp nhàng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thử bước một, bước hai, bước ba… Một đường sáng mới nối liền, sáng rực."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cạch! Hộp mở rồi! Tớ giải được rồi, Shizuka ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đốm sáng hết rối rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hít thở chậm, nghĩ từng bước!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đường sáng mới vừa nối xong!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Não chỉ huy giỏi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam, cả đội to trở lại trên đồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hoá ra đầu tớ không chịu thua đâu! Nó chỉ cần thử từng bước thôi."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi hết các bước rồi. Mai mình giải hộp khó hơn nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, gặp bài khó thì thở chậm, thử từng bước. Não thích được thử điều mới lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Não chỉ huy mọi việc mình làm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía nhà sách nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hộp mở rồi, có ngôi sao!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mai mình giải tiếp nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đồi Máy Sao lấp lánh quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai chỉ huy cơ thể?",
+   "luaChon": [
+    "Não",
+    "Dạ dày",
+    "Đầu gối"
+   ],
+   "dung": "Não",
+   "goiY": "Trung tâm chỉ huy trong đầu.",
+   "khen": "Đúng rồi! Não chỉ huy mọi việc."
+  },
+  {
+   "cauHoi": "Gặp bài khó, em làm gì?",
+   "luaChon": [
+    "Thở chậm, thử từng bước",
+    "Bỏ cuộc luôn",
+    "Khóc thật to"
+   ],
+   "dung": "Thở chậm, thử từng bước",
+   "goiY": "Shizuka nhắc Nobita.",
+   "khen": "Giỏi quá! Thử từng bước nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Trung tâm chỉ huy!"
+}

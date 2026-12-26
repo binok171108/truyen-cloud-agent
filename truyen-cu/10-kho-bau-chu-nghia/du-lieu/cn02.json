@@ -1,0 +1,395 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn02",
+ "so": 2,
+ "ten": "Có Công Mài Sắt, Có Ngày Nên Kim",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Có công mài sắt, có ngày nên kim': kiên trì, chịu khó thì việc khó cũng làm được. Nguồn tra: Tiếng Việt 2 (bài đọc cùng tên); Nguyễn Lân, Từ điển thành ngữ và tục ngữ Việt Nam (CHƯA mở lại, người soát mở đọc). Mài sắt thật mất rất nhiều ngày; truyện thu gọn 12 nhát.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "co",
+   "ten": "Bà cụ"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân trường Nobita",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai rơi xuống sân trường của Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở góc sân, một bà cụ đang ngồi mài thanh sắt trên tảng đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bà ơi, bà mài sắt để làm gì ạ?"
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Bà mài thành một cây kim, cháu ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thanh sắt to thế, sao thành kim được?"
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Mỗi ngày mài một chút, nhiều ngày sẽ thành kim."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Sắt cứng, nhưng không cứng mãi."
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Đá này mài được nhiều lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kim bé xíu nhưng khó làm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bàn học góc sân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngồi ở bàn học, chống cằm thở dài."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chữ tớ xấu quá. Tớ chán viết lắm rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bà cụ mài sắt lâu thế mà không chán nhỉ?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hạt giống nằm ngay đầu thanh sắt kìa!"
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Muốn lấy hạt thì giúp bà mài vài nhát nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, cháu giúp bà ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chữ tớ xấu thật mà."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ đẹp được nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống ở đầu sắt kìa!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mài sắt trên đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cầm thanh sắt, chà lên tảng đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chà thật đều tay, từng nhát một nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thanh sắt nhỏ dần, đầu nhọn dần."
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Giỏi lắm! Cháu thấy chưa, nhát nào cũng có ích."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống trên đầu sắt sáng lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy mà chỉ mới mười hai nhát thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Nhát nào cũng có ích."
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Đá nhẵn là nhờ mài lâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "rub",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chà sắt qua lại trên đá nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chà đều tay hơn nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo qua kéo lại trên tảng đá."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đủ mười hai nhát rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Việc nhỏ mỗi ngày",
+   "loi": [
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Việc khó cứ làm từng chút một, ngày nào cũng làm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy mỗi ngày tớ viết một dòng chữ thôi, được không?"
+    },
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Được chứ. Mỗi ngày một dòng, chữ sẽ đẹp dần."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cũng sẽ làm thế ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay mình viết một dòng nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, tớ viết ngay đây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Bà cụ",
+     "loi": "Cây kim này mài từ sắt đó."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mỗi ngày một dòng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng viết một dòng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai hạt đã về. Còn hai mươi tám hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm kiên trì giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới hồ sao ước."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi tám hạt!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Có công mài sắt, có ngày nên ___",
+     "oTrong": [
+      {
+       "the": [
+        "kim",
+        "đinh",
+        "chổi"
+       ],
+       "dung": "kim"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Bà cụ mài sắt thành gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn làm việc khó, mình làm sao?",
+   "luaChon": [
+    "Làm từng chút mỗi ngày",
+    "Bỏ ngay",
+    "Nhờ người khác"
+   ],
+   "dung": "Làm từng chút mỗi ngày",
+   "goiY": "Bà cụ mài mỗi ngày thế nào?",
+   "khen": "Đúng rồi! Từng chút một."
+  },
+  {
+   "cauHoi": "Nobita hứa làm gì mỗi ngày?",
+   "luaChon": [
+    "Viết một dòng chữ",
+    "Chơi cả ngày",
+    "Ngủ sớm"
+   ],
+   "dung": "Viết một dòng chữ",
+   "goiY": "Chữ Nobita xấu, nên làm gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Có công mài sắt, có ngày nên kim!"
+}

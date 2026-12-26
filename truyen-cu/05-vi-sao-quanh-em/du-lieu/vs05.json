@@ -1,0 +1,354 @@
+{
+ "truyen": "visao",
+ "chuong": "vs05",
+ "so": 5,
+ "ten": "Bầu trời đổi màu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Trên Cầu Vàng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ năm bay tới Cầu Vàng trên núi Bà Nà, Đà Nẵng. Cây cầu vàng óng nằm trên hai bàn tay đá khổng lồ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới chân là biển mây trắng. Trời xanh trong, phía xa đã bắt đầu ửng cam."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đẹp quá! Ai tô màu cho bầu trời thế, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không ai tô cả, Shizuka ạ. Màu trời chính là màu của ánh sáng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ ở đây! Nó hỏi: Vì sao bầu trời đổi màu?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình cùng Doraemon tìm hiểu nhé, Cốm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ năm bay cao ghê!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Biển mây ngay dưới chân mình!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cầu Vàng đẹp thật!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ánh sáng nhiều màu",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ánh nắng trông màu trắng, nhưng thật ra có rất nhiều màu trộn vào nhau."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tớ có lăng kính đây. Lăng kính tách được ánh sáng trắng ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tia nắng đi qua lăng kính, hiện ra một dải bảy màu như cầu vồng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đỏ, cam, vàng, lục, lam, chàm, tím! Giống cầu vồng ở vườn nhà Peppa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng rồi! Cầu vồng cũng là ánh nắng bị tách màu trong giọt mưa."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Vậy ánh sáng trắng có đủ các màu trong đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ánh sáng trắng tách ra bảy màu!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bảy màu đẹp quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cầu vồng tí hon trên bìa giấy!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trời xanh, mây trắng",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Doraemon ơi, vậy sao trời lại màu xanh?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ánh nắng đi qua không khí. Không khí hắt ánh sáng xanh đi khắp phía mạnh hơn ánh sáng đỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ánh sáng xanh tỏa khắp bầu trời, nên nhìn đâu mình cũng thấy xanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghé mắt vào ống nhòm ngắm cảnh, nhìn xuống biển mây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mây trắng tinh! Sao mây không xanh hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giọt nước trong mây hắt mọi màu như nhau, trộn lại thành màu trắng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mây dày quá thì che bớt ánh sáng, nên đáy mây thành màu xám."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mây xám dày là sắp mưa rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Biển mây trắng ngay dưới chân!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không khí hắt màu xanh khắp trời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mây trắng như bông!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hoàng hôn trong cốc nước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống. Mặt Trời thấp dần, bầu trời chuyển vàng, cam, rồi đỏ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bầu trời đỏ cam rồi! Vì sao vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc chiều, Mặt Trời ở thấp. Ánh nắng phải đi qua lớp không khí dài hơn nhiều."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dọc đường, màu xanh bị hắt đi gần hết. Còn lại màu vàng, cam, đỏ tới mắt mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đèn pin qua một cốc nước pha vài giọt sữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn ngang thì cốc hơi xanh, mà đầu bên kia lại hắt ra màu cam!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ánh sáng đi đường dài trong cốc cũng đổi màu, như hoàng hôn tí hon!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hoàng hôn trong cốc nước đó!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Trời chiều đẹp như tranh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đốm cam trên bìa giấy kìa!"
+    }
+   ],
+   "phim": [
+    "phim/ep05-vi-sao-bau-troi-thay-mau.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao ngay trên Cầu Vàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Màu trời là màu ánh sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ năm hiện lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhớ nhé: không bao giờ nhìn thẳng vào Mặt Trời, kể cả lúc hoàng hôn."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ sẽ nhắc cả lớp điều đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn kìa! Trang sổ tiếp theo bay xuống phía biển rồi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hướng đó là Bãi Mỹ Khê. Mình xuống biển tìm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm tem rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không nhìn thẳng Mặt Trời nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Xuống biển thôi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao chiều trời đỏ cam?",
+   "luaChon": [
+    "Ánh sáng đi đường dài",
+    "Mặt Trời bị cháy",
+    "Mây được sơn"
+   ],
+   "dung": "Ánh sáng đi đường dài",
+   "goiY": "Lúc chiều Mặt Trời ở cao hay thấp?",
+   "khen": "Đúng rồi! Ánh sáng đi đường dài nên còn màu đỏ cam."
+  },
+  {
+   "cauHoi": "Lăng kính tách ánh sáng trắng thành gì?",
+   "luaChon": [
+    "Nhiều màu",
+    "Nước",
+    "Bóng tối"
+   ],
+   "dung": "Nhiều màu",
+   "goiY": "Bìa giấy sau lăng kính hiện gì?",
+   "khen": "Giỏi quá! Ánh sáng trắng có đủ các màu."
+  },
+  {
+   "cauHoi": "Có được nhìn thẳng Mặt Trời không?",
+   "luaChon": [
+    "Không được",
+    "Được, lúc chiều",
+    "Được một chút"
+   ],
+   "dung": "Không được",
+   "goiY": "Doraemon dặn Cốm điều gì?",
+   "khen": "Đúng rồi! Không bao giờ nhìn thẳng Mặt Trời."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bầu trời!"
+}

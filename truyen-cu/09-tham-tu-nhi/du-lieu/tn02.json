@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn02",
+ "so": 2,
+ "ten": "Vụ Án Cơn Giận Bùng Nổ",
+ "ghiChuNguon": "NHS \"Anger\" https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/ (dấu hiệu: tim đập nhanh, người căng; cách làm: cho mình thời gian nghĩ trước khi làm, đếm đến 10, thở chậm cho bình tĩnh, nói với người khác điều làm mình giận). Mây Giận là đồ tưởng tượng của truyện. Không câu nào nói giận là xấu.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân bóng chày",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ bảy, Cốm và Sao Ước ra sân bóng chày xem các bạn chơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trận đấu vừa xong. Nobita ngồi một mình ở băng ghế, mặt buồn thiu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ đánh trượt bóng. Jaian hét thật to, ném mũ xuống đất rồi bỏ đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới chân băng ghế, chiếc mũ bóng chày của Jaian nằm bẹp dí."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Chào các bạn! Tớ là Doozie, trợ lý thám tử mới của Học Viện!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Doozie! Vụ án mới đây: Jaian đi đâu rồi nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mình đi tìm Jaian thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mũ của Jaian bị bẹp rồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Quả bóng tớ đánh trượt đó."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Mắt tớ tinh lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dấu giày to",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm giơ Kính Lúp lên, soi mặt đất quanh băng ghế."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn này! Dấu giày to, in sâu, cách xa nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dấu sâu và xa nhau. Chắc Jaian đã chạy rất nhanh!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Mình phải đi tìm và hỏi bạn."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Để tớ nhìn kỹ nào. Cỏ bị giẫm rạp thành một vệt, đi lối này!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lối đó dẫn ra sau hàng rào lưới đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm nhẹ nhàng đi theo Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Dấu giày to, in sâu lắm."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình đi nhẹ nhàng thôi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mây Giận",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau hàng rào, Jaian ngồi bó gối. Mặt Jaian đỏ bừng, hai tay nắm chặt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên cạnh Jaian có một đám mây đỏ cam, phồng lên thật to."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Đó là Mây Giận! Ai đang giận, Mây Giận sẽ hiện ra."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Đừng lại gần tớ! Tớ đang bực lắm!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Jaian ơi, cậu thấy thế nào? Cậu kể tớ nghe được không?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ giận vì đội mình thua. Tớ chỉ muốn hét thật to!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian vừa nói to, Mây Giận lại phồng thêm một chút."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Mây Giận đang phồng to!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ đang bực lắm đó."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy thế nào?"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đếm đến mười",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Jaian ơi, lúc giận, người cậu thấy thế nào?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tim tớ đập nhanh. Người tớ căng cứng, tay cứ nắm chặt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đó là tín hiệu cơn giận đang tới đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình thử cùng nhau nhé: hít thật sâu, rồi đếm chậm đến mười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm hít vào thật sâu, thở ra thật chậm. Một, hai, ba…"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "…tám, chín, mười. Ơ, tay tớ không nắm chặt nữa rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Giận nhỏ dần, nhỏ dần, rồi tan thành mưa bụi lấp lánh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mây nhỏ dần rồi kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hít vào… thở ra… thật chậm."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ thấy dễ chịu hơn rồi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Jaian xin lỗi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian nhặt chiếc mũ lên, phủi sạch, rồi đi tìm Nobita."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nobita ơi, tớ xin lỗi vì đã hét. Tớ thấy giận khi đội mình thua."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không sao đâu Jaian. Mai mình cùng tập đánh bóng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giận là bình thường. Quan trọng là mình làm gì lúc giận."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Hít sâu, đếm đến mười, rồi nói bằng lời. Giỏi lắm các thám tử nhí!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Giận thì hít sâu, đếm đến mười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía cổng nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Mũ của tớ sạch rồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mai mình tập bóng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giận là bình thường mà."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khi giận, mình nên làm gì trước?",
+   "luaChon": [
+    "Hít sâu, đếm đến 10",
+    "Hét thật to",
+    "Ném đồ xuống đất"
+   ],
+   "dung": "Hít sâu, đếm đến 10",
+   "goiY": "Jaian đã làm gì cùng các bạn?",
+   "khen": "Đúng rồi! Hít sâu, đếm chậm là bình tĩnh lại."
+  },
+  {
+   "cauHoi": "Hết giận rồi, mình nói thế nào?",
+   "luaChon": [
+    "Tớ thấy giận khi…",
+    "Im lặng bỏ đi",
+    "Đổ lỗi cho bạn"
+   ],
+   "dung": "Tớ thấy giận khi…",
+   "goiY": "Jaian nói gì với Nobita?",
+   "khen": "Giỏi quá! Nói cảm xúc bằng lời."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Cơn Giận!"
+}

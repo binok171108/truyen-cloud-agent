@@ -1,0 +1,424 @@
+{
+ "truyen": "traidat",
+ "chuong": "td13",
+ "so": 13,
+ "ten": "Khu rừng than đá",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 320 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian đáp xuống bìa một khu rừng ẩm ướt. Đồng hồ chỉ: cách đây khoảng ba trăm hai mươi triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, ở đây ẩm và nóng như cái nồi hấp vậy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng lo, nhờ có bong bóng bảo vệ nên cậu không thấy nóng đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhớ nhé, mình chỉ nhìn, không chạm, không mang gì về."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây dương xỉ này cao hơn cả nhà tớ luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn kìa! Cái cây kia có vảy như da rắn nè! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là cây thân vảy. Thời này gọi là kỷ Than đá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc ấy, đất liền rất ẩm và ấm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, tớ chẳng thấy bông hoa nào cả."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc này chưa có hoa đâu, Nobita. Hoa đầu tiên còn lâu lắm mới nở."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian của tớ bền lắm đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá dương xỉ cong như một chiếc ô!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Ở đây xanh mướt luôn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Rừng dương xỉ khổng lồ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm đi giữa rừng cây cao vút. Nắng len qua những tán lá xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ngước cổ mỏi luôn mà vẫn chưa thấy ngọn cây!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cây thân vảy cao tới mấy chục mét đó, Cốm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Những hình thoi trên thân là dấu của lá cũ đã rụng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hình thoi nhiều quá, mà xếp đều tăm tắp nữa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thân cây nhìn như chiếc áo len đan hoa văn vậy! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả khu rừng này mọc trong đầm lầy, nơi đất lúc nào cũng ẩm nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dương xỉ với mộc tặc mọc chen nhau, nhìn vui ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rừng này chưa có hoa, cũng chưa có chim. Chỉ có xanh, xanh và xanh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có tiếng vo vo thật to vang lên từ phía mặt hồ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cây thân vảy mọc thẳng như cột nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lá dương xỉ mềm như lông chim."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mộc tặc có đốt như cây tre nhỏ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đếm hoài không hết các hình thoi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chuồn chuồn khổng lồ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vo vo vo! Một con chuồn chuồn khổng lồ bay lượn trên mặt hồ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, to quá! Cánh nó dài gần bằng cánh tay tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó tên là Meganeura, đọc là Mê-ga-neu-ra."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hai cánh dang ra khoảng bảy mươi xăng-ti-mét, to như một chú chim bồ câu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chuồn chuồn bây giờ bé xíu mà. Sao hồi xưa nó to thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rừng cây rất nhiều, nên không khí lúc ấy có nhiều ôxy hơn bây giờ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ nhờ vậy mà côn trùng lớn được như thế."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nó bay nhanh quá, mắt tớ xoay tròn luôn!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó bắt côn trùng nhỏ để ăn, không để ý đến mình đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào bạn chuồn chuồn nhé! Tớ vẫy tay chào bạn nè!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Meganeura bay lượn để bắt côn trùng nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cánh nó trong suốt như giấy bóng kính!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tớ cũng biết bay nè!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bò trong bùn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm đi tới bờ đầm. Bùn nâu sền sệt, và có thứ gì đó đang cựa quậy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có con vật bò ra khỏi nước kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là một loài lưỡng cư. Chúng sống được cả dưới nước lẫn trên cạn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống con sa giông trong sách của tớ ghê."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chúng là con cháu của những chú cá vây khoẻ mà mình gặp ở chuyến trước."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chúng đã học được cách bò trên đất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Da bạn ấy ướt nhẹp luôn nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, da lưỡng cư lúc nào cũng ẩm. Chúng còn đẻ trứng trong nước nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn lưỡng cư ơi, bò chậm thôi, kẻo trượt bùn đó nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn ấy bò từng bước chậm rì!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mắt bạn ấy lồi trên đầu kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ muốn bò thử trên bùn quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cây cổ xưa thành than đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rừng than đá sống rất lâu. Rồi những cây già ngã xuống, chìm vào bùn nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cây ngã xuống rồi thì sao hả Doraemon? Chúng cứ nằm đó mãi à?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xem này, Nobita. Tớ có mô hình lát cắt của đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bùn đất phủ lên cây, dày dần. Hàng triệu năm sau, cây bị ép chặt thành than đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy than đá được làm từ cây thật sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy! Ngày nay con người đào than lên rồi đốt để lấy năng lượng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng khói than làm bẩn không khí. Mình dùng thêm gió và nắng để làm điện nữa nhé, Doraemon!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Cây cổ xưa chết, bị chôn dưới đất rất lâu thì thành than đá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lớp than đen nằm sâu dưới đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Than đá đen bóng và rất cứng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi bài đầy đủ nè!"
+    }
+   ],
+   "phim": [
+    "phim/ep10-rung-than-da.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Than đá được tạo thành từ gì?",
+   "luaChon": [
+    "Cây cổ xưa",
+    "Đá cuội",
+    "Nước biển"
+   ],
+   "dung": "Cây cổ xưa",
+   "goiY": "Doraemon cho xem lát cắt đất. Thân cây bị chôn rất lâu.",
+   "khen": "Giỏi quá! Than đá được tạo từ cây cổ xưa."
+  },
+  {
+   "cauHoi": "Cây thân vảy mọc ở đâu?",
+   "luaChon": [
+    "Trong đầm lầy",
+    "Trên sa mạc",
+    "Trên băng"
+   ],
+   "dung": "Trong đầm lầy",
+   "goiY": "Đất ở đó lúc nào cũng ẩm nước.",
+   "khen": "Đúng rồi! Rừng than đá mọc trong đầm lầy ẩm."
+  },
+  {
+   "cauHoi": "Con người đốt than để lấy gì?",
+   "luaChon": [
+    "Năng lượng",
+    "Hoa quả",
+    "Nước uống"
+   ],
+   "dung": "Năng lượng",
+   "goiY": "Đốt than thì nóng lên và cho điện, cho nhiệt.",
+   "khen": "Giỏi lắm! Đốt than lấy năng lượng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Rừng than đá!"
+}

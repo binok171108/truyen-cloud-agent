@@ -1,0 +1,651 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd07",
+ "so": 7,
+ "ten": "Nhật ký Trại Sinh Tồn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ Catnip"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm đầu ở Trại Sinh Tồn trên núi. Cạnh cái lều xẹp lép, cuốn vở ô li rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra trước. Bộp, bộp! Dẻo em và Bé Dẻo lăn theo, ướt đẫm sương đêm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào các cậu! Trại Sinh Tồn kéo dài ba tuần. Nhưng lều nhà Dẻo… quên mang cột rồi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, em muốn ngủ cái lều to nhất cơ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Có mỗi một cái lều thôi em. Mà lều không cột thì xẹp như bánh tráng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Chân cao su của tớ dài ra thành cà kheo được. Tớ làm cột lều!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo đi cà kheo vào cửa lều, vươn người thật cao. Vải lều căng phồng, đầu Dẻo thò ra trên chóp!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Lều dựng xong rồi! Mà cái cột lều này còn biết nháy mắt nữa kìa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu giữ nhật ký trại nhé. Tối nào cũng đánh dấu một ngày, mỗi hàng bảy ngày là một tuần."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cho em cầm bút đánh dấu! Tay em ngắn nhưng dẻo lắm!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia cho bảy là xem có mấy nhóm bảy. Bảy ngày một tuần, mười bốn ngày hai tuần!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuýt! Trưởng trại DJ Catnip thổi còi. Lều nhà Dẻo đứng vững, cột lều Dẻo nháy mắt chào cả trại."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Chào các cậu! Luật trại: tối nào cũng đánh một dấu vào nhật ký."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nhật ký của chị: mỗi hàng bảy ô, từ thứ hai đến chủ nhật. Em đánh dấu nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống lịch mưa hôm tớ với Ba đuổi cầu vồng: mỗi hàng bảy ngày!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một tuần trôi qua. Tối nào Dẻo em cũng vươn tay cao su, đánh một dấu: tích!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đủ một hàng bảy ô! Bảy chia bảy bằng một: một tuần ạ!",
+     "phepTinh": "7 : 7 = 1"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Mười bốn ngày thì mình ở trại được mấy tuần?",
+     "phepTinh": "14 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuần thứ hai trôi qua: leo núi, câu cá, nhóm lửa. Tối nào cũng tích, tích!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai hàng, mỗi hàng bảy ngày. Mười bốn chia bảy bằng hai!",
+     "phepTinh": "14 : 7 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, em đánh dấu giỏi nhất trại. Em được phần kẹo to hơn chứ?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đánh dấu giỏi thì được… đánh dấu tiếp, em ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuần thứ ba: tích, tích… thêm sáu ngày. Đêm nào Dẻo cũng làm cột lều, và Dẻo buồn ngủ lắm rồi."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi mốt ngày là mấy tuần? Đêm nay sẽ biết!",
+     "phepTinh": "21 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm thứ hai mươi mốt. Cột lều Dẻo ngáp dài, gật gù… gật gù… khò khò!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cột lều đang ngáy! Em chưa đánh dấu ngày cuối mà…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phụp! Cột lều ngủ quên, lều sụp xuống trùm kín Dẻo em. Chỉ còn hai sợi tóc xoăn ngoe nguẩy."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "DJ ơi, Dẻo em bị lều đè mất rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng từ dưới lều, một cánh tay cao su nhỏ thò ra, cầm bút mò tới ô cuối cùng. Tích!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo em vẫn đánh dấu từ trong lều! Đủ hai mươi mốt ngày rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe reo, cột lều giật mình tỉnh giấc. Tưng! Dẻo vươn thẳng người, lều bật dựng lại như cũ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba hàng bảy ngày. Hai mươi mốt chia bảy bằng ba: ba tuần!",
+     "phepTinh": "21 : 7 = 3"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Ba tuần, hết trại! Sáng mai cả trại nhóm lửa chia tay bên sông, nướng kẹo dẻo!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng cuối cùng, sương lạnh trên bờ sông. Cả trại nhóm lửa chia tay. Cạnh lửa có hũ thủy tinh rỗng."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Tuýt! Nướng kẹo dẻo nào! Luật trại: mỗi que xiên đúng bảy viên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hả? Ai gọi Dẻo đấy? Tớ đây… khò…"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Kẹo dẻo, không phải Dẻo! Ba tuần làm cột lều, cậu cứ ngủ bù đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo xé túi kẹo, đổ vào hũ. Hai mươi tám viên trắng hồng xếp thành từng lớp."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Hai mươi tám viên, mỗi que bảy viên. Bớt mấy lần thì hết hũ?",
+     "phepTinh": "28 : 7 = ?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tóc lò xo của chị gõ nắp một cái, bảy viên nhảy ra xiên vào que!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boing! Bớt bảy. Boing! Bớt bảy. Boing, boing! Bớt bảy, bớt bảy. Hũ trống trơn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bớt bảy bốn lần là hết. Hai mươi tám chia bảy bằng bốn!",
+     "phepTinh": "28 : 7 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, que nào to nhất là của em nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Que nào cũng đúng bảy viên, em ơi. Chẳng có que nào to hơn đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả trại nướng kẹo vàng ruộm, thổi phù phù rồi ăn sạch bốn que. Pillow ngáp thật dài."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tớ còn một túi ba mươi lăm viên. Ăn kẹo dẻo xong ngủ ngon lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo đổ túi của Pillow vào hũ: ba mươi lăm viên, năm lớp trắng hồng."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Ba mươi lăm viên, mỗi que bảy viên. Được mấy que hả Cốm?",
+     "phepTinh": "35 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boing, boing, boing, boing, boing! Năm lần bớt bảy, năm que kẹo đứng thẳng hàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm que, mỗi que bảy viên. Ba mươi lăm chia bảy bằng năm!",
+     "phepTinh": "35 : 7 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả trại lại ăn sạch năm que. Pillow ôm gối ngủ gật ngay bên đống lửa."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Túi cuối của tớ đây, bốn mươi hai viên. Ăn xong là về nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo đổ túi của DJ vào hũ: bốn mươi hai viên, sáu lớp trắng hồng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bốn mươi hai viên. Chị Cốm ơi, bớt mấy lần thì hết?",
+     "phepTinh": "42 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boing! Boing! Boing! Boing! Boing! Boing! Sáu lần bớt bảy. Hũ lại trống trơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu lần bớt bảy là hết. Bốn mươi hai chia bảy bằng sáu!",
+     "phepTinh": "42 : 7 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có gì lạnh buốt rơi trúng mũi Dẻo. Dẻo tỉnh hẳn: tuyết! Trên đồi, tuyết đầu mùa đang rơi!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Thu dọn đồ, kéo về cổng trại dưới chân đồi thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tuyết phủ trắng đồi. Từ cổng trại lên đỉnh đồi, cứ bảy bước lại cắm một cột mốc."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Cột ở cổng ghi số không. Đồ của mỗi lều đang nằm ở một cột trên đồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo kéo người cao su dài ngoằng như cây sào, nhìn qua màn tuyết, thấy cột trên cùng: bảy mươi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ kéo xe trượt lên cột có đồ. Xe trượt về cổng, qua mỗi cột là lùi bảy, đủ một chặng!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Gối của tớ ở cột bốn mươi chín. Về cổng mấy chặng?",
+     "phepTinh": "49 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay kéo xe lên cột bốn mươi chín, chất gối vào. Thả ra! Bộp, bộp… xe trượt về cổng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy chặng, mỗi chặng lùi bảy. Bốn mươi chín chia bảy bằng bảy!",
+     "phepTinh": "49 : 7 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow ôm gối, ngủ gật ngay cạnh đống đồ ở cổng. Khò khò!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Loa của tớ ở cột năm mươi sáu. Kéo giúp tớ nhé!",
+     "phepTinh": "56 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo kéo vút xe lên cột năm mươi sáu, chở cái loa của DJ. Bộp, bộp… xe trượt về cổng."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Tám chặng về tới số không. Năm mươi sáu chia bảy bằng tám!",
+     "phepTinh": "56 : 7 = 8"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba lô của tớ với cậu ở cột sáu mươi ba. Mấy chặng nhỉ?",
+     "phepTinh": "63 : 7 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cho em ngồi xe trượt! Em nhỏ xíu, nhẹ tênh mà!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Xe chở đồ, không chở em! Em đứng đây đếm chặng đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo kéo xe lên cột sáu mươi ba. Boing! Tóc Bé Dẻo hất ba lô lên xe, xe trượt về cổng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em đếm rồi: chín chặng! Sáu mươi ba chia bảy bằng chín!",
+     "phepTinh": "63 : 7 = 9"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lều mình ở cột bảy mươi, xa nhất! Mấy chặng hả anh?",
+     "phepTinh": "70 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo kéo xe lên tận đỉnh, chất lều cuộn vào. Bộp, bộp… xe trượt suốt từ bảy mươi về không!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười chặng, hết cột! Bảy mươi chia bảy bằng mười!",
+     "phepTinh": "70 : 7 = 10"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Phần to nhất là của em: mười chặng! Mà em có được ngồi đâu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn chuyến xe trượt, đồ đạc về đủ ở cổng. Pillow ngáp, vẫn chưa tỉnh hẳn."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Xe buýt tới rồi! Tạm biệt các cậu, hẹn trại sau nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tà ở cổng trại. Xe buýt đã chở Pillow và DJ về trước. Tuyết rơi lất phất."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba tuần nhật ký, kẹo dẻo bớt bảy, xe trượt lùi bảy: toàn là chia cho bảy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình viết cả chuyến đi thành bảng chia bảy nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy chia bảy bằng một, mười bốn chia bảy bằng hai, cứ thế đến bảy mươi chia bảy bằng mười.",
+     "phepTinh": "7 : 7 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân bảy hôm đuổi cầu vồng: bảy nhân ba bằng hai mươi mốt, như ba tuần mưa!",
+     "phepTinh": "21 : 7 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba nhân bảy cũng bằng hai mươi mốt. Ba số này là một gia đình!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba tuần em đánh dấu nhật ký, kể cả lúc bị lều đè. Em giỏi nhất!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ừ, nhưng việc to nhất trại là của cột lều: ba tuần đứng ngủ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Về nhà tớ phải giặt cả núi tất đầy tuyết. Nghe nói có bạn bạch tuộc tám tay giúp giặt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo trượt bụng như chim cánh cụt, chui tọt vào vở. Cốm vẫy tay: Hẹn gặp ở nhà!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 56 : 7 = ?",
+   "luaChon": [
+    "7",
+    "8",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Bảy nhân mấy thì bằng năm mươi sáu?",
+   "khen": "Đúng rồi! Năm mươi sáu chia bảy bằng tám."
+  },
+  {
+   "cauHoi": "Có hai mươi mốt ngày chia đều vào bảy tuần. Mỗi tuần mấy ngày?",
+   "luaChon": [
+    "4",
+    "21",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Chia lần lượt, mỗi tuần một ngày.",
+   "khen": "Giỏi lắm! Hai mươi mốt chia bảy bằng ba."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 7 × ? = 42",
+   "luaChon": [
+    "6",
+    "7",
+    "5"
+   ],
+   "dung": "6",
+   "goiY": "Đếm thêm bảy đến bốn mươi hai.",
+   "khen": "Đúng! Bảy nhân sáu bằng bốn mươi hai, nên bốn mươi hai chia bảy bằng sáu."
+  },
+  {
+   "cauHoi": "Có mười bốn ngày, mỗi tuần bảy ngày. Được mấy tuần?",
+   "luaChon": [
+    "3",
+    "2",
+    "1"
+   ],
+   "dung": "2",
+   "goiY": "Cứ bảy ngày là một tuần.",
+   "khen": "Đúng rồi! Mười bốn chia bảy bằng hai."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 35 : 7 = 4",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Thử lại: bảy nhân bốn bằng mấy?",
+   "khen": "Đúng là sai rồi! 35 : 7 = 5. Ba mươi lăm chia bảy bằng năm."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bảy mươi chia bảy bằng mấy? 7 × 10 = 70",
+   "luaChon": [
+    "7",
+    "10",
+    "70"
+   ],
+   "dung": "10",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bảy mươi chia bảy bằng mười."
+  },
+  {
+   "cauHoi": "Từ bốn mươi chín nhảy lùi, mỗi bước bảy, về số không. Mấy bước?",
+   "luaChon": [
+    "7",
+    "8",
+    "6"
+   ],
+   "dung": "7",
+   "goiY": "Mỗi bước bớt bảy, đếm số bước.",
+   "khen": "Giỏi quá! Bốn mươi chín chia bảy bằng bảy."
+  },
+  {
+   "cauHoi": "Mỗi tuần bảy ngày. Có mấy tuần?",
+   "luaChon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Đếm số tuần.",
+   "khen": "Đúng rồi! Hai mươi tám chia bảy bằng bốn.",
+   "hinh": {
+    "item": "📅",
+    "each": 7,
+    "groups": 4,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 7 × ? = 7",
+   "luaChon": [
+    "1",
+    "2",
+    "7"
+   ],
+   "dung": "1",
+   "goiY": "Đếm thêm bảy đến bảy.",
+   "khen": "Đúng! Bảy nhân một bằng bảy, nên bảy chia bảy bằng một."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng chín?",
+   "luaChon": [
+    "63 : 7",
+    "70 : 7",
+    "56 : 7"
+   ],
+   "dung": "63 : 7",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Sáu mươi ba chia bảy bằng chín."
+  }
+ ]
+}

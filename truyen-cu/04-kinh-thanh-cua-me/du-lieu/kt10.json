@@ -1,0 +1,437 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt10",
+ "so": 10,
+ "ten": "Vào Đất Hứa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "giosue",
+   "ten": "Giôsuê"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "rut",
+   "ten": "Rút"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Qua sông Giođan",
+   "nguon": "khung truyện; Gs 1,1-2; 3,14-17",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy cũ lại hiện ra, sờn mép, thơm mùi giấy ngả vàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sau chuyện sa mạc, ông Môsê đã qua đời. Giôsuê lên thay ông dẫn dân."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Họ sắp vào Đất Hứa, vùng đất Chúa đã hứa từ thời Ápraham."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi và cả dân này hãy qua sông Giođan, vào đất Ta ban."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bấy giờ là mùa gặt. Đến bờ sông, nước đầy tràn hai bờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tư tế, những người lo việc thờ phượng Chúa, khiêng Hòm Bia đi trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chân họ vừa chạm nước, nước phía trên ngừng chảy, dựng đứng lên thành một khối."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tư tế đứng yên giữa sông. Cả dân Ítraen đi qua trên đất khô."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống chuyện Biển Đỏ quá! Chúa lại mở đường cho họ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước sông Giođan đầy tràn hai bờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tư tế khiêng Hòm Bia đi trước."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi và cả dân này hãy qua sông Giođan."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mười hai tảng đá",
+   "nguon": "Gs 4,1-9.19-24",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi cả dân đã sang sông, Thiên Chúa dặn Giôsuê thêm một việc."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy chọn mười hai người, mỗi chi tộc một người."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Bảo họ lấy mười hai tảng đá từ giữa lòng sông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi người vác một tảng đá trên vai, đủ số mười hai chi tộc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ đem đá qua sông, đặt xuống ngay nơi dân dừng chân nghỉ đêm."
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Mai này con cháu hỏi: những tảng đá này nghĩa là gì?"
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Anh em hãy kể: nước sông Giođan đã ngừng chảy trước Hòm Bia."
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Để muôn dân biết tay Đức Chúa mạnh mẽ dường nào."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Đá để nhắc nhớ, giống ảnh gia đình mình hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Chuyện Chúa làm cho mình, mình kể lại cho con cháu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười hai người, mỗi người vác một tảng đá trên vai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười hai tảng đá được đặt lại để nhắc nhớ."
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Anh em hãy kể lại cho con cháu nghe."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Thành Giêricô",
+   "nguon": "Gs 6,1-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen tới trước thành Giêricô. Cổng thành đóng chặt, không ai ra vào."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta trao Giêricô vào tay ngươi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Mỗi ngày, các ngươi đi quanh thành một vòng. Làm vậy sáu ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy tư tế cầm bảy cái tù và bằng sừng cừu, đi trước Hòm Bia."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngày thứ bảy, cả đoàn đi quanh thành bảy vòng."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Khi nghe tiếng tù và, toàn dân hãy reo hò thật lớn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Bấy giờ tường thành sẽ sụp đổ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chỉ đi vòng vòng thôi hả Mẹ? Lạ quá!"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Chúa muốn dân biết: thành đổ là nhờ Chúa, không phải nhờ sức mình."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cổng thành Giêricô đóng chặt, không ai ra vào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy tư tế cầm bảy cái tù và bằng sừng cừu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tư tế đi trước Hòm Bia."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tường thành đổ",
+   "nguon": "Gs 6,8-16.20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu ngày liền, dân Ítraen đi quanh thành, mỗi ngày một vòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tù và vang lên, nhưng dân không được hé môi nói lời nào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng ngày thứ bảy, mọi người dậy thật sớm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lần này họ đi quanh thành bảy vòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến vòng thứ bảy, các tư tế thổi tù và."
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Hãy reo lên! Đức Chúa đã trao thành này cho anh em!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả dân reo hò vang trời, tiếng tù và vang dội khắp nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi tường thành Giêricô sụp đổ ngay tại chỗ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Oa, tường đổ thật rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen đi quanh thành bảy vòng."
+    },
+    {
+     "ai": "giosue",
+     "ten": "Giôsuê",
+     "loi": "Hãy reo lên! Đức Chúa đã trao thành cho anh em!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bức tường thành sụp đổ."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bà Rút trung thành",
+   "nguon": "R 1,1-8.14-18; 2,2-9; 4,13-17; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rút sống ở xứ Môáp, mẹ chồng là bà Naomi. Cả hai đều đã mất chồng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Naomi về quê Bêlem, bảo hai nàng dâu về nhà mẹ mình. Rút nhất định đi theo bà."
+    },
+    {
+     "ai": "rut",
+     "ten": "Rút",
+     "loi": "Xin mẹ đừng bảo con bỏ mẹ. Mẹ đi đâu, con đi đó."
+    },
+    {
+     "ai": "rut",
+     "ten": "Rút",
+     "loi": "Dân của mẹ là dân của con. Thiên Chúa của mẹ là Thiên Chúa của con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rút ra đồng mót lúa nuôi mẹ chồng. Chủ ruộng là ông Bôát, đối xử với nàng thật tử tế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về sau ông Bôát cưới Rút. Người chắt của họ là vua Đavít."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rút thương mẹ chồng nhiều quá, Mẹ nhỉ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ. Tình thương trung thành ấy giống Chúa thương con: Người không bao giờ bỏ con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin cho con biết thương yêu ông bà, ba mẹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vua Đavít hả? Tớ muốn đọc tiếp xem ông là ai!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "rut",
+     "ten": "Rút",
+     "loi": "Mẹ đi đâu, con đi đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rút ra đồng mót lúa nuôi mẹ chồng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Naomi quyết định trở về quê ở Bêlem."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai khiêng Hòm Bia đi trước?",
+   "luaChon": [
+    "Các lính",
+    "Các tư tế",
+    "Các em bé"
+   ],
+   "dung": "Các tư tế",
+   "goiY": "Những người lo việc thờ phượng Chúa.",
+   "khen": "Đúng rồi! Các tư tế khiêng Hòm Bia."
+  },
+  {
+   "cauHoi": "Các tư tế thổi gì quanh thành?",
+   "luaChon": [
+    "Sáo",
+    "Kèn đồng",
+    "Tù và"
+   ],
+   "dung": "Tù và",
+   "goiY": "Một loại kèn làm bằng sừng cừu.",
+   "khen": "Giỏi quá! Các tư tế thổi tù và."
+  },
+  {
+   "cauHoi": "Rút ra đồng mót lúa nuôi ai?",
+   "luaChon": [
+    "Mẹ chồng",
+    "Mẹ ruột",
+    "Bà ngoại"
+   ],
+   "dung": "Mẹ chồng",
+   "goiY": "Rút làm việc để nuôi người thân.",
+   "khen": "Đúng rồi! Rút mót lúa nuôi mẹ chồng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Giêricô!"
+}

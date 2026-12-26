@@ -1,0 +1,389 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn16",
+ "so": 16,
+ "ten": "Há Miệng Chờ Sung",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Há miệng chờ sung': ngồi chờ may mắn thì không được gì, phải tự làm. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Cốm không tự leo cây, có Ba giữ thang.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đồng hoa, cây sung",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười sáu rơi xuống đồng hoa giấc mơ, dưới cây sung."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây sung to, quả chín mọc thành chùm ở thân."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ nằm đây, quả sẽ rụng vào miệng thôi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chờ mãi chẳng có gì đâu con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Jaian há miệng chờ lâu rồi kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ có cách hay hơn nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Quả sung chín thơm lắm."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ chờ quả rụng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chờ mãi chẳng được",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió không thổi. Quả sung vẫn treo trên thân."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Sao chưa rụng nhỉ? Tớ đói rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Muốn có quả thì phải tự làm."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Há miệng chờ sung thì chẳng được gì!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm hỏi Ba cách hái an toàn nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có thang thấp để dựa kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Muốn có thì phải làm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thang thấp ba bậc."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chọn cách đúng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ba cách để lấy quả sung."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chọn cách đúng cho Jaian nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba giữ thang vững. Cốm hái quả sung chín ở bậc thấp."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ cũng muốn hái! Ba giúp tớ nhé?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ, ba giữ thang. Con hái từng quả nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống sáng lên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nằm chờ thì không có quả."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba giữ thang cho con."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm cách đúng để lấy quả!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cách này chưa hái được. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ba giữ thang, Cốm hái bậc thấp."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cách này đúng rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tự cất cặp, tự gấp chăn",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sáng rồi, con dậy gấp chăn nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con tự gấp chăn ạ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cặp của con để đâu?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con tự cất cặp lên giá!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Việc của mình, mình tự làm nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con tự làm giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Việc của mình tự làm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con của mẹ giỏi quá."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào hai ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười sáu mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười sáu hạt đã về. Còn mười bốn hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết tự làm, không ngồi chờ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới sân bóng chày, bãi trống cuối sân."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười sáu lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười sáu hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười bốn hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Há ___ chờ ___",
+     "oTrong": [
+      {
+       "the": [
+        "miệng",
+        "tay"
+       ],
+       "dung": "miệng"
+      },
+      {
+       "the": [
+        "sung",
+        "táo"
+       ],
+       "dung": "sung"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Jaian nằm há miệng chờ quả gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn có quả sung, làm gì?",
+   "luaChon": [
+    "Cùng Ba hái",
+    "Nằm chờ",
+    "Đợi mưa"
+   ],
+   "dung": "Cùng Ba hái",
+   "goiY": "Ba giữ cái gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Sáng dậy, Cốm tự làm gì?",
+   "luaChon": [
+    "Gấp chăn, cất cặp",
+    "Nằm ườn",
+    "Bắt Mẹ làm"
+   ],
+   "dung": "Gấp chăn, cất cặp",
+   "goiY": "Cốm tự làm hai việc gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Há miệng chờ sung!"
+}

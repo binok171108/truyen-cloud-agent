@@ -1,0 +1,315 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct15",
+ "so": 15,
+ "ten": "Phòng Tập Cơ Bắp",
+ "ghiChuNguon": "healthdirect \"Bones, muscles and joints\" (hơn 600 cơ); KidsHealth \"Bones, Muscles & Joints\" (cơ co lại rồi thả lỏng để cử động bộ phận cơ thể; tim cũng là cơ); KidsHealth \"Preventing Children's Sports Injuries\" (khởi động, giãn cơ trước khi tập và thi đấu).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cánh tay mỏi nhừ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới sân bóng chày, đậu trên hàng rào. Bé Dẻo đang múa xoay tròn trên bãi cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả tuần Nobita chỉ ngồi xem tivi. Hôm nay bạn ấy cầm gậy vung thật mạnh, không khởi động gì cả."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ui da! Cánh tay tớ mỏi nhừ, giơ lên không nổi nữa!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nobita ơi, phải khởi động trước chứ! Tớ múa xong vẫn dẻo dai nè!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem cơ bắp tay của Nobita nhé! Bé Dẻo đi cùng không?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đi chứ! Tớ muốn biết vì sao tớ dẻo dai thế!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gậy nặng hơn tớ tưởng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Xoay một vòng, dẻo dai ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sân bóng rộng thênh thang!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Những sợi dây chun",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu tới một căn phòng có hàng nghìn sợi dây hồng, xếp thành bó, căng như dây chun."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là cơ bắp tay. Cơ thể có hơn sáu trăm cơ, giúp mình chạy, nhảy, cười và nhai."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hơn sáu trăm cơ! Thảo nào tớ múa được nhiều động tác thế!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cơ bắp làm sao cho tay cử động được, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ co ngắn lại, kéo xương đi theo. Thế là tay cử động được, Sao Ước ạ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ co lại, kéo xương lên!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu trăm cơ cùng múa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phòng tập toàn dây chun hồng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Co lại, thả lỏng",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, lúc Nobita gập tay lên thì cơ nào làm việc?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ ở trước bắp tay co lại, ngắn và phồng lên, kéo cẳng tay gập lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc nghỉ, cơ thả lỏng, mềm ra như sợi dây chun chùng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Co lại, thả lỏng! Lúc múa, cơ của tớ cũng làm thế!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay cơ tay của Nobita mệt lả rồi, vì phải làm việc mạnh đột ngột quá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ co lại, kéo tay gập lên!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Gập, duỗi, gập, duỗi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Co lại rồi thả lỏng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Khởi động cùng Bé Dẻo",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trước khi chơi, mình khởi động cho cơ ấm lên. Sau khi chơi, nghỉ và uống nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nghỉ tay một lúc, uống nước nhé. Rồi khởi động cùng Bé Dẻo!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ xoay cổ tay, xoay vai, vươn người đây. Một, hai, ba…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những sợi cơ ấm dần lên, co duỗi nhịp nhàng, dẻo hơn hẳn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đó! Tập đều mỗi ngày, cơ sẽ khoẻ và dẻo dai như tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái tim cũng là một cơ đấy. Chạy nhảy đều đặn, tim cũng khoẻ theo."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Quả tạ bông nhẹ tênh!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Xoay vai, vươn người!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ ấm lên rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Dẻo dai mỗi ngày",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên sân bóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo dạy Nobita xoay vai, nghiêng người, kiễng chân. Nobita làm theo, cười tít mắt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tay tớ đỡ mỏi rồi! Mai tớ khởi động trước rồi mới đánh bóng."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cậu sẽ dẻo dai như tớ cho xem! Mai mình tập tiếp nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Khởi động trước, tập đều mỗi ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía quán mì của Bác Tanaka."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khởi động xong mới vung gậy!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Dẻo dai, dẻo dai!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng xoay vòng nè!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cơ làm gì để tay cử động?",
+   "luaChon": [
+    "Co lại, kéo xương",
+    "Phát sáng",
+    "Ngủ say"
+   ],
+   "dung": "Co lại, kéo xương",
+   "goiY": "Như dây chun co lại.",
+   "khen": "Đúng rồi! Cơ co lại, kéo xương."
+  },
+  {
+   "cauHoi": "Trước khi chơi thể thao, em làm gì?",
+   "luaChon": [
+    "Khởi động",
+    "Ngủ trưa",
+    "Ăn thật no"
+   ],
+   "dung": "Khởi động",
+   "goiY": "Bé Dẻo dạy Nobita.",
+   "khen": "Giỏi quá! Khởi động cho cơ ấm lên."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cơ bắp!"
+}

@@ -1,0 +1,406 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh09",
+ "so": 9,
+ "ten": "Tết Hàn Thực",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân làng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba Mẹ dẫn Cốm đi thăm lễ hội ở Bắc Ninh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sân làng có giếng nước, lại có cả cây cau!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, hôm nay là ngày gì vậy ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay là mùng ba tháng Ba âm lịch, ngày Tết Hàn Thực."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hàn Thực nghĩa là gì hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "\"Hàn thực\" nghĩa là ăn đồ nguội. Cái tên này có từ rất xa xưa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ngày này, nhà mình làm bánh trôi, bánh chay để dâng cúng tổ tiên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm muốn làm bánh cùng mọi người!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nước giếng làng mát lạnh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây cau cao lêu nghêu ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chum này đựng nước sạch của làng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhào bột nặn bánh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong gian bếp nhỏ, cả nhà cùng nhau nhào bột nếp."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bột nếp phải nhào với nước ấm thì mới mịn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nặn viên tròn như viên bi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Viên của tớ méo xẹo rồi, hi hi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giữa mỗi viên bột, Mẹ giấu vào một miếng đường phên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ồ, bên trong có đường nâu ngọt lịm!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bên ngoài trắng, bên trong ngọt. Đấy là bánh trôi đó con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm xếp từng viên bánh tròn xoe lên chiếc nia tre."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bột nếp trắng mịn như mây."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đường phên màu nâu, ngọt thơm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy viên bánh tròn xoe!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Luộc bánh trôi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ thả từng viên bánh vào nồi nước sôi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, bánh chìm xuống đáy hết rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con đợi một chút, khi chín bánh sẽ nổi lên mặt nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nổi lên rồi! Bánh nổi lên tròn xoe!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bánh nổi lên tức là bánh đã chín rồi đấy con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ… viên của tớ bị vỡ, đường chảy ra mất rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhớ nhé: phải vê bột thật kín thì bánh mới không bị vỡ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để Cốm giúp Sao Ước vê lại cho tròn nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Viên bánh mới tròn xoe, đường được giữ kín bên trong."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nồi nóng lắm, con đừng lại gần nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cái muôi này để vớt bánh nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Bánh nổi lên rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bánh chay và mâm cúng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ nấu nồi nước đường, rồi rắc vừng lên những bát bánh chay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh chay khác bánh trôi ở chỗ nào hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh chay viên dẹt, nhân đậu xanh, ăn kèm với nước đường vàng sánh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rắc thêm vừng thơm lên trên nữa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bánh trôi, bánh chay được xếp ngay ngắn lên mâm cúng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày hôm nay, mình dâng bánh cúng tổ tiên để nhớ ơn ông bà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhớ ơn ông bà, nhớ ơn cả tổ tiên nữa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó chính là \"uống nước nhớ nguồn\" đấy con."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mâm cúng có bánh trôi, bánh chay."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh trôi trắng tròn, dâng lên tổ tiên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vừng đen thơm thơm!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Quây quần ăn bánh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, cả nhà ngồi ăn bánh trên chiếc chõng tre."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh trôi ngọt quá, nhân đường tan ngay trong miệng!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nữ sĩ Hồ Xuân Hương có một bài thơ viết về bánh trôi đấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thân em vừa trắng lại vừa tròn,"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bảy nổi ba chìm với nước non."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh trôi nổi lên, đúng như trong thơ luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vừa ăn bánh vừa nhớ ơn tổ tiên, vui ghê!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Được cả nhà quây quần bên nhau là vui nhất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tết Hàn Thực là ngày nhớ ơn tổ tiên, cả nhà sum vầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một bát bánh trôi vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mùng mười tháng Ba, cả nhà mình lên Đền Hùng nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh trôi trắng tròn như trăng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh chay có nhân đậu xanh bùi bùi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá cau xào xạc, chào buổi chiều ở làng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tết Hàn Thực vào ngày nào?",
+   "luaChon": [
+    "Mùng 3 tháng 3 âm lịch",
+    "Mùng 1 tháng 1",
+    "Rằm tháng 8"
+   ],
+   "dung": "Mùng 3 tháng 3 âm lịch",
+   "goiY": "Mẹ nói ngày này tính theo lịch âm, vào đầu tháng Ba. Còn mùng 1 tháng 1 là Tết Dương lịch cơ!",
+   "khen": "Đúng rồi! Tết Hàn Thực là mùng ba tháng Ba âm lịch."
+  },
+  {
+   "cauHoi": "Bánh trôi chín thì sẽ thế nào?",
+   "luaChon": [
+    "Nổi lên mặt nước",
+    "Chìm xuống đáy nồi",
+    "Đổi thành màu đỏ"
+   ],
+   "dung": "Nổi lên mặt nước",
+   "goiY": "Lúc mới thả vào nồi, bánh chìm xuống đáy. Mẹ bảo đợi một chút, khi chín thì bánh sẽ thế nào?",
+   "khen": "Giỏi quá! Bánh nổi lên mặt nước là bánh đã chín."
+  },
+  {
+   "cauHoi": "Ngày Tết Hàn Thực, mình nhớ ơn ai?",
+   "luaChon": [
+    "Tổ tiên, ông bà",
+    "Cô giáo",
+    "Bạn thân"
+   ],
+   "dung": "Tổ tiên, ông bà",
+   "goiY": "Nhớ mâm bánh trôi, bánh chay xếp lên mâm cúng. Ba bảo mình dâng bánh để nhớ ơn ai?",
+   "khen": "Đúng rồi! Mình dâng bánh để nhớ ơn tổ tiên, ông bà."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bắc Ninh, thơm bánh trôi, bánh chay!"
+}

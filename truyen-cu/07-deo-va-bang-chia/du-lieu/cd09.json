@@ -1,0 +1,665 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd09",
+ "so": 9,
+ "ten": "Chìa Khóa Tí Hon",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "besao",
+   "ten": "Bé Sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thư viện buổi tối, sắp đóng cửa. Trên tấm thảm, cuốn vở ô li rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ting! Dẻo em bật ra trước, cổ đeo chìa khóa tí hon. Bộp, bộp! Dẻo và Bé Dẻo lăn theo."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, chìa này em nhặt trong tất anh Pandy. Nó mở cửa nào ạ?"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Chìa ấy mở Phòng Thoát Hiểm Số Chín. Robot Bin là người giữ phòng!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Có ba phòng. Ổ khóa nào cũng là một phép chia cho chín. Phải thoát trước khi đồng hồ điểm chín giờ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia cho chín là xem có mấy nhóm chín. Để tớ đọc đề cho!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ơ, chín giờ hay sáu giờ nhỉ? Nhún tưng tưng thế này, số nào cũng lộn ngược!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu đứng yên mà đọc! Số chín lộn ngược mới thành số sáu đấy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cửa nào khó, tớ vươn cổ dòm trước cho!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Còn em giữ chìa khóa. Phần quan trọng nhất là của em nhé!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Đồng hồ bắt đầu chạy. Phòng một ở ngay bên kia!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau cánh cửa là Phòng Một: hai giá sách thấp, giá nào cũng có một kệ xoay bí mật."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Mỗi bộ sách có chín cuốn. Giá thật giấu đúng số sách tớ hỏi. Chọn sai là… hắt xì!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu một: chín cuốn sách, mỗi bộ chín cuốn. Được mấy bộ?",
+     "phepTinh": "9 : 9 = ?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tớ nhún tưng tưng đọc lại nhé: sáu chia sáu?",
+     "phepTinh": "9 : 9 = ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu lại đọc lộn ngược rồi! Chín chia chín cơ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo gạt cuốn sách đòn bẩy. Dẻo vươn tay gạt giá kia. Hai kệ xoay vòng!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, giá phải nhiều sách hơn! Phần nhiều hơn chắc chắn đúng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay ấn giá phải. Phụt! Bụi bay mù mịt. Hắt xì!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đếm từng bộ đi em. Giá trái: chín. Giá phải: chín, mười tám. Câu hỏi là chín cuốn!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giá trái đúng! Một bộ chín cuốn. Chín chia chín bằng một!",
+     "phepTinh": "9 : 9 = 1"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu hai: mười tám cuốn, mỗi bộ chín cuốn. Được mấy bộ?",
+     "phepTinh": "18 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Xoạch! Hai kệ lại xoay. Giá trái lộ ra ba bộ, giá phải hai bộ."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Trái: chín, mười tám, hai mươi bảy. Phải: chín, mười tám. Đúng là giá phải!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giá phải có hai bộ. Mười tám chia chín bằng hai!",
+     "phepTinh": "18 : 9 = 2"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu ba: hai mươi bảy cuốn, mỗi bộ chín cuốn. Được mấy bộ?",
+     "phepTinh": "27 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Xoạch! Giá trái hiện ba bộ, giá phải hiện bốn bộ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lần này em đếm! Giá phải: chín, mười tám, hai mươi bảy, ba mươi sáu. Nhiều quá!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn giá trái: chín, mười tám, hai mươi bảy. Vừa khít!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Ba bộ, mỗi bộ chín cuốn. Hai mươi bảy chia chín bằng ba!",
+     "phepTinh": "27 : 9 = 3"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Giá trái trượt sang bên, lộ ra một cửa hầm. Dưới đó vọng lên tiếng tích tắc."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cửa hầm dẫn vào tháp đồng hồ. Tích tắc! Một cầu thang gỗ, dưới chân có chú chuột lên dây cót."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Chào các cậu! Tớ là Bé Sao, tớ giữ đèn cho tháp. Tớ cũng đang chơi thoát hiểm đây!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Cửa ra có ba ổ khóa. Mã mỗi ổ là số cú nhảy của Chuột Đồng Hồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi đoạn cầu thang có chín bậc. Chuột nhảy một cú là qua đúng chín bậc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rọt rọt! Chuột leo vèo lên một chiếu nghỉ cao. Dẻo vươn cổ dòm: biển ghi ba mươi sáu!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Lên dây cót! Ba mươi sáu bậc, chín bậc một cú. Mấy cú?",
+     "phepTinh": "36 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chuột nhảy xuống: một cú chín bậc, thêm cú nữa, thêm nữa… đoạn nào qua cũng sáng vàng!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn cú nhảy. Ba mươi sáu chia chín bằng bốn!",
+     "phepTinh": "36 : 9 = 4"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Cạch! Ổ khóa thứ nhất mở rồi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cho em cưỡi chuột! Cưỡi chuột là phần oai nhất!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chuột bé hơn cả em đấy. Em mà cưỡi thì chuột bẹp mất!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vệt vàng mờ đi. Chuột leo lên chiếu nghỉ cao hơn. Dẻo lại vươn cổ: bốn mươi lăm!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Bé Dẻo lên dây cót đi! Bốn mươi lăm bậc thì mấy cú?",
+     "phepTinh": "45 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chuột nhảy năm cú liền, đoạn nào cũng chín bậc sáng vàng."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Năm cú nhảy. Bốn mươi lăm chia chín bằng năm!",
+     "phepTinh": "45 : 9 = 5"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Ổ thứ hai mở. Boong! Đồng hồ điểm tám giờ: chỉ còn một tiếng nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vệt vàng lại mờ. Chuột leo lên chiếu nghỉ cao nhất. Dẻo vươn cổ dài ngoằng: năm mươi tư!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm mươi tư bậc! Lên dây cót nào. Mấy cú đây?",
+     "phepTinh": "54 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chuột nhảy ba cú… rồi khựng lại giữa cầu thang, run run vì tối quá."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Chuột sợ tối! Để tớ xoay một vòng, lấp lánh cho sáng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao lấp lánh. Chuột hết sợ, nhảy nốt ba cú xuống đất."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu cú nhảy. Năm mươi tư chia chín bằng sáu!",
+     "phepTinh": "54 : 9 = 6"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Cạch! Ổ cuối mở. Cửa sang Hành Lang Gương ở ngay dưới chân cầu thang!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm vẫy chào Bé Sao rồi chạy đi. Robot Bin đang đợi ở phòng cuối."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hành Lang Gương. Cuối phòng là cánh cửa lớn có Vòng Số Chín, chân cửa có một cửa tí hon."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Phòng cuối! Cửa lớn có bốn chốt. Vòng số chỉ vặn được từ bên trong thôi."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Câu đầu: sáu mươi ba, mỗi nấc chín. Vặn mấy nấc?",
+     "phepTinh": "63 : 9 = ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ vào vặn! Tớ là cao su, lỗ nào chui chả lọt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo chạy tới cửa tí hon, vươn cổ thò đầu vào trước, rồi cả người trườn theo…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kẹt! Nửa người Dẻo trong cửa, hai chân ngoài đạp loạn xạ. Bé Dẻo cười lăn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giọng Dẻo vọng ra: Kéo tớ ra với! Dẻo em chạy tới, ôm chân anh: Hự! Hự!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bắn ra như nút chai. Dẻo em ngã ngồi phịch xuống sàn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cửa tí hon thì phải người tí hon. Em bé nhất, lại có chìa khóa. Em là chìa khóa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em tra chìa. Cạch! Cửa tí hon mở, Dẻo em chui tọt vào. Giữa vòng số hiện ra… mặt Dẻo em!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Chìa khóa biết cười! Sáu mươi ba, mỗi nấc chín. Vặn đi em!",
+     "phepTinh": "63 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vặn từ bên trong. Cạch: chín. Cạch: mười tám, hai mươi bảy, ba mươi sáu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch, cạch, cạch: bốn mươi lăm, năm mươi tư, sáu mươi ba. Kim dừng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Phù, hết kẹt rồi! Bảy nấc. Sáu mươi ba chia chín bằng bảy!",
+     "phepTinh": "63 : 9 = 7"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Một chốt mở! Câu hai: bảy mươi hai, mỗi nấc chín. Mấy nấc?",
+     "phepTinh": "72 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Thêm một nấc: sáu mươi ba thêm chín là bảy mươi hai."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tám nấc. Bảy mươi hai chia chín bằng tám!",
+     "phepTinh": "72 : 9 = 8"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Câu ba để tớ đọc! Tớ nhún tưng tưng đọc nè: mười tám chia chín!",
+     "phepTinh": "81 : 9 = ?"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Cậu đọc lộn ngược rồi. Là tám mươi mốt chia chín!",
+     "phepTinh": "81 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Thêm một nấc nữa: bảy mươi hai thêm chín là tám mươi mốt."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Chín nấc. Tám mươi mốt chia chín bằng chín!",
+     "phepTinh": "81 : 9 = 9"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Câu cuối tớ hỏi! Chín mươi, mỗi nấc chín. Mấy nấc?",
+     "phepTinh": "90 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Nấc cuối cùng: tám mươi mốt thêm chín là chín mươi. Kim chạy gần hết vòng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười nấc. Chín mươi chia chín bằng mười. Hết cột!",
+     "phepTinh": "90 : 9 = 10"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn chốt mở hết. Mặt Dẻo em biến khỏi vòng số, Dẻo em chui ra. Cánh cửa lớn từ từ mở!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Chìa khóa tí hon mở được cửa to nhất. Thoát hiểm thành công, về thư viện thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boong! Boong! Đồng hồ điểm chín tiếng. Cả nhóm ùa ra thư viện, vừa kịp giờ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Giá sách xoay, chuột nhảy bậc, vòng số chín nấc: toàn là chia cho chín!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả cuộc thoát hiểm thành bảng chia chín nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín chia chín bằng một, mười tám chia chín bằng hai, cứ thế đến chín mươi chia chín bằng mười.",
+     "phepTinh": "9 : 9 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dòng ba: hai mươi bảy chia chín bằng ba. Nhớ hôm mèo thần tài không: ba chú, mỗi chú chín chuông!",
+     "phepTinh": "27 : 9 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chín nhân ba, ba nhân chín đều hai mươi bảy. Hai mươi bảy chia ba cũng bằng chín!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hôm nay em bé nhất mà lại là chìa khóa. Phần quan trọng nhất là của em!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ừ, của em. Còn anh Dẻo được phần… kẹt to nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau mình bay lên vũ trụ nhé. Ở đó chẳng có cửa nào hẹp đâu!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lên vũ trụ thì tớ phải tập bay trước. Suỵt, giờ về vở đã!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo rón rén bước lên vở, suỵt như vừa thoát hiểm, rồi biến vào trang giấy. Cốm vẫy tay!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 63 : 9 = ?",
+   "luaChon": [
+    "7",
+    "8",
+    "6"
+   ],
+   "dung": "7",
+   "goiY": "Chín nhân mấy thì bằng sáu mươi ba?",
+   "khen": "Đúng rồi! Sáu mươi ba chia chín bằng bảy."
+  },
+  {
+   "cauHoi": "Có bảy mươi hai cuốn sách chia đều vào chín bộ. Mỗi bộ mấy cuốn sách?",
+   "luaChon": [
+    "72",
+    "9",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Chia lần lượt, mỗi bộ một cuốn sách.",
+   "khen": "Giỏi lắm! Bảy mươi hai chia chín bằng tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 9",
+   "luaChon": [
+    "2",
+    "1",
+    "9"
+   ],
+   "dung": "1",
+   "goiY": "Đếm thêm chín đến chín.",
+   "khen": "Đúng! Chín nhân một bằng chín, nên chín chia chín bằng một."
+  },
+  {
+   "cauHoi": "Có chín mươi cuốn sách, mỗi bộ chín cuốn sách. Được mấy bộ?",
+   "luaChon": [
+    "11",
+    "9",
+    "10"
+   ],
+   "dung": "10",
+   "goiY": "Cứ chín cuốn sách là một bộ.",
+   "khen": "Đúng rồi! Chín mươi chia chín bằng mười."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 81 : 9 = 9",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: chín nhân chín bằng mấy?",
+   "khen": "Chính xác! Tám mươi mốt chia chín bằng chín."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bốn mươi lăm chia chín bằng mấy? 9 × 5 = 45",
+   "luaChon": [
+    "9",
+    "5",
+    "45"
+   ],
+   "dung": "5",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bốn mươi lăm chia chín bằng năm."
+  },
+  {
+   "cauHoi": "Từ ba mươi sáu nhảy lùi, mỗi bước chín, về số không. Mấy bước?",
+   "luaChon": [
+    "4",
+    "5",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Mỗi bước bớt chín, đếm số bước.",
+   "khen": "Giỏi quá! Ba mươi sáu chia chín bằng bốn."
+  },
+  {
+   "cauHoi": "Mỗi bộ chín cuốn sách. Có mấy bộ?",
+   "luaChon": [
+    "3",
+    "2",
+    "4"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số bộ.",
+   "khen": "Đúng rồi! Hai mươi bảy chia chín bằng ba.",
+   "hinh": {
+    "item": "📚",
+    "each": 9,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 54",
+   "luaChon": [
+    "7",
+    "6",
+    "5"
+   ],
+   "dung": "6",
+   "goiY": "Đếm thêm chín đến năm mươi tư.",
+   "khen": "Đúng! Chín nhân sáu bằng năm mươi tư, nên năm mươi tư chia chín bằng sáu."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng hai?",
+   "luaChon": [
+    "27 : 9",
+    "9 : 9",
+    "18 : 9"
+   ],
+   "dung": "18 : 9",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Mười tám chia chín bằng hai."
+  }
+ ]
+}

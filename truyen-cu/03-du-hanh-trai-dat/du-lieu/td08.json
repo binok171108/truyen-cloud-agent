@@ -1,0 +1,444 @@
+{
+ "truyen": "traidat",
+ "chuong": "td08",
+ "so": 8,
+ "ten": "Tế bào có nhân và tảo đỏ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 2 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống một vùng đất lạ. Đồng hồ chỉ: cách đây khoảng hai tỉ năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất vừa ấm lại sau lần đóng băng, nên mình không bị lạnh nữa đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, sao đất ở đây đỏ nâu như gạch vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong đá có sắt, Cốm ạ. Gặp ôxy, sắt gỉ thành màu đỏ nâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đá mà cũng bị gỉ hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giống cái đinh sắt để ngoài mưa lâu ngày cũng bị gỉ đó, Nobita."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ôxy ấy là do các bạn vi khuẩn lam thở ra đó, nhớ không Cốm?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đất rộng thế mà không có một ngọn cỏ nào hết!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Đất liền lúc này còn trơ trụi, chưa có cây cỏ nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đá đỏ nâu như gạch nung, đẹp mà trơ trụi quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nắng chiếu lên đất đỏ lấp lánh!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vị khách từ vũ trụ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có một vệt sáng rực lao xuống từ bầu trời!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa! Cái gì rơi xuống vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là một tảng đá từ vũ trụ, rộng khoảng hai mươi ki-lô-mét đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rầm! Nó rơi xuống nơi ngày nay là nước Nam Phi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cú va chạm tạo ra hố Vrê-đơ-phoóc, có thể rộng tới ba trăm ki-lô-mét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba trăm ki-lô-mét là rộng cỡ nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đi ô tô cũng mất bốn tiếng mới qua hết đấy, Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Các bạn nhỏ xíu có sao không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "May mà trên cạn lúc này chưa có sinh vật nào. Còn dưới biển, vi khuẩn vẫn sống tiếp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "May quá! Nhưng tớ vẫn run quá đi mất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cái hố to như cả một vùng đất!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nấp sau Doraemon cho an toàn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vệt sáng đó đẹp mà đáng sợ ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Siêu lục địa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng một tỉ tám trăm triệu năm. Doraemon đặt xuống bản đồ nhỏ của Trái Đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn này, các lục địa đang trôi lại gần nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúng trôi nhanh không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rất chậm, Cốm ạ. Chậm như móng tay mọc vậy thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối cùng, chúng dính lại với nhau thành một siêu lục địa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Siêu lục địa là gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Là một miền đất khổng lồ do nhiều lục địa dính vào nhau, Nobita ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài trăm triệu năm sau, siêu lục địa lại nứt ra thành nhiều mảnh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống cái bánh quy bị bẻ ra thành mấy miếng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi! Sau đó là gần một tỉ năm ấm áp, yên ổn, không có băng hà. Mọi thứ thay đổi rất chậm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc ấy Trái Đất quay nhanh hơn bây giờ, nên một ngày chỉ dài hơn mười tám giờ một chút."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngày ngắn như vậy thì ngủ trưa được ít lắm! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lục địa trôi từng chút một, qua hàng trăm triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích bánh quy hơn lục địa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất quay vù vù, ngày ngắn xíu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tế bào có nhân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới biển, Doraemon bật màn tròn phóng to. Một tế bào lạ hiện ra, to hơn vi khuẩn hàng nghìn lần."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là tế bào có nhân. Cốm thấy cái nhân màu tím ở giữa không?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cái nhân là gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhân giống như chiếc hộp cất cuốn sách hướng dẫn của tế bào đấy, Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có một con vi khuẩn bơi lại gần. Tế bào nuốt nó vào bụng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối! Bạn vi khuẩn bị tiêu hóa mất rồi sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, Sao Ước. Tế bào không tiêu hóa nó. Vi khuẩn ở lại làm nhà máy năng lượng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tế bào có nhân là tổ tiên xa của cây cối, của động vật và cả của chúng ta nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cả của Cốm nữa ư? Vui quá đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khoảng một tỉ sáu trăm triệu năm trước, nhiều tế bào bắt đầu dính vào nhau thành một cơ thể."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhân tím cất sách hướng dẫn của tế bào."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tế bào mà cũng có nhà máy trong bụng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tế bào hồng lấp lánh như viên kẹo!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tảo đỏ cổ xưa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đưa cả nhóm tới một vùng biển nông, cách đây khoảng một tỉ năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, dưới biển có những búi đỏ và xanh kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là tảo đỏ và tảo xanh. Nhiều bạn chỉ nhỏ bằng con bọ chét thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bật màn phóng to. Một sợi tảo đỏ hiện ra, gồm nhiều tế bào nhỏ nối nhau."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tảo đỏ cổ ấy là sinh vật đầu tiên mà người ta biết là có bố và mẹ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Có bố và mẹ thì có gì đặc biệt vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Con sinh ra sẽ mỗi đứa một khác, không giống hệt nhau đâu, Nobita."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống Cốm nhỉ! Cậu có nét của ba, lại có nét của mẹ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngày nay, trên đá ven biển vẫn có tảo đỏ trông rất giống tảo đỏ một tỉ năm trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Tế bào có nhân là tổ tiên của cây cối, động vật và chúng ta. Tảo đỏ là bạn có bố và mẹ đầu tiên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chặng sau sẽ lạnh lắm đấy. Cả nhóm nhớ mặc áo ấm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sợi tảo đỏ như một chuỗi hạt nhỏ xíu nối nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích tảo đỏ, màu đẹp như kẹo!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lần sau ra biển, tớ sẽ tìm tảo đỏ trên đá!"
+    }
+   ],
+   "phim": [
+    "phim/ep04-te-bao-co-nhan.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nhân tế bào giống như gì?",
+   "luaChon": [
+    "Hộp cất sách hướng dẫn",
+    "Cái ô tô nhỏ",
+    "Đôi cánh bé"
+   ],
+   "dung": "Hộp cất sách hướng dẫn",
+   "goiY": "Doraemon bảo nhân cất cuốn gì?",
+   "khen": "Giỏi quá! Nhân cất sách hướng dẫn của tế bào."
+  },
+  {
+   "cauHoi": "Ôxy làm sắt trong đá gỉ thành màu gì?",
+   "luaChon": [
+    "Đỏ nâu",
+    "Xanh lá",
+    "Tím"
+   ],
+   "dung": "Đỏ nâu",
+   "goiY": "Giống cái đinh sắt bị gỉ.",
+   "khen": "Đúng rồi! Sắt gỉ có màu đỏ nâu."
+  },
+  {
+   "cauHoi": "Tảo đỏ cổ là bạn đầu tiên có gì?",
+   "luaChon": [
+    "Bố và mẹ",
+    "Đôi cánh",
+    "Cái đuôi"
+   ],
+   "dung": "Bố và mẹ",
+   "goiY": "Con sinh ra mỗi đứa một khác.",
+   "khen": "Giỏi lắm! Tảo đỏ cổ là bạn đầu tiên có bố và mẹ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Tảo đỏ!"
+}

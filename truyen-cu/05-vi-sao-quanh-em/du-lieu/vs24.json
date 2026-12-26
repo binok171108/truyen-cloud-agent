@@ -1,0 +1,325 @@
+{
+ "truyen": "visao",
+ "chuong": "vs24",
+ "so": 24,
+ "ten": "Trống kêu vì đâu?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ Catnip"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng nhạc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong Phòng nhạc, trang sổ đang nằm cạnh chiếc trống hồng của DJ Catnip."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "DJ Catnip ơi, trang sổ hỏi: \"Trống kêu vì đâu?\" Cậu biết không?"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Mình thử nhé! Rắc mấy hạt gạo lên mặt trống, rồi gõ thật mạnh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hạt gạo nhảy tưng tưng! Mặt trống đang rung kìa!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Giờ cậu đặt tay lên mặt trống xem."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mặt trống hết rung, tiếng trống cũng tắt luôn!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Đúng thế! Âm thanh sinh ra từ vật đang rung. Hết rung là hết tiếng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Bùm bùm! Trống của tớ kêu to nhất phòng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ nhún nhảy theo nhạc!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Nhạc là những rung động vui tai!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Âm thanh đi như gợn sóng",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhưng trống ở đây, tai tớ ở kia. Tiếng trống đi tới tai bằng cách nào?"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Nhìn chậu nước này nhé. Tớ chạm ngón tay vào giữa chậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những vòng gợn tròn lan dần ra mép chậu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quả phao chỉ nhấp nhô tại chỗ, chứ không trôi theo gợn sóng!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Âm thanh cũng thế. Mặt trống rung, đẩy không khí rung theo, rung chuyền tiếp tới tai cậu."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Không khí không chạy tới tai đâu, chỉ có rung động truyền đi thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Như cả đội chuyền bóng, mà mỗi bạn vẫn đứng yên chỗ mình! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gợn sóng tròn xoe, lan ra mãi!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Loa của tớ rung để phát nhạc đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cao – thấp, to – nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "DJ Catnip mang ra một hộp đàn tự làm, có ba sợi dây dài ngắn khác nhau."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Tớ gảy nhẹ rồi gảy mạnh cùng một dây. Cậu nghe nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gảy mạnh thì tiếng to hơn, gảy nhẹ thì tiếng nhỏ hơn!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Còn dây ngắn hơn hoặc căng hơn thì tiếng cao hơn. Dây dài, chùng thì tiếng trầm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, to – nhỏ khác với cao – thấp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tiếng tớ cao vút, tiếng Cốm trầm hơn một chút! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Ba dây, ba tiếng khác nhau!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ hát nốt cao nhất cho mà nghe!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Dàn chai nước và điện thoại cốc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên khay có năm chai thuỷ tinh, nước trong chai nhiều dần từ trái sang phải."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Tớ gõ thìa vào từng chai. Đố cậu chai nào kêu trầm nhất?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chai nhiều nước nhất kêu trầm nhất! Mình chơi được cả bài hát đấy!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Còn đây là điện thoại cốc: hai cốc giấy nối bằng một sợi chỉ căng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Alô, alô! Cốm có nghe tớ nói không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nghe rõ lắm! Tiếng nói đi theo sợi chỉ tới tai tớ!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Hét vào vách đá thì có tiếng vọng lại. Còn phòng có rèm, có nệm thì ít vọng, vì đồ mềm nuốt bớt tiếng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đinh, đinh, đoong! Dàn chai hát hay quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sợi chỉ phải căng thì mới nghe rõ!"
+    }
+   ],
+   "phim": [
+    "phim/ep24-am-thanh-nhac-cu.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao ngay cạnh chiếc trống hồng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây, DJ Catnip!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Âm thanh sinh ra từ rung động.\""
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Nhớ nhé: tiếng quá to làm hại tai. Gặp tiếng ồn lớn thì bịt tai hoặc tránh ra xa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió lại đưa trang sổ ra tận ngọn hải đăng ở Bến Cảng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ra Bến Cảng thôi, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sổ Vì Sao kêu sột soạt khi lật trang!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Lần sau tớ mở nhạc nhỏ hơn một chút!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Dây đàn căng hơn thì tiếng thế nào?",
+   "luaChon": [
+    "Cao hơn",
+    "Trầm hơn",
+    "Không đổi"
+   ],
+   "dung": "Cao hơn",
+   "goiY": "Nhớ hộp đàn ba dây.",
+   "khen": "Giỏi quá! Dây căng hơn, tiếng cao hơn."
+  },
+  {
+   "cauHoi": "Âm thanh sinh ra từ đâu?",
+   "luaChon": [
+    "Vật đang rung",
+    "Vật đứng yên",
+    "Ánh đèn"
+   ],
+   "dung": "Vật đang rung",
+   "goiY": "Hạt gạo nhảy trên mặt trống.",
+   "khen": "Đúng rồi! Âm thanh sinh ra từ rung động."
+  },
+  {
+   "cauHoi": "Gặp tiếng ồn quá to, em làm gì?",
+   "luaChon": [
+    "Bịt tai, tránh xa",
+    "Lại gần nghe",
+    "Hét to hơn"
+   ],
+   "dung": "Bịt tai, tránh xa",
+   "goiY": "Tiếng quá to hại tai.",
+   "khen": "Đúng! Bảo vệ đôi tai của mình nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Tiếng trống!"
+}

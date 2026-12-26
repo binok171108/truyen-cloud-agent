@@ -1,0 +1,362 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn28",
+ "so": 28,
+ "ten": "Hai Vụ Án Người Lạ",
+ "ghiChuNguon": "Nguồn đã mở 27/11: KidsHealth \"Teaching Kids to Be Smart About Strangers\" https://kidshealth.org/en/parents/stranger-smarts.html (\"if a stranger ever approaches and offers a ride or treats ... they should step away, yell \\\"No!\\\" and leave\"; \"tell you or another trusted adult (like a teacher...)\"; \"most predators ... are regular-looking people ... judge people by their actions\"). KidsHealth \"Preventing Abductions\" https://kidshealth.org/en/parents/abductions.html (\"Never accept candy or gifts from a stranger\"; \"Never go anywhere with a stranger\"; \"If you've arranged for someone to pick up your kids from school ... discuss the arrangements beforehand with your kids\"; \"cautious without filling them with fear\"). Cleveland Clinic \"Teach Stranger Danger\" https://health.clevelandclinic.org/teach-stranger-danger-in-4-easy-steps (\"Not opening the door to their house to people they don't know\"; \"a stranger is anybody who is unfamiliar ... even people who seem friendly\"). Kidpower \"Answering the Door\" https://www.kidpower.org/?p=12406 (\"Check First with his father or me before opening the door to anyone, even people we know, unless we had told him to expect them\"; \"most people who come to your door will have good intentions\"). KHÔNG dùng câu hẹn riêng gia đình (Boss).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nguoila",
+   "ten": "Chú lạ"
+  },
+  {
+   "ma": "cogiao",
+   "ten": "Cô giáo"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chú áo khoác xám",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Sáu tan học, Cốm và Shizuka đứng ở cổng trường chờ mẹ Cốm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáng nay mẹ dặn rồi: chiều nay mẹ sẽ đón tụi mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú mặc áo khoác xám đi tới, cười rất hiền."
+    },
+    {
+     "ai": "nguoila",
+     "ten": "Chú lạ",
+     "loi": "Mẹ cháu bận rồi. Chú đón hai cháu nhé."
+    },
+    {
+     "ai": "nguoila",
+     "ten": "Chú lạ",
+     "loi": "Chú có túi kẹo này, cho hai cháu đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, chú này là ai nhỉ? Cậu có quen không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: đi với ai mới an toàn?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quà của người lạ đấy!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ không quen chú ấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ dặn mẹ đón mà."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Không đi, không nhận",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Chú cười hiền, áo sạch sẽ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhưng nhìn bề ngoài thì không biết ai an toàn đâu. Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cốm ơi, tớ không quen chú này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ không dặn ai khác đón cả. Mẹ dặn chính mẹ đón."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cảm ơn chú, nhưng cháu không đi ạ. Cháu không nhận kẹo ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn lùi lại, nắm tay nhau, đi vào trong cổng trường."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giờ mình tìm ai đây?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nhìn bề ngoài không biết được!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu không đi ạ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình nắm tay nhau nhé."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Kể cô giáo",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cô ơi! Có một chú lạ rủ tụi cháu đi và cho kẹo ạ."
+    },
+    {
+     "ai": "cogiao",
+     "ten": "Cô giáo",
+     "loi": "Hai con làm đúng rồi: không đi theo, không nhận quà."
+    },
+    {
+     "ai": "cogiao",
+     "ten": "Cô giáo",
+     "loi": "Hai con kể ngay cho cô là rất giỏi. Cô ở đây với hai con nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô giáo gọi điện cho mẹ Cốm. Chú áo xám đã đi chỗ khác."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mẹ Cốm có bận thật không nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lúc sau, mẹ Cốm vội vàng đi tới, vẫy tay."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ không nhờ ai cả. Con chỉ đi với người ba mẹ đã dặn trước nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cogiao",
+     "ten": "Cô giáo",
+     "loi": "Cô ở đây với con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ đến rồi đây!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tụi mình làm đúng rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chuông cửa reo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm ấy ở nhà, Ba ra vườn sau tưới cây. Cốm ngồi xếp hình ở phòng khách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kính coong! Chuông cửa reo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài cửa có tiếng một cô: “Cô giao bánh đây. Cháu mở cửa cho cô nhé!”"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có bánh à? Tớ mở cửa nhé…"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khoan đã! Cậu có biết cô ấy là ai không?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Kính lúp không nhìn xuyên cửa được. Mình không biết ai ở ngoài."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình không mở. Mình đi gọi Ba!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi gọi Ba thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi ba mẹ trước nhé!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ không nhìn xuyên cửa!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hỏi ba trước",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi! Có người bấm chuông. Con chưa mở cửa ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con gọi ba là đúng rồi. Ba ra xem nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba ra cửa. Hoá ra là cô giao bánh mẹ đã đặt."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cô ấy là người tốt. Nhưng dù là ai, con cũng hỏi ba mẹ trước khi mở cửa nhé."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Gặp người lạ: không đi theo, không nhận quà, không mở cửa. Tìm người lớn mình tin!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Gặp người lạ, tìm người lớn mình tin."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Bãi Mỹ Khê."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con giỏi lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hỏi ba mẹ trước đã."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tìm người lớn mình tin!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Người lạ cho kẹo, rủ đi cùng?",
+   "luaChon": [
+    "Không đi, tìm cô giáo",
+    "Đi theo luôn",
+    "Nhận kẹo trước"
+   ],
+   "dung": "Không đi, tìm cô giáo",
+   "goiY": "Cốm và Shizuka đã làm gì?",
+   "khen": "Đúng rồi! Không đi, tìm người lớn."
+  },
+  {
+   "cauHoi": "Chuông reo, ba đang ở vườn sau?",
+   "luaChon": [
+    "Gọi ba ra mở",
+    "Tự mở cửa ngay",
+    "Mở hé xem thử"
+   ],
+   "dung": "Gọi ba ra mở",
+   "goiY": "Cốm đã gọi ai?",
+   "khen": "Giỏi quá! Hỏi ba mẹ trước."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Hai Vụ Án Người Lạ!"
+}

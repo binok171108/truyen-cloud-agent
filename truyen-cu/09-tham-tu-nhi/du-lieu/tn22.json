@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn22",
+ "so": 22,
+ "ten": "Tai Nạn Điện Trong Nhà",
+ "ghiChuNguon": "Nguồn đã mở 27/11: healthdirect (Chính phủ Úc) \"Electric shocks and burns\" https://www.healthdirect.gov.au/electric-shocks-and-burns (\"Water conducts (carries) electricity.\"; \"Children sometimes insert objects into household electrical outlets.\"; \"Avoid using electrical appliances in wet areas\"; \"Make sure young children are supervised near electricity.\"; \"Look first, don't touch\"). KidsHealth \"Electrical Safety\" https://kidshealth.org/en/parents/safety-electric.html (\"Cover unused outlets with plastic safety plugs.\"). AAP HealthyChildren \"Electric Shock\" https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Electric-Shock.aspx (\"Never touch a live wire with your bare hands.\"; người lớn trông trẻ ở chỗ có điện). Bé KHÔNG tự cứu người bị giật: không chạm, chạy gọi người lớn. Không ai bị giật trong truyện, không tả thương tích.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Robot đứng im",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật, Suneo mang robot đồ chơi sang bếp nhà Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn vừa ăn táo xong, rửa tay ở bồn rửa bát."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ, robot của tớ đứng im rồi! Bấm mãi không chạy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Robot bị ốm à? Vì sao lại đứng im?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: vì sao robot không chạy?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngồi lên ghế xanh, nhìn robot thật kỹ."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cốm ơi, cậu phá án nhanh lên nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Robot ơi, chạy đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để tớ soi thử."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vì sao lại đứng im?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đèn đỏ nhỏ",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Trên ngực robot có một đèn nhỏ màu đỏ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Đèn đỏ nghĩa là gì nhỉ?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "À, đèn đỏ là robot hết pin. Phải sạc thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo cầm dây sạc, chạy tới ổ điện cạnh bồn rửa."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Ối! Tớ soi thấy tay Suneo còn ướt nhẹp!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dừng lại, Suneo! Tay ướt không được chạm vào ổ điện."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ… vì sao thế?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tay còn ướt kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đừng chạm vào ổ điện!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đèn đỏ là hết pin."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mẹ vào bếp",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, mẹ vào bếp giúp bọn con với ạ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có chuyện gì thế, Cốm?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nước dẫn điện. Tay ướt chạm vào ổ điện thì rất nguy hiểm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các cháu lau thật khô tay. Cắm sạc thì nhờ người lớn nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo lấy khăn lau khô hai tay."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cháu cảm ơn bác ạ. Cháu suýt nữa thì chạm vào rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tay ướt thì tránh xa ổ điện!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lau khô tay trước nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tay ướt tránh xa!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tay tớ khô rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ổ điện sát chân tường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ cắm sạc cho robot. Suneo thấy một ổ điện trống sát chân tường."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Lỗ nhỏ xíu! Tớ lấy đũa chọc thử xem trong có gì."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không được! Không chọc bất cứ vật gì vào ổ điện."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm nói đúng. Bác lấy nút nhựa che ổ điện trống lại nhé."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Bác ơi, nếu bạn bị điện giật thì cháu kéo bạn ra ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Không, cháu đừng chạm vào bạn. Cháu chạy đi gọi người lớn ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không chạm vào bạn, gọi người lớn thật nhanh!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nút nhựa che ổ trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không chọc vào ổ điện!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Gọi người lớn ngay nhé."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Robot chạy rồi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một lúc sau, đèn trên ngực robot chuyển sang màu xanh."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Robot chạy rồi! Cảm ơn Cốm, cảm ơn bác ạ!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tay khô, nhờ người lớn, không chọc vào ổ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai đứa giỏi lắm. Biết dừng lại là an toàn rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Tay ướt không chạm ổ điện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên lấp lánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Vườn Cún nhà Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Robot nhảy múa kìa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Biết dừng lại là giỏi."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tay khô mới an toàn!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Tay còn ướt, muốn cắm sạc?",
+   "luaChon": [
+    "Lau khô, nhờ người lớn",
+    "Cắm luôn cho nhanh",
+    "Vẩy tay rồi cắm"
+   ],
+   "dung": "Lau khô, nhờ người lớn",
+   "goiY": "Mẹ Cốm dặn gì?",
+   "khen": "Đúng rồi! Tay khô và nhờ người lớn."
+  },
+  {
+   "cauHoi": "Bạn bị điện giật, con làm gì?",
+   "luaChon": [
+    "Gọi người lớn ngay",
+    "Kéo bạn ra",
+    "Đứng nhìn"
+   ],
+   "dung": "Gọi người lớn ngay",
+   "goiY": "Không chạm vào bạn nhé.",
+   "khen": "Giỏi quá! Không chạm, gọi người lớn."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Robot Hết Pin!"
+}

@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn20",
+ "so": 20,
+ "ten": "Cuộc Chiến Giành Đồ Chơi",
+ "ghiChuNguon": "Nguồn đã mở 27/11: AAP HealthyChildren \"Siblings as Playmates: 5 Ways to Help Prevent Squabbles\" https://www.healthychildren.org/English/family-life/power-of-play/Pages/helping-siblings-play-together-peacefully.aspx (anh chị em giành một đồ chơi thì đặt đồng hồ hẹn giờ để chia lượt; để các con tự chọn một lượt dài bao lâu; cho con tự đưa đồ chơi cho anh chị em khi hết lượt và khen khi con làm được; tìm trò cùng chơi chung). Chương không có nội dung sức khoẻ/an toàn. Không ai bị chê, không phạt; hai anh em tự thương lượng ai chơi trước.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng ở Đảo Trò Chơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật, Cốm sang Đảo Trò Chơi nhà Doozie chơi."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cốm ơi, nhanh lên! Anh em Dẻo đang cãi nhau to."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh ghế lười chân cún, Dẻo và Dẻo em cùng kéo một chiếc xe khủng long."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Của anh! Anh thấy nó trước!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Của em! Em cầm nó trước mà!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kéo mạnh thế, xe gãy mất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: một chiếc xe, hai người muốn chơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai anh em cùng kéo xe."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Của anh!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Của em!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Một chỗ ngồi",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Xe khủng long chỉ có một chỗ ngồi."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Mỗi lần chỉ một bạn chơi được. Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Dẻo ơi, Dẻo em ơi, các cậu thấy thế nào?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh muốn chơi lâu thật lâu."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em cũng thế. Em sợ anh chơi hết cả buổi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế thì mình chia lượt. Ai cũng được chơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chia lượt á? Làm sao biết một lượt đã hết?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Chỉ có một chỗ ngồi."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy thế nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình chia lượt nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đồng hồ cát",
+   "loi": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ có đồng hồ cát đây! Cát chảy hết là hết một lượt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai cậu tự chọn nhé: một lượt dài bao lâu?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi lượt là một lần cát chảy hết."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em chơi trước được không anh? Hết lượt, em đưa xe cho anh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ừ, em chơi trước. Anh chơi đường đua mini với Cốm trong lúc chờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie lật đồng hồ cát. Dẻo em lên xe khủng long, chạy vòng vòng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai anh em tự thương lượng, không ai phải giành!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cát chảy hết là hết lượt."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Brừm brừm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Em chơi trước nhé."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thêm một tí nữa?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát chảy hết rồi. Nhưng Dẻo em vẫn ngồi trên xe."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thêm một tí nữa thôi mà!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Em hứa rồi mà. Đến lượt anh chứ!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Dẻo em ơi, nếu anh giữ xe mãi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em… sẽ buồn lắm. Thôi, em đưa xe cho anh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em tự xuống xe, đưa xe cho anh. Doozie lật đồng hồ cát lần nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dẻo em giỏi quá! Hết lượt là tự đưa xe."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát chảy hết rồi."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em đưa xe cho anh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giỏi quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cùng chơi vui",
+   "loi": [
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cảm ơn em nhé! Lượt sau lại đến em."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh ơi, mình chơi chung đường đua mini nữa nhé?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai anh em cùng chơi, cười khanh khách. Không ai cãi nhau nữa."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Chia lượt, đổi lượt, giữ lời. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối: đồng hồ cát giúp chia lượt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Một đồ chơi, hai bạn: chia lượt, đổi lượt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Khu tốc độ nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cảm ơn em nhé!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mình chơi chung nhé!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Chia lượt, đổi lượt!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hai bạn muốn chơi một đồ chơi?",
+   "luaChon": [
+    "Chia lượt",
+    "Giành lấy",
+    "Khóc thật to"
+   ],
+   "dung": "Chia lượt",
+   "goiY": "Doozie mang gì ra?",
+   "khen": "Đúng rồi! Chia lượt thì ai cũng được chơi."
+  },
+  {
+   "cauHoi": "Hết lượt mình, mình làm gì?",
+   "luaChon": [
+    "Đưa đồ chơi cho bạn",
+    "Chơi thêm tí nữa",
+    "Giấu đồ chơi đi"
+   ],
+   "dung": "Đưa đồ chơi cho bạn",
+   "goiY": "Dẻo em đã làm gì?",
+   "khen": "Giỏi quá! Giữ lời là bạn tốt."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Xe Khủng Long!"
+}

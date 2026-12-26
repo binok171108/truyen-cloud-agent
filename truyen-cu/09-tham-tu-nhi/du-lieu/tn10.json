@@ -1,0 +1,367 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn10",
+ "so": 10,
+ "ten": "Bị Trêu Chọc Ở Sân Chơi",
+ "ghiChuNguon": "Nemours KidsHealth \"Helping Kids Deal With Bullies\" https://kidshealth.org/en/parents/bullies.html (trêu chọc thành bắt nạt khi làm đau lòng, ác ý và lặp mãi; có trẻ bắt nạt bằng cách xa lánh, bỏ rơi bạn; nói dừng lại thật rõ, bình tĩnh rồi đi chỗ khác; đi cùng bạn, không ở một mình; kể người lớn, kể cả khi thấy bạn khác bị bắt nạt; không đánh lại, không bắt nạt lại); UNICEF \"Bullying: What is it and how to stop it\" https://www.unicef.org/end-violence/how-talk-your-children-about-bullying (trẻ ngăn bắt nạt bằng cách hoà đồng, tôn trọng, tử tế với bạn; thấy bắt nạt thì đứng về phía bạn, giúp bạn). Không ai bị đánh, không ai bị phạt; Ba lắng nghe rồi hỏi Jaian bạn bị bỏ ra ngoài thấy thế nào.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân chơi chiều Chủ nhật",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều Chủ nhật, Ba đưa Cốm ra sân chơi ở Công viên Làng Việt. Ba ngồi đọc báo ở ghế đá gần đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo và Jaian đang chơi chuyền bóng cạnh xích đu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cho tớ chơi cùng với!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Kính cậu to như hai cái đĩa. Bắt bóng sao nổi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bọn tớ đủ người rồi. Nobita ra chỗ khác đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn cười ha ha. Nobita đứng lặng một mình, cúi đầu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, Nobita trông buồn quá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Chuyền bóng vui lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xích đu đung đưa nhè nhẹ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ muốn chơi cùng…"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vì sao Nobita buồn?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm và Shizuka chạy lại chỗ Nobita."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Trên kính của Nobita có mấy giọt nước nhỏ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Mình hỏi bạn đã."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nobita ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Các bạn chê kính tớ. Lại cố ý không cho tớ chơi cùng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trêu cho bạn buồn mãi, cố ý bỏ bạn ra ngoài, là bắt nạt đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy bây giờ mình làm gì?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ muốn chơi cùng."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Có bọn tớ ở đây."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nói “Dừng lại”",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo chạy tới, đẩy đẩy cặp kính tưởng tượng, nhại dáng Nobita."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ai đeo kính to thì ra chỗ khác chơi nha!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nói thật rõ: Dừng lại. Rồi mình đi chỗ khác."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Suneo, dừng lại. Tớ không thích bị trêu như thế."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bọn tớ đi cùng cậu. Cậu không phải đứng một mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn bình tĩnh quay đi. Không cãi lại, không đánh nhau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình không hùa theo trêu bạn. Mình đứng cạnh bạn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dừng lại. Tớ không thích thế."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình đi cùng nhau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình đứng cạnh bạn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Kể với Ba",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cốm ơi, sang chơi với bọn tớ đi. Đừng chơi với Nobita!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm thích chơi bóng lắm. Nhưng Cốm nhìn sang Nobita."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ không bỏ bạn đâu. Bạn nào cũng được chơi cùng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đi kể với Ba nhé. Người lớn sẽ giúp mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm và Nobita tới ghế đá. Ba gấp báo lại, chăm chú nghe."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hai đứa kể cho Ba là đúng rồi. Ba sẽ nói chuyện với các bạn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Jaian này, cháu thử nghĩ xem: bị bỏ ra ngoài, Nobita thấy thế nào?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Dạ… chắc buồn lắm ạ. Cháu chưa nghĩ tới."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba luôn lắng nghe con."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cháu chưa nghĩ tới ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn nào cũng được chơi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ai cũng có lượt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo và Jaian đi tới chỗ Nobita."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi. Tớ không chê kính cậu nữa."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Bọn tớ cũng không bắt ai phải chọn phe nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình chơi chuyền bóng chung nhé. Ai cũng có lượt!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nói dừng lại, đi cùng bạn, kể người lớn. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Không trêu bạn, rủ bạn chơi cùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay khẽ về phía Nhà sách nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đến lượt tớ chuyền rồi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chơi chung vui hơn!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bị bạn trêu mãi, con nói gì?",
+   "luaChon": [
+    "Dừng lại!",
+    "Trêu lại bạn",
+    "Đánh bạn"
+   ],
+   "dung": "Dừng lại!",
+   "goiY": "Nobita đã nói gì?",
+   "khen": "Đúng rồi! Nói dừng lại, rồi đi chỗ khác."
+  },
+  {
+   "cauHoi": "Bạn bị bỏ ra ngoài, con làm gì?",
+   "luaChon": [
+    "Rủ bạn chơi cùng",
+    "Cười theo",
+    "Bỏ đi"
+   ],
+   "dung": "Rủ bạn chơi cùng",
+   "goiY": "Cốm đã làm gì?",
+   "khen": "Giỏi quá! Rủ bạn chơi cùng."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Sân Chơi!"
+}

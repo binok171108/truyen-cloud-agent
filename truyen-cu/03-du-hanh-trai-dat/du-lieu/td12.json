@@ -1,0 +1,349 @@
+{
+ "truyen": "traidat",
+ "chuong": "td12",
+ "so": 12,
+ "ten": "Thế giới của loài cá",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 500 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc máy dừng giữa làn nước xanh thẫm. Đồng hồ chỉ: cách đây khoảng bốn trăm ba mươi triệu năm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, có ai đang bơi tới kìa! Tròn tròn, hiền hiền!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là những chú cá đầu tiên của Trái Đất đấy, Sao Ước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Miệng bạn cá này tròn như một cái vòng, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ừ, các chú cá đầu tiên chưa có hàm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy hút những mẩu thức ăn nhỏ trong nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không có hàm thì làm sao ăn được bánh rán hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hì hì, dưới biển hồi đó đâu có bánh rán, Nobita. Chỉ có thức ăn nhỏ xíu thôi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào các bạn cá nhé! Các bạn bơi đẹp quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn cá có lớp áo giáp cứng bên ngoài!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả nhóm vẫn an toàn trong bong bóng bảo vệ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá bơi lượn vui quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cá có hàm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thời gian trôi đi. Đồng hồ nhảy tới: cách đây khoảng bốn trăm triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn cá này to quá, Doraemon ơi, miệng còn há ra nữa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy có cắn tớ không hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Yên tâm đi, Nobita. Mình ở trong bong bóng, bạn ấy không chạm tới được đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là cá giáp đầu. Phần đầu của bạn ấy được bọc giáp cứng như hiệp sĩ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn ấy có hàm rồi, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Sao Ước. Có hàm, cá ngoạm được nhiều loại thức ăn hơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Áo giáp của bạn ấy trông thật oai!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hàm của bạn ấy làm bằng những tấm xương cứng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ dám nhìn từ xa thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Áo giáp lấp lánh quá!"
+    }
+   ],
+   "phim": [
+    "phim/ep08-ca-co-ham-cay-len-bo.mp4"
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Kỷ của loài cá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả biển đầy cá đủ kiểu, nhỏ có, to có. Đồng hồ chỉ: cách đây khoảng ba trăm tám mươi triệu năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thời này gọi là kỷ Đê-vôn, hay còn gọi là kỷ của loài cá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì cá có mặt ở khắp nơi trong biển."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cá sống dưới nước. Vậy cá thở bằng gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cá thở bằng mang. Nhìn mấy khe đỏ hai bên đầu bạn ấy kìa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mang lấy ôxy trong nước ra cho cá hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Nobita. Nước chảy qua mang, và mang lấy ôxy hoà tan trong nước."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ các bạn vi khuẩn lam ở chặng trước, nước mới có ôxy cho cá thở đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cảm ơn các bạn vi khuẩn lam nhé! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mang giống như cái mũi của cá nhỉ, Doraemon?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mang cá có nhiều lá mỏng màu đỏ để lấy ôxy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thở bằng mũi, còn cá thở bằng mang!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gần giống cái mũi đó Cốm, đều giúp lấy ôxy."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chú cá biết chống vây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian bay về gần bờ. Ở vùng nước nông, Cốm thấy một chú cá khác lạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn này nhìn như đang chống tay lên bùn!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy tên là Tích-ta-a-lích."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy sống cách đây khoảng ba trăm bảy mươi lăm triệu năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ bạn ấy dùng vây khoẻ để chống người lên ở chỗ nước nông."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chống vây để làm gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để bò qua chỗ nước nông, hoặc ngẩng đầu lên nhìn xung quanh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống như bạn ấy sắp bước lên bờ vậy, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy gợi cho mình thấy các loài vật đã bắt đầu lên cạn như thế nào đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Cá thở bằng mang. Có chú cá biết chống vây ở nước nông."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn Tích-ta-a-lích có đôi mắt nằm trên đỉnh đầu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cá mà biết chống vây như chống tay, lạ ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp lên bờ rồi nhé!"
+    }
+   ],
+   "phim": [
+    "phim/ep09-thoi-dai-cua-ca.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cá thở bằng gì?",
+   "luaChon": [
+    "Mang",
+    "Phổi",
+    "Mũi"
+   ],
+   "dung": "Mang",
+   "goiY": "Nhớ mấy khe đỏ hai bên đầu cá.",
+   "khen": "Giỏi quá! Cá thở bằng mang."
+  },
+  {
+   "cauHoi": "Kỷ Đê-vôn còn gọi là kỷ của gì?",
+   "luaChon": [
+    "Loài cá",
+    "Loài chim",
+    "Loài hoa"
+   ],
+   "dung": "Loài cá",
+   "goiY": "Lúc đó cả biển đầy cá đủ kiểu.",
+   "khen": "Đúng rồi! Kỷ Đê-vôn là kỷ của loài cá."
+  },
+  {
+   "cauHoi": "Những chú cá đầu tiên có hàm không?",
+   "luaChon": [
+    "Chưa có hàm",
+    "Có hàm to",
+    "Có răng nanh"
+   ],
+   "dung": "Chưa có hàm",
+   "goiY": "Miệng bạn ấy tròn như một cái vòng.",
+   "khen": "Giỏi lắm! Những chú cá đầu tiên chưa có hàm."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Loài cá!"
+}

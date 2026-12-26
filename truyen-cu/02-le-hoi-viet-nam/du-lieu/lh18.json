@@ -1,0 +1,386 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh18",
+ "so": 18,
+ "ten": "Lễ Vu Lan",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bờ sông Hương",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng rằm tháng Bảy, cả nhà đến thành phố Huế."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sông Hương êm đềm như một dải lụa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Rằm tháng Bảy là ngày Lễ Vu Lan đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lễ Vu Lan là lễ gì hả Ba?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là mùa báo hiếu, để mình nhớ ơn cha mẹ và ông bà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên bờ sông có một ngôi chùa cổ kính."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó là chùa Thiên Mụ, nằm ngay bên bờ sông Hương."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tháp cao quá! Tớ đếm được bảy tầng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình vào chùa thôi Ba Mẹ ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đây là tháp Phước Duyên, cao bảy tầng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hàng cây bên sông xanh mát ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ nắm tay Cốm nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Sân chùa Thiên Mụ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà bước vào sân chùa Thiên Mụ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vào chùa, mình đi nhẹ nhàng và nói khẽ thôi con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm đi rón rén như mèo con!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn tớ bay thật nhẹ, nhẹ như làn gió!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đâu đó vang lên tiếng chuông chùa ngân nga."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay, rất nhiều người đến chùa để tưởng nhớ công ơn cha mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chắp tay chào rồi, Cốm có ngoan không Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con ngoan lắm. Giờ mình đi mua hoa hồng nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bảy tầng tháp, mái ngói đỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn lồng hồng đẹp ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây cổ thụ toả bóng mát cả sân."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bông hồng cài áo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở cổng chùa có một gian hàng bán hoa hồng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày Vu Lan, ai còn mẹ sẽ cài một bông hồng đỏ lên áo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để làm gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để nói lời cảm ơn Mẹ, và thấy mình thật may mắn vì còn có Mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cài hoa hồng đỏ cho Mẹ nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cảm ơn con. Hoa đẹp quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cho tớ một bông cài lên ngôi sao nữa nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Có một bài viết rất hay về ngày này, tên là \"Bông hồng cài áo\"."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chín bông hồng đỏ thắm!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bông hồng đỏ có ghim vàng nhỏ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bàn hoa trước cổng chùa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Gọi cho Ông Bà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà ngồi nghỉ dưới tán cây trong sân chùa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, có một vị tên là Mục Kiền Liên, rất thương mẹ của mình."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vì thế mà có Lễ Vu Lan ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Người xưa kể lại như vậy. Lễ Vu Lan nhắc mình phải biết ơn cha mẹ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bây giờ mình gọi điện cho Ông Bà nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên màn hình hiện lên gương mặt hiền hậu của Ông và Bà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm thương Ông Bà nhiều lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Bà cười thật tươi, khen Cốm ngoan quá."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Báo hiếu là biết yêu thương và vâng lời ông bà, cha mẹ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông tóc bạc, Bà búi tóc!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ghế đá dưới bóng cây mát."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá cây xào xạc nghe vui tai."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chiều tà ở chùa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, nắng vàng phủ khắp sân chùa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm thấy trong lòng thật ấm áp."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cũng thấy ấm lòng, vì Mẹ có con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ bông hồng cài áo vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cảm ơn Ba Mẹ đã cho tớ đi chơi cùng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Về Hà Nội, mình cùng xem lễ mừng Quốc khánh nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày 2 tháng 9 là ngày Quốc khánh của nước mình!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bông hồng đỏ của Cốm!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tháp chùa nhuộm nắng chiều."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đèn lồng vàng sáng lên rồi."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lễ Vu Lan vào ngày nào?",
+   "luaChon": [
+    "Rằm tháng Bảy",
+    "Rằm tháng Giêng",
+    "Mùng 1 tháng 6"
+   ],
+   "dung": "Rằm tháng Bảy",
+   "goiY": "Cả nhà đến Huế vào ngày rằm.",
+   "khen": "Đúng rồi! Rằm tháng Bảy âm lịch."
+  },
+  {
+   "cauHoi": "Tháp Phước Duyên cao mấy tầng?",
+   "luaChon": [
+    "Bảy tầng",
+    "Ba tầng",
+    "Mười tầng"
+   ],
+   "dung": "Bảy tầng",
+   "goiY": "Nhớ lúc vừa tới chùa Thiên Mụ, Sao Ước ngước nhìn tháp và đếm từng tầng.",
+   "khen": "Giỏi quá! Tháp Phước Duyên cao bảy tầng."
+  },
+  {
+   "cauHoi": "Cốm cài hoa hồng đỏ cho Mẹ để nói điều gì?",
+   "luaChon": [
+    "Cảm ơn Mẹ",
+    "Chúc ngủ ngon",
+    "Tạm biệt nhé"
+   ],
+   "dung": "Cảm ơn Mẹ",
+   "goiY": "Nhớ lời Ba ở gian hàng hoa: ai còn mẹ thì cài bông hồng đỏ để nói lời gì với Mẹ?",
+   "khen": "Đúng rồi! Bông hồng đỏ là lời cảm ơn Mẹ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Huế, chùa Thiên Mụ và hoa hồng!"
+}

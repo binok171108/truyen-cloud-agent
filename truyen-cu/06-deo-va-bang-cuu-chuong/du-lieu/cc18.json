@@ -1,0 +1,482 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc18",
+ "so": 18,
+ "ten": "Dẻo làm kim đồng hồ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ongrua",
+   "ten": "Ông Rùa"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm, Cốm leo lên tháp đồng hồ của Ông Rùa. Tích tắc, tích tắc, to ơi là to!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chào cháu! Tối nay có hội thả đèn trên sông. Đồng hồ điểm bảy tiếng chuông là bắt đầu."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tớ là Pillow, thủ thư dưới phố. Tớ lên nghe chuông, nghe xong lại về ngủ tiếp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tích tắc làm cuốn vở ô li bật mở. Bộp! Dẻo rơi ra, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chào cháu. Kim dài nhích sang một số là năm phút trôi qua. Cháu xem này."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ông ơi, cho cháu thử với! Cháu kéo nhẹ thôi ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rắc! Kim phút gãy rời, bay vèo qua ô cửa tháp, rơi tõm xuống dòng sông bên dưới."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Không có kim phút thì đồng hồ không điểm được bảy giờ. Hội thả đèn hỏng mất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cháu xin lỗi ông ạ! Để cháu làm kim phút. Tay cháu thẳng như que mà!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhảy phốc lên mặt đồng hồ. Cánh tay cao su duỗi thẳng thành chiếc kim phút!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đài vừa báo: bây giờ là tám giờ ba mươi lăm phút. Kim phút phải chỉ số mấy?",
+     "phepTinh": "5 × ? = 35"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dễ ợt ạ! Cháu nhích thật nhanh cho kịp giờ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhích mạnh quá, lò xo bung ra. Đồng hồ quay tít mù, Dẻo xoay vòng vòng theo kim!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ối… chóng mặt quá! Cháu quay về số mười hai rồi, ông ơi."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chậm mà chắc, cháu ạ. Mỗi số năm phút. Ông đếm, cháu nhích từng số một."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhích từng số một, kim nhảy từ số một tới số bảy, mỗi số sáng thêm một ô vàng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm, mười, mười lăm, hai mươi, hai mươi lăm, ba mươi, ba mươi lăm. Kim dừng ở số bảy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy số, mỗi số năm phút. Năm nhân bảy bằng ba mươi lăm! Kim chỉ đúng số bảy.",
+     "phepTinh": "5 × 7 = 35"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Thư viện chín giờ mới mở cửa. Tớ chợp mắt một lát nhé…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow ngủ khò. Kim Dẻo nhích tiếp, tô xanh năm ô: số tám, chín, mười, mười một, mười hai."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thêm năm số, mỗi số năm phút. Năm nhân năm bằng hai mươi lăm phút. Chín giờ rồi!",
+     "phepTinh": "5 × 5 = 25"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boong! Chuông chín giờ vang lên. Pillow giật mình tỉnh dậy, Dẻo bật khỏi mặt đồng hồ."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Các cháu xuống thư viện hỏi xem làm kim mới mất bao lâu. Ông ở đây nhẩm giờ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm xuống thư viện của Pillow. Trên giá treo tấm lịch mượn sách, mỗi hàng là một tuần."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Sách thợ đồng hồ ghi: đúc kim sắt mới phải chờ bốn tuần. Tớ đóng dấu chân mèo từng ngày nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pillow đóng dấu chân mèo hồng vào hai tuần đầu, mỗi tuần bảy ngày."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ giúp! Tay tớ dài, tớ đóng dấu hai tuần sau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn tuần, mỗi tuần bảy ngày. Bảy nhân bốn bằng hai mươi tám ngày! Lâu quá, hội là tối nay.",
+     "phepTinh": "7 × 4 = 28"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Kim gỗ thì nhanh hơn, chỉ hai tuần. Bảy nhân hai bằng mười bốn ngày. Vẫn không kịp!",
+     "phepTinh": "7 × 2 = 14"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, lỡ hội tối nay thì phải chờ mười tuần nữa. Mười tuần là bảy mươi ngày đấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hay mình đi tìm kim cũ! Nó rơi xuống sông mà."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Sách ghi: kim bằng gỗ thì nổi. Nó đang trôi trên sông đấy! Nhưng… tớ sợ nước lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu đứng trên bờ đếm giờ giúp bọn tớ nhé. Ra bờ sông thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bờ sông có tám cây cột gỗ đứng thành hàng. Kia rồi! Kim gỗ nằm trên chiếc lá sen."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dòng nước đẩy kim trôi tới cột thứ nhất. Pillow đếm: một, hai, ba… mười!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Từ lá sen tới cột một mất mười giây. Cột nào sang cột nào cũng mười giây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cầu ở ngay sau cột tám. Từ cột một tới cột tám còn bảy khoảng nữa. Mất bao lâu?",
+     "phepTinh": "10 × 7 = ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ chạy ra cầu làm lưới hứng kim! Cậu đếm cùng Pillow nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dòng nước đẩy kim trôi qua cột hai, cột ba, cột bốn… cho tới tận cột tám."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi, bảy mươi giây. Kim tới cột tám!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo giăng hai tay cao su thành tấm lưới. Bắt được rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy khoảng, mỗi khoảng mười giây. Mười nhân bảy bằng bảy mươi giây!",
+     "phepTinh": "10 × 7 = 70"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Cộng thêm mười giây lúc đầu nữa. Tất cả là tám mươi giây!",
+     "phepTinh": "10 × 7 + 10 = 80"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám cột, mỗi cột mười giây. Mười nhân tám bằng tám mươi!",
+     "phepTinh": "10 × 8 = 80"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo giũ tay, nước bắn tung tóe. Pillow nhảy dựng lên, lông xù như quả bông!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mau mang kim về cho Ông Rùa, kịp giờ hội rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tối, Ông Rùa đã lắp lại kim gỗ. Xa xa, tháp đồng hồ ngân đủ bảy tiếng chuông."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Theo lệ, cả làng đếm ngược một trăm giây rồi mới thả đèn. Mỗi ngọn đèn là mười giây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười ngọn đèn, mỗi ngọn mười giây. Mười nhân mười bằng một trăm giây!",
+     "phepTinh": "10 × 10 = 100"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phụt, phụt… cứ mười giây lại một ngọn đèn tắt dần, tắt dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy ngọn đã tắt rồi. Trên bảng chỉ còn ba ngọn đèn sáng."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Oáp… buồn ngủ quá. Còn bao lâu nữa hả Cốm?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn ba ngọn, mỗi ngọn mười giây. Mười nhân ba bằng ba mươi giây thôi!",
+     "phepTinh": "10 × 3 = 30"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba, hai, một… Đèn cuối tắt. Thả đèn! Những chiếc đèn hoa sáng rực trôi trên sông."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Cảm ơn cháu, chiếc kim phút cao su! Hôm nay ông được đếm phút, đếm ngày, đếm giây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm phút một số, bảy ngày một tuần, mười giây một ngọn đèn. Nhân là đếm thật nhanh!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ về vở ô li đây. Lần sau tớ làm kim giây cho!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn hoa trôi xa dần. Pillow cuộn tròn ngủ trên bờ sông, chuông tháp ngân khe khẽ."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có bảy ô đồng hồ, mỗi ô đồng hồ năm phút. Tất cả mấy phút?",
+   "luaChon": [
+    "40",
+    "7",
+    "35"
+   ],
+   "dung": "35",
+   "goiY": "Năm nhân bảy.",
+   "khen": "Giỏi lắm! Năm nhân bảy bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 25",
+   "luaChon": [
+    "4",
+    "6",
+    "5"
+   ],
+   "dung": "5",
+   "goiY": "Lấy năm mấy lần thì được hai mươi lăm?",
+   "khen": "Đúng! Năm nhân năm bằng hai mươi lăm."
+  },
+  {
+   "cauHoi": "Đếm thêm năm: số tiếp theo là? 30, 35, 40, ?",
+   "luaChon": [
+    "50",
+    "45",
+    "46"
+   ],
+   "dung": "45",
+   "goiY": "Lấy số cuối cộng thêm năm.",
+   "khen": "Đúng rồi! Năm nhân chín bằng bốn mươi lăm."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 5 × 6 = ?",
+   "luaChon": [
+    "29",
+    "30",
+    "35"
+   ],
+   "dung": "30",
+   "goiY": "Lấy năm, sáu lần.",
+   "khen": "Đúng rồi! Năm nhân sáu bằng ba mươi."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 7 × 4 = ?",
+   "luaChon": [
+    "35",
+    "27",
+    "28"
+   ],
+   "dung": "28",
+   "goiY": "Lấy bảy, bốn lần.",
+   "khen": "Đúng rồi! Bảy nhân bốn bằng hai mươi tám."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 14?",
+   "luaChon": [
+    "7 × 3",
+    "7 × 1",
+    "7 × 2"
+   ],
+   "dung": "7 × 2",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bảy nhân hai bằng mười bốn."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 7 × 3  ?  7 × 7",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "7 × 3 = 21. Còn 7 × 7?",
+   "khen": "Đúng rồi! 21 < 49."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 10 × 7 = 71",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại mười nhân bảy xem nào.",
+   "khen": "Đúng là sai rồi! 10 × 7 = 70. Mười nhân bảy bằng bảy mươi."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 10 + 10 + 10 + 10 + 10 + 10 + 10 + 10",
+   "luaChon": [
+    "10 × 8",
+    "8 × 8",
+    "10 × 9"
+   ],
+   "dung": "10 × 8",
+   "goiY": "Có mấy số mười cộng với nhau?",
+   "khen": "Đúng rồi! Lấy mười, tám lần. Mười nhân tám bằng tám mươi."
+  },
+  {
+   "cauHoi": "Có ba đèn, mỗi đèn mười giây. Tất cả mấy giây?",
+   "luaChon": [
+    "3",
+    "40",
+    "30"
+   ],
+   "dung": "30",
+   "goiY": "Mười nhân ba.",
+   "khen": "Giỏi lắm! Mười nhân ba bằng ba mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 100",
+   "luaChon": [
+    "10",
+    "11",
+    "9"
+   ],
+   "dung": "10",
+   "goiY": "Lấy mười mấy lần thì được một trăm?",
+   "khen": "Đúng! Mười nhân mười bằng một trăm."
+  }
+ ]
+}

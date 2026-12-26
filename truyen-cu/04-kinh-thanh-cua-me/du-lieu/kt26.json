@@ -1,0 +1,496 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt26",
+ "so": 26,
+ "ten": "Con đường Thập giá",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "giesu_v",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "dan2",
+   "ten": "Người phạm tội"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vườn Cây Dầu",
+   "nguon": "khung truyện; Lc 22,39-46",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy hôm nay hơi nhàu nhàu, như đã được ôm trong tay rất lâu."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang này kể một đêm yên ắng và buồn. Con cứ nép sát Mẹ nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ. Mẹ đọc chậm thôi nha Mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau bữa ăn, Chúa Giêsu ra núi Ôliu như thường lệ. Các môn đệ đi theo Người."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em hãy cầu nguyện, kẻo sa chước cám dỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Người đi xa các ông một quãng, quỳ gối cầu nguyện:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha, nếu Cha muốn, xin cất chén này xa con."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Tuy vậy, xin đừng cho ý con thể hiện, mà là ý Cha."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có một thiên sứ từ trời hiện đến, tăng thêm sức cho Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cầu nguyện xong, Người đến chỗ các môn đệ, thấy các ông đang ngủ vì buồn phiền."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ra núi Ôliu cầu nguyện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một thiên sứ từ trời hiện đến tăng sức cho Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ ngủ vì buồn phiền."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bị bắt",
+   "nguon": "Lc 22,47-54",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người còn đang nói, thì một đám đông kéo đến."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ đến để bắt Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một người trong nhóm của Người vung gươm, làm người đầy tớ của thượng tế bị thương ở tai."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thôi, ngừng lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Và Chúa Giêsu sờ vào tai người ấy mà chữa lành."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa còn chữa cho cả người đi bắt Chúa sao Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Chúa luôn thương yêu, kể cả khi người ta không tốt với Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ bắt Chúa Giêsu và điệu Người đi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một người vung gươm, làm đầy tớ thượng tế bị thương."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu sờ vào tai người ấy mà chữa lành."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đám đông kéo đến bắt Người."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Con đường lên đồi",
+   "nguon": "Lc 23,26-28",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta điệu Chúa Giêsu đi chịu hình phạt. Họ bắt ông Simon từ miền quê lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ đặt cây thập giá lên vai ông, để ông vác theo sau Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng đi theo Người đông lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có nhiều phụ nữ vừa đi vừa khóc thương Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu quay lại nhìn các bà."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hỡi chị em thành Giêrusalem, đừng khóc thương tôi làm gì."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Có khóc thì khóc cho phận mình và cho con cháu."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, thập giá là gì ạ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là cây gỗ nặng. Chúa không có tội, nhưng vẫn chịu vì yêu chúng ta."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Simon vác thập giá theo sau Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều phụ nữ khóc thương Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng đi theo Người đông lắm."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Xin Cha tha cho họ",
+   "nguon": "Lc 23,33-34.39-43",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến nơi gọi là Đồi Sọ, Chúa Giêsu bị treo lên thập giá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có hai người phạm tội bị treo cùng Người, một bên phải, một bên trái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cầu nguyện:"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha, xin tha cho họ, vì họ không biết việc họ làm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một trong hai người ấy quay sang Người và thưa:"
+    },
+    {
+     "ai": "dan2",
+     "ten": "Người phạm tội",
+     "loi": "Ông Giêsu ơi, khi ông vào Nước của ông, xin nhớ đến tôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu nói với anh ta:"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Tôi bảo thật anh, hôm nay, anh sẽ được ở với tôi trên Thiên Đàng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu bị treo trên thập giá ở Đồi Sọ."
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha, xin tha cho họ."
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Hôm nay anh sẽ được ở với tôi trên Thiên Đàng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đức Maria dưới chân Thập giá",
+   "nguon": "Ga 19,25-27; Lc 23,44-46",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đứng gần thập giá có thân mẫu Người, là Đức Maria."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn có môn đệ mà Chúa Giêsu thương mến đứng bên cạnh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu nhìn thân mẫu và nói:"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Thưa Bà, đây là con của Bà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Người nói với người môn đệ:"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Đây là mẹ của anh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ giờ đó, người môn đệ rước Đức Maria về nhà mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc ấy bóng tối phủ khắp mặt đất. Chúa Giêsu kêu lớn tiếng:"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha, con xin phó thác hồn con trong tay Cha."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nói xong, Người trút hơi thở cuối cùng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đức Maria đứng gần thập giá Con mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người môn đệ Chúa Giêsu thương mến đứng bên cạnh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bóng tối bao phủ khắp mặt đất."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Chôn trong mộ đá",
+   "nguon": "Lc 23,50-56; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có một người tên là Giôxếp, quê ở thành Arimathê. Ông là người lương thiện, công chính."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông xin tổng trấn cho ông đem thi hài Chúa Giêsu xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông lấy vải gai liệm Người, đặt vào một ngôi mộ đục sẵn trong núi đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các phụ nữ đi theo Chúa Giêsu từ Galilê nhìn xem Người được đặt ở đâu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi các bà về nhà, chuẩn bị dầu thơm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con buồn quá. Chúa Giêsu có đau lắm không?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ biết con thương Chúa. Chúa chịu vì yêu chúng ta, và Người luôn yêu con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhưng câu chuyện chưa hết đâu con. Trang sau có tin vui lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng đi tìm! Tớ thấy trang ấy lấp lánh phía xa rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giôxếp đặt Người vào ngôi mộ đục sẵn trong núi đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông lấy vải gai liệm Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các bà nhìn xem Người được đặt ở đâu."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chúa Giêsu ra cầu nguyện ở núi nào?",
+   "luaChon": [
+    "Núi Xinai",
+    "Núi Ôliu",
+    "Núi Cácmen"
+   ],
+   "dung": "Núi Ôliu",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Chúa ra núi Ôliu cầu nguyện."
+  },
+  {
+   "cauHoi": "Chúa chữa lành tai cho ai?",
+   "luaChon": [
+    "Ông Phêrô",
+    "Em bé",
+    "Người đầy tớ"
+   ],
+   "dung": "Người đầy tớ",
+   "goiY": "Con xem lại trang thứ hai nhé.",
+   "khen": "Đúng rồi! Chúa chữa tai cho người đầy tớ."
+  },
+  {
+   "cauHoi": "Ai đứng gần thập giá với Chúa?",
+   "luaChon": [
+    "Đức Maria",
+    "Bà Êlisabét",
+    "Bà Anna"
+   ],
+   "dung": "Đức Maria",
+   "goiY": "Con xem lại trang thứ năm nhé.",
+   "khen": "Đúng rồi! Đức Maria đứng gần Chúa."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đồi Sọ!"
+}

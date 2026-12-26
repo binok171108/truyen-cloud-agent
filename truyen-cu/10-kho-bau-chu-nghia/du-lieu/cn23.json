@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn23",
+ "so": 23,
+ "ten": "Trăm Nghe Không Bằng Một Thấy",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Trăm nghe không bằng một thấy': tự xem tận mắt hiểu rõ hơn nghe kể. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Cảnh thác chỉ nhìn từ đường đi có lan can, bé không lại gần nước.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đường đi gần thác",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi ba rơi xuống đường đi gần một thác nhỏ ở Bà Nà."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm ơi, thác đẹp lắm! Nước chảy trắng xóa nhiều tầng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby tả vậy nhưng cháu chưa hình dung được ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trăm nghe không bằng một thấy. Ba dẫn hai con đi xem nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm gần thác kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, cháu đi cùng Ba ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thác ở kia kìa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đi theo đường này nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đứng xem trên đường đi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba nắm tay Cốm, đứng sau lan can trên đường đi."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ tả thác rồi. Giờ cậu xem tranh thác nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nước sâu thì mình đứng xa nhìn thôi con nhé."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Tìm điều Gabby chưa nói nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gabby chưa kể hết đâu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhìn kỹ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tranh thác tớ vẽ đó."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xem tận mắt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lời Gabby tả có thác, có nước. Nhưng còn hai điều chưa kể."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhìn thác thật và chạm vào hai điều mới thấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một cầu vồng nhỏ hiện trong bụi nước. Đá thác phủ rêu xanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống sáng lên cạnh thác."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ồ, tớ chưa kể cầu vồng! Tớ cũng chưa thấy rêu!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thấy tận nơi mới biết đủ đó con."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cầu vồng nhỏ xinh quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm vào hai điều Gabby chưa kể!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Điều này Gabby đã kể rồi. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nhìn bụi nước và hòn đá."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cậu tìm đủ rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Muốn biết thì đi xem",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Trăm nghe không bằng một thấy. Tự xem tận mắt hiểu rõ hơn nghe kể."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu thấy cầu vồng thật đẹp hơn lời kể ạ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Có điều gì muốn biết, cháu hãy nhờ ba mẹ đưa đi xem."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba sẽ dẫn con đi xem những nơi con tò mò."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi xem cùng ba mẹ mới an toàn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, cháu xin hứa ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Xem thật là hiểu nhất."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba sẽ dẫn con đi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi ba mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi ba hạt đã về. Còn bảy hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm tận mắt thấy giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới phố Đảo Doraemon, cạnh ghế đá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai ba lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi ba hạt về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn bảy hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Trăm ___ không bằng một ___",
+     "oTrong": [
+      {
+       "the": [
+        "nghe",
+        "nói",
+        "hát"
+       ],
+       "dung": "nghe"
+      },
+      {
+       "the": [
+        "ăn",
+        "thấy",
+        "ngủ"
+       ],
+       "dung": "thấy"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Xem tận mắt thì hiểu thế nào?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn biết rõ, mình làm sao?",
+   "luaChon": [
+    "Tự xem tận nơi",
+    "Chỉ nghe kể",
+    "Đoán thôi"
+   ],
+   "dung": "Tự xem tận nơi",
+   "goiY": "Ba dẫn Cốm đi đâu?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Đi xem thác, Cốm đi cùng ai?",
+   "luaChon": [
+    "Ba",
+    "Đi một mình",
+    "Không ai"
+   ],
+   "dung": "Ba",
+   "goiY": "Ai nắm tay Cốm?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Trăm nghe không bằng một thấy!"
+}

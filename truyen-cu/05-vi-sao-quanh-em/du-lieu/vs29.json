@@ -1,0 +1,324 @@
+{
+ "truyen": "visao",
+ "chuong": "vs29",
+ "so": 29,
+ "ten": "Bánh răng và chiếc xe đạp",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Khu tốc độ của Carlita",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ mắc lại cạnh một chiếc cọc giao thông màu cam ở Khu tốc độ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ hỏi: \"Bánh xe giúp gì cho mình?\""
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bánh xe là bạn thân nhất của tớ! Cốm thử kéo ba thùng gỗ này xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba thùng nặng như nhau: một thùng đặt thẳng trên sàn, một thùng kê trên ba con lăn, một thùng trên xe đẩy có bánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thùng trên sàn kéo mãi mới nhích. Thùng trên con lăn đi được. Xe đẩy có bánh thì nhẹ tênh!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Kéo trượt thì sàn cọ vào đáy thùng, cản lại. Lăn thì bị cản ít hơn rất nhiều."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bánh xe quay quanh trục, nên tớ chạy được thật xa! Bíp bíp!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xe đẩy chạy vèo vèo!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ suýt bị cọc giao thông chặn lại!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bốn bánh của tớ lúc nào cũng sẵn sàng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bánh to và bánh nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita đặt một bánh to và một bánh nhỏ trước một gờ gỗ thấp."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Hai bánh cùng lăn nhé. Bánh nào qua được gờ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh to lăn qua gờ dễ dàng, còn bánh nhỏ vấp gờ đứng lại!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bánh to cao hơn gờ nhiều, nên nó leo qua được. Bánh nhỏ thấp quá, bị gờ chặn lại."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Lốp của tớ còn có gai, bám đường thật chắc, không bị trượt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gai lốp như đế giày chống trơn của tớ! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Gờ thấp thôi mà bánh nhỏ đã vấp!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Xe tải chở hàng có bánh rất to đấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hai bánh răng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên bảng gỗ có hai bánh răng ăn khớp: bánh to màu vàng, bánh nhỏ màu xanh."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm quay tay quay của bánh to nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh to quay một chiều, bánh nhỏ lại quay theo chiều ngược lại!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Răng của bánh này đẩy răng của bánh kia, nên hai bánh ăn khớp luôn quay ngược chiều nhau."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mà bánh nhỏ quay nhanh hơn hẳn!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bánh to có mười sáu răng, bánh nhỏ chỉ có tám răng. Bánh to quay một vòng thì bánh nhỏ phải quay hai vòng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Răng khớp vào nhau khít ghê!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Trong bụng tớ cũng có bánh răng đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chiếc xe đạp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita chỉ vào một chiếc xe đạp đang dựng chân chống."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Xe đạp không có động cơ. Vậy cái gì làm bánh xe quay nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm quay bàn đạp. Bàn đạp quay chiếc đĩa to, xích kéo chiếc líp nhỏ ở bánh sau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Líp quay thì bánh sau quay! Đĩa và líp giống hai bánh răng nối bằng xích!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tay lái để đổi hướng. Còn bóp phanh thì má phanh cọ vào bánh, làm xe chậm lại."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đi nhanh hay đường ướt thì phải phanh sớm hơn, vì xe cần quãng dài hơn mới dừng được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đạp, quay, kéo, lăn! Xe đạp là cả đội bánh răng! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Xích kéo líp, líp quay bánh!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ thích đạp xe quanh vườn nhất!"
+    }
+   ],
+   "phim": [
+    "phim/ep29-banh-xe-va-chuyen-dong.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao bên vạch xuất phát."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây, Carlita!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Bánh xe, bánh răng truyền chuyển động.\""
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Nhớ nhé: đi xe đạp thì đội mũ bảo hiểm và giữ khoảng cách với xe phía trước."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Trang sổ cuối cùng bay về quán ramen của Bác Tanaka rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang cuối cùng! Đi thôi, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ còn một trang nữa thôi!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Lên xe nào!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hai bánh răng ăn khớp quay thế nào?",
+   "luaChon": [
+    "Ngược chiều nhau",
+    "Cùng chiều",
+    "Không quay"
+   ],
+   "dung": "Ngược chiều nhau",
+   "goiY": "Răng bánh này đẩy răng bánh kia.",
+   "khen": "Giỏi quá! Hai bánh răng quay ngược chiều nhau."
+  },
+  {
+   "cauHoi": "Xích xe đạp kéo bộ phận nào?",
+   "luaChon": [
+    "Chiếc líp bánh sau",
+    "Tay lái",
+    "Yên xe"
+   ],
+   "dung": "Chiếc líp bánh sau",
+   "goiY": "Líp quay thì bánh sau quay.",
+   "khen": "Đúng rồi! Xích kéo líp ở bánh sau."
+  },
+  {
+   "cauHoi": "Đi xe đạp phải đội gì?",
+   "luaChon": [
+    "Mũ bảo hiểm",
+    "Mũ len",
+    "Vương miện"
+   ],
+   "dung": "Mũ bảo hiểm",
+   "goiY": "Để bảo vệ đầu.",
+   "khen": "Đúng! Luôn đội mũ bảo hiểm nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bánh răng!"
+}

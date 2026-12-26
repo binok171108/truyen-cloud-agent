@@ -1,0 +1,325 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct19",
+ "so": 19,
+ "ten": "Trạm Gác Mũi",
+ "ghiChuNguon": "KidsHealth \"Nose\" (nhầy giữ bụi, vi trùng; lông mũi giữ hạt to như bụi, phấn hoa; mũi ngửi mùi báo lên não); KidsHealth \"Fighting Germs\" (hắt hơi, ho che bằng khăn giấy rồi bỏ đi, không có khăn thì che khuỷu tay, không che bàn tay; rửa tay thường xuyên). Mũi nghẹt thì ngửi kém, ăn thấy nhạt (nối ct03).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "crouton",
+   "ten": "Crouton Breadington"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Mũi nghẹt mất rồi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới lò bánh trên Đảo Khởi Đầu, đậu cạnh khay bánh mới ra lò."
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Thơm lừng! Nobita ơi, nếm bánh sừng bò tớ vừa nướng đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita bị cảm lạnh từ hôm qua. Bạn ấy hít mãi, hít mãi mà mũi vẫn nghẹt cứng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Crouton ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch."
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Bánh thơm lừng mà cậu không ngửi thấy sao? Tớ buồn quá đi…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem mũi Nobita nhé! Crouton đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Đi chứ! Tớ muốn biết vì sao mũi lại nghẹt!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Bánh sừng bò còn ấm tay!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mũi tớ nghẹt cứng rồi!"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Thơm lừng! Thơm lừng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Rừng lông mũi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita cố hít một hơi thật mạnh. Vút! Tàu Hạt Đậu bay theo làn gió vào mũi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỉ tàu phép của tớ mới vào được. Bé thật không bỏ đồ vật nhỏ vào miệng, mũi hay tai nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bên tàu là một rừng lông nhỏ, phủ lớp nhầy trong như thạch."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là lông mũi và nhầy. Chúng bắt bụi lại, như tấm thảm chùi chân trước cửa nhà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bụi bị bắt lại rồi đi đâu, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bụi dính trong nhầy, Sao Ước ạ. Hắt hơi, xì mũi sẽ đẩy chúng ra ngoài."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hạt bụi dính vào nhầy rồi!"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Bụi bị giữ lại hết rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rừng lông mềm như cỏ!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chỗ ngửi mùi bị che",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bay lên cao, tới một vòm nhỏ có những sợi tơ mịn rung rung."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là chỗ ngửi mùi. Mùi bánh bay tới đây, rồi báo lên não: thơm quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng vòm này bị một lớp nhầy dày che kín rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita bị cảm lạnh nên mũi ra nhiều nhầy và sưng lên. Mùi không vào tới được."
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Thảo nào Nobita ăn bánh thấy nhạt! Mũi nghẹt thì món gì cũng nhạt hết."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tơ mịn chờ mùi bánh bay tới!"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Mũi tớ thính lắm đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhầy dày như chăn bông!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Rửa mũi cùng mẹ",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nhờ mẹ giúp rửa mũi nhé! Rồi xì mũi thật nhẹ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Mẹ tớ đang giúp tớ rửa mũi bằng nước muối sinh lý đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một dòng nước mát chảy qua, cuốn bớt lớp nhầy dày. Chỗ ngửi mùi lộ ra dần."
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Nobita ơi, xì mũi đúng là thế này: lấy khăn giấy, xì nhẹ từng bên, bỏ giấy vào thùng, rửa tay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối, vòm mũi rung rinh! Sắp có một cái hắt hơi to!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hắt hơi đẩy bụi ra ngoài. Nobita ơi, nhớ che bằng khuỷu tay nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước mát, mũi thông dần!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tơ mịn hết bị che rồi!"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Khăn giấy, xì nhẹ, thùng rác, rửa tay!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hắt xì! Thơm lừng!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon vừa hết thì… Hắt xì! Tàu bay vút ra, nảy bật khỏi tay áo Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đáp xuống mặt bàn rộng. Doraemon chiếu đầu cam. Cả đội to trở lại cạnh lò bánh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ che khuỷu tay kịp rồi! Ơ… tớ ngửi thấy mùi bánh rồi, thơm lừng!"
+    },
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Thơm lừng! Nobita ngửi được bánh của tớ rồi! Cậu ăn thử chiếc còn ấm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Hắt hơi che khuỷu tay, rửa tay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Phòng Thí Nghiệm AI."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "crouton",
+     "ten": "Crouton Breadington",
+     "loi": "Ăn bánh khi còn ấm nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Xì mũi xong, bỏ giấy vào thùng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mùi bánh bay khắp đảo!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hắt hơi thì che bằng gì?",
+   "luaChon": [
+    "Khuỷu tay",
+    "Bàn tay trần",
+    "Không che"
+   ],
+   "dung": "Khuỷu tay",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Đúng rồi! Che khuỷu tay, rồi rửa tay."
+  },
+  {
+   "cauHoi": "Lông mũi và nhầy làm gì?",
+   "luaChon": [
+    "Bắt bụi",
+    "Nếm vị",
+    "Nghe tiếng"
+   ],
+   "dung": "Bắt bụi",
+   "goiY": "Như tấm thảm chùi chân.",
+   "khen": "Giỏi quá! Mũi là trạm gác bụi."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Trạm gác mũi!"
+}

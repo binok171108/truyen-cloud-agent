@@ -1,0 +1,79 @@
+{
+ "ma": "com",
+ "ten": "Cốm và Tấm Bản Đồ Kỳ Thú",
+ "tenNgan": "Tấm Bản Đồ Kỳ Thú",
+ "bieuTuong": "🗺️",
+ "mau": "#6f9ea6",
+ "chuong": [
+  {
+   "ma": "ch01",
+   "so": 1,
+   "ten": "Tấm bản đồ trắng",
+   "soTrang": 4,
+   "soCau": 35
+  },
+  {
+   "ma": "ch02",
+   "so": 2,
+   "ten": "Chiếc thìa biến mất",
+   "soTrang": 6,
+   "soCau": 54
+  },
+  {
+   "ma": "ch03",
+   "so": 3,
+   "ten": "Pillow Cat sợ bóng tối",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "ch04",
+   "so": 4,
+   "ten": "Carlita và con dốc lớn",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "ch05",
+   "so": 5,
+   "ten": "Chong chóng mắc trên cây",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "ch06",
+   "so": 6,
+   "ten": "Bát mì của Bác Tanaka",
+   "soTrang": 5,
+   "soCau": 39
+  },
+  {
+   "ma": "ch07",
+   "so": 7,
+   "ten": "Bay lên trang trại",
+   "soTrang": 6,
+   "soCau": 47
+  },
+  {
+   "ma": "ch08",
+   "so": 8,
+   "ten": "Đường hầm dưới biển",
+   "soTrang": 5,
+   "soCau": 40
+  },
+  {
+   "ma": "ch09",
+   "so": 9,
+   "ten": "Robot Bin bị lạc lệnh",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "ch10",
+   "so": 10,
+   "ten": "Bác Cú và bức vẽ cuối cùng",
+   "soTrang": 6,
+   "soCau": 58
+  }
+ ]
+}

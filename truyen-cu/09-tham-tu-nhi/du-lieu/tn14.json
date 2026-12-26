@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn14",
+ "so": 14,
+ "ten": "Nỗi Sợ Thuyết Trình",
+ "ghiChuNguon": "Nemours KidsHealth \"5 Ways to Beat Pre-performance Nerves\" https://kidshealth.org/en/teens/nerves.html (chuẩn bị, tập trước một mình hoặc trước người khác; cảm giác hồi hộp là tự nhiên, cơ thể đang sẵn sàng; tập cách thở để bình tĩnh; tự nhủ \"mình làm được\"). Câu \"quên thì nói lại\" là thái độ ứng xử, không phải sự thật sức khoẻ. Không ai cười Cakey; nướng bánh là việc người lớn.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cakey đâu rồi?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều Chủ nhật, Phòng nhạc nhà Gabby có Buổi Kể Chuyện. Mỗi bạn kể một điều mình biết."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Sắp đến lượt Cakey kể cách làm bánh cupcake rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng chỗ của Cakey cạnh micro trống trơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey đâu rồi nhỉ? Lúc nãy bạn ấy còn ở đây mà."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Có mấy dấu chân mèo dính bột trắng trên sàn."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Mình đi theo xem sao."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dấu chân dẫn về phía Bếp!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Micro đang chờ Cakey."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Dấu chân dính bột!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cakey trong Bếp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong Bếp, Cakey ngồi thu lu ở góc tủ, ôm chặt ba tấm thẻ hình."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cakey ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tim tớ đập thình thịch. Tay tớ run. Lỡ tớ nói sai, các bạn cười thì sao?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cũng từng run như thế. Hồi hộp là bình thường mà."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Hồi hộp là cơ thể đang sẵn sàng thôi. Không phải cậu kém đâu."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thật à? Nhưng tớ vẫn sợ quên mất các bước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy mình tập trước nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tim tớ đập thình thịch…"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Ba thẻ hình của tớ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hồi hộp là bình thường."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tập trước",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu kể cho tớ nghe trước nhé. Nhìn thẻ hình là nhớ ngay."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thẻ một: bột và trứng. Thẻ hai: khuấy đều. Thẻ ba: nhờ người lớn nướng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey tập một lần với Cốm, một lần với Doozie, rồi một lần với Sao Ước."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Trước khi kể, cậu thử hít vào thật chậm, rồi thở ra thật chậm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey hít vào, thở ra. Tay bớt run rồi."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ làm được mà!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tập nhiều lần, ra kể sẽ đỡ sợ hơn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bột, khuấy, nhờ người lớn nướng."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ làm được mà!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Hít vào, thở ra thật chậm."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Quên mất rồi!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey đứng cạnh micro. Cốm, Doozie và các bạn ngồi nghe, chăm chú."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Chào các bạn! Tớ kể cách làm bánh cupcake. Đầu tiên là bột và trứng…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng Cakey đứng im. Cakey quên mất bước tiếp theo."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, Cakey quên rồi! Làm sao bây giờ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey hít vào thật chậm, rồi nhìn tấm thẻ hình thứ hai."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Tớ quên một chút. Tớ nói tiếp nhé: bước hai là khuấy đều!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không ai cười cả. Các bạn còn gật đầu cổ vũ Cakey."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Chào các bạn!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thẻ hai: khuấy đều!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cố lên, Cakey!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cakey kể xong rồi!",
+   "loi": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bước ba là nhờ người lớn nướng bánh. Tớ kể xong rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả Phòng nhạc vỗ tay rộn ràng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai cũng có lúc quên, có lúc nói sai. Nói lại là được mà."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Lần sau tớ lại tập trước, rồi xung phong kể nữa!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tập trước, hít thở chậm, quên thì nhìn thẻ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Tập trước nhiều lần, nói sai thì nói lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt về phía Nhà Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Lần sau tớ lại kể!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Đến lượt ai nữa nào?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cakey can đảm ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Sắp kể trước mọi người, con làm gì?",
+   "luaChon": [
+    "Tập trước",
+    "Trốn đi",
+    "Không kể nữa"
+   ],
+   "dung": "Tập trước",
+   "goiY": "Cakey tập với ai?",
+   "khen": "Đúng rồi! Tập trước nhiều lần."
+  },
+  {
+   "cauHoi": "Đang kể mà quên, con làm gì?",
+   "luaChon": [
+    "Hít thở, nói tiếp",
+    "Bỏ chạy",
+    "Khóc thật to"
+   ],
+   "dung": "Hít thở, nói tiếp",
+   "goiY": "Cakey đã làm gì?",
+   "khen": "Giỏi quá! Hít thở rồi nói tiếp."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Buổi Kể Chuyện!"
+}

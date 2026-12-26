@@ -1,0 +1,437 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt09",
+ "so": 9,
+ "ten": "Trong sa mạc",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "dan1",
+   "ten": "Dân Ítraen"
+  },
+  {
+   "ma": "mose",
+   "ten": "Môsê"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bánh từ trời",
+   "nguon": "khung truyện; Xh 16,1-4.13-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió thổi lồng lộng. Cốm nhặt được một trang giấy kẹt giữa hai hòn đá."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lại một trang cuốn Kinh Thánh của Mẹ! Để Ba đọc cho Cốm nghe."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dân Ítraen đang đi trong sa mạc. Họ đói bụng lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ kêu trách Môsê: ở Ai Cập còn có nồi thịt và bánh ăn no."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Này, Ta sẽ làm cho bánh từ trời mưa xuống cho các ngươi ăn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều đến, chim cút bay đến rợp cả trại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng ra, trên mặt đất có một thứ nho nhỏ, mịn màng, như sương muối phủ."
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân Ítraen",
+     "loi": "Cái gì đây?"
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Đó là bánh Đức Chúa ban cho anh em làm của ăn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều đến, chim cút bay đến rợp cả trại."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Đó là bánh Đức Chúa ban cho anh em làm của ăn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen đi trong sa mạc, ai cũng đói bụng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Manna và nước từ tảng đá",
+   "nguon": "Xh 16,14-31; 17,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ gọi thứ bánh ấy là manna. Nó màu trắng, vị giống bánh tráng tẩm mật ong."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi sáng, ai cũng ra lượm, lấy vừa đủ ăn trong ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày thứ sáu thì lượm gấp đôi, để ngày thứ bảy nghỉ ngơi."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Sao không lượm thật nhiều để dành hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Chúa cho vừa đủ mỗi ngày, để dân học tin cậy Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi dân đi tiếp, tới nơi không có nước uống. Họ khát, lại kêu trách Môsê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê kêu lên cùng Đức Chúa."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con hãy cầm gậy, và đập vào tảng đá. Nước sẽ chảy ra cho dân uống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê làm như vậy. Nước chảy ra từ tảng đá cho dân uống!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Manna màu trắng, vị giống bánh tráng tẩm mật ong."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê đập vào tảng đá, nước chảy ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân khát nước, Môsê kêu lên cùng Chúa."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Núi Xinai",
+   "nguon": "Xh 19,1-19",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân dựng trại trong sa mạc, đối diện với núi Xinai. Môsê lên núi gặp Thiên Chúa."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Các ngươi hãy nghe tiếng Ta và giữ giao ước của Ta."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Giữa hết mọi dân, các ngươi sẽ là dân riêng của Ta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giao ước là lời hứa thiêng liêng giữa Thiên Chúa và dân của Người."
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân Ítraen",
+     "loi": "Mọi điều Đức Chúa phán bảo, chúng tôi xin làm theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến ngày thứ ba, có sấm chớp, và mây dày đặc phủ trên núi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tù và thổi rất mạnh. Cả núi nghi ngút khói và rung chuyển."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Dân sợ lắm phải không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Họ run lên thật, vì Chúa rất thánh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân dựng trại đối diện với núi Xinai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sấm chớp vang rền, mây dày đặc phủ trên núi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tù và thổi rất mạnh, cả núi rung chuyển."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mười Điều Răn",
+   "nguon": "Xh 20,1-17; 24,12; 31,18",
+   "loi": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta là Đức Chúa, Thiên Chúa của ngươi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đã đưa ngươi ra khỏi đất Ai Cập, khỏi cảnh nô lệ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Điều đầu tiên: chỉ thờ một mình Thiên Chúa, không thờ thần nào khác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đừng dùng danh Chúa cách bất xứng. Hãy nhớ giữ ngày nghỉ làm ngày thánh."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi hãy thờ cha kính mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người dạy tiếp: đừng giết người, đừng trộm cắp, đừng làm chứng gian hại người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đừng ham muốn những gì của người khác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Thiên Chúa ban cho Môsê hai tấm bia đá, do chính tay Người viết."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Có mười điều lận hả Mẹ? Con nhớ hết sao nổi!"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng mười điều. Chúa Giêsu tóm lại: mến Chúa, yêu người như mình."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa ban cho Môsê hai tấm bia đá."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi hãy thờ cha kính mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chỉ thờ một mình Thiên Chúa, không thờ thần nào khác."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hòm Bia Giao Ước",
+   "nguon": "Xh 25,8-22; khung truyện",
+   "loi": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Dân hãy dựng cho Ta một nơi thánh, để Ta ngự ở giữa họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người dặn làm một cái hòm bằng gỗ keo, bọc vàng ròng, có vòng vàng để xỏ đòn khiêng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong hòm, đặt hai tấm bia đá ghi những lời của Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắp hòm bằng vàng, có hai tượng Kêrubim cánh giương lên che hai bên."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ở đó Ta sẽ gặp gỡ ngươi, và nói với ngươi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hòm Bia để làm gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để nhắc dân Ítraen: Thiên Chúa ở giữa họ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhà thờ mình có nhà tạm, nơi Chúa Giêsu ngự trong Mình Thánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin giúp con yêu Chúa và yêu mọi người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hòm Bia ấy còn đi đâu nữa nhỉ? Mình đọc tiếp đi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hòm Bia bằng gỗ keo, bọc vàng ròng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắp hòm có hai tượng Kêrubim cánh giương lên che hai bên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bên hòm có vòng vàng để xỏ đòn khiêng."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bánh từ trời tên là gì?",
+   "luaChon": [
+    "Bánh bao",
+    "Manna",
+    "Bánh kem"
+   ],
+   "dung": "Manna",
+   "goiY": "Màu trắng, vị giống bánh tráng tẩm mật ong.",
+   "khen": "Đúng rồi! Bánh từ trời tên là manna."
+  },
+  {
+   "cauHoi": "Nước chảy ra từ đâu?",
+   "luaChon": [
+    "Cây sồi",
+    "Mặt đất",
+    "Tảng đá"
+   ],
+   "dung": "Tảng đá",
+   "goiY": "Môsê cầm gậy đập vào một thứ cứng.",
+   "khen": "Giỏi quá! Nước chảy ra từ tảng đá."
+  },
+  {
+   "cauHoi": "Chúa ban mấy tấm bia đá?",
+   "luaChon": [
+    "Hai",
+    "Ba",
+    "Bảy"
+   ],
+   "dung": "Hai",
+   "goiY": "Chúa ban cho Môsê một cặp.",
+   "khen": "Đúng rồi! Chúa ban hai tấm bia đá."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Núi Xinai!"
+}

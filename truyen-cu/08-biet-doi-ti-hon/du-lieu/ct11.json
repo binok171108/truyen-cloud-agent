@@ -1,0 +1,325 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct11",
+ "so": 11,
+ "ten": "Đám Mây Phổi",
+ "ghiChuNguon": "KidsHealth \"Lungs & Respiratory System\" (phổi có hàng trăm triệu túi khí; ôxi đi từ túi khí vào máu; khí thải theo khí quản ra ngoài khi thở ra); WHO \"How air pollution is destroying our health\" (hạt bụi nhỏ vào sâu và bám trong phổi). Tránh khói bụi, khẩu trang nơi nhiều bụi: lời khuyên chung theo WHO.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đám khói trên đường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay vào rừng Sơn Trà, đậu bên lối đi. Pandy và Nobita đang đi dạo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một đám khói bụi xám bay tới từ đống lá ai đốt bên đường."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khụ khụ! Cốm ơi, ngực tớ nghèn nghẹt, thở khó quá!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Mình đi xa đám khói đi! Tớ có khẩu trang cho Nobita này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem phổi Nobita nhé! Pandy đi cùng không?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Trong đó… có tối không? Thôi được, có Sao Ước soi đường thì tớ đi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi. Tớ hít một hơi thật sâu đây."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Khói bụi xám, tránh xa ra!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Khẩu trang che mũi và miệng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ soi sáng, Pandy đừng sợ!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cây phế quản",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bay theo làn gió Nobita hít vào, qua mũi, xuống một ống dài có nhiều vòng gợn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là khí quản, ống dẫn khí xuống phổi. Rồi nó chia ra nhiều nhánh, như cành cây."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hơi tối… nhưng có Sao Ước sáng bên cạnh, tớ không sợ nữa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pandy giỏi lắm! Tớ sáng thêm chút nữa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối mỗi cành là những chùm bóng nhỏ màu hồng, phồng lên rồi xẹp xuống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là túi khí, như chùm nho. Phổi có hàng trăm triệu túi khí như thế."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Túi khí phồng lên, xẹp xuống!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ hết run rồi nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ là ngọn đèn của Pandy!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đổi khí trong túi nhỏ",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, túi khí làm việc gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Quanh túi khí có mạch máu nhỏ. Ôxi đi từ túi khí vào hồng cầu, như lên xe."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn khí thải từ cơ thể thì xuống xe, vào túi khí. Thở ra là đẩy khí thải ra ngoài."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hít vào lấy ôxi, thở ra bỏ khí thải. Dễ nhớ ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hồng cầu bạn tớ gặp hôm qua đang đón ôxi kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hồng cầu đón ôxi lên xe!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hít vào, thở ra, đổi khí!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Dễ nhớ ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bụi mịn bám vào",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài hạt bụi xám li ti từ đám khói lọt được tới tận túi khí, bám lại."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là bụi mịn. Hạt rất nhỏ nên vào sâu được trong phổi. Phổi không thích bụi chút nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu đeo khẩu trang Pandy đưa và đi xa đám khói nhé! Rồi hít thở chậm bằng mũi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ đeo rồi, đi xa rồi. Hít vào… thở ra… chậm thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió sạch tràn vào. Các túi khí phồng lên tròn trịa, căng mọng như nho chín."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hoan hô! Đám mây phổi sạch sẽ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bụi mịn rất nhỏ, vào được sâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đeo khẩu trang rồi!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Túi khí căng mọng rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hít thở gió rừng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở, Doraemon chiếu đầu cam. Cả đội to trở lại trong rừng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thấy khói bụi thì tránh xa. Chỗ nhiều bụi thì đeo khẩu trang. Ở rừng cây, mình hít thở thật sâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gió rừng Sơn Trà mát ghê! Ngực tớ nhẹ tênh rồi."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ cũng hết sợ tối rồi. Lần sau tớ lại đi cùng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Tránh khói bụi, hít thở không khí sạch."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về Đảo Doraemon, tới đường xe đạp ở công viên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khẩu trang giúp tớ nhiều lắm!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ dũng cảm rồi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió rừng thơm mùi lá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Phổi có nhiều gì?",
+   "luaChon": [
+    "Túi khí",
+    "Răng",
+    "Xương"
+   ],
+   "dung": "Túi khí",
+   "goiY": "Như chùm nho hồng.",
+   "khen": "Đúng rồi! Phổi có rất nhiều túi khí."
+  },
+  {
+   "cauHoi": "Gặp khói bụi, em làm gì?",
+   "luaChon": [
+    "Tránh xa, đeo khẩu trang",
+    "Hít thật sâu",
+    "Chạy vào khói"
+   ],
+   "dung": "Tránh xa, đeo khẩu trang",
+   "goiY": "Pandy đưa gì cho Nobita?",
+   "khen": "Giỏi quá! Tránh khói bụi để phổi khoẻ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lá phổi!"
+}

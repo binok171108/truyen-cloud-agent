@@ -1,0 +1,451 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc05",
+ "so": 5,
+ "ten": "Năm ngón và cú đập tay quá đà",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ Hai, cô giáo báo tin vui: ngày mai cả lớp đi dã ngoại ra biển!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Mỗi con in một bàn tay lên băng rôn của lớp nhé. Bàn tay nào cũng có năm ngón."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, năm ngón, mười ngón, rồi bao nhiêu nữa? Bảng năm toàn số to quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang vở ô li trên bàn rung rinh. Bộp! Dẻo nhảy ra, đáp xuống sàn lớp học."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Cốm! Bảng năm dễ lắm. Nhìn bàn tay tớ này: đúng năm ngón!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy một bàn tay là một nhóm năm. Mình đi in tay lên băng rôn thôi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Xong mỗi việc, mình đập tay một cái. Đập tay nào, Cốm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Băng rôn của lớp căng giữa hai cột tre, có vẽ sóng biển xanh. Ba ô trống chờ ba bàn tay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ in trước! Nhúng tay vào sơn đỏ, ấn thật mạnh nào."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một bàn tay có năm ngón. Năm nhân một bằng năm: lấy năm, một lần.",
+     "phepTinh": "5 × 1 = 5"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ in bàn tay hồng vào ô thứ hai nhé."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai bàn tay: năm ngón, thêm năm ngón nữa. Năm nhân hai bằng mười!",
+     "phepTinh": "5 × 2 = 10"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Dẻo ơi, tớ in bàn chân nhé? Chân tớ cũng có năm ngón đệm thịt đấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm nào: năm, mười, mười lăm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, năm cộng năm cộng năm bằng mười lăm đấy.",
+     "phepTinh": "5 + 5 + 5 = 15"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba bàn tay, mỗi bàn năm ngón. Năm nhân ba bằng mười lăm: lấy năm, ba lần!",
+     "phepTinh": "5 × 3 = 15"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Băng rôn xong rồi! Pandy ơi, đập tay nào. Mai ra biển thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trưa, xe tới biển. Ào! Một con sóng lớn tràn lên rồi rút đi, để lại bảy chú sao biển mắc cạn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cát nóng lắm, các bạn ấy khô mất! Mình đưa từng chú về vũng nước nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đội cứu hộ xuất phát! Tớ cứu chú sao biển màu cam."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chú màu đỏ đây, tớ thả nhẹ vào vũng nước."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ cứu chú màu hồng! Chạy nhanh nào!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú thứ tư để tớ! Tay cao su của tớ với tới tận mép vũng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn chú sao biển, mỗi chú năm cánh, như bàn tay in lúc sáng. Năm nhân bốn bằng hai mươi!",
+     "phepTinh": "5 × 4 = 20"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Còn ba chú gần vũng bên phải! Tớ đưa chú màu vàng về nhé."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm chú sao biển: năm nhân năm bằng hai mươi lăm!",
+     "phepTinh": "5 × 5 = 25"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chú màu đỏ cam này để tớ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu chú, ba mươi cánh. Năm nhân sáu bằng ba mươi!",
+     "phepTinh": "5 × 6 = 30"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú cuối cùng, tớ đặt thật nhẹ kẻo chú đau."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy chú sao biển, mỗi chú năm cánh. Năm nhân bảy bằng ba mươi lăm! Cứu xong cả bảy!",
+     "phepTinh": "5 × 7 = 35"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giỏi lắm, đội cứu hộ! Chiều nay Cakey mời cả nhóm về bếp làm bánh chuối mừng công."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều, cả đội tới bếp nhà Cakey. Bảy nải chuối Cakey hái sáng nay nằm trên bảy chiếc mẹt."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Meo! Mỗi nải có năm quả, xòe ra như một bàn tay đấy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy nải chuối, giống bảy chú sao biển lúc trưa. Năm nhân bảy bằng ba mươi lăm!",
+     "phepTinh": "5 × 7 = 35"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cây chuối trong chậu còn ba nải. Tớ hái nải thấp nhất nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám nải chuối, bốn mươi quả. Năm nhân tám bằng bốn mươi!",
+     "phepTinh": "5 × 8 = 40"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nải thứ chín để tớ hái!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín nải, bốn mươi lăm quả. Năm nhân chín bằng bốn mươi lăm!",
+     "phepTinh": "5 × 9 = 45"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nải cuối treo tít trên ngọn. Tay Dẻo dài ra, dài ra, hái gọn nải chuối về."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy giơ tay chờ đập tay mừng. Bốp! Tay cao su đập quá đà, bật boing!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nải chuối bay vèo lên cao, rơi bộp đúng vào chiếc mẹt cuối cùng. Không rụng quả nào!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ui da! Tớ trượt như đi cầu trượt luôn, Dẻo ơi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Xin lỗi cậu! Mười nải chuối, năm mươi quả. Năm nhân mười bằng năm mươi. Mười nhóm là hết cột!",
+     "phepTinh": "5 × 10 = 50"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey trộn chuối nghiền với bột, đổ vào khuôn rồi cho vào lò nướng."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bánh chuối phải nướng đúng ba mươi phút. Cốm hẹn giờ giúp tớ nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhìn đồng hồ nhé: kim phút nhảy một số là năm phút."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm cách năm theo kim phút: năm, mười, mười lăm, hai mươi, hai mươi lăm, ba mươi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Kim phút nhảy sáu số, mỗi số năm phút. Năm nhân sáu bằng ba mươi phút!",
+     "phepTinh": "5 × 6 = 30"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kim phút chỉ đúng số sáu. Reng reng reng! Bánh chuối chín vàng, thơm lừng cả bếp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngón tay, cánh sao biển, quả chuối, phút đồng hồ: cái gì cũng đếm cách năm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai đi dã ngoại với Baby Box nhé. Sáu nhân năm có bằng năm nhân sáu không nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào vở. Ngày mai, Baby Box mang hộp câu đố đổi chỗ tới!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 5 × 7 = ?",
+   "luaChon": [
+    "34",
+    "35",
+    "40"
+   ],
+   "dung": "35",
+   "goiY": "Lấy năm, bảy lần.",
+   "khen": "Đúng rồi! Năm nhân bảy bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Có bốn bàn tay, mỗi bàn tay năm ngón. Tất cả mấy ngón?",
+   "luaChon": [
+    "25",
+    "4",
+    "20"
+   ],
+   "dung": "20",
+   "goiY": "Năm nhân bốn.",
+   "khen": "Giỏi lắm! Năm nhân bốn bằng hai mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 50",
+   "luaChon": [
+    "9",
+    "11",
+    "10"
+   ],
+   "dung": "10",
+   "goiY": "Lấy năm mấy lần thì được năm mươi?",
+   "khen": "Đúng! Năm nhân mười bằng năm mươi."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 5 + 5 + 5 + 5 + 5",
+   "luaChon": [
+    "5 × 5",
+    "5 × 6",
+    "5 × 4"
+   ],
+   "dung": "5 × 5",
+   "goiY": "Có mấy số năm cộng với nhau?",
+   "khen": "Đúng rồi! Lấy năm, năm lần. Năm nhân năm bằng hai mươi lăm."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 5 × 1 = 5",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại năm nhân một xem nào.",
+   "khen": "Chính xác! Năm nhân một bằng năm."
+  },
+  {
+   "cauHoi": "Đếm thêm năm: số tiếp theo là? 30, 35, 40, ?",
+   "luaChon": [
+    "45",
+    "46",
+    "50"
+   ],
+   "dung": "45",
+   "goiY": "Lấy số cuối cộng thêm năm.",
+   "khen": "Đúng rồi! Năm nhân chín bằng bốn mươi lăm."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 15?",
+   "luaChon": [
+    "5 × 2",
+    "5 × 3",
+    "5 × 4"
+   ],
+   "dung": "5 × 3",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Năm nhân ba bằng mười lăm."
+  },
+  {
+   "cauHoi": "Có sáu chú sao biển, mỗi chú sao biển năm cánh. Tất cả mấy cánh?",
+   "luaChon": [
+    "30",
+    "6",
+    "35"
+   ],
+   "dung": "30",
+   "goiY": "Năm nhân sáu.",
+   "khen": "Giỏi lắm! Năm nhân sáu bằng ba mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 10",
+   "luaChon": [
+    "2",
+    "1",
+    "3"
+   ],
+   "dung": "2",
+   "goiY": "Lấy năm mấy lần thì được mười?",
+   "khen": "Đúng! Năm nhân hai bằng mười."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 5 × 8  ?  5 × 2",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "5 × 8 = 40. Còn 5 × 2?",
+   "khen": "Đúng rồi! 40 > 10."
+  }
+ ]
+}

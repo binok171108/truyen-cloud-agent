@@ -1,0 +1,406 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh13",
+ "so": 13,
+ "ten": "Quốc tế Lao động",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng ngày 1 tháng 5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 1 tháng 5, cả nhà Cốm được nghỉ lễ ở nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm nay Ba Mẹ không phải đi làm hả?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là Ngày Quốc tế Lao động đấy con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lao động là làm gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lao động là dùng sức lực và khối óc của mình,"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "để làm ra những điều có ích cho mọi người."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhờ có những người lao động mà cuộc sống của chúng ta mới tốt đẹp như hôm nay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm muốn cảm ơn những người lao động!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba Mẹ mang ra mấy món đồ nghề để Cốm xem."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tờ lịch khoanh tròn ngày mùng 1."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoa này để tặng người lao động nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Ai cũng đáng được cảm ơn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bốn món đồ nghề",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba Mẹ bày bốn món đồ nghề lên bàn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cái cuốc này là của bác nông dân."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bác trồng lúa, trồng rau để cả nhà mình có cơm ăn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cây chổi này là của cô lao công."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cô quét dọn để đường phố luôn sạch đẹp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn chiếc mũ vàng này là của ai ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là của chú công nhân xây những ngôi nhà cao tầng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn ống nghe là của bác sĩ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bác sĩ khám và chữa bệnh cho mọi người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nghề nào cũng đáng quý. Cốm biết ơn tất cả!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cuốc dùng để xới đất trồng cây."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chổi để quét sạch đường phố."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mũ bảo hộ giữ an toàn cho các chú thợ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cảm ơn cô lao công",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mới sáng sớm mà con phố đã sạch tinh tươm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cô lao công phải dậy từ lúc trời còn tối để quét đường đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xe đẩy và chổi của cô ở kia kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cô đâu rồi nhỉ? Tớ muốn cảm ơn cô."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chắc cô đang nghỉ một lát. Con để lại tấm thiệp cho cô nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, Cốm sẽ viết một tấm thiệp cảm ơn cô!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt tấm thiệp lên chiếc xe đẩy của cô."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cảm ơn cô lao công ạ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Một lời cảm ơn sẽ làm người khác vui lắm đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Xe đẩy này chở rác của cả phố."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn cô đã quét đường sạch đẹp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phố sạch là nhờ bàn tay của cô đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cốm giúp việc nhà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về nhà, Cốm muốn giúp Ba Mẹ làm việc nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ quét nhà thật sạch!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giỏi lắm! Còn chỗ quần áo này, con gấp giúp Mẹ nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm gấp thật ngay ngắn đây!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Xong việc thì con nhớ tưới nước cho cây thông nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Làm việc nhà cũng là lao động đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chăm lao động, cả nhà cùng vui!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây thông con đã cao thêm được một chút."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm quét nhà sạch rồi nè!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Quần áo được gấp gọn gàng ghê."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông lớn lên nhờ được tưới nước."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chuyện ngày 1 tháng 5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, Ba kể cho Cốm nghe câu chuyện về ngày 1 tháng 5."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, có rất nhiều người phải làm việc từ sáng sớm đến tận tối mịt."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Năm 1886, những người lao động đã cùng nhau đòi chỉ làm việc tám giờ mỗi ngày."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thời gian còn lại thì để làm gì ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Để nghỉ ngơi, và để vui chơi cùng gia đình."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Về sau, nhiều nước đã chọn ngày 1 tháng 5 để tôn vinh người lao động."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy mình cùng cảm ơn những người lao động nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ những món đồ nghề vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sắp đến ngày 29 tháng 5, sinh nhật của Cốm rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông lớn thêm một chút rồi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Làm việc xong thì cũng cần nghỉ ngơi."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày Quốc tế Lao động là ngày nào?",
+   "luaChon": [
+    "1 tháng 5",
+    "30 tháng 4",
+    "1 tháng 6"
+   ],
+   "dung": "1 tháng 5",
+   "goiY": "Tờ lịch tháng 5 khoanh ngày đầu.",
+   "khen": "Đúng rồi! Đó là ngày 1 tháng 5."
+  },
+  {
+   "cauHoi": "Cái cuốc là đồ nghề của ai?",
+   "luaChon": [
+    "Bác nông dân",
+    "Cô lao công",
+    "Bác sĩ"
+   ],
+   "dung": "Bác nông dân",
+   "goiY": "Mẹ kể người dùng cái cuốc trồng lúa, trồng rau để cả nhà mình có cơm ăn.",
+   "khen": "Giỏi quá! Cuốc là của bác nông dân trồng lúa, trồng rau."
+  },
+  {
+   "cauHoi": "Năm 1886, người lao động đã đòi điều gì?",
+   "luaChon": [
+    "Làm việc tám giờ một ngày",
+    "Được nghỉ cả năm",
+    "Được ăn kẹo"
+   ],
+   "dung": "Làm việc tám giờ một ngày",
+   "goiY": "Ba kể ngày xưa mọi người làm từ sáng sớm đến tối mịt. Họ muốn có thời gian nghỉ ngơi.",
+   "khen": "Đúng rồi! Họ đòi chỉ làm việc tám giờ mỗi ngày."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: đồ nghề của người lao động!"
+}

@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn25",
+ "so": 25,
+ "ten": "Mất Bò Mới Lo Làm Chuồng",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Mất bò mới lo làm chuồng': để chuyện xấu xảy ra rồi mới lo đối phó thì đã muộn; nên lo trước. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Trong truyện hàng rào được sửa KỊP, không con vật nào bị mất.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Hàng rào phía đông",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi lăm rơi cạnh hàng rào phía đông trang trại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời chiều sắp tối. Hàng rào có ba chỗ hở, đàn gà con ngủ trong chuồng."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Hàng rào hở rồi. Mai tớ sửa nhé, giờ buồn ngủ quá!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Gà... gà nhỏ... chạy ra..."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đợi mai thì gà con chui ra mất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình sửa ngay bây giờ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba chỗ hở kìa."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ buồn ngủ quá."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ba lỗ hở",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba tấm ván rời nằm cạnh hàng rào, chờ được lắp."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ba chỗ hở to quá. Mình làm sao kịp?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hạt giống nằm gần hàng rào kìa!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Gà ngủ... Rào kín nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm vào từng lỗ hở nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sửa từng chỗ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Ván ơi, vào đi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lắp kín hàng rào",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hàng rào còn ba lỗ hở và ba tấm ván rời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạm vào từng lỗ hở. Mỗi tấm ván tự lắp vào đúng chỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hàng rào kín từ đầu tới cuối. Đàn gà con vẫn ngủ yên trong chuồng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bên hàng rào sáng lên."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Kín rồi! Không con gà nào đi lạc!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Gà ngủ ngon! Hi hi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hàng rào kín rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm vào ba lỗ hở của hàng rào!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chỗ này đã kín rồi. Thử chỗ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nhìn kỹ từng lỗ hở nhé."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Hàng rào kín rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lo trước khi muộn",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mất bò mới lo làm chuồng. Lo trước thì đỡ muộn."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Hôm nay may quá. Tớ suýt đợi tới mai."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Thấy chỗ hỏng, cháu hãy báo ba mẹ ngay nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu thấy bóng đèn chập chờn, cháu sẽ báo Mẹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Báo sớm thì sửa sớm!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Từ nay tớ cũng báo ba mẹ sớm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Lo trước là khôn."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tớ báo ba mẹ sớm!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi lăm mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi lăm hạt đã về. Còn năm hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết lo trước, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới Vườn Cún, bên cổng gỗ tròn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi lăm lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi lăm hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Mất ___ mới lo làm ___",
+     "oTrong": [
+      {
+       "the": [
+        "bò",
+        "gà",
+        "mèo"
+       ],
+       "dung": "bò"
+      },
+      {
+       "the": [
+        "nhà",
+        "chuồng",
+        "cổng"
+       ],
+       "dung": "chuồng"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Mất con gì mới lo làm gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thấy hàng rào hở, nên làm gì?",
+   "luaChon": [
+    "Sửa sớm",
+    "Đợi mai",
+    "Mặc kệ"
+   ],
+   "dung": "Sửa sớm",
+   "goiY": "Gà con ngủ ở đâu?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Thấy chỗ hỏng, Cốm báo ai?",
+   "luaChon": [
+    "Ba mẹ",
+    "Không ai",
+    "Con vật"
+   ],
+   "dung": "Ba mẹ",
+   "goiY": "Bác Cú dặn gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Mất bò mới lo làm chuồng!"
+}

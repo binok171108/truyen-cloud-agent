@@ -1,0 +1,421 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt28",
+ "so": 28,
+ "ten": "Lên Trời và Hiện Xuống",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Hai người áo trắng"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "dan1",
+   "ten": "Dân chúng"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bốn mươi ngày",
+   "nguon": "khung truyện; Cv 1,3-8",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay Ba mở trang giấy vừa bay lên cao hôm qua, đọc cho Cốm nghe."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trang này nói về những ngày sau khi Chúa sống lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau khi chịu khổ hình, Chúa Giêsu hiện ra với các Tông Đồ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suốt bốn mươi ngày, Người nói chuyện với các ông về Nước Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, Người dặn các ông đừng rời Giêrusalem, mà ở lại chờ điều Chúa Cha đã hứa."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ông Gioan làm phép rửa bằng nước,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "còn anh em thì trong ít ngày nữa sẽ chịu phép rửa trong Thánh Thần."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em sẽ nhận được sức mạnh khi Thánh Thần ngự xuống trên anh em."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Bấy giờ anh em sẽ là chứng nhân của Thầy cho đến tận cùng trái đất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suốt bốn mươi ngày, Chúa hiện ra với các Tông Đồ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các Tông Đồ lắng nghe lời Chúa dặn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu dặn các ông chờ điều Chúa Cha đã hứa."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chúa lên trời",
+   "nguon": "Cv 1,9-11; Lc 24,50-53",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu dẫn các ông tới gần Bêtania, rồi giơ tay chúc lành cho các ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Và đang khi chúc lành, Người rời khỏi các ông và được cất lên trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có đám mây quyện lấy Người, các ông không còn thấy Người nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông còn đăm đăm nhìn lên trời. Bỗng có hai người mặc áo trắng đứng bên cạnh."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Hai người áo trắng",
+     "loi": "Hỡi những người Galilê, sao còn đứng nhìn trời?"
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Hai người áo trắng",
+     "loi": "Chúa Giêsu cũng sẽ ngự đến y như các ông đã thấy Người lên trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông bái lạy Người, rồi trở lại Giêrusalem, lòng đầy vui mừng."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa về nhà Cha ở trên trời hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Phải con. Và Chúa hứa sẽ ngự đến như các ông đã thấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có đám mây quyện lấy Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người giơ tay chúc lành cho các ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai người mặc áo trắng đứng bên cạnh các ông."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cùng nhau cầu nguyện",
+   "nguon": "Cv 1,12-14",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các Tông Đồ từ núi Ôliu trở về Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về đến nơi, các ông lên căn lầu trên, là nơi các ông trú ngụ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đó là Phêrô, Gioan, Giacôbê, Anrê, Tôma, Matthêu và các bạn khác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tất cả đều đồng tâm nhất trí, chuyên cần cầu nguyện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cùng với các ông có mấy người phụ nữ, và Đức Maria, thân mẫu Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả anh em của Chúa Giêsu cũng ở đó."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Đức Mẹ cũng cầu nguyện cùng các Tông Đồ hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng vậy con. Đức Mẹ ở bên các ông, cùng cầu nguyện với các ông."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các Tông Đồ cùng nhau lên căn lầu trên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đức Maria cầu nguyện cùng các Tông Đồ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có cả mấy người phụ nữ cùng cầu nguyện."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thánh Thần như lưỡi lửa",
+   "nguon": "Cv 2,1-4",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến ngày lễ Ngũ Tuần, mọi người đang tụ họp ở một nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng từ trời phát ra một tiếng động, như tiếng gió mạnh ùa vào đầy cả căn nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi họ thấy những hình lưỡi giống như lưỡi lửa tản ra, đậu xuống từng người một."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai nấy đều được tràn đầy ơn Thánh Thần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ bắt đầu nói các thứ tiếng khác, tuỳ theo khả năng Thánh Thần ban cho."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Lửa có làm các ông bị bỏng không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Không con. Lửa ấy là dấu Thánh Thần đến, ban sức mạnh cho các ông."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có tiếng gió mạnh ùa vào đầy cả căn nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những hình lưỡi giống như lưỡi lửa đậu xuống từng người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai nấy đều được tràn đầy ơn Thánh Thần."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hội Thánh ra đời",
+   "nguon": "Cv 2,5-11.14.41; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc đó, ở Giêrusalem có nhiều người từ các nơi xa trở về."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe tiếng ấy, họ kéo đến. Ai nấy kinh ngạc, vì đều nghe các ông nói tiếng quê mình."
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Sao mỗi người chúng ta lại nghe họ nói tiếng mẹ đẻ của mình?"
+    },
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Họ đang loan báo những kỳ công của Thiên Chúa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phêrô đứng lên nói với họ về Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hôm ấy có thêm khoảng ba ngàn người theo đạo và chịu phép rửa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đó là ngày Hội Thánh ra đời hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Phải con. Hội Thánh là mọi người tin Chúa, cùng nhau sống với Chúa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhà mình và cả bà con ở giáo xứ đều thuộc về Hội Thánh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thấy một trang giấy lấp lánh bay xa lắm! Mai mình đuổi theo nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "dan1",
+     "ten": "Dân chúng",
+     "loi": "Họ đang loan báo những kỳ công của Thiên Chúa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai nấy đều nghe các ông nói tiếng quê mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thánh Thần ngự xuống trên các ông như lưỡi lửa."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chúa Giêsu được cất lên đâu?",
+   "luaChon": [
+    "Xuống biển",
+    "Lên trời",
+    "Vào núi"
+   ],
+   "dung": "Lên trời",
+   "goiY": "Con xem lại trang thứ hai nhé.",
+   "khen": "Giỏi quá! Chúa Giêsu được cất lên trời."
+  },
+  {
+   "cauHoi": "Thánh Thần xuống như hình gì?",
+   "luaChon": [
+    "Lưỡi lửa",
+    "Bông hoa",
+    "Ngôi sao"
+   ],
+   "dung": "Lưỡi lửa",
+   "goiY": "Con xem lại trang thứ tư nhé.",
+   "khen": "Đúng rồi! Thánh Thần xuống như lưỡi lửa."
+  },
+  {
+   "cauHoi": "Ai cầu nguyện cùng các Tông Đồ?",
+   "luaChon": [
+    "Bà Anna",
+    "Bà Xara",
+    "Đức Maria"
+   ],
+   "dung": "Đức Maria",
+   "goiY": "Con xem lại trang thứ ba nhé.",
+   "khen": "Đúng rồi! Đức Maria cầu nguyện cùng các Tông Đồ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lưỡi lửa!"
+}

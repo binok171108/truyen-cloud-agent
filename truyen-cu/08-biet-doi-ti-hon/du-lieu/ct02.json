@@ -1,0 +1,345 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct02",
+ "so": 2,
+ "ten": "Cổng Thành Răng Sữa",
+ "ghiChuNguon": "Bộ Y tế VN – Nha học đường (răng sữa 20 chiếc; đánh răng 2 lần/ngày, mỗi lần 2 phút).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "sauranh",
+   "ten": "Sâu Răng"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Răng Nobita ê ê",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau, trang Sổ Tí Hon bay tới phòng tắm nhà Gabby, đậu cạnh bồn rửa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita sang nhà Gabby chơi từ sớm. Bạn ấy đứng cạnh bồn rửa, tay ôm má."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, răng tớ ê ê. Tối qua tớ ăn kẹo dẻo rồi ngủ quên, không đánh răng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trên răng Nobita có gì thế nhỉ? Cốm ơi, mình vào xem đi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, cho tụi tớ vào xem răng cậu nhé?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Doraemon! Tớ há miệng thật to đây. A…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu xanh. Tàu Hạt Đậu bay vút vào miệng Nobita."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Kẹo dẻo ngon, nhưng tớ quên đánh răng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ đậu đúng chỗ Nobita!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phòng tắm thơm mùi xà phòng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Dãy núi răng trắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đậu trên một chiếc răng hàm. Hàng răng trắng nối nhau như một dãy núi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi loại răng làm một việc. Răng cửa phía trước cắt thức ăn, như cái kéo."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng nanh nhọn để xé. Răng hàm to ở phía trong để nghiền, như cái cối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy lúc Nobita nhai cơm là răng hàm làm việc, đúng không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Cốm! Bên ngoài răng có lớp men trắng bóng, cứng lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Men răng bóng như gương! Doraemon ơi, tớ soi thấy mặt tớ nè!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng cửa cắt, răng nanh xé, răng hàm nghiền!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu êm trên răng hàm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Men răng sáng loá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đám Sâu Răng tím",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, mấy bạn tím kia đang ăn kẹo trên răng kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Sâu Răng. Chúng là vi khuẩn rất nhỏ, thích đường lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đám Sâu Răng tím mũm mĩm gặm vụn kẹo dẻo còn dính trên răng."
+    },
+    {
+     "ai": "sauranh",
+     "ten": "Sâu Răng",
+     "loi": "Khúc khích! Kẹo ngọt ngon quá! Ợ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi lần ợ, chúng nhả ra chất chua. Chất chua làm mòn lớp men bóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để lâu thì răng bị sâu, Nobita sẽ đau răng mất!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm nói đúng. Mình phải gọi Nobita đánh răng ngay thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sauranh",
+     "ten": "Sâu Răng",
+     "loi": "Khúc khích! Cho tớ thêm kẹo đi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bong Bóng Êm giữ tàu không chạm răng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ không sợ Sâu Răng đâu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cơn mưa bọt",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu đánh răng đi! Đánh cả mặt trong nữa nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ lấy bàn chải với kem đánh răng đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bàn chải khổng lồ quét tới. Bọt kem bạc hà trắng xoá như một cơn mưa bọt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, giữ chặt tay lái nào! Tàu rung rinh quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lái tàu né bàn chải, chỉ cho Nobita chỗ còn bẩn: mặt nhai, mặt ngoài, mặt trong."
+    },
+    {
+     "ai": "sauranh",
+     "ten": "Sâu Răng",
+     "loi": "Ối! Bọt trơn quá! Tụi tớ trôi đi đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đám Sâu Răng trượt theo bọt, trôi ra ngoài. Răng Nobita sạch bóng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chà nhẹ cả mặt trong nữa nha!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bọt bạc hà mát lạnh!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang đánh răng thật kỹ đây!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Răng sữa và răng mới",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng của Nobita là răng sữa. Các bạn nhỏ có hai mươi chiếc răng sữa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng sữa sẽ rụng dần, răng vĩnh viễn mọc lên. Răng vĩnh viễn chỉ có một bộ, phải giữ cả đời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, vậy mình phải đánh răng thật kỹ từ bây giờ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Răng tớ hết ê rồi! Từ nay sáng và tối, tớ đều đánh răng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Đánh răng sáng và tối, mỗi lần hai phút."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía bếp nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai phút đánh răng, không ít hơn!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Răng vĩnh viễn chỉ có một bộ thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Răng sạch thì nụ cười sáng!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Mỗi ngày đánh răng mấy lần?",
+   "luaChon": [
+    "Sáng và tối",
+    "Một tuần một lần",
+    "Khi đau răng"
+   ],
+   "dung": "Sáng và tối",
+   "goiY": "Sổ Tí Hon ghi lúc nào?",
+   "khen": "Giỏi quá! Đánh răng sáng và tối nhé."
+  },
+  {
+   "cauHoi": "Răng nào nghiền thức ăn?",
+   "luaChon": [
+    "Răng hàm",
+    "Răng cửa",
+    "Răng nanh"
+   ],
+   "dung": "Răng hàm",
+   "goiY": "Răng to ở phía trong cùng.",
+   "khen": "Đúng rồi! Răng hàm nghiền như cái cối."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Hàng răng!"
+}

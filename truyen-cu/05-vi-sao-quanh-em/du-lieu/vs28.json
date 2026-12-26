@@ -1,0 +1,329 @@
+{
+ "truyen": "visao",
+ "chuong": "vs28",
+ "so": 28,
+ "ten": "Bong bóng bảy màu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Khu vườn nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ đung đưa trên chiếc xích đu cánh hoa trong khu vườn nhà Gabby."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ hỏi: \"Vì sao bong bóng có bảy màu?\""
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ thử thổi bong bóng nhé! Nhúng que vòng vào chậu nước này…"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ơ, chẳng có màng nào cả. Nước thường không thổi được bong bóng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Phải thêm xà phòng vào nước đã, Pandy ơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có màng rồi! Một lớp mỏng óng ánh căng kín cái vòng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Xà phòng giúp nước căng thành màng thật mỏng mà vẫn dẻo, không rách ngay."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Màng xà phòng mỏng như cánh chuồn chuồn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ ngồi xích đu vui ghê!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vườn nhà tớ hợp chơi bong bóng nhất!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Thổi một bong bóng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby cắm que vòng lên đế, rồi thổi thật nhẹ vào màng xà phòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màng phồng ra thành quả bóng, to dần, to dần…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cổ bóng khép lại rồi! Bóng rời vòng, bay lên kìa!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hơi thở của mình đẩy màng phồng ra. Bên trong bong bóng chỉ toàn là không khí thôi."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Thổi mạnh quá thì sao hả Gabby?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thì màng rách mất, bóng vỡ ngay. Phải thổi thật nhẹ và đều."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bóng bay bồng bềnh như tớ vậy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Phù nhẹ thôi là có bóng!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ thổi được ba bóng liền!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Vòng vuông, bóng tròn",
+   "loi": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ có que vòng vuông và que vòng tam giác. Chắc sẽ ra bóng vuông, bóng tam giác!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy thổi. Bong bóng bay ra… vẫn tròn xoe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vòng vuông mà bóng vẫn tròn!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Màng xà phòng luôn co lại, ôm không khí bên trong thật gọn. Bay tự do thì bóng gần như tròn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai bóng chạm nhau thì dính lại, ở giữa có một vách chung phẳng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhiều bóng nhỏ dính nhau thì thành bọt, như bọt trong chậu kia."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bóng tròn xoe dù vòng méo mó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai bóng ôm nhau như đôi bạn thân!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Màu trên bong bóng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby thổi một bong bóng thật to. Trên bóng hiện lên những dải hồng, vàng, xanh, tím."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby ơi, màu này ai tô vào vậy?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Không ai tô cả. Ánh sáng dội lại ở mặt ngoài và mặt trong của màng rất mỏng, rồi chồng lên nhau thành màu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Màng mỏng dần thì các dải màu đổi chỗ, chảy lững lờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màng mỏng tới mức không giữ nổi nữa. Bóng vỡ \"bụp\", bắn ra mấy giọt li ti."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Trời gió với hanh khô là bóng của tớ vỡ nhanh lắm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vì gió và nắng khô làm màng mỏng đi rất nhanh đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bong bóng như có cầu vồng ở trong!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bụp! Bóng vỡ rồi, thổi quả khác nào!"
+    }
+   ],
+   "phim": [
+    "phim/ep28-bong-bong-xa-phong.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngồi lên xích đu cánh hoa, mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây, Gabby, Pandy ơi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Bong bóng là màng nước mỏng ôm không khí.\""
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhớ nhé: không thổi bong bóng vào mắt bạn, không uống nước xà phòng."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nghe kìa, tiếng còi xe của Carlita ở Khu tốc độ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ thứ hai mươi chín đang bay về đó đấy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai trang nữa là đầy sổ!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Tớ để dành nước xà phòng chơi tiếp!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bong bóng bay tự do có hình gì?",
+   "luaChon": [
+    "Hình tròn",
+    "Hình vuông",
+    "Hình sao"
+   ],
+   "dung": "Hình tròn",
+   "goiY": "Màng co lại ôm không khí.",
+   "khen": "Giỏi quá! Bóng bay tự do gần như tròn."
+  },
+  {
+   "cauHoi": "Muốn thổi bong bóng, nước cần thêm gì?",
+   "luaChon": [
+    "Xà phòng",
+    "Muối",
+    "Đường"
+   ],
+   "dung": "Xà phòng",
+   "goiY": "Nước thường không giữ được màng.",
+   "khen": "Đúng rồi! Xà phòng giúp nước căng thành màng."
+  },
+  {
+   "cauHoi": "Vì sao bong bóng có màu?",
+   "luaChon": [
+    "Ánh sáng dội ở màng mỏng",
+    "Có người tô màu",
+    "Nước có phẩm màu"
+   ],
+   "dung": "Ánh sáng dội ở màng mỏng",
+   "goiY": "Ánh sáng dội ở hai mặt màng.",
+   "khen": "Đúng! Màu do ánh sáng ở màng mỏng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bong bóng!"
+}

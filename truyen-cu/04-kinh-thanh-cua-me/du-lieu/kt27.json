@@ -1,0 +1,499 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt27",
+ "so": 27,
+ "ten": "Chúa sống lại",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "mariamacdala",
+   "ten": "Maria Mácđala"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Thiên thần"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "monde",
+   "ten": "Hai môn đệ"
+  },
+  {
+   "ma": "toma",
+   "ten": "Tôma"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ngôi mộ trống",
+   "nguon": "khung truyện; Ga 20,1-2",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay Cốm thức dậy, thấy nắng vàng tràn khắp phòng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con tìm được trang mới rồi! Nó sáng bừng lên luôn!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Hôm nay là tin vui nhất trong cả cuốn sách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm ngày thứ nhất trong tuần, lúc trời còn tối, bà Maria Mácđala đi đến mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà thấy tảng đá đã lăn khỏi mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà liền chạy về gặp ông Simon Phêrô và người môn đệ Chúa Giêsu thương mến."
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "Người ta đã đem Chúa đi khỏi mộ;"
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "và chúng tôi chẳng biết họ để Người ở đâu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tảng đá đã lăn khỏi mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria Mácđala chạy đi báo tin."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời còn tối khi bà đến mộ."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chạy ra mộ",
+   "nguon": "Ga 20,3-9",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phêrô và người môn đệ kia liền đi ra mộ. Cả hai người cùng chạy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người môn đệ kia chạy mau hơn, và đã tới mộ trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông cúi xuống nhìn thấy những băng vải còn ở đó, nhưng chưa vào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phêrô theo sau, vào thẳng trong mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông thấy băng vải, và khăn che đầu Chúa Giêsu được cuốn lại, xếp riêng một nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi người môn đệ kia cũng đi vào. Ông đã thấy và đã tin."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa Giêsu không còn ở trong mộ nữa hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Chúa đã trỗi dậy từ cõi chết."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những băng vải còn nằm lại trong mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khăn che đầu được cuốn lại, xếp riêng ra một nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phêrô vào thẳng trong mộ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bà Maria Mácđala gặp Chúa",
+   "nguon": "Ga 20,11-18",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria Mácđala đứng ngoài, gần bên mộ, và khóc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà cúi xuống nhìn vào trong mộ, thì thấy hai thiên thần mặc áo trắng."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Thiên thần",
+     "loi": "Này bà, sao bà khóc?"
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "Người ta đã lấy mất Chúa tôi rồi,"
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "và tôi không biết họ để Người ở đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà quay lại, thấy Chúa Giêsu đứng đó, nhưng tưởng Người là người làm vườn."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Maria!"
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "Rápbuni! Nghĩa là: Lạy Thầy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà chạy đi báo cho các môn đệ:"
+    },
+    {
+     "ai": "mariamacdala",
+     "ten": "Maria Mácđala",
+     "loi": "Tôi đã thấy Chúa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai thiên thần mặc áo trắng ngồi trong mộ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria Mácđala vừa khóc vừa tìm Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà tưởng Người là người làm vườn."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hai người trên đường Emmau",
+   "nguon": "Lc 24,13-27",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cũng ngày hôm ấy, có hai môn đệ đi đến một làng tên là Emmau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Làng ấy cách Giêrusalem chừng mười một cây số."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ vừa đi vừa nói chuyện về những việc mới xảy ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng chính Chúa Giêsu tiến đến gần và cùng đi với họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng mắt hai ông bị ngăn cản, nên không nhận ra Người."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Các anh vừa đi vừa trao đổi với nhau về chuyện gì vậy?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai ông dừng lại, vẻ mặt buồn rầu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Người giải thích cho hai ông những lời Kinh Thánh nói về Người, bắt đầu từ ông Môsê."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai môn đệ trên đường đến làng Emmau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cùng đi với họ, nhưng họ chưa nhận ra Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người giải thích Kinh Thánh cho hai ông."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bẻ bánh",
+   "nguon": "Lc 24,28-35",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần tới làng, Chúa Giêsu làm như còn phải đi xa hơn nữa."
+    },
+    {
+     "ai": "monde",
+     "ten": "Hai môn đệ",
+     "loi": "Mời ông ở lại với chúng tôi, vì trời đã xế chiều, và ngày sắp tàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bấy giờ Người mới vào và ở lại với họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi đồng bàn, Người cầm lấy bánh, dâng lời chúc tụng, và bẻ ra trao cho họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mắt họ liền mở ra và họ nhận ra Người. Nhưng Người lại biến mất."
+    },
+    {
+     "ai": "monde",
+     "ten": "Hai môn đệ",
+     "loi": "Dọc đường, khi Người giải thích Kinh Thánh cho chúng ta,"
+    },
+    {
+     "ai": "monde",
+     "ten": "Hai môn đệ",
+     "loi": "lòng chúng ta đã chẳng bừng cháy lên sao?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngay lúc ấy, hai ông đứng dậy, quay về Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó, mọi người nói: \"Chúa trỗi dậy thật rồi, và đã hiện ra với ông Simon!\""
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cầm bánh, dâng lời chúc tụng, bẻ ra trao họ."
+    },
+    {
+     "ai": "monde",
+     "ten": "Hai môn đệ",
+     "loi": "Mời ông ở lại với chúng tôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời đã xế chiều, ngày sắp tàn."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Ông Tôma tin",
+   "nguon": "Ga 20,19-29; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm ấy, cửa đóng kín vì các môn đệ sợ. Chúa Giêsu đến, đứng giữa các ông."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Bình an cho anh em!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Tôma không ở đó. Ông nghe kể thì chưa tin."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tám ngày sau, Chúa Giêsu lại đến, và ông Tôma có mặt."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Đừng cứng lòng nữa, nhưng hãy tin."
+    },
+    {
+     "ai": "toma",
+     "ten": "Tôma",
+     "loi": "Lạy Chúa của con, lạy Thiên Chúa của con!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phúc thay những người không thấy mà tin!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con không thấy Chúa, nhưng con tin Chúa sống lại!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con tin như thế là có phúc thật đó. Lạy Chúa, con cảm ơn Chúa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, kìa! Lại có một trang giấy bay lên cao rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các cửa đều đóng kín, Chúa Giêsu đến đứng giữa các ông."
+    },
+    {
+     "ai": "toma",
+     "ten": "Tôma",
+     "loi": "Lạy Chúa của con, lạy Thiên Chúa của con!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Bình an cho anh em!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bà Maria Mácđala thấy gì ở mộ?",
+   "luaChon": [
+    "Cửa khoá kín",
+    "Một con rồng",
+    "Tảng đá lăn đi"
+   ],
+   "dung": "Tảng đá lăn đi",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Tảng đá đã lăn khỏi mộ."
+  },
+  {
+   "cauHoi": "Hai môn đệ nhận ra Chúa lúc nào?",
+   "luaChon": [
+    "Lúc Người bẻ bánh",
+    "Lúc trời sáng",
+    "Lúc đang ngủ"
+   ],
+   "dung": "Lúc Người bẻ bánh",
+   "goiY": "Con xem lại trang có bàn ăn nhé.",
+   "khen": "Đúng rồi! Họ nhận ra Chúa lúc Người bẻ bánh."
+  },
+  {
+   "cauHoi": "Ông Tôma lúc đầu thế nào?",
+   "luaChon": [
+    "Rất vui",
+    "Chưa tin",
+    "Đang ngủ"
+   ],
+   "dung": "Chưa tin",
+   "goiY": "Con xem lại trang cuối nhé.",
+   "khen": "Đúng rồi! Ông Tôma lúc đầu chưa tin."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ngôi mộ trống!"
+}

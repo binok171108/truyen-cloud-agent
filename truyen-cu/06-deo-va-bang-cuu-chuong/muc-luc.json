@@ -1,0 +1,156 @@
+{
+ "ma": "cuuchuong",
+ "ten": "Cốm và Dẻo: Bảng Cửu Chương Cười Ra Nước Mắt",
+ "tenNgan": "Dẻo và Bảng Cửu Chương",
+ "bieuTuong": "✖️",
+ "mau": "#e0822f",
+ "chuong": [
+  {
+   "ma": "cc01",
+   "so": 1,
+   "ten": "Bánh của Mẹ và bạn Dẻo",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "cc02",
+   "so": 2,
+   "ten": "Một ngày đi đôi",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "cc03",
+   "so": 3,
+   "ten": "Xe ba bánh vượt dốc",
+   "soTrang": 5,
+   "soCau": 55
+  },
+  {
+   "ma": "cc04",
+   "so": 4,
+   "ten": "Bàn bốn chân đi dạo",
+   "soTrang": 4,
+   "soCau": 49
+  },
+  {
+   "ma": "cc05",
+   "so": 5,
+   "ten": "Năm ngón và cú đập tay quá đà",
+   "soTrang": 5,
+   "soCau": 52
+  },
+  {
+   "ma": "cc06",
+   "so": 6,
+   "ten": "Đổi chỗ vẫn bằng nhau",
+   "soTrang": 5,
+   "soCau": 61
+  },
+  {
+   "ma": "cc07",
+   "so": 7,
+   "ten": "Sáu quả trứng nhảy múa",
+   "soTrang": 5,
+   "soCau": 51
+  },
+  {
+   "ma": "cc08",
+   "so": 8,
+   "ten": "Bảy ngày một bước nhảy",
+   "soTrang": 4,
+   "soCau": 54
+  },
+  {
+   "ma": "cc09",
+   "so": 9,
+   "ten": "Tám tay bạch tuộc thi tay với Dẻo",
+   "soTrang": 4,
+   "soCau": 59
+  },
+  {
+   "ma": "cc10",
+   "so": 10,
+   "ten": "Chín mạng của chú mèo",
+   "soTrang": 4,
+   "soCau": 65
+  },
+  {
+   "ma": "cc11",
+   "so": 11,
+   "ten": "Chuyến tàu vũ trụ",
+   "soTrang": 5,
+   "soCau": 72
+  },
+  {
+   "ma": "cc12",
+   "so": 12,
+   "ten": "Chuyến giao hàng Trung thu",
+   "soTrang": 5,
+   "soCau": 54
+  },
+  {
+   "ma": "cc13",
+   "so": 13,
+   "ten": "Kho báu của Ông Rùa",
+   "soTrang": 5,
+   "soCau": 66
+  },
+  {
+   "ma": "cc14",
+   "so": 14,
+   "ten": "Diều bay một trăm mét",
+   "soTrang": 5,
+   "soCau": 59
+  },
+  {
+   "ma": "cc15",
+   "so": 15,
+   "ten": "Gương thần nhân đôi",
+   "soTrang": 5,
+   "soCau": 69
+  },
+  {
+   "ma": "cc16",
+   "so": 16,
+   "ten": "Nhà trên cây thủng một lỗ",
+   "soTrang": 6,
+   "soCau": 60
+  },
+  {
+   "ma": "cc17",
+   "so": 17,
+   "ten": "Đêm kịch Ba chú heo con",
+   "soTrang": 5,
+   "soCau": 50
+  },
+  {
+   "ma": "cc18",
+   "so": 18,
+   "ten": "Dẻo làm kim đồng hồ",
+   "soTrang": 5,
+   "soCau": 58
+  },
+  {
+   "ma": "cc19",
+   "so": 19,
+   "ten": "Hội thao giành cúp vàng",
+   "soTrang": 6,
+   "soCau": 57
+  },
+  {
+   "ma": "cc20",
+   "so": 20,
+   "ten": "Thám tử Dẻo và vụ trộm cá khô",
+   "soTrang": 5,
+   "soCau": 60
+  },
+  {
+   "ma": "cc21",
+   "so": 21,
+   "ten": "Tiệc Một Trăm Ngày",
+   "soTrang": 6,
+   "soCau": 78
+  }
+ ]
+}

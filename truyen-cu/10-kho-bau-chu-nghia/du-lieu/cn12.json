@@ -1,0 +1,385 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn12",
+ "so": 12,
+ "ten": "Ăn Quả Nhớ Kẻ Trồng Cây",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Ăn quả nhớ kẻ trồng cây': được hưởng thành quả thì nhớ công người làm ra. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Người trồng cây là Ba.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bếp nhà Gabby, rổ xoài",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười hai rơi xuống rổ xoài trong bếp nhà Gabby."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rổ đầy xoài chín thơm lừng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Xoài này hái từ cây ngoài cửa sổ đó."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba trồng cây xoài ấy từ hồi con còn bé xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con chưa biết luôn! Ba chăm cây giỏi thật."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây ngoài cửa sổ nặng trĩu quả kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Xoài chín thơm quá."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba trồng cây này đó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ba tưới cây mỗi ngày",
+   "loi": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hồi đó ba tưới nước mỗi ngày, mấy năm mới có quả."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chăm cây lâu, mới có quả ngọt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba vất vả quá!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ăn quả nhớ kẻ trồng cây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình mời Ba ăn xoài trước nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chọn quả ngon nhất cho Ba nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nhớ công người trồng cây."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rổ xoài đầy ắp."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xoài ngon nhất cho Ba",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong rổ có một quả xoài to, hồng ửng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kéo quả ngon nhất tới người trồng cây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đưa xoài cho Ba. Ba cười tươi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cảm ơn con! Con nhớ ba rồi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con mời ba trước, ngoan quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống sáng lên cạnh rổ xoài."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quả xoài to nhất."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Xoài ngọt lắm."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo xoài ngon nhất tới Ba!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xoài chưa tới tay Ba. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ba là người trồng cây xoài."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ba nhận xoài rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mời người lớn ăn trước",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cơm chín rồi. Con mời cả nhà nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con mời ba mẹ ăn cơm ạ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con mời ba mẹ trước, ngoan quá."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Có ông bà thì mình mời ông bà trước."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mời người lớn ăn trước nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cả nhà cùng ăn thật vui!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mời người lớn trước."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cả nhà ăn cơm thôi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào hai ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười hai mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười hai hạt đã về. Còn mười tám hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm nhớ công người trồng cây rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới quầy dài trong nhà sách lớn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười hai lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười hai hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười tám hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Ăn ___ nhớ kẻ ___ cây",
+     "oTrong": [
+      {
+       "the": [
+        "quả",
+        "cơm"
+       ],
+       "dung": "quả"
+      },
+      {
+       "the": [
+        "trồng",
+        "hái"
+       ],
+       "dung": "trồng"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ai làm ra quả ngọt cho mình?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ăn xoài ngọt, nhớ ai?",
+   "luaChon": [
+    "Người trồng cây",
+    "Con voi",
+    "Cái rổ"
+   ],
+   "dung": "Người trồng cây",
+   "goiY": "Ai tưới cây mỗi ngày?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Ăn cơm, Cốm mời ai trước?",
+   "luaChon": [
+    "Ba mẹ, ông bà",
+    "Mình",
+    "Không ai"
+   ],
+   "dung": "Ba mẹ, ông bà",
+   "goiY": "Người lớn ăn lúc nào?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Ăn quả nhớ kẻ trồng cây!"
+}

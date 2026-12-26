@@ -1,0 +1,394 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn06",
+ "so": 6,
+ "ten": "Một Cây Làm Chẳng Nên Non",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Một cây làm chẳng nên non': một mình khó, đoàn kết mới làm được việc lớn (vế sau: ba cây chụm lại nên hòn núi cao). Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Kiến không bị làm hại.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Gốc cây lớn, chiếc bánh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ sáu rơi xuống gốc cây lớn trong công viên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy ngồi picnic. Chiếc bánh bông lan thơm phức."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ôi, một chú kiến đang kéo bánh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú kiến nhỏ xíu, bánh thì to hơn cả chú."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú kiến kéo mãi không nhúc nhích!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình giúp chú kiến nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bánh bông lan của tớ đó."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chú kiến cố lắm rồi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Một mình khó quá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú kiến đẩy bánh. Bánh vẫn nằm im."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Một mình chú ấy khó quá."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Một mình thì khó. Nhiều bạn mới làm được!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Gọi thêm bạn kiến đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm vào bãi cỏ gọi họ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm gọi bạn kiến ra giúp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chung sức thì nhẹ hơn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bánh nặng thật đó."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Gọi năm bạn kiến",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ tổ kiến, từng bạn kiến ló đầu ra."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm từng bạn để rủ giúp nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm bạn kiến xếp hàng cạnh chiếc bánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả đội cùng đẩy. Bánh lăn về phía tổ."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nhiều bạn nên nhẹ tênh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đoàn kết là sức mạnh!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chào bạn kiến thứ nhất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn kiến thứ hai tới rồi!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bạn thứ ba đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn thứ tư nè!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đủ bạn thứ năm rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "tapn",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm từng bạn kiến để rủ giúp!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm vào bạn kiến nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Còn bạn kiến nào chưa chạm?"
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đủ năm bạn kiến rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Rủ bạn dọn đồ chơi",
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Phòng bừa quá, mình dọn một mình lâu lắm."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Rủ thêm bạn thì nhanh hơn đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cùng dọn nhé! Ai nhặt gì?"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em nhặt xe nhé!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mỗi bạn một tay, đồ chơi gọn ngay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dọn xong cùng chơi nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Rủ bạn cùng dọn nhé."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em nhặt xe đây!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ sáu mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu hạt đã về. Còn hai mươi bốn hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết rủ bạn cùng làm rồi đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới giếng đá ở Đảo Khởi Đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có sáu lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Sáu hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi bốn hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Một cây làm chẳng nên ___",
+     "oTrong": [
+      {
+       "the": [
+        "non",
+        "cây",
+        "nhà"
+       ],
+       "dung": "non"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nhiều cây chụm lại thành gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chiếc bánh nặng, làm sao?",
+   "luaChon": [
+    "Gọi nhiều bạn",
+    "Bỏ bánh",
+    "Một mình kéo"
+   ],
+   "dung": "Gọi nhiều bạn",
+   "goiY": "Nhiều bạn kiến làm gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Dọn đồ chơi, Cốm làm gì?",
+   "luaChon": [
+    "Rủ bạn cùng dọn",
+    "Để bừa",
+    "Bảo bạn dọn"
+   ],
+   "dung": "Rủ bạn cùng dọn",
+   "goiY": "Nhiều tay thì sao?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Một cây làm chẳng nên non!"
+}

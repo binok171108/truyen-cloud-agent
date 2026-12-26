@@ -1,0 +1,411 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh05",
+ "so": 5,
+ "ten": "Rằm tháng Giêng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chiều rằm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều rằm tháng Giêng, nhà Cốm bày một mâm hoa quả tươi lên bàn thờ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao đêm nay trăng lại tròn thế, Cốm ơi?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, đêm nay là đêm gì vậy ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là rằm tháng Giêng, người ta còn gọi là Tết Nguyên Tiêu đấy con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đây là đêm trăng tròn đầu tiên của năm mới."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ông bà mình có câu: \"Lễ quanh năm không bằng rằm tháng Giêng\"."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy mình cùng cầu bình an cho cả nhà nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tối nay, cả nhà mình sẽ đi dạo phố cổ Hội An."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoan hô! Tớ muốn đi ngắm đèn lồng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoa quả tươi để dâng lên ông bà tổ tiên."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thắp một nén hương, cầu mong bình an."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa cúc vàng thơm quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Phố cổ Hội An",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà đến phố cổ Hội An khi trời vừa nhá nhem tối."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhà nào cũng sơn màu vàng, nhà nào cũng treo đèn lồng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Phố cổ Hội An là một di sản văn hoá thế giới đấy."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "UNESCO đã công nhận nơi này từ năm 1999 con ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kìa, cây cầu có mái ngói đẹp quá!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đó là Chùa Cầu, một cây cầu đã có từ rất lâu đời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao ở đây ít đèn điện thế hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vào đêm rằm, phố cổ tắt bớt đèn điện để thắp đèn lồng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thế thì đèn lồng được dịp toả sáng hết cỡ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tờ tiền 20.000 đồng có in hình Chùa Cầu đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn lồng lụa nhiều màu quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn vàng sáng giống tớ này!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chợ đèn lồng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới mái hiên các quầy hàng, đèn lồng đủ màu đung đưa trong gió."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn lồng này làm bằng gì vậy Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đèn được làm bằng tay, nhiều chiếc bọc vải lụa đủ màu sắc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn chiếc đèn hình hoa sen xinh xinh kia là gì ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đó là đèn hoa đăng, ở giữa có một ngọn nến nhỏ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mọi người thả đèn hoa đăng xuống sông Hoài để cầu mong bình an."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng muốn thả một chiếc, Mẹ nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Được chứ, mình cùng chọn một chiếc thật đẹp nào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chọn một chiếc đèn hình hoa sen màu hồng nhạt."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn lồng lung linh quá đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa sen có thắp nến, đẹp ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chiếc nào cũng xinh xắn cả."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thả hoa đăng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trăng đã lên cao. Mặt sông Hoài lấp lánh ánh đèn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con thả đèn đây. Con ước cả nhà mình luôn bình an!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc đèn hoa sen nhẹ nhàng trôi theo dòng nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một cơn gió thổi qua, ngọn nến tắt phụt!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, đèn của con tắt mất rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đừng lo! Để tớ thắp sáng lại cho!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước khẽ chạm vào, ngọn nến lại sáng bừng lên."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngọn nến sáng lên, điều ước của con vẫn đang theo dòng sông đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn hoa sen của Cốm đó!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chiếc thuyền gỗ có đôi mắt to tròn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn trôi đầy sông, như sao trên trời vậy!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trăng rằm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trăng rằm tròn vành vạnh, soi bóng xuống dòng sông Hoài."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếc đèn của Cốm trôi xa lắm rồi kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con vẫn ước cả nhà mình luôn được bình an."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn Mẹ ước cả nhà luôn khoẻ mạnh và vui vẻ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đêm rằm tháng Giêng, mọi người cầu mong bình an cho cả năm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ hiểu rồi: rằm đầu năm là để cầu bình an!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có đèn lồng, có hoa đăng, lại có trăng tròn. Đẹp quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm rằm thật ấm áp, cả nhà ở bên nhau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ chiếc đèn hoa đăng vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sắp đến ngày 8 tháng 3 rồi, Cốm sẽ tặng hoa cho Mẹ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn của Cốm trôi đến đâu rồi nhỉ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chùa Cầu lung linh trong đêm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng sáng như trăng rằm này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Rằm tháng Giêng còn được gọi là gì?",
+   "luaChon": [
+    "Tết Nguyên Tiêu",
+    "Tết Trung Thu",
+    "Tết Đoan Ngọ"
+   ],
+   "dung": "Tết Nguyên Tiêu",
+   "goiY": "Mẹ nói đây là đêm trăng tròn đầu tiên của năm mới. Còn Trung Thu là rằm tháng Tám cơ!",
+   "khen": "Đúng rồi! Rằm tháng Giêng là Tết Nguyên Tiêu."
+  },
+  {
+   "cauHoi": "Đêm rằm ở Hội An, mọi người thả gì xuống sông?",
+   "luaChon": [
+    "Đèn hoa đăng",
+    "Diều giấy",
+    "Bóng bay"
+   ],
+   "dung": "Đèn hoa đăng",
+   "goiY": "Nhớ chiếc đèn hình hoa sen màu hồng nhạt Cốm chọn, ở giữa có một ngọn nến nhỏ.",
+   "khen": "Giỏi quá! Thả đèn hoa đăng để cầu mong bình an."
+  },
+  {
+   "cauHoi": "Chùa Cầu có gì ở trên cầu?",
+   "luaChon": [
+    "Mái ngói",
+    "Mái tôn",
+    "Không có mái"
+   ],
+   "dung": "Mái ngói",
+   "goiY": "Nhớ lúc Cốm reo lên khi thấy cây cầu cổ. Trên cầu có mái che làm bằng gì nhỉ?",
+   "khen": "Đúng rồi! Chùa Cầu ở Hội An có mái ngói."
+  }
+ ],
+ "cauKet": "Hội An: phố cổ đèn lồng, thả hoa đăng rằm."
+}

@@ -1,0 +1,414 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt06",
+ "so": 6,
+ "ten": "Giuse và chiếc áo dài tay",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "giuse",
+   "ten": "Giuse"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chiếc áo dài tay",
+   "nguon": "khung truyện; St 37,1-11",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm ấy Cốm ôm gối trên giường. Trang giấy mới nằm ngay cạnh gối."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang này kể về Giuse, con của ông Giacóp. Mẹ đọc nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacóp có mười hai người con trai. Ông yêu Giuse hơn cả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông may cho Giuse một chiếc áo dài tay thật đẹp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh thấy cha yêu em hơn, nên ghét em, không nói được một lời tử tế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, Giuse chiêm bao. Cậu kể giấc mơ ấy cho các anh nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong mơ, các bó lúa của các anh sụp xuống lạy bó lúa của cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe xong, các anh càng ghét cậu hơn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacóp may cho Giuse một chiếc áo dài tay thật đẹp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong mơ, các bó lúa cúi lạy bó lúa của Giuse."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đèn ngủ sáng, Mẹ đọc tiếp cho con nghe nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bị bán sang Ai Cập",
+   "nguon": "St 37,12-36",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, các anh dẫn đàn chiên đi xa. Ông Giacóp sai Giuse đi thăm các anh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thấy Giuse đến từ xa, các anh bàn nhau làm hại cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ lột áo cậu, thả cậu xuống một cái giếng cạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi họ bán cậu cho những lái buôn đang đi qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đoàn lái buôn đưa Giuse sang xứ Ai Cập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh nhúng chiếc áo vào máu một con dê, rồi đem về cho cha xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacóp tưởng Giuse đã chết. Ông khóc thương con suốt nhiều ngày."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Các anh làm vậy là xấu quá, Mẹ ơi."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Nhưng Chúa không bỏ Giuse. Mẹ đọc tiếp nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đoàn lái buôn đưa Giuse sang xứ Ai Cập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh đem chiếc áo về cho cha xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacóp khóc thương con suốt nhiều ngày."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Giải giấc mơ cho Pharaô",
+   "nguon": "St 39,20-23; 41,1-41",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Ai Cập, Giuse bị bắt vào tù. Nhưng Đức Chúa vẫn ở với cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về sau, Pharaô, vua Ai Cập, chiêm bao thấy bảy con bò béo tốt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi bảy con bò gầy còm đi lên, và ăn thịt bảy con bò béo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không ai giải được giấc mơ. Có người nhớ đến Giuse, và Pharaô cho gọi cậu ra."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Không phải tôi, mà là Thiên Chúa sẽ cho vua câu trả lời."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Sắp có bảy năm rất sung túc, rồi đến bảy năm đói kém."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Xin vua cho cất lúa dư trong những năm được mùa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pharaô nghe theo. Ông đặt Giuse cai quản cả xứ Ai Cập."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy con bò gầy ăn thịt bảy con bò béo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pharaô đặt Giuse cai quản cả xứ Ai Cập."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Xin vua cho cất lúa dư trong những năm được mùa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Các anh sang mua lúa",
+   "nguon": "St 41,53-57; 42,1-8; 45,1-3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đúng như lời Giuse, bảy năm sung túc đi qua, rồi nạn đói kéo đến."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Ai Cập có lúa dự trữ. Người từ nhiều nơi kéo đến mua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacóp nghe tin, liền sai các con trai xuống Ai Cập mua lúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh của Giuse đến, cúi sấp mặt xuống lạy ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giuse nhận ra các anh, nhưng các anh không nhận ra ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về sau, Giuse không cầm lòng được nữa. Ông oà lên khóc."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Tôi là Giuse đây! Cha tôi còn sống không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh bàng hoàng, không nói nên lời."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Giuse sẽ trả thù các anh hả Mẹ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai Cập có lúa dự trữ, người từ nhiều nơi đến mua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các anh cúi lạy trước mặt Giuse mà không nhận ra ông."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Tôi là Giuse đây!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tha thứ cho các anh",
+   "nguon": "St 45,4-15; 50,19-21; khung truyện",
+   "loi": [
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Các anh đừng buồn phiền, đừng hối hận vì đã bán tôi."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Chính Thiên Chúa đã gửi tôi đi trước anh em."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Người muốn cứu sống anh em và nhiều người khác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giuse không trả thù. Ông ôm các anh, hôn các anh, rồi mời cả nhà sang Ai Cập."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Các anh đã định làm điều ác cho tôi."
+    },
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Nhưng Thiên Chúa đã định cho nó thành điều tốt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giuse tha thứ cho các anh dù họ làm sai nhiều."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ. Tha thứ là yêu thương, dù đôi khi khó lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin giúp con tha cho người làm con buồn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang kế có hình một cái giỏ trôi trên sông!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giuse",
+     "ten": "Giuse",
+     "loi": "Chính Thiên Chúa đã gửi tôi đi trước anh em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giuse ôm các anh và mời cả nhà sang Ai Cập."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con sẽ tha cho bạn khi bạn lỡ làm con buồn."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cha may cho Giuse gì thật đẹp?",
+   "luaChon": [
+    "Mũ",
+    "Áo dài tay",
+    "Giày"
+   ],
+   "dung": "Áo dài tay",
+   "goiY": "Cha yêu Giuse nên may một thứ rất đẹp.",
+   "khen": "Đúng rồi! Cha may áo dài tay thật đẹp."
+  },
+  {
+   "cauHoi": "Các anh thả Giuse xuống đâu?",
+   "luaChon": [
+    "Giếng cạn",
+    "Dòng sông",
+    "Hang đá"
+   ],
+   "dung": "Giếng cạn",
+   "goiY": "Đó là một nơi sâu, không có nước.",
+   "khen": "Giỏi quá! Các anh thả Giuse xuống giếng cạn."
+  },
+  {
+   "cauHoi": "Pharaô mơ thấy mấy con bò béo?",
+   "luaChon": [
+    "Ba",
+    "Mười",
+    "Bảy"
+   ],
+   "dung": "Bảy",
+   "goiY": "Pharaô mơ thấy một số con bò béo.",
+   "khen": "Đúng rồi! Pharaô mơ thấy bảy con bò béo."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ai Cập!"
+}

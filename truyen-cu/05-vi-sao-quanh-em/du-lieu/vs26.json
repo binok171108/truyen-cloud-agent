@@ -1,0 +1,344 @@
+{
+ "truyen": "visao",
+ "chuong": "vs26",
+ "so": 26,
+ "ten": "Cầu Rồng sáng đèn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cầu Rồng, tối cuối tuần",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối cuối tuần, trang sổ bay qua biển, đáp xuống đầu Cầu Rồng bên bờ sông Hàn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thân rồng vàng uốn lượn sáng rực, đèn đổi màu lấp lánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, rồng phun lửa kìa! Giờ lại phun nước nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đầu rồng phun ra một làn nước trắng xoá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ hỏi: \"Ai bật đèn cho rồng?\" Ba có biết không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đèn sáng và máy bơm phun nước đều chạy bằng điện đấy con."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình làm một mạch điện nhỏ, thật an toàn, để xem điện đi thế nào nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rồng vàng đổi màu như cầu vồng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ lấp lánh dưới ánh đèn!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cầu Rồng là cây cầu Ba thích nhất Đà Nẵng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mạch điện nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bày ra một cục pin, một bóng đèn, hai sợi dây và một công tắc."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cần gạt đang mở, mạch bị hở một chỗ. Đèn có sáng không, Cốm?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn tắt ạ. Để tớ hạ cần gạt xuống!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn sáng rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Điện đi từ pin, qua dây, qua bóng đèn rồi quay về pin. Phải khép kín thành một vòng thì điện mới chạy."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Công tắc đèn trong nhà mình cũng làm đúng việc ấy: mở vòng hay khép vòng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú ơi, vòng hở thì điện bị lạc đường, đúng không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi cháu. Điện không đi vòng được thì đèn tắt."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Pin nhỏ này an toàn để chơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bật, tắt, bật, tắt! Vui quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Vật nào cho điện đi qua?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mạch điện mới có một khe hở giữa hai chiếc kẹp đỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình đặt từng đồ vật nối qua khe. Vật nào làm đèn sáng?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thước nhựa: đèn vẫn tắt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thìa kim loại: đèn sáng rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Kim loại cho điện đi qua. Nhựa, gỗ, cao su thì không cho điện đi qua."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vì thế dây điện có lõi kim loại bên trong, bọc lớp nhựa ở ngoài cho an toàn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con hiểu rồi ạ! Lõi để dẫn điện, vỏ để bảo vệ tay mình."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thìa kim loại làm đèn sáng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cục tẩy cao su cũng không cho điện qua đâu."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Điện làm quạt quay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon thay bóng đèn bằng một động cơ nhỏ có gắn cánh quạt giấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quạt quay tít rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giờ Cốm lật ngược cục pin lại xem nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quạt quay theo chiều ngược lại!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Điện biến thành ánh sáng ở bóng đèn, biến thành chuyển động ở động cơ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Máy bơm phun nước của Cầu Rồng cũng có động cơ điện, chỉ là to hơn rất nhiều."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Điện giỏi ghê, vừa thắp đèn vừa quay quạt! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cánh quạt bốn màu quay thành vòng tròn!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Quạt máy nhà mình cũng có động cơ đấy."
+    }
+   ],
+   "phim": [
+    "phim/ep26-dien-anh-sang.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới ánh đèn Cầu Rồng, Cốm mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con dán tem trả lời đây, Ba ơi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Điện chỉ chạy khi mạch khép kín.\""
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con nhớ: chỉ chơi với pin nhỏ thôi. Không bao giờ chạm vào ổ điện hay dây điện trong nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con nhớ rồi ạ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trang sổ tiếp theo bay về tiệm trà sữa ở phố nhà tớ đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trà sữa! Đi thôi, Cốm ơi! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sổ sắp đầy tem rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tớ cất pin vào túi thần kỳ rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao mạch hở thì đèn tắt?",
+   "luaChon": [
+    "Điện không đi vòng được",
+    "Pin bị lạnh",
+    "Đèn buồn ngủ"
+   ],
+   "dung": "Điện không đi vòng được",
+   "goiY": "Điện cần một vòng khép kín.",
+   "khen": "Giỏi quá! Mạch hở thì điện không chạy."
+  },
+  {
+   "cauHoi": "Vật nào cho điện đi qua?",
+   "luaChon": [
+    "Thìa kim loại",
+    "Thước nhựa",
+    "Khối gỗ"
+   ],
+   "dung": "Thìa kim loại",
+   "goiY": "Vật nào làm đèn sáng?",
+   "khen": "Đúng rồi! Kim loại dẫn điện."
+  },
+  {
+   "cauHoi": "Ổ điện trong nhà, em làm gì?",
+   "luaChon": [
+    "Không chạm vào",
+    "Cắm thử thìa",
+    "Thổi vào"
+   ],
+   "dung": "Không chạm vào",
+   "goiY": "Chỉ chơi với pin nhỏ thôi.",
+   "khen": "Đúng! Không bao giờ chạm ổ điện."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Mạch điện!"
+}

@@ -1,0 +1,476 @@
+{
+ "truyen": "com",
+ "chuong": "ch07",
+ "so": 7,
+ "ten": "Bay lên trang trại",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "catrat",
+   "ten": "CatRat"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vườn khinh khí cầu",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm ơi, mình đi khinh khí cầu đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bay á? Thích quá! Ba đi cùng con nhé?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ừ. Ba giữ lửa, các con đứng vững trong giỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bật lửa. Phù… phù… quả bóng phồng to."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Lửa làm không khí trong bóng nóng lên."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Khí nóng nhẹ hơn, nên bóng bay lên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giỏ rời mặt đất, nhẹ nhàng bay lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi thôi! Lên mây nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lửa sưởi nóng khí trong bóng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bóng có đủ bảy màu cầu vồng!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bám chắc thành giỏ nhé con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hình như dưới khăn có cái đuôi…"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trên mây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khinh khí cầu bay lơ lửng giữa trời xanh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn kìa! Nhà cửa bé như đồ chơi!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chim gì mà đeo kính nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đâu đâu? Bay mất rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hi hi… chắc chim ấy mắt kém đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió đưa khinh khí cầu về phía trang trại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có tiếng khóc vọng lên từ dưới ruộng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Là George! Bạn ấy đang khóc kìa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba tắt lửa cho khí nguội, bóng hạ dần."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mây mềm như bông!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim trên mây? Ai bay cao thế?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Bóng chim đeo kính bay qua."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Kia là trang trại của Peppa!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trang trại Peppa",
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Hu hu… khủng long của em mất rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Em ấy làm rơi giữa ruộng rau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng trong giỏ có tiếng hắt xì!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm khăn tung ra. CatRat ló đầu lên!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Không phải tớ đâu nhé! À… đúng là tớ."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ trốn theo vì muốn bay. Tớ xin lỗi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau nhớ hỏi trước nhé, CatRat."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ hứa! Để tớ giúp: mũi tớ thính lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khủng long xanh, đuôi dài cơ!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Hít hít… tớ ngửi thấy rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Chào các bạn! Chào mừng đến trang trại!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Chuồng nhà tớ màu đỏ đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ba hàng ruộng",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ruộng rộng quá! Tìm từ đâu bây giờ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình tìm theo từng hàng, không bỏ sót."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xem la bàn: hàng phía Bắc trước nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hàng phía Bắc: chỉ có bắp cải tròn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hàng ở giữa: chỉ có cà rốt cam."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Hít hít… mùi đồ chơi! Ở hàng phía Nam!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lật tán lá cuối cùng…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kim đỏ chỉ Bắc. Hàng Bắc ở xa nhất."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Mũi tớ đánh hơi giỏi lắm!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bắp cải tròn như quả bóng!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cà rốt! Cà rốt!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hàng ruộng phía Nam",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú khủng long xanh nằm dưới lá rau!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khủng long của em! Cảm ơn các anh chị!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tiếng Anh, khủng long là dinosaur."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dinosaur! Đúng chưa?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Đúng rồi! Cậu giỏi quá!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dinosaur! Gừm… gừm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tìm từng hàng một, thế là chẳng sót chỗ nào."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Và nhờ cả cái mũi của tớ nữa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dinosaur!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Dinosaur nghĩa là khủng long."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Hắt xì! Lá rau làm tớ ngứa mũi."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Vũng bùn",
+   "loi": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ăn mừng nào! Mình nhảy vũng bùn đi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhớ đi ủng vào, xong thì rửa tay nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bõm! Bõm! Bùn bắn tung toé khắp nơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vui quá! Nhảy cùng các bạn là vui nhất!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ lấm lem hết rồi, hi hi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ khinh khí cầu và trang trại nhỏ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hai nơi mới trên bản đồ luôn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bõm! Nhảy thật mạnh nào!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đi ủng thì chân không bị lấm."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dinosaur cũng nhảy bùn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ bay cao, không dính bùn đâu!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao khinh khí cầu bay lên được?",
+   "luaChon": [
+    "Khí nóng nhẹ hơn",
+    "Vì có cánh vỗ",
+    "Vì giỏ rất nhẹ"
+   ],
+   "dung": "Khí nóng nhẹ hơn",
+   "goiY": "Ba bật lửa để làm gì nhỉ?",
+   "khen": "Đúng rồi! Khí nóng nhẹ hơn nên bay lên."
+  },
+  {
+   "cauHoi": "Ruộng rộng quá, cả nhóm tìm cách nào?",
+   "luaChon": [
+    "Tìm theo từng hàng",
+    "Chạy lung tung",
+    "Ngồi chờ"
+   ],
+   "dung": "Tìm theo từng hàng",
+   "goiY": "Cốm dùng la bàn chọn hàng nào trước?",
+   "khen": "Giỏi quá! Từng hàng một, không sót."
+  },
+  {
+   "cauHoi": "Khủng long tiếng Anh là gì?",
+   "luaChon": [
+    "Dinosaur",
+    "Cat",
+    "Fish"
+   ],
+   "dung": "Dinosaur",
+   "goiY": "Peppa đã dạy từ gì nhỉ?",
+   "khen": "Đúng rồi! Dinosaur là khủng long."
+  }
+ ],
+ "cauKet": "Thêm Vườn khinh khí cầu và Trang trại Peppa!"
+}

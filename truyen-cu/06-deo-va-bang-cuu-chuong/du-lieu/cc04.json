@@ -1,0 +1,428 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc04",
+ "so": 4,
+ "ten": "Bàn bốn chân đi dạo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey Cat"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ bảy, Cốm xuống bếp lấy cái bàn nhỏ mang tới hội bánh của Cakey. Ơ, cái bàn biến mất rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trên sàn có dấu chân lạ. Bước nào cũng có bốn chấm tròn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên bàn ăn rung rinh. Bộp! Dẻo nhảy ra, đáp xuống sàn bếp."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn chấm là bốn chân bàn! Cái bàn nhỏ tự đi dạo rồi. Mình lần theo dấu chân nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng ba cái ghế cũng lon ton chạy theo bàn ra cửa. Cả bếp sắp trống trơn!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Tay tớ dài như sợi dây thừng. Tớ quăng tay kéo chiếc ghế đỏ về."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm chân nào: một, hai, ba, bốn! Một ghế có bốn chân. Bốn nhân một bằng bốn: lấy bốn, một lần.",
+     "phepTinh": "4 × 1 = 4"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo quăng tay lần nữa, kéo chiếc ghế xanh dương về đứng cạnh ghế đỏ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai ghế: bốn chân, thêm bốn chân nữa. Bốn nhân hai bằng tám!",
+     "phepTinh": "4 × 2 = 8"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc ghế xanh lá chạy nhanh quá! Dẻo ơi, bắt nó với!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm từng ghế nhé: bốn, tám, mười hai!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bốn cộng bốn cộng bốn bằng mười hai đấy.",
+     "phepTinh": "4 + 4 + 4 = 12"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba ghế đứng thành hàng rào chắn cửa. Bốn nhân ba bằng mười hai: lấy bốn, ba lần.",
+     "phepTinh": "4 × 3 = 12"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dấu chân bàn dẫn ra đường, về phía xưởng của Ba. Bíp bíp! Carlita đã chờ ngoài cổng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dấu chân dẫn vào xưởng của Ba. Ba đang lắp bảy chiếc xe đua đồ chơi cho hội bánh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, cái bàn nhỏ tự chạy mất rồi! Ba có thấy nó đi qua đây không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Có, nó lon ton chạy ra công viên. Lắp đủ bánh cho đoàn xe là mình đuổi theo được!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba xe đã có bánh, mỗi xe bốn bánh: mười hai bánh. Bằng số chân ba cái ghế!",
+     "phepTinh": "4 × 3 = 12"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba tung từng cái bánh sang chiếc xe xanh ngọc. Cạch, cạch, cạch, cạch: đủ bốn bánh!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một, hai, ba, bốn! Bốn xe là bốn nhân bốn bằng mười sáu ạ!",
+     "phepTinh": "4 × 4 = 16"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dẻo ơi, cháu chuyền bánh giúp chú cho chiếc xe cam nhé."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm xe, hai mươi bánh. Bốn nhân năm bằng hai mươi ạ!",
+     "phepTinh": "4 × 5 = 20"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nảy tưng tưng bốn nhịp, mỗi nhịp tung một cái bánh lên chiếc xe tím."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu xe rồi! Bốn nhân sáu bằng hai mươi tư.",
+     "phepTinh": "4 × 6 = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba tung nốt bánh cho chiếc xe hồng. Cạnh đống bánh xe, Ba nhặt được một cái chân bàn nhỏ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy xe, hai mươi tám bánh. Bốn nhân bảy bằng hai mươi tám ạ!",
+     "phepTinh": "4 × 7 = 28"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thảo nào ngoài đường dấu chân chỉ còn ba chấm! Ba cho con cầm chân bàn đi theo nhé."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Tớ dẫn đường, đoàn xe đua theo sau. Đuổi theo cái bàn ba chân thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita dẫn đoàn xe tới công viên. Hội bánh của Cakey đã có bảy cái bàn nhỏ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy bàn, mỗi bàn bốn chân: hai mươi tám chân. Giống bảy chiếc xe của Ba!",
+     "phepTinh": "4 × 7 = 28"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Meo! Bàn ở hội bánh biết tự đi đấy. Nhìn kìa, bàn thứ tám lon ton chạy tới!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám bàn, ba mươi hai chân. Bốn nhân tám bằng ba mươi hai!",
+     "phepTinh": "4 × 8 = 32"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thêm một bàn nữa chạy tới, đứng ngay cạnh bàn thứ tám!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín bàn, ba mươi sáu chân. Bốn nhân chín bằng ba mươi sáu!",
+     "phepTinh": "4 × 9 = 36"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ vươn cổ thật dài để nhìn xa. A, cái bàn nhỏ nhà Cốm kia rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cái bàn nhỏ khập khiễng đi ba chân. Nó cũng muốn dự hội bánh với các bạn bàn!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đừng lo, Cốm! Tớ đứng sát góc bàn, chống tay làm chân thứ tư."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey không để ý, đặt luôn chiếc bánh kem to lên bàn. Dẻo bị đè bẹp như cái bánh!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bẹp! Rồi boing, tớ phồng lại ngay. Bàn vẫn thẳng, bánh vẫn nguyên!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đợi tớ với! Chân bàn Ba nhặt được đây. Lắp vào là bàn lại đủ bốn chân."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đủ bốn chân rồi! Mười bàn, bốn mươi chân. Bốn nhân mười bằng bốn mươi. Mười nhóm là hết cột!",
+     "phepTinh": "4 × 10 = 40"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hội bánh bắt đầu! Cái bàn nhỏ đứng thẳng giữa các bạn bàn, đội chiếc bánh kem của Cakey."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn, tám, mười hai, mười sáu, hai mươi, hai mươi tư, hai mươi tám, ba mươi hai, ba mươi sáu, bốn mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, mỗi số bảng bốn đều gấp đôi số bảng hai! Hai thành bốn, bốn thành tám."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đúng rồi! Bốn chân bàn là hai đôi: đôi chân trước và đôi chân sau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giỏi lắm Cốm. Năm bàn hàng trước có hai mươi chân: bốn nhân năm bằng hai mươi.",
+     "phepTinh": "4 × 5 = 20"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Tuần sau lớp mình đi biển rồi! Tớ sẽ làm bánh chuối mang theo cho cả lớp."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ở biển có sao biển năm cánh đấy. Mình đếm cách năm nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở, hẹn các bạn chuyến đi biển tuần sau."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 4 × 8 = ?",
+   "luaChon": [
+    "32",
+    "31",
+    "36"
+   ],
+   "dung": "32",
+   "goiY": "Lấy bốn, tám lần.",
+   "khen": "Đúng rồi! Bốn nhân tám bằng ba mươi hai."
+  },
+  {
+   "cauHoi": "Có năm cái ghế, mỗi cái ghế bốn chân ghế. Tất cả mấy chân ghế?",
+   "luaChon": [
+    "20",
+    "24",
+    "5"
+   ],
+   "dung": "20",
+   "goiY": "Bốn nhân năm.",
+   "khen": "Giỏi lắm! Bốn nhân năm bằng hai mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 36",
+   "luaChon": [
+    "9",
+    "8",
+    "10"
+   ],
+   "dung": "9",
+   "goiY": "Lấy bốn mấy lần thì được ba mươi sáu?",
+   "khen": "Đúng! Bốn nhân chín bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 4 + 4 + 4",
+   "luaChon": [
+    "4 × 4",
+    "3 × 3",
+    "4 × 3"
+   ],
+   "dung": "4 × 3",
+   "goiY": "Có mấy số bốn cộng với nhau?",
+   "khen": "Đúng rồi! Lấy bốn, ba lần. Bốn nhân ba bằng mười hai."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 4 × 1 = 4",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại bốn nhân một xem nào.",
+   "khen": "Chính xác! Bốn nhân một bằng bốn."
+  },
+  {
+   "cauHoi": "Đếm thêm bốn: số tiếp theo là? 12, 16, 20, ?",
+   "luaChon": [
+    "25",
+    "24",
+    "28"
+   ],
+   "dung": "24",
+   "goiY": "Lấy số cuối cộng thêm bốn.",
+   "khen": "Đúng rồi! Bốn nhân sáu bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 16?",
+   "luaChon": [
+    "4 × 3",
+    "4 × 4",
+    "4 × 5"
+   ],
+   "dung": "4 × 4",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bốn nhân bốn bằng mười sáu."
+  },
+  {
+   "cauHoi": "Có mười chiếc xe, mỗi chiếc xe bốn bánh xe. Tất cả mấy bánh xe?",
+   "luaChon": [
+    "40",
+    "10",
+    "44"
+   ],
+   "dung": "40",
+   "goiY": "Bốn nhân mười.",
+   "khen": "Giỏi lắm! Bốn nhân mười bằng bốn mươi."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 28",
+   "luaChon": [
+    "7",
+    "8",
+    "6"
+   ],
+   "dung": "7",
+   "goiY": "Lấy bốn mấy lần thì được hai mươi tám?",
+   "khen": "Đúng! Bốn nhân bảy bằng hai mươi tám."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 4 × 2  ?  4 × 1",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "4 × 2 = 8. Còn 4 × 1?",
+   "khen": "Đúng rồi! 8 > 4."
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "truyen": "traidat",
+ "chuong": "td03",
+ "so": 3,
+ "ten": "Trái Đất nóng như lửa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 4,5 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Cánh cổng mở ra giữa một nơi đỏ rực và nóng hổi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, đỏ rực cả trời! Sao tớ không thấy nóng nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ bong bóng bảo vệ đó. Nhớ nhé: chỉ nhìn, không chạm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng hồ chỉ: cách đây khoảng bốn tỉ rưỡi năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây chính là Trái Đất lúc mới sinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trái Đất mới sinh mà nóng như cái lò vậy sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi. Đá nóng chảy ra, đỏ rực như bếp lửa khổng lồ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn vũng đá nóng sủi bọt kìa! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vũng đá nóng sủi bọt òng ọc!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian đậu trên đá nóng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhờ bong bóng, tớ không thấy nóng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Núi lửa phun lửa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xa xa có một ngọn núi lửa đang phun lửa lên trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phun lửa như pháo hoa vậy! Đẹp quá, Cốm ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc ấy Trái Đất có rất nhiều núi lửa. Mặt đất cứ nóng và nứt nẻ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đứng gần thế này có an toàn không, Doraemon ơi?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "An toàn chứ! Có bong bóng bảo vệ, lửa chẳng chạm tới mình được."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Núi lửa nhiều quá, chắc Trái Đất nóng lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi lửa phun lửa và khói lên trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đá nóng chảy sáng như lửa trại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ chỉ nhìn thôi, không chạm đâu."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mưa đá từ vũ trụ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng trên trời có những vệt sáng cam lao vút xuống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mưa sao băng kìa! Tớ ước Trái Đất mau mát mẻ nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là những mảnh đá nhỏ từ vũ trụ rơi xuống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thuở ấy, chúng rơi nhiều như mưa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rơi nhiều quá, nhưng không trúng mình, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bong bóng bảo vệ che cho mình mà. Mình chỉ ngắm thôi nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đẹp thật! Nhưng tớ thích ngắm sao băng vào đêm mát mẻ hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi mảnh đá rơi xuống lại làm Trái Đất lớn thêm một chút."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vệt sáng lao xuống nhanh như chớp!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá từ vũ trụ rơi xuống Trái Đất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ ước cho mọi người vui!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chưa có gì cả",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn quanh xem, các cậu có thấy biển hay cây cối không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không có! Chỉ có đá, lửa và bầu trời đỏ cam thôi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy. Lúc này Trái Đất chưa có biển, chưa có cây, chưa có sự sống."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vắng lặng quá, Cốm ơi! Tớ thấy hơi buồn buồn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng buồn nhé. Trái Đất sắp thay đổi, mình sẽ cùng xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Trái Đất mới sinh rất nóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đi xem Trái Đất thay đổi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chuyến đi tiếp theo sắp bắt đầu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đá nóng chảy đỏ rực khắp nơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trái Đất sẽ đẹp lên mà!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trái Đất mới sinh thế nào?",
+   "luaChon": [
+    "Rất nóng",
+    "Rất lạnh",
+    "Đầy cây xanh"
+   ],
+   "dung": "Rất nóng",
+   "goiY": "Đá nóng chảy đỏ rực như bếp lửa khổng lồ.",
+   "khen": "Đúng rồi! Trái Đất mới sinh rất nóng."
+  },
+  {
+   "cauHoi": "Lúc đó đã có biển chưa?",
+   "luaChon": [
+    "Chưa có",
+    "Có rồi",
+    "Có nhiều cá"
+   ],
+   "dung": "Chưa có",
+   "goiY": "Cốm nhìn quanh chỉ thấy đá và lửa.",
+   "khen": "Giỏi quá! Lúc đó chưa có biển."
+  },
+  {
+   "cauHoi": "Bong bóng bảo vệ giúp ta thế nào?",
+   "luaChon": [
+    "Không nóng, không lạnh",
+    "Làm ta nóng hơn",
+    "Làm ta bay mất"
+   ],
+   "dung": "Không nóng, không lạnh",
+   "goiY": "Nhờ bong bóng, Nobita không thấy nóng.",
+   "khen": "Chính xác! Bong bóng giữ ta an toàn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Trái Đất nóng như lửa!"
+}

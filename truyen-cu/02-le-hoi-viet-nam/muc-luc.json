@@ -1,0 +1,177 @@
+{
+ "ma": "lehoi",
+ "ten": "Cốm và Những Ngày Lễ Hội",
+ "tenNgan": "Lễ hội Việt Nam",
+ "bieuTuong": "🏮",
+ "mau": "#d4535e",
+ "chuong": [
+  {
+   "ma": "lh01",
+   "so": 1,
+   "ten": "Tết Dương lịch",
+   "soTrang": 5,
+   "soCau": 48
+  },
+  {
+   "ma": "lh02",
+   "so": 2,
+   "ten": "Tết Nguyên Đán",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh03",
+   "so": 3,
+   "ten": "Hội Gióng",
+   "soTrang": 5,
+   "soCau": 46
+  },
+  {
+   "ma": "lh04",
+   "so": 4,
+   "ten": "Lễ Tình nhân",
+   "soTrang": 5,
+   "soCau": 43
+  },
+  {
+   "ma": "lh05",
+   "so": 5,
+   "ten": "Rằm tháng Giêng",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh06",
+   "so": 6,
+   "ten": "Quốc tế Phụ nữ",
+   "soTrang": 6,
+   "soCau": 50
+  },
+  {
+   "ma": "lh07",
+   "so": 7,
+   "ten": "Lễ Phục Sinh",
+   "soTrang": 7,
+   "soCau": 55
+  },
+  {
+   "ma": "lh08",
+   "so": 8,
+   "ten": "Cá tháng Tư",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "lh09",
+   "so": 9,
+   "ten": "Tết Hàn Thực",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "lh10",
+   "so": 10,
+   "ten": "Giỗ Tổ Hùng Vương",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh11",
+   "so": 11,
+   "ten": "Ngày Trái Đất",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh12",
+   "so": 12,
+   "ten": "Ngày thống nhất đất nước",
+   "soTrang": 5,
+   "soCau": 40
+  },
+  {
+   "ma": "lh13",
+   "so": 13,
+   "ten": "Quốc tế Lao động",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh14",
+   "so": 14,
+   "ten": "Sinh nhật Cốm",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "lh15",
+   "so": 15,
+   "ten": "Ngày Quốc tế Thiếu nhi",
+   "soTrang": 5,
+   "soCau": 39
+  },
+  {
+   "ma": "lh16",
+   "so": 16,
+   "ten": "Tết Đoan Ngọ",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "lh17",
+   "so": 17,
+   "ten": "Sinh nhật Mẹ",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "lh18",
+   "so": 18,
+   "ten": "Lễ Vu Lan",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "lh19",
+   "so": 19,
+   "ten": "Quốc khánh 2 tháng 9",
+   "soTrang": 5,
+   "soCau": 45
+  },
+  {
+   "ma": "lh20",
+   "so": 20,
+   "ten": "Tết Trung Thu",
+   "soTrang": 5,
+   "soCau": 43
+  },
+  {
+   "ma": "lh21",
+   "so": 21,
+   "ten": "Lễ hội Halloween",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "lh22",
+   "so": 22,
+   "ten": "Sinh nhật Ba",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "lh23",
+   "so": 23,
+   "ten": "Ngày Nhà giáo Việt Nam",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "lh24",
+   "so": 24,
+   "ten": "Lễ Giáng sinh",
+   "soTrang": 6,
+   "soCau": 49
+  }
+ ]
+}

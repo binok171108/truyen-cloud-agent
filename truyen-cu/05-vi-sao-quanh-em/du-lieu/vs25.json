@@ -1,0 +1,339 @@
+{
+ "truyen": "visao",
+ "chuong": "vs25",
+ "so": 25,
+ "ten": "Kim la bàn chỉ đường",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chân hải đăng Bến Cảng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ bay vòng quanh ngọn hải đăng sọc đỏ trắng, rồi đáp xuống cầu tàu gỗ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ hỏi: \"Vì sao kim la bàn chỉ đường?\""
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ có mang nam châm đây! Nam châm hút được mọi thứ bằng kim loại đấy!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Thật không, Nobita? Mình thử với khay đồ này nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đinh sắt và kẹp giấy trượt tới, dính chặt vào nam châm. Lon nhôm, thìa nhựa và khối gỗ thì nằm yên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lon nhôm cũng là kim loại mà không bị hút kìa!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nam châm chỉ hút đồ có sắt thôi, chứ không phải kim loại nào cũng hút."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ra vậy! Tớ nhầm mất rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đinh sắt bám chặt không rời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ thích ngắm hải đăng lắm!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cửa tủ lạnh nhà mình có nam châm đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Hút xuyên tờ bìa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka gác một tấm bìa mỏng lên hai khối gỗ, đặt chiếc kẹp giấy lên trên."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cốm thử đưa nam châm qua lại ở dưới tấm bìa xem."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kẹp giấy chạy theo nam châm trên mặt bìa! Như có phép thuật!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Lực hút của nam châm đi xuyên qua được giấy mỏng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế tớ để nam châm xa thật xa thì sao?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Càng xa thì lực hút càng yếu, tới lúc kẹp giấy không nhúc nhích nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống tớ, ở xa Cốm là tớ thấy nhớ ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kẹp giấy đi dạo trên tấm bìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần sau tớ làm trò này cho Jaian xem!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hai xe đẩy nhau",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita gắn nam châm lên mũi hai chiếc xe đồ chơi, quay hai đầu đỏ vào nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đẩy xe vàng lại gần xe xanh nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chưa chạm vào mà xe xanh đã tự chạy lùi ra xa!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mỗi nam châm có hai cực. Hai cực giống nhau thì đẩy nhau, khác nhau thì hút nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ quay ngược một nam châm lại là hai xe dính vào nhau luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nam châm cũng có bạn thân và có bạn không chơi cùng! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Xe tự chạy, chẳng cần pin!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đầu đỏ gặp đầu đỏ là đẩy nhau."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "La bàn và Trái Đất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới chân hải đăng có một chiếc la bàn lớn đặt trên bệ đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống chiếc la bàn Ba tặng tớ hồi trước! Kim đỏ luôn chỉ hướng Bắc."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Kim la bàn chính là một nam châm nhỏ, quay được tự do."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kim quay tít, lắc lư, rồi đứng lại chỉ đúng hướng bắc – nam."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhưng ai hút cái kim ấy vậy?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cả Trái Đất đấy! Trái Đất giống như một thỏi nam châm khổng lồ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ngày xưa các con tàu ra khơi xa nhờ la bàn để không bị lạc đường."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hải đăng soi đèn, la bàn chỉ hướng, tàu về nhà an toàn! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kim đỏ lại quay về hướng Bắc!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đường sức từ đi từ cực này sang cực kia."
+    }
+   ],
+   "phim": [
+    "phim/ep25-nam-cham.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngồi trên cầu tàu, mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Nam châm hút sắt và chỉ hướng.\""
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nhớ nhé: nam châm nhỏ không bao giờ được cho vào miệng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trang sổ tiếp theo bay qua biển, về phía Cầu Rồng ở Đà Nẵng kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tối nay Cầu Rồng sáng đèn. Mình đi xem nào, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai mươi lăm tem rồi, còn năm tem nữa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cất nam châm vào hộp cẩn thận rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nam châm hút vật nào?",
+   "luaChon": [
+    "Chiếc đinh sắt",
+    "Lon nhôm",
+    "Thước nhựa"
+   ],
+   "dung": "Chiếc đinh sắt",
+   "goiY": "Nam châm chỉ hút đồ có sắt.",
+   "khen": "Giỏi quá! Nam châm hút đinh sắt."
+  },
+  {
+   "cauHoi": "Hai cực giống nhau gặp nhau thì sao?",
+   "luaChon": [
+    "Đẩy nhau ra",
+    "Hút chặt nhau",
+    "Không có gì"
+   ],
+   "dung": "Đẩy nhau ra",
+   "goiY": "Nhớ hai chiếc xe đồ chơi.",
+   "khen": "Đúng rồi! Cùng cực thì đẩy nhau."
+  },
+  {
+   "cauHoi": "Kim la bàn chỉ hướng nào?",
+   "luaChon": [
+    "Bắc – nam",
+    "Lên trời",
+    "Xuống đất"
+   ],
+   "dung": "Bắc – nam",
+   "goiY": "Trái Đất như nam châm khổng lồ.",
+   "khen": "Đúng! Kim la bàn chỉ hướng bắc – nam."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Nam châm!"
+}

@@ -1,0 +1,399 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn11",
+ "so": 11,
+ "ten": "Gần Mực Thì Đen, Gần Đèn Thì Sáng",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Gần mực thì đen, gần đèn thì sáng': chơi với bạn làm điều tốt thì mình học được điều tốt. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Chỉ tả việc, không gán bạn nào \"xấu\".",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng thủ công, đèn và mực",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười một rơi xuống bàn trong phòng thủ công nhà Gabby."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên giá treo năm khung tranh việc làm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mình cùng chọn việc làm hôm nay nhé!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bạn nào làm việc hay, mình học theo!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cái đèn dầu toả sáng đẹp ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xem từng khung nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đèn dầu sáng ấm áp."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Lọ mực đen sì."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đèn sáng, mực đen",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lọ mực đen nằm cạnh đèn dầu sáng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mực dính tay thì tay đen. Đèn thì toả sáng."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Chơi cùng bạn tốt, mình cũng thấy sáng."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Gần mực thì đen, gần đèn thì sáng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình tìm việc tốt trong khung tranh nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm những việc tốt nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Bạn tốt toả sáng cho mình."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đèn dầu sáng thật."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chọn ba việc tốt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm khung tranh: đọc sách, giúp bạn, nhặt rác, chạy nhảy, nằm dài."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm ba việc tốt cho mình nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba khung sáng lên như đèn dầu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đọc sách, giúp bạn, nhặt rác. Hay quá!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Làm cùng bạn vui hơn nhiều!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống sáng lên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đọc sách mỗi ngày."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Giúp bạn xách đồ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhặt rác cho sạch."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Chạy nhảy cũng vui."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm ba việc tốt cho mình nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Việc này vui. Nhưng chưa đủ tốt!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Việc nào giúp mình, giúp bạn?"
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đủ ba việc tốt rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Rủ bạn làm việc tốt",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pandy ơi, mình cùng nhặt rác nhé?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ừ! Tớ rủ Cakey nữa."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Mình tới đây! Có bạn rủ vui quá!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ba bạn nhặt nhanh hơn nhiều!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Rủ bạn cùng làm việc tốt nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sân sạch sẽ rồi, thích quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Rủ bạn cùng làm việc tốt."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nhặt rác cùng nhau!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào hai ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười một mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười một hạt đã về. Còn mười chín hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết rủ bạn làm việc tốt rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới bếp nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười một lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười một hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười chín hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Gần ___ thì đen, gần ___ thì sáng",
+     "oTrong": [
+      {
+       "the": [
+        "mực",
+        "nước"
+       ],
+       "dung": "mực"
+      },
+      {
+       "the": [
+        "đèn",
+        "bếp"
+       ],
+       "dung": "đèn"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Mực thì đen, còn gì thì sáng?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gần đèn thì sao?",
+   "luaChon": [
+    "Sáng",
+    "Đen",
+    "Lạnh"
+   ],
+   "dung": "Sáng",
+   "goiY": "Đèn dầu toả ra gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Cốm rủ bạn làm gì?",
+   "luaChon": [
+    "Nhặt rác",
+    "Nằm chơi",
+    "Ngủ"
+   ],
+   "dung": "Nhặt rác",
+   "goiY": "Cốm rủ Pandy việc gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Gần mực thì đen, gần đèn thì sáng!"
+}

@@ -1,0 +1,456 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc12",
+ "so": 12,
+ "ten": "Chuyến giao hàng Trung thu",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "catrat",
+   "ten": "Catrat"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều Trung thu, xưởng hộp của Catrat thơm mùi bánh nướng. Carlita chạy tới, chở Cốm trên mui xe."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ nhận chở bánh tới lớp Cốm. Lớp có hai mươi bạn, mỗi bạn một chiếc bánh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tối nay lớp tớ phá cỗ. Cô giáo dặn không bạn nào được thiếu bánh nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên sàn rung rinh. Bộp! Dẻo rơi ra, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đi giao bánh hả? Tớ là bánh xe cao su, chở gì cũng giúp được!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Hộp vàng của tớ, mỗi hộp ba bánh. Tớ đóng ngay sáu hộp đây!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu hộp, mỗi hộp ba bánh. Ba nhân sáu bằng mười tám.",
+     "phepTinh": "3 × 6 = 18"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười tám bánh thôi, mà lớp tớ hai mươi bạn. Thiếu mất hai bạn rồi!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Thì mua thêm một hộp vàng nữa. Mua thêm là đủ, hì hì!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Khoan đã! Hộp hồng to hơn, mỗi hộp bốn bánh. Mình thử hộp hồng xem có đủ không."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Hộp hồng ở bàn bên kia. Qua đó đóng hộp thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên bàn kia có sáu hộp hồng trống trơn. Mỗi hộp vừa khít bốn chiếc bánh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai mươi bạn cần hai mươi bánh. Để tớ lăn một vòng đóng hộp thật nhanh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo cuộn tròn như bánh xe, lăn vèo dọc hàng hộp. Lăn qua hộp nào, bánh rơi vào hộp đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm hộp, mỗi hộp bốn bánh. Bốn nhân năm bằng hai mươi. Vừa đủ hai mươi bạn!",
+     "phepTinh": "4 × 5 = 20"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thấy chưa? Sáu hộp vàng chỉ mười tám bánh. Năm hộp hồng đã đủ hai mươi."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Còn Cô giáo, Catrat, Dẻo và tớ nữa. Bốn người lớn cũng thèm bánh nướng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn người thêm bốn bánh, vừa đúng một hộp hồng nữa. Tớ đóng nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai mươi bánh, thêm một hộp bốn bánh nữa. Hai mươi thêm bốn là hai mươi tư!",
+     "phepTinh": "4 × 5 + 4 = 24"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, sáu hộp hồng, mỗi hộp bốn bánh. Bốn nhân sáu bằng hai mươi tư!",
+     "phepTinh": "4 × 6 = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat bước tới bên Carlita, xếp sáu hộp hồng lên xe. Từng hộp được cất gọn vào xe."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Còn đèn ông sao thì ra công viên. Xe đẩy bán đèn của tớ ở đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Công viên chiều Trung thu. Xe đẩy của Catrat treo bốn ngôi sao đỏ, có cả nến và trống bỏi."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Giá ghi bằng chấm xu nhé. Đèn sao năm xu, gói nến hai xu, trống ba xu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lớp tớ có bốn tổ. Mỗi tổ một đèn sao, một gói nến. Đội múa lân cần hai trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ trả tiền đèn trước. Mỗi đèn sao một đĩa đỏ, năm xu một đĩa."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn đĩa, mỗi đĩa năm xu. Năm nhân bốn bằng hai mươi xu!",
+     "phepTinh": "5 × 4 = 20"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo khoái chí cuộn tròn, lăn vèo tới xe đẩy. Rầm! Xe nảy lên, đĩa xu nhảy tưng tưng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ối, chóng mặt quá! May mà không rơi đồng nào. Vẫn năm nhân bốn bằng hai mươi.",
+     "phepTinh": "5 × 4 = 20"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Giờ tới bốn gói nến, mỗi gói hai xu. Cậu đặt xu vào đĩa xanh nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn đĩa xanh, mỗi đĩa hai xu. Hai nhân bốn bằng tám xu.",
+     "phepTinh": "2 × 4 = 8"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn hai cái trống, mỗi trống ba xu. Lần này tớ đi bộ thôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai đĩa tím, mỗi đĩa ba xu. Ba nhân hai bằng sáu xu.",
+     "phepTinh": "3 × 2 = 6"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Tổng cộng bốn mươi xu nhé! Trả nhanh lên, trời sắp tối rồi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Khoan! Hai mươi cộng tám cộng sáu bằng ba mươi tư thôi. Cậu tính gian rồi!",
+     "phepTinh": "5 × 4 + 2 × 4 + 3 × 2 = 34"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Hì… tớ xin lỗi. Ba mươi tư xu là đúng. Tớ đi theo giúp các cậu nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat thắp sáng bốn ngôi sao, rồi đẩy xe đèn theo Carlita tới lớp."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong lớp, Cô giáo đón đoàn giao hàng. Bánh, đèn sao, nến và trống đều tới đủ, đúng giờ."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cảm ơn con đã tính lại cho đúng. Cô có quà: chọn ba túi to hay tám túi nhỏ?"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Túi to chắc nhiều kẹo hơn! Cháu lấy ba túi to ạ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã! Mỗi túi to có năm viên. Ba túi to, năm nhân ba bằng mười lăm.",
+     "phepTinh": "5 × 3 = 15"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Túi nhỏ chỉ hai viên, nhưng có tới tám túi. Hai nhân tám bằng mười sáu!",
+     "phepTinh": "2 × 8 = 16"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Mười sáu nhiều hơn mười lăm một viên. Túi nhỏ hơn mà được nhiều kẹo hơn!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đúng rồi. Phải tính cả số túi lẫn số kẹo mỗi túi rồi mới chọn, con nhé."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Cháu chọn tám túi nhỏ ạ! Tối nay cháu chia kẹo cho cả lớp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, hôm nay ba lần chọn, lần nào cũng phải tính trước mới chọn đúng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối Trung thu, lớp Cốm phá cỗ. Catrat thắp bốn ngôi sao trên xe đèn."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Mỗi tổ một đèn sao, ai cũng có bánh nướng. Giao hàng giỏi lắm, các con!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Kẹo của tớ đây! Mỗi tổ hai túi nhỏ, mỗi túi hai viên kẹo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi tổ bốn viên, có bốn tổ. Bốn nhân bốn bằng mười sáu, vừa hết kẹo!",
+     "phepTinh": "4 × 4 = 16"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hôm nay mình chọn hộp hồng, trả đúng ba mươi tư xu, chọn túi nhỏ. Tính trước rồi mới chọn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn kìa! Bốn ngôi sao trên xe sáng như trăng rằm."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ về vở ô li đây. Trung thu vui nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả lớp vỗ tay. Catrat chia kẹo cho từng tổ, chẳng tính gian đồng nào nữa."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có năm hộp hồng, mỗi hộp hồng bốn bánh. Tất cả mấy bánh?",
+   "luaChon": [
+    "24",
+    "5",
+    "20"
+   ],
+   "dung": "20",
+   "goiY": "Bốn nhân năm.",
+   "khen": "Giỏi lắm! Bốn nhân năm bằng hai mươi."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 3 × 6 = ?",
+   "luaChon": [
+    "18",
+    "21",
+    "17"
+   ],
+   "dung": "18",
+   "goiY": "Lấy ba, sáu lần.",
+   "khen": "Đúng rồi! Ba nhân sáu bằng mười tám."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 5 × 3  ?  5 × 6",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "5 × 3 = 15. Còn 5 × 6?",
+   "khen": "Đúng rồi! 15 < 30."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 2 × ? = 16",
+   "luaChon": [
+    "8",
+    "7",
+    "9"
+   ],
+   "dung": "8",
+   "goiY": "Lấy hai mấy lần thì được mười sáu?",
+   "khen": "Đúng! Hai nhân tám bằng mười sáu."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 24?",
+   "luaChon": [
+    "4 × 7",
+    "4 × 5",
+    "4 × 6"
+   ],
+   "dung": "4 × 6",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bốn nhân sáu bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Có bốn đĩa đỏ, mỗi đĩa đỏ năm xu. Tất cả mấy xu?",
+   "luaChon": [
+    "4",
+    "25",
+    "20"
+   ],
+   "dung": "20",
+   "goiY": "Năm nhân bốn.",
+   "khen": "Giỏi lắm! Năm nhân bốn bằng hai mươi."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 2 + 2 + 2 + 2",
+   "luaChon": [
+    "4 × 4",
+    "2 × 5",
+    "2 × 4"
+   ],
+   "dung": "2 × 4",
+   "goiY": "Có mấy số hai cộng với nhau?",
+   "khen": "Đúng rồi! Lấy hai, bốn lần. Hai nhân bốn bằng tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 3 × 2 = 5",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại ba nhân hai xem nào.",
+   "khen": "Đúng là sai rồi! 3 × 2 = 6. Ba nhân hai bằng sáu."
+  },
+  {
+   "cauHoi": "Đếm thêm bốn: số tiếp theo là? 4, 8, 12, ?",
+   "luaChon": [
+    "17",
+    "16",
+    "20"
+   ],
+   "dung": "16",
+   "goiY": "Lấy số cuối cộng thêm bốn.",
+   "khen": "Đúng rồi! Bốn nhân bốn bằng mười sáu."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 5 × ? = 35",
+   "luaChon": [
+    "8",
+    "6",
+    "7"
+   ],
+   "dung": "7",
+   "goiY": "Lấy năm mấy lần thì được ba mươi lăm?",
+   "khen": "Đúng! Năm nhân bảy bằng ba mươi lăm."
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "truyen": "visao",
+ "chuong": "vs21",
+ "so": 21,
+ "ten": "Thuyền sắt sao nổi được?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bờ sông Hàn, Đà Nẵng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vừa dán tem về những kiến trúc sư tí hon. Gió lại thổi trang Sổ Vì Sao tiếp theo bay tới bờ sông Hàn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ đây rồi! Câu hỏi là: Vì sao tàu sắt nổi được?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên sông, một chiếc tàu sắt chở đầy thùng hàng đang chạy chầm chậm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, tớ ném hòn sỏi xuống sông là nó chìm ngay. Sao tàu sắt nặng thế lại nổi?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Câu hỏi hay lắm, Nobita! Mình làm vài thí nghiệm nhỏ là hiểu ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ đoán là vì tàu biết bơi! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tàu đâu có tay chân mà bơi được!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu chở bao nhiêu là thùng hàng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang này ghi câu hỏi của Nobita đấy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ném sỏi mãi mà chưa hòn nào nổi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bàn thử bên bờ kè",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy ra một bể nước nhỏ, đặt lên bờ kè."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình thả thử một khúc gỗ, một chai nhựa rỗng và một viên sỏi nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khúc gỗ nổi. Chai rỗng nổi. Viên sỏi chìm thẳng xuống đáy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khúc gỗ to hơn và nặng hơn viên sỏi, thế mà vẫn nổi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Chỉ nhìn to nhỏ hay nặng nhẹ thì chưa biết vật nổi hay chìm đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước luôn đẩy vật lên, còn sức nặng của vật kéo vật xuống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước đẩy thắng thì vật nổi, sức nặng thắng thì vật chìm, phải không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chính xác! Nobita giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Viên sỏi nằm im dưới đáy rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khúc gỗ dập dềnh như chú vịt con!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bể nước có thước đo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon thả một chiếc thuyền gỗ đồ chơi vào bể có thước đo."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm nhìn vạch nước trên thước nhé. Giờ mình chất hàng lên thuyền."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thuyền lún sâu hơn, mà nước trong bể lại dâng lên!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vật thả xuống chiếm chỗ của nước, nên nước phải dâng lên nhường chỗ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thuyền càng nặng càng lún sâu, chiếm chỗ càng nhiều nước, nên nước đẩy lên càng mạnh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống lúc tớ ngồi vào bồn tắm, nước dâng lên tràn cả ra ngoài!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ha ha, Nobita chiếm chỗ nhiều nước quá! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vạch nước nhích lên rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bồn tắm nhà tớ hay bị tràn lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cục đất nặn và tàu ngầm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon đưa cho Cốm một cục đất nặn. Cốm vo tròn rồi thả xuống bể."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cục đất chìm nghỉm rồi, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giờ Cốm nặn cục đất ấy thành một chiếc thuyền mỏng, lòng rỗng thử xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vẫn là cục đất ấy, nặn thành thuyền rỗng thì nổi bồng bềnh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thuyền đất chở được cả bốn hạt đậu mà vẫn nổi kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thuyền rỗng chiếm chỗ nhiều nước hơn, nên nước đẩy lên mạnh hơn. Tàu sắt cũng có khoang rỗng như thế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn tàu ngầm thì bơm nước vào khoang để nặng thêm và lặn xuống…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "…rồi đẩy nước ra ngoài để nhẹ đi và nổi lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tàu ngầm lặn rồi lại nổi, giỏi như cá! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thuyền đất nặn của tớ nổi rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khoang đầy nước thì tàu ngầm lặn xuống đấy."
+    }
+   ],
+   "phim": [
+    "phim/ep21-noi-chim-va-nhung-chiec-thuyen.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao ra để ghi câu trả lời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc to câu ghi nhớ: \"Hình dạng giúp vật nổi.\""
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn một điều nữa: đi thuyền thì luôn mặc áo phao, kể cả khi biết bơi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ cài áo phao thật chặt, Doraemon ạ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, trang sổ tiếp theo bay về phía Vườn khinh khí cầu kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đuổi theo trang sổ nào, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thêm một tem nữa, sổ dày lên rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Áo phao màu cam, nhìn xa cũng thấy!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Làm sao cục đất nặn nổi?",
+   "luaChon": [
+    "Nặn thành chiếc thuyền",
+    "Vo thật tròn",
+    "Sơn màu đỏ"
+   ],
+   "dung": "Nặn thành chiếc thuyền",
+   "goiY": "Nhớ chiếc thuyền rỗng của Cốm.",
+   "khen": "Giỏi quá! Thuyền rỗng chiếm nhiều chỗ nước nên nổi."
+  },
+  {
+   "cauHoi": "Thả vật xuống bể, mực nước thế nào?",
+   "luaChon": [
+    "Dâng lên",
+    "Hạ xuống",
+    "Không đổi"
+   ],
+   "dung": "Dâng lên",
+   "goiY": "Vật chiếm chỗ của nước.",
+   "khen": "Đúng rồi! Nước dâng lên nhường chỗ cho vật."
+  },
+  {
+   "cauHoi": "Đi thuyền phải mặc gì?",
+   "luaChon": [
+    "Áo phao",
+    "Áo mưa",
+    "Áo len"
+   ],
+   "dung": "Áo phao",
+   "goiY": "Chiếc áo màu cam giúp nổi.",
+   "khen": "Đúng! Đi thuyền luôn mặc áo phao."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Nổi và chìm!"
+}

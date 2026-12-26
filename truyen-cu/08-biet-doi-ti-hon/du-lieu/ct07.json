@@ -1,0 +1,339 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct07",
+ "so": 7,
+ "ten": "Nhà Máy Ruột Già",
+ "ghiChuNguon": "Viện Dinh dưỡng Quốc gia (ruột già hút nước; chất xơ từ rau, trái cây, ngũ cốc cùng đủ nước giúp đi vệ sinh dễ).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "loikhuan",
+   "ten": "Bé Lợi Khuẩn"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bụng nặng trĩu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới trang trại nhà Peppa, đậu giữa ruộng rau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "George đang nhổ củ khoai lang. Nobita ngồi bệt bên bờ ruộng, mặt nhăn nhó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, hai hôm rồi tớ chưa đi vệ sinh được. Bụng tớ nặng trĩu."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Rau! Ngon lắm! Ăn đi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không thích rau lắm, George ạ. Tớ cũng quên uống nước nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem nhé! George đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi. Tớ ngáp một cái đây. Oáp…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Rau cải! Khoai lang! Ngon!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bụng tớ nặng như cục đá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ruộng rau xanh mướt!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhà máy ruột già",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Lợi Khuẩn dẫn tàu đi hết ruột non, vào một đường ống to hơn. Đó là ruột già."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Đây là nhà máy ruột già. Họ hàng nhà tớ sống ở đây đông lắm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ruột già hút bớt nước từ phần thức ăn còn thừa. Phần còn lại thành chất thải, ra ngoài khi đi vệ sinh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Những cục nâu kia nối nhau như một đoàn tàu kìa!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tàu! Tàu đi chậm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tàu! Tàu nâu!"
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Nhà máy này của họ hàng tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ruột già to hơn ruột non."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đoàn tàu bị kẹt",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đoàn tàu nâu đi chậm dần, rồi đứng im. Các toa khô cứng, chen chúc nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, sao đoàn tàu bị kẹt vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì Nobita uống ít nước, lại ăn ít rau. Toa tàu khô và cứng, nên khó đi."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Tớ cũng đói lắm! Tớ thích ăn chất xơ trong rau mà Nobita không ăn."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Rau! Cần rau!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "George nói đúng rồi! Mình gọi Nobita thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Toa khô quá nên bị kẹt."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Bụng tớ đói meo rồi!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Rau! Rau!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chổi chất xơ",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu uống một cốc nước to, rồi ăn rau và khoai lang với George nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ uống nước đây. Ơ, khoai lang luộc ngọt ghê!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước chảy về như một dòng suối. Theo sau là những sợi xanh mềm, xếp thành chiếc chổi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là chất xơ trong rau và khoai. Chất xơ với nước làm toa tàu mềm ra, đi dễ hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chổi chất xơ quét nhẹ. Đoàn tàu nâu lăn bánh trở lại, chạy đều đều."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! No rồi! Giờ tớ làm việc chăm chỉ đây!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tàu chạy rồi! Hoan hô!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chổi chất xơ quét nhẹ nhàng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ uống hết cốc nước rồi!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Hoan hô! Hoan hô!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nhẹ cả bụng",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi ngày nhớ uống đủ nước, ăn rau và trái cây. Muốn đi vệ sinh thì đi ngay, đừng nhịn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ nhớ rồi! Nước và rau là bạn của ruột già."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại giữa ruộng rau. Nobita chạy vội vào nhà vệ sinh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhẹ cả bụng rồi! Cảm ơn George! Mai tớ lại sang ăn khoai lang nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Uống đủ nước, ăn rau mỗi ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Họ hàng tớ cảm ơn cậu đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hết giờ rồi!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Mai! Khoai lang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ruột già hút gì?",
+   "luaChon": [
+    "Nước",
+    "Không khí",
+    "Ánh sáng"
+   ],
+   "dung": "Nước",
+   "goiY": "Hút từ phần thức ăn còn thừa.",
+   "khen": "Đúng rồi! Ruột già hút bớt nước."
+  },
+  {
+   "cauHoi": "Muốn đi vệ sinh dễ, em làm gì?",
+   "luaChon": [
+    "Uống nước, ăn rau",
+    "Nhịn đi vệ sinh",
+    "Ăn nhiều kẹo"
+   ],
+   "dung": "Uống nước, ăn rau",
+   "goiY": "Chổi chất xơ cần thêm nước.",
+   "khen": "Giỏi quá! Nước và rau giúp ruột già."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ruột già!"
+}

@@ -1,0 +1,128 @@
+{
+ "ma": "cuuchia",
+ "ten": "Cốm và Dẻo: Bảng Chia Cười Lăn Lộn",
+ "tenNgan": "Dẻo và Bảng Chia",
+ "bieuTuong": "➗",
+ "mau": "#e0822f",
+ "chuong": [
+  {
+   "ma": "cd01",
+   "so": 1,
+   "ten": "Vua Tí Hon chia cho một",
+   "soTrang": 5,
+   "soCau": 67
+  },
+  {
+   "ma": "cd02",
+   "so": 2,
+   "ten": "Phiên tòa chia đôi",
+   "soTrang": 5,
+   "soCau": 81
+  },
+  {
+   "ma": "cd03",
+   "so": 3,
+   "ten": "Ba chàng ngự lâm Dẻo",
+   "soTrang": 5,
+   "soCau": 79
+  },
+  {
+   "ma": "cd04",
+   "so": 4,
+   "ten": "Vua đầu bếp tí hon",
+   "soTrang": 5,
+   "soCau": 81
+  },
+  {
+   "ma": "cd05",
+   "so": 5,
+   "ten": "Cửa hàng của Bé Dẻo",
+   "soTrang": 5,
+   "soCau": 82
+  },
+  {
+   "ma": "cd06",
+   "so": 6,
+   "ten": "Cứu trứng ngày bão",
+   "soTrang": 5,
+   "soCau": 91
+  },
+  {
+   "ma": "cd07",
+   "so": 7,
+   "ten": "Nhật ký Trại Sinh Tồn",
+   "soTrang": 5,
+   "soCau": 90
+  },
+  {
+   "ma": "cd08",
+   "so": 8,
+   "ten": "Tiệm Giặt Tám Tay",
+   "soTrang": 5,
+   "soCau": 93
+  },
+  {
+   "ma": "cd09",
+   "so": 9,
+   "ten": "Chìa Khóa Tí Hon",
+   "soTrang": 5,
+   "soCau": 92
+  },
+  {
+   "ma": "cd10",
+   "so": 10,
+   "ten": "Tàu Mười Lên Mặt Trăng",
+   "soTrang": 5,
+   "soCau": 95
+  },
+  {
+   "ma": "cd11",
+   "so": 11,
+   "ten": "Quái Vật Ăn Kẹo",
+   "soTrang": 5,
+   "soCau": 107
+  },
+  {
+   "ma": "cd12",
+   "so": 12,
+   "ten": "Tiệc Ghế Âm Nhạc",
+   "soTrang": 5,
+   "soCau": 105
+  },
+  {
+   "ma": "cd13",
+   "so": 13,
+   "ten": "Tàu Tích Tắc Ngược Thời Gian",
+   "soTrang": 5,
+   "soCau": 103
+  },
+  {
+   "ma": "cd14",
+   "so": 14,
+   "ten": "Đêm Thời Trang Dẻo",
+   "soTrang": 5,
+   "soCau": 112
+  },
+  {
+   "ma": "cd15",
+   "so": 15,
+   "ten": "Ba Chú Gấu Dẻo",
+   "soTrang": 5,
+   "soCau": 108
+  },
+  {
+   "ma": "cd16",
+   "so": 16,
+   "ten": "Siêu Đố Chia",
+   "soTrang": 5,
+   "soCau": 137
+  },
+  {
+   "ma": "cd17",
+   "so": 17,
+   "ten": "Rước Đèn Chia Vương Miện",
+   "soTrang": 5,
+   "soCau": 126
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc15",
+ "so": 15,
+ "ten": "Gương thần nhân đôi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "deo2",
+   "ten": "Dẻo bản sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nửa đêm nay, lâu đài của Gabby mở Dạ hội Trăng. Cốm và Pandy đến sớm để phụ trang trí."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên sàn rung rinh. Bộp! Dẻo rơi ra, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dạ hội hả? Cho tớ chơi với! Mà cái gương to trong góc kia đang ngáy à?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đó là Gương Thần nhà tớ. Ai gọi \"Gương ơi, nhân đôi!\" thì thứ trước gương được gấp đôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương mở mắt, vươn vai một cái thật dài, rồi lạch bạch đứng thẳng lên."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhưng nhớ luật nhé: gương nhân đôi xong, phải nói đúng tổng mới. Không nói, gương cứ nhân đôi mãi!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nhân đôi mãi càng sướng! Tớ muốn bánh gấp đôi, quà gấp đôi, cái gì cũng gấp đôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, sảnh có ba giá nến, mỗi giá tám cốc. Nhưng mỗi giá mới có hai cây nến."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nến chưa đủ thì sảnh tối om. Mình nhờ Gương Thần giúp nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đếm nến trước đã. Ba giá, mỗi giá hai cây. Hai nhân ba bằng sáu.",
+     "phepTinh": "2 × 3 = 6"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Tớ vẫy tay nè. Gương ơi, nhân đôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lóe! Mỗi giá mọc thêm hai cây nến sáng. Gương nheo mắt hỏi: \"Bao nhiêu cây? Nói mau!\""
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đừng nói! Cứ để gương nhân đôi tiếp cho thật nhiều!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không được đâu! Sáu cây gấp đôi là sáu cộng sáu, mười hai cây.",
+     "phepTinh": "6 + 6 = 12"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mỗi giá giờ bốn cây. Bốn nhân ba bằng mười hai. Bảng bốn gấp đôi bảng hai!",
+     "phepTinh": "4 × 3 = 12"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương sáng lên rồi đứng im: đúng tổng rồi! Nhưng mỗi giá vẫn còn bốn cốc trống."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhân đôi thêm một lần nữa đi, Dẻo!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gương ơi, nhân đôi! Lần này cho đầy luôn nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười hai cây gấp đôi là mười hai cộng mười hai, hai mươi tư cây.",
+     "phepTinh": "12 + 12 = 24"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mỗi giá tám cây. Tám nhân ba bằng hai mươi tư. Sảnh sáng rực rồi!",
+     "phepTinh": "8 × 3 = 24"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bậc dưới bốn cây, bậc trên bốn cây. Tám nhân ba bằng bốn nhân ba cộng bốn nhân ba.",
+     "phepTinh": "8 × 3 = 4 × 3 + 4 × 3"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương gật gù sáng lên. Gabby dẫn cả nhóm xuống bếp bánh, Gương Thần lạch bạch đi theo."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bếp có năm chiếc bánh kem dâu. Mỗi bánh cắt tám miếng, nhưng chỉ có hai quả dâu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Khách nào cũng muốn miếng bánh có dâu. Mỗi miếng phải có một quả cơ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm bánh, mỗi bánh hai quả. Hai nhân năm bằng mười. Còn thiếu nhiều lắm.",
+     "phepTinh": "2 × 5 = 10"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Dễ ợt! Gương ơi, nhân đôi ba lần liền! Dâu chất cao như núi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan! Nhân đôi từng lần thôi. Mỗi bánh chỉ cần tám quả, nhiều quá là dâu lăn hết."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gương ơi, nhân đôi! Một lần thôi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lóe! Dâu nhảy lên bánh thành hình chữ thập. Gương nheo mắt chờ người nói tổng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mười quả gấp đôi là mười cộng mười, hai mươi quả.",
+     "phepTinh": "10 + 10 = 20"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi bánh bốn quả. Bốn nhân năm bằng hai mươi. Mới đủ một nửa số miếng!",
+     "phepTinh": "4 × 5 = 20"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Vậy nhân đôi hai lần nữa cho chắc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, thêm một lần là mỗi bánh tám quả. Hai lần là mười sáu quả, dâu tràn ra sàn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chỉ một lần nữa thôi, Dẻo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy há miệng định hô \"nhân đôi\". Dẻo vươn tay dài ra bịt miệng Pandy lại."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Suỵt! Gương ơi, nhân đôi! Lần cuối nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi quả gấp đôi là hai mươi cộng hai mươi, bốn mươi quả.",
+     "phepTinh": "20 + 20 = 40"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mỗi bánh tám quả. Tám nhân năm bằng bốn mươi. Miếng nào cũng có dâu!",
+     "phepTinh": "8 × 5 = 40"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ơ, vừa khít thật! Thế… nhân đôi phần bánh của tớ được không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm cười vang. Gabby dẫn mọi người sang phòng tiệc, nơi ban nhạc đồ chơi đang chờ."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phòng tiệc có bảy chiếc đàn gõ đồ chơi. Nhưng mỗi đàn chỉ còn hai thanh, các thanh khác lạc đâu mất."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đàn phải đủ tám thanh mới chơi được bài Dạ hội Trăng. Cứu tớ với!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ đếm trước: bảy đàn, mỗi đàn hai thanh. Hai nhân bảy bằng mười bốn.",
+     "phepTinh": "2 × 7 = 14"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gương ơi, nhân đôi!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Mười bốn gấp đôi là mười bốn cộng mười bốn, hai mươi tám! Tớ tính được rồi nè!",
+     "phepTinh": "14 + 14 = 28"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giỏi quá! Mỗi đàn bốn thanh. Bốn nhân bảy bằng hai mươi tám.",
+     "phepTinh": "4 × 7 = 28"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn thiếu bốn thanh mỗi đàn. Gương ơi, nhân đôi lần nữa!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hai mươi tám cộng hai mươi tám bằng năm mươi sáu thanh!",
+     "phepTinh": "28 + 28 = 56"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi đàn đủ tám thanh. Tám nhân bảy bằng năm mươi sáu.",
+     "phepTinh": "8 × 7 = 56"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nửa trái bốn thanh, nửa phải bốn thanh: tám nhân bảy bằng bốn nhân bảy cộng bốn nhân bảy.",
+     "phepTinh": "8 × 7 = 4 × 7 + 4 × 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo xoay tay như cánh quạt, bay lượn trên dãy đàn, gõ mỗi đàn trọn tám nốt."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mỗi đàn tám nốt: tám, mười sáu, hai mươi tư, ba mươi hai, bốn mươi, bốn mươi tám, năm mươi sáu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhạc vang khắp lâu đài. Đồng hồ sắp điểm nửa đêm, cả nhóm kéo về sảnh gương khiêu vũ."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nửa đêm, sảnh gương lung linh ánh nến. Dẻo đứng trước Gương Thần, ngắm nghía mãi không chán."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ôi, tớ đẹp trai quá! Mà mũi tớ… ngứa… hắt… hắt xì!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương tưởng có người gọi, lóe sáng nhân đôi. Giờ có tới hai chú Dẻo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương nheo mắt hỏi: \"Có tất cả mấy cánh tay? Nói đúng, ta mới dừng!\""
+    },
+    {
+     "ai": "deo2",
+     "ten": "Dẻo bản sao",
+     "loi": "Tớ mới là Dẻo thật! Cậu là bản sao!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Không, cậu bắt chước tớ! Ơ… hắt… hắt xì!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lóe! Bốn chú Dẻo cãi nhau ầm ĩ, chú nào cũng bảo mình mới là thật."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chết rồi! Không nói đúng số tay, gương sẽ nhân đôi thành tám chú Dẻo mất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để tớ! Nhìn hai chú đầu tiên này: mỗi chú hai tay. Hai nhân hai bằng bốn.",
+     "phepTinh": "2 × 2 = 4"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giờ gấp đôi thành bốn chú: bốn cộng bốn, tám tay. Hai nhân bốn bằng tám!",
+     "phepTinh": "2 × 4 = 8"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gương sáng lên rồi đứng im. Đúng rồi! Phép nhân đôi dừng lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chú Dẻo bản sao xoay tay như cánh quạt, bay vù trở vào trong gương."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hú hồn! Từ giờ muốn hắt xì, tớ chạy thật xa cái gương."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bảng bốn gấp đôi bảng hai, bảng tám gấp đôi bảng bốn. Quên thì nhân đôi lên!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cảm ơn các cậu! Dạ hội Trăng năm nay sáng nhất, vui nhất từ trước tới giờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, trượt vèo vào cuốn vở ô li. Hẹn gặp lại nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có mấy cây nến? 🕯️🕯️ · 🕯️🕯️ · 🕯️🕯️ · 🕯️🕯️ · 🕯️🕯️ · 🕯️🕯️",
+   "luaChon": [
+    "10",
+    "12",
+    "14"
+   ],
+   "dung": "12",
+   "goiY": "Có sáu giá, mỗi giá hai cây nến.",
+   "khen": "Đúng rồi! Hai nhân sáu bằng mười hai."
+  },
+  {
+   "cauHoi": "Chạm vào từng bánh để đếm quả dâu nhé! 🍓🍓🍓🍓 · 🍓🍓🍓🍓 · 🍓🍓🍓🍓 · 🍓🍓🍓🍓 · 🍓🍓🍓🍓",
+   "luaChon": [
+    "16",
+    "24",
+    "20"
+   ],
+   "dung": "20",
+   "goiY": "Đếm thêm bốn mỗi lần chạm.",
+   "khen": "Giỏi quá! Bốn nhân năm bằng hai mươi."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 8 × 3 = ?",
+   "luaChon": [
+    "32",
+    "23",
+    "24"
+   ],
+   "dung": "24",
+   "goiY": "Lấy tám, ba lần.",
+   "khen": "Đúng rồi! Tám nhân ba bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Mỗi giá có bốn cây nến. Gương nhân đôi một lần. Mỗi giá giờ mấy cây?",
+   "luaChon": [
+    "8",
+    "6",
+    "16"
+   ],
+   "dung": "8",
+   "goiY": "Bốn nhân hai, tức là gấp đôi bốn.",
+   "khen": "Đúng rồi! Bốn nhân hai bằng tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 24",
+   "luaChon": [
+    "5",
+    "6",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Lấy bốn mấy lần thì được hai mươi tư?",
+   "khen": "Đúng! Bốn nhân sáu bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 2 + 2 + 2 + 2",
+   "luaChon": [
+    "2 × 4",
+    "2 × 5",
+    "4 × 4"
+   ],
+   "dung": "2 × 4",
+   "goiY": "Có mấy số hai cộng với nhau?",
+   "khen": "Đúng rồi! Lấy hai, bốn lần. Hai nhân bốn bằng tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 8 × 6 = 56",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại tám nhân sáu xem nào.",
+   "khen": "Đúng là sai rồi! 8 × 6 = 48. Tám nhân sáu bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Đếm thêm tám: số tiếp theo là? 8, 16, 24, ?",
+   "luaChon": [
+    "32",
+    "40",
+    "33"
+   ],
+   "dung": "32",
+   "goiY": "Lấy số cuối cộng thêm tám.",
+   "khen": "Đúng rồi! Tám nhân bốn bằng ba mươi hai."
+  },
+  {
+   "cauHoi": "Bốn nhân bảy bằng hai mươi tám. Tám nhân bảy gấp đôi. Bằng mấy?",
+   "luaChon": [
+    "56",
+    "36",
+    "48"
+   ],
+   "dung": "56",
+   "goiY": "Hai mươi tám cộng hai mươi tám.",
+   "khen": "Giỏi lắm! Tám nhân bảy bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 36?",
+   "luaChon": [
+    "4 × 8",
+    "4 × 9",
+    "4 × 10"
+   ],
+   "dung": "4 × 9",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bốn nhân chín bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 2 × 8  ?  2 × 2",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "2 × 8 = 16. Còn 2 × 2?",
+   "khen": "Đúng rồi! 16 > 4."
+  }
+ ]
+}

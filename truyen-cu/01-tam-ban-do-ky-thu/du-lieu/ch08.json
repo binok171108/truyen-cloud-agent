@@ -1,0 +1,386 @@
+{
+ "truyen": "com",
+ "chuong": "ch08",
+ "so": 8,
+ "ten": "Đường hầm dưới biển",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Trạm Carlita, chân Tháp Xoắn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Trạm Carlita có lối xuống Hầm Kính Đại Dương."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ muốn xem cá dưới đáy biển quá!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ chở cậu đi! Nhưng hầm sâu lắm đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã! Tớ phải báo mẹ trước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con đi xem cá với Carlita nhé?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Được con. Ngồi vững, đi theo Carlita nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ! Con nhớ lời mẹ dặn rồi ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cậu nhớ mang đèn sao chưa?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có rồi! Đèn sao ở trong ba lô."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tờ giấy viết: Đi chậm thôi, cá đẹp lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim cạnh tờ giấy ghim này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi đâu cũng báo mẹ!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp! Lên xe nào!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đường hầm tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita lăn bánh vào đường hầm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Càng xuống sâu, quanh hầm càng tối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tối quá… tớ hơi sợ, Carlita ạ."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ cũng từng sợ con dốc lớn mà."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ đã qua dốc lớn rồi mà! Cậu cũng làm được."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À, tớ có mang đèn sao theo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn sao sáng lên, toả ánh vàng ấm áp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sợ thì vẫn sợ, nhưng tớ đi tiếp!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mình đi chậm thôi nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn sao từ phòng Pillow Cat đấy!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ đi chậm mà chắc!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài kính, nước biển xanh thẫm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hầm kính, đoạn có cá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Qua vách kính, một bầy cá bơi tới!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đếm nhé: một, hai, ba, bốn…"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Năm, sáu, bảy! Có bảy con cá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai bên đầu cá cứ mở ra, khép vào kìa."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Đó là mang. Cá thở bằng mang đấy."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mang lấy khí từ nước, nên cá ở mãi dưới nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá không cần ngoi lên thở như mình!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba… bảy con cá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rong biển đung đưa theo sóng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Kính rất dày, nước không vào được."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hầm kính, gần mặt nước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một bạn rùa biển bơi chầm chậm ngang qua."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, rùa bơi lên cao, đi đâu thế?"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Rùa biển thở bằng phổi, giống chúng mình."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Nên rùa phải ngoi lên mặt nước để thở."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rùa ló mũi lên mặt nước, hít một hơi dài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi rùa lặn xuống, vẫy vây chào hai bạn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào rùa! Bơi chậm mà đẹp quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Cá thở bằng mang, rùa thở bằng phổi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mặt nước lấp lánh ánh nắng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bong bóng nổi lên, lục bục!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Vòm Ngắm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuối hầm là Vòm Ngắm tròn bằng kính."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xung quanh toàn san hô đỏ và cá đủ màu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đẹp quá! Tớ quên cả sợ luôn rồi!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Thấy chưa? Dũng cảm là sợ mà vẫn bước tiếp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay hai cậu đều dũng cảm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Carlita đã chở tớ đi chậm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ con cá nhỏ dưới sóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hầm Kính Đại Dương lên bản đồ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá đỏ, cá vàng, cá xanh!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "San hô là nhà của nhiều bạn cá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Như đang đứng giữa lòng biển!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cá thở bằng gì?",
+   "luaChon": [
+    "Bằng mang",
+    "Bằng mũi",
+    "Bằng vây"
+   ],
+   "dung": "Bằng mang",
+   "goiY": "Nhớ hai bên đầu cá cứ mở ra, khép vào.",
+   "khen": "Đúng rồi! Cá thở bằng mang."
+  },
+  {
+   "cauHoi": "Vì sao rùa biển phải ngoi lên mặt nước?",
+   "luaChon": [
+    "Để thở bằng phổi",
+    "Để ăn mây",
+    "Để ngủ"
+   ],
+   "dung": "Để thở bằng phổi",
+   "goiY": "Rùa biển thở giống chúng mình đó.",
+   "khen": "Giỏi quá! Rùa thở bằng phổi."
+  },
+  {
+   "cauHoi": "Trước khi xuống hầm, Cốm làm gì?",
+   "luaChon": [
+    "Gọi báo mẹ",
+    "Ăn kem",
+    "Đi ngủ"
+   ],
+   "dung": "Gọi báo mẹ",
+   "goiY": "Lời dặn của mẹ từ chương đầu tiên!",
+   "khen": "Đúng rồi! Đi đâu cũng báo mẹ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Hầm Kính Đại Dương!"
+}

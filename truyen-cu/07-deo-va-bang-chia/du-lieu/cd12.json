@@ -1,0 +1,741 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd12",
+ "so": 12,
+ "ten": "Tiệc Ghế Âm Nhạc",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phòng tiệc đầy bóng bay. Trên sàn, cuốn vở ô li rung lên theo nhịp: tùng, tùng, tùng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một, hai, ba! Dẻo, Dẻo em rồi Bé Dẻo bật ra khỏi trang vở, đúng từng nhịp."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Chào các cậu! Hôm nay chơi ghế âm nhạc. Ghế ở đây biết nhảy đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa vẫy tay. Mười hai chiếc ghế nhỏ chạy lạch bạch vào, xếp thành một vòng lớn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tớ làm DJ! Nhạc chạy, ghế nhảy vòng quanh. Nhạc tắt, tớ hô số nào, ghế xếp vòng bấy nhiêu ghế!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo bấm nút loa. Nhạc vang lên, mười hai chiếc ghế nhảy lò cò quanh vòng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị DJ ơi, cho em vòng to nhất nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc tắt. Bé Dẻo hô: “Vòng ba!” Ghế nhảy vèo, thành từng vòng ba ghế trên thảm màu."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vòng này một, hai, ba ghế. Vòng nào cũng ba ghế!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười hai ghế, mỗi vòng ba ghế. Có mấy vòng?",
+     "phepTinh": "12 : 3 = ?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn vòng! Mười hai chia ba bằng bốn!",
+     "phepTinh": "12 : 3 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vòng nào cũng ba ghế à? Thế thì chẳng có vòng to hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kính coong! Pillow tới muộn, ngáp một cái thật dài."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Chào cả nhà… Cho tớ chơi với. Nhưng tớ hơi buồn ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc lại vang. Thảm màu biến mất, ghế ùa về vòng lớn, nhảy lò cò."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc tắt. “Vòng bốn!” Ghế nhảy vèo thành từng vòng bốn ghế. Pillow đứng ngủ gật luôn."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Vẫn mười hai ghế, giờ mỗi vòng bốn ghế. Mấy vòng?",
+     "phepTinh": "12 : 4 = ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba vòng! Mười hai chia bốn bằng ba!",
+     "phepTinh": "12 : 4 = 3"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lạ chưa! Vòng ba ghế thì có bốn vòng, vòng bốn ghế thì có ba vòng. Đổi chỗ!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Ơ… nhạc tắt rồi à? Tới lượt tớ chưa?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Ra sân cát thôi! Ở đó có trò bốc thẻ, và nhiều ghế hơn nữa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sân cát đầy nắng. Peppa tung ra hai tấm thảm, một đỏ một xanh. Dẻo đặt hộp thẻ xuống cát."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Trò bốc thẻ! Đội Đỏ và đội Xanh. Hai mươi thẻ chia đều cho hai đội."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ chia! Tớ xoay như vòi tưới cây, búng lần lượt mỗi đội một thẻ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi thẻ, hai đội. Mỗi đội mấy thẻ?",
+     "phepTinh": "20 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vặn người như cái khăn rồi xoay tít. Vèo, vèo! Thẻ bay lần lượt: đỏ, xanh, đỏ, xanh…"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Thảm đỏ mười thẻ. Hai mươi chia hai bằng mười!",
+     "phepTinh": "20 : 2 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh ơi, xấp thẻ đội em có to hơn không?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chia lần lượt thì bằng nhau, em ạ. Ối… chóng mặt quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chơi xong, Peppa thu thẻ. Pillow đứng ngủ gật. Còn năm bạn chơi tiếp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa tung ra năm tấm thảm. Dẻo nạp hai mươi lăm thẻ vào hộp."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi lăm thẻ, năm bạn. Mỗi bạn mấy thẻ?",
+     "phepTinh": "25 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo xoay tít, búng thẻ: thảm một, hai, ba, bốn, năm, rồi lại từ đầu…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xoay tiếp, búng tiếp, đến khi hộp thẻ trống trơn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi thảm năm thẻ. Hai mươi lăm chia năm bằng năm!",
+     "phepTinh": "25 : 5 = 5"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Dẻo quay như con quay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa thu thẻ. Pillow choàng tỉnh, dụi mắt."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tớ thức rồi! Cho tớ chơi với. Cả thảy sáu bạn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa tung ra sáu tấm thảm. Dẻo nạp ba mươi sáu thẻ vào hộp."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Ba mươi sáu thẻ, sáu bạn. Mỗi bạn mấy thẻ?",
+     "phepTinh": "36 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vèo, vèo, vèo! Dẻo xoay tít, thẻ bay khắp sáu tấm thảm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thêm một vòng xoay nữa. Hộp thẻ trống trơn, mắt Dẻo quay mòng mòng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi thảm sáu thẻ. Ba mươi sáu chia sáu bằng sáu!",
+     "phepTinh": "36 : 6 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thảm nào cũng sáu thẻ. Lại bằng nhau rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Giờ chơi ghế âm nhạc vòng lớn! Hai mươi tư chiếc ghế đang chờ ở góc sân!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Góc sân cát. Peppa vẫy tay: hai mươi tư chiếc ghế chạy lạch bạch ra, xếp thành vòng thật lớn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "DJ vào việc! Nhạc nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ghế nhảy lò cò quanh vòng lớn. Cả nhóm lắc lư theo nhạc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc tắt. Bé Dẻo hô: “Vòng sáu!” Ghế nhảy vèo thành từng vòng sáu ghế."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vòng này một, hai, ba, bốn, năm, sáu ghế!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi tư ghế, mỗi vòng sáu ghế. Mấy vòng?",
+     "phepTinh": "24 : 6 = ?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bốn vòng! Hai mươi tư chia sáu bằng bốn!",
+     "phepTinh": "24 : 6 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vòng nào cũng sáu ghế, chẳng có vòng to hơn. Thôi, em chơi trốn tìm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc lại vang. Ghế ùa về vòng lớn. Dẻo em nhảy tưng tưng giữa đám ghế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Nhạc tắt. “Vòng bốn!” Ghế nhảy vèo thành từng vòng bốn ghế. Ơ… Dẻo em đâu rồi?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dẻo em biến mất rồi! Để tớ xoay người nhìn khắp sân."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Chắc em ấy… cũng đi ngủ như tớ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kìa! Sau một chiếc ghế, hai lọn tóc lò xo nhỏ thò lên, rung rinh."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Ghế này mọc tóc kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, gõ cốc vào ghế. Ghế nảy lên, Dẻo em dẹp lép lăn ra rồi phồng lại!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hì hì! Em bé nhất, nên chui vừa gầm ghế!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ghế vẫn nằm nguyên trong vòng. Mỗi vòng bốn ghế. Mấy vòng?",
+     "phepTinh": "24 : 4 = ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu vòng! Hai mươi tư chia bốn bằng sáu!",
+     "phepTinh": "24 : 4 = 6"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vòng sáu ghế thì bốn vòng, vòng bốn ghế thì sáu vòng. Lại đổi chỗ!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Chơi mệt rồi. Vào bếp ăn bánh vòng thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bếp, Peppa đổ mười tám chiếc bánh vòng vào hộp. Sáu bạn đứng chờ, bụng réo ùng ục."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Mỗi bạn một khay, khay nào cũng bằng nhau. Không thừa khay nào nhé!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Peppa ơi, mỗi khay hai cái đi! Em thích có đôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười tám cái, mỗi khay hai cái. Được mấy khay?",
+     "phepTinh": "18 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa xếp thử: mỗi khay hai cái. Một, hai, ba, bốn, năm khay…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "…thêm bốn khay nữa. Hộp hết bánh."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chín khay. Mười tám chia hai bằng chín!",
+     "phepTinh": "18 : 2 = 9"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Chín khay mà chỉ có sáu bạn. Ba khay chẳng ai ăn…"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Không vừa rồi. Thử mỗi khay ba cái xem!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa dồn hết bánh về hộp, cất khay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười tám cái, mỗi khay ba cái. Được mấy khay?",
+     "phepTinh": "18 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa xếp lại: mỗi khay ba cái, từng khay một, đến khi hộp hết."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Sáu khay, vừa sáu bạn! Mười tám chia ba bằng sáu!",
+     "phepTinh": "18 : 3 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Peppa ơi, khay của em có to hơn không ạ?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Khay nào cũng ba cái, em ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm ăn sạch. Peppa đổ thêm ba mươi chiếc bánh vòng nhỏ vào hộp."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lần này để tớ! Mỗi khay ba cái, như lúc nãy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba mươi cái, mỗi khay ba cái. Được mấy khay?",
+     "phepTinh": "30 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa xếp: mỗi khay ba cái. Một, hai, ba, bốn, năm khay…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "…rồi năm khay nữa. Hộp hết, khay xếp kín cả hàng."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Mười khay. Ba mươi chia ba bằng mười!",
+     "phepTinh": "30 : 3 = 10"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười khay mà chỉ có sáu bạn. Lần này nhiều khay quá!"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Oáp… Mỗi khay năm cái đi. Năm, mười, mười lăm…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa dồn hết bánh về hộp, cất khay."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba mươi cái, mỗi khay năm cái. Được mấy khay?",
+     "phepTinh": "30 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa xếp lại: mỗi khay năm cái, thành một vòng tròn nhỏ."
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Sáu khay, vừa sáu bạn! Ba mươi chia năm bằng sáu!",
+     "phepTinh": "30 : 5 = 6"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ụt ịt! Pillow ngủ nhiều mà tính giỏi ghê!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ăn xong, Peppa và Pillow chào ra về. Cả nhóm vẫy tay tạm biệt."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiệc tan, khách đã về. Cốm và ba bạn Dẻo quay lại phòng tiệc đầy bóng bay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả buổi tiệc lên bảng: chia hai, ba, bốn, năm, sáu!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hai mươi chia hai bằng mười. Phép nào cũng chia hết!",
+     "phepTinh": "20 : 2 = 10"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Vòng ba ghế: mười hai chia ba bằng bốn!",
+     "phepTinh": "12 : 3 = 4"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vòng bốn ghế: mười hai chia bốn bằng ba!",
+     "phepTinh": "12 : 4 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba nhân bốn bằng mười hai, bốn nhân ba cũng vậy. Nên số vòng và số ghế đổi chỗ được!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, hôm nay ai được phần to nhất?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Em đấy! Cả một gầm ghế cho riêng em trốn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau mình ôn bảng chia sáu đến chín, trên cỗ máy thời gian nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo hát: tùng, tùng! Dẻo em rồi Dẻo nhảy lò cò lên vở, như giành ghế, rồi biến mất."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Nhạc tắt! Ghế cuối cùng là của tớ. Tạm biệt Cốm!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có hai mươi thẻ chia đều vào hai thảm. Mỗi thảm mấy thẻ?",
+   "luaChon": [
+    "10",
+    "11",
+    "20"
+   ],
+   "dung": "10",
+   "goiY": "Chia lần lượt, mỗi thảm một thẻ.",
+   "khen": "Giỏi lắm! Hai mươi chia hai bằng mười."
+  },
+  {
+   "cauHoi": "Có mười tám bánh, mỗi khay hai bánh. Được mấy khay?",
+   "luaChon": [
+    "10",
+    "8",
+    "9"
+   ],
+   "dung": "9",
+   "goiY": "Cứ hai bánh là một khay.",
+   "khen": "Đúng rồi! Mười tám chia hai bằng chín."
+  },
+  {
+   "cauHoi": "Có mười hai ghế, mỗi vòng ba ghế. Được mấy vòng?",
+   "luaChon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Cứ ba ghế là một vòng.",
+   "khen": "Đúng rồi! Mười hai chia ba bằng bốn."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 18",
+   "luaChon": [
+    "5",
+    "6",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Đếm thêm ba đến mười tám.",
+   "khen": "Đúng! Ba nhân sáu bằng mười tám, nên mười tám chia ba bằng sáu."
+  },
+  {
+   "cauHoi": "Từ ba mươi nhảy lùi, mỗi bước ba, về số không. Mấy bước?",
+   "luaChon": [
+    "10",
+    "9",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Mỗi bước bớt ba, đếm số bước.",
+   "khen": "Giỏi quá! Ba mươi chia ba bằng mười."
+  },
+  {
+   "cauHoi": "Mỗi vòng bốn ghế. Có mấy vòng?",
+   "luaChon": [
+    "4",
+    "2",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số vòng.",
+   "khen": "Đúng rồi! Mười hai chia bốn bằng ba.",
+   "hinh": {
+    "item": "🪑",
+    "each": 4,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Đúng hay sai? 24 : 4 = 6",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: bốn nhân sáu bằng mấy?",
+   "khen": "Chính xác! Hai mươi tư chia bốn bằng sáu."
+  },
+  {
+   "cauHoi": "Có hai mươi lăm thẻ chia đều vào năm thảm. Mỗi thảm mấy thẻ?",
+   "luaChon": [
+    "6",
+    "5",
+    "25"
+   ],
+   "dung": "5",
+   "goiY": "Chia lần lượt, mỗi thảm một thẻ.",
+   "khen": "Giỏi lắm! Hai mươi lăm chia năm bằng năm."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy ba mươi chia năm bằng mấy? 5 × 6 = 30",
+   "luaChon": [
+    "6",
+    "5",
+    "30"
+   ],
+   "dung": "6",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Ba mươi chia năm bằng sáu."
+  },
+  {
+   "cauHoi": "Có hai mươi tư ghế, mỗi vòng sáu ghế. Được mấy vòng?",
+   "luaChon": [
+    "5",
+    "4",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Cứ sáu ghế là một vòng.",
+   "khen": "Đúng rồi! Hai mươi tư chia sáu bằng bốn."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 36 : 6 = ?",
+   "luaChon": [
+    "7",
+    "5",
+    "6"
+   ],
+   "dung": "6",
+   "goiY": "Sáu nhân mấy thì bằng ba mươi sáu?",
+   "khen": "Đúng rồi! Ba mươi sáu chia sáu bằng sáu."
+  }
+ ]
+}

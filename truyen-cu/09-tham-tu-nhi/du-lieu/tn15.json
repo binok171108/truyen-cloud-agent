@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn15",
+ "so": 15,
+ "ten": "Chiếc Thang Máy Đột Ngột Dừng",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Technical Safety BC \"Stuck in an Elevator? 3 Things You Must Know\" https://blog.technicalsafetybc.ca/stuck-elevator-3-things-you-must-know (đừng hoảng; thang có chuông và điện thoại khẩn cấp; không cạy cửa, không trèo qua trần; thang kẹt có thể chạy lại bất cứ lúc nào; thường vài phút là cửa mở); Safety+Health Magazine (theo Elevator Escalator Safety Foundation) \"The do's and don'ts of elevator safety\" https://www.safetyandhealthmagazine.com/articles/16645-the-dos-and-donts-of-elevator-safety (bình tĩnh; bấm nút báo động hoặc nút liên lạc khẩn cấp; ở yên trong thang, không cạy cửa; chờ hướng dẫn; đứng sát vách, xa cửa; không đùa nghịch trong thang); Safety+Health \"Safe T Boy and Safe T Girl share elevator/escalator tips\" https://www.safetyandhealthmagazine.com/articles/13175-safe-t-boy-and-safe-t-girl-share-elevatorescalator-tips (cửa vẫn đóng thì bấm nút báo động và chờ). Ba bạn đi cùng nhau, có chú trực trả lời qua loa; cuối chương Doozie kể lại với ba mẹ.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "loa",
+   "ten": "Chú trực"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Thang máy khựng lại",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Tư, Doozie mời Cốm và Gabby sang Nhà Doozie chơi."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Mình đi thang máy lên Đảo Âm Nhạc nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie bấm nút hình nốt nhạc. Thang máy đi lên êm êm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng thang máy khựng lại. Cửa vẫn đóng, thang không đi nữa."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ơ… thang máy dừng rồi! Tớ sợ quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: thang máy dừng giữa chừng! Mình phải làm gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trước tiên, mình bình tĩnh đã. Đứng yên, hít thở thật chậm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảng nút có nhiều hình đảo."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thang dừng rồi…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bình tĩnh, hít thở chậm."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nút chuông vàng",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Để tớ soi bảng nút! Đây rồi, nút có hình cái chuông vàng."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Doozie ơi, đúng nút này không?"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Đúng rồi! Nút chuông báo động. Ba mẹ tớ dặn: thang dừng thì bấm nút này."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie bấm nút chuông. Reng reng! Đèn nhỏ cạnh loa sáng lên."
+    },
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Chú trực đây. Chú nghe thấy rồi. Các cháu có ai đau không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, bọn cháu không sao ạ. Thang dừng mà cửa không mở ạ."
+    },
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Các cháu đứng yên chờ nhé. Chú gọi thợ đến ngay."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Reng reng! Nút chuông báo động."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Thang dừng thì bấm chuông."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nói vào loa",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bao giờ thợ đến ạ? Cháu muốn ra ngoài ngay."
+    },
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Thợ đang tới rồi. Thường chỉ vài phút là cửa mở thôi. Cháu yên tâm nhé."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Gabby ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ vẫn hơi sợ. Nhưng có hai cậu ở đây, tớ đỡ sợ rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đứng sát vách, xa cửa ra một chút nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn đứng sát vách, nắm tay nhau, cùng hít vào, thở ra thật chậm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ở cùng nhau, bình tĩnh chờ là giỏi lắm rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Chú vẫn ở đây với các cháu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Có các cậu, tớ đỡ sợ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình ở cùng nhau!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Không cạy cửa, không nhảy",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chờ lâu quá! Hay mình cạy cửa ra đi?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không được đâu. Thang có thể chạy lại bất cứ lúc nào. Cạy cửa rất nguy hiểm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thế mình nhảy thật mạnh cho thang chạy nhé?"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Không nhảy đâu. Đùa nghịch trong thang máy rất nguy hiểm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby gật đầu. Ba bạn lại đứng yên, kiên nhẫn chờ."
+    },
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Các cháu giỏi lắm. Đứng yên chờ là đúng rồi. Thợ tới nơi rồi đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên ngoài có tiếng lạch cạch khe khẽ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không cạy cửa nhé."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Không nhảy trong thang máy."
+    },
+    {
+     "ai": "loa",
+     "ten": "Chú trực",
+     "loi": "Đứng yên chờ là đúng rồi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cửa mở rồi!",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thang máy lại đi lên êm êm. Cửa mở ra ở Đảo Âm Nhạc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn bước ra, nói lời cảm ơn chú trực và chú thợ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Phù! Tớ hết sợ rồi. Mình đã làm đúng hết!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Bình tĩnh, bấm chuông, nói vào loa, đứng yên chờ. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tối nay tớ sẽ kể với ba mẹ chuyện hôm nay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Thang dừng thì bấm chuông, đứng yên chờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Quán mì Bác Tanaka."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ hết sợ rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Về nhà tớ kể ba mẹ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Bấm chuông, đứng yên chờ!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thang máy dừng, con bấm nút nào?",
+   "luaChon": [
+    "Nút chuông",
+    "Bấm mọi nút",
+    "Không bấm gì"
+   ],
+   "dung": "Nút chuông",
+   "goiY": "Kính Lúp soi thấy gì?",
+   "khen": "Đúng rồi! Bấm nút chuông báo động."
+  },
+  {
+   "cauHoi": "Chờ thợ tới, con làm gì?",
+   "luaChon": [
+    "Đứng yên chờ",
+    "Cạy cửa",
+    "Nhảy thật mạnh"
+   ],
+   "dung": "Đứng yên chờ",
+   "goiY": "Cốm đã nói gì?",
+   "khen": "Giỏi quá! Bình tĩnh, đứng yên chờ."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Thang Máy!"
+}

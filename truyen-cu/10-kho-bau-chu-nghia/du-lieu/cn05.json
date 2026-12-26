@@ -1,0 +1,398 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn05",
+ "so": 5,
+ "ten": "Đi Một Ngày Đàng, Học Một Sàng Khôn",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Đi một ngày đàng, học một sàng khôn': đi nhiều, xem nhiều thì học được nhiều điều. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Cốm luôn đi cùng Ba.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Làng đá chân núi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ năm rơi xuống làng đá dưới chân Ngũ Hành Sơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hôm nay Ba dẫn Cốm và Shizuka đi chơi xa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đi một đoạn đường, mình sẽ thấy nhiều điều mới."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ mang sổ nhỏ để vẽ lại nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dọc đường có đồ vật lấp lánh kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cùng đi xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tượng rùa khắc từ đá núi."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ vẽ lại hết!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vườn gốm, rổ đan",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Làng đá có tượng đá, vườn gốm và đường mòn nhỏ."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bình gốm này vẽ sóng nước đẹp quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Người thợ nặn bằng đất rồi nung lên đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, rổ này đan bằng nan tre ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi. Đi nhiều mới biết nhiều thứ."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mỗi thứ xem được là một hạt khôn đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng nước vẽ tay đó!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nan tre đan khít lắm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Năm hạt khôn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm vật lấp lánh nằm dọc con đường mòn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chạm từng vật xem nó kể gì nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm hạt khôn đã đủ. Cả sàng đầy ắp."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Con thấy không, đi một ngày học được nhiều."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ vẽ vào sổ hết rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giỏi quá, đủ một sàng khôn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bình gốm nặn từ đất sét."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rổ đan từ nan tre."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tượng rùa khắc từ đá núi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quạt giấy xếp trên nan tre."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đèn lồng sáng cả đêm hội."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "tapn",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm từng vật xem nó kể gì!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm vào vật lấp lánh nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Còn vật nào chưa chạm?"
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đủ năm hạt khôn rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Kể lại điều mới",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay con học được gì nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con học được bình gốm làm từ đất sét ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Kể lại thì nhớ lâu hơn đó."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ nghe thích quá!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mỗi ngày kể một điều mới nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm kể giỏi ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Một điều mới mỗi ngày."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Kể lại thì nhớ lâu."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ năm mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm hạt đã về. Còn hai mươi lăm hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm đi một đoạn đường, học bao điều hay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới công viên, dưới gốc cây lớn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có năm lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Năm hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi lăm hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Đi một ngày đàng, học một sàng ___",
+     "oTrong": [
+      {
+       "the": [
+        "khôn",
+        "gạo",
+        "cát"
+       ],
+       "dung": "khôn"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đi nhiều học được điều gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Đi nhiều, xem nhiều thì sao?",
+   "luaChon": [
+    "Học được nhiều",
+    "Chẳng học được",
+    "Mệt hơn"
+   ],
+   "dung": "Học được nhiều",
+   "goiY": "Một sàng gì nhỉ?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Tối về, Cốm làm gì?",
+   "luaChon": [
+    "Kể lại điều mới",
+    "Đi ngủ ngay",
+    "Quên hết"
+   ],
+   "dung": "Kể lại điều mới",
+   "goiY": "Mẹ hỏi Cốm điều gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Đi một ngày đàng, học một sàng khôn!"
+}

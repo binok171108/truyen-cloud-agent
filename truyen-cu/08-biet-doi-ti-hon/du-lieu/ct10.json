@@ -1,0 +1,320 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct10",
+ "so": 10,
+ "ten": "Cao Tốc Hồng Cầu",
+ "ghiChuNguon": "KidsHealth \"Blood\" (hồng cầu chở ôxi từ phổi đi khắp cơ thể; cơ thể cần sắt để làm hồng cầu; sắt có trong thịt, trứng, rau xanh đậm, đậu).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Leo bậc đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay xa tít tới Đà Nẵng, đậu trên bậc đá Ngũ Hành Sơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo leo bậc đá thoăn thoắt, người co giãn như sợi dây chun. Nobita leo được mấy bậc đã phải ngồi xuống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phù… Dẻo ơi, đợi tớ với! Mấy hôm nay tớ hay mệt, lại lười ăn nữa."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cậu ăn gì mà mệt thế? Tớ sáng nào cũng ăn trứng với rau đấy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ thích ăn bim bim thôi, bỏ cả thịt lẫn rau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem máu của Nobita nhé! Dẻo đi cùng không?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đi chứ! Tớ thích phiêu lưu nhất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bậc đá cao, leo vui lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chân tớ mỏi rã rời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Núi đá đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đường cao tốc màu hồng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu chui vào một đường ống, hoà vào dòng chảy ào ào. Đây là mạch máu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mạch máu giống đường cao tốc, chạy khắp cơ thể. Tim bơm máu chạy trên đường này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, những chiếc bánh rán màu đỏ đang chạy kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là hồng cầu. Giữa lõm xuống như chiếc đĩa, để chở hàng cho dễ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hồng cầu cũng dẻo như tớ, chui qua đường hẹp được luôn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồng cầu lăn bánh trên cao tốc!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ co giãn giỏi nhất nhà!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu chạy cùng dòng máu."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chở bóng ôxi",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, hồng cầu chở hàng gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồng cầu chở ôxi, như những quả bóng xanh nhỏ. Ôxi lấy từ không khí mình hít vào phổi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hồng cầu đưa ôxi tới chân, tay, tim và não. Có ôxi, cơ thể mới có sức chạy nhảy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng hồng cầu này chỉ chở được ít bóng thôi. Hồng cầu cũng thưa quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Sao Ước. Ít hồng cầu, ít ôxi, nên Nobita leo vài bậc đã mệt."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thế làm sao có thêm hồng cầu hả Doraemon?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bóng ôxi xanh nhẹ tênh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hồng cầu chở ôxi đi khắp nơi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ muốn chở bóng ôxi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Món ăn có sắt",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ thể cần sắt để làm hồng cầu. Sắt có trong thịt, trứng, rau xanh đậm và các loại đậu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, tối nay cậu ăn cả thịt, trứng và rau muống nhé! Bim bim để hôm khác."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ sẽ ăn đủ món mẹ nấu. Tớ muốn leo nhanh như Dẻo!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ăn đủ món mỗi ngày, cơ thể làm thêm hồng cầu mới. Nhưng phải đợi nhiều ngày đấy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ ăn trứng mỗi sáng nên tớ leo không mệt! Hì hì!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ăn ngon, ngủ đủ, hồng cầu sẽ đông vui trở lại!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thịt, trứng, rau muống, đậu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tối nay tớ ăn đủ món!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Trứng là món tớ thích nhất!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Leo từng bậc một",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên bậc đá."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Nobita ơi, hôm nay mình leo chậm thôi, mỗi lần mười bậc rồi nghỉ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Được! Từ mai tớ ăn đủ món, rồi sẽ leo lên tận đỉnh với cậu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Ăn đủ thịt, trứng, rau để có máu khoẻ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt vào rừng Sơn Trà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mười bậc, nghỉ. Mười bậc, nghỉ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Lên đỉnh núi thôi nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đỉnh núi gió mát lắm!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hồng cầu chở gì?",
+   "luaChon": [
+    "Ôxi",
+    "Cát",
+    "Nước ngọt"
+   ],
+   "dung": "Ôxi",
+   "goiY": "Như những quả bóng xanh nhỏ.",
+   "khen": "Đúng rồi! Hồng cầu chở ôxi đi khắp nơi."
+  },
+  {
+   "cauHoi": "Món nào có nhiều sắt?",
+   "luaChon": [
+    "Thịt, trứng, rau",
+    "Bim bim",
+    "Kẹo mút"
+   ],
+   "dung": "Thịt, trứng, rau",
+   "goiY": "Dẻo ăn trứng mỗi sáng.",
+   "khen": "Giỏi quá! Sắt giúp làm hồng cầu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Mạch máu!"
+}

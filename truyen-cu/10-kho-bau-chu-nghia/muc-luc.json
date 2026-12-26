@@ -1,0 +1,219 @@
+{
+ "ma": "chunghia",
+ "ten": "Cốm và Kho Báu Chữ Nghĩa",
+ "tenNgan": "Kho Báu Chữ Nghĩa",
+ "bieuTuong": "🖌️",
+ "mau": "#c0584a",
+ "chuong": [
+  {
+   "ma": "cn01",
+   "so": 1,
+   "ten": "Ếch Ngồi Đáy Giếng",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "cn02",
+   "so": 2,
+   "ten": "Có Công Mài Sắt, Có Ngày Nên Kim",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn03",
+   "so": 3,
+   "ten": "Nước Đến Chân Mới Nhảy",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn04",
+   "so": 4,
+   "ten": "Đẽo Cày Giữa Đường",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn05",
+   "so": 5,
+   "ten": "Đi Một Ngày Đàng, Học Một Sàng Khôn",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn06",
+   "so": 6,
+   "ten": "Một Cây Làm Chẳng Nên Non",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn07",
+   "so": 7,
+   "ten": "Uống Nước Nhớ Nguồn",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn08",
+   "so": 8,
+   "ten": "Học Thầy Không Tày Học Bạn",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn09",
+   "so": 9,
+   "ten": "Lửa Thử Vàng, Gian Nan Thử Sức",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn10",
+   "so": 10,
+   "ten": "Cái Khó Ló Cái Khôn",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn11",
+   "so": 11,
+   "ten": "Gần Mực Thì Đen, Gần Đèn Thì Sáng",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn12",
+   "so": 12,
+   "ten": "Ăn Quả Nhớ Kẻ Trồng Cây",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn13",
+   "so": 13,
+   "ten": "Tốt Gỗ Hơn Tốt Nước Sơn",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn14",
+   "so": 14,
+   "ten": "Lời Nói Chẳng Mất Tiền Mua",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn15",
+   "so": 15,
+   "ten": "Đứng Núi Này Trông Núi Nọ",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn16",
+   "so": 16,
+   "ten": "Há Miệng Chờ Sung",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn17",
+   "so": 17,
+   "ten": "Thất Bại Là Mẹ Thành Công",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn18",
+   "so": 18,
+   "ten": "Kiến Tha Lâu Cũng Đầy Tổ",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn19",
+   "so": 19,
+   "ten": "Tay Làm Hàm Nhai",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn20",
+   "so": 20,
+   "ten": "Khéo Ăn Thì No, Khéo Co Thì Ấm",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn21",
+   "so": 21,
+   "ten": "Lá Lành Đùm Lá Rách",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn22",
+   "so": 22,
+   "ten": "Chậm Mà Chắc",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn23",
+   "so": 23,
+   "ten": "Trăm Nghe Không Bằng Một Thấy",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn24",
+   "so": 24,
+   "ten": "Đói Cho Sạch, Rách Cho Thơm",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn25",
+   "so": 25,
+   "ten": "Mất Bò Mới Lo Làm Chuồng",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn26",
+   "so": 26,
+   "ten": "Ngựa Quen Đường Cũ",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn27",
+   "so": 27,
+   "ten": "Vẽ Đường Cho Hươu Chạy",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn28",
+   "so": 28,
+   "ten": "Lạt Mềm Buộc Chặt",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn29",
+   "so": 29,
+   "ten": "Học Ăn, Học Nói, Học Gói, Học Mở",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "cn30",
+   "so": 30,
+   "ten": "Có Chí Thì Nên",
+   "soTrang": 5,
+   "soCau": 32
+  }
+ ]
+}

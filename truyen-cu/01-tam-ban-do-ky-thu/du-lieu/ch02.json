@@ -1,0 +1,491 @@
+{
+ "truyen": "com",
+ "chuong": "ch02",
+ "so": 2,
+ "ten": "Chiếc thìa biến mất",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "catrat",
+   "ten": "CatRat"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cổng nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đi theo hướng Đông, đúng như Ba chỉ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kim đỏ chỉ Bắc. Vậy Đông ở bên phải!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kìa! Ngôi nhà có mái tai mèo hiện ra."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm ơi! Vào đây, vào đây!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Gabby! Tớ đến chơi nè!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cakey đang làm bánh mời cả nhà đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh á? Tớ thích bánh nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi thôi! Vào bếp nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "La bàn của Ba dẫn tớ tới đây."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhà tớ có tai mèo đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Leng keng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cổng nhà tớ mở rồi nè!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bếp nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bếp thơm phức mùi bánh nướng."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Ôi không! Chiếc thìa vàng đâu mất rồi?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thiếu thìa, tớ không phết kem được."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey đừng lo. Tụi mình tìm giúp nhé!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Lúc nãy thìa còn trong ngăn kéo mà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngăn kéo trống trơn. Chỉ còn vệt kem nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hình như có ai liếm kem rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phải tìm Pandy! Bạn ấy giỏi làm thám tử."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bánh sắp nguội rồi, nhanh lên nào!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Lò còn nóng, đừng chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kem dâu còn dính đây này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ô cửa sổ cao loé sáng một cái."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sảnh nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy đeo kính lúp, bước ra sảnh."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Thám tử Pandy đây! Có vụ gì nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc thìa vàng của Cakey bị mất!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Để tớ soi thử xem nào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới kính lúp, hiện ra những dấu chân nhỏ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Dấu chân dính kem! Nó đi về phía rèm."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bé xíu, có móng, lại có vệt đuôi…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đếm nhé: một, hai, ba, bốn, năm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn rón rén đi theo dấu chân."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba, bốn, năm dấu chân!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Kính lúp làm vật nhỏ trông to hơn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Suỵt! Thám tử đang làm việc."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ghế này có tai mèo đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sau tấm rèm sảnh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau tấm rèm có tiếng chóp chép, chóp chép."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai ở trong đó thế? Bọn tớ mở nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rèm kéo ra. CatRat đang ôm chiếc thìa vàng!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Không phải tớ đâu nhé!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Mép cậu còn dính kem kìa."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Ơ… tớ chỉ mượn múc chút kem thôi."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cakey đang tìm thìa khắp nơi đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "CatRat ơi, cậu trả thìa cho Cakey nhé?"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Ừ… nhưng tớ ngại lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ đi cùng cậu. Mình nói lời xin lỗi nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Kem dâu ngon lắm đó!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Thìa vàng của Cakey đây rồi!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Hết sạch kem rồi, hi hi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bếp nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "CatRat cúi đầu, hai tay đưa chiếc thìa."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Cakey ơi, tớ xin lỗi. Tớ lấy mà không hỏi."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Cảm ơn cậu đã trả lại."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Lần sau muốn mượn, cậu hỏi tớ nhé."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ hứa! Lần sau tớ sẽ hỏi trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey cầm thìa vàng, phết kem thật nhanh."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bánh dâu kem xong rồi! Ra bàn tiệc nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hỏi lễ phép thì ai cũng vui hơn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Thìa vàng phết kem mịn nhất!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Phết kem đều tay nhé!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Xin lỗi xong, tớ thấy nhẹ cả người!"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Bàn tiệc trong bếp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc bánh được cắt thành tám miếng."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Có bốn bạn ăn. Chia sao cho đều nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi bạn một miếng, rồi thêm một miếng nữa!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Vậy mỗi bạn được hai miếng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tám miếng chia bốn bạn, mỗi bạn hai miếng."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Đều nhau hết! Không ai bị thiếu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn tớ? Tớ chỉ cần một vụn bánh thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà cùng ăn, cười vang cả bếp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm bản đồ lại sáng lên lấp lánh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nét mực vẽ ngôi nhà có tai mèo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhà Gabby lên bản đồ rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba… tám miếng bánh!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Lông này không phải của tớ đâu nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai vòng kính tròn loé sáng rồi biến mất."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Bánh ngon là nhờ thìa vàng đó!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn mượn đồ của bạn, mình cần làm gì?",
+   "luaChon": [
+    "Hỏi bạn trước",
+    "Lấy luôn",
+    "Giấu đi"
+   ],
+   "dung": "Hỏi bạn trước",
+   "goiY": "Cakey dặn CatRat lần sau phải làm gì?",
+   "khen": "Đúng rồi! Muốn mượn thì hỏi trước."
+  },
+  {
+   "cauHoi": "Tám miếng bánh chia đều bốn bạn. Mỗi bạn mấy miếng?",
+   "luaChon": [
+    "Hai miếng",
+    "Bốn miếng",
+    "Một miếng"
+   ],
+   "dung": "Hai miếng",
+   "goiY": "Mỗi bạn lấy một miếng, rồi thêm một lượt nữa.",
+   "khen": "Giỏi quá! Mỗi bạn hai miếng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Nhà Gabby!"
+}

@@ -1,0 +1,412 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh04",
+ "so": 4,
+ "ten": "Lễ Tình nhân",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ngày 14 tháng 2",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 14 tháng 2, Sao Ước thấy tờ lịch hôm nay có vẽ một trái tim đỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay là ngày gì mà ở đâu cũng thấy trái tim thế?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Là Lễ Tình nhân đấy! Ngày để mình nói lời yêu thương với mọi người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày lễ này bắt nguồn từ nước ngoài và diễn ra vào ngày 14 tháng 2 hằng năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chuyện kể rằng, ngày xưa có một người tên là Valentine từng gửi thiệp cho một bạn nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ đó, mọi người hay tặng nhau những tấm thiệp để bày tỏ tình cảm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thương Cốm nhất! Còn Cốm thương những ai?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm thương tất cả các bạn! Mình cùng làm một hộp thư nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình sẽ viết những lời khen thật tử tế gửi cho mọi người."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thư bỏ vào khe này nè!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giấy này để viết lời khen đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt thông đã có hai lá mầm rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Thư cho Gabby và Pandy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt chiếc hộp thư hình trái tim dưới gốc cây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby ơi, Cốm có một lời khen dành cho bạn này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gabby lúc nào cũng tươi cười, lại hay chia đồ chơi cho các bạn."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ôi, cảm ơn Cốm! Mình vui quá đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn Pandy, mỗi khi có bạn buồn, Pandy đều đến ôm bạn ấy."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ấm lòng ghê! Cảm ơn Cốm nha!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gấp từng lá thư thật cẩn thận rồi bỏ vào hộp thư đỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Để tớ đi phát thư giúp cho! Vút!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Được bạn khen, tự nhiên thấy trong lòng ấm áp hẳn lên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hộp thư hình trái tim đó!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bóng cây mát ghê!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hoa nở đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Thư tới phố Doraemon",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước mang thư bay đến phố Doraemon."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có thư đây! Thư trái tim gửi các bạn nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có thư cho mình à? Để mình mở ra xem nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong thư viết: Doraemon luôn giúp đỡ các bạn mỗi khi gặp khó khăn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vui quá! Mình thấy ấm áp cả người!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm khen mình chăm chỉ giúp đỡ bạn bè. Mình mừng ghê!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cốm khen mình dịu dàng. Cảm ơn Cốm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chỉ viết những điều Cốm thấy thật lòng thôi mà."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chỉ một lời khen thôi mà làm cả ngày vui hẳn lên!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay hộp thư đầy ắp thư!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Phong bì có con dấu hình trái tim."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Thư của mình thơm mùi hoa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Jaian chưa có thư",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đằng xa, Jaian ngồi một mình, mặt buồn thiu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Jaian ơi, sao bạn lại buồn thế?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bạn nào cũng nhận được thư. Chỉ có mình là không có."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, tớ quên mất bạn ấy rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Jaian đừng buồn nhé! Cốm sẽ viết một lá thư riêng cho Jaian."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ngồi nghĩ thật kỹ về những điều tốt của Jaian."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Jaian rất khoẻ, lại hay đứng ra bảo vệ các bạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Viết xong, Cốm trao lá thư tận tay Jaian."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Thư này của mình thật sao? Để mình đọc nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hộp thư này là dành cho tất cả mọi người."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Mình ngồi ở đây nãy giờ rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thư riêng của Jaian đó!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Yêu thương là để ý",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm ấy, Jaian đọc thư xong thì cười thật tươi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Jaian cười tươi rói kìa! Bạn ấy cảm ơn Cốm đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm hiểu rồi: thương ai thì phải biết để ý đến người đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhận ra khi bạn mình đang buồn, đó cũng là yêu thương."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Biết chia sẻ và quan tâm đến nhau thì ai cũng thấy ấm lòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ một trái tim đỏ vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày 20 tháng 2 sắp tới là Rằm tháng Giêng, đêm trăng tròn đầu tiên của năm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hộp thư vẫn sẵn sàng đón những lá thư mới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông con cũng được Cốm yêu thương nè."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cốm viết gì gửi cho bạn bè?",
+   "luaChon": [
+    "Lời khen tử tế",
+    "Lời chê bai",
+    "Lời doạ nạt"
+   ],
+   "dung": "Lời khen tử tế",
+   "goiY": "Nhớ lá thư Cốm gửi Gabby nhé: Cốm kể những điều tốt của bạn, đọc xong ai cũng thấy ấm lòng.",
+   "khen": "Đúng rồi! Cốm viết lời khen thật lòng, ai cũng vui."
+  },
+  {
+   "cauHoi": "Vì sao Cốm viết một lá thư riêng cho Jaian?",
+   "luaChon": [
+    "Jaian buồn vì chưa có thư",
+    "Jaian đòi nhiều quà",
+    "Jaian đang ngủ say"
+   ],
+   "dung": "Jaian buồn vì chưa có thư",
+   "goiY": "Nhớ lúc Jaian ngồi một mình, mặt buồn thiu. Bạn ấy đã nói gì với Cốm nhỉ?",
+   "khen": "Giỏi quá! Cốm để ý thấy Jaian buồn vì chưa có thư."
+  },
+  {
+   "cauHoi": "Yêu thương là gì?",
+   "luaChon": [
+    "Để ý, quan tâm mọi người",
+    "Chỉ chơi một mình",
+    "Giành hết đồ chơi"
+   ],
+   "dung": "Để ý, quan tâm mọi người",
+   "goiY": "Cốm để ý tới bạn buồn.",
+   "khen": "Đúng rồi! Yêu thương là quan tâm nhau."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: hộp thư trái tim!"
+}

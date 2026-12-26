@@ -1,0 +1,325 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn08",
+ "so": 8,
+ "ten": "Quy Tắc Đồ Bơi An Toàn",
+ "ghiChuNguon": "AAP \"10 Tips for Parents to Teach Children about Body Safety and Boundaries\" https://aap.org/en/news-room/news-releases/health--safety-tips/10-tips-for-parents-to-teach-children-about-body-safety-and-boundaries (vùng riêng tư = chỗ đồ bơi che và cả miệng; dạy trẻ nói KHÔNG với cái chạm không ổn; luôn kể với ba mẹ hay người lớn tin cậy, kể ra thì không bị mắng; chạm được: người chăm sóc giúp tắm, đi vệ sinh, bác sĩ khám xem cơ thể khoẻ); KidsHealth \"Teaching Kids About Their Bodies\" https://kidshealth.org/en/parents/teach-about-bodies.html (cơ thể là của trẻ, trẻ có quyền riêng tư; không ai, kể cả bạn bè hay người trong nhà, được chạm vùng riêng tư; bảo người đó dừng lại rồi kể ngay với ba mẹ); Cincinnati Children's \"Body Safety\" https://www.cincinnatichildrens.org/health/b/body-safety (trẻ được nói không với mọi kiểu chạm, kể cả cái chạm an toàn như ôm; có bí mật nguy hiểm, làm người khác bị đau; kể với ba mẹ thì ba mẹ tin). Không cảnh ai bị chạm; chỉ Mẹ Cốm giảng bằng lời; không vẽ cơ thể, chỉ vẽ bộ đồ bơi trên móc.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bộ đồ bơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều nay Cốm và Gabby đi học bơi. Tối về, mẹ phơi đồ bơi trong Phòng Cốm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ở hồ bơi, mình thay đồ trong phòng nhỏ có cửa. Vì sao thế nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới đây! Vì sao phải thay đồ ở chỗ kín?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi bộ đồ bơi nhé. Nó che một phần cơ thể mình."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Hỏi người lớn đi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình hỏi mẹ Cốm đi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đồ bơi phơi cho khô."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi mẹ Cốm nào!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vùng riêng tư",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Câu hỏi hay lắm! Chỗ đồ bơi che, và cả cái miệng, là vùng riêng tư."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cơ thể con là của con. Vùng riêng tư là chỗ riêng của con."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vậy bạn bè có được chạm vào chỗ đó không ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Không ai được chạm vùng riêng tư của con. Kể cả bạn bè hay người trong nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế lúc con còn nhỏ, mẹ giúp con tắm thì sao ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ba mẹ giúp con tắm, bác sĩ khám bệnh cho con thì được. Đó là để con sạch và khoẻ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chỗ đồ bơi che là riêng tư."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cơ thể con là của con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mẹ giảng dễ hiểu quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Được nói không",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nếu có ai chạm làm mình khó chịu thì sao ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con được nói thật to: Không! Dừng lại!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rồi kể với ba mẹ ngay. Con kể, ba mẹ tin con, không ai mắng con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cái ôm con không thích, con cũng được nói không ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Ôm hay hôn mà con không muốn, con được nói không."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cơ thể của mình, mình được nói không!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không! Dừng lại!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con kể, ba mẹ tin con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình được nói không!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tập nói Không",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn tập nói. Gabby nói to. Cốm nói nhỏ xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, nếu đó là người quen thì con ngại lắm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Kể cả người quen, kể cả người lớn, con vẫn được nói không."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Còn nếu người đó dặn giữ bí mật thì sao ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bí mật có thể làm ai đó bị đau thì không giữ. Con kể ngay cho ba mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm hít một hơi, giơ bàn tay ra trước, nói thật to: Không!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "To và rõ lắm, Cốm ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nói to và rõ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không! Dừng lại!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Kể ngay cho ba mẹ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Kể ba mẹ ngay",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hai con giỏi lắm. Có chuyện gì, các con cũng kể được với ba mẹ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cháu sẽ nhớ quy tắc này ạ!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nói không, kể ba mẹ ngay. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi vào Sổ Thám Tử: Khó chịu thì nói không, kể ba mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt về phía Trang trại Peppa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ luôn nghe con kể."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nói không, kể ba mẹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngủ ngon nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai chạm làm con khó chịu, con làm gì?",
+   "luaChon": [
+    "Nói không, kể ba mẹ",
+    "Im lặng, giữ bí mật",
+    "Cười cho qua"
+   ],
+   "dung": "Nói không, kể ba mẹ",
+   "goiY": "Mẹ Cốm dặn gì?",
+   "khen": "Đúng rồi! Nói không, kể ba mẹ ngay."
+  },
+  {
+   "cauHoi": "Vùng riêng tư là chỗ nào?",
+   "luaChon": [
+    "Chỗ đồ bơi che, miệng",
+    "Bàn tay",
+    "Đầu gối"
+   ],
+   "dung": "Chỗ đồ bơi che, miệng",
+   "goiY": "Mẹ chỉ vào bộ đồ bơi.",
+   "khen": "Giỏi quá! Đó là vùng riêng tư."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Đồ Bơi!"
+}

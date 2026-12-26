@@ -1,0 +1,451 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt16",
+ "so": 16,
+ "ten": "Sứ thần Gabrien",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Sứ thần"
+  },
+  {
+   "ma": "dacaria",
+   "ten": "Dacaria"
+  },
+  {
+   "ma": "elisabet",
+   "ten": "Êlisabét"
+  },
+  {
+   "ma": "gabrien",
+   "ten": "Gabrien"
+  },
+  {
+   "ma": "maria",
+   "ten": "Maria"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ông Dacaria trong Đền Thờ",
+   "nguon": "khung truyện (không phải cảnh Kinh Thánh); Lc 1,5-13",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy mới này vẽ một thiên thần có đôi cánh hiền hoà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thiên thần này tên gì hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là sứ thần Gabrien. Chúa sai Người đi báo tin vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Dacaria là tư tế, người lo việc dâng lễ cho Chúa. Vợ ông là bà Êlisabét."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai ông bà sống ngay lành, nhưng không có con, và đều đã già."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến phiên ông, ông vào Đền Thờ dâng hương, còn dân chúng cầu nguyện bên ngoài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một sứ thần hiện ra bên bàn thờ hương. Ông Dacaria sợ hãi."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Này ông Dacaria, đừng sợ! Thiên Chúa đã nhận lời ông cầu xin."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Bà Êlisabét sẽ sinh cho ông một con trai, và ông đặt tên con là Gioan."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thiên thần có cánh, Chúa sai đi báo tin vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Dacaria dâng hương trong Đền Thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng cầu nguyện ở bên ngoài."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ông Dacaria không nói được",
+   "nguon": "Lc 1,18-27",
+   "loi": [
+    {
+     "ai": "dacaria",
+     "ten": "Dacaria",
+     "loi": "Dựa vào đâu tôi biết được điều ấy? Tôi đã già, nhà tôi cũng thế."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Tôi là Gabrien, hằng đứng chầu trước mặt Thiên Chúa."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Tôi được sai đến loan báo tin mừng này cho ông."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Vì ông không tin lời tôi, nên ông sẽ bị câm."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Ông sẽ nói lại được khi các điều ấy xảy ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng đợi ông lâu lắm. Khi ra ngoài, ông không nói được, chỉ làm hiệu bằng tay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ít lâu sau, bà Êlisabét có thai."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Chúa đã làm cho tôi như thế đó, khi Người đoái thương tôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu tháng sau, Thiên Chúa sai sứ thần Gabrien đến Nadarét, miền Galilê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó có một thiếu nữ tên Maria, đã thành hôn với ông Giuse, người thuộc dòng dõi vua Đavít."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Tôi là Gabrien, hằng đứng chầu trước mặt Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Dacaria bị câm, chỉ làm hiệu bằng tay."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Chúa đã đoái thương tôi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xin vâng",
+   "nguon": "Lc 1,28-38",
+   "loi": [
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Mừng vui lên, hỡi Đấng đầy ân sủng, Đức Chúa ở cùng bà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe lời ấy, bà Maria rất bối rối, tự hỏi lời chào như vậy có nghĩa gì."
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Thưa bà Maria, xin đừng sợ, vì bà đẹp lòng Thiên Chúa."
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Bà sẽ sinh một con trai, đặt tên là Giêsu. Người sẽ nên cao cả."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Việc ấy sẽ xảy ra cách nào, thưa sứ thần?"
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Thánh Thần sẽ ngự xuống trên bà."
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Đấng Thánh sắp sinh ra sẽ được gọi là Con Thiên Chúa."
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Vì đối với Thiên Chúa, không có gì là không thể làm được."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Vâng, tôi đây là nữ tỳ của Chúa."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Xin Chúa cứ làm cho tôi như lời sứ thần nói."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Mừng vui lên, hỡi Đấng đầy ân sủng."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Vâng, tôi đây là nữ tỳ của Chúa."
+    },
+    {
+     "ai": "gabrien",
+     "ten": "Gabrien",
+     "loi": "Đối với Thiên Chúa, không có gì là không thể làm được."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đi thăm bà Êlisabét",
+   "nguon": "Lc 1,39-45",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hồi ấy, bà Maria vội vã lên đường, đi đến miền núi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà vào nhà ông Dacaria và chào bà Êlisabét."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Êlisabét vừa nghe tiếng chào, đứa con trong bụng liền nhảy lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà được đầy Thánh Thần, và kêu lớn tiếng."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Em được chúc phúc hơn mọi người phụ nữ."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Người con em đang cưu mang cũng được chúc phúc."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Bởi đâu tôi được Thân Mẫu Chúa tôi đến với tôi thế này?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Thân Mẫu là mẹ. Bà Êlisabét gọi bà Maria là mẹ của Chúa."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Em thật có phúc, vì đã tin lời Chúa."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Chúa sẽ thực hiện những gì Người đã nói với em."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria vội vã lên đường đi thăm họ hàng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà ông Dacaria ở miền núi."
+    },
+    {
+     "ai": "elisabet",
+     "ten": "Êlisabét",
+     "loi": "Em được chúc phúc hơn mọi người phụ nữ."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Linh hồn tôi ngợi khen Chúa",
+   "nguon": "Lc 1,46-56; khung truyện",
+   "loi": [
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Linh hồn tôi ngợi khen Đức Chúa."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Thần trí tôi hớn hở vui mừng vì Thiên Chúa, Đấng cứu độ tôi."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Phận nữ tỳ hèn mọn, Người đoái thương nhìn tới."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Từ nay, hết mọi đời sẽ khen tôi diễm phúc."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Đời nọ tới đời kia, Chúa hằng thương xót những ai kính sợ Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria ở lại với bà Êlisabét độ ba tháng, rồi trở về nhà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bà Maria có sợ không hả Mẹ? Vậy sao bà nói xin vâng?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bà bối rối, nhưng tin Chúa. Nữ tỳ là người sẵn lòng phục vụ Chúa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Kinh Kính Mừng có lời Gabrien chào Đức Mẹ, và lời bà Êlisabét nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Em bé của bà Maria sắp ra đời rồi! Mình đọc tiếp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Linh hồn tôi ngợi khen Đức Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria ở lại với bà Êlisabét độ ba tháng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cũng đọc Kinh Kính Mừng mỗi tối."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Sứ thần báo tin vui tên là gì?",
+   "luaChon": [
+    "Gioan",
+    "Gabrien",
+    "Dacaria"
+   ],
+   "dung": "Gabrien",
+   "goiY": "Thiên thần tên Gabrien, người báo tin vui.",
+   "khen": "Đúng rồi! Sứ thần Gabrien báo tin vui."
+  },
+  {
+   "cauHoi": "Ông Dacaria không nói được nên làm gì?",
+   "luaChon": [
+    "Làm hiệu bằng tay",
+    "Gọi to thật lớn",
+    "Hát lên"
+   ],
+   "dung": "Làm hiệu bằng tay",
+   "goiY": "Ông bị câm, nên phải dùng đôi tay.",
+   "khen": "Giỏi quá! Ông làm hiệu bằng tay."
+  },
+  {
+   "cauHoi": "Bà Maria đi thăm ai?",
+   "luaChon": [
+    "Bà Anna",
+    "Bà Xara",
+    "Bà Êlisabét"
+   ],
+   "dung": "Bà Êlisabét",
+   "goiY": "Bà Maria vội lên miền núi thăm họ hàng.",
+   "khen": "Chính xác! Bà Maria đi thăm bà Êlisabét."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Nadarét!"
+}

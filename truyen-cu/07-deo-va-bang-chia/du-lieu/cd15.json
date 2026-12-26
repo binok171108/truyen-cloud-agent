@@ -1,0 +1,745 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd15",
+ "so": 15,
+ "ten": "Ba Chú Gấu Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay, Ba dẫn Cốm vào rừng thăm tổ ong. Cuốn vở của Cốm nằm trên thảm cỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, kể chuyện Ba chú gấu đi! Con chép truyện vào vở rồi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xửa ngày xưa, trong rừng có ba chú gấu: một gấu lớn, một gấu vừa, một gấu bé…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Bụp! Bụp! Ba chú gấu tai tròn bật ra khỏi vở: to, vừa, rồi bé tí."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào chú ạ! Cháu là Gấu Lớn. Bé Dẻo là Gấu Vừa, còn Dẻo em là Gấu Bé!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Cốm ơi, trong truyện Gấu Bé toàn được phần bé nhất. Em không chịu đâu!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba chú gấu cần mật ong để nấu cháo. Chú lấy khung mật nhỏ cho các cháu xem nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba nhấc khung mật ra khỏi thùng ong, đặt lên giá. Các ô mật vàng óng, xếp thành ba hàng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi bảy ô mật, xếp ba hàng đều nhau. Mỗi hàng mấy ô?",
+     "phepTinh": "27 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng, tưng! Đuôi tóc Bé Dẻo bật trúng từng hàng: hàng một, hàng hai, hàng ba sáng lên."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi hàng chín ô! Hai mươi bảy chia ba bằng chín!",
+     "phepTinh": "27 : 3 = 9"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giờ đếm theo cột: có chín cột. Mỗi cột mấy ô, Gấu Bé?",
+     "phepTinh": "27 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài lướt dọc khung mật. Chín cột lần lượt sáng lên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi cột ba ô! Hai mươi bảy chia chín bằng ba!",
+     "phepTinh": "27 : 9 = 3"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm biển tam giác cạnh khung lật số: hai mươi bảy ở đỉnh, ba và chín ở dưới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba số một nhà, như nhà ba chú gấu! Ba nhân chín, chín nhân ba, cũng bằng hai mươi bảy."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Còn khung mật lớn nữa đây!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm mươi tư ô, xếp sáu hàng. Mỗi hàng mấy ô?",
+     "phepTinh": "54 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng tưng, tưng tưng tưng! Sáu hàng sáng lên, từ trên xuống dưới."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi hàng chín ô! Năm mươi tư chia sáu bằng chín!",
+     "phepTinh": "54 : 6 = 9"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín cột đây. Mỗi cột mấy ô?",
+     "phepTinh": "54 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo lại lướt dọc khung. Chín cột sáng lên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi cột sáu ô! Năm mươi tư chia chín bằng sáu!",
+     "phepTinh": "54 : 9 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm biển lật số: năm mươi tư ở đỉnh, sáu và chín ở dưới. Thêm một nhà số!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hũ mật này cho ba chú gấu nấu cháo. Chú ra bờ suối câu cá, lát gặp nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Về nhà gấu trên cây nấu cháo thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà gấu trên cây. Cháo vừa chín, bốc hơi nghi ngút. Trên bàn gỗ có bát to, bát vừa, bát bé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giỏ có mười tám quả dâu rừng để rắc lên cháo. Chia thế nào đây?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Như trong truyện: chia theo cỡ! Mỗi lượt, bát to ba quả, bát vừa hai, bát bé một."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười tám quả, mỗi lượt sáu quả. Được mấy lượt?",
+     "phepTinh": "18 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt một: Dẻo vươn tay rắc dâu. Bát to ba quả, bát vừa hai, bát bé một."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt hai: ba, hai, một. Giỏ còn sáu quả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt ba: ba, hai, một. Giỏ trống trơn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ba lượt! Mười tám chia sáu bằng ba!",
+     "phepTinh": "18 : 6 = 3"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em thấp quá, không nhìn thấy bát của mình. Cậu nhảy tưng lên xem."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bát em chỉ có ba quả! Anh to thì được chín, em bé thì được ba à?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Trong truyện thế mà! Gấu lớn ăn nhiều, gấu bé ăn ít."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hay thử chia đều? Mười tám quả, ba bát. Mỗi bát mấy quả nhỉ?",
+     "phepTinh": "18 : 3 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đúng! Bát của em phải bằng bát anh Dẻo!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã, cháo nóng lắm! Trong truyện, ba chú gấu đi dạo chờ cháo nguội."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ra bờ suối tìm chú Ba đi! Về rồi chia lại."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh nhớ nhé: về nhà là chia lại đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bờ suối mát rượi. Dẻo cuộn tròn như quả bóng, lăn lông lốc xuống dốc."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chào ba chú gấu! Chú câu được hai mẻ cá, mỗi mẻ mười hai con."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chú ơi, anh Dẻo cứ đòi chia theo cỡ. Em được ít nhất!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thế thì chia thử cả hai cách rồi so. Mẻ trái chia theo cỡ, mẻ phải chia đều."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẻ trái: mười hai con, mỗi lượt sáu con. Mấy lượt?",
+     "phepTinh": "12 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo thả cá: giỏ to ba, giỏ vừa hai, giỏ bé một. Lượt nữa: ba, hai, một. Xô trống!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai lượt! Mười hai chia sáu bằng hai!",
+     "phepTinh": "12 : 6 = 2"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẻ phải: mười hai con chia đều ba giỏ. Mỗi giỏ mấy con?",
+     "phepTinh": "12 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng! Đuôi tóc Bé Dẻo hất cá: mỗi giỏ một con. Lượt một, lượt hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng! Lượt ba, lượt bốn. Xô trống!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi giỏ bốn con! Mười hai chia ba bằng bốn!",
+     "phepTinh": "12 : 3 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "So hai giỏ bé đi anh! Theo cỡ, Gấu Bé được hai con. Chia đều, được bốn!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chia đều thì ai cũng bằng nhau. Thế mới công bằng, cháu ạ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh hiểu rồi! Đổ cá mẻ của anh sang, chia đều cho cả ba giỏ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mẻ là hai mươi tư con, chia đều ba giỏ. Mỗi giỏ mấy con?",
+     "phepTinh": "24 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo hất cá từ giỏ trái sang giỏ phải: mỗi giỏ một con. Lượt một, lượt hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt ba, lượt bốn. Ba giỏ trái trống trơn!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám con! Hai mươi bốn chia ba bằng tám!",
+     "phepTinh": "24 : 3 = 8"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Giỏ bé nhất mà đầy ắp! Về nhà chia lại cháo thôi anh!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mấy đứa về trước đi. Ba thu dọn rồi về sau, con nhé."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong lúc ba chú gấu đi vắng, có một vị khách lạc đường gõ cửa nhà gấu."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Có ai ở nhà không? Tớ là Pandy. Tớ đi hái dâu rồi lạc mất đường!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không ai trả lời. Trên bàn có ba bát cháo. Pandy chạy lại bát to."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nếm thử nào… Bát to có chín quả dâu! Nhiều quá, tớ ăn không hết."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bát vừa có sáu quả. Ừm… cũng tạm."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bát bé tí chỉ có ba quả! Ít quá, tội gấu bé!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ba bát chẳng bằng nhau. Chia đều mới vừa! Mười tám quả, ba bát…",
+     "phepTinh": "18 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy nhón ba quả từ bát to, thả sang bát bé. Một, hai, ba!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bát nào cũng sáu quả rồi! Mười tám chia ba bằng sáu!",
+     "phepTinh": "18 : 3 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lạc đường cả buổi, Pandy mệt nhoài. Cậu ngáp một cái, đi ra góc nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Pandy đứng ngủ gật luôn. Khò… khò…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chú gấu về! Dẻo cuộn tròn, lăn vào nhà trước tiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo và Dẻo em về theo sau."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ai đã đụng vào bát cháo của ta? Bát ta chỉ còn sáu quả!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bát của tớ vẫn sáu quả, y nguyên."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bát của em… để em nhảy lên xem… Sáu quả! Ai tốt bụng thế?"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Suỵt! Có ai đang ngủ gật trong góc kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chú gấu rón rén nhìn sang. Pandy từ từ mở mắt…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Á! Gấu! Pandy giật mình nhảy dựng. Á! Người lạ! Ba chú gấu cũng nhảy dựng!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đừng sợ! Tớ cũng là gấu mà… gấu trúc! Xin lỗi, tớ lạc đường."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Pandy chia lại dâu cho em hả? Em cảm ơn anh!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ừ. Bát to nhiều quá, bát bé ít quá. Chia đều mới vừa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh xin lỗi em. Truyện thì truyện, chia đều mới công bằng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Dâu vẫn đủ cả! Mười tám chia ba bằng sáu!",
+     "phepTinh": "18 : 3 = 6"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ở lại ăn cháo với bọn tớ nhé! Chú Ba và Cốm sắp về rồi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm ấy, nhà gấu đông vui. Ba nấu một nồi cháo to, Pandy góp rổ dâu hái được."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Rổ của tớ có ba mươi sáu quả dâu. Rắc lên cháo cho cả nhà!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi bát sáu quả dâu. Ba mươi sáu quả, được mấy bát hả con?",
+     "phepTinh": "36 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba múc cháo, Pandy rắc dâu, mỗi bát sáu quả. Một bát, hai bát, ba bát."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn bát, năm bát, sáu bát. Rổ dâu trống trơn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu bát! Ba mươi sáu chia sáu bằng sáu!",
+     "phepTinh": "36 : 6 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Sáu người, sáu bát. Bát của em cũng sáu quả, bằng bát anh Dẻo!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Gấu to, gấu bé hay gấu trúc, ai cũng bằng nhau!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ăn xong rồi! Ba với Pandy mang nồi ra suối rửa nhé. Mấy đứa ôn bài đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ghi cả ngày lên bảng: chia ba, chia sáu, chia chín!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hàng đầu: mười hai chia ba bằng bốn. Cả bảng đều chia hết!",
+     "phepTinh": "12 : 3 = 4"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hàng hai: mười tám chia ba bằng sáu. Chia đều là thế!",
+     "phepTinh": "18 : 3 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hàng cuối: năm mươi tư chia chín bằng sáu!",
+     "phepTinh": "54 : 9 = 6"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hàng tám với hàng cuối cùng một nhà số: năm mươi tư, sáu và chín!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh hứa: từ nay chia đều, không chia theo cỡ nữa!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Phần bằng nhau mới là phần ngon nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau mình ôn chia hai đến mười, trong trò chơi truyền hình trên vũ trụ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Và ba chú gấu sống vui vẻ mãi mãi. Hết truyện!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chạy tót vào vở, rồi biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bật đuôi tóc chào, rồi chạy theo vào vở."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tạm biệt Cốm! Gấu Lớn cuộn tròn… rồi trượt dẹp về vở!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy hai mươi bảy chia ba bằng mấy? 3 × 9 = 27",
+   "luaChon": [
+    "9",
+    "27",
+    "3"
+   ],
+   "dung": "9",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Hai mươi bảy chia ba bằng chín."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 12",
+   "luaChon": [
+    "5",
+    "4",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Đếm thêm ba đến mười hai.",
+   "khen": "Đúng! Ba nhân bốn bằng mười hai, nên mười hai chia ba bằng bốn."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 24 : 3 = ?",
+   "luaChon": [
+    "9",
+    "7",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Ba nhân mấy thì bằng hai mươi tư?",
+   "khen": "Đúng rồi! Hai mươi tư chia ba bằng tám."
+  },
+  {
+   "cauHoi": "Có mười tám quả chia đều vào ba bát. Mỗi bát mấy quả?",
+   "luaChon": [
+    "6",
+    "18",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Chia lần lượt, mỗi bát một quả.",
+   "khen": "Giỏi lắm! Mười tám chia ba bằng sáu."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng chín?",
+   "luaChon": [
+    "54 : 6",
+    "48 : 6",
+    "60 : 6"
+   ],
+   "dung": "54 : 6",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Năm mươi tư chia sáu bằng chín."
+  },
+  {
+   "cauHoi": "Có mười tám quả, mỗi lượt sáu quả. Được mấy lượt?",
+   "luaChon": [
+    "3",
+    "4",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Cứ sáu quả là một lượt.",
+   "khen": "Đúng rồi! Mười tám chia sáu bằng ba."
+  },
+  {
+   "cauHoi": "Mỗi giỏ sáu cá. Có mấy giỏ?",
+   "luaChon": [
+    "3",
+    "2",
+    "1"
+   ],
+   "dung": "2",
+   "goiY": "Đếm số giỏ.",
+   "khen": "Đúng rồi! Mười hai chia sáu bằng hai.",
+   "hinh": {
+    "item": "🐟",
+    "each": 6,
+    "groups": 2,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Có ba mươi sáu quả, mỗi bát sáu quả. Được mấy bát?",
+   "luaChon": [
+    "5",
+    "6",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Cứ sáu quả là một bát.",
+   "khen": "Đúng rồi! Ba mươi sáu chia sáu bằng sáu."
+  },
+  {
+   "cauHoi": "Có hai mươi bảy ô chia đều vào chín cột. Mỗi cột mấy ô?",
+   "luaChon": [
+    "27",
+    "3",
+    "4"
+   ],
+   "dung": "3",
+   "goiY": "Chia lần lượt, mỗi cột một ô.",
+   "khen": "Giỏi lắm! Hai mươi bảy chia chín bằng ba."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 54 : 9 = 7",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Thử lại: chín nhân bảy bằng mấy?",
+   "khen": "Đúng là sai rồi! 54 : 9 = 6. Năm mươi tư chia chín bằng sáu."
+  }
+ ]
+}

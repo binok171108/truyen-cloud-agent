@@ -1,0 +1,439 @@
+{
+ "truyen": "traidat",
+ "chuong": "td21",
+ "so": 21,
+ "ten": "Tổ tiên loài người đứng dậy",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Châu Phi, cách đây khoảng 5 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tiếp hàng triệu năm, tới châu Phi. Đồng hồ chỉ: cách đây khoảng năm triệu năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là bản đồ châu Phi, Cốm ạ. Lúc này rừng xanh còn phủ khá rộng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng năm này qua năm khác, trời châu Phi khô dần. Rừng thu nhỏ lại, cỏ vàng mọc lan ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rừng nhỏ lại, đồng cỏ rộng ra. Bạn thú nào sống ở đây hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong số đó có tổ tiên của loài người đấy, Cốm ạ. Hãy nhìn hai chiếc ghim này nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai chiếc ghim rơi xuống bản đồ: ghim đỏ ở Laetoli, nước Tan-da-ni-a, ghim trắng ở Hadar, nước Ê-ti-ô-pi-a."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở hai nơi đó, các nhà khoa học tìm thấy những dấu vết quan trọng của tổ tiên loài người."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tổ tiên loài người trông ra sao hả Doraemon? Có giống tớ không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy cao cỡ một bạn nhỏ, nhưng người phủ lông, trông giống vượn hơn. Mình đi xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rừng xanh thu nhỏ lại rồi kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Châu Phi to ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đồng cỏ châu Phi, cách đây khoảng 4 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống đồng cỏ châu Phi, cách đây khoảng bốn triệu năm. Cỏ cao lay động, chỉ lác đác vài cây to."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trong đám cỏ có ai đang khom lưng kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là một tổ tiên của loài người. Bạn ấy biết đi bằng hai chân, Cốm ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bạn ấy đứng thẳng lưng lên khỏi đám cỏ cao, đưa mắt nhìn ra xa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đi bằng hai chân thì có lợi gì vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học cho rằng đứng thẳng giúp bạn ấy nhìn xa qua cỏ cao, và đôi tay rảnh để mang đồ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bạn ấy bước đi trên hai chân, đôi tay đung đưa hai bên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn ấy có mặc áo không, Doraemon? Bạn ấy biết nhóm lửa chưa?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa đâu, Sao Ước ạ. Bạn ấy có lông nâu phủ người, chưa mặc quần áo, cũng chưa biết dùng lửa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy vẫn leo cây giỏi, có lẽ để tìm quả chín và tránh thú dữ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vừa đi hai chân, vừa leo cây, bạn ấy giỏi ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy dũng cảm lắm, cứ bước đi giữa đồng cỏ rộng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng đứng thẳng được nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cỏ cao lay lay theo gió!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Laetoli, nước Tan-da-ni-a, cách đây khoảng 3,7 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng ba triệu bảy trăm nghìn năm, ở vùng Laetoli, nước Tan-da-ni-a."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Một ngọn núi lửa gần đó vừa phun tro mịn, phủ khắp mặt đất như một lớp bột xám."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa nhẹ rơi xuống, làm lớp tro ướt và mềm như bùn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi những bạn tổ tiên đi ngang qua, để lại một hàng dấu chân trên lớp tro mềm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dấu chân giống chân người quá, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Có gót chân, có ngón chân cái nằm thẳng hàng. Đó là dấu chân của người đi bằng hai chân."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, hai hàng dấu chân đi cạnh nhau, giống tớ với cậu nhỉ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sao dấu chân còn nguyên suốt mấy triệu năm vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tro khô đi, cứng lại như xi măng, rồi có thêm lớp tro mới phủ lên giữ gìn, Nobita ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hàng dấu chân dài khoảng hai mươi bảy mét. Hơn ba triệu năm sau, các nhà khoa học mới tìm thấy nó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình chỉ nhìn thôi, đừng giẫm lên dấu chân cổ nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chân tớ to hơn dấu chân bé nhỏ này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Dấu chân xếp thành hàng dài!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ê-ti-ô-pi-a, cách đây khoảng 3,2 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian dừng ở Ê-ti-ô-pi-a, cách đây khoảng ba triệu hai trăm nghìn năm. Ở đây có một bạn tổ tiên mà người ta gọi là Lucy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lucy cao khoảng một mét mười, gần bằng một bạn nhỏ như Cốm đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy nhỏ xíu mà đã biết đi hai chân giỏi vậy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hơn ba triệu năm sau, vào năm một nghìn chín trăm bảy mươi bốn, các nhà khoa học tìm thấy xương của Lucy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon đặt bảng xương Lucy lên bệ. Những chiếc xương màu kem là phần đã tìm thấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn xương chậu và xương chân, người ta biết Lucy đi thẳng bằng hai chân."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn cánh tay dài và ngón tay hơi cong thì hợp để leo cây."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tìm được cả bộ xương luôn hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa đủ đâu, chỉ khoảng bốn mươi phần trăm thôi. Những chỗ xám mờ là xương chưa tìm thấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bộ não của Lucy to không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn nhỏ hơn nhiều so với não của chúng ta, Sao Ước ạ, chỉ cỡ não của tinh tinh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương cổ xưa lắm, mình chỉ nhìn thôi nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lucy bé nhỏ mà can đảm quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Lucy ơi, chào bạn!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Eo đất Pa-na-ma, cách đây khoảng 3 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đưa cả nhóm sang châu Mỹ, cách đây khoảng ba triệu năm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn bản đồ nhỏ này nhé, Cốm. Lúc đầu, giữa Bắc Mỹ và Nam Mỹ có biển ngăn cách."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi lửa phun và đất nâng lên dần, tạo thành một dải đất hẹp tên là eo đất Pa-na-ma."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dải đất ấy nối hai châu Mỹ lại với nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy các bạn thú đi qua đi lại được rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ phương nam, một bạn thú to có mai cứng, họ hàng xa của con ác-ma-đi-lô, bước lên phía bắc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn từ phương bắc, một bạn ngựa chạy xuống phía nam."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hai châu Mỹ thành chung một nhà rồi, Doraemon nhỉ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Nobita. Thú ở hai châu trộn lẫn với nhau. Một số loài lan rộng, một số loài mất dần."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất sắp bước vào kỷ băng hà rồi đấy. Cả nhóm nhớ mặc áo ấm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dải đất xanh nối hai châu lại kìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đi qua đi lại dễ quá nhỉ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Châu Mỹ nối liền rồi!"
+    }
+   ],
+   "phim": [
+    "phim/ep19-hai-chau-my-noi-lien.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Dấu chân ở Laetoli cho biết điều gì?",
+   "luaChon": [
+    "Đi bằng hai chân",
+    "Biết bay",
+    "Biết bơi"
+   ],
+   "dung": "Đi bằng hai chân",
+   "goiY": "Dấu chân có gót và ngón cái thẳng hàng.",
+   "khen": "Giỏi quá! Dấu chân Laetoli cho thấy tổ tiên đã đi thẳng bằng hai chân."
+  },
+  {
+   "cauHoi": "Lucy cao khoảng bao nhiêu?",
+   "luaChon": [
+    "Một mét mười",
+    "Mười mét",
+    "Bằng con kiến"
+   ],
+   "dung": "Một mét mười",
+   "goiY": "Lucy cao gần bằng một bạn nhỏ.",
+   "khen": "Đúng rồi! Lucy cao khoảng một mét mười."
+  },
+  {
+   "cauHoi": "Eo đất Pa-na-ma nối hai châu nào?",
+   "luaChon": [
+    "Bắc Mỹ, Nam Mỹ",
+    "Châu Á, châu Âu",
+    "Châu Phi, châu Úc"
+   ],
+   "dung": "Bắc Mỹ, Nam Mỹ",
+   "goiY": "Dải đất hẹp giữa hai châu Mỹ.",
+   "khen": "Giỏi lắm! Eo đất Pa-na-ma nối Bắc Mỹ với Nam Mỹ, khoảng ba triệu năm trước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lucy đứng dậy!"
+}

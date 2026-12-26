@@ -1,0 +1,549 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc11",
+ "so": 11,
+ "ten": "Chuyến tàu vũ trụ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "bin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "besao",
+   "ten": "Bé Sao"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm trên bãi biển, một ngôi sao nhỏ ngồi khóc bên tên lửa của Robot Bin."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Tớ là Bé Sao, người thắp đèn của làng sao Bắc Đẩu. Đêm qua tớ rơi xuống đây."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Tên lửa của tớ sẽ đưa Bé Sao về. Nhưng hết pin rồi, phải sạc đủ mười vỉ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang vở ô li trên cát rung rinh. Bộp! Dẻo rơi xuống, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Bé Sao! Mỗi vỉ có sáu viên pin. Mình đếm theo bảng sáu nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin đi tới ụ sạc đầu tiên, cắm vỉ pin vào. Sáu viên pin sáng xanh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một vỉ, sáu viên. Sáu nhân một bằng sáu.",
+     "phepTinh": "6 × 1 = 6"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cắm vỉ thứ hai và vỉ thứ ba nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu, mười hai, mười tám. Sáu nhân ba bằng mười tám!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn bảy vỉ, xa quá! Để tớ vươn tay thật dài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo bước tới, tay dài ra như sợi mì, cắm liền bốn vỉ. Pin sạc xanh từng viên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy vỉ rồi! Sáu nhân bảy bằng bốn mươi hai.",
+     "phepTinh": "6 × 7 = 42"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Mẹo rô-bốt: sáu vỉ là ba mươi sáu viên. Thêm một vỉ sáu viên nữa, bốn mươi hai!",
+     "phepTinh": "6 × 6 + 6 = 42"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Ba vỉ cuối để tớ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm cách sáu: từ sáu tới sáu mươi. Mười vỉ là hết cột bảng sáu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, đủ sáu mươi viên pin rồi! Sáu nhân mười bằng sáu mươi.",
+     "phepTinh": "6 × 10 = 60"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao đếm ngược: ba, hai, một… Tên lửa rung lên, phì khói mù mịt. Chuẩn bị bay!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tên lửa cập trạm vũ trụ. Ngoài kia, con đường về làng sao tối om."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Mỗi đĩa bay có tám ngọn đèn. Mười đĩa bay hộ tống sẽ soi sáng đường về!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin vẫy tay gọi. Chiếc đĩa bay đầu tiên vù tới, đáp xuống bệ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám ngọn đèn. Tám nhân một bằng tám.",
+     "phepTinh": "8 × 1 = 8"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đĩa bay ơi, về đây!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám, mười sáu, hai mươi tư, ba mươi hai. Tám nhân bốn bằng ba mươi hai!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ở đây không có trọng lực à? Tớ thử bay một tí xem nào!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo phồng to như quả bóng bay, rồi lơ lửng bay lên tận trần trạm."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ối, tớ không xuống được! Tớ quên mất mình đếm tới đâu rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao bay vút lên, quăng sợi dây ánh sao. Dẻo nắm dây, kéo mình xuống từ từ."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Đừng lo, bốn đĩa bay vẫn ở đây. Ba mươi hai ngọn đèn, không mất ngọn nào!",
+     "phepTinh": "8 × 4 = 32"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin bấm còi gọi. Bốn đĩa bay nữa vù về, đèn nhấp nháy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám đĩa bay, mỗi đĩa tám đèn. Tám nhân tám bằng sáu mươi tư!",
+     "phepTinh": "8 × 8 = 64"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vung hai cánh tay dài ngoằng vẫy gọi. Hai đĩa bay cuối cùng đáp xuống."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mẹo bảng tám: nhân đôi ba lần. Tám nhân năm: năm, mười, hai mươi, bốn mươi!",
+     "phepTinh": "8 × 5 = 40"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm cách tám: từ tám tới tám mươi. Mười đĩa bay là hết cột bảng tám!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Tám mươi ngọn đèn soi đường rồi! Nhưng đèn sao cần bụi sao. Mình ghé Hành tinh Nấm nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tên lửa đáp xuống Hành tinh Nấm. Mặt đất mềm, nhún nhảy như tấm đệm."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mỗi cây nấm sao có chín đốm bụi sao. Nhảy thật mạnh, nấm sẽ mọc lên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạy tới ụ đất đầu tiên, nhảy thật mạnh. Một cây nấm vọt lên!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín đốm sao. Chín nhân một bằng chín.",
+     "phepTinh": "9 × 1 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin nhảy bịch một cái. Hai cây nấm cùng vọt lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín, mười tám, hai mươi bảy. Chín nhân ba bằng hai mươi bảy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ nhún lò xo, nhún thật nhiều lần!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy cây nấm rồi! Chín nhân bảy bằng mấy nhỉ?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mẹo bảng chín: lấy mười, bớt một. Bảy mươi bớt bảy, còn sáu mươi ba!",
+     "phepTinh": "9 × 7 = 63"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Còn ba ụ đất. Để tớ rắc bụi sao!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm cách chín: từ chín tới chín mươi. Mười cây nấm là hết cột bảng chín!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín cây nấm, mỗi cây chín đốm. Chín nhân chín bằng tám mươi mốt!",
+     "phepTinh": "9 × 9 = 81"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Đủ bụi sao rồi! Bụi sao bay theo tên lửa. Về làng Bắc Đẩu thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tên lửa về tới làng sao Bắc Đẩu. Mười cột đèn sao đứng tối om."
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Mỗi cột có bảy ngọn đèn, như bảy ngôi sao Bắc Đẩu. Tớ thắp cột đầu nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Sao bay tới cột thứ nhất, xoay một vòng. Bảy ngọn đèn sáng dần từ dưới lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy ngôi sao. Bảy nhân một bằng bảy.",
+     "phepTinh": "7 × 1 = 7"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ rắc bụi sao cho hai cột tiếp theo nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy, mười bốn, hai mươi mốt. Bảy nhân ba bằng hai mươi mốt!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Còn bảy cột! Tớ tự bắn mình như ná cao su, thắp một lèo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo kéo dài người, buông ra. Vèo! Dẻo bay vụt qua, bốn cột sáng bừng."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Mẹo rô-bốt: bảy là năm với hai. Bảy nhân bảy: ba mươi lăm thêm mười bốn, bốn mươi chín!",
+     "phepTinh": "7 × 7 = 49"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba cột cuối cùng! Robot Bin ơi, cậu giúp nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin đi tới, giơ tay bật đèn. Ba cột cuối sáng lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm cách bảy: từ bảy tới bảy mươi. Mười cột là hết cột bảng bảy!"
+    },
+    {
+     "ai": "besao",
+     "ten": "Bé Sao",
+     "loi": "Bảy mươi ngọn đèn sáng cả bầu trời rồi! Cảm ơn các cậu nhiều lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tạm biệt Bé Sao! Tối nay tớ sẽ ngắm đèn của cậu từ bãi biển."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tối, tên lửa đã đáp xuống bãi biển, còn phì phì xả khói. Mười vỉ pin vẫn sáng xanh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ôn đổi chỗ nhé! Bảy vỉ pin, mỗi vỉ sáu viên. Sáu nhân bảy bằng bốn mươi hai.",
+     "phepTinh": "6 × 7 = 42"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tô màu nào! Mỗi màu có bảy viên, có sáu màu. Bảy nhân sáu cũng bốn mươi hai!",
+     "phepTinh": "7 × 6 = 42"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Tám vỉ pin: sáu nhân tám bằng bốn mươi tám.",
+     "phepTinh": "6 × 8 = 48"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi màu có tám viên, có sáu màu. Tám nhân sáu cũng bốn mươi tám!",
+     "phepTinh": "8 × 6 = 48"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín vỉ pin: sáu nhân chín bằng năm mươi tư.",
+     "phepTinh": "6 × 9 = 54"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi màu chín viên, sáu màu: chín nhân sáu, năm mươi tư! Đổi chỗ, kết quả không đổi.",
+     "phepTinh": "9 × 6 = 54"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn lên kìa! Bảy mươi ngọn đèn của Bé Sao đang lấp lánh."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Tối nay tớ ở lại ngắm sao với các cậu. Sáng mai tớ mới bay về trạm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ về vở ô li đây. Mai mình học tiếp nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm và Robot Bin vẫy tay chào. Trên trời, bảy mươi ngôi sao sáng như bảy mươi chiếc đèn nhỏ."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 6 × 7 = ?",
+   "luaChon": [
+    "42",
+    "41",
+    "48"
+   ],
+   "dung": "42",
+   "goiY": "Lấy sáu, bảy lần.",
+   "khen": "Đúng rồi! Sáu nhân bảy bằng bốn mươi hai."
+  },
+  {
+   "cauHoi": "Có sáu đĩa bay, mỗi đĩa bay tám đèn. Tất cả mấy đèn?",
+   "luaChon": [
+    "56",
+    "6",
+    "48"
+   ],
+   "dung": "48",
+   "goiY": "Tám nhân sáu.",
+   "khen": "Giỏi lắm! Tám nhân sáu bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 36",
+   "luaChon": [
+    "3",
+    "4",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Lấy chín mấy lần thì được ba mươi sáu?",
+   "khen": "Đúng! Chín nhân bốn bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 7 + 7 + 7",
+   "luaChon": [
+    "7 × 3",
+    "3 × 3",
+    "7 × 4"
+   ],
+   "dung": "7 × 3",
+   "goiY": "Có mấy số bảy cộng với nhau?",
+   "khen": "Đúng rồi! Lấy bảy, ba lần. Bảy nhân ba bằng hai mươi mốt."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 8 × 8 = 64",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại tám nhân tám xem nào.",
+   "khen": "Chính xác! Tám nhân tám bằng sáu mươi tư."
+  },
+  {
+   "cauHoi": "Đếm thêm chín: số tiếp theo là? 27, 36, 45, ?",
+   "luaChon": [
+    "54",
+    "55",
+    "63"
+   ],
+   "dung": "54",
+   "goiY": "Lấy số cuối cộng thêm chín.",
+   "khen": "Đúng rồi! Chín nhân sáu bằng năm mươi tư."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 63?",
+   "luaChon": [
+    "7 × 10",
+    "7 × 9",
+    "7 × 8"
+   ],
+   "dung": "7 × 9",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bảy nhân chín bằng sáu mươi ba."
+  },
+  {
+   "cauHoi": "Có chín vỉ pin, mỗi vỉ pin sáu viên. Tất cả mấy viên?",
+   "luaChon": [
+    "9",
+    "54",
+    "60"
+   ],
+   "dung": "54",
+   "goiY": "Sáu nhân chín.",
+   "khen": "Giỏi lắm! Sáu nhân chín bằng năm mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 56",
+   "luaChon": [
+    "6",
+    "8",
+    "7"
+   ],
+   "dung": "7",
+   "goiY": "Lấy tám mấy lần thì được năm mươi sáu?",
+   "khen": "Đúng! Tám nhân bảy bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 9 × 8  ?  9 × 3",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "9 × 8 = 72. Còn 9 × 3?",
+   "khen": "Đúng rồi! 72 > 27."
+  }
+ ]
+}

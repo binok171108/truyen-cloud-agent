@@ -1,0 +1,365 @@
+{
+ "truyen": "visao",
+ "chuong": "vs02",
+ "so": 2,
+ "ten": "Giọt nước ngoài cốc đá",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey Cat"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cốc nước đá lấm tấm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao thứ hai bay vào bếp nhà Gabby, đậu ngay cạnh tủ lạnh."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Chào Cốm! Trời nóng quá, tớ rót nước đá cho cả nhà nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey rót nước đá vào cốc. Một lúc sau, mặt ngoài cốc lấm tấm những giọt nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey ơi, cốc bị rỉ nước à? Mặt ngoài ướt hết rồi!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Cốc của tớ không thủng đâu, Cốm ạ. Vậy giọt nước từ đâu ra nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang sổ này hỏi đúng câu đó: Giọt nước ngoài cốc đá từ đâu ra?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Cốc mát lạnh, giọt nước li ti!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Nước đá mát ơi là mát!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ thứ hai đây rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhỏ màu vào nước",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình thử nhé! Cakey nhỏ vài giọt màu xanh vào nước đá trong cốc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước trong cốc xanh biếc. Thế mà giọt nước đọng bên ngoài vẫn trong veo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nếu nước rỉ ra thì giọt phải màu xanh. Vậy giọt này không phải từ trong cốc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng rồi! Trong không khí luôn có hơi nước vô hình. Hơi nước chạm vào cốc lạnh thì ngưng lại thành giọt."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Còn cốc nước ấm này thì sao? Mặt ngoài vẫn khô ráo nè."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốc ấm không làm hơi nước lạnh đi, nên chẳng có giọt nào đọng lại."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sáng sớm, giọt sương trên lá cũng sinh ra như vậy. Còn sương mù là mây nằm sát mặt đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey ơi, ngoài cửa sổ đang có sương mù kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nước xanh, mà giọt ngoài cốc trong veo!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Cốc ấm thì khô ráo!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hơi nước trốn trong không khí đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nước thành đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cakey lấy khay đá trong ngăn đá tủ lạnh ra."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Cốm ơi, tớ đổ nước vào khay rồi để vào ngăn đá. Mấy tiếng sau, nước thành đá cứng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước lạnh tới không độ C thì đóng băng thành đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cakey thả đá vào bát nước. Ơ, đá không chìm, đá nổi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khi đóng băng, nước nở ra một chút. Cùng một cỡ, đá nhẹ hơn nước nên nổi lên."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Để một lúc ở chỗ ấm, đá tan ra lại thành nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy đá chỉ là nước bị lạnh thôi, phải không Cakey?"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Đúng rồi! Nước, đá và hơi nước đều là nước cả."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Đá nổi bập bềnh như thuyền!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Ngăn đá lạnh buốt luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lạnh thì đông, ấm thì tan!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bông tuyết và mưa đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài cửa sổ là bức tranh núi tuyết ở xứ lạnh. Cakey kể chuyện mây trên núi tuyết."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trên mây rất lạnh, hơi nước đọng thẳng lên những hạt băng tí hon. Hạt băng lớn dần thành bông tuyết."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Tớ cắt giấy làm bông tuyết nè. Bông tuyết thật có sáu cánh đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba, bốn, năm, sáu! Đúng sáu cánh luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mưa đá thì khác. Trong mây giông, gió tung hạt băng lên xuống nhiều lần."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi lần, hạt băng bọc thêm một lớp băng. Nặng quá thì rơi xuống thành mưa đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Viên mưa đá cắt đôi có nhiều vòng, giống củ hành!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Gặp mưa đá thì mình vào nhà trú cho an toàn nhé, Cốm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Sáu cánh, không thiếu cánh nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi vòng là một lần bay lên trong mây!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tuyết với mưa đá đều là nước!"
+    }
+   ],
+   "phim": [
+    "phim/ep02-khi-nuoc-gap-lanh.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ hai",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao trên bàn bếp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Sương, băng, tuyết, mưa đá đều là nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ hai hiện lên lấp lánh."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Tớ sẽ nhớ: giọt nước ngoài cốc đá là hơi nước trong không khí!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước đổi dạng tài thật: lúc là hơi, lúc là giọt, lúc là đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ tiếp theo bay đi đâu thế?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió cuốn nó lên đỉnh đồi sau trường rồi. Ở đó gió thổi mạnh lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai tem rồi nè!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey Cat",
+     "loi": "Lần sau tớ làm kem đá cho Cốm nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi tìm gió nào!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Giọt nước ngoài cốc đá từ đâu ra?",
+   "luaChon": [
+    "Hơi nước trong không khí",
+    "Nước thấm qua cốc",
+    "Đá chảy ra ngoài"
+   ],
+   "dung": "Hơi nước trong không khí",
+   "goiY": "Giọt ngoài cốc có màu xanh không?",
+   "khen": "Đúng rồi! Hơi nước gặp cốc lạnh thì đọng thành giọt."
+  },
+  {
+   "cauHoi": "Thả đá vào bát nước thì sao?",
+   "luaChon": [
+    "Đá nổi lên",
+    "Đá chìm xuống đáy",
+    "Đá biến mất ngay"
+   ],
+   "dung": "Đá nổi lên",
+   "goiY": "Đá trong bát của Cakey nằm ở đâu?",
+   "khen": "Giỏi quá! Đá nhẹ hơn nước nên nổi."
+  },
+  {
+   "cauHoi": "Bông tuyết có mấy cánh?",
+   "luaChon": [
+    "Sáu cánh",
+    "Bốn cánh",
+    "Tám cánh"
+   ],
+   "dung": "Sáu cánh",
+   "goiY": "Cốm đếm cánh bông tuyết giấy nhé.",
+   "khen": "Đúng rồi! Bông tuyết có sáu cánh."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cốc nước đá!"
+}

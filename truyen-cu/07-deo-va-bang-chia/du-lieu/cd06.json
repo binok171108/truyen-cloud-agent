@@ -1,0 +1,656 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd06",
+ "so": 6,
+ "ten": "Cứu trứng ngày bão",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "tien",
+   "ten": "Cô Tiên"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ bảy ở nông trại. Trên đống rơm vàng, cuốn vở ô li của Cốm rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra trước. Bộp, bộp! Dẻo em và Bé Dẻo lăn theo, dính đầy rơm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chào các cháu! Hôm nay các cháu giúp chú với Cốm nhặt trứng gà nhé."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chú ơi, cháu được nhặt quả trứng to nhất không ạ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Một cô tiên bay vào sân, váy bay phấp phới trong gió."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Cô là Tiên Gió. Chiều nay bão về! Các cháu phải cứu hết trứng vào xưởng."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mình cất trứng theo sáu, con nhé: hộp sáu ô, vỉ ấp mỗi hàng sáu quả."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia cho sáu là xem có mấy nhóm sáu. Tớ đếm được nè: sáu, mười hai, mười tám!"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Cô bảo gió chờ một chút. Gió ơi, chờ các bạn đếm xong đã!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tay cao su của tớ giăng được thành lưới. Trứng rơi đâu, tớ hứng đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió nổi lên ù ù. Trên gác rơm, trứng gà bắt đầu lăn ra mép mái. Dưới sân có ba hộp trống."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mau lên con! Hứng trứng vào hộp, mỗi hộp sáu ô, rồi mang vào xưởng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, hộp sáu ô giống hộp của sáu quả trứng nhảy múa hôm hòa nhạc ạ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Để tớ trước! Tóc lò xo của tớ hứng trứng giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù! Trứng lăn khỏi mái. Boing, boing! Tóc lò xo của Bé Dẻo đỡ từng quả, thả vào hộp."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu quả vừa đầy một hộp. Sáu chia sáu bằng một!",
+     "phepTinh": "6 : 6 = 1"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, cho em hứng với! Em muốn hứng quả to nhất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Em đứng sau hộp thứ ba nhé. Anh giăng lưới hứng hộp giữa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mười hai quả trứng, mỗi hộp sáu quả, cần mấy hộp?",
+     "phepTinh": "12 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo giăng hai tay cao su thành tấm lưới. Sáu quả nữa rơi vào lưới, lăn vào hộp giữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đếm theo sáu: sáu, mười hai. Hai hộp đã đầy ắp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười hai quả, hai hộp. Mười hai chia sáu bằng hai!",
+     "phepTinh": "12 : 6 = 2"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Còn sáu quả cuối. Mười tám quả thì cần mấy hộp?",
+     "phepTinh": "18 : 6 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Để cháu! Đầu cháu dẻo, trứng rơi trúng không vỡ đâu ạ. Gió ơi, chờ chút!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốp, cốp, cốp! Sáu quả trứng nảy trên cái đầu to của Dẻo em, rơi gọn vào hộp thứ ba."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thấy chưa chị! Hộp của em đầy rồi, mà em… hơi chóng mặt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo đếm theo sáu: sáu, mười hai, mười tám."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mười tám quả, ba hộp. Mười tám chia sáu bằng ba!",
+     "phepTinh": "18 : 6 = 3"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hắt… hắt… À không. Lông gà bay vào mũi em thôi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mây đen kéo đến rồi! Mang ba hộp vào xưởng, rồi cứu trứng giống, con!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa bão ập xuống mái xưởng. Ba bật lồng ấp: đèn sưởi vàng ấm, vỉ ấp sáu cột còn trống trơn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trứng giống phải vào lồng ấp cho ấm. Mỗi hàng vỉ đúng sáu quả, con nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, trứng ở chuồng gà sang đây bằng gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bằng máng lăn! Hai mươi tư quả, mỗi hàng sáu quả. Được mấy hàng?",
+     "phepTinh": "24 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba kéo cần gạt. Lộc cộc, lộc cộc! Hai mươi tư quả trứng lăn theo máng, vào vỉ từng hàng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chú ơi, tay cháu nhỏ, cháu chèn thanh ngăn giữa các hàng trứng ạ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn hàng, mỗi hàng sáu quả. Hai mươi tư chia sáu bằng bốn!",
+     "phepTinh": "24 : 6 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, quả to nhất hàng một là của em nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Trứng giống để ấp ra gà con, không phải để ăn đâu em!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mái Mơ đẻ thêm sáu quả. Ba mươi quả thì được mấy hàng, con?",
+     "phepTinh": "30 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba kéo cần lần nữa. Lộc cộc! Sáu quả trứng lăn vào hàng thứ năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chèn thêm một thanh ngăn. Cạch!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm hàng, mỗi hàng sáu quả. Ba mươi chia sáu bằng năm!",
+     "phepTinh": "30 : 6 = 5"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, hàng thứ sáu còn trống. Còn trứng nữa không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Còn sáu quả cuối. Ba mươi sáu quả thì được mấy hàng?",
+     "phepTinh": "36 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lộc cộc! Hàng thứ sáu đầy. Dẻo em chèn thanh ngăn cuối cùng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lồng ấp ấm quá! Em chui vào góc sưởi ngủ một tí thôi…"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đóng lồng thôi! Nhưng Ba đếm lại từng quả cho chắc đã."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba đếm: một, hai, ba… ba mươi lăm, ba mươi sáu… ba mươi bảy?!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba mươi bảy quả? Có một quả đen thui, lại mọc hai sợi tóc xoăn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chú ơi, quả trứng ấy đang ngáy khò khò ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quả trứng đen rung rung… HẮT XÌ! Trứng cả vỉ nảy tưng, rồi rơi về đúng ô."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hì hì… là cháu đây ạ! Cháu là quả trứng biết nói!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trứng biết hắt xì thì chú không ấp đâu cháu!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu hàng, mỗi hàng sáu quả. Ba mươi sáu chia sáu bằng sáu!",
+     "phepTinh": "36 : 6 = 6"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bão tạnh rồi! Cô Tiên Gió nhắn: ban nhạc kiến bị lạc trong rừng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau bão, rừng ướt sũng. Một tàu lá chuối đổ nằm dài, bên dưới thò ra toàn ủng là ủng."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Ban nhạc kiến trú bão dưới lá chuối này. Cô không biết có mấy chú cả."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ban nhạc kiến hôm hòa nhạc ạ? Cháu nhớ mỗi chú có sáu chân!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em bé tí, cúi nhìn được: mỗi chân đi một chiếc ủng, mỗi chú một màu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đếm ủng theo nhóm sáu: sáu, mười hai, mười tám… bốn mươi hai!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi hai chiếc ủng, mỗi chú sáu chiếc. Có mấy chú kiến?",
+     "phepTinh": "42 : 6 = ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm hòa nhạc, sáu nhân bảy bằng bốn mươi hai chân. Vậy là bảy chú!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, nhấc mép lá lên. Bảy chú kiến đội mũ vàng ló ra!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bảy chú kiến. Bốn mươi hai chia sáu bằng bảy!",
+     "phepTinh": "42 : 6 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ủng run cầm cập: lạnh quá, đậy lại! Tàu lá sập xuống, bảy chú rúc vào trong."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Gió ơi, chờ chút! Hình như còn mấy chú kiến lạc đằng kia."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú kiến nữa chạy ra từ bụi cây, sáu chiếc ủng lộp bộp, chui tọt vào dưới lá."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thêm một chú, thêm sáu chiếc ủng. Giờ có bốn mươi tám chiếc!",
+     "phepTinh": "48 : 6 = ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám nhóm ủng là tám chú. Bốn mươi tám chia sáu bằng tám!",
+     "phepTinh": "48 : 6 = 8"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu nhân tám, tám nhân sáu, đều bốn mươi tám. Ba số này là một gia đình!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, lá chuối to thế, cho em chui vào trú với!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Thôi em! Lúc nãy em làm quả trứng, giờ lại muốn làm kiến à?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lại một chú kiến ướt nhẹp chạy tới, sáu chiếc ủng lộp bộp, rúc vào dưới lá."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Năm mươi tư chiếc ủng. Em đếm nhóm sáu xem mấy chú!",
+     "phepTinh": "54 : 6 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chín nhóm ủng là chín chú. Năm mươi tư chia sáu bằng chín!",
+     "phepTinh": "54 : 6 = 9"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Sáu nhân chín cũng bằng năm mươi tư. Em thuộc rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rắc! Cành cây rung, chú kiến thứ mười rơi xuống. Dẻo giăng lưới tay hứng gọn, thả vào dưới lá."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu mươi chiếc ủng! Tớ nhấc lá, cả nhà đếm kiến nhé!",
+     "phepTinh": "60 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Boing! Tóc lò xo của Bé Dẻo hất tàu lá dựng đứng. Mười chú kiến ló ra, run cầm cập."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười chú kiến, hết cột! Sáu mươi chia sáu bằng mười!",
+     "phepTinh": "60 : 6 = 10"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Sáu nhân mười bằng sáu mươi. Cảm ơn các cháu! Cô thổi gió ấm đưa ban nhạc về xưởng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm xuống, bão đã tạnh hẳn. Trong xưởng gỗ ấm áp, ai cũng mệt mà vui."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hôm nay hứng trứng, chèn vỉ, đếm ủng: toàn là chia cho sáu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình viết cả ngày hôm nay thành bảng chia sáu nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu chia sáu bằng một, mười hai chia sáu bằng hai, cứ thế đến sáu mươi chia sáu bằng mười.",
+     "phepTinh": "6 : 6 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân sáu hôm trứng nhảy múa: sáu nhân bảy bằng bốn mươi hai!",
+     "phepTinh": "42 : 6 = 7"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hôm nay em làm quả trứng biết nói, lại còn biết hắt xì nữa!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Quả trứng to nhất nông trại, mà chẳng ấp ra con gà nào!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mai mình đi cắm trại nhé chị Cốm! Em sẽ đánh dấu nhật ký từng ngày!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn Dẻo trượt dẹp lép vào vở ô li trên sàn xưởng. Cốm vẫy tay: Mai gặp ở khu cắm trại!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 24 : 6 = ?",
+   "luaChon": [
+    "5",
+    "3",
+    "4"
+   ],
+   "dung": "4",
+   "goiY": "Sáu nhân mấy thì bằng hai mươi tư?",
+   "khen": "Đúng rồi! Hai mươi tư chia sáu bằng bốn."
+  },
+  {
+   "cauHoi": "Có sáu mươi quả trứng chia đều vào sáu hộp. Mỗi hộp mấy quả trứng?",
+   "luaChon": [
+    "60",
+    "10",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Chia lần lượt, mỗi hộp một quả trứng.",
+   "khen": "Giỏi lắm! Sáu mươi chia sáu bằng mười."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 54",
+   "luaChon": [
+    "9",
+    "10",
+    "8"
+   ],
+   "dung": "9",
+   "goiY": "Đếm thêm sáu đến năm mươi tư.",
+   "khen": "Đúng! Sáu nhân chín bằng năm mươi tư, nên năm mươi tư chia sáu bằng chín."
+  },
+  {
+   "cauHoi": "Có ba mươi sáu quả trứng, mỗi hộp sáu quả trứng. Được mấy hộp?",
+   "luaChon": [
+    "5",
+    "7",
+    "6"
+   ],
+   "dung": "6",
+   "goiY": "Cứ sáu quả trứng là một hộp.",
+   "khen": "Đúng rồi! Ba mươi sáu chia sáu bằng sáu."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 30 : 6 = 5",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: sáu nhân năm bằng mấy?",
+   "khen": "Chính xác! Ba mươi chia sáu bằng năm."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy mười hai chia sáu bằng mấy? 6 × 2 = 12",
+   "luaChon": [
+    "2",
+    "12",
+    "6"
+   ],
+   "dung": "2",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Mười hai chia sáu bằng hai."
+  },
+  {
+   "cauHoi": "Từ bốn mươi hai nhảy lùi, mỗi bước sáu, về số không. Mấy bước?",
+   "luaChon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Mỗi bước bớt sáu, đếm số bước.",
+   "khen": "Giỏi quá! Bốn mươi hai chia sáu bằng bảy."
+  },
+  {
+   "cauHoi": "Mỗi hộp sáu quả trứng. Có mấy hộp?",
+   "luaChon": [
+    "4",
+    "2",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số hộp.",
+   "khen": "Đúng rồi! Mười tám chia sáu bằng ba.",
+   "hinh": {
+    "item": "🥚",
+    "each": 6,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 48",
+   "luaChon": [
+    "7",
+    "9",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Đếm thêm sáu đến bốn mươi tám.",
+   "khen": "Đúng! Sáu nhân tám bằng bốn mươi tám, nên bốn mươi tám chia sáu bằng tám."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng một?",
+   "luaChon": [
+    "6 : 6",
+    "6 : 1",
+    "12 : 6"
+   ],
+   "dung": "6 : 6",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Sáu chia sáu bằng một."
+  }
+ ]
+}

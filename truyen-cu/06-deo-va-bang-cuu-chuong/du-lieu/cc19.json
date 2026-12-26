@@ -1,0 +1,484 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc19",
+ "so": 19,
+ "ten": "Hội thao giành cúp vàng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay sân bóng treo cờ xanh đỏ. Hội thao bắt đầu: Đội Cam gặp Đội Tím!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên cỏ rung rinh. Bộp! Dẻo rơi ra, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hội thao hả? Cho tớ vào Đội Cam với cậu nhé!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Luật của Cô: hô đúng phép nhân thì mới được tính điểm. Hô sai là mất lượt nhé!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Trò một: ném vòng. Vòng vào cọc nào thì được số điểm ghi trên cọc ấy."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ",
+     "loi": "Tớ nhắm cọc chín. Ném nhé: một, hai, ba, bốn!"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ",
+     "loi": "Bốn vòng ở cọc chín. Chín nhân bốn bằng ba mươi sáu!",
+     "phepTinh": "9 × 4 = 36"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tới tớ! Sáu vòng vào cọc bảy, không trượt cái nào."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Sáu vòng ở cọc bảy. Bảy nhân sáu bằng bốn mươi hai!",
+     "phepTinh": "7 × 6 = 42"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đội Tím: ba mươi sáu cộng bốn mươi hai, được bảy mươi tám điểm!",
+     "phepTinh": "9 × 4 + 7 × 6 = 78"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đội Tím nhảy cẫng lên. Bảy mươi tám điểm, khó đuổi kịp lắm đây!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tới lượt Đội Cam. Cốm đứng sau cọc mười, cọc nhiều điểm nhất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ném bốn vòng nhé. Một, hai, ba, bốn, vào hết!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ném được bốn vòng ở cọc mười. Mười nhân bốn bằng bốn mươi ạ!",
+     "phepTinh": "10 × 4 = 40"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Tay cao su kéo căng như dây ná, bắn chín vòng một lúc!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phựt! Tay bật quá đà, vòng bay tán loạn khắp sân. Dẻo giật mình nhìn theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vòng đã nằm yên. Ba vòng ở cọc năm, sáu vòng ở cọc hai, vẫn trúng cọc cả!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chệch cả rồi! Nhưng vẫn trúng cọc mà. Năm nhân ba bằng mười lăm ạ!",
+     "phepTinh": "5 × 3 = 15"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn sáu vòng ở cọc hai. Hai nhân sáu bằng mười hai ạ!",
+     "phepTinh": "2 × 6 = 12"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đội Cam: bốn mươi, mười lăm và mười hai, được sáu mươi bảy điểm.",
+     "phepTinh": "10 × 4 + 5 × 3 + 2 × 6 = 67"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Bảy mươi tám nhiều hơn sáu mươi bảy. Trò một, Đội Tím thắng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không sao! Trò hai là chạy tiếp sức ở sân cát. Mình gỡ lại nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở sân cát có hai làn vòng nhảy. Mỗi vòng cắm một tấm số."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Nhảy hết làn, hô số ở vòng cuối, rồi chạm tay bạn. Lượt về cũng thế."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ với cậu chờ ở đầu kia nhé. Ai về trước thì thắng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một, hai, ba, chạy! DJ nhảy mỗi vòng thêm ba, Cốm nhảy mỗi vòng thêm bốn."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ",
+     "loi": "Ba, sáu, chín… hai mươi tư! Tám vòng: ba nhân tám bằng hai mươi tư!",
+     "phepTinh": "3 × 8 = 24"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn, tám, mười hai… hai mươi tư! Sáu vòng: bốn nhân sáu bằng hai mươi tư ạ!",
+     "phepTinh": "4 × 6 = 24"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cả hai hô đúng! Chạm tay đồng đội đi, lượt về nào!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lượt về! Carlita lăn bánh, mỗi vòng thêm tám: tám, mười sáu…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo sốt ruột, co chân lò xo bật thật mạnh. Vèo! Dẻo bay vọt lên tận mây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bịch! Dẻo rơi đúng về chỗ cũ, mắt quay mòng mòng. Carlita đã tới vòng cuối!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tám, mười sáu, hai mươi… ba! Con về đích rồi!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Sai rồi con! Hô lại cho đúng thì mới được tính."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tới lượt tớ! Sáu, mười hai, mười tám, hai mươi tư!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn vòng, mỗi vòng sáu. Sáu nhân bốn bằng hai mươi tư ạ!",
+     "phepTinh": "6 × 4 = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay cao su của Dẻo vươn dài tít, chạm cột cờ đích trước Carlita một chút!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Ba vòng, mỗi vòng tám. Tám nhân ba bằng hai mươi tư ạ!",
+     "phepTinh": "8 × 3 = 24"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cả hai đều đúng, nhưng Đội Cam chạm đích trước. Trò hai, Đội Cam thắng!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Hòa một trò rồi! Trò cuối ở vườn rau: cờ ca-rô phép nhân. Đội nào thắng thì lấy cúp!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vườn rau có một bảng cờ ca-rô thật to. Mỗi ô ghi một phép nhân."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Muốn lấy ô nào, con phải hô đúng tích. Ba ô thẳng hàng là thắng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con lấy ô góc. Hai nhân bảy bằng mười bốn ạ!",
+     "phepTinh": "2 × 7 = 14"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ",
+     "loi": "Tớ lấy ô giữa. Sáu nhân chín bằng năm mươi tư!",
+     "phepTinh": "6 × 9 = 54"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tay tớ dài, tớ với tới góc bên kia. Bảy nhân tám bằng năm mươi sáu!",
+     "phepTinh": "7 × 8 = 56"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ lấy ô trên, để mình có cột giữa. Chín nhân bảy bằng sáu mươi ba!",
+     "phepTinh": "9 × 7 = 63"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tím sắp có cột giữa! Chặn ngay: mười nhân sáu bằng sáu mươi!",
+     "phepTinh": "10 × 6 = 60"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảng đã kín năm ô. Hai đội nhìn nhau, ai cũng nín thở."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "loi": [
+    {
+     "ai": "dj",
+     "ten": "DJ",
+     "loi": "Cam có hai ô hàng dưới rồi! Tớ chặn: năm nhân chín bằng bốn mươi lăm!",
+     "phepTinh": "5 × 9 = 45"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tím sắp có đường chéo! Tớ chặn: bốn nhân tám bằng ba mươi hai!",
+     "phepTinh": "4 × 8 = 32"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Cam sắp có cột bên phải! Tớ chặn: tám nhân tám bằng sáu mươi bốn!",
+     "phepTinh": "8 × 8 = 64"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tím có hai ô hàng giữa, ô cuối là của tớ. Ba nhân sáu bằng mười tám!",
+     "phepTinh": "3 × 6 = 18"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Kín cả chín ô mà không đội nào có ba ô thẳng hàng. Hòa rồi!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Mỗi đội thắng một trò, hòa một trò. Chiếc cúp này là của cả hai đội!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm, Dẻo, DJ và Carlita reo hò quanh chiếc cúp vàng. Ai cũng vui."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Hôm nay các con hô đủ bảng nhân từ hai tới mười. Giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép, trượt vèo vào cuốn vở ô li dưới gốc rau. Hẹn gặp lại!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có bốn cọc, mỗi cọc chín vòng. Tất cả mấy vòng?",
+   "luaChon": [
+    "45",
+    "36",
+    "4"
+   ],
+   "dung": "36",
+   "goiY": "Chín nhân bốn.",
+   "khen": "Giỏi lắm! Chín nhân bốn bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 7 × 6 = ?",
+   "luaChon": [
+    "42",
+    "49",
+    "41"
+   ],
+   "dung": "42",
+   "goiY": "Lấy bảy, sáu lần.",
+   "khen": "Đúng rồi! Bảy nhân sáu bằng bốn mươi hai."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 10 × ? = 40",
+   "luaChon": [
+    "4",
+    "5",
+    "3"
+   ],
+   "dung": "4",
+   "goiY": "Lấy mười mấy lần thì được bốn mươi?",
+   "khen": "Đúng! Mười nhân bốn bằng bốn mươi."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 5 × 3  ?  5 × 8",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "5 × 3 = 15. Còn 5 × 8?",
+   "khen": "Đúng rồi! 15 < 40."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 12?",
+   "luaChon": [
+    "2 × 7",
+    "2 × 6",
+    "2 × 5"
+   ],
+   "dung": "2 × 6",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Hai nhân sáu bằng mười hai."
+  },
+  {
+   "cauHoi": "Đếm thêm ba: số tiếp theo là? 15, 18, 21, ?",
+   "luaChon": [
+    "25",
+    "24",
+    "27"
+   ],
+   "dung": "24",
+   "goiY": "Lấy số cuối cộng thêm ba.",
+   "khen": "Đúng rồi! Ba nhân tám bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 8 + 8 + 8",
+   "luaChon": [
+    "8 × 4",
+    "8 × 3",
+    "3 × 3"
+   ],
+   "dung": "8 × 3",
+   "goiY": "Có mấy số tám cộng với nhau?",
+   "khen": "Đúng rồi! Lấy tám, ba lần. Tám nhân ba bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 4 × 8 = 32",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại bốn nhân tám xem nào.",
+   "khen": "Chính xác! Bốn nhân tám bằng ba mươi hai."
+  },
+  {
+   "cauHoi": "Có bốn vòng nhảy, mỗi vòng sáu bước. Tất cả mấy bước?",
+   "luaChon": [
+    "4",
+    "30",
+    "24"
+   ],
+   "dung": "24",
+   "goiY": "Sáu nhân bốn.",
+   "khen": "Giỏi lắm! Sáu nhân bốn bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 7 × ? = 56",
+   "luaChon": [
+    "9",
+    "7",
+    "8"
+   ],
+   "dung": "8",
+   "goiY": "Lấy bảy mấy lần thì được năm mươi sáu?",
+   "khen": "Đúng! Bảy nhân tám bằng năm mươi sáu."
+  }
+ ]
+}

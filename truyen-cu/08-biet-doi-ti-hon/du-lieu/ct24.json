@@ -1,0 +1,320 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct24",
+ "so": 24,
+ "ten": "Nhà Máy Giấc Ngủ",
+ "ghiChuNguon": "KidsHealth \"How Much Sleep Do Kids Need?\" (6–13 tuổi: 9–12 tiếng; tắt mọi màn hình ít nhất 1 tiếng trước giờ ngủ; lúc ngủ sâu cơ thể tiết chất cần cho lớn lên); Sleep Foundation \"How Much Sleep Do Babies and Kids Need?\" (trẻ tuổi đi học ngủ 9–12 tiếng mỗi ngày). \"Sao ngủ\" = cách kể chất não tiết ra khi trời tối giúp buồn ngủ (không nêu tên chất).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "dreampup",
+   "ten": "Dream Pup"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Trùm chăn chơi khuya",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Đảo Giấc Mơ Ngọt Ngào, đậu trên chiếc giường êm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay Nobita ngủ lại trên đảo. Bạn ấy trùm chăn, lén chơi máy tính bảng tới khuya."
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… Nobita ơi, khuya lắm rồi. Cậu tắt máy đi ngủ nhé?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dream Pup ơi, mắt tớ vẫn tỉnh queo. Tớ chẳng buồn ngủ chút nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem nhà máy giấc ngủ trong não Nobita nhé! Dream Pup đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… đi chứ! Tớ sẽ đi thật khẽ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thêm một ván nữa thôi!"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… khuya rồi đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đảo này toàn mây bông!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nhà máy sao ngủ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngáp một cái thật khẽ. Tàu Hạt Đậu bay vào, lượn lên tới não."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, đây là nhà máy giấc ngủ. Trời tối, não làm ra những sao ngủ lấp lánh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao ngủ bay khắp đầu thì mắt díp lại, người thấy buồn ngủ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng sao ngủ ít quá! Mấy ngôi còn nấp tít trong góc kìa!"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… Sao Ước ơi, bụng tớ cũng sáng dịu như sao ngủ đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao ngủ làm mình buồn ngủ!"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… đi nhẹ thôi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao ngủ dễ thương ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sao ngủ trốn ánh xanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ ngoài, ánh sáng xanh của máy tính bảng chiếu vào mắt Nobita. Sao ngủ giật mình, trốn mất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ánh sáng màn hình làm não tưởng trời còn sáng. Thế là sao ngủ đến muộn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ngủ muộn một chút thì có sao đâu?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có đấy, Cốm. Lúc ngủ say, cơ thể làm chất giúp mình lớn và sửa chỗ mệt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn nhỏ cỡ tuổi Nobita cần ngủ khoảng chín đến mười hai tiếng mỗi ngày."
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… ngủ đủ thì sáng mai Nobita mới khoẻ, mới vui!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ánh xanh chói mắt quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao ngủ đang trốn đó!"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… ngủ đủ mới lớn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tắt hết ánh sáng xanh",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối! Ánh sáng xanh vẫn chiếu vào chói quá, sao ngủ chẳng dám ra!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu tắt máy tính bảng, tắt cả đèn to nhé! Chỉ để đèn ngủ thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ tắt máy rồi, đèn to cũng tắt rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từng ô sáng xanh tắt phụt. Sao ngủ ùa ra, bay khắp vòm như đàn đom đóm."
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… Nobita ơi, nhắm mắt, thở chậm thôi nhé. Sao ngủ tới rồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ… Dream Pup ơi… tớ buồn ngủ quá rồi…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tắt hết rồi, tối dịu ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao ngủ bay ra rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ngáp rồi đây…"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ngủ ngon là lớn nhanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống chiếc gối rộng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam thật khẽ. Cả đội to trở lại bên giường êm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chúc cả nhà ngủ ngon nhé… Mai tớ dậy sớm chơi với cậu, Dream Pup…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Tắt màn hình, đi ngủ sớm."
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… Các cậu ơi! Ngủ ngon là lớn nhanh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Ngon Miệng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Máy cất đi, ngủ thôi…"
+    },
+    {
+     "ai": "dreampup",
+     "ten": "Dream Pup",
+     "loi": "Suỵt… ngủ ngon nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sao ngủ bay khắp đảo!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trước giờ ngủ nên làm gì?",
+   "luaChon": [
+    "Tắt màn hình",
+    "Xem phim tiếp",
+    "Uống nước ngọt"
+   ],
+   "dung": "Tắt màn hình",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Đúng rồi! Tắt màn hình, đi ngủ sớm."
+  },
+  {
+   "cauHoi": "Lúc ngủ say, cơ thể làm gì?",
+   "luaChon": [
+    "Lớn và sửa mệt",
+    "Chạy nhảy",
+    "Ăn bánh"
+   ],
+   "dung": "Lớn và sửa mệt",
+   "goiY": "Ngủ ngon là… lớn nhanh!",
+   "khen": "Giỏi quá! Ngủ ngon là lớn nhanh."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Nhà máy giấc ngủ!"
+}

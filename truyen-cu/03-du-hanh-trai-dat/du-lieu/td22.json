@@ -1,0 +1,462 @@
+{
+ "truyen": "traidat",
+ "chuong": "td22",
+ "so": 22,
+ "ten": "Kỷ băng hà và voi ma mút",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây hơn hai triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống một nơi trắng xoá tuyết. Gió lạnh thổi vù vù ngoài bong bóng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, mình đang ở kỷ băng hà. Trời lạnh hơn bây giờ rất nhiều."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, nhìn ngoài kia lạnh quá, tớ run cầm cập luôn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy từ túi thần kỳ ra một chiếc khăn len đỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Doraemon! Khăn len ấm quá, tớ thích lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, sao hồi đó trời lại lạnh thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng Trái Đất lạnh đi trong nhiều nghìn năm, rồi ấm lên, rồi lại lạnh đi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy hồi đó nhiều nơi phủ đầy tuyết trắng nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông đội mũ tuyết trắng xinh quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong bong bóng ấm áp, không lo bị lạnh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khăn len đỏ này mềm và ấm lắm đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tuyết trắng đẹp ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Băng phủ phía bắc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phía bắc, những lớp băng khổng lồ phủ kín cả đồng bằng và núi đồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, lớp băng này dày cỡ nào vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có chỗ dày tới vài ki-lô-mét, Nobita ạ. Cao hơn cả những toà nhà cao nhất đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nước ở đâu mà nhiều băng thế hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước từ biển bay lên thành mây, rơi xuống thành tuyết, rồi đóng lại thành băng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì nước bị giữ lại thành băng nên mực nước biển lúc ấy thấp hơn bây giờ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bờ biển lùi ra xa hơn, chắc đi dạo thích lắm! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Kỷ băng hà rất lạnh, băng dày phủ nhiều vùng phía bắc."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng lạnh toát, mình chỉ nhìn thôi nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi to lên để khỏi quên!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian không sợ lạnh đâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Băng lấp lánh như kim cương!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Voi ma mút lông dày",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đàn voi ma mút đi chậm rãi qua cánh đồng tuyết, bộ lông nâu dày rung rinh theo gió."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn voi này to quá, mà lại có lông nữa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là voi ma mút, họ hàng của loài voi ngày nay."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bộ lông dày giúp các bạn ấy giữ ấm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngà cong của bạn ấy dài hơn cả người tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Sao Ước ạ. Các nhà khoa học nghĩ rằng bạn ấy dùng ngà gạt tuyết để tìm cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú voi ma mút con đi lẽo đẽo theo mẹ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bé con trông như một cục bông biết đi nhỉ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Voi ma mút có lông dày để giữ ấm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Voi ma mút bước đi chậm mà chắc."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ vẽ thêm voi ma mút vào vở nữa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ muốn vuốt thử bộ lông ấy quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Voi ma mút giống cục bông ghê!"
+    }
+   ],
+   "phim": [
+    "phim/ep20-ky-bang-ha-bat-dau.mp4"
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Châu Phi, cách đây khoảng 300 nghìn năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới châu Phi, cách đây khoảng ba trăm nghìn năm. Một người xuất hiện, đứng thẳng, tay cầm ngọn giáo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn ấy trông giống chúng mình quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Homo sapiens, người hiện đại, Cốm ạ. Chúng mình cũng thuộc loài này đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy mặc gì vậy hả Doraemon? Có nhà ở không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy khoác da thú cho ấm, biết dùng lửa và làm giáo đá. Nhà thì chưa có đâu, Nobita ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi từng nhóm người rời châu Phi, đi tới khắp nơi trên Trái Đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ một nhóm lớn rời châu Phi khoảng sáu mươi nghìn năm trước, rồi tới châu Á, châu Úc, châu Âu, và sau cùng là châu Mỹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi xa vậy bằng cách nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bằng đôi chân, từng chặng một trong hàng nghìn năm. Lúc biển thấp, họ còn đi qua những dải đất nối liền, Sao Ước ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Họ giỏi quá! Tớ mới đi mấy bước đã mỏi chân rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy dùng giáo để săn thú."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chấm đỏ đi từ châu Phi ra khắp nơi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Đi hoài vẫn chưa tới!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hang đá châu Âu, rồi khoảng 12 nghìn năm trước, băng tan",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian dừng ở một hang đá bên châu Âu, lúc băng hà còn lạnh. Trên vách hang có những bức tranh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, ai vẽ tranh trên vách hang vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người hiện đại vẽ đấy, Sao Ước ạ. Họ dùng đất đỏ, than đen và cả bàn tay để vẽ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ vẽ những con thú mình gặp: voi ma mút, ngựa, bò rừng. Còn có cả hình bàn tay in lên vách nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tranh đẹp quá! Họ vẽ để kể chuyện cho nhau nghe phải không hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ có thể thế, Cốm ạ. Nhiều bức tranh còn nguyên suốt hàng chục nghìn năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trời ấm lên dần. Mặt Trời toả nắng, những khối băng lớn bắt đầu tan."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, băng tan thành nước chảy tí tách kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng tan thành suối nhỏ, chảy ra sông rồi ra biển. Cỏ xanh lại mọc lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khoảng mười hai nghìn năm trước, kỷ băng hà đã kết thúc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ấm quá! Tớ cởi khăn len ra được rồi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, voi ma mút có còn không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dần dần, voi ma mút không còn nữa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng họ hàng của các bạn ấy là loài voi vẫn sống tới ngày nay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Kỷ băng hà rất lạnh. Khi trời ấm lại, băng tan dần."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng gặp nắng ấm là tan thành nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sắp xong bài tập rồi, vui quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sau mùa lạnh luôn là mùa ấm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cỏ xanh mọc lại rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng muốn vẽ lên vách hang!"
+    }
+   ],
+   "phim": [
+    "phim/ep21-bang-ha-cuoi-cung.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Voi ma mút giữ ấm bằng gì?",
+   "luaChon": [
+    "Lông dày",
+    "Áo len",
+    "Mái nhà"
+   ],
+   "dung": "Lông dày",
+   "goiY": "Doraemon nói bộ lông của bạn ấy rất dày.",
+   "khen": "Đúng rồi! Voi ma mút giữ ấm bằng lông dày."
+  },
+  {
+   "cauHoi": "Kỷ băng hà là thời kỳ thế nào?",
+   "luaChon": [
+    "Rất lạnh",
+    "Rất nóng",
+    "Rất nhiều mưa"
+   ],
+   "dung": "Rất lạnh",
+   "goiY": "Tuyết và băng phủ khắp nơi.",
+   "khen": "Giỏi quá! Kỷ băng hà rất lạnh."
+  },
+  {
+   "cauHoi": "Người xưa vẽ tranh hang bằng gì?",
+   "luaChon": [
+    "Đất đỏ và than",
+    "Bút bi",
+    "Sơn dầu"
+   ],
+   "dung": "Đất đỏ và than",
+   "goiY": "Họ dùng những thứ có sẵn trong thiên nhiên.",
+   "khen": "Đúng rồi! Người xưa vẽ bằng đất đỏ, than đen và cả bàn tay."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Kỷ băng hà và voi ma mút!"
+}

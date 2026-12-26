@@ -1,0 +1,436 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt12",
+ "so": 12,
+ "ten": "Vua Đavít và vua Salômôn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "thanhvinh",
+   "ten": "Thánh vịnh"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "david",
+   "ten": "Đavít"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "salomon",
+   "ten": "Salômôn"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Rước Hòm Bia",
+   "nguon": "khung truyện; 2 Sm 6,12-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy mới tìm thấy hơi nhàu, góc giấy cong lên."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm nhìn xem, trang cuốn Kinh Thánh của Mẹ đây rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay là chuyện vua Đavít đưa Hòm Bia về Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hòm Bia là dấu Thiên Chúa ở giữa dân. Cả dân reo hò rước Hòm về."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tù và vang lên. Nhà vua chỉ quấn tấm vải gai đơn sơ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông nhảy múa hết sức mình trước nhan Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vua mà múa như em bé luôn hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vì ông vui lắm, vui vì Chúa ở cùng dân."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả dân reo hò rước Hòm Bia về Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Đavít nhảy múa hết sức mình trước nhan Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng tù và vang lên khắp nơi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chúa là mục tử",
+   "nguon": "Tv 23,1-4",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có một bài Thánh vịnh của vua Đavít: bài số hai mươi ba."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thánh vịnh là bài hát cầu nguyện dâng lên Chúa."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Chúa là mục tử chăn dắt tôi, tôi chẳng thiếu thốn gì."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Trong đồng cỏ xanh tươi, Người cho tôi nằm nghỉ."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Người đưa tôi tới dòng nước trong lành."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Dầu qua lũng âm u, con sợ gì nguy khốn, vì có Chúa ở cùng."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Côn trượng Ngài bảo vệ, con vững dạ an tâm."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Vậy con là chú chiên con của Chúa hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Chúa luôn trông chừng con, kể cả lúc trời tối."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Trong đồng cỏ xanh tươi, Người cho tôi nằm nghỉ."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Người đưa tôi tới dòng nước trong lành."
+    },
+    {
+     "ai": "thanhvinh",
+     "ten": "Thánh vịnh",
+     "loi": "Côn trượng Ngài bảo vệ, con vững dạ an tâm."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lời hứa cho nhà Đavít",
+   "nguon": "2 Sm 7,1-5.8.11-13; Mt 1,1",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Đavít ở trong ngôi nhà bằng gỗ bá hương rất đẹp."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Tôi ở nhà gỗ bá hương, còn Hòm Bia Thiên Chúa lại ở trong lều vải."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua nói với ngôn sứ Nathan, và ông bảo vua cứ làm theo lòng mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng ngay đêm ấy, Thiên Chúa phán với Nathan."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Chính Ta đã cất nhắc Đavít, từ đồng cỏ chăn chiên, lên lãnh đạo dân Ta."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đức Chúa sẽ lập cho nó một nhà. Dòng dõi nó sẽ nối ngôi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Chính con nó sẽ xây nhà tôn kính danh Ta."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngai vàng của nó sẽ vững bền mãi mãi."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Nhà ở đây nghĩa là dòng dõi của vua Đavít."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Chúa Giêsu sau này sinh ra trong dòng dõi ấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà của vua Đavít làm bằng gỗ bá hương."
+    },
+    {
+     "ai": "david",
+     "ten": "Đavít",
+     "loi": "Hòm Bia Thiên Chúa lại ở trong lều vải."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Chính Ta đã cất nhắc nó từ đồng cỏ chăn chiên."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Salômôn xin ơn khôn ngoan",
+   "nguon": "1 V 2,12; 3,5-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau vua Đavít, con trai ông là Salômôn lên làm vua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đêm, Thiên Chúa hiện ra với Salômôn trong giấc mơ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con cứ xin đi, Ta sẽ ban cho."
+    },
+    {
+     "ai": "salomon",
+     "ten": "Salômôn",
+     "loi": "Con còn trẻ, chưa biết cách cai trị dân."
+    },
+    {
+     "ai": "salomon",
+     "ten": "Salômôn",
+     "loi": "Xin ban cho con một tâm hồn biết lắng nghe."
+    },
+    {
+     "ai": "salomon",
+     "ten": "Salômôn",
+     "loi": "Để con cai trị dân Chúa và phân biệt phải trái."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa hài lòng. Salômôn không xin sống lâu hay giàu có."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta ban cho con một tâm hồn khôn ngoan minh mẫn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Cả điều con không xin, Ta cũng ban: giàu có và vinh quang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Salômôn tỉnh dậy, thì ra là một giấc mơ. Ông về Giêrusalem tạ ơn Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "salomon",
+     "ten": "Salômôn",
+     "loi": "Xin ban cho con một tâm hồn biết lắng nghe."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa hiện ra với Salômôn trong giấc mơ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Cả điều con không xin, Ta cũng ban."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đền Thờ",
+   "nguon": "1 V 6,1.7.20-22; 8,6.10-11.27; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Salômôn xây Đền Thờ cho Chúa ở Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ dùng đá đã đẽo sẵn, nên lúc xây không nghe tiếng búa, tiếng rìu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua dát vàng ròng khắp bên trong Đền Thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tư tế rước Hòm Bia vào nơi thánh nhất. Khi họ bước ra, mây toả đầy Đền Thờ."
+    },
+    {
+     "ai": "salomon",
+     "ten": "Salômôn",
+     "loi": "Trời cao thăm thẳm còn không chứa nổi Chúa, huống chi ngôi nhà con xây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đền Thờ đẹp quá! Chúa ở trong đó thật hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chúa ở khắp nơi. Nhà thờ là nơi cả nhà mình gặp Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin cho con một tâm hồn biết lắng nghe."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sau có ngôn sứ cầu nguyện, rồi lửa từ trời xuống! Mình đọc tiếp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Salômôn xây Đền Thờ cho Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua dát vàng ròng khắp bên trong Đền Thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây toả đầy Đền Thờ: vinh quang của Chúa tràn ngập."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vua Đavít nhảy múa vì sao?",
+   "luaChon": [
+    "Vì trời lạnh",
+    "Vì vui, Chúa ở cùng",
+    "Vì bị đau"
+   ],
+   "dung": "Vì vui, Chúa ở cùng",
+   "goiY": "Vua nhảy múa vì Chúa ở cùng dân.",
+   "khen": "Đúng rồi! Vua vui vì Chúa ở cùng dân."
+  },
+  {
+   "cauHoi": "Chúa là mục tử, con là gì?",
+   "luaChon": [
+    "Chiên con",
+    "Mèo con",
+    "Gà con"
+   ],
+   "dung": "Chiên con",
+   "goiY": "Trong Thánh vịnh, Chúa chăn dắt như người chăn chiên.",
+   "khen": "Giỏi quá! Con là chiên con của Chúa."
+  },
+  {
+   "cauHoi": "Salômôn xin Chúa điều gì?",
+   "luaChon": [
+    "Thật nhiều vàng",
+    "Sống thật lâu",
+    "Tâm hồn biết lắng nghe"
+   ],
+   "dung": "Tâm hồn biết lắng nghe",
+   "goiY": "Salômôn xin lúc nằm mơ; ông nói về lắng nghe.",
+   "khen": "Chính xác! Salômôn xin một tâm hồn biết lắng nghe."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đền Thờ!"
+}

@@ -1,0 +1,447 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt24",
+ "so": 24,
+ "ten": "Chúa yêu trẻ em",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "dakeu",
+   "ten": "Dakêu"
+  },
+  {
+   "ma": "phero",
+   "ten": "Simon Phêrô"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "macta",
+   "ten": "Mácta"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cứ để trẻ em đến với Thầy",
+   "nguon": "khung truyện; Mc 10,13-16",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm xoay xoay trang giấy mới tìm được, mắt sáng lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này vẽ toàn các em bé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta dẫn trẻ em đến với Chúa Giêsu, để Người đặt tay trên các em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ la rầy họ. Thấy vậy, Chúa Giêsu bực mình nói:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cứ để trẻ em đến với Thầy, đừng ngăn cấm chúng,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "vì Nước Thiên Chúa là của những ai giống như chúng."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy bảo thật anh em: ai không đón nhận Nước Thiên Chúa"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "với tâm hồn một trẻ em, thì sẽ chẳng được vào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Người ôm lấy các trẻ em và đặt tay chúc lành cho chúng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta dẫn trẻ em đến với Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu ôm các em và đặt tay chúc lành."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cứ để trẻ em đến với Thầy."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ông Dakêu trên cây sung",
+   "nguon": "Lc 19,1-10",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu vào thành Giêricô và đi ngang qua đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó có ông Dakêu, đứng đầu những người thu thuế, và rất giàu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông muốn xem Chúa Giêsu là ai, nhưng dân đông quá, mà ông lại lùn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông liền chạy lên trước, leo lên một cây sung, vì Người sắp đi qua đó."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Này ông Dakêu, xuống mau đi, vì hôm nay tôi phải ở lại nhà ông!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông vội tụt xuống, mừng rỡ đón rước Người, còn mọi người thì xầm xì."
+    },
+    {
+     "ai": "dakeu",
+     "ten": "Dakêu",
+     "loi": "Thưa Ngài, đây phân nửa tài sản của tôi, tôi cho người nghèo;"
+    },
+    {
+     "ai": "dakeu",
+     "ten": "Dakêu",
+     "loi": "và nếu tôi đã chiếm đoạt của ai, tôi xin đền gấp bốn."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Hôm nay, ơn cứu độ đã đến cho nhà này."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Con Người đến để tìm và cứu những gì đã mất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Dakêu leo lên cây sung để xem Chúa Giêsu."
+    },
+    {
+     "ai": "dakeu",
+     "ten": "Dakêu",
+     "loi": "Tôi xin đền gấp bốn."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Này ông Dakêu, xuống mau đi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Anh là Phêrô, nghĩa là Tảng Đá",
+   "nguon": "Mt 16,13-19",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu đến vùng Xêdarê Philípphê và hỏi các môn đệ:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Người ta nói Con Người là ai?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông kể: người thì nói Gioan Tẩy Giả, người thì nói Êlia, người khác nói một ngôn sứ."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Còn anh em, anh em bảo Thầy là ai?"
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon Phêrô",
+     "loi": "Thầy là Đấng Kitô, Con Thiên Chúa hằng sống."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh là Phêrô, nghĩa là Tảng Đá."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Trên tảng đá này, Thầy sẽ xây Hội Thánh của Thầy."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy sẽ trao cho anh chìa khoá Nước Trời."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Hội Thánh là gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là đại gia đình của Chúa. Ông Phêrô giữ chìa khoá nhà ấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh là Phêrô, nghĩa là Tảng Đá."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Thầy sẽ trao cho anh chìa khoá Nước Trời."
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon Phêrô",
+     "loi": "Thầy là Đấng Kitô, Con Thiên Chúa hằng sống."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Anh Ladarô đau nặng",
+   "nguon": "Ga 11,1-27",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở làng Bêtania có anh Ladarô và hai chị là cô Mácta và cô Maria."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu quý mến cả ba anh chị em."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh Ladarô đau nặng. Hai cô cho người đến báo với Chúa Giêsu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi Chúa Giêsu đến, anh Ladarô đã nằm trong mồ được bốn ngày rồi."
+    },
+    {
+     "ai": "macta",
+     "ten": "Mácta",
+     "loi": "Thưa Thầy, nếu có Thầy ở đây, em con đã không chết."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Em chị sẽ sống lại!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chính Thầy là sự sống lại và là sự sống."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ai tin vào Thầy, thì dù đã chết, cũng sẽ được sống."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chị có tin thế không?"
+    },
+    {
+     "ai": "macta",
+     "ten": "Mácta",
+     "loi": "Thưa Thầy, có. Con vẫn tin Thầy là Đức Kitô, Con Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh Ladarô đã nằm trong mồ được bốn ngày."
+    },
+    {
+     "ai": "macta",
+     "ten": "Mácta",
+     "loi": "Nếu có Thầy ở đây, em con đã không chết."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chính Thầy là sự sống lại và là sự sống."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Anh Ladarô, hãy ra khỏi mồ",
+   "nguon": "Ga 11,32-44; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô Maria phủ phục dưới chân Chúa Giêsu và khóc. Mọi người khóc theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu xúc động trong lòng. Rồi Người cũng khóc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người đến mộ, là một cái hang có phiến đá đậy lại. Người bảo đem phiến đá đi."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Lạy Cha, con cảm tạ Cha, vì Cha đã nhậm lời con."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh Ladarô, hãy ra khỏi mồ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh Ladarô liền ra, chân tay còn quấn vải, mặt còn phủ khăn."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cởi khăn và vải cho anh ấy, rồi để anh ấy đi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúa khóc vì thương anh Ladarô, phải không Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng con. Chúa thương từng người, và Người là sự sống."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau Chúa vào Giêrusalem. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi mộ là một cái hang có phiến đá đậy lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh Ladarô ra khỏi mồ, mặt còn phủ khăn."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh Ladarô, hãy ra khỏi mồ!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ông Dakêu leo lên cây gì?",
+   "luaChon": [
+    "Cây dừa",
+    "Cây mít",
+    "Cây sung"
+   ],
+   "dung": "Cây sung",
+   "goiY": "Con xem lại trang thứ hai nhé.",
+   "khen": "Giỏi quá! Ông Dakêu leo lên cây sung."
+  },
+  {
+   "cauHoi": "Phêrô nghĩa là gì?",
+   "luaChon": [
+    "Tảng Đá",
+    "Cây Sồi",
+    "Dòng Sông"
+   ],
+   "dung": "Tảng Đá",
+   "goiY": "Con xem lại trang thứ ba nhé.",
+   "khen": "Đúng rồi! Phêrô nghĩa là Tảng Đá."
+  },
+  {
+   "cauHoi": "Chúa Giêsu ôm và chúc lành cho ai?",
+   "luaChon": [
+    "Các vua",
+    "Các em bé",
+    "Các con chim"
+   ],
+   "dung": "Các em bé",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Đúng rồi! Chúa ôm và chúc lành cho các em bé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cây sung!"
+}

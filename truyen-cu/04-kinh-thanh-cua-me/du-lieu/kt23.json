@@ -1,0 +1,455 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt23",
+ "so": 23,
+ "ten": "Những dụ ngôn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "nguoithongluat",
+   "ten": "Người thông luật"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "mucdong",
+   "ten": "Người có chiên"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "conthu",
+   "ten": "Người con thứ"
+  },
+  {
+   "ma": "chanhanhau",
+   "ten": "Người cha"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ai là người thân cận của tôi?",
+   "nguon": "khung truyện; Lc 10,25-29",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, trang này có tới ba bức tranh nhỏ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đó là ba chuyện Chúa kể. Chuyện Chúa kể để dạy gọi là dụ ngôn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, có người thông thạo Luật đứng lên hỏi Chúa Giêsu để thử Người:"
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "Thưa Thầy, tôi phải làm gì để được sự sống đời đời?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu hỏi lại: trong Luật đã viết gì? Ông ấy thưa:"
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "Ngươi phải yêu mến Đức Chúa, Thiên Chúa của ngươi,"
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "hết lòng, hết linh hồn, hết sức lực, và hết trí khôn ngươi,"
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "và yêu mến người thân cận như chính mình."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ông trả lời đúng lắm. Cứ làm như vậy là sẽ được sống."
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "Nhưng ai là người thân cận của tôi?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "Nhưng ai là người thân cận của tôi?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Luật dạy phải yêu mến Thiên Chúa và yêu người thân cận."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Người Samari nhân hậu",
+   "nguon": "Lc 10,30-37",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu kể: Một người đi từ Giêrusalem xuống Giêricô, dọc đường bị rơi vào tay kẻ cướp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúng lấy hết của người ấy rồi bỏ đi, để mặc người ấy nằm bên đường, bị thương nặng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một thầy tư tế rồi một thầy Lêvi đi qua, thấy người bị nạn đều tránh qua bên kia."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi một người Samari đi đường, tới chỗ ấy, thấy vậy thì chạnh lòng thương."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông lại gần, đổ dầu và rượu lên vết thương, băng bó lại, rồi đặt người ấy lên lưng lừa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đưa người ấy về quán trọ mà săn sóc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hôm sau, ông trao hai quan tiền cho chủ quán, nhờ săn sóc và hứa trả thêm nếu tốn kém."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Trong ba người đó, ai là người thân cận của người bị nạn?"
+    },
+    {
+     "ai": "nguoithongluat",
+     "ten": "Người thông luật",
+     "loi": "Chính là người đã thương xót người ấy."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ông hãy đi, và cũng hãy làm như vậy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dọc đường, người ấy bị rơi vào tay kẻ cướp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người Samari đặt người bị nạn lên lưng lừa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đưa người ấy về quán trọ mà săn sóc."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Con chiên bị lạc",
+   "nguon": "Lc 15,3-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu kể một chuyện khác, về con chiên."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Một người có một trăm con chiên mà bị mất một con."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Lẽ nào ông không để chín mươi chín con ngoài đồng hoang,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "mà đi tìm cho kỳ được con chiên bị mất?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tìm được rồi, ông mừng rỡ vác nó lên vai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về đến nhà, ông mời bạn bè, hàng xóm lại và nói:"
+    },
+    {
+     "ai": "mucdong",
+     "ten": "Người có chiên",
+     "loi": "Xin chung vui với tôi, vì tôi đã tìm được con chiên bị mất."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Trên trời cũng vui mừng vì một người tội lỗi ăn năn sám hối."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chỉ mất một con, mà ông cũng đi tìm hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Với Chúa, ai cũng quý, kể cả khi lạc đường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông có một trăm con chiên, mà mất một con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tìm được rồi, ông mừng rỡ vác nó lên vai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông mời bạn bè, hàng xóm đến chung vui."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Người con thứ đi xa",
+   "nguon": "Lc 15,11-20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu kể tiếp: Một người kia có hai con trai."
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "Thưa cha, xin cho con phần tài sản con được hưởng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người cha chia của cải cho hai con. Ít ngày sau, người con thứ đi phương xa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó, anh phung phí hết tài sản. Rồi nạn đói khủng khiếp xảy ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh phải đi chăn heo, đói đến nỗi ao ước được ăn thức ăn của heo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bấy giờ anh nghĩ lại, và tự nhủ:"
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "Biết bao người làm công cho cha ta được cơm dư gạo thừa,"
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "mà ta lại chết đói!"
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "Thôi, ta đứng lên, đi về cùng cha và thưa:"
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "con thật đắc tội với Trời và với cha."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người cha chia của cải cho hai con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh phải đi chăn heo vì túng thiếu."
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "Ta sẽ đứng lên, đi về cùng cha."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Người cha chạy ra ôm con",
+   "nguon": "Lc 15,20-32; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh còn ở đằng xa, người cha đã trông thấy. Ông chạnh lòng thương, chạy ra ôm cổ anh."
+    },
+    {
+     "ai": "conthu",
+     "ten": "Người con thứ",
+     "loi": "Thưa cha, con đắc tội với Trời và với cha."
+    },
+    {
+     "ai": "chanhanhau",
+     "ten": "Người cha",
+     "loi": "Mau đem áo đẹp nhất mặc cho cậu, xỏ nhẫn và dép cho cậu!"
+    },
+    {
+     "ai": "chanhanhau",
+     "ten": "Người cha",
+     "loi": "Con ta đây đã chết mà nay sống lại, đã mất mà nay lại tìm thấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người anh cả ở ngoài đồng về, nghe tiếng đàn ca thì nổi giận, không chịu vào nhà."
+    },
+    {
+     "ai": "chanhanhau",
+     "ten": "Người cha",
+     "loi": "Con à, lúc nào con cũng ở với cha. Mọi thứ của cha là của con."
+    },
+    {
+     "ai": "chanhanhau",
+     "ten": "Người cha",
+     "loi": "Nhưng phải ăn mừng, vì em con đã mất mà nay lại tìm thấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Người cha thương cả hai con, phải không Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Chúa luôn chờ mình về, dù mình có lỡ làm sai."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau có những em bé ngồi trong vòng tay Chúa. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người cha chạy ra ôm con."
+    },
+    {
+     "ai": "chanhanhau",
+     "ten": "Người cha",
+     "loi": "Mau đem áo đẹp nhất mặc cho cậu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người anh cả nổi giận, không chịu vào nhà."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai băng bó cho người bị nạn?",
+   "luaChon": [
+    "Thầy tư tế",
+    "Người Samari",
+    "Người lính"
+   ],
+   "dung": "Người Samari",
+   "goiY": "Con xem lại trang thứ hai nhé.",
+   "khen": "Giỏi quá! Người Samari băng bó cho người bị nạn."
+  },
+  {
+   "cauHoi": "Người chăn tìm được chiên rồi làm gì?",
+   "luaChon": [
+    "Vác lên vai",
+    "Bỏ lại",
+    "Cho ăn kẹo"
+   ],
+   "dung": "Vác lên vai",
+   "goiY": "Con xem lại trang có đàn chiên nhé.",
+   "khen": "Đúng rồi! Ông mừng rỡ vác chiên lên vai."
+  },
+  {
+   "cauHoi": "Người con thứ đi chăn con gì?",
+   "luaChon": [
+    "Bò",
+    "Cừu",
+    "Heo"
+   ],
+   "dung": "Heo",
+   "goiY": "Con xem lại trang thứ tư nhé.",
+   "khen": "Đúng rồi! Người con thứ phải đi chăn heo."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Con chiên lạc!"
+}

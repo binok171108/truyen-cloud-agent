@@ -1,0 +1,315 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct14",
+ "so": 14,
+ "ten": "Rừng Xương",
+ "ghiChuNguon": "healthdirect \"Bones, muscles and joints\" (người lớn có 206 xương → truyện nói \"hơn hai trăm\"); KidsHealth \"Bones, Muscles & Joints\" (xương sọ che não; xương sườn làm lồng che tim, phổi; canxi giữ xương chắc); NHS \"Calcium\" (sữa, chế phẩm sữa, cá ăn cả xương); NHS \"Vitamin D\" (nắng giúp cơ thể làm vitamin D, giữ canxi); NHS \"Osteoporosis – prevention\" (vận động giúp xương khoẻ). Đậu phụ: món quen ở VN, chưa có trang nguồn mở được.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Muốn cao thật nhanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới đồng hoa, đậu trên một bông cúc. Nắng sớm vàng ươm."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nobita ơi, ra nhảy dây với tụi tớ đi! Nắng sớm dễ chịu lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ thích nằm xem phim thôi. Mà sao tớ mãi không cao lên nhỉ?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng chẳng thích uống sữa nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem xương của Nobita nhé! Gabby đi cùng không?"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Có chứ! Tớ muốn xem bên trong cơ thể nhảy dây thế nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nắng sớm ấm áp ghê!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ muốn cao như Jaian!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhảy dây một, hai, ba!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Rừng cột trắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu tới một khu rừng toàn những cột trắng ngà, cứng cáp. Đây là xương."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương là bộ khung của cơ thể, như khung của ngôi nhà. Nhờ có xương, mình đứng thẳng được."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ thể mình có hơn hai trăm chiếc xương, to nhỏ đủ cỡ."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhiều xương thế! Chiếc nào cũng cứng cáp ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xương còn làm gì nữa không, Doraemon?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bộ khung giúp mình đứng thẳng!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Xương của tớ nhiều ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu giữa rừng xương trắng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mũ cứng, lồng chắn",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương còn che chở. Xương sọ là chiếc mũ cứng bảo vệ não."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương sườn là chiếc lồng chắn, bảo vệ tim và phổi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy lúc ngã, xương sọ che não, xương sườn che tim và phổi, đúng không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi! Vì thế đạp xe phải đội mũ bảo hiểm, che thêm cho đầu."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bộ khung vừa giữ dáng, vừa che chở. Xương giỏi ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương sọ là mũ cứng bảo vệ não!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Xương giữ dáng và che chở!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lồng xương sườn chắc ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Xương cần gì để lớn",
+   "loi": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Doraemon ơi, làm sao để xương Nobita chắc khoẻ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Xương cần canxi, chất làm xương cứng. Canxi có trong sữa, sữa chua, đậu phụ và cá nhỏ ăn cả xương."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chơi dưới nắng sớm và chạy nhảy cũng giúp xương chắc hơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu uống sữa hoặc ăn sữa chua mỗi ngày nhé! Rồi ra nắng sớm nhảy dây với Gabby."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ thích sữa chua hơn sữa. Tớ ra nhảy dây ngay đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngủ đủ giấc nữa nhé! Lúc ngủ, cơ thể lớn lên nhiều lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sữa, sữa chua, đậu phụ, cá nhỏ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sữa chua ngon tuyệt!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhảy dây giúp xương chắc!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nhảy dây dưới nắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại giữa đồng hoa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita cầm dây, nhảy cùng Gabby dưới nắng sớm. Một, hai, ba, bốn…"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vui quá! Từ mai sáng nào tớ cũng ra đây nhảy dây!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ chờ cậu nhé! Mang theo hộp sữa chua nữa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Sữa, nắng sớm và vận động giúp xương chắc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía sân bóng chày."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nắng sớm giúp xương khoẻ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Một, hai, ba, nhảy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nhảy cùng các cậu!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Xương sọ bảo vệ gì?",
+   "luaChon": [
+    "Não",
+    "Bàn chân",
+    "Đầu gối"
+   ],
+   "dung": "Não",
+   "goiY": "Như chiếc mũ cứng.",
+   "khen": "Đúng rồi! Xương sọ bảo vệ não."
+  },
+  {
+   "cauHoi": "Xương cần gì để chắc khoẻ?",
+   "luaChon": [
+    "Sữa, nắng, vận động",
+    "Kẹo và bim bim",
+    "Nằm cả ngày"
+   ],
+   "dung": "Sữa, nắng, vận động",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Giỏi quá! Xương thích sữa và vận động."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bộ xương!"
+}

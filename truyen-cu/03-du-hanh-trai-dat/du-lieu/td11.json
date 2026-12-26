@@ -1,0 +1,391 @@
+{
+ "truyen": "traidat",
+ "chuong": "td11",
+ "so": 11,
+ "ten": "Biển ốc anh vũ và cây rêu đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Biển Ordovic, cách đây khoảng 470 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian lặn xuống biển, cách đây khoảng bốn trăm bảy mươi triệu năm. Nước trong xanh, đầy sự sống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, có những ụ nhiều màu như hoa dưới đáy biển kìa, Doraemon!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là san hô, Cốm ạ. Hồi này biển có nhiều loài san hô, làm chỗ ở cho nhiều bạn nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, có một chiếc vỏ dài như cái nón đang bò tới kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là ốc anh vũ vỏ thẳng. Vỏ của bạn ấy dài như một cây gậy, chia thành nhiều buồng nhỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy to không hả Doraemon? Có đáng sợ không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có bạn dài tới vài mét. Bạn ấy là một trong những kẻ săn mồi lớn của biển hồi ấy, dùng tua để bắt con mồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "May quá, tớ chỉ đứng nhìn trong bong bóng bảo vệ thôi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Biển thật đông vui. Nhưng trên bờ thì sao nhỉ? Mình lên bờ xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "San hô đỏ cam đẹp như hoa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ốc anh vũ bơi bằng cách phun nước ra phía sau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Biển hôm nay trong vắt!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cách đây khoảng 470 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống một bờ biển toàn đá, vẫn cách đây khoảng bốn trăm bảy mươi triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, trơ trọi quá! Không có cây, không có hoa gì hết."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Nobita. Hồi đó đất liền chỉ có đá, cát và gió."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ở đây vắng và buồn quá, Doraemon ơi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng buồn, Cốm. Nhìn chỗ đá ướt gần mép nước kia kìa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có một chút xanh nhỏ xíu ở đó, Cốm ơi! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đâu, đâu? Mình lại gần xem nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đá nằm đây bao lâu rồi nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình vẫn ở trong bong bóng, có đủ không khí thở."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió thổi vù vù trên bờ đá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Rêu ven nước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở sát mép nước, trên những hòn đá ướt, có một tấm thảm xanh mịn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tấm thảm xanh này trông mềm như cái nệm vậy, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là rêu, Cốm ạ. Rêu là một trong những loài thực vật đầu tiên lên cạn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Rêu tí hon vậy mà dám lên bờ trước tiên hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy. Rêu chỉ mọc ở chỗ ẩm gần nước, vì ở đó rêu dễ sống nhất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mấy mảng xanh dẹt nằm sát đá kia là gì hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó cũng là cây giống rêu, dẹt như dải lá nhỏ, nằm sát mặt đá. Cây chưa có thân, chưa có lá hay hoa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mảng xanh nằm sát đá như đang ngủ trưa vậy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rêu trông mềm như tấm nệm xanh nhỏ xíu!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cây đầu tiên thấp sát đất, chưa có thân hay hoa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỗ nào có nước là có rêu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bờ vẫn trơ đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rêu lan thành từng mảng nhỏ sát mép nước. Xa bờ hơn, đất vẫn toàn đá trơ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ, sao chỗ xa bờ không có rêu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rêu cần ẩm, nên chỉ mọc sát mép nước thôi. Chỗ khô xa bờ vẫn toàn đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế đã có con vật nào sống trên bờ chưa, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa đâu, Cốm. Các bạn động vật vẫn ở dưới nước. Nhìn vũng nước kia kìa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có một bạn dẹt dẹt, nhiều đốt nằm trong vũng nước! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là bọ ba thuỳ, một bạn sống ở biển. Bạn ấy chỉ ở dưới nước thôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy trên bờ mới chỉ có rêu. Sau này mới có các bạn nhỏ bò lên bờ nhỉ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rêu chỉ mọc thành mảng nhỏ ven nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chào bạn bọ ba thuỳ dưới nước nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỗ khô thì rêu chưa sống được."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cách đây khoảng 445 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng bốn trăm bốn mươi lăm triệu năm. Trời bắt đầu lạnh đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Băng trắng phủ dần vùng đất ở gần cực nam của Trái Đất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Brừ! Lạnh quá! Nước ở biển thì sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước biển bị giữ lại thành băng, nên mực nước hạ thấp. Nhiều bạn nhỏ ở biển nông không còn chỗ ở."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Biển lạnh đi và thấp xuống, nên rất nhiều loài biến mất. Đây là lần tuyệt chủng lớn đầu tiên, mất hơn tám phần mười số loài ở biển."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Buồn quá! Các bạn ốc và san hô đâu hết rồi hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không phải tất cả đâu, Cốm. Nhiều bạn vẫn sống sót, rồi sinh sôi lại khi trời ấm lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rồi băng có tan không hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có chứ, Sao Ước. Băng tan, biển đầy lại, và chặng sau mình sẽ gặp những chú cá thật đông vui!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Rêu lên cạn trước tiên. Ở biển, băng hà làm rất nhiều loài biến mất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Băng phủ trắng vùng đất cực nam."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ lạnh run cả người!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Băng lấp lánh!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Cây đầu tiên lên cạn giống gì?",
+   "luaChon": [
+    "Rêu",
+    "Cây dừa",
+    "Cây thông"
+   ],
+   "dung": "Rêu",
+   "goiY": "Tấm thảm xanh mềm ở chỗ ẩm.",
+   "khen": "Giỏi quá! Những cây đầu tiên lên cạn giống rêu."
+  },
+  {
+   "cauHoi": "Rêu mọc ở chỗ nào?",
+   "luaChon": [
+    "Chỗ ẩm gần nước",
+    "Giữa sa mạc",
+    "Trên núi lửa"
+   ],
+   "dung": "Chỗ ẩm gần nước",
+   "goiY": "Nhớ chỗ đá ướt gần mép nước.",
+   "khen": "Đúng rồi! Rêu mọc ở chỗ ẩm gần nước."
+  },
+  {
+   "cauHoi": "Băng hà cuối Ordovic làm gì với sự sống?",
+   "luaChon": [
+    "Nhiều loài biến mất",
+    "Biển thêm đông vui",
+    "Ốc thành cá"
+   ],
+   "dung": "Nhiều loài biến mất",
+   "goiY": "Biển lạnh và thấp xuống.",
+   "khen": "Giỏi lắm! Băng hà làm hơn tám phần mười số loài ở biển biến mất."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cây lên cạn!"
+}

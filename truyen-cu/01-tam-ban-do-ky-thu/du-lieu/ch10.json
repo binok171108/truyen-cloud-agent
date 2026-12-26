@@ -1,0 +1,559 @@
+{
+ "truyen": "com",
+ "chuong": "ch10",
+ "so": 10,
+ "ten": "Bác Cú và bức vẽ cuối cùng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "catrat",
+   "ten": "CatRat"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow Cat"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "bin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "cu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bến Kỳ Quan",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuyền cập Bến Kỳ Quan. Cờ hội đã treo đầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng giữa bến, các khối đá đổ ngổn ngang."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Hu hú… mô hình Kim tự tháp của bác đổ rồi."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Mai là hội rồi. Mà cánh bác mỏi quá…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác Cú đừng lo! Cháu xếp giúp bác!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bê một khối… hai khối… mệt phờ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhiều khối quá. Một mình cháu không kịp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gọi các bạn đi! Tớ bay đi báo tin!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Kính bác hơi mờ rồi, cháu ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khối to, khối nhỏ lẫn lộn hết."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mai là hội Đảo Kỳ Quan đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bến Kỳ Quan",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chẳng bao lâu, các bạn từ khắp nơi kéo tới!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Brừm! Tớ chở khối to cho!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ nhặt khối nhỏ. Lần này tớ hỏi trước nhé!"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Bin xếp lệnh, đúng thứ tự."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ mang bánh cho cả nhóm ăn lấy sức!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để tớ chia việc cho mọi người nhé."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Ôi… các cháu đến đông thế này sao?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn bè mà, bác! Đi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ chở chậm mà chắc!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Cho tớ mượn khối nhỏ nhé?"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Sẵn sàng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi bạn một việc nào!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Bánh dâu kem của Cakey đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bàn Lắp Ráp",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khối to nhất đặt dưới cùng nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tầng một: bốn khối to, thật vững."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tầng hai: ba khối nhỏ hơn đây!"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Tầng ba: hai khối."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tầng bốn: một khối bé xíu trên đỉnh!"
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Khối to ở dưới, khối nhỏ ở trên."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Thế nên kim tự tháp đứng vững hàng nghìn năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kim tự tháp đứng sừng sững. Ai cũng reo hò!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bốn, ba, hai, một: mười khối tất cả!"
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Hu hú! Đẹp quá các cháu ơi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn khối to làm móng."
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Khối bé nhất ở trên đỉnh!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chân kim tự tháp",
+   "loi": [
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Cảm ơn các cháu. Bác vui lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác Cú dang cánh. Cốm bỗng thấy một chỗ trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác ơi, cánh bác thiếu đúng một chiếc lông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau tai bác giắt một cây bút chì."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim nâu xám… bút chì… ngôi sao bé xíu…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác chính là người vẽ Tấm Bản Đồ Kỳ Thú!"
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Hu hú… cháu đoán đúng rồi."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Bác già rồi, không tự đi khắp nơi được."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Nên bác nhờ Sao Ước mang bản đồ cho cháu."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Mỗi lần cháu giúp bạn, bác lặng lẽ bay theo vẽ."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Bức nào bác cũng ký một ngôi sao bút chì."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật hết rồi nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc lông này vừa khít cánh bác!"
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Bút chì của người vẽ bản đồ đây."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Hu hú! Bác vui lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ giữ bí mật giỏi chưa?"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bức vẽ ở giữa bản đồ",
+   "loi": [
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Còn một ô trống ở giữa bản đồ."
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Bác để dành cho bức vẽ quan trọng nhất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bức vẽ gì thế bác?"
+    },
+    {
+     "ai": "cu",
+     "ten": "Bác Cú",
+     "loi": "Mọi người đứng lại gần nhau nào!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các bạn chen nhau, cười toe toét."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Thám tử Pandy đứng cạnh Cốm nhé!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "CatRat",
+     "loi": "Tớ đứng hàng đầu! À… tớ hỏi trước đã."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bút chì của Bác Cú lướt đi sột soạt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ô giữa bản đồ hiện ra: tất cả các bạn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Điều quý nhất trên đường đi là bạn bè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Và Bác Cú cũng là bạn của tụi mình!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ vẽ thêm Đảo Kỳ Quan lấp lánh."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ… tớ có lọt vào tranh không?"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dinosaur cũng muốn vào tranh!"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Phòng Cốm buổi tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối hôm ấy, Cốm về lại phòng mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn sao sáng dịu. Hải đăng tí hon nháy đèn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba mẹ ơi, nhìn bản đồ của con này!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Kín cả rồi! Con đi được xa thật đấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đi đâu con cũng nhớ báo mẹ. Giỏi lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lần sau, mình vẽ thêm nơi mới nhé, Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bí mật! Ngủ ngon nhé, Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kẹp chiếc lông chim vào sách làm dấu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngoài cửa sổ, Bác Cú khẽ vẫy cánh chào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngủ ngon, Cốm. Hẹn gặp lại ở chuyến đi sau!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười nơi, và cả nhóm ở giữa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn sao của đêm sợ tối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quà của Robot Bin đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hu hú… chúc Cốm ngủ ngon."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mai con đọc tiếp nhé."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Xây kim tự tháp, khối nào đặt dưới cùng?",
+   "luaChon": [
+    "Khối to nhất",
+    "Khối nhỏ nhất",
+    "Khối nào cũng được"
+   ],
+   "dung": "Khối to nhất",
+   "goiY": "Kim tự tháp phải đứng thật vững đấy.",
+   "khen": "Đúng rồi! Khối to ở dưới cùng."
+  },
+  {
+   "cauHoi": "Ai đã vẽ Tấm Bản Đồ Kỳ Thú?",
+   "luaChon": [
+    "Bác Cú",
+    "Robot Bin",
+    "CatRat"
+   ],
+   "dung": "Bác Cú",
+   "goiY": "Ai giắt bút chì sau tai nhỉ?",
+   "khen": "Đúng rồi! Bác Cú vẽ bản đồ."
+  },
+  {
+   "cauHoi": "Điều quý nhất trên hành trình là gì?",
+   "luaChon": [
+    "Bạn bè",
+    "Bánh ngọt",
+    "Đồ chơi"
+   ],
+   "dung": "Bạn bè",
+   "goiY": "Ai đã kéo tới giúp Cốm và Bác Cú?",
+   "khen": "Đúng rồi! Bạn bè là quý nhất."
+  }
+ ],
+ "cauKet": "Thêm Đảo Kỳ Quan và cả nhóm ở giữa!"
+}

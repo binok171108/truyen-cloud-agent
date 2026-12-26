@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn21",
+ "so": 21,
+ "ten": "Tin Đồn Thất Thiệt",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Boys Town Press \"Helping Your Child Deal with Rumors\" https://www.boystownpress.org/blog/helping-your-child-deal-with-rumors/ (tìm xem tin đồn bắt đầu từ đâu; con không tiếp thêm cho tin đồn; nói rõ tin đồn không đúng; không trả đũa bằng tin đồn khác). Không lập nhóm bỏ rơi bạn, rủ bạn chơi cùng: như tn10, UNICEF https://www.unicef.org/end-violence/how-talk-your-children-about-bullying. Chương không có nội dung sức khoẻ/an toàn. Kết thúc ai cũng được giải oan: Carlita không chơi xấu, bạn kể tin đứng xa nên hiểu nhầm, Suneo xin lỗi và kể lại cho đúng.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chiều ở Khu tốc độ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Bảy, Cốm và Suneo mang xe đua đồ chơi tới Khu tốc độ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần cọc tiêu, Carlita đang chơi một mình. Carlita mới đến Khu tốc độ."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cốm này, nghe nói Carlita chơi xấu. Đua là đẩy xe bạn khác!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai nói với cậu thế?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Một bạn kể với tớ. Tớ chưa thấy tận mắt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chưa thấy tận mắt mà đã tin rồi à?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: tin đồn này đúng hay sai?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Xe của tớ đấy!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Brừm brừm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai nói với cậu thế?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nghe nói chưa phải manh mối",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Lời “nghe nói” chưa phải manh mối thật đâu."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý. Muốn biết thì phải tự nhìn, tự hỏi."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ định kể cho cả nhóm nghe đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đừng kể lại nhé. Chuyện chưa chắc mà truyền đi, bạn bị nói sẽ buồn lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chưa chắc thì mình không kể lại!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình ra làm quen Carlita đi. Tự gặp mới biết bạn thế nào."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ừ… thì đi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tự nhìn, tự hỏi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chưa chắc thì không kể lại."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ừ… thì đi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Làm quen Carlita",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Carlita! Tớ là Cốm, đây là Suneo. Bọn tớ chơi cùng được không?"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Được chứ! Tớ mới tới, chưa quen ai. Vui quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn cho xe chạy trên đường đua. Carlita chỉ các bạn cách lấy đà."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ, Carlita đua giỏi mà vui tính ghê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng xe của Suneo lật nghiêng, kẹt ở khúc cua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita chạy tới, khẽ đẩy xe của Suneo về lại đường đua."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Xe kẹt thì tớ đẩy giúp. Hôm trước tớ cũng đẩy giúp một bạn như thế."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xe chạy vèo vèo!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Lấy đà thế này nè!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Carlita vui tính ghê."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hiểu nhầm thôi",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối đây! Carlita đẩy xe là để giúp bạn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có lẽ bạn kia đứng xa, thấy Carlita đẩy xe nên tưởng là chơi xấu."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ôi… tớ suýt nữa rủ cả nhóm không chơi với Carlita."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không được bỏ bạn ra ngoài đâu. Bị bỏ rơi, ai cũng buồn."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Carlita ơi, tớ xin lỗi. Tớ đã tin lời nghe nói về cậu."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Không sao đâu. Cảm ơn cậu đã nói thật với tớ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không ai xấu cả. Chỉ là nhìn từ xa nên hiểu nhầm thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Đẩy xe là để giúp bạn!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Không sao đâu."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ai cũng là bạn",
+   "loi": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Mai tớ sẽ kể lại cho bạn kia nghe điều tớ tự thấy."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mai các cậu lại ra đây đua nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhớ rủ cả bạn ấy nữa nhé. Đông vui hơn!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Không kể lại tin đồn, tự làm quen trước. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Chưa thấy tận mắt, không kể lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi trang sổ bay về phía Bếp nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mai lại đua nhé!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ sẽ kể lại cho đúng."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tự làm quen trước!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nghe nói về bạn, chưa thấy tận mắt?",
+   "luaChon": [
+    "Không kể lại",
+    "Kể cho cả nhóm",
+    "Thêm chuyện vào"
+   ],
+   "dung": "Không kể lại",
+   "goiY": "Sổ Thám Tử ghi gì?",
+   "khen": "Đúng rồi! Chưa chắc thì không kể lại."
+  },
+  {
+   "cauHoi": "Có bạn mới, con làm gì?",
+   "luaChon": [
+    "Chào, làm quen",
+    "Tránh bạn ấy",
+    "Rủ nhóm bỏ rơi"
+   ],
+   "dung": "Chào, làm quen",
+   "goiY": "Cốm chào Carlita thế nào?",
+   "khen": "Giỏi quá! Tự làm quen mới biết bạn."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Tin Đồn!"
+}

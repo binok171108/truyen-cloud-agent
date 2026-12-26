@@ -1,0 +1,455 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt18",
+ "so": 18,
+ "ten": "Ngôi sao và cậu bé mười hai tuổi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "chiemtinh",
+   "ten": "Các nhà chiêm tinh"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "kinhsu",
+   "ten": "Các kinh sư"
+  },
+  {
+   "ma": "heroder",
+   "ten": "Hêrôđê"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Sứ thần"
+  },
+  {
+   "ma": "maria",
+   "ten": "Maria"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ngôi sao phương Đông",
+   "nguon": "khung truyện (không phải cảnh Kinh Thánh); Mt 2,1-3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy mới vẽ một ngôi sao thật sáng trên nền trời đêm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có mấy người đang ngước nhìn ngôi sao kìa Mẹ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Họ là các nhà chiêm tinh, những người chuyên ngắm sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi Chúa Giêsu ra đời ở Bêlem, có mấy nhà chiêm tinh từ phương Đông đến Giêrusalem."
+    },
+    {
+     "ai": "chiemtinh",
+     "ten": "Các nhà chiêm tinh",
+     "loi": "Đức Vua dân Do Thái mới sinh, hiện ở đâu?"
+    },
+    {
+     "ai": "chiemtinh",
+     "ten": "Các nhà chiêm tinh",
+     "loi": "Chúng tôi đã thấy ngôi sao của Người xuất hiện bên phương Đông."
+    },
+    {
+     "ai": "chiemtinh",
+     "ten": "Các nhà chiêm tinh",
+     "loi": "Nên chúng tôi đến bái lạy Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe tin ấy, vua Hêrôđê bối rối, và cả thành Giêrusalem cũng xôn xao."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi sao xuất hiện bên phương Đông."
+    },
+    {
+     "ai": "chiemtinh",
+     "ten": "Các nhà chiêm tinh",
+     "loi": "Chúng tôi đến bái lạy Người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngôi sao sáng quá, con nhìn mãi không chán."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vua Hêrôđê hỏi",
+   "nguon": "Mt 2,4-8",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua triệu tập các thượng tế và kinh sư, hỏi Đấng Kitô phải sinh ra ở đâu."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Kinh sư là những người thông thạo sách Kinh Thánh."
+    },
+    {
+     "ai": "kinhsu",
+     "ten": "Các kinh sư",
+     "loi": "Tại Bêlem, miền Giuđê, vì sách ngôn sứ có chép."
+    },
+    {
+     "ai": "kinhsu",
+     "ten": "Các kinh sư",
+     "loi": "Hỡi Bêlem, ngươi đâu phải là thành nhỏ nhất của Giuđa."
+    },
+    {
+     "ai": "kinhsu",
+     "ten": "Các kinh sư",
+     "loi": "Vì ngươi là nơi vị lãnh tụ chăn dắt dân Ta sẽ ra đời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua Hêrôđê bí mật gọi các nhà chiêm tinh, hỏi kỹ về ngày giờ ngôi sao xuất hiện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi vua phái họ đi Bêlem."
+    },
+    {
+     "ai": "heroder",
+     "ten": "Hêrôđê",
+     "loi": "Xin quý ngài tìm cho kỹ về Hài Nhi, rồi báo lại cho tôi."
+    },
+    {
+     "ai": "heroder",
+     "ten": "Hêrôđê",
+     "loi": "Để tôi cũng đến bái lạy Người."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Vua nói vậy, nhưng lòng vua không có ý tốt."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "heroder",
+     "ten": "Hêrôđê",
+     "loi": "Xin quý ngài báo lại cho tôi."
+    },
+    {
+     "ai": "kinhsu",
+     "ten": "Các kinh sư",
+     "loi": "Tại Bêlem, miền Giuđê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sách ngôn sứ đã chép về thành Bêlem."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Dâng lễ vật",
+   "nguon": "Mt 2,9-12",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghe nhà vua nói thế, họ lên đường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi sao họ đã thấy lại dẫn đường, đến tận nơi Hài Nhi ở mới dừng lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trông thấy ngôi sao, họ mừng rỡ vô cùng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ vào nhà, thấy Hài Nhi với thân mẫu là bà Maria."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ liền sấp mình thờ lạy Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi họ mở bảo tráp, lấy vàng, nhũ hương và một dược để dâng."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Sách chỉ nói là mấy người, và nói có ba món quà."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Nhũ hương và một dược là hai thứ nhựa thơm quý."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ được báo mộng là đừng trở lại gặp vua Hêrôđê nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nên họ đi lối khác mà về xứ mình."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi sao dẫn đường đến tận nơi Hài Nhi ở."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ dâng vàng, nhũ hương và một dược."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ sấp mình thờ lạy Hài Nhi."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sang Ai Cập rồi về Nadarét",
+   "nguon": "Mt 2,13-15.19-23",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi các nhà chiêm tinh đã ra về, sứ thần Chúa hiện ra báo mộng cho ông Giuse."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Này ông, dậy đem Hài Nhi và mẹ Người trốn sang Ai Cập."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Cứ ở đó cho đến khi tôi báo lại."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Vì vua Hêrôđê sắp tìm hại Hài Nhi đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giuse liền trỗi dậy, và đang đêm đưa Hài Nhi cùng mẹ Người sang Ai Cập."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ông Giuse nghe lời Chúa báo, và làm theo ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ở đó cho đến khi vua Hêrôđê qua đời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi sứ thần lại báo mộng cho ông Giuse, ngay bên Ai Cập."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Này ông, dậy đem Hài Nhi và mẹ Người về đất Ítraen."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giuse đưa Hài Nhi và mẹ Người về, rồi đến ở thành Nadarét, miền Galilê."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giuse liền trỗi dậy, đang đêm lên đường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà ở Ai Cập cho đến khi sứ thần báo lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà về ở thành Nadarét, miền Galilê."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cậu bé Giêsu trong Đền Thờ",
+   "nguon": "Lc 2,41-52; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm Chúa Giêsu mười hai tuổi, cả nhà lên Giêrusalem mừng lễ Vượt Qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xong lễ, cậu ở lại mà cha mẹ chẳng hay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba ngày sau, ông bà tìm thấy cậu trong Đền Thờ, ngồi giữa các thầy, vừa nghe vừa hỏi."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Con ơi, sao con lại xử với cha mẹ như vậy?"
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Cha con và mẹ đây đã phải cực lòng tìm con!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Sao cha mẹ lại tìm con?"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Cha mẹ không biết con có bổn phận ở nhà của Cha con sao?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông bà chưa hiểu hết lời ấy. Người về Nadarét và hằng vâng phục cha mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúa Giêsu cũng là trẻ con như con hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng con. Người lớn lên thật sự, và biết vâng lời cha mẹ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sau có người sống giữa hoang địa, nói về Đấng sắp đến!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cậu bé Giêsu ngồi giữa các bậc thầy, vừa nghe vừa hỏi."
+    },
+    {
+     "ai": "maria",
+     "ten": "Maria",
+     "loi": "Con ơi, cha mẹ đang phải cực lòng tìm con!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người về Nadarét và hằng vâng phục cha mẹ."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Các nhà chiêm tinh theo gì đến Bêlem?",
+   "luaChon": [
+    "Con đường",
+    "Ngôi sao",
+    "Đám mây"
+   ],
+   "dung": "Ngôi sao",
+   "goiY": "Họ thấy một vật sáng trên trời ở phương Đông.",
+   "khen": "Đúng rồi! Họ theo ngôi sao đến Bêlem."
+  },
+  {
+   "cauHoi": "Một món quà họ dâng là gì?",
+   "luaChon": [
+    "Vàng",
+    "Kẹo",
+    "Sách"
+   ],
+   "dung": "Vàng",
+   "goiY": "Họ mở bảo tráp lấy ra vàng và hai thứ nhựa thơm.",
+   "khen": "Giỏi quá! Họ dâng vàng."
+  },
+  {
+   "cauHoi": "Cha mẹ tìm thấy cậu Giêsu ở đâu?",
+   "luaChon": [
+    "Trên núi",
+    "Bên sông",
+    "Trong Đền Thờ"
+   ],
+   "dung": "Trong Đền Thờ",
+   "goiY": "Ông bà tìm thấy cậu giữa các thầy, trong nhà Chúa.",
+   "khen": "Chính xác! Cậu Giêsu ở trong Đền Thờ."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ngôi sao!"
+}

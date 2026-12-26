@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn24",
+ "so": 24,
+ "ten": "Đói Cho Sạch, Rách Cho Thơm",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Đói cho sạch, rách cho thơm': dù thiếu thốn vẫn giữ mình ngay thẳng, không lấy thứ không phải của mình. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ghế đá dưới cây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi bốn rơi xuống ghế đá trên phố Đảo Doraemon."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thèm bánh mà túi tớ hết tiền rồi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ không mua thêm được, Nobita à."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên chân ghế đá có một chiếc ví nâu nằm im."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có ví rơi kìa! Hạt giống nằm ngay cạnh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xem ví giúp ai nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ví của ai nhỉ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ghế đá này mát lắm."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chiếc ví rơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc ví nâu còn đóng kín. Không ai ở gần đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nhặt luôn nhé? Có tiền thì mua được bánh."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Của người khác thì mình không lấy, con ạ."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn cách làm đúng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có ba cách. Cốm chọn một nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nghĩ kỹ rồi chọn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thèm bánh quá..."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chọn cách đúng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ba cách chọn: giữ lấy, để lại chỗ cũ, hoặc đưa Mẹ cùng trả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chọn đưa Mẹ cùng đi trả ví."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một cô chạy tới, thở hổn hển. Cô đang đi tìm ví đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bên ghế đá sáng lên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cô ấy vui quá! Tớ cũng thấy vui theo!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giữ mình ngay thẳng, lòng nhẹ nhàng con nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ví đã về đúng chủ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chọn cách đúng với chiếc ví nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cách này chưa ổn. Thử lại nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ví là của người khác."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cậu chọn đúng rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nhặt được thì đưa người lớn",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đói cho sạch, rách cho thơm. Dù thiếu thốn vẫn giữ mình ngay thẳng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu không lấy ví, cháu đưa Mẹ cùng trả ạ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đúng rồi. Nhặt được của rơi, cháu đưa người lớn ngay nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ tự hào về con. Con làm đúng lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhặt được của rơi, mình đưa người lớn nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, cháu hứa ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Ngay thẳng là đẹp nhất."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con ngoan lắm."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi bốn mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi bốn hạt đã về. Còn sáu hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm ngay thẳng, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới trang trại Peppa, bên hàng rào gỗ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi bốn lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi bốn hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Đói cho ___, rách cho ___",
+     "oTrong": [
+      {
+       "the": [
+        "sạch",
+        "to",
+        "vui"
+       ],
+       "dung": "sạch"
+      },
+      {
+       "the": [
+        "nhỏ",
+        "thơm",
+        "đẹp"
+       ],
+       "dung": "thơm"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Dù thiếu thốn vẫn giữ mình thế nào?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nhặt được ví rơi, Cốm làm gì?",
+   "luaChon": [
+    "Đưa người lớn",
+    "Giữ lấy",
+    "Vứt đi"
+   ],
+   "dung": "Đưa người lớn",
+   "goiY": "Mẹ dặn gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Giữ mình ngay thẳng nghĩa là gì?",
+   "luaChon": [
+    "Không lấy của người",
+    "Lấy thật nhanh",
+    "Giấu đồ đi"
+   ],
+   "dung": "Không lấy của người",
+   "goiY": "Bác Cú nói câu gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Đói cho sạch, rách cho thơm!"
+}

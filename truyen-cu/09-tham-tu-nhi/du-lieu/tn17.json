@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn17",
+ "so": 17,
+ "ten": "Lời Mời Rủ Rê Nguy Hiểm",
+ "ghiChuNguon": "Nguồn đã mở 27/11: CDC \"Preventing Drowning\" https://www.cdc.gov/drowning/prevention/index.html (trông trẻ khi ở gần nước; hồ, sông, biển có nguy hiểm khó thấy; học bơi bài bản giúp giảm nguy cơ đuối nước; trẻ mặc áo phao khi ở trong và quanh nước tự nhiên); AAP HealthyChildren \"Water Safety and Young Children\" https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Water-Safety-And-Young-Children.aspx (người lớn trông sát, liên tục ở trong và quanh nước, trong tầm tay; nước tự nhiên như ao, hồ); WHO \"Drowning\" https://www.who.int/news-room/fact-sheets/detail/drowning (trẻ nhỏ dễ đuối nước vì chưa biết đánh giá nguy hiểm; nguy cơ tăng khi trẻ ở gần nước mà không có người lớn trông). Ba bạn không ai xuống nước; Ba Cốm trông ở ghế đá gần đó, tới ngay khi được gọi. Không cảnh ai đuối nước.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Thả thuyền giấy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều Chủ nhật, Cốm, Nobita và Jaian thả thuyền giấy ở Hồ sao ước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba Cốm ngồi ở ghế đá gần đó, trông các con chơi."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Thuyền của tớ chạy nhanh nhất! Xem này!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió thổi mạnh. Chiếc thuyền giấy trôi ra xa, giữa hồ."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Ơ! Thuyền của tớ! Mình lội ra lấy đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: lội ra hồ lấy thuyền, có được không nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã! Để Kính Lúp soi xem nào."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuyền giấy nhấp nhô."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Thuyền tớ nhanh nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã, soi trước nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Không thấy đáy hồ",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi mặt hồ rồi: nước xanh đục, không nhìn thấy đáy."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Không thấy đáy thì không biết chỗ nào nông, chỗ nào sâu đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên bờ có một tấm biển: hình người bơi bị gạch chéo."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tấm biển nói ở đây không được bơi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Chỉ lội đến đầu gối thôi mà. Các cậu đi cùng tớ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không! Tớ không xuống hồ khi không có người lớn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nói không thật rõ ràng, thế là giỏi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Biển: không được bơi."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Không thấy đáy hồ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không xuống hồ một mình."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nói không là dũng cảm",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cậu nhát thế! Nobita, cậu đi với tớ chứ?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ… tớ cũng sợ. Nhưng tớ không muốn bị gọi là nhát."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nói không với chỗ nguy hiểm là dũng cảm đấy, Nobita."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ! Tớ cũng không xuống. Mình đứng xa mép nước nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm và Nobita lùi lại, đứng trên bãi cỏ, xa mép hồ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Jaian ơi, để tớ gọi Ba tớ. Ba sẽ giúp mình."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nhưng thuyền trôi xa mất rồi…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng không xuống!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nói không là dũng cảm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuyền trôi xa rồi."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Gọi người lớn",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Thôi, tớ tự lội ra một mình!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đừng, Jaian! Không bao giờ xuống nước một mình."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chạy đi gọi Ba Cốm ngay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita chạy tới ghế đá. Ba Cốm đứng dậy, đi nhanh ra bờ hồ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Jaian ơi, đứng yên trên bờ nhé! Bác đến rồi đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian dừng lại ngay trên bãi cỏ, rồi thở phào."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thuyền giấy mất thì gấp cái mới. Các con thì không gì thay được."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đứng yên trên bờ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Không xuống nước một mình."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ đứng lại rồi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Thuyền giấy mới",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cháu xin lỗi ạ. Cháu không rủ các bạn xuống hồ nữa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Các con giỏi lắm vì đã nói không và gọi người lớn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Muốn chơi nước, phải có người lớn đứng sát bên. Hè này, các con nhờ ba mẹ cho đi học bơi nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn ngồi trên cỏ, cùng Ba gấp ba chiếc thuyền giấy mới."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Không có người lớn trông thì không xuống nước. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Chỉ chơi gần nước khi có người lớn trông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Khởi Đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Có người lớn mới chơi nước."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cháu xin lỗi ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thuyền giấy mới đây!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bạn rủ lội ra hồ, con nói gì?",
+   "luaChon": [
+    "Không, tớ không xuống",
+    "Ừ, đi thôi",
+    "Lội một chút"
+   ],
+   "dung": "Không, tớ không xuống",
+   "goiY": "Cốm đã nói gì?",
+   "khen": "Đúng rồi! Nói không thật rõ."
+  },
+  {
+   "cauHoi": "Muốn chơi gần nước, cần có ai?",
+   "luaChon": [
+    "Người lớn trông",
+    "Một bạn nhỏ",
+    "Không cần ai"
+   ],
+   "dung": "Người lớn trông",
+   "goiY": "Ba Cốm dặn gì?",
+   "khen": "Giỏi quá! Có người lớn trông mới chơi."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Thuyền Giấy!"
+}

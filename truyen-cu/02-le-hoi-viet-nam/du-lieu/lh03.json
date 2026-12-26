@@ -1,0 +1,416 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh03",
+ "so": 3,
+ "ten": "Hội Gióng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cổng đền Sóc",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mùng sáu Tết, cả nhà đến đền Sóc ở Sóc Sơn, Hà Nội để dự hội."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, cờ ngũ sắc bay phấp phới khắp nơi luôn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hội này tên là gì vậy, Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là Hội Gióng, diễn ra từ mùng sáu đến mùng tám tháng Giêng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gióng là ai vậy hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Gióng là một cậu bé làng Phù Đổng, đã đánh tan giặc để cứu nước."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Năm 2010, Hội Gióng được UNESCO ghi danh là di sản văn hoá của nhân loại đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba kể chuyện Thánh Gióng cho Cốm nghe đi ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cờ ngũ sắc có năm màu, rực rỡ ghê!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tùng, tùng, tùng! Trống hội vang lên rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cành hoa nhiều màu, đẹp như pháo hoa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Làng Phù Đổng xưa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày xưa, vào đời vua Hùng thứ sáu, ở làng Phù Đổng có một cậu bé rất lạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cậu đã lên ba tuổi mà vẫn chưa biết nói, cũng chẳng biết cười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, giặc Ân kéo đến xâm lược. Nhà vua sai sứ giả đi khắp nơi tìm người tài giỏi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vừa nghe tiếng sứ giả, cậu bé bỗng cất tiếng nói."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu bé xin nhà vua điều gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cậu xin vua một con ngựa sắt, một cây roi sắt và một bộ áo giáp sắt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, cậu bé dũng cảm quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cả làng cùng góp gạo nuôi cậu. Cậu lớn nhanh như thổi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cả làng cùng góp sức, đoàn kết ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đây là cậu bé làng Phù Đổng, mới ba tuổi thôi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Gạo trắng thơm, nhà nào cũng góp một ít."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng muốn góp một nắm gạo!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ngựa sắt và bụi tre",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chẳng bao lâu, ngựa sắt, roi sắt và áo giáp sắt đã được rèn xong."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cậu bé vươn vai một cái, bỗng trở thành một tráng sĩ cao lớn, oai phong."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tráng sĩ mặc áo giáp, nhảy lên lưng ngựa sắt. Ngựa hí vang, phun ra lửa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngựa phun ra lửa! Nóng quá đi mất!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Roi sắt gãy, tráng sĩ liền nhổ những bụi tre bên đường quật vào quân giặc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thắng rồi! Giặc Ân bỏ chạy tan tác!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đánh tan giặc xong, tráng sĩ cưỡi ngựa lên đỉnh núi Sóc rồi bay thẳng về trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhân dân lập đền thờ để đời đời nhớ ơn Thánh Gióng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy đền Sóc chính là nơi Thánh Gióng bay về trời!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Tre đằng ngà vàng óng, thân cứng cáp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hí hí! Ngựa sắt khoẻ ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng muốn bay về trời!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Rước voi và hoa tre",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong ngày hội, người ta rước voi đan bằng tre và những giò hoa tre nhiều màu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con voi to quá! Lại có cả ngà nữa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Voi và ngà voi là lễ vật dâng lên Thánh Gióng đấy con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn những bó hoa nhiều màu kia là gì vậy Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đó là hoa tre, để nhắc lại những bụi tre mà Thánh Gióng đã nhổ lên đánh giặc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lễ rước xong, mọi người xin hoa tre mang về nhà để lấy may."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ xin cho con một cành hoa tre nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn Mẹ! Con sẽ giữ thật cẩn thận."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tùng! Tùng! Trống hội lại vang lên rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Voi có hai chiếc ngà trắng muốt!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tùng, tùng, tùng! Hội bắt đầu rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa tre lấp lánh như sao của tớ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sân đền đông người",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sân đền đông nghịt người, hoa tre giơ lên rợp cả một góc trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, Sao Ước đi đâu mất rồi nhỉ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chắc Sao Ước bị lạc giữa rừng hoa tre rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, cậu lấp lánh lên cho Cốm thấy nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ đây! Tớ đang ở trong bụi hoa tre này!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhờ cả làng một lòng đoàn kết, Thánh Gióng mới thắng được giặc đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con nhớ ơn Thánh Gióng. Con yêu nước Việt Nam!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hội Gióng nhắc các bạn nhỏ biết yêu nước, biết đoàn kết và biết ơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm sau nhà mình lại đi hội nữa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về đến nhà, Cốm vẽ cành hoa tre vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Sắp đến ngày 14 tháng 2, ngày của yêu thương rồi đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa tre đỏ, vàng, hồng, xanh!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hoa tre mang may mắn về nhà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cảm ơn Cốm đã tìm ra tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Hội Gióng ở đền Sóc diễn ra vào dịp nào?",
+   "luaChon": [
+    "Đầu năm, sau Tết",
+    "Rằm tháng Tám",
+    "Mùa hè"
+   ],
+   "dung": "Đầu năm, sau Tết",
+   "goiY": "Ba nói hội mở từ mùng sáu đến mùng tám tháng Giêng. Tháng Giêng là tháng nào trong năm nhỉ?",
+   "khen": "Đúng rồi! Hội Gióng mở mùng sáu tháng Giêng, sau Tết."
+  },
+  {
+   "cauHoi": "Roi sắt gãy, Gióng nhổ gì để đánh giặc?",
+   "luaChon": [
+    "Cây tre",
+    "Cây chuối",
+    "Hòn đá"
+   ],
+   "dung": "Cây tre",
+   "goiY": "Nhớ những bó hoa nhiều màu trong lễ rước nhé. Mẹ bảo hoa ấy nhắc lại thứ Gióng đã nhổ lên đánh giặc.",
+   "khen": "Giỏi quá! Roi sắt gãy, Gióng nhổ tre quật giặc."
+  },
+  {
+   "cauHoi": "Dân làng góp gì để nuôi cậu bé Gióng?",
+   "luaChon": [
+    "Gạo",
+    "Vàng",
+    "Đồ chơi"
+   ],
+   "dung": "Gạo",
+   "goiY": "Ba kể cả làng cùng góp một thứ, nhà nào cũng góp một ít, nhờ thế cậu lớn nhanh như thổi.",
+   "khen": "Đúng rồi! Cả làng góp gạo nuôi Gióng, đoàn kết ghê!"
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đền Sóc, nơi mở Hội Gióng!"
+}

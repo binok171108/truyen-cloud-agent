@@ -1,0 +1,427 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn30",
+ "so": 30,
+ "ten": "Có Chí Thì Nên",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Có chí thì nên': có ý chí, kiên trì thì sẽ thành công. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Chương cuối: đủ ba mươi hạt, Hội Thơ, danh hiệu \"Trạng Nguyên Nhí\".",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "mot",
+   "ten": "Bé Mọt Giấy"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng Cốm, đêm cuối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ ba mươi, hạt cuối cùng, rơi xuống Phòng Cốm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, bọn tớ đến chúc mừng cậu đây!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cậu đã tìm được gần đủ ba mươi hạt rồi!"
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Xin lỗi Cốm. Tớ đã gặm sách của cậu hồi đầu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống cuối nằm dưới cuốn sách kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm tha lỗi cho Mọt nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Tớ xin lỗi thật lòng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sách còn một chỗ trống."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bảng vàng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một bảng vàng treo lên tường, có ba ô trống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bảng này để khắc tên cậu đấy, Cốm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nhưng phải ghép đủ ba chữ mới đẹp."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Ghép danh hiệu của cậu nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có chí thì nên, Cốm làm được!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm ghép từng chữ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bảng vàng đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ghép danh hiệu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảng vàng có ba ô, mỗi ô chờ một chữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kéo từng chữ vào ô: Trạng, Nguyên, Nhí."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chữ ghép đủ. Bảng vàng sáng rực cả căn phòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống cuối cùng hiện ra, lấp lánh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trạng Nguyên Nhí! Hoan hô Cốm!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cốm kiên trì nên mới làm được!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trạng Nguyên Nhí!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "___ ___ ___",
+     "oTrong": [
+      {
+       "the": [
+        "Trạng",
+        "Tướng",
+        "Thầy"
+       ],
+       "dung": "Trạng"
+      },
+      {
+       "the": [
+        "Nguyên",
+        "Quân",
+        "Nhà"
+       ],
+       "dung": "Nguyên"
+      },
+      {
+       "the": [
+        "Nhí",
+        "Mới",
+        "Cũ"
+       ],
+       "dung": "Nhí"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Ghép ba chữ thành danh hiệu nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Danh hiệu có chữ Trạng đầu tiên."
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Danh hiệu của Cốm đây rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Có chí thì nên",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Có chí thì nên. Kiên trì thì sẽ làm nên việc."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba thấy con kiên trì tìm đủ ba mươi hạt."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cháu đặt cho mình một mục tiêu nhỏ cho ngày mai nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngày mai cháu sẽ đọc một trang sách ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mục tiêu nhỏ, mình làm được liền!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba sẽ ngồi đọc cùng con."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Có chí thì nên."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba đọc cùng con."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hội Thơ",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu cuối nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Có chí thì nên!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống thứ ba mươi bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào sách. Ba mươi lá trên Cây Thành Ngữ cùng sáng lên."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Gáy sách lành rồi! Tớ hứa chỉ đọc sách, không gặm nữa!"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Ba mươi thành ngữ, ba mươi việc tốt. Cốm làm được rồi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba và Mẹ tự hào về con. Ngày mai thử đặt mục tiêu nhỏ nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngày mai con sẽ đọc một trang sách! Con hứa ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ba mươi lá sáng rồi."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Tớ chỉ đọc thôi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ yêu con."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Có ___ thì ___",
+     "oTrong": [
+      {
+       "the": [
+        "sức",
+        "chí",
+        "tiền"
+       ],
+       "dung": "chí"
+      },
+      {
+       "the": [
+        "nên",
+        "mệt",
+        "ngủ"
+       ],
+       "dung": "nên"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Có ý chí thì sao?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có chí thì nên nghĩa là gì?",
+   "luaChon": [
+    "Kiên trì sẽ thành công",
+    "Chỉ cần may mắn",
+    "Không cần cố"
+   ],
+   "dung": "Kiên trì sẽ thành công",
+   "goiY": "Bác Cú nói gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Cốm đặt mục tiêu nào cho ngày mai?",
+   "luaChon": [
+    "Đọc một trang sách",
+    "Ngủ cả ngày",
+    "Không làm gì"
+   ],
+   "dung": "Đọc một trang sách",
+   "goiY": "Ba sẽ làm gì cùng Cốm?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Có chí thì nên!"
+}

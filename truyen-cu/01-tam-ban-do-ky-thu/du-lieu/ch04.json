@@ -1,0 +1,385 @@
+{
+ "truyen": "com",
+ "chuong": "ch04",
+ "so": 4,
+ "ten": "Carlita và con dốc lớn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "carlita",
+   "ten": "Carlita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đường đua mới",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khu tốc độ vừa mở đường đua mới tinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa đường có một con dốc thật lớn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Carlita ơi, chiều nay cậu đua phải không?"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Ừ… nhưng con dốc kia cao quá."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ sợ lao xuống nhanh quá, không dừng được."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Hay là… tớ không đua nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đừng bỏ vội! Mình tìm hiểu con dốc đã."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ biết chỗ có hai cái dốc gỗ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dốc lớn nhất khu tốc độ!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bíp bíp… tớ hơi run."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cờ caro là vạch đích đó!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bãi tập cạnh đường đua",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm dựng hai dốc gỗ: một thấp, một cao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình thả hai xe cùng lúc nhé. Một, hai, ba!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai chiếc xe đồ chơi lăn xuống dốc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xe ở dốc cao chạy nhanh hơn, xa hơn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dốc càng cao, xe lăn xuống càng nhanh."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Vậy dốc lớn sẽ làm tớ chạy rất nhanh…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng. Nên cậu cần đi chậm mà chắc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phanh nhẹ, nhìn thẳng, giữ chắc tay lái."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ… tớ sẽ thử xem."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dốc thấp: xe lăn chậm hơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dốc cao: xe lăn nhanh hơn."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Xe xanh bé xíu, dễ thương ghê."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vèo! Xe đỏ chạy xa quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Vạch xuất phát",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các xe đua xếp hàng ở vạch xuất phát."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khán đài đông vui, cờ màu bay phấp phới."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cố lên Carlita! Bọn tớ cổ vũ cậu!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Bánh xe tớ run quá…"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hít thật sâu nào. Thở ra từ từ."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Hít vào… thở ra… tớ thấy đỡ hơn rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn đỏ. Đèn vàng. Đèn xanh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Brừm! Các xe vụt đi. Carlita lăn bánh theo."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đỏ: chờ. Vàng: sẵn sàng. Xanh: đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông chim bay theo gió từ khán đài!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sột soạt… có ai đang vẽ trên khán đài."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Carlita cố lên! Cố lên!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đỉnh con dốc lớn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita leo lên đỉnh con dốc lớn."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Cao quá! Tớ thấy cả khán đài bé xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi chậm mà chắc! Phanh nhẹ thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita phanh nhẹ, từ từ xuống dốc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các xe khác vèo qua, nhưng Carlita không vội."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Mình làm được! Mình đang xuống dốc thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giỏi lắm! Dũng cảm quá đi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ vẫn sợ, nhưng tớ vẫn đi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phanh nhẹ thì xuống dốc an toàn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vèo vèo! Nhanh như gió!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Vạch đích",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Carlita về đích sau cùng."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ về cuối mất rồi…"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng cả khán đài đứng dậy vỗ tay!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cậu dám xuống dốc lớn! Thật đáng khen!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cố gắng còn quý hơn về nhất đấy."
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Lần sau, tớ sẽ thử nhanh hơn một chút!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ lá cờ caro nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khu tốc độ lên bản đồ rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Carlita là người can đảm nhất hôm nay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vỗ tay to lên nào!"
+    },
+    {
+     "ai": "carlita",
+     "ten": "Carlita",
+     "loi": "Tớ đã qua dốc lớn rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai về đích cũng giỏi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Xe ở dốc nào chạy nhanh hơn?",
+   "luaChon": [
+    "Dốc cao",
+    "Dốc thấp",
+    "Nhanh như nhau"
+   ],
+   "dung": "Dốc cao",
+   "goiY": "Nhớ hai chiếc xe đồ chơi trên dốc gỗ.",
+   "khen": "Đúng rồi! Dốc càng cao, xe càng nhanh."
+  },
+  {
+   "cauHoi": "Carlita về cuối. Vì sao ai cũng vỗ tay?",
+   "luaChon": [
+    "Vì Carlita đã cố gắng",
+    "Vì Carlita về nhất",
+    "Vì trời đẹp"
+   ],
+   "dung": "Vì Carlita đã cố gắng",
+   "goiY": "Carlita đã dám làm điều gì?",
+   "khen": "Đúng! Cố gắng quý hơn thắng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Khu tốc độ!"
+}

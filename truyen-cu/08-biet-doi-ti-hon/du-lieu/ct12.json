@@ -1,0 +1,315 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct12",
+ "so": 12,
+ "ten": "Tấm Khiên Làn Da",
+ "ghiChuNguon": "KidsHealth \"Hair, Skin, & Nails\" (da là cơ quan lớn nhất); KidsHealth \"Blood Basics\" (tiểu cầu tụ lại bịt chỗ hở); KidsHealth \"Wound Healing & Care\" (vảy che vết thương khi da mới lành bên dưới; không cạy, không gãi vảy); NHS \"Cuts and grazes\" (rửa vết trầy bằng nước sạch); KidsHealth \"Bike Safety\" (đội mũ bảo hiểm mỗi lần đạp xe).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ngã xe đạp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay về công viên, đậu bên đường xe đạp. Nobita đang đạp xe thật nhanh, không đội mũ bảo hiểm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kít! Bánh xe vấp hòn sỏi. Nobita ngã oạch, đầu gối trầy một vệt."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nobita! Để tớ đỡ cậu dậy. Có đau lắm không?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hu hu… đầu gối tớ rát quá, Jaian ơi."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Mình rửa chỗ trầy bằng nước sạch, rồi báo bố mẹ cậu nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem làn da vá vết trầy thế nào nhé! Jaian đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Đi chứ! Tớ sẽ hát cổ vũ cho làn da của Nobita!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Đạp xe nhớ đội mũ bảo hiểm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần sau tớ đạp chậm thôi."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ khoẻ nhất công viên!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bức tường làn da",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu đáp xuống ngay dưới chỗ trầy ở đầu gối Nobita."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là làn da. Da là cơ quan lớn nhất cơ thể, bọc kín mình như một tấm khiên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Da giữ bụi bẩn và vi khuẩn ở bên ngoài, không cho vào trong người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhưng chỗ này tấm khiên bị hở một khe rồi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Khe hở thì vi khuẩn chui vào mất! Phải vá ngay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Da bọc kín mình như tấm khiên!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Vá ngay! Vá ngay!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu đậu dưới chỗ trầy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đội vá tiểu cầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ mạch máu nhỏ, những mảnh tròn màu vàng nghệ trôi tới khe hở."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là tiểu cầu, đội thợ vá của cơ thể. Tiểu cầu dính vào nhau, bịt kín chỗ hở."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tiểu cầu dính lại như miếng vá, giống mẹ vá áo cho tớ!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cố lên, tiểu cầu ơi! La la la, vá nhanh lên nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Jaian hát hay ghê! Tiểu cầu dính kín khe hở rồi kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tiểu cầu dính lại, bịt chỗ hở!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Miếng vá chắc chắn ghê!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "La la la, vá nhanh nào!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lớp vảy nâu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Miếng vá khô dần, cứng lại, thành một lớp vảy màu nâu nhạt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vảy là mái che tạm thời. Bên dưới vảy, da mới đang mọc lên từng chút một."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu đừng cạy vảy nhé! Để vảy tự bong ra."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Mẹ tớ rửa sạch rồi, dán băng cho tớ rồi. Tớ không cạy đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nếu chỗ trầy sưng to, đau nhiều hay chảy mủ, phải báo người lớn để đi khám nhé."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tấm khiên làn da vá xong rồi! Hoan hô!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Da mới mọc dưới lớp vảy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không cạy vảy đâu!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tấm khiên chắc lại rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đội mũ rồi hãy đạp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại bên đường xe đạp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đầu gối tớ đỡ rát rồi. Cảm ơn Jaian đã đỡ tớ dậy nhé!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bạn bè mà! Lần sau mình đội mũ bảo hiểm rồi hãy đạp xe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Trầy da thì rửa sạch, báo người lớn, không cạy vảy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Doozie."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đội mũ rồi tớ mới đạp!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ hát tặng cậu một bài nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Làn da giỏi quá!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai vá chỗ trầy?",
+   "luaChon": [
+    "Tiểu cầu",
+    "Răng hàm",
+    "Lông mũi"
+   ],
+   "dung": "Tiểu cầu",
+   "goiY": "Mảnh tròn màu vàng nghệ.",
+   "khen": "Đúng rồi! Tiểu cầu là đội thợ vá."
+  },
+  {
+   "cauHoi": "Có vảy trên vết trầy, em làm gì?",
+   "luaChon": [
+    "Để vảy tự bong",
+    "Cạy vảy ra",
+    "Chà mạnh"
+   ],
+   "dung": "Để vảy tự bong",
+   "goiY": "Da mới đang mọc bên dưới.",
+   "khen": "Giỏi quá! Không cạy vảy nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Làn da!"
+}

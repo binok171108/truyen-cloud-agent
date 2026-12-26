@@ -1,0 +1,219 @@
+{
+ "ma": "cothe",
+ "ten": "Cốm và Biệt Đội Tí Hon",
+ "tenNgan": "Biệt Đội Tí Hon",
+ "bieuTuong": "🔦",
+ "mau": "#e8736c",
+ "chuong": [
+  {
+   "ma": "ct01",
+   "so": 1,
+   "ten": "Lệnh Thu Nhỏ",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "ct02",
+   "so": 2,
+   "ten": "Cổng Thành Răng Sữa",
+   "soTrang": 5,
+   "soCau": 34
+  },
+  {
+   "ma": "ct03",
+   "so": 3,
+   "ten": "Dòng Sông Nước Bọt",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "ct04",
+   "so": 4,
+   "ten": "Đường Trượt Thực Quản",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "ct05",
+   "so": 5,
+   "ten": "Vương Quốc Dạ Dày",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "ct06",
+   "so": 6,
+   "ten": "Mê Cung Ruột Non",
+   "soTrang": 5,
+   "soCau": 33
+  },
+  {
+   "ma": "ct07",
+   "so": 7,
+   "ten": "Nhà Máy Ruột Già",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "ct08",
+   "so": 8,
+   "ten": "Pháo Đài Gan",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct09",
+   "so": 9,
+   "ten": "Trạm Bơm Trái Tim",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct10",
+   "so": 10,
+   "ten": "Cao Tốc Hồng Cầu",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct11",
+   "so": 11,
+   "ten": "Đám Mây Phổi",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct12",
+   "so": 12,
+   "ten": "Tấm Khiên Làn Da",
+   "soTrang": 5,
+   "soCau": 28
+  },
+  {
+   "ma": "ct13",
+   "so": 13,
+   "ten": "Trận Chiến Bạch Cầu",
+   "soTrang": 5,
+   "soCau": 28
+  },
+  {
+   "ma": "ct14",
+   "so": 14,
+   "ten": "Rừng Xương",
+   "soTrang": 5,
+   "soCau": 28
+  },
+  {
+   "ma": "ct15",
+   "so": 15,
+   "ten": "Phòng Tập Cơ Bắp",
+   "soTrang": 5,
+   "soCau": 28
+  },
+  {
+   "ma": "ct16",
+   "so": 16,
+   "ten": "Hồ Chứa Của Thận",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct17",
+   "so": 17,
+   "ten": "Rạp Chiếu Đôi Mắt",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct18",
+   "so": 18,
+   "ten": "Đường Hầm Âm Thanh",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct19",
+   "so": 19,
+   "ten": "Trạm Gác Mũi",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct20",
+   "so": 20,
+   "ten": "Dây Cáp Tủy Sống",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct21",
+   "so": 21,
+   "ten": "Trung Tâm Chỉ Huy Não",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct22",
+   "so": 22,
+   "ten": "Thư Viện Ký Ức",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct23",
+   "so": 23,
+   "ten": "Phản Xạ Chớp Nhoáng",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct24",
+   "so": 24,
+   "ten": "Nhà Máy Giấc Ngủ",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct25",
+   "so": 25,
+   "ten": "Bữa Ăn Cầu Vồng",
+   "soTrang": 5,
+   "soCau": 28
+  },
+  {
+   "ma": "ct26",
+   "so": 26,
+   "ten": "Chiến Dịch Rửa Tay 6 Bước",
+   "soTrang": 5,
+   "soCau": 31
+  },
+  {
+   "ma": "ct27",
+   "so": 27,
+   "ten": "Nhiệt Kế Cơn Sốt",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "ct28",
+   "so": 28,
+   "ten": "Giọt Mồ Hôi Mát Rượi",
+   "soTrang": 5,
+   "soCau": 29
+  },
+  {
+   "ma": "ct29",
+   "so": 29,
+   "ten": "Đại Tiệc Hồi Phục",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "ct30",
+   "so": 30,
+   "ten": "Chào Ngày Mới Khoẻ Mạnh",
+   "soTrang": 5,
+   "soCau": 30
+  }
+ ]
+}

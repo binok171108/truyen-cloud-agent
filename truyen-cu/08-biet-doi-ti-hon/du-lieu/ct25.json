@@ -1,0 +1,315 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct25",
+ "so": 25,
+ "ten": "Bữa Ăn Cầu Vồng",
+ "ghiChuNguon": "Vinmec \"Tháp dinh dưỡng cho học sinh tiểu học\" (nhóm tinh bột: gạo, ngũ cốc, khoai; nhóm đạm; chất béo chỉ dùng vừa phải; rau quả); SGK Khoa học lớp 4 dùng bốn nhóm: bột đường, đạm, chất béo, vitamin và khoáng. Ruột non hút chất bổ vào máu (nối ct06). Không gán triệu chứng cho thiếu chất.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "creampup",
+   "ten": "Cream Pup"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chỉ cơm với xúc xích",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Đảo Ngon Miệng nhà Doozie, đậu trên xe đồ ăn."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Ngon quá đi! Chào Cốm! Hôm nay tớ bày đủ món cho cả nhóm nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita chỉ lấy cơm với xúc xích. Bạn ấy khẽ gạt đĩa rau sang một bên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ chỉ thích cơm với xúc xích thôi. Rau để sau đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem món ăn đi đâu trong người Nobita nhé! Cream Pup đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Đi chứ! Tớ muốn biết món nào giúp các bạn khoẻ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cơm với xúc xích thôi!"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Ngon quá đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xe đồ ăn thơm phức!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bốn nhóm chất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita há miệng ăn một miếng cơm. Tàu Hạt Đậu bay vào, theo đường ăn xuống tới ruột non."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đây, những hạt chất bổ nhỏ xíu đang thấm dần vào máu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thức ăn có bốn nhóm chất. Mỗi nhóm làm một việc riêng cho cơ thể."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bột đường trong cơm, bánh mì như xăng cho xe chạy. Đạm trong thịt, cá, trứng, đậu như gạch xây nhà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn chất béo thì sao hả Doraemon? Chất béo có xấu không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không xấu đâu, Sao Ước. Dầu, lạc cho mình chất béo, nhưng chỉ cần một ít thôi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bốn nhóm, bốn việc riêng!"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Món nào tớ cũng mê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ruột non đang hút chất bổ."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ô đĩa trống trơn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy ra một chiếc đĩa bốn ô thật to, giống đĩa của Nobita. Ba ô có món, riêng một ô trống trơn."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Ơ, ô này trống trơn kìa! Thiếu món gì vậy Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ô vitamin và khoáng đó, Cream Pup. Rau và trái cây mang chúng tới, như những thợ sửa nhỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thợ sửa giúp cơ thể khoẻ mạnh. Rau quả càng nhiều màu, thợ sửa càng nhiều loại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cà rốt cam, cà chua đỏ, rau cải xanh, bắp vàng… Giống cầu vồng ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ô này trống trơn!"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Rau quả là thợ sửa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cầu vồng ăn được!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Đĩa cầu vồng",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, xúc xích vẫn ngon mà. Cậu thêm rau và trái cây vào đĩa nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ lấy thêm trứng, cà rốt, rau cải với một quả chuối."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Ngon quá đi! Nobita ơi, tớ tặng cậu thêm đĩa dưa hấu tráng miệng nữa nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những hạt vitamin xanh, cam, đỏ, vàng bay vào ô trống. Cả bốn ô sáng rực lên."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đĩa đủ bốn nhóm, nhiều màu rau quả, là đĩa cầu vồng đó, Nobita!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đủ bốn ô rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cà rốt ngọt ghê!"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Thêm dưa hấu nữa!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mỗi bữa đủ chất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đáp xuống bãi cỏ rộng. Doraemon chiếu đầu cam, cả đội to trở lại cạnh xe đồ ăn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, rau cải cũng ngon ghê! Từ nay tớ ăn đủ màu mỗi bữa."
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Ngon quá đi! Mai tớ làm kem trái cây cầu vồng cho cả nhóm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Mỗi bữa đủ bốn nhóm chất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Bong Bóng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đĩa của tớ đủ màu!"
+    },
+    {
+     "ai": "creampup",
+     "ten": "Cream Pup",
+     "loi": "Kem trái cây nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ăn đủ chất, khoẻ re!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Rau quả cho mình chất gì?",
+   "luaChon": [
+    "Vitamin",
+    "Chỉ có nước",
+    "Đường"
+   ],
+   "dung": "Vitamin",
+   "goiY": "Những thợ sửa nhỏ.",
+   "khen": "Đúng rồi! Rau quả nhiều vitamin."
+  },
+  {
+   "cauHoi": "Đĩa cầu vồng là đĩa thế nào?",
+   "luaChon": [
+    "Nhiều màu rau quả",
+    "Chỉ một màu",
+    "Toàn kẹo ngọt"
+   ],
+   "dung": "Nhiều màu rau quả",
+   "goiY": "Cà rốt cam, cà chua đỏ…",
+   "khen": "Giỏi quá! Mỗi màu một vitamin."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Kho năng lượng!"
+}

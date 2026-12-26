@@ -1,0 +1,329 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct27",
+ "so": 27,
+ "ten": "Nhiệt Kế Cơn Sốt",
+ "ghiChuNguon": "KidsHealth \"Fever\" (sốt là thân nhiệt từ 38 °C; phần lớn sốt do nhiễm trùng và giúp cơ thể chống mầm bệnh; cho uống nhiều nước); Bệnh viện Nhi Trung ương \"Hướng dẫn cách xử trí khi trẻ bị sốt\" (chườm ấm, tuyệt đối không chườm nước lạnh; thuốc hạ sốt theo liều bác sĩ chỉ định); Vinmec \"Hướng dẫn cách chườm nóng hạ sốt cho trẻ\" (không dùng nước lạnh hay đá). Khó thở, mệt lả thì đi khám ngay.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ Cốm"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Nobita nóng ran người",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới Phòng ba mẹ Cốm, đậu trên đầu giường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita đang chơi ở nhà búp bê thì bỗng thấy mệt, người nóng ran."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gabby ơi, tớ mỏi người quá, đầu cũng nặng nữa. Tớ chẳng muốn chơi gì cả."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nobita ơi, trán cậu nóng quá! Mình báo người lớn ngay nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ Cốm đi làm chưa về. Ba Cốm đo nhiệt độ: Nobita sốt khoảng 38 độ. Ba gọi báo Mẹ Nobita ngay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem cơ thể Nobita đang làm gì nhé!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ừ, Cốm! Tớ ở lại rót nước cho Nobita nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Ba Cốm đo cho Nobita rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nóng ran cả người!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phải báo người lớn ngay!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Virus cúm lẻn vào",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ngáp một cái thật dài. Tàu Hạt Đậu bay vào, theo dòng máu ấm chảy đi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối, ấm quá! Doraemon ơi, có phải cơ thể Nobita bị hỏng rồi không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không hỏng đâu, Sao Ước. Nhìn kìa, virus cúm đang lẻn vào đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những virus cúm tròn xanh, gai mềm, mặt cau có, trôi lũ lượt theo dòng máu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cơ thể nóng lên để giúp chống mầm bệnh. Sốt là cơ thể đang chiến đấu đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cố lên, các bạn bạch cầu ơi! Tụi tớ cổ vũ các cậu!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Virus cúm gai mềm đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạch cầu ơi, cố lên!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dòng máu ấm sực!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mẹ Cốm dặn dò",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con là Cốm đây ạ! Nobita bị sốt, con nhắc bạn ấy thế nào ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ Cốm",
+     "loi": "Cốm ơi, mẹ nghe rồi. Nobita báo người lớn ngay là giỏi lắm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ Cốm",
+     "loi": "Các con nhắc Nobita uống nhiều nước, nằm nghỉ, mặc áo mỏng thoáng mát nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ Cốm",
+     "loi": "Chườm khăn ấm lên trán, không chườm đá lạnh. Thuốc thì chỉ người lớn hoặc bác sĩ cho thôi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ Cốm",
+     "loi": "Nếu Nobita khó thở hay mệt lả, phải đi khám bác sĩ ngay. Các con nhớ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con nhớ rồi ạ! Con cảm ơn mẹ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ Cốm",
+     "loi": "Uống nhiều nước nhé, các con!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạch cầu đang làm việc!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khăn ấm, không đá lạnh!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bạch cầu thắng rồi!",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối, virus cúm kéo tới đông quá! Bạch cầu cần thêm sức!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu uống nước, nằm nghỉ, đắp khăn ấm nhé! Đừng trùm chăn dày nha!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ uống hết cốc nước rồi, giờ tớ nằm nghỉ đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bạch cầu lăn tới, ôm trọn từng virus cúm. Phì! Virus xì hơi, bay mất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nghỉ ngơi và uống nước giúp bạch cầu khoẻ. Cơ thể Nobita đang thắng rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạch cầu ôm virus rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nước mát dễ chịu quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Virus xì hơi rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nghỉ ngơi cho khoẻ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đáp xuống mặt tủ đầu giường rộng. Doraemon chiếu đầu cam, cả đội to trở lại."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ đắp khăn ấm, uống nước rồi. Tớ thấy dễ chịu hơn nhiều."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Nobita ơi, mẹ cậu tới đón rồi kìa! Về nhà nghỉ cho thật khoẻ nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Sốt thì báo người lớn, nghỉ ngơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Tháp thông báo."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khăn ấm dễ chịu ghê!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Khoẻ rồi lại chơi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghỉ ngơi là giỏi nhất!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bị sốt, việc đầu tiên là gì?",
+   "luaChon": [
+    "Báo người lớn",
+    "Đi chơi tiếp",
+    "Tự uống thuốc"
+   ],
+   "dung": "Báo người lớn",
+   "goiY": "Gabby rủ Nobita làm gì?",
+   "khen": "Đúng rồi! Báo người lớn ngay nhé."
+  },
+  {
+   "cauHoi": "Ai được cho bé uống thuốc?",
+   "luaChon": [
+    "Người lớn, bác sĩ",
+    "Bạn cùng lớp",
+    "Bé tự lấy"
+   ],
+   "dung": "Người lớn, bác sĩ",
+   "goiY": "Mẹ Cốm dặn kỹ điều này.",
+   "khen": "Giỏi quá! Thuốc do người lớn cho."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Trận chiến cơn sốt!"
+}

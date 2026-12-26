@@ -1,0 +1,419 @@
+{
+ "truyen": "traidat",
+ "chuong": "td15",
+ "so": 15,
+ "ten": "Khủng long đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 230 triệu năm: kỷ Tam Điệp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy dừng lại giữa vùng đất đỏ, nóng và khô. Đồng hồ chỉ: cách đây khoảng hai trăm ba mươi triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, ở đây nóng như sa mạc vậy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có bong bóng bảo vệ nên mình mát rượi. Nhớ Pangaea chứ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vùng giữa khối đất ấy ở xa biển, nên khô và nóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cỏ đâu hết rồi hả Doraemon? Tớ nhìn mãi không thấy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc này chưa có cỏ đâu, Cốm. Mặt đất chỉ có dương xỉ, cây tuế và cây thông."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thời này gọi là kỷ Tam Điệp, nghĩa là ba lớp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học đặt tên vì đá thời này ở một nơi xếp thành ba lớp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba lớp, giống chiếc bánh ba tầng quá! Leng keng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hoá ra đá cũng xếp lớp được như bánh nhỉ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian của tớ bay xa lắm đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba lớp đá, nhìn là muốn đếm ngay!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây tuế trông như một chiếc ô xanh!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Họ hàng bò sát",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một con thằn lằn lớn bò chậm qua đám dương xỉ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, có phải khủng long không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chưa phải đâu, Nobita. Đó là một loài bò sát khác."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cậu nhìn xem, chân nó choãi ra hai bên khi bò."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bụng nó gần chạm đất luôn kìa, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Kỷ Tam Điệp có rất nhiều loài bò sát. Có con còn to hơn cả khủng long thời đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy khủng long khác bò sát ở chỗ nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chân khủng long thẳng xuống dưới thân, nên chúng chạy rất nhanh nhẹn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cậu sẽ thấy ngay đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có tiếng bước chân lạch bạch chạy tới từ sau bụi tuế."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy bò từ từ thôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây tuế che kín cả bụi cây nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Chân bạn ấy choãi ngang!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Eoraptor, khủng long nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụi tuế rung rinh, rồi một chú khủng long bé xíu chạy ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn ấy bé hơn tớ tưởng nhiều!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Eoraptor, đọc là Ê-ô-rap-tơ, nghĩa là kẻ cướp bình minh."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy là một trong những khủng long đầu tiên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn ấy to cỡ nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dài khoảng một mét, cỡ một con chó. Những khủng long đầu tiên khá nhỏ nhắn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chân bạn ấy thẳng dưới thân này! Khác hẳn bạn thằn lằn lúc nãy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao Ước tinh mắt quá! Nhờ chân thẳng nên khủng long chạy nhanh và giữ thăng bằng tốt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào bạn Eoraptor! Tớ là Cốm nè!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy nhỏ xíu mà nhanh nhẹn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bạn thằn lằn bò ngang kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Eoraptor chỉ dài khoảng một mét."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chạy thật nhanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Eoraptor rùng mình, rồi chạy vọt đi, nhanh như một cơn gió nhỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, nhanh quá! Bạn ấy chạy bằng mấy chân vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bằng hai chân sau thôi. Hai tay ngắn co trước ngực."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn cái đuôi dài giữ cho bạn ấy không bị ngã."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Để tớ chạy thi với bạn ấy nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nobita ơi, chắc cậu chạy không kịp đâu! Leng keng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Không kịp cũng không sao, tớ vẫn thấy vui lắm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng bạn ấy ăn côn trùng, thằn lằn nhỏ và có thể cả lá cây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy ăn đủ thứ như tớ vậy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Eoraptor chạy bằng hai chân sau!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Để tớ chạy thử với bạn ấy nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy chạy nhanh như gió!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chiều Tam Điệp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, bầu trời Tam Điệp nhuộm màu cam hồng. Chú Eoraptor chạy đi tìm chỗ nghỉ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khủng long đầu tiên bé tí mà dễ thương ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng đó mới chỉ là bắt đầu thôi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Họ hàng của bạn ấy sẽ lớn lên, có bạn còn khổng lồ nữa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "To bằng cái nhà luôn hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn to hơn thế nữa! Mình sẽ gặp họ ở chuyến sau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay quá! Tớ muốn gặp họ ngay bây giờ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Khủng long đầu tiên nhỏ và chạy bằng hai chân."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian sáng lên, sẵn sàng đưa cả nhóm đi tiếp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúc bạn ngủ ngon nhé, Eoraptor!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi bài đầy đủ nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy sắp đưa mình đi tiếp rồi!"
+    }
+   ],
+   "phim": [
+    "phim/ep12-khung-long-dau-tien.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khủng long đầu tiên to hay nhỏ?",
+   "luaChon": [
+    "Nhỏ nhắn",
+    "Rất to",
+    "To như núi"
+   ],
+   "dung": "Nhỏ nhắn",
+   "goiY": "Eoraptor chỉ dài khoảng một mét.",
+   "khen": "Giỏi quá! Khủng long đầu tiên khá nhỏ."
+  },
+  {
+   "cauHoi": "Eoraptor chạy bằng mấy chân?",
+   "luaChon": [
+    "Hai chân",
+    "Sáu chân",
+    "Tám chân"
+   ],
+   "dung": "Hai chân",
+   "goiY": "Hai tay ngắn co trước ngực.",
+   "khen": "Đúng rồi! Eoraptor chạy bằng hai chân sau."
+  },
+  {
+   "cauHoi": "Thời gian này gọi là kỷ gì?",
+   "luaChon": [
+    "Tam Điệp",
+    "Băng hà",
+    "Than đá"
+   ],
+   "dung": "Tam Điệp",
+   "goiY": "Tên có nghĩa là ba lớp đá.",
+   "khen": "Giỏi lắm! Đó là kỷ Tam Điệp."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Khủng long đầu tiên!"
+}

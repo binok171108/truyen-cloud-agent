@@ -1,0 +1,377 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn01",
+ "so": 1,
+ "ten": "Lời Nói Dối Về Bình Nước",
+ "ghiChuNguon": "NHS \"Dehydration\" https://www.nhs.uk/conditions/dehydration/ (dấu hiệu thiếu nước ở người lớn và trẻ em: khát, nước tiểu vàng sậm, khô miệng, môi); NHS \"Water, drinks and hydration\" https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/ (uống đều trong ngày; nước và sữa là đồ uống tốt nhất cho trẻ; nóng, vận động thì uống thêm); Cleveland Clinic \"Dry Skin\" https://my.clevelandclinic.org/health/diseases/16940-dry-skin (khí hậu hanh khô, nước quá nóng làm khô da; kem dưỡng là cách chữa chính); AAD \"Dermatologists' top tips for relieving dry skin\" https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin (tắm nước ấm 5–10 phút, bôi kem khi da còn hơi ẩm). Không có câu nào nói da khô là do ít uống nước.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bình nước màu xanh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mấy hôm nay trời hanh khô. Da tay Cốm hơi khô, thỉnh thoảng lại ngứa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, da khô hay ngứa thì con bảo ba mẹ. Mình bôi kem dưỡng cho da mềm nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con nhớ rồi ạ. Mẹ bôi giúp con với!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba đổ đầy nước vào bình màu xanh, cài vào cặp cho Cốm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm ơi, ở trường con nhớ uống nước đều nhé. Mỗi giờ ra chơi uống vài ngụm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con chào ba, con chào mẹ ạ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tớ sẽ nhắc cậu uống nước nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bình nước của Cốm đầy ắp rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Kem dưỡng giúp da mềm mại."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ là chiếc đồng hồ nhắc nước!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Học Viện Thám Tử Nhí",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở trường, Doraemon chờ Cốm và Shizuka dưới gốc cây to."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, hôm nay mình mở Học Viện Thám Tử Nhí! Đây là Kính Lúp Thám Tử."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Chào các thám tử nhí! Tớ là Đội trưởng Kính Lúp."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rõ những manh mối nhỏ xíu. Nhưng tớ không đọc được ý nghĩ của ai đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, muốn biết sự thật, thám tử phải nhìn kỹ, hỏi han và lắng nghe."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cốm ơi, giờ ra chơi mình tập tìm manh mối quanh sân trường nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hay quá! Mình thử nhé, Shizuka!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Viên sỏi này có vết bùn nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng muốn làm thám tử!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mải chơi quên uống",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giờ ra chơi, Cốm chạy khắp sân soi dấu chân, chiếc lá, viên sỏi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ thấy dấu chân mèo ở đây này! Lại xem đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, đến giờ uống nước rồi kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, đợi tớ một chút nữa thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chơi vui quá nên quên mất. Đến chiều, bình nước vẫn còn đầy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, bình còn đầy! Ba mẹ thấy chắc sẽ buồn lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trước giờ ra về, Cốm lén đổ hết nước vào gốc cây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, làm vậy có ổn không? Tớ thấy lo lo."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chú mèo đi về phía vườn trường!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bình nước vẫn chờ Cốm uống đó."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chơi xong mình uống nước nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lời nói dối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về đến nhà, Cốm khát quá. Cốm uống liền mấy cốc nước."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm ơi, hôm nay con uống hết bình nước chưa?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, con uống hết rồi ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vừa nói xong thì thấy trong lòng nặng trĩu. Đó là một lời nói dối."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Cốm ơi, thám tử giỏi đi tìm sự thật. Cả sự thật của chính mình nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cúi đầu, chưa dám nói gì."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Khát thì mình uống nước lọc."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nói thật cần dũng cảm lắm đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tớ vẫn ở cạnh cậu."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Dũng cảm nói thật",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đến, trước giờ tắm, mẹ cầm tay Cốm lên xem. Da tay Cốm khô ráp."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, tay con khô quá, môi cũng khô. Lúc về con lại khát nhiều. Mẹ hơi lo."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, khi thiếu nước, mình thấy khát, môi khô, đi tiểu thấy nước vàng sậm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Da khô có khi do trời hanh, hay tắm nước nóng quá. Mẹ không biết chắc, nên mẹ hỏi: hôm nay con uống nước thế nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con xin lỗi. Con mải chơi quên uống, rồi đổ nước đi và nói dối ba mẹ ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cảm ơn con đã dũng cảm nói thật. Mẹ không giận, mẹ chỉ muốn con khoẻ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, mai con uống vài ngụm mỗi giờ ra chơi. Sao Ước nhắc là con uống ngay ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con nghĩ cách hay lắm. Giờ mình tắm nước ấm vừa thôi, rồi bôi kem dưỡng nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi vào Sổ Thám Tử: Dũng cảm nói thật. Uống nước đều mỗi ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía sân bóng chày."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bôi kem lúc da còn hơi ẩm nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ thương con nhiều lắm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mai tớ nhắc Cốm uống nước nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lỡ làm sai, mình nên làm gì?",
+   "luaChon": [
+    "Nói thật, xin lỗi",
+    "Giấu thật kỹ",
+    "Đổ lỗi cho bạn"
+   ],
+   "dung": "Nói thật, xin lỗi",
+   "goiY": "Cốm đã nói gì với mẹ?",
+   "khen": "Đúng rồi! Dũng cảm nói thật là giỏi nhất."
+  },
+  {
+   "cauHoi": "Ở trường, mình uống nước lúc nào?",
+   "luaChon": [
+    "Đều mỗi giờ chơi",
+    "Chỉ khi về nhà",
+    "Không cần uống"
+   ],
+   "dung": "Đều mỗi giờ chơi",
+   "goiY": "Ba dặn Cốm uống lúc nào?",
+   "khen": "Giỏi quá! Uống vài ngụm mỗi giờ ra chơi."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Bình Nước!"
+}

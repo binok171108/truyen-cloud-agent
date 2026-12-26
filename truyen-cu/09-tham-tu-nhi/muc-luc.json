@@ -1,0 +1,219 @@
+{
+ "ma": "thamtu",
+ "ten": "Cốm và Học Viện Thám Tử Nhí",
+ "tenNgan": "Thám Tử Nhí",
+ "bieuTuong": "🕵️",
+ "mau": "#8a6fc4",
+ "chuong": [
+  {
+   "ma": "tn01",
+   "so": 1,
+   "ten": "Lời Nói Dối Về Bình Nước",
+   "soTrang": 5,
+   "soCau": 38
+  },
+  {
+   "ma": "tn02",
+   "so": 2,
+   "ten": "Vụ Án Cơn Giận Bùng Nổ",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn03",
+   "so": 3,
+   "ten": "Vụ Án Chiếc Áo Mưa",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "tn04",
+   "so": 4,
+   "ten": "Lạc Đường Trong Siêu Thị",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "tn05",
+   "so": 5,
+   "ten": "Vụ Án Chai Nước Lạ",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "tn06",
+   "so": 6,
+   "ten": "Chiếc Bút Mất Tích",
+   "soTrang": 5,
+   "soCau": 37
+  },
+  {
+   "ma": "tn07",
+   "so": 7,
+   "ten": "Bóng Ma Trong Phòng Tối",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "tn08",
+   "so": 8,
+   "ten": "Quy Tắc Đồ Bơi An Toàn",
+   "soTrang": 5,
+   "soCau": 30
+  },
+  {
+   "ma": "tn09",
+   "so": 9,
+   "ten": "Cơn Bão Ghen Tị",
+   "soTrang": 5,
+   "soCau": 32
+  },
+  {
+   "ma": "tn10",
+   "so": 10,
+   "ten": "Bị Trêu Chọc Ở Sân Chơi",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "tn11",
+   "so": 11,
+   "ten": "Quái Vật Trì Hoãn",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "tn12",
+   "so": 12,
+   "ten": "Lời Hứa Bị Bỏ Quên",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn13",
+   "so": 13,
+   "ten": "Khi Bạn Bè Cãi Nhau",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn14",
+   "so": 14,
+   "ten": "Nỗi Sợ Thuyết Trình",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn15",
+   "so": 15,
+   "ten": "Chiếc Thang Máy Đột Ngột Dừng",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn16",
+   "so": 16,
+   "ten": "Khói Bốc Lên Từ Bếp",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn17",
+   "so": 17,
+   "ten": "Lời Mời Rủ Rê Nguy Hiểm",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn18",
+   "so": 18,
+   "ten": "Lời Cảm Ơn Thầm Lặng",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn19",
+   "so": 19,
+   "ten": "Khi Bé Bị Điểm Kém",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn20",
+   "so": 20,
+   "ten": "Cuộc Chiến Giành Đồ Chơi",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn21",
+   "so": 21,
+   "ten": "Tin Đồn Thất Thiệt",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn22",
+   "so": 22,
+   "ten": "Tai Nạn Điện Trong Nhà",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn23",
+   "so": 23,
+   "ten": "Nỗi Buồn Chia Xa",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn24",
+   "so": 24,
+   "ten": "Quái Vật Nghiện Màn Hình",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn25",
+   "so": 25,
+   "ten": "An Toàn Giao Thông Cổng Trường",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn26",
+   "so": 26,
+   "ten": "Bí Mật Của Bạn Thân",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn27",
+   "so": 27,
+   "ten": "Học Cách Khen Ngợi",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn28",
+   "so": 28,
+   "ten": "Hai Vụ Án Người Lạ",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn29",
+   "so": 29,
+   "ten": "Đại Hội Siêu Anh Hùng Cảm Xúc",
+   "soTrang": 5,
+   "soCau": 35
+  },
+  {
+   "ma": "tn30",
+   "so": 30,
+   "ten": "Lễ Trao Huy Hiệu Thám Tử Vàng",
+   "soTrang": 5,
+   "soCau": 35
+  }
+ ]
+}

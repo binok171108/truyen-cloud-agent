@@ -1,0 +1,325 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct22",
+ "so": 22,
+ "ten": "Thư Viện Ký Ức",
+ "ghiChuNguon": "Sleep Foundation \"Why Is Sleep Important?\" (khi ngủ, não ghi nhận và sắp xếp ký ức); The Learning Scientists \"Spaced Practice\" (học rải nhiều ngày nhớ tốt hơn học dồn sát ngày kiểm tra). Không dùng con số.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Học dồn, quên sạch",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới nhà sách nhỏ, đậu trên chiếc bàn đọc cạnh kệ thấp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay lớp Nobita kiểm tra bảng cửu chương. Nobita ôm chồng vở, ngáp một cái thật dài."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dẻo em ơi, tối qua tớ học dồn tới khuya. Thế mà sáng nay tớ quên sạch!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn tớ, ngày nào tớ cũng ôn một chút, tối đi ngủ sớm. Tớ nhớ lâu lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem não Nobita cất bài ở đâu nhé! Dẻo em đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đi chứ! Thế còn bài cửu chương tối qua, tớ muốn tìm xem nó nằm đâu!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chồng vở cao hơn cả tớ!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ ôn mỗi ngày một chút!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhà sách nhỏ ấm ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Tủ sách giữa trời sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita lại ngáp thật to. Tàu Hạt Đậu bay vào, lượn lên não, nơi các đốm sáng nhấp nháy như sao."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, kìa có một tủ sách sáng ấm giữa trời sao!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Sao Ước ơi, đó là tủ nhớ lâu, cửa vào Thư Viện Ký Ức của não."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Điều gì Nobita nhớ thật lâu đều được xếp gọn lên kệ ở đây."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn bài cửu chương tối qua? Sao kệ trên cùng lại trống trơn vậy?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhớ lâu thì lên kệ này!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn kệ trên cùng?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sách cũng biết phát sáng!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bàn tạm chất đầy giấy",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu bay qua tủ, vào một thư viện ấm áp. Giữa phòng có chiếc bàn chất giấy cao lộn xộn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ban ngày, điều mới học được đặt tạm trên bàn này. Tối ngủ, não mới xếp dần vào tủ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tối qua Nobita học dồn, rồi ngủ quá ít. Não chưa kịp cất gì lên kệ cả."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thảo nào sáng nay Nobita quên sạch! Giấy để trên bàn dễ bay mất lắm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Sao Ước. Ngủ đủ giấc giúp não cất bài, nên mình nhớ bài lâu."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ ôn mỗi ngày một ít, tối ngủ đủ. Bài cửu chương của tớ nằm gọn trên kệ rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Học ít mỗi ngày dễ nhớ hơn học dồn một đêm. Tớ hiểu rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giấy chất cao chênh vênh!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngủ đủ, sách lên kệ!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Kệ của tớ gọn gàng lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ghép cặp thẻ nhớ",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối, Nobita lại ngáp! Giấy trên bàn bay lả tả mất rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, đừng lo! Bài học của các chuyến trước vẫn cất kỹ trên bảng thẻ này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu thử nhớ xem: tim làm việc gì, phổi làm việc gì?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tớ nhớ chứ! Tim bơm máu, phổi giúp mình thở!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi lần Nobita nhớ ra, hai tấm thẻ lật lên, ghép thành một cặp sáng lấp lánh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Nobita ơi, thấy chưa! Mỗi ngày học một chút, ngủ đủ giấc, là nhớ lâu thế đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tim với bơm máu là một cặp!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ nhớ ra rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giấy học dồn bay mất rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ôn mỗi ngày một ít",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống mặt bàn đọc rộng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại cạnh kệ thấp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dẻo em ơi, từ nay ngày nào tớ cũng ôn một chút với cậu nhé. Tối nay tớ ngủ sớm!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn bây giờ? Mình đọc lại bảng cửu chương một lượt, thật chậm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Học mỗi ngày, ngủ đủ giấc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Đảo Nghỉ Ngơi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mỗi ngày ôn một trang!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tối nay ngủ sớm nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhà sách thơm mùi giấy!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngủ đủ giúp não làm gì?",
+   "luaChon": [
+    "Xếp bài vào tủ",
+    "Quên hết bài",
+    "Đau bụng"
+   ],
+   "dung": "Xếp bài vào tủ",
+   "goiY": "Thư Viện Ký Ức làm gì đêm?",
+   "khen": "Đúng rồi! Ngủ đủ giúp não cất bài."
+  },
+  {
+   "cauHoi": "Cách học nào dễ nhớ hơn?",
+   "luaChon": [
+    "Mỗi ngày một ít",
+    "Dồn một đêm",
+    "Không học"
+   ],
+   "dung": "Mỗi ngày một ít",
+   "goiY": "Dẻo em ôn thế nào?",
+   "khen": "Giỏi quá! Ôn mỗi ngày, nhớ thật lâu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Thư viện ký ức!"
+}

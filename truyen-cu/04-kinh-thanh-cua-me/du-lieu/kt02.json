@@ -1,0 +1,445 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt02",
+ "so": 2,
+ "ten": "Vườn Êđen",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "adam",
+   "ten": "Ađam"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "ba_v",
+   "ten": "Ba"
+  },
+  {
+   "ma": "ran",
+   "ten": "Con rắn"
+  },
+  {
+   "ma": "eva",
+   "ten": "Evà"
+  },
+  {
+   "ma": "sao_v",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Khu vườn Thiên Chúa trồng",
+   "nguon": "khung truyện; St 2,8-9.15-17",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay, Sao Ước tìm thấy trang giấy thứ hai, ướt đẫm sương đêm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tối qua Mẹ nói còn thiếu trang. Giờ thì có rồi nè!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Để Ba đọc cho Cốm nghe nhé. Ngồi cạnh Ba đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa trồng một khu vườn ở miền Êđen, về phía đông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người đặt con người vào đó. Trong vườn có đủ thứ cây, trông thì đẹp, ăn thì ngon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa vườn có cây sự sống, và cây cho biết điều thiện điều ác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa giao cho con người cày cấy và canh giữ khu vườn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Trái cây nào trong vườn, con cũng ăn được."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Chỉ cây biết thiện ác thì đừng ăn. Ngày nào ăn, con sẽ phải chết."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa trồng vườn Êđen, có đủ cây đẹp và trái ngon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa vườn có cây sự sống và cây biết thiện ác."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba hay đọc truyện này cho Cốm từ hồi còn bé xíu."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ađam đặt tên muông thú",
+   "nguon": "St 2,18-24; 3,20",
+   "loi": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con người ở một mình thì không tốt."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta sẽ làm ra một người bạn giúp đỡ nó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa dẫn các loài thú và loài chim đến trước mặt con người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con người đặt tên cho từng con. Tên nào đặt ra, con vật mang tên ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng chưa có ai thật hợp với Ađam để làm bạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cho Ađam ngủ say. Người lấy một chiếc xương sườn của ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ chiếc xương ấy, Người làm nên một người đàn bà, rồi dẫn đến gặp Ađam."
+    },
+    {
+     "ai": "adam",
+     "ten": "Ađam",
+     "loi": "Phen này, đây là xương bởi xương tôi, thịt bởi thịt tôi!"
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ađam vui lắm hả Ba? Có bạn rồi mà."
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Ừ con. Sau này ông gọi vợ mình là Evà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ađam đặt tên cho từng con thú và con chim."
+    },
+    {
+     "ai": "adam",
+     "ten": "Ađam",
+     "loi": "Phen này, đây là xương bởi xương tôi, thịt bởi thịt tôi!"
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Có bạn thì vui hơn ở một mình, đúng không con?"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Con rắn và trái cây",
+   "nguon": "St 3,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong các dã thú Thiên Chúa làm ra, con rắn là con xảo quyệt nhất."
+    },
+    {
+     "ai": "ran",
+     "ten": "Con rắn",
+     "loi": "Có thật Thiên Chúa cấm bà ăn mọi trái cây trong vườn không?"
+    },
+    {
+     "ai": "eva",
+     "ten": "Evà",
+     "loi": "Không phải. Chúng tôi ăn được trái các cây khác."
+    },
+    {
+     "ai": "eva",
+     "ten": "Evà",
+     "loi": "Chỉ cây giữa vườn thì Thiên Chúa dặn: đừng ăn, đừng đụng tới, kẻo chết."
+    },
+    {
+     "ai": "ran",
+     "ten": "Con rắn",
+     "loi": "Chẳng chết chóc gì đâu!"
+    },
+    {
+     "ai": "ran",
+     "ten": "Con rắn",
+     "loi": "Ăn vào, mắt bà sẽ mở ra, bà sẽ biết điều thiện điều ác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Evà nhìn trái cây. Trông đẹp mắt, ăn chắc ngon, lại tưởng sẽ làm mình khôn ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà hái một trái ăn, rồi đưa cho chồng đang ở đó với bà. Ông cũng ăn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mắt hai người mở ra, họ thấy mình trần truồng. Họ kết lá vả che thân."
+    },
+    {
+     "ai": "sao_v",
+     "ten": "Sao Ước",
+     "loi": "Ôi, họ không nghe lời Chúa dặn rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ran",
+     "ten": "Con rắn",
+     "loi": "Chẳng chết chóc gì đâu! Ăn vào, mắt bà sẽ mở ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trái cây trông đẹp mắt, ăn chắc ngon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai người kết lá vả che thân."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chúa vẫn hứa sẽ cứu",
+   "nguon": "St 3,8-15.21",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc gió thổi, hai người nghe tiếng Thiên Chúa đi dạo trong vườn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ sợ, nên chạy trốn vào giữa đám cây."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con ở đâu?"
+    },
+    {
+     "ai": "adam",
+     "ten": "Ađam",
+     "loi": "Con nghe tiếng Ngài trong vườn, con sợ nên con lẩn trốn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Có phải con đã ăn trái cây Ta cấm không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ađam bảo tại người đàn bà. Evà bảo tại con rắn đã lừa dối bà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa nói với con rắn. Người còn báo trước một điều đáng mừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dòng giống của người đàn bà sẽ đánh vào đầu con rắn, và con rắn sẽ cắn vào gót nó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Thiên Chúa làm cho hai người những chiếc áo bằng da và mặc cho họ."
+    },
+    {
+     "ai": "ba_v",
+     "ten": "Ba",
+     "loi": "Chúa vẫn thương họ, con thấy không? Người chưa bỏ rơi ai cả."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Con ở đâu?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dòng giống người đàn bà sẽ đánh vào đầu con rắn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa làm áo bằng da cho hai người mặc."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Rời khỏi vườn",
+   "nguon": "St 3,17-19.23-24; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cho hai người rời khỏi vườn Êđen."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ nay họ phải cực nhọc làm việc, mới kiếm được miếng ăn từ đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở phía đông vườn, Người đặt các Kêrubim, là thần hộ vệ, canh giữ đường vào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, Ađam và Evà làm sai, sao Chúa vẫn thương?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vì Chúa yêu con người, dù họ lỡ làm sai."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lời hứa ấy thành sự thật khi Chúa Giêsu đến cứu chúng ta."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, khi con lỡ làm sai, xin giúp con dám nhận lỗi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang kế tiếp có hình một con tàu thật lớn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các thần hộ vệ canh giữ đường vào vườn Êđen."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con lỡ làm sai thì con xin lỗi Mẹ ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thấy hình con tàu rồi, đi tìm thôi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ađam đặt gì cho từng con vật?",
+   "luaChon": [
+    "Áo",
+    "Tên",
+    "Nhà"
+   ],
+   "dung": "Tên",
+   "goiY": "Ađam đặt cho từng con thú, từng con chim.",
+   "khen": "Đúng rồi! Ađam đặt tên cho từng con vật."
+  },
+  {
+   "cauHoi": "Ai dụ Evà ăn trái cây?",
+   "luaChon": [
+    "Con rắn",
+    "Con chim",
+    "Con cáo"
+   ],
+   "dung": "Con rắn",
+   "goiY": "Trong vườn có một con vật xảo quyệt.",
+   "khen": "Giỏi quá! Con rắn dụ Evà ăn trái cây."
+  },
+  {
+   "cauHoi": "Hai người lấy gì che thân?",
+   "luaChon": [
+    "Khăn len",
+    "Giấy báo",
+    "Lá vả"
+   ],
+   "dung": "Lá vả",
+   "goiY": "Hai người kết thứ lá to để che thân.",
+   "khen": "Đúng rồi! Họ kết lá vả che thân."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Vườn Êđen!"
+}

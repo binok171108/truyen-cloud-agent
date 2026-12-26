@@ -1,0 +1,437 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt19",
+ "so": 19,
+ "ten": "Bên sông Giođan",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gioantg",
+   "ten": "Gioan Tẩy Giả"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "kecamdo",
+   "ten": "Kẻ cám dỗ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tiếng hô trong hoang địa",
+   "nguon": "khung truyện; Mt 3,1-6",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy mới tìm được còn hơi ẩm, mép cong cong như một con sóng nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này vẽ một dòng sông to!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sông Giođan đấy con. Mình đọc nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan Tẩy Giả đến rao giảng ở nơi hoang vắng gọi là hoang địa."
+    },
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "Anh em hãy sám hối, vì Nước Trời đã đến gần."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sám hối là biết mình sai, xin lỗi Chúa và quyết tâm sửa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông mặc áo lông lạc đà, thắt lưng bằng dây da."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ăn châu chấu và mật ong rừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta từ Giêrusalem và khắp miền Giuđê kéo đến nghe ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ thú tội, và ông làm phép rửa cho họ trong sông Giođan."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan mặc áo lông lạc đà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ăn châu chấu và mật ong rừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông làm phép rửa cho dân trong sông Giođan."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đấng đến sau tôi",
+   "nguon": "Mt 3,11.13-15",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan nói với đoàn người đến nghe:"
+    },
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "Tôi làm phép rửa cho anh em trong nước, để giục lòng anh em sám hối."
+    },
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "Đấng đến sau tôi quyền thế hơn tôi. Tôi không đáng xách dép cho Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Chúa Giêsu từ miền Galilê đến sông Giođan, xin ông Gioan làm phép rửa."
+    },
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "Chính tôi mới cần được Ngài làm phép rửa,"
+    },
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "thế mà Ngài lại đến với tôi!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Bây giờ cứ thế đã."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chúng ta nên làm như vậy để giữ trọn đức công chính."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa Giêsu có làm sai gì đâu mà phải được rửa?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Không con. Người muốn đứng chung hàng với những người có lỗi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gioantg",
+     "ten": "Gioan Tẩy Giả",
+     "loi": "Tôi không đáng xách dép cho Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan làm phép rửa cho dân bằng nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu từ Galilê đến sông Giođan."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trời mở ra",
+   "nguon": "Mt 3,16-17",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu chịu phép rửa xong, vừa ở dưới nước lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng các tầng trời mở ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người thấy Thần Khí Thiên Chúa đáp xuống như chim bồ câu và ngự trên Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi có tiếng từ trời phán:"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đây là Con yêu dấu của Ta,"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta hài lòng về Người."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ai đang nói trên trời thế Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Chúa Cha đó con. Cha, Con và Thánh Thần cùng có mặt."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tầng trời mở ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thần Khí Thiên Chúa đáp xuống như chim bồ câu."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đây là Con yêu dấu của Ta."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bốn mươi đêm ngày",
+   "nguon": "Mt 4,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau đó, Thần Khí dẫn Chúa Giêsu vào hoang địa, để chịu quỷ cám dỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ăn chay bốn mươi đêm ngày, và sau đó, Người thấy đói."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bấy giờ kẻ cám dỗ đến gần Người và nói:"
+    },
+    {
+     "ai": "kecamdo",
+     "ten": "Kẻ cám dỗ",
+     "loi": "Nếu ông là Con Thiên Chúa, thì truyền cho những hòn đá này hoá bánh đi!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Người ta sống không chỉ nhờ cơm bánh,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "nhưng còn nhờ mọi lời miệng Thiên Chúa phán ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi quỷ đem Người đến thành thánh, đặt Người trên nóc đền thờ."
+    },
+    {
+     "ai": "kecamdo",
+     "ten": "Kẻ cám dỗ",
+     "loi": "Nếu ông là Con Thiên Chúa, thì gieo mình xuống đi!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ngươi chớ thử thách Đức Chúa là Thiên Chúa của ngươi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hoang địa là nơi hoang vắng."
+    },
+    {
+     "ai": "kecamdo",
+     "ten": "Kẻ cám dỗ",
+     "loi": "Truyền cho những hòn đá này hoá bánh đi!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Người ta sống nhờ mọi lời miệng Thiên Chúa phán ra."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chỉ thờ một mình Thiên Chúa",
+   "nguon": "Mt 4,8-11; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quỷ lại đem Người lên một ngọn núi rất cao, chỉ cho Người thấy các nước thế gian."
+    },
+    {
+     "ai": "kecamdo",
+     "ten": "Kẻ cám dỗ",
+     "loi": "Tôi sẽ cho ông tất cả, nếu ông sấp mình bái lạy tôi."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Xatan kia, xéo đi!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ngươi phải bái lạy Đức Chúa là Thiên Chúa của ngươi,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "và phải thờ phượng một mình Người mà thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thế rồi quỷ bỏ đi, và có các sứ thần đến hầu hạ Người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cám dỗ là gì hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là tiếng rủ mình làm điều sai. Chúa Giêsu luôn nghe lời Chúa Cha."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình cùng xin nhé: Lạy Chúa Giêsu, xin giúp chúng con nói không với điều sai."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau Chúa gặp những người đánh cá ven hồ. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từ ngọn núi rất cao, thấy hết các nước thế gian."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Phải thờ phượng một mình Người mà thôi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các sứ thần đến hầu hạ Chúa Giêsu."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Áo ông Gioan làm bằng gì?",
+   "luaChon": [
+    "Lá cây",
+    "Lông lạc đà",
+    "Vải hoa"
+   ],
+   "dung": "Lông lạc đà",
+   "goiY": "Áo ông làm bằng lông của con vật ở sa mạc.",
+   "khen": "Đúng rồi! Áo ông bằng lông lạc đà."
+  },
+  {
+   "cauHoi": "Ông Gioan làm phép rửa ở đâu?",
+   "luaChon": [
+    "Sông Giođan",
+    "Bể bơi",
+    "Hồ sen"
+   ],
+   "dung": "Sông Giođan",
+   "goiY": "Ông làm phép rửa cho dân trong dòng nước lớn.",
+   "khen": "Giỏi quá! Ông làm phép rửa ở sông Giođan."
+  },
+  {
+   "cauHoi": "Thần Khí đáp xuống như con gì?",
+   "luaChon": [
+    "Con bướm",
+    "Con cò",
+    "Chim bồ câu"
+   ],
+   "dung": "Chim bồ câu",
+   "goiY": "Thần Khí đáp xuống như một loài chim hiền.",
+   "khen": "Chính xác! Thần Khí đáp xuống như chim bồ câu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Sông Giođan!"
+}

@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn17",
+ "so": 17,
+ "ten": "Thất Bại Là Mẹ Thành Công",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Thất bại là mẹ thành công': làm sai thì rút kinh nghiệm, sửa rồi lần sau sẽ làm tốt hơn. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Diều chỉ rơi xuống cỏ mềm, không ai bị ngã hay đau.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bãi cỏ cuối sân bóng chày",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười bảy rơi xuống bãi cỏ cuối sân bóng chày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita thả diều hồng. Diều bay lên một chút rồi rơi xuống cỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lại rơi nữa rồi! Tớ thả diều dở quá!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cậu mới thử hai lần thôi mà. Đừng bỏ vội."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm dưới đuôi diều kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xem diều giúp Nobita nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Diều của tớ đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cuộn dây trắng đỏ xinh quá."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Diều rơi lần hai",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhặt diều lên và nhìn thật kỹ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ buồn quá. Tớ không thả nữa đâu."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Diều rơi là chuyện thường. Mình tìm xem sai ở đâu nhé."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Tìm chỗ sai trên diều nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhìn kỹ đuôi diều và sợi dây đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm tìm giúp Nobita nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không thả nữa..."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tìm chỗ sai trên diều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Diều hồng nằm trên cỏ. Có hai chỗ chưa ổn đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạm vào chỗ sai, diều tự sửa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đuôi diều dài ra, dây buộc thẳng lại. Diều bay vút lên cao!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hạt giống rơi xuống cỏ, sáng lên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bay rồi! Diều bay rồi!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sai rồi sửa là bay được đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Diều bay cao quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm vào chỗ chưa ổn của diều nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chỗ này ổn rồi. Thử chỗ khác nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nhìn đuôi diều và sợi dây."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Diều đã sửa xong!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sai thì sửa, làm lại",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Thất bại là mẹ thành công. Sai thì sửa, lần sau sẽ tốt hơn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hóa ra diều rơi là để tớ biết chỗ cần sửa!"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đúng thế. Làm sai không sao, cứ sửa rồi làm lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hôm qua cháu làm đổ nước, cháu lau rồi rót lại ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm nói câu thần kỳ đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình thử lại nhé! Cháu hứa sẽ nói thế ạ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Diều nhắc cháu: sai thì sửa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mình thử lại nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười bảy mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười bảy hạt đã về. Còn mười ba hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm không sợ sai, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới đảo Nghỉ Ngơi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười bảy lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười bảy hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười ba hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Thất bại là ___ thành ___",
+     "oTrong": [
+      {
+       "the": [
+        "bà",
+        "mẹ",
+        "cô"
+       ],
+       "dung": "mẹ"
+      },
+      {
+       "the": [
+        "phố",
+        "nhà",
+        "công"
+       ],
+       "dung": "công"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Sai rồi sửa, sẽ được gì?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Diều rơi rồi, Nobita nên làm gì?",
+   "luaChon": [
+    "Tìm lỗi rồi sửa",
+    "Bỏ luôn",
+    "Giận diều"
+   ],
+   "dung": "Tìm lỗi rồi sửa",
+   "goiY": "Shizuka khuyên gì?",
+   "khen": "Đúng rồi! Sai thì sửa."
+  },
+  {
+   "cauHoi": "Làm sai thì Cốm nói gì?",
+   "luaChon": [
+    "Mình thử lại nhé",
+    "Chán quá",
+    "Thôi bỏ"
+   ],
+   "dung": "Mình thử lại nhé",
+   "goiY": "Bác Cú dạy câu gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Thất bại là mẹ thành công!"
+}

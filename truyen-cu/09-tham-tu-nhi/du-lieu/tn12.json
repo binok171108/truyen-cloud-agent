@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn12",
+ "so": 12,
+ "ten": "Lời Hứa Bị Bỏ Quên",
+ "ghiChuNguon": "Chương kỹ năng ứng xử (giữ lời hứa, xin lỗi và sửa ngay, ghi lại việc đã hứa): không có sự thật sức khoẻ/an toàn nên không cần nguồn y tế. Nối bài tn06: chưa có bằng chứng thì đừng vội nghĩ bạn xấu, hỏi bạn trước. Suneo không bị mắng; Suneo tự xin lỗi và trả truyện ngay trong ngày.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Góc đọc Nhà sách lớn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều thứ Bảy, Cốm và Shizuka đọc truyện ở Nhà sách lớn."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Suneo mượn cuốn Cá Heo Nhỏ của tớ từ tuần trước."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Suneo hứa thứ Năm trả. Hôm nay thứ Bảy rồi mà chưa thấy đâu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vừa lúc đó, Suneo bước vào, tay cầm một cuốn truyện mới."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Các cậu xem này! Tớ mới mua truyện mới đấy!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Thế còn truyện của tớ đâu? Cậu giữ luôn à?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: cuốn Cá Heo Nhỏ đi đâu rồi?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Truyện mới của tớ đấy!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Truyện Cá Heo Nhỏ đâu nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Kẹp sách cá heo",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khoan đã. Mình chưa biết gì, đừng vội nghĩ bạn xấu."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Trong truyện mới của Suneo có một cái kẹp sách hình cá heo."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Kẹp sách đó của tớ! Tớ kẹp nó trong cuốn Cá Heo Nhỏ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé! Mình hỏi Suneo đã."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Suneo ơi, kẹp sách này ở đâu ra thế?"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ… tớ đọc xong, rút kẹp ra dùng tiếp. Còn cuốn truyện thì tớ để quên ở nhà!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thì ra Suneo không giữ luôn. Suneo quên mất lời hứa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Kẹp sách cá heo của tớ!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ơ… tớ quên mất!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Quên lời hứa",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ chờ cả tuần rồi. Tớ buồn lắm."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ không cố ý mà. Tại tớ quên thôi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai cũng có lúc quên. Quên rồi thì mình làm gì nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xin lỗi, rồi sửa ngay!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Shizuka, tớ xin lỗi vì đã quên lời hứa."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Nhưng để tuần sau tớ trả nhé?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka cúi đầu. Shizuka đã chờ lâu lắm rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi nhé."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ chờ lâu lắm rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xin lỗi, rồi sửa ngay!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Trong phòng Suneo",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sửa ngay thì bạn đỡ buồn hơn. Nhà cậu ở ngay cạnh đây mà."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ừ nhỉ! Hứa rồi thì phải làm. Mình sang nhà tớ lấy ngay!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba bạn sang phòng Suneo, ngay cạnh Nhà sách lớn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn Cá Heo Nhỏ nằm dưới chồng đồ chơi trên bàn của Suneo."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đây rồi! Tớ để nó ở đây rồi quên mất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Làm sao để lần sau không quên nữa nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hứa gì thì ghi lại, dán vào chỗ dễ thấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cá Heo Nhỏ đây rồi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Hứa rồi thì làm ngay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ghi lại cho khỏi quên!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trả truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về lại Nhà sách lớn, Suneo trả cuốn Cá Heo Nhỏ, kèm cả kẹp sách."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cảm ơn cậu! Cậu trả ngay hôm nay, tớ vui lắm."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Từ nay hứa gì, tớ vẽ ngay vào tờ giấy nhớ này."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dán giấy nhớ lên cặp là ngày nào cũng thấy!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Giữ lời hứa. Lỡ quên thì xin lỗi, sửa ngay. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Hứa gì ghi lại, quên thì xin lỗi, sửa ngay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay khẽ sang phòng khách nhà Gabby."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Truyện của tớ về rồi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Hứa gì, vẽ vào đây."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giữ lời hứa nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lỡ quên lời hứa, con làm gì?",
+   "luaChon": [
+    "Xin lỗi, sửa ngay",
+    "Giả vờ quên",
+    "Để tuần sau"
+   ],
+   "dung": "Xin lỗi, sửa ngay",
+   "goiY": "Suneo đã làm gì?",
+   "khen": "Đúng rồi! Xin lỗi, rồi sửa ngay."
+  },
+  {
+   "cauHoi": "Làm sao để nhớ lời hứa?",
+   "luaChon": [
+    "Ghi vào giấy nhớ",
+    "Không cần nhớ",
+    "Hứa thật nhiều"
+   ],
+   "dung": "Ghi vào giấy nhớ",
+   "goiY": "Suneo dán gì lên cặp?",
+   "khen": "Giỏi quá! Hứa gì thì ghi lại."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Lời Hứa!"
+}

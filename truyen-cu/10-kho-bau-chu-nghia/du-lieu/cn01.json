@@ -1,0 +1,405 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn01",
+ "so": 1,
+ "ten": "Ếch Ngồi Đáy Giếng",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Ếch ngồi đáy giếng': người hiểu biết hạn hẹp mà tưởng mình biết hết. Nguồn tra: Nguyễn Lân, Từ điển thành ngữ và tục ngữ Việt Nam; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào, Từ điển thành ngữ và tục ngữ Việt Nam; vdict.com (CHƯA mở lại URL, người soát mở đọc trước bước 5). Truyện không chê ếch, chỉ nói ếch nghĩ chưa đúng.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "mot",
+   "ten": "Bé Mọt Giấy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Kệ sách Phòng Cốm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối ấy, kệ sách nhà Cốm bỗng sáng lên."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Chào cháu Cốm! Bác là Bác Cú, người giữ Cuốn Sách Cổ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu chào bác ạ! Cuốn sách này đẹp quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Mọt Giấy tò mò gặm thử gáy sách. Rắc! Gáy sách rách toạc."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Ối! Tớ chỉ nếm thử một tí thôi mà!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba mươi Hạt Giống Thành Ngữ bay vụt ra cửa sổ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Ông bà gói lời khuyên vào câu ngắn. Mất hạt, ai cũng nói hụt chữ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm là Sứ Giả Chữ Nghĩa. Cầm Bút Lông Thần này đi tìm hạt giúp bác nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cuốn Sách Cổ giữ ba mươi hạt đó."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Tớ xin lỗi mà!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ là Bút Lông Thần!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Giếng làng cũ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt đầu tiên rơi xuống một giếng làng cũ. Cốm và Sao Ước chạy đi tìm."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ là Bút Lông Thần! Tớ chỉ viết được chữ cậu tìm thấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới đáy giếng có một chú ếch. Hạt giống nằm ngay trên lưng ếch."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ếch phồng má, nói: Trời chỉ to bằng cái vung thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vì ếch chỉ nhìn qua miệng giếng nhỏ, đúng không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đưa ếch lên xem trời thật nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ếch ơi, trời to hơn cậu nghĩ!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Giếng sâu mà tối quá."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết được chữ cậu tìm thấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đưa ếch lên miệng giếng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ơi, giúp ếch leo lên xem bầu trời thật nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhẹ nhàng dẫn ếch men theo thành giếng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ếch lên tới miệng giếng. Ồ! Trời rộng mênh mông, chẳng thấy bờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có mây trắng bồng bềnh, có đàn chim bay ngang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ếch tròn mắt, kêu lên: Ôi, tớ đã nghĩ sai rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ếch biết thêm một điều mới rồi. Vui quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ếch vui lắm đó!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thành giếng có rêu trơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm làm được rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo ếch men theo thành giếng nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ếch trượt xuống rồi. Thử lại nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo ếch dọc theo đường sáng."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ếch lên tới miệng giếng rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bác Cú giảng nghĩa",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Người biết ít mà tưởng biết hết, ông bà gọi là ếch ngồi đáy giếng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cũng từng nghĩ mình giỏi cờ nhất lớp ạ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Không sao đâu. Ai cũng có lúc như ếch. Quan trọng là chịu học thêm."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Học thêm mỗi ngày thì giếng của cháu sẽ thành bầu trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi ngày mình hỏi một câu 'Vì sao?' nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ, mai cháu hỏi bác một điều mới ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mỗi hạt là một lời khuyên."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Mai nhớ hỏi Vì sao nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng hay hỏi Vì sao!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Một lá mới mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hạt đã về. Còn hai mươi chín hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Giỏi lắm, Sứ Giả Chữ Nghĩa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới trường học của Nobita."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây sẽ có đủ ba mươi lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hạt về sách là sách vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi chín hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Ếch ngồi đáy ___",
+     "oTrong": [
+      {
+       "the": [
+        "giếng",
+        "ao",
+        "nồi"
+       ],
+       "dung": "giếng"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ếch ngồi ở đâu trong chuyện?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ếch ngồi đáy giếng khuyên điều gì?",
+   "luaChon": [
+    "Chịu khó học thêm",
+    "Ở yên trong nhà",
+    "Đừng xuống giếng"
+   ],
+   "dung": "Chịu khó học thêm",
+   "goiY": "Ếch nhìn trời rộng rồi sao?",
+   "khen": "Đúng rồi! Học thêm mỗi ngày nhé."
+  },
+  {
+   "cauHoi": "Muốn biết nhiều hơn, mình làm gì?",
+   "luaChon": [
+    "Hỏi và học thêm",
+    "Ngồi yên",
+    "Đóng cửa lại"
+   ],
+   "dung": "Hỏi và học thêm",
+   "goiY": "Cốm hứa hỏi gì mỗi ngày?",
+   "khen": "Giỏi quá! Hỏi 'Vì sao?' mỗi ngày."
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm một lá: Ếch ngồi đáy giếng!"
+}

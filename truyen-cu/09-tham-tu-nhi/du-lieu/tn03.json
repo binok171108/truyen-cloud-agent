@@ -1,0 +1,364 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn03",
+ "so": 3,
+ "ten": "Vụ Án Chiếc Áo Mưa",
+ "ghiChuNguon": "The Highway Code (GOV.UK) \"Rules for pedestrians (1 to 35)\" điều 3 https://www.gov.uk/guidance/the-highway-code/rules-for-pedestrians-1-to-35 (giúp người lái xe nhìn thấy mình: mặc đồ sáng màu khi trời tối, mưa); AAP HealthyChildren \"Disciplining Your Child\" https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx (giải thích luật bằng lời trẻ hiểu; cho trẻ chọn trong những lựa chọn được phép). Không câu nào nói ướt mưa thì ốm; không dạy vâng lời mọi người lớn.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cổng nhà Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay trời nắng đẹp. Cốm tự chọn chiếc áo cam mình thích nhất."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, con chọn áo đẹp lắm. Hợp với con ghê!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm ơi, ba gửi con áo mưa vàng. Con mang theo nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trời nắng to thế này mà ba! Con không mang đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nói hơi to, rồi chạy vội ra cổng. Ba chưa kịp nói thêm gì."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, cậu quên chào ba mẹ kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "À… con chào ba, con chào mẹ ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Áo mưa vàng của Cốm đây."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cặp sách của Cốm gọn gàng ghê."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Áo cam của Cốm đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Áo mưa trong cặp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giờ ra chơi, Cốm mở cặp lấy bút. Ơ kìa, áo mưa vàng nằm gọn trong cặp!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới! Ai đã bỏ áo mưa vào cặp tớ nhỉ?"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Để tớ soi! Trong túi áo có một mẩu giấy nhỏ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Trên giấy vẽ mặt trời, đám mây và những giọt mưa. Nét vẽ màu xanh."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ thấy một vệt tròn màu nâu ở góc giấy, giống vết cốc cà phê. Sáng nào ba cậu cũng uống cà phê đó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bút xanh, vết cà phê… Vậy là ba bỏ áo vào cặp rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba vẽ mây mưa. Hay chiều nay trời sẽ mưa nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Mặt trời, mây và mưa này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Áo mưa vàng nằm trong cặp."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Vết cà phê đó!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cốm hơi bực",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ đã bảo không mang mà. Ba chẳng nghe ý tớ gì cả!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cốm ơi, cậu thấy thế nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thấy hơi bực. Tớ muốn tự chọn mọi thứ."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối cho biết ai bỏ áo. Nhưng chưa cho biết vì sao."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Muốn biết vì sao, cậu thử hỏi ba xem nào!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiều về, mình hỏi ba thật lễ phép nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ừ. Tớ sẽ hỏi: Ba ơi, vì sao ạ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba vẽ mây mưa đấy."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Hỏi ba là biết ngay!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cơn mưa buổi chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Buổi chiều, trời bỗng tối sầm. Mưa rơi lộp độp trên mái hiên cổng trường."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, mưa to quá! May mà có áo mưa trong cặp!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lấy áo mưa vàng ra mặc. Áo che kín đầu, kín cả cặp sách."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, mẹ đến đón con đây. Con mặc áo mưa rồi, giỏi quá!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Áo màu vàng sáng giúp người lái xe dễ nhìn thấy con hơn đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, người con khô ráo, không bị lạnh chút nào ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mẹ con nắm tay nhau, đi chậm trên vỉa hè về nhà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cặp sách khô ráo rồi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình đi chậm, nhìn đường nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mưa rơi lộp độp vui ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Vì sao ạ?",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, sáng nay con chưa đồng ý. Vì sao ba bỏ áo mưa vào cặp con ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cảm ơn con đã hỏi lễ phép. Ba xem dự báo thời tiết, chiều nay có mưa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Sáng nay ba vội quá, chưa kịp giải thích. Ba xin lỗi con nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cũng xin lỗi ba vì sáng nay con nói to ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con được tự chọn nhiều thứ: mặc áo màu gì, chơi trò gì, đọc truyện gì."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Còn chuyện an toàn, sức khoẻ thì ba mẹ dặn, vì ba mẹ đã gặp nhiều rồi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lúc nào con chưa đồng ý, cứ nói lễ phép và hỏi vì sao. Ba mẹ sẽ giải thích."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi vào Sổ Thám Tử: Chưa đồng ý thì hỏi lễ phép: Vì sao ạ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía siêu thị."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Áo mưa vàng phơi khô rồi."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba luôn sẵn sàng giải thích."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hỏi lễ phép là giỏi nhất!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chưa đồng ý với ba mẹ, con làm gì?",
+   "luaChon": [
+    "Hỏi lễ phép: Vì sao ạ?",
+    "Hét thật to",
+    "Giận dỗi bỏ đi"
+   ],
+   "dung": "Hỏi lễ phép: Vì sao ạ?",
+   "goiY": "Tối về, Cốm hỏi ba thế nào?",
+   "khen": "Đúng rồi! Hỏi lễ phép, ba mẹ sẽ giải thích."
+  },
+  {
+   "cauHoi": "Vì sao nên mặc áo mưa sáng màu?",
+   "luaChon": [
+    "Người lái xe dễ thấy",
+    "Để trông thật ngầu",
+    "Vì áo rẻ hơn"
+   ],
+   "dung": "Người lái xe dễ thấy",
+   "goiY": "Mẹ nói gì lúc đón Cốm?",
+   "khen": "Giỏi quá! Áo sáng màu giúp mình an toàn."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Chiếc Áo Mưa!"
+}

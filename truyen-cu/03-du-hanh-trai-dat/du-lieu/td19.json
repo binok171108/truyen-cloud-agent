@@ -1,0 +1,447 @@
+{
+ "truyen": "traidat",
+ "chuong": "td19",
+ "so": 19,
+ "ten": "Những chú thú nhỏ lớn lên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ban đêm ven rừng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời đã tối. Máy thời gian đậu ven rừng, ánh trăng soi sáng cả bãi cỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, có ai đang nhìn mình từ trong hang kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, một bạn nhỏ xíu, có lông mềm. Bạn ấy là ai vậy Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là một thú có vú nhỏ, to chỉ bằng con chuột."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các bạn ấy đã có từ thời khủng long đấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ban ngày các bạn trốn trong hang cho an toàn. Ban đêm mới ra tìm hạt và côn trùng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhỏ xíu mà dũng cảm thật. Tớ phải ghi vào vở mới được."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào bạn nhỏ! Bạn đừng sợ, tớ là bạn tốt đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú thú nhỏ chớp mắt, rồi nhẹ nhàng gật đầu chào lại."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thú nhỏ nhút nhát lắm, mình đừng làm bạn giật mình nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây to che mát cho bạn thú nhỏ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bong bóng bảo vệ vẫn đang bao quanh mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Ánh trăng đẹp ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Thú mẹ nuôi con bằng sữa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm, thú mẹ ngồi trước cửa hang cùng hai đứa con bé xíu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, hai em bé đang làm gì mà bám vào mẹ vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các em đang bú sữa mẹ đấy. Thú có vú nuôi con bằng sữa mẹ, Cốm ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, em bé loài người cũng bú sữa mẹ đúng không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Sao Ước ạ. Loài người cũng là thú có vú đấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thú có vú còn có lông để giữ ấm cho cơ thể nữa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lông mềm thế kia, chắc ôm vào ấm lắm đây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thú mẹ ôm con ấm quá, phải không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Phải đó. Thú mẹ vừa cho con bú, vừa sưởi ấm cho con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Thú có vú có lông và nuôi con bằng sữa mẹ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thú mẹ vừa ấm vừa hiền với con."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi rõ ràng lắm nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ muốn sờ thử bộ lông quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Em bé thú dễ thương ghê!"
+    }
+   ],
+   "phim": [
+    "phim/ep15-thu-len-ngoi.mp4"
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cách đây khoảng 55 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng năm mươi lăm triệu năm, vào một khu rừng ấm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chú ngựa này nhỏ xíu như con chó con vậy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là tổ tiên của loài ngựa. Bạn ấy cao chỉ bằng con chó, sống trong rừng và ăn lá cây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dễ thương quá! Sao ngựa ngày nay lại to hơn nhiều vậy Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Qua hàng chục triệu năm, ngựa lớn dần và chân dài ra."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ vậy, ngựa chạy nhanh được trên đồng cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bật chiếc máy chiếu nhỏ, và hình một chú ngựa ngày nay hiện ra."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khác nhiều ghê! Ngựa ngày nay cao hơn cả tớ nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Tổ tiên của ngựa nhỏ như con chó, rồi lớn dần qua nhiều triệu năm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ngựa nhỏ này ăn lá cây trong rừng đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chữ của tớ hôm nay đẹp lắm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy chiếu nhỏ của tớ rất tiện."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cốm ơi, mình xem tiếp nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cách đây khoảng 37 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tiếp tới cách đây khoảng ba mươi bảy triệu năm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở ven một con sông, một chú thú nhỏ có cái mũi hơi dài đang uống nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn này giống con lợn con hay con voi vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm đoán gần đúng rồi. Đây là họ hàng xa xưa của loài voi đó."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc ấy chưa có chiếc vòi thật dài như bây giờ, mũi chỉ hơi dài thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rồi các bạn ấy lớn lên thành những chú voi to đùng đúng không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu hình một chú voi ngày nay. Voi có vòi dài, ngà cong và đôi tai thật to."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Voi to thế mà vòi cầm được cả quả chuối nữa đấy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Voi cũng là thú có vú, nên voi mẹ cũng nuôi con bằng sữa nhỉ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy uống nước bên sông cho mát."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi thêm: voi lớn dần lên!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Voi ngày nay là bạn thú sống trên cạn lớn nhất."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Voi con dễ thương nhỉ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cách đây khoảng 50 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian quay lại một chút, dừng bên một bờ sông gần biển, cách đây khoảng năm mươi triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn ấy giống chó sói mà mõm dài quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy là tổ tiên xa xưa của cá voi, Cốm ạ. Bạn ấy đi trên cạn bằng bốn chân."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cá voi mà đi trên cạn á? Tớ không tin nổi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thật đấy, Nobita. Rất lâu sau, các bạn ấy quay về sống dưới biển, chân thành vây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu hình một chú cá voi ngày nay. Cá voi phun nước thành một vòi cao."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cá voi thở bằng phổi như chúng ta, nên phải nổi lên mặt nước để thở."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá voi cũng là thú có vú, nên cá voi mẹ cũng nuôi con bằng sữa phải không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Sao Ước giỏi quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Tổ tiên của cá voi từng đi trên cạn rồi quay về sống dưới biển."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy đi dạo bên bờ sông đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cá voi bơi giỏi nhất biển!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chuyện hay thế này tớ phải kể cô giáo nghe."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Biển rộng quá!"
+    }
+   ],
+   "phim": [
+    "phim/ep16-an-do-dam-vao-chau-a.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thú mẹ nuôi con bằng gì?",
+   "luaChon": [
+    "Sữa mẹ",
+    "Lá cây",
+    "Hạt cát"
+   ],
+   "dung": "Sữa mẹ",
+   "goiY": "Em bé thú bám vào mẹ để bú.",
+   "khen": "Đúng rồi! Thú mẹ nuôi con bằng sữa."
+  },
+  {
+   "cauHoi": "Ngựa tổ tiên cao chỉ bằng con gì?",
+   "luaChon": [
+    "Con chó",
+    "Con voi",
+    "Con hươu"
+   ],
+   "dung": "Con chó",
+   "goiY": "Doraemon nói ngựa nhỏ như một chú cún.",
+   "khen": "Giỏi quá! Ngựa tổ tiên nhỏ cỡ con chó."
+  },
+  {
+   "cauHoi": "Tổ tiên của cá voi từng đi ở đâu?",
+   "luaChon": [
+    "Trên cạn",
+    "Trên mây",
+    "Trong hang"
+   ],
+   "dung": "Trên cạn",
+   "goiY": "Bạn ấy đi bằng bốn chân trên bờ sông.",
+   "khen": "Đúng rồi! Tổ tiên cá voi từng đi trên cạn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chú thú nhỏ trong hang!"
+}

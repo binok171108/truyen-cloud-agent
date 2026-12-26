@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn27",
+ "so": 27,
+ "ten": "Vẽ Đường Cho Hươu Chạy",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Vẽ đường cho hươu chạy': giúp, mách nước cho người làm điều không nên. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). KIỂM LẠI nghĩa trước khi thu giọng.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "puggie",
+   "ten": "Puggie Paws"
+  },
+  {
+   "ma": "cakey",
+   "ten": "Cakey"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Quầy bánh Ngon Miệng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi bảy rơi xuống quầy bánh đảo Ngon Miệng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khay bánh thơm nằm trong hộp kín có nơ hồng."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Bánh thơm quá! Tớ muốn ăn hết trước khi bạn đến."
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Hết bánh rồi thì bạn đến ăn gì đây?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm dưới hộp bánh kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình nghĩ cách nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Bánh thơm ghê!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Mời bạn ăn chung nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Puggie nhờ giúp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Puggie nhìn quanh, tìm một chỗ kín để giấu bánh."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Cốm chỉ tớ chỗ giấu bánh đi. Tớ ăn một mình!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Làm vậy các bạn buồn đó, Puggie."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn cách đúng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ chỗ giấu là giúp làm điều không nên!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chọn cách khác!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Cho tớ ăn đi mà!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cất bánh hẹn ăn chung",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ba cách: giấu bánh, đưa hết cho Puggie, hoặc cất hộp kín."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chọn cất bánh vào hộp kín, hẹn ăn chung."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nơ hồng buộc lại. Hộp bánh nằm gọn trên quầy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bên hộp bánh sáng lên."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Ừ, chờ bạn đến ăn chung vui hơn!"
+    },
+    {
+     "ai": "cakey",
+     "ten": "Cakey",
+     "loi": "Mình cắt bánh cho cả nhóm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh nằm gọn trong hộp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chọn cách đúng với khay bánh nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cách này chưa ổn. Thử lại nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Bánh để cả nhóm cùng ăn."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cậu chọn đúng rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Không giúp điều sai",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Vẽ đường cho hươu chạy. Giúp ai làm điều sai thì không nên."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Cháu muốn ăn một mình, nhưng cháu sai rồi."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Biết sai rồi sửa là giỏi. Cháu nói nhẹ nhàng với bạn nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu sẽ nói: Mình ăn chung cho vui nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nói nhẹ nhàng thì ai cũng nghe!"
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Từ nay tớ chia bánh cho bạn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Biết sai rồi sửa."
+    },
+    {
+     "ai": "puggie",
+     "ten": "Puggie Paws",
+     "loi": "Mình ăn chung nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi bảy mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi bảy hạt đã về. Còn ba hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết chọn việc đúng, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới Cầu gỗ bên kênh Đảo Doraemon."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi bảy lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi bảy hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Vẽ ___ cho ___ chạy",
+     "oTrong": [
+      {
+       "the": [
+        "đường",
+        "tranh",
+        "bánh"
+       ],
+       "dung": "đường"
+      },
+      {
+       "the": [
+        "hươu",
+        "gà",
+        "cún"
+       ],
+       "dung": "hươu"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Vẽ gì cho con gì chạy?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Puggie muốn giấu bánh, Cốm làm gì?",
+   "luaChon": [
+    "Cất hộp, ăn chung",
+    "Giúp giấu",
+    "Đưa hết"
+   ],
+   "dung": "Cất hộp, ăn chung",
+   "goiY": "Bác Cú nói không nên gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Thấy bạn sai, Cốm nói thế nào?",
+   "luaChon": [
+    "Nhẹ nhàng",
+    "Quát to",
+    "Im lặng"
+   ],
+   "dung": "Nhẹ nhàng",
+   "goiY": "Cốm nói thế nào với Puggie?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Vẽ đường cho hươu chạy!"
+}

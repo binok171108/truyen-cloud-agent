@@ -1,0 +1,399 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn03",
+ "so": 3,
+ "ten": "Nước Đến Chân Mới Nhảy",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Nước đến chân mới nhảy': sát giờ mới cuống cuồng; nên chuẩn bị sớm. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Nước dâng chỉ tới mắt cá, không ai thua.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Hồ sao ước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ ba rơi xuống bờ hồ sao ước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita nằm đọc truyện tranh trên bờ đá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, ba ngày nữa cậu thi đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Còn lâu mà. Tớ đọc nốt truyện đã!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước hồ đang dâng lên kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình giúp Nobita nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Truyện này hay lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước hồ lấp lánh quá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ba ngày nữa là thi đó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Nước dâng bờ đá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước hồ dâng lên bờ đá, mỏng thôi, chỉ tới mắt cá chân."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ối! Nước lạnh quá, tớ cuống rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nước đến chân mới nhảy thì khổ lắm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình bắt đầu ôn từ hôm nay nhé."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Hạt giống nằm ở giữa bờ đá kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm xếp việc ôn bài giúp cậu nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước chỉ tới mắt cá thôi."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết được chữ cậu tìm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lạnh quá, lạnh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xếp việc theo ngày",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ba việc: ôn chữ, ôn số, ôn cả hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm xếp việc vào đúng ngày giúp Nobita nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi ngày một việc. Nước từ từ lùi xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bờ đá khô lại. Hạt giống sáng lên."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ồ, nhẹ cả người! Có kế hoạch rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm xếp ngày giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba ngày, ba việc nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước lùi dần rồi nè."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "order",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xếp việc vào đúng ngày nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Thử xếp lại thứ tự nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chữ trước, số sau, rồi cả hai."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đủ ba ngày rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Soạn cặp từ tối trước",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có kế hoạch thì không phải cuống đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tối trước cháu soạn sẵn cặp sách ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi. Soạn cặp từ tối hôm trước, sáng ra khỏi vội."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng soạn cặp ngay tối nay!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình cùng soạn cặp nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, cháu hứa ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Sách vở xếp gọn rồi."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Soạn cặp từ tối hôm trước!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ soạn cặp ngay đây!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ ba mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba hạt đã về. Còn hai mươi bảy hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết lo xa rồi đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới quán mì của Bác Tanaka."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có ba lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Ba hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi bảy hạt!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Nước đến chân mới ___",
+     "oTrong": [
+      {
+       "the": [
+        "nhảy",
+        "bơi",
+        "ngủ"
+       ],
+       "dung": "nhảy"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nobita cuống, nước tới chân thì sao?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn không cuống, mình làm sao?",
+   "luaChon": [
+    "Chuẩn bị sớm",
+    "Chờ tới phút cuối",
+    "Bỏ qua"
+   ],
+   "dung": "Chuẩn bị sớm",
+   "goiY": "Doraemon bảo bắt đầu từ lúc nào?",
+   "khen": "Đúng rồi! Chuẩn bị sớm."
+  },
+  {
+   "cauHoi": "Tối trước, Cốm soạn gì?",
+   "luaChon": [
+    "Cặp sách",
+    "Đồ chơi",
+    "Truyện tranh"
+   ],
+   "dung": "Cặp sách",
+   "goiY": "Sáng mai đi học cần gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Nước đến chân mới nhảy!"
+}

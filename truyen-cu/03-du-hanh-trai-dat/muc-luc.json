@@ -1,0 +1,219 @@
+{
+ "ma": "traidat",
+ "ten": "Cốm và Chuyến Du Hành Trái Đất",
+ "tenNgan": "Du hành Trái Đất",
+ "bieuTuong": "🌍",
+ "mau": "#3f8f7a",
+ "chuong": [
+  {
+   "ma": "td01",
+   "so": 1,
+   "ten": "Chiếc máy thời gian của Doraemon",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "td02",
+   "so": 2,
+   "ten": "Đám mây bụi khổng lồ",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "td03",
+   "so": 3,
+   "ten": "Trái Đất nóng như lửa",
+   "soTrang": 4,
+   "soCau": 29
+  },
+  {
+   "ma": "td04",
+   "so": 4,
+   "ten": "Mặt Trăng ra đời",
+   "soTrang": 5,
+   "soCau": 38
+  },
+  {
+   "ma": "td05",
+   "so": 5,
+   "ten": "Cơn mưa dài và đại dương đầu tiên",
+   "soTrang": 5,
+   "soCau": 36
+  },
+  {
+   "ma": "td06",
+   "so": 6,
+   "ten": "Sự sống đầu tiên",
+   "soTrang": 4,
+   "soCau": 34
+  },
+  {
+   "ma": "td07",
+   "so": 7,
+   "ten": "Những người thợ làm ra ôxy",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "td08",
+   "so": 8,
+   "ten": "Tế bào có nhân và tảo đỏ",
+   "soTrang": 5,
+   "soCau": 52
+  },
+  {
+   "ma": "td09",
+   "so": 9,
+   "ten": "Trái Đất quả cầu tuyết",
+   "soTrang": 5,
+   "soCau": 52
+  },
+  {
+   "ma": "td10",
+   "so": 10,
+   "ten": "Biển đông vui kỳ lạ",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "td11",
+   "so": 11,
+   "ten": "Biển ốc anh vũ và cây rêu đầu tiên",
+   "soTrang": 5,
+   "soCau": 42
+  },
+  {
+   "ma": "td12",
+   "so": 12,
+   "ten": "Thế giới của loài cá",
+   "soTrang": 4,
+   "soCau": 37
+  },
+  {
+   "ma": "td13",
+   "so": 13,
+   "ten": "Khu rừng than đá",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "td14",
+   "so": 14,
+   "ten": "Pangaea và đại tuyệt chủng",
+   "soTrang": 7,
+   "soCau": 70
+  },
+  {
+   "ma": "td15",
+   "so": 15,
+   "ten": "Khủng long đầu tiên",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "td16",
+   "so": 16,
+   "ten": "Kỷ của những người khổng lồ",
+   "soTrang": 5,
+   "soCau": 44
+  },
+  {
+   "ma": "td17",
+   "so": 17,
+   "ten": "Ba sừng, vua thằn lằn và bông hoa đầu tiên",
+   "soTrang": 5,
+   "soCau": 46
+  },
+  {
+   "ma": "td18",
+   "so": 18,
+   "ten": "Ngôi sao băng khổng lồ",
+   "soTrang": 5,
+   "soCau": 40
+  },
+  {
+   "ma": "td19",
+   "so": 19,
+   "ten": "Những chú thú nhỏ lớn lên",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "td20",
+   "so": 20,
+   "ten": "Nam Cực đóng băng, đồng cỏ lan rộng",
+   "soTrang": 5,
+   "soCau": 50
+  },
+  {
+   "ma": "td21",
+   "so": 21,
+   "ten": "Tổ tiên loài người đứng dậy",
+   "soTrang": 5,
+   "soCau": 51
+  },
+  {
+   "ma": "td22",
+   "so": 22,
+   "ten": "Kỷ băng hà và voi ma mút",
+   "soTrang": 5,
+   "soCau": 50
+  },
+  {
+   "ma": "td23",
+   "so": 23,
+   "ten": "Băng tan, biển dâng, Sahara xanh",
+   "soTrang": 5,
+   "soCau": 52
+  },
+  {
+   "ma": "td24",
+   "so": 24,
+   "ten": "Những người đầu tiên trồng lúa",
+   "soTrang": 5,
+   "soCau": 48
+  },
+  {
+   "ma": "td25",
+   "so": 25,
+   "ten": "Sa mạc lớn và những thành phố đầu tiên",
+   "soTrang": 5,
+   "soCau": 50
+  },
+  {
+   "ma": "td26",
+   "so": 26,
+   "ten": "Thời đại đồ sắt",
+   "soTrang": 5,
+   "soCau": 47
+  },
+  {
+   "ma": "td27",
+   "so": 27,
+   "ten": "Tiểu Băng Hà và năm không có mùa hè",
+   "soTrang": 5,
+   "soCau": 43
+  },
+  {
+   "ma": "td28",
+   "so": 28,
+   "ten": "Máy hơi nước và Trái Đất ấm lên",
+   "soTrang": 5,
+   "soCau": 41
+  },
+  {
+   "ma": "td29",
+   "so": 29,
+   "ten": "Cốm giúp Trái Đất",
+   "soTrang": 5,
+   "soCau": 38
+  },
+  {
+   "ma": "td30",
+   "so": 30,
+   "ten": "Về nhà: dòng thời gian Trái Đất",
+   "soTrang": 5,
+   "soCau": 41
+  }
+ ]
+}

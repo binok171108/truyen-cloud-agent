@@ -1,0 +1,599 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd03",
+ "so": 3,
+ "ten": "Ba chàng ngự lâm Dẻo",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bến cảng buổi sáng, sóng vỗ lách tách. Cuốn vở ô li nằm trên ván cầu tàu, rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra trên cầu tàu. Bộp! Dẻo em. Bộp! Bé Dẻo. Đủ ba anh em!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp bíp! Tớ là Thuyền trưởng Bin. Tàu cướp biển của tớ đang cần ba thủy thủ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba à? Bọn tớ vừa đúng ba! Ba chàng ngự lâm Dẻo xin lên tàu!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Khẩu hiệu của đội mình nè. Một vì ba, ba vì một!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em muốn làm thuyền trưởng! Không thì em phải được phần kho báu to nhất!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Em bé nhất, em làm thủy thủ nhí nhé. Kho báu ở Đảo Ba Cây Dừa, chia đều!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Tàu lớn đậu ngoài khơi. Ra tàu phải đi thuyền nhỏ, và luật tàu là thế này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi thuyền ba chỗ, không hơn, không kém! Xuống bến chở thủy thủ thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới bến có bốn chiếc thuyền nhỏ, mỗi thuyền ba cái ghế. Thùng gỗ ở góc bến đầy thủy thủ gỗ."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mười hai thủy thủ gỗ phải ra tàu lớn. Mỗi thuyền ba người. Cần mấy thuyền?",
+     "phepTinh": "12 : 3 = ?"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "George là cướp biển! Grừừ! George bế thủy thủ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "George bế ba thủy thủ gỗ, thả từng chú vào thuyền đầu: một, hai, ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba thủy thủ, vừa một thuyền. Ba chia ba bằng một!",
+     "phepTinh": "3 : 3 = 1"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Giống ba anh em mình! Ba chàng ngự lâm, vừa một thuyền!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm dắt ba thủy thủ gỗ tới thuyền thứ hai. Từng chú ngồi ngay ngắn vào ghế."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu thủy thủ, thành hai thuyền. Sáu chia ba bằng hai!",
+     "phepTinh": "6 : 3 = 2"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo tung từng thủy thủ gỗ lên cao. Vèo, vèo, vèo! Cả ba rơi trúng ghế thuyền thứ ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín thủy thủ, thành ba thuyền. Chín chia ba bằng ba!",
+     "phepTinh": "9 : 3 = 3"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khủng long của George làm thủy thủ thứ tư! Grừừ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khủng long đội mũ thủy thủ trèo lên thuyền đầu. Ọc ọc ọc! Thuyền chìm, chỉ còn lòi bốn cái đầu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo vươn dài, nhấc khủng long ra. Bụp! Thuyền nổi lên, ba thủy thủ ướt sũng vẫn ngồi nguyên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thuyền ba chỗ chỉ chở ba. Chín chia ba vẫn bằng ba!",
+     "phepTinh": "9 : 3 = 3"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thuyền cuối là của em! Em bé nhưng em khỏe lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em ì ạch bế từng thủy thủ gỗ, thả vào thuyền thứ tư: một, hai, ba."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Mười hai thủy thủ, bốn thuyền. Mười hai chia ba bằng bốn!",
+     "phepTinh": "12 : 3 = 4"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Bốn thuyền chở đủ cả đội. Nhổ neo, chèo ra tàu cướp biển nào!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên tàu có một khẩu pháo ná cao su với giá đạn. Mỗi tầng ba quả, xếp sẵn mười lăm quả."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tàu mắc cạn trên bãi cát ngầm! Thuyền trưởng Bin bảo bắn hết đạn cho tàu nhẹ bớt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười lăm quả, mỗi loạt bắn ba quả. Bắn mấy loạt thì hết?",
+     "phepTinh": "15 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo vươn dài, giật dây pháo. Bụp! Còn mười hai. Bụp! Còn chín. Bụp! Còn sáu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Còn ba. Bụp! Hết sạch! Mỗi loạt bắn, một lá cờ nhỏ cắm lên tầng vừa trống."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm lá cờ, năm loạt là hết. Mười lăm chia ba bằng năm!",
+     "phepTinh": "15 : 3 = 5"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Loạt sau em xem nhé! Thủy thủ nhí không sợ tiếng pháo đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ôm đạn dưới hầm lên. Mười tám quả lăn vào giá, đầy sáu tầng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Mười tám còn mười lăm. Dẻo em nhẹ quá, gió pháo thổi em phồng lên, bay bổng như bóng bay!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Bé Dẻo ơi, cứu em! Em bay mất bây giờ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tóc lò xo của Bé Dẻo vươn dài, quấn quanh bụng Dẻo em, kéo xuống, buộc thật chặt."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Buộc rồi, gió to mấy em cũng không bay! Anh Dẻo bắn tiếp đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Còn mười hai. Bụp! Còn chín. Bụp! Còn sáu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Còn ba. Bụp! Hết sạch! Không quả nào rơi ra ngoài."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu lá cờ, sáu loạt. Mười tám chia ba bằng sáu!",
+     "phepTinh": "18 : 3 = 6"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lăn nốt đạn từ hầm lên. Hai mươi mốt quả xếp kín cả bảy tầng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi mốt quả, mỗi loạt ba. Thủy thủ nhí đếm loạt nhé!",
+     "phepTinh": "21 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp, bụp, bụp, bụp! Dẻo em bị buộc chặt, vừa reo vừa đếm: một, hai, ba, bốn loạt!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp, bụp, bụp! Năm, sáu, bảy! Giá trống trơn, bảy lá cờ bay phấp phới."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bảy lá cờ, bảy loạt! Hai mươi mốt chia ba bằng bảy!",
+     "phepTinh": "21 : 3 = 7"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Tàu nhẹ rồi, nổi lên rồi! Chị cởi dây cho em. Kìa, Đảo Ba Cây Dừa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo tự bắn mình như ná cao su, bay vèo lên đảo trước. Cả đội chèo thuyền theo sau!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đảo Ba Cây Dừa đây rồi! Trên cát có ụ cát dấu X đỏ và mười con sò khép miệng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Kho báu nằm dưới dấu X! Thủy thủ nhí, kéo lên đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nắm quai rương thò lên khỏi cát, kéo. Hự! Hự! Bé quá, rương chẳng nhúc nhích."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay cao su của Dẻo vươn dài, nắm quai, giật một cái. Rương báu trồi lên khỏi cát!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Rương có ba ổ khóa. Khóa một hỏi: ba nhân mấy bằng hai mươi tư?",
+     "phepTinh": "3 × ? = 24"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mỗi con sò giữ ba viên ngọc. Mở sò, đếm theo ba, tới hai mươi tư thì dừng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo gõ từng con sò: ba, sáu, chín, mười hai, mười lăm, mười tám, hai mươi mốt, hai mươi tư!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám con sò. Ba nhân tám bằng hai mươi tư!",
+     "phepTinh": "3 × 8 = 24"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giống tám chiếc xe đạp ba bánh hôm đua xe: tám xe, hai mươi tư bánh!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chỉ ngón tay bé xíu của Dẻo em mới vừa bánh xe số. Em xoay tới số tám. Cạch!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám con sò. Hai mươi tư chia ba bằng tám!",
+     "phepTinh": "24 : 3 = 8"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Khóa hai hỏi: ba nhân mấy bằng hai mươi bảy? Đếm tiếp từ hai mươi tư nhé!",
+     "phepTinh": "3 × ? = 27"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo gõ thêm một con sò. Hai mươi tư… hai mươi bảy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chín con sò. Hai mươi bảy chia ba bằng chín!",
+     "phepTinh": "27 : 3 = 9"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em xoay khóa hai tới số chín. Cạch! Ổ khóa thứ hai bật ra."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Khóa cuối hỏi: ba nhân mấy bằng ba mươi?",
+     "phepTinh": "3 × ? = 30"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em đoán trước! Thêm một con sò nữa là ba mươi, mười con sò!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo gõ con sò cuối cùng. Ba viên ngọc trắng sáng lóa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười con sò, đúng rồi! Ba mươi chia ba bằng mười, hết cột!",
+     "phepTinh": "30 : 3 = 10"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em xoay khóa ba tới số mười. Cạch! Nắp rương bật mở, vàng sáng lấp lánh!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Nhiều vàng quá! Phần của em phải to nhất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một vì ba, ba vì một mà em! Vàng chia đều cho cả đội. Về tàu thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều về, tàu cướp biển giương buồm về bến. Ba chàng ngự lâm Dẻo mệt nhoài mà vui."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bíp! Thuyền trưởng phải ghi sổ tàu. Hôm nay cả đội học bảng chia ba!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba chia ba bằng một, sáu chia ba bằng hai, cứ thế tới ba mươi chia ba bằng mười.",
+     "phepTinh": "3 : 3 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thuyền ba chỗ, loạt pháo ba quả. Chia ba là đếm mấy nhóm ba. Ba mươi là mười nhóm!",
+     "phepTinh": "30 : 3 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Anh Dẻo ơi, vàng chia đều, ai cũng bằng nhau. Một vì ba, ba vì một, em vẫn vui!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Giỏi lắm! Mai chị dẫn em đi thi nấu ăn trên ti vi nhé."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thi làm bánh pizza ạ? Miếng của em phải to hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba anh em Dẻo trượt dẹp lép vào cuốn vở trên boong. Thuyền trưởng Bin kéo còi: Bíp bíp!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 3 : 3 = ?",
+   "luaChon": [
+    "2",
+    "1",
+    "3"
+   ],
+   "dung": "1",
+   "goiY": "Ba nhân mấy thì bằng ba?",
+   "khen": "Đúng rồi! Ba chia ba bằng một."
+  },
+  {
+   "cauHoi": "Có hai mươi bảy thủy thủ chia đều vào ba thuyền. Mỗi thuyền mấy thủy thủ?",
+   "luaChon": [
+    "10",
+    "9",
+    "27"
+   ],
+   "dung": "9",
+   "goiY": "Chia lần lượt, mỗi thuyền một thủy thủ.",
+   "khen": "Giỏi lắm! Hai mươi bảy chia ba bằng chín."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 30",
+   "luaChon": [
+    "11",
+    "10",
+    "9"
+   ],
+   "dung": "10",
+   "goiY": "Đếm thêm ba đến ba mươi.",
+   "khen": "Đúng! Ba nhân mười bằng ba mươi, nên ba mươi chia ba bằng mười."
+  },
+  {
+   "cauHoi": "Có hai mươi tư thủy thủ, mỗi thuyền ba thủy thủ. Được mấy thuyền?",
+   "luaChon": [
+    "8",
+    "9",
+    "7"
+   ],
+   "dung": "8",
+   "goiY": "Cứ ba thủy thủ là một thuyền.",
+   "khen": "Đúng rồi! Hai mươi tư chia ba bằng tám."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 12 : 3 = 3",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Thử lại: ba nhân ba bằng mấy?",
+   "khen": "Đúng là sai rồi! 12 : 3 = 4. Mười hai chia ba bằng bốn."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy chín chia ba bằng mấy? 3 × 3 = 9",
+   "luaChon": [
+    "4",
+    "9",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Chín chia ba bằng ba."
+  },
+  {
+   "cauHoi": "Từ hai mươi mốt nhảy lùi, mỗi bước ba, về số không. Mấy bước?",
+   "luaChon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Mỗi bước bớt ba, đếm số bước.",
+   "khen": "Giỏi quá! Hai mươi mốt chia ba bằng bảy."
+  },
+  {
+   "cauHoi": "Mỗi thuyền ba thủy thủ. Có mấy thuyền?",
+   "luaChon": [
+    "3",
+    "1",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Đếm số thuyền.",
+   "khen": "Đúng rồi! Sáu chia ba bằng hai.",
+   "hinh": {
+    "item": "⛵",
+    "each": 3,
+    "groups": 2,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 15",
+   "luaChon": [
+    "5",
+    "6",
+    "4"
+   ],
+   "dung": "5",
+   "goiY": "Đếm thêm ba đến mười lăm.",
+   "khen": "Đúng! Ba nhân năm bằng mười lăm, nên mười lăm chia ba bằng năm."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng sáu?",
+   "luaChon": [
+    "18 : 3",
+    "15 : 3",
+    "21 : 3"
+   ],
+   "dung": "18 : 3",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Mười tám chia ba bằng sáu."
+  }
+ ]
+}

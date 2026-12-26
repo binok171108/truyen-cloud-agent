@@ -1,0 +1,392 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn07",
+ "so": 7,
+ "ten": "Uống Nước Nhớ Nguồn",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Uống nước nhớ nguồn': nhớ ơn người đã giúp mình có được điều tốt đẹp. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Bé không lại gần miệng giếng.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "bin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Giếng đá Đảo Khởi Đầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ bảy rơi xuống cạnh giếng đá ở Đảo Khởi Đầu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin đang lau giếng. Nước trong veo."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nước giếng mát và ngọt ghê!"
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Giếng này người xưa đào cho mọi người."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhờ có giếng, ai cũng có nước uống!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cảm ơn Robot Bin nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Giếng sạch nhờ lau mỗi ngày."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bin lau giếng mỗi sáng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bin lau giếng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụi bám vào từng viên đá. Bin lau từng viên một."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Bin lau sạch giếng mỗi ngày."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cậu vất vả quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cậu giúp mọi người có nước, tụi mình biết ơn."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Uống nước nhớ nguồn! Nhớ người đã giúp mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình làm gì để cảm ơn nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nhớ ơn người giúp mình."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nước mát nhờ Bin đó."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cảm ơn Bin",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên bờ giếng có ly nước, bông hoa và khăn lau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kéo từng món tới đúng chỗ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm rót nước mời Bin và tặng Bin bông hoa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm lau sạch giếng. Hạt giống sáng lên."
+    },
+    {
+     "ai": "bin",
+     "ten": "Robot Bin",
+     "loi": "Cảm ơn Cốm! Bin vui lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Biết ơn thật ấm lòng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một ly nước mát."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bông hoa vàng xinh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khăn lau gấp gọn."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo từng món tới đúng chỗ nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Món này chưa đúng chỗ. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ly và hoa cho Bin, khăn lau giếng."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cảm ơn Bin xong rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Con cảm ơn ạ",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cơm chín rồi, mẹ dọn bát giúp con nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn mẹ ạ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba chở con đi học nè."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn ba ạ!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ai giúp mình, nhớ nói cảm ơn nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con của mẹ ngoan quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nói cảm ơn thật lòng."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Con cảm ơn ạ!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ bảy mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bảy hạt đã về. Còn hai mươi ba hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết nói cảm ơn rồi đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới nhà sách nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có bảy lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Bảy hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi ba hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Uống nước nhớ ___",
+     "oTrong": [
+      {
+       "the": [
+        "nguồn",
+        "bạn",
+        "nhà"
+       ],
+       "dung": "nguồn"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nước giếng từ đâu mà có?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai giúp mình, mình nói gì?",
+   "luaChon": [
+    "Con cảm ơn ạ",
+    "Không nói gì",
+    "Đi chỗ khác"
+   ],
+   "dung": "Con cảm ơn ạ",
+   "goiY": "Cốm nói gì với mẹ?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Cốm cảm ơn Bin bằng gì?",
+   "luaChon": [
+    "Nước và hoa",
+    "Đồ chơi",
+    "Kẹo"
+   ],
+   "dung": "Nước và hoa",
+   "goiY": "Cốm rót gì cho Bin?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Uống nước nhớ nguồn!"
+}

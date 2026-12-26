@@ -1,0 +1,333 @@
+{
+ "truyen": "visao",
+ "chuong": "vs14",
+ "so": 14,
+ "ten": "Chú chim tập bay",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Góc cây ở Công viên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao mắc trên một cành cây ở Công viên. Shizuka đang ngắm chim."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cốm ơi, suỵt! Có một tổ chim chích bông trên cành kia."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Shizuka ơi, tổ chim gì lạ thế? Trông như một cái túi lá."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chim mẹ lấy mỏ khâu mép hai chiếc lá lại thành cái túi đấy, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chim mà biết khâu á? Giỏi hơn tớ rồi!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bên trong, chim lót cỏ mềm, rồi đẻ trứng và nằm ấp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình đứng xa xem thôi, đừng sờ vào tổ nhé! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mũi khâu bằng sợi tơ trắng tí xíu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Suỵt, tớ nói nhỏ thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếp chiếp! Chim mẹ đang ấp trứng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mô hình quả trứng bổ đôi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước đưa ra mô hình một quả trứng bổ đôi cho cả nhóm xem."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Shizuka ơi, chim con ở trong trứng ăn gì?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chim con lớn lên nhờ lòng đỏ, Cốm ạ. Lòng đỏ là thức ăn của nó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế làm sao chim con ra được bên ngoài?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đủ ngày, chim con dùng mỏ mổ vỡ vỏ trứng, Nobita ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếp chiếp! Chào bạn chim con! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Lòng đỏ vàng là bữa ăn của chim con."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chim con tự mổ vỏ, giỏi thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đây chỉ là mô hình thôi nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tổ chim buổi sáng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau, ba chim non há mỏ vàng kêu chiếp chiếp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, chúng đói hả?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đúng rồi, Nobita. Chim bố mẹ bay đi bắt sâu về mớm cho con."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chim bố mẹ bay đi bay về suốt cả ngày đấy, Cốm ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chim non ăn nhiều, mọc lông, lớn rất nhanh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bố mẹ chim bận rộn ghê! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mỏ vàng há to hơn cả cái đầu!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình không cho chim ăn bánh của người nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếp chiếp chiếp, đói quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Hai cành cây gần nhau",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ít lâu sau, chim non đã đứng vững trên cành."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Shizuka ơi, nó vỗ cánh mà không bay lên kìa!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nó đang tập đấy, Nobita. Vỗ cánh cho khoẻ, nhảy sang cành gần trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi chim non lấy đà, cất cánh, lượn một vòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần tới nơi, nó xoè cánh hãm lại, rồi bám chặt vào cành."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chú chim bay được rồi! Hoan hô!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thì ra bay cũng phải tập, như tớ tập đi xe đạp vậy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cố lên, chim non ơi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ngã rồi lại tập, tớ cũng thế!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bay lên nào! Leng keng!"
+    }
+   ],
+   "phim": [
+    "phim/ep14-tu-qua-trung-den-canh-chim.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Công viên lúc chiều",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Shizuka ơi, tớ dán tem vào Sổ Vì Sao nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Bay giỏi là nhờ tập luyện."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nhưng không phải loài chim nào cũng bay được đâu, Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Như bạn chim cánh cụt này nè! Leng keng!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chim cánh cụt dùng cánh để bơi. Còn đà điểu thì chạy rất nhanh."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ê, trang sổ sau trôi trên Hồ sao ước đấy! Doraemon đang chờ ở đó."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bạn cánh cụt đi lạch bạch buồn cười quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình cánh chim xinh ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chim én bay về tổ rồi kìa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Loài chim nào không bay được?",
+   "luaChon": [
+    "Chim cánh cụt",
+    "Chim sẻ",
+    "Chim én"
+   ],
+   "dung": "Chim cánh cụt",
+   "goiY": "Nó dùng cánh để bơi dưới nước.",
+   "khen": "Giỏi quá! Chim cánh cụt bơi chứ không bay."
+  },
+  {
+   "cauHoi": "Chim con trong trứng ăn gì?",
+   "luaChon": [
+    "Lòng đỏ trứng",
+    "Hạt gạo",
+    "Bánh mì"
+   ],
+   "dung": "Lòng đỏ trứng",
+   "goiY": "Phần màu vàng trong quả trứng.",
+   "khen": "Đúng rồi! Lòng đỏ nuôi chim con."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chú chim tập bay!"
+}

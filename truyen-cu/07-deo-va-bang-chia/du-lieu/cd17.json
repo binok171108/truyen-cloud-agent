@@ -1,0 +1,847 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd17",
+ "so": 17,
+ "ten": "Rước Đèn Chia Vương Miện",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đêm Trung thu. Mẹ và Cốm chuẩn bị đi rước đèn. Cuốn vở của Cốm mở trên sàn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tối nay bến cảng rước đèn. Mẹ con mình cần thêm bạn đi cùng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, để con gọi ba bạn Dẻo ra giúp ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Bụp! Bụp! Dẻo, Dẻo em, rồi Bé Dẻo bật ra khỏi vở."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cháu chào cô ạ! Cháu là Vua Tí Hon, có vương miện mười hai cánh!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Cô ơi, cháu gấp lại vương miện cho em ấy, to hơn hồi trước ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốc cốc! Gabby đến. Cuốn vở biến mất, tám hoa đăng và một giỏ nến hiện ra."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cháu chào cô ạ! Giỏ này hai mươi tư ngọn nến, cho tám hoa đăng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chia đều nến vào tám hoa đăng nhé. Mỗi hoa đăng mấy ngọn?",
+     "phepTinh": "24 : 8 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vua đi đầu! Hoa đăng của vua phải nhiều nến nhất!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đều nhau mới vui, cháu ạ. Mỗi lượt, mỗi hoa một ngọn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng tưng! Đuôi tóc Bé Dẻo hất nến vào hoa đăng, mỗi lượt mỗi hoa một ngọn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đều ba ngọn! Hai mươi tư chia tám bằng ba!",
+     "phepTinh": "24 : 8 = 3"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cô ơi, bốn hoa đăng đầu cháu đặt lên mũi tàu. Mũi tàu có mấy ngọn nến ạ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, chỉ từng ngọn nến trong bốn hoa đăng có nơ vàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba nhân bốn bằng mười hai ngọn nến!",
+     "phepTinh": "3 × 4 = 12"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lượt mới nhé: mười tám ngọn nến, sáu hoa đăng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi hoa đăng mấy ngọn hả cháu?",
+     "phepTinh": "18 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vốc nến bỏ vào từng hoa đăng, lượt này rồi lượt khác."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đều ba ngọn ạ! Mười tám chia sáu bằng ba!",
+     "phepTinh": "18 : 6 = 3"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em nhón cả ba ngọn nến ở hoa đăng bên cạnh, bỏ vào hoa đăng trước mặt mình!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Của vua: ba cộng ba bằng sáu ngọn!",
+     "phepTinh": "3 + 3 = 6"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Hoa đăng của chị trống trơn rồi! Chị cầm hoa tối om à?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Một hoa sáng quá, một hoa tối om. Đều nhau mới vui, cháu ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em ngượng ngùng trả lại ba ngọn nến. Sáu hoa đăng lại đều ba ngọn."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cháu xin lỗi ạ. Nhưng vương miện thì cháu giữ một mình!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đi thôi! Ra bến cảng nhận sào đèn nào!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bến cảng rực rỡ. Giữa bến có một giàn đèn ông sao, buộc thành từng hàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi bạn rước một sào đèn. Mỗi hàng trên giàn là một sào."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vua đi đầu, vua phải cầm sào dài nhất!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Giàn này hai mươi tám cái đèn, bốn hàng em nhé."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cắt thành bốn sào đều nhau, mỗi sào mấy đèn?",
+     "phepTinh": "28 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xoẹt xoẹt! Gabby cắt dây buộc. Giàn đèn tách ra thành bốn sào."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi sào bảy! Hai mươi tám chia bốn bằng bảy!",
+     "phepTinh": "28 : 4 = 7"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi sào bảy đèn, vậy có mấy sào hả cháu?",
+     "phepTinh": "28 : 7 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng tưng tưng! Đuôi tóc Bé Dẻo gõ từng sào: một, hai, ba, bốn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bốn sào ạ! Hai mươi tám chia bảy bằng bốn!",
+     "phepTinh": "28 : 7 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cô ơi, sào nào cũng bảy đèn, chẳng sào nào dài hơn ạ!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Giàn thứ hai: hai mươi bảy cái đèn, ba hàng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cắt thành ba sào, mỗi sào mấy đèn?",
+     "phepTinh": "27 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài, giật nút dây buộc. Xoẹt! Giàn tách ra thành ba sào."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi sào chín! Hai mươi bảy chia ba bằng chín!",
+     "phepTinh": "27 : 3 = 9"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi sào chín đèn, vậy có mấy sào?",
+     "phepTinh": "27 : 9 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chỉ từng sào, đếm to: một, hai, ba."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba sào! Hai mươi bảy chia chín bằng ba!",
+     "phepTinh": "27 : 9 = 3"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cô ơi, giàn cuối to nhất: bốn mươi cái đèn, năm hàng ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cắt thành năm sào đều nhau. Mỗi sào mấy đèn hả cháu?",
+     "phepTinh": "40 : 5 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xoẹt xoẹt! Gabby cắt nốt dây buộc. Giàn tách thành năm sào."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi sào tám ạ! Bốn mươi chia năm bằng tám!",
+     "phepTinh": "40 : 5 = 8"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mỗi sào tám đèn. Có mấy sào hả em?",
+     "phepTinh": "40 : 8 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chỉ từng sào, đếm: một, hai, ba, bốn, năm."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Năm sào! Bốn mươi chia tám bằng năm!",
+     "phepTinh": "40 : 8 = 5"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đủ sào đèn cho cả đoàn rồi. Lên tàu rước đèn thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên tàu rước đèn, Gabby bày ra năm hoa đăng mới và một giỏ nến đầy."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ làm thuyền trưởng! Giỏ này ba mươi lăm ngọn nến đấy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chia đều vào năm hoa đăng. Mỗi hoa mấy ngọn hả cháu?",
+     "phepTinh": "35 : 5 = ?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vua đi đầu! Em chia trước!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em vốc nến bỏ vào từng hoa đăng: một lượt, hai lượt, ba lượt, bốn lượt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay Dẻo em mỏi rồi. Dẻo vươn tay dài, bỏ nốt ba lượt cuối."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi hoa bảy! Ba mươi lăm chia năm bằng bảy!",
+     "phepTinh": "35 : 5 = 7"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cô ơi, ba hoa đăng này cháu thả ở mạn trái. Mạn trái có mấy ngọn nến ạ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ chỉ từng ngọn nến trong ba hoa đăng có nơ vàng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bảy nhân ba bằng hai mươi mốt ngọn, cháu ạ!",
+     "phepTinh": "7 × 3 = 21"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm hoa đăng được mang đi xếp sẵn. Gabby đặt ba hoa đăng khác và giỏ hai mươi tư ngọn nến."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chia đều vào ba hoa đăng. Mỗi hoa mấy ngọn?",
+     "phepTinh": "24 : 3 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng tưng tưng! Đuôi tóc Bé Dẻo hất nến vào ba hoa đăng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng tưng tưng tưng! Thêm bốn lượt nữa. Giỏ nến trống trơn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mỗi hoa tám! Hai mươi tư chia ba bằng tám!",
+     "phepTinh": "24 : 3 = 8"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hai hoa đầu sẽ dẫn đường. Hai hoa có mấy ngọn hả em?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hoa dẫn đường là của vua! Em đếm cho!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám nhân hai bằng mười sáu ngọn, chị Gabby ạ!",
+     "phepTinh": "8 × 2 = 16"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Em đội vương miện đẹp quá. Ai cũng muốn đội một cái cho vui!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vương miện chỉ có một thôi chị! Vua chỉ có một!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ra mũi tàu nào, đoàn rước bắt đầu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mũi tàu sáng rực đèn. Dẻo em đội vương miện mười hai cánh, đứng đầu hàng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Dẻo ơi, cậu biểu diễn mở màn đi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ diễn lại hết các trò cao su nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vặn người như lò xo, xoay tít một vòng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nảy tưng tưng ba cái, như quả bóng cao su!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hay quá! Còn trò nhún lò xo nữa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún thật cao, rồi tiếp đất cái BỊCH! Mọi người chao đảo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió biển thổi phù! Vương miện bay khỏi đầu Dẻo em, rơi xuống sàn, bung thành một dải phẳng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Vương miện của em! Nó bung ra mất rồi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Anh xin lỗi! Tại anh nhún mạnh quá."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đừng buồn! Mười hai cánh vẫn còn nguyên, chẳng rách cánh nào."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cô ơi, mọi người chẳng có gì để đội. Làm vua một mình chẳng vui ạ."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cháu chia vương miện cho cả sáu người được không ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Được chứ, cháu! Đều nhau mới vui."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mười hai cánh chia đều cho sáu người. Mỗi người mấy cánh?",
+     "phepTinh": "12 : 6 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ cầm kéo, cắt theo năm đường chấm. Xoẹt! Vương miện tách thành sáu mảnh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mỗi mảnh hai cánh! Mười hai chia sáu bằng hai!",
+     "phepTinh": "12 : 6 = 2"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi mảnh hai cánh. Vậy có mấy mảnh?",
+     "phepTinh": "12 : 2 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng! Đuôi tóc Bé Dẻo chỉ từng mảnh: một, hai, ba, bốn, năm, sáu."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Sáu mảnh! Mười hai chia hai bằng sáu!",
+     "phepTinh": "12 : 2 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đủ cho sáu người! Cháu tặng mỗi người một mảnh ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em tung từng mảnh lên. Vèo vèo! Mảnh nào cũng đậu lên một mái đầu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả sáu người đội vương miện nhỏ, mỗi chiếc hai cánh vàng lấp lánh."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Đều nhau mới vui! Bây giờ ai cũng là vua!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cả đoàn cùng đi đầu, sóng vai nhau nhé em!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rước đèn xong rồi. Về nhà ăn bánh nướng nào, các cháu!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về nhà, Mẹ và Gabby vào bếp lấy bánh. Bốn bạn ôn bài bên Nhà Gia Đình Số."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôn các gia đình số nhé: mỗi nhà có bốn phép tính!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Gia đình đầu: hai, chín, mười tám."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mười tám chia hai bằng chín!",
+     "phepTinh": "18 : 2 = 9"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Mười tám chia chín bằng hai!",
+     "phepTinh": "18 : 9 = 2"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Gia đình thứ hai: mười, bốn, bốn mươi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi chia mười bằng bốn!",
+     "phepTinh": "40 : 10 = 4"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn mươi chia bốn bằng mười!",
+     "phepTinh": "40 : 4 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Gia đình thứ ba: mười, bảy, bảy mươi."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bảy mươi chia mười bằng bảy!",
+     "phepTinh": "70 : 10 = 7"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Bảy mươi chia bảy bằng mười!",
+     "phepTinh": "70 : 7 = 10"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhà nào cũng thế: hai phép nhân, hai phép chia!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà Gia Đình Số gập lại. Tấm bảng ôn hiện ra, từng hàng chữ hiện dần."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hàng đầu: mười hai chia hai bằng sáu mảnh!",
+     "phepTinh": "12 : 2 = 6"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hàng năm: mười hai chia sáu bằng hai cánh!",
+     "phepTinh": "12 : 6 = 2"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hàng cuối: bảy mươi chia mười bằng bảy!",
+     "phepTinh": "70 : 10 = 7"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tấm bảng lui đi. Mẹ và Gabby bước vào, cũng đội vương miện nhỏ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tối nay cháu chia vương miện cho mọi người, cô vui lắm!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Cháu học được rồi ạ: đều nhau mới vui!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cảm ơn các cậu! Hẹn gặp lại nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả sáu người đứng thành hàng, cúi chào thật sâu. Cảm ơn các bạn đã học chia cùng nhau!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cuốn sách chia hết rồi. Tạm biệt các bạn Dẻo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em chạy tót vào vở, rồi biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo bật đuôi tóc chào, rồi chạy theo vào vở."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo cuộn tròn như quả bóng, lăn lông lốc vào giữa phòng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tạm biệt nhé! Dẻo trượt dẹp về vở đây!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 12 : 2 = ?",
+   "luaChon": [
+    "7",
+    "6",
+    "5"
+   ],
+   "dung": "6",
+   "goiY": "Hai nhân mấy thì bằng mười hai?",
+   "khen": "Đúng rồi! Mười hai chia hai bằng sáu."
+  },
+  {
+   "cauHoi": "Có mười tám nến chia đều vào sáu hoa đăng. Mỗi hoa đăng mấy nến?",
+   "luaChon": [
+    "18",
+    "4",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Chia lần lượt, mỗi hoa đăng một nến.",
+   "khen": "Giỏi lắm! Mười tám chia sáu bằng ba."
+  },
+  {
+   "cauHoi": "Mỗi sào chín đèn lồng. Có mấy sào?",
+   "luaChon": [
+    "3",
+    "4",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số sào.",
+   "khen": "Đúng rồi! Hai mươi bảy chia chín bằng ba.",
+   "hinh": {
+    "item": "🏮",
+    "each": 9,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Có hai mươi tám đèn lồng, mỗi sào bảy đèn lồng. Được mấy sào?",
+   "luaChon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Cứ bảy đèn lồng là một sào.",
+   "khen": "Đúng rồi! Hai mươi tám chia bảy bằng bốn."
+  },
+  {
+   "cauHoi": "Có ba mươi lăm nến chia đều vào năm hoa đăng. Mỗi hoa đăng mấy nến?",
+   "luaChon": [
+    "35",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Chia lần lượt, mỗi hoa đăng một nến.",
+   "khen": "Giỏi lắm! Ba mươi lăm chia năm bằng bảy."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 24",
+   "luaChon": [
+    "3",
+    "4",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Đếm thêm tám đến hai mươi tư.",
+   "khen": "Đúng! Tám nhân ba bằng hai mươi tư, nên hai mươi tư chia tám bằng ba."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng tám?",
+   "luaChon": [
+    "24 : 3",
+    "21 : 3",
+    "27 : 3"
+   ],
+   "dung": "24 : 3",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Hai mươi tư chia ba bằng tám."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bốn mươi chia mười bằng mấy? 10 × 4 = 40",
+   "luaChon": [
+    "40",
+    "4",
+    "10"
+   ],
+   "dung": "4",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bốn mươi chia mười bằng bốn."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 70 : 10 = ?",
+   "luaChon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Mười nhân mấy thì bằng bảy mươi?",
+   "khen": "Đúng rồi! Bảy mươi chia mười bằng bảy."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 28 : 4 = 7",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Thử lại: bốn nhân bảy bằng mấy?",
+   "khen": "Chính xác! Hai mươi tám chia bốn bằng bảy."
+  }
+ ]
+}

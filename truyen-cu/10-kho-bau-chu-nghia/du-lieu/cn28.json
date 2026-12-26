@@ -1,0 +1,407 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn28",
+ "so": 28,
+ "ten": "Lạt Mềm Buộc Chặt",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Lạt mềm buộc chặt': nói năng nhẹ nhàng, mềm mỏng thì dễ thuyết phục người khác hơn. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Nghé chỉ diễn (cnCalf), không nói; lời của Nghé do người kể tả.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bên cầu gỗ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi tám rơi xuống bên cầu gỗ nhỏ bắc qua kênh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghé đứng trước cầu, lắc đầu, chưa muốn qua."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Đi mau lên, Nghé! Tớ kéo mạnh cho mà xem!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian càng kéo, Nghé càng đứng yên, mắt nhìn bãi cỏ bên kia."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kéo mạnh thì Nghé đứng lại thôi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình nói nhẹ nhàng thử nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghé đứng yên kìa."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cầu gỗ nhỏ thôi mà."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chọn lời nói",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghé lắc đầu, nhìn bó cỏ xanh nằm cạnh bờ."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ la to Nghé cũng không nghe. Giờ làm sao?"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn lời nói đúng nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có ba lời nói. Chọn lời mềm mỏng nhất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chọn lời dịu dàng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống nằm gần cầu, chờ Cốm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghé nhìn cỏ kìa."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Dẫn Nghé qua cầu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nói: Nghé ơi, qua cầu ăn cỏ xanh nhé. Giọng thật dịu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt từng bó cỏ dọc cây cầu cho Nghé đi theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nghé bước từng bước nhẹ, qua cầu an toàn rồi nhai cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bên cầu sáng lên."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lạ ghê! Nói nhẹ mà Nghé nghe thật!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lạt mềm buộc chặt đó, Jaian!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghé qua cầu rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chọn lời nói nhẹ nhàng nhất nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Lời này chưa dịu. Thử lại nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Lời nói nào nghe dễ chịu?"
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Lời nói dịu dàng quá!"
+      }
+     }
+    },
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo bó cỏ dọc cây cầu nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đặt cỏ dọc theo cầu nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo cỏ tới đường trên cầu."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Nghé qua cầu rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nói nhẹ nhàng",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Lạt mềm buộc chặt. Nói nhẹ nhàng thì dễ được nghe hơn."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ quát to mà Nghé chẳng đi. Tớ hiểu rồi."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Khi nhờ bạn việc gì, cháu hãy nói nhẹ và nói lời cảm ơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu sẽ nói: Bạn giúp mình nhé, cảm ơn bạn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhẹ nhàng, ai cũng muốn giúp!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Từ nay tớ nói nhẹ nhàng hơn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Nói nhẹ, ai cũng nghe."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nhờ bạn nhẹ nhàng!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi tám mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi tám hạt đã về. Còn hai hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm nói nhẹ nhàng, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới đỉnh núi sau trường, nơi có sân đá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi tám lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi tám hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Lạt ___ buộc ___",
+     "oTrong": [
+      {
+       "the": [
+        "cứng",
+        "mềm",
+        "dài"
+       ],
+       "dung": "mềm"
+      },
+      {
+       "the": [
+        "chặt",
+        "lỏng",
+        "đứt"
+       ],
+       "dung": "chặt"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Lạt thế nào thì buộc được chặt?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nghé chưa muốn qua cầu, nên làm gì?",
+   "luaChon": [
+    "Nói nhẹ nhàng",
+    "Kéo mạnh",
+    "Quát to"
+   ],
+   "dung": "Nói nhẹ nhàng",
+   "goiY": "Cốm đặt gì dẫn Nghé?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Nhờ bạn, Cốm nói thế nào?",
+   "luaChon": [
+    "Nhẹ và cảm ơn",
+    "Quát to",
+    "Không nói"
+   ],
+   "dung": "Nhẹ và cảm ơn",
+   "goiY": "Bác Cú dặn gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Lạt mềm buộc chặt!"
+}

@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn20",
+ "so": 20,
+ "ten": "Khéo Ăn Thì No, Khéo Co Thì Ấm",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Khéo ăn thì no, khéo co thì ấm': biết xếp đặt, giữ gìn thì đủ dùng. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vali nhỏ của Gabby",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi rơi xuống chiếc vali nhỏ trong Phòng Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby và Pandy sắp đi chơi xa. Hai bạn nhét đồ vào vali."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vali nhỏ mà tớ muốn mang thật nhiều đồ!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Nhét hoài không vừa. Đồ nhàu hết rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm trong vali kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xếp lại giúp hai bạn nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Vali bé xíu à."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ mang gấu bông nữa!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đồ nhiều, vali nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đồ chất đống trên sàn. Vali có năm ô nhỏ."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Mỗi ô một món thôi à? Khó quá!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Xếp đủ năm món nhé!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Áo tớ chưa gấp. Gấp xong mới vừa ô được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gấp áo rồi mới xếp vào vali nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm giúp hai bạn nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đồ nhiều quá đi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xếp vừa năm ô",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có năm món: áo, quần, bàn chải, sách và gấu bông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gấp áo trước, rồi xếp từng món vào đúng ô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Món nào cũng vừa khít. Nắp vali đóng nhẹ nhàng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống trong vali sáng lên."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vừa khít luôn! Đồ không nhàu nữa!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Xếp gọn thì mang được nhiều thật!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gấp áo trước nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo từng món vào vali nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Món này chưa vừa ô. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Áo cần gấp lại trước."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Vali đóng vừa khít!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Giữ gìn thì đủ dùng",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Khéo ăn thì no, khéo co thì ấm. Biết xếp đặt, giữ gìn thì đủ dùng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Vậy xếp gọn là cách giữ đồ ạ?"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đúng rồi. Đồ gấp gọn thì lâu hỏng, lại dễ tìm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu sẽ gấp quần áo gọn mỗi tối ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gấp xong còn giữ cẩn thận nữa!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ cũng gấp áo gọn từ nay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Gọn gàng thì đủ dùng."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ gấp áo giỏi chưa?"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi hạt đã về. Còn mười hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết giữ gìn, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới sân trường Nobita."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Khéo ___ thì no, khéo ___ thì ấm",
+     "oTrong": [
+      {
+       "the": [
+        "ngủ",
+        "ăn",
+        "chạy"
+       ],
+       "dung": "ăn"
+      },
+      {
+       "the": [
+        "ngồi",
+        "nằm",
+        "co"
+       ],
+       "dung": "co"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Giữ gìn đồ thì đủ dùng."
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn đủ dùng, mình làm sao?",
+   "luaChon": [
+    "Xếp gọn, giữ gìn",
+    "Vứt bừa bãi",
+    "Mua thêm"
+   ],
+   "dung": "Xếp gọn, giữ gìn",
+   "goiY": "Vali vừa khít nhờ gì?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Áo chưa gấp thì làm gì trước?",
+   "luaChon": [
+    "Gấp lại",
+    "Nhét luôn",
+    "Bỏ ra"
+   ],
+   "dung": "Gấp lại",
+   "goiY": "Gabby nói gì về áo?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Khéo ăn thì no, khéo co thì ấm!"
+}

@@ -1,0 +1,359 @@
+{
+ "truyen": "visao",
+ "chuong": "vs06",
+ "so": 6,
+ "ten": "Sóng biển và sóng thần",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Quả bóng nhấp nhô",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ sáu rơi xuống Bãi Mỹ Khê, Đà Nẵng. Shizuka và Jaian đang chơi bên mép nước."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ thả quả bóng xuống biển! Sóng sẽ đẩy nó vào bờ cho xem!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Từng con sóng đi qua. Quả bóng nhô lên, hạ xuống, nhưng vẫn ở nguyên chỗ cũ."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Ơ kìa, sao bóng không trôi vào bờ?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Vì sóng thì đi tới, còn nước chỉ nhấp nhô lên xuống tại chỗ thôi, Jaian ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ hỏi về sóng biển và sóng thần!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình cùng Shizuka tìm hiểu nhé, Cốm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bóng ơi, vào bờ đi chứ!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng đi, nước nhấp nhô!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ sáu bị cát dính rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Gió làm ra sóng",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Gió thổi trên mặt biển, làm mặt nước gợn lăn tăn."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Gió thổi lâu và mạnh thì gợn nhỏ lớn dần thành sóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sóng chạy vào chỗ nước nông thì cao vồng lên, đổ ụp xuống thành bọt trắng xóa."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Ầm! Sóng đổ to ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Shizuka ơi, gió càng mạnh thì sóng càng to phải không?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đúng rồi, Cốm. Hôm nay gió nhẹ nên sóng hiền thôi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bọt trắng là chỗ sóng đổ!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Sóng ơi, đổ to nữa đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió thổi, biển gợn sóng!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sóng cuốn cát đi",
+   "loi": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ xây lâu đài cát to nhất bãi biển đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sóng liếm vào, lâu đài thấp dần, cát loang ra thành gò."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lâu đài của tớ! Sóng lấy mất cát rồi!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng cuốn cát đi rồi lại bồi cát vào chỗ khác đó, Jaian."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vì vậy bãi biển đổi hình theo mùa: mùa này rộng ra, mùa kia hẹp lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bãi biển cũng biết thay áo theo mùa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ sẽ xây lại xa mép nước hơn!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng mang cát đi, rồi mang cát về!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cát mịn và mát quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sóng thần khác sóng thường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên lối lên đồi sau bãi biển có tấm biển xanh, mũi tên chỉ lên cao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Shizuka ơi, tấm biển chỉ đường đi đâu vậy?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đó là đường lên chỗ cao, phòng khi có sóng thần."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng thần khác sóng thường. Nó sinh ra khi đáy biển rung chuyển mạnh, đẩy cả khối nước lớn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngoài khơi, sóng thần thấp. Vào gần bờ, nó dâng cao rất nhanh và tràn sâu vào đất."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Vậy làm sao biết sắp có sóng thần?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ở gần biển mà đất rung mạnh rất lâu, hoặc nước biển rút ra xa bất thường."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Thấy vậy là phải chạy ngay lên chỗ cao, không đứng lại xem."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ nhớ rồi: theo mũi tên, lên chỗ cao!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mũi tên chỉ lên chỗ cao, an toàn!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ chạy nhanh nhất lên đồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhớ đọc biển chỉ dẫn nhé!"
+    }
+   ],
+   "phim": [
+    "phim/ep06-song-bien-song-than-va-bo-cat.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ sáu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao trên bãi cát."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Sóng thường do gió, sóng thần do đáy biển."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ sáu hiện lên."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ở biển, mình luôn nghe lời người lớn và đọc biển chỉ dẫn nhé."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Mai tớ xây lâu đài xa mép nước hơn!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, gió thổi trang tiếp theo về phía mấy ngọn núi đá kia!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đó là Ngũ Hành Sơn! Núi ở đó có nhiều hang lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu tem rồi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tạm biệt biển xanh!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đi Ngũ Hành Sơn thôi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nước biển rút xa bất thường, em làm gì?",
+   "luaChon": [
+    "Chạy lên chỗ cao",
+    "Ra nhặt vỏ ốc",
+    "Đứng lại xem"
+   ],
+   "dung": "Chạy lên chỗ cao",
+   "goiY": "Mũi tên trên tấm biển chỉ đi đâu?",
+   "khen": "Đúng rồi! Chạy ngay lên chỗ cao, không đứng xem."
+  },
+  {
+   "cauHoi": "Sóng đi qua, quả bóng thế nào?",
+   "luaChon": [
+    "Nhấp nhô tại chỗ",
+    "Trôi vào bờ",
+    "Chìm xuống"
+   ],
+   "dung": "Nhấp nhô tại chỗ",
+   "goiY": "Quả bóng của Jaian có vào bờ không?",
+   "khen": "Giỏi quá! Sóng đi tới, nước chỉ lên xuống."
+  },
+  {
+   "cauHoi": "Sóng thường do cái gì làm ra?",
+   "luaChon": [
+    "Gió",
+    "Cá bơi",
+    "Thuyền chèo"
+   ],
+   "dung": "Gió",
+   "goiY": "Shizuka nói gì thổi trên mặt biển?",
+   "khen": "Đúng rồi! Gió thổi làm ra sóng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Sóng biển!"
+}

@@ -1,0 +1,463 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt29",
+ "so": 29,
+ "ten": "Tin Mừng lan xa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "phero",
+   "ten": "Phêrô"
+  },
+  {
+   "ma": "tiengnoi",
+   "ten": "Tiếng nói"
+  },
+  {
+   "ma": "phaolo",
+   "ten": "Saolô"
+  },
+  {
+   "ma": "giesu_v",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "dan3",
+   "ten": "Khanania"
+  },
+  {
+   "ma": "thanhthan",
+   "ten": "Thánh Thần"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Thiên sứ"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Anh què ở Cửa Đẹp",
+   "nguon": "khung truyện; Cv 3,1-10",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vuốt phẳng trang giấy mới tìm được, thơm mùi nắng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này nói về ai thế?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Về ông Phêrô và ông Gioan, sau ngày Chúa Giêsu lên trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, hai ông lên Đền Thờ vào giờ cầu nguyện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta khiêng đến một anh bị què từ khi lọt lòng mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày ngày anh ngồi bên Cửa Đẹp của Đền Thờ để xin người qua lại bố thí."
+    },
+    {
+     "ai": "phero",
+     "ten": "Phêrô",
+     "loi": "Vàng bạc thì tôi không có; nhưng cái tôi có, tôi cho anh đây:"
+    },
+    {
+     "ai": "phero",
+     "ten": "Phêrô",
+     "loi": "nhân danh Đức Giêsu Kitô người Nadarét, anh đứng dậy mà đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông nắm tay anh, kéo anh trỗi dậy. Lập tức chân anh trở nên cứng cáp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh đứng phắt dậy, vừa đi vừa nhảy nhót và ca tụng Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Anh ngồi xin bố thí bên Cửa Đẹp của Đền Thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chân anh trở nên cứng cáp, anh đi lại được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Toàn dân thấy anh đi lại và ca tụng Thiên Chúa."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ánh sáng trên đường Đamát",
+   "nguon": "Cv 9,1-20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày ấy có một người tên Saolô. Ông còn hằm hằm muốn bắt các môn đệ của Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đang đi đường, gần đến thành Đamát, bỗng có một luồng ánh sáng từ trời chiếu xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ngã xuống đất và nghe có tiếng nói:"
+    },
+    {
+     "ai": "tiengnoi",
+     "ten": "Tiếng nói",
+     "loi": "Saun, Saun, tại sao ngươi bắt bớ Ta?"
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "Thưa Ngài, Ngài là ai?"
+    },
+    {
+     "ai": "giesu_v",
+     "ten": "Chúa Giêsu",
+     "loi": "Ta là Giêsu mà ngươi đang bắt bớ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông đứng dậy, mắt mở nhưng không thấy gì. Người ta dắt ông vào thành."
+    },
+    {
+     "ai": "dan3",
+     "ten": "Khanania",
+     "loi": "Anh Saun, Chúa đã sai tôi đến để anh lại thấy được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Khanania đặt tay trên ông, và như có vảy bong ra khỏi mắt. Ông thấy lại được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông chịu phép rửa, rồi bắt đầu rao giảng Chúa Giêsu là Con Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một luồng ánh sáng từ trời chiếu xuống bao phủ ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ngã xuống đất, mắt mở nhưng không thấy gì."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Khanania đặt tay lên ông, ông thấy lại được."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ra đi loan báo",
+   "nguon": "Cv 13,1-5.9",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Về sau, các tín hữu ở thành Antiôkia đang thờ phượng Chúa và ăn chay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thánh Thần phán bảo họ:"
+    },
+    {
+     "ai": "thanhthan",
+     "ten": "Thánh Thần",
+     "loi": "Hãy dành riêng Batnaba và Saolô cho Ta, để lo công việc Ta đã kêu gọi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ ăn chay cầu nguyện, rồi đặt tay trên hai ông và tiễn đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Được Thánh Thần sai đi, hai ông xuống tàu sang đảo Sýp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến nơi, hai ông loan báo lời Thiên Chúa trong các hội đường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Saolô còn được gọi là Phaolô."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ông Phaolô đi xa vậy, ông có đi một mình không Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Không con. Có ông Batnaba đi cùng, và Thánh Thần dẫn đường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Batnaba và ông Saolô được dành riêng để ra đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tín hữu đặt tay trên hai ông rồi tiễn đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai ông loan báo lời Thiên Chúa trong các hội đường."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bão biển và Rôma",
+   "nguon": "Cv 27,1.13-44; 28,1-2.16.30-31",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau này, ông Phaolô được đưa sang Rôma bằng tàu biển."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa biển, bão nổi lên suốt nhiều ngày, chẳng thấy mặt trời hay vì sao nào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đêm, thiên sứ của Thiên Chúa hiện ra với ông Phaolô và nói:"
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Thiên sứ",
+     "loi": "Này ông Phaolô, đừng sợ!"
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Thiên sứ",
+     "loi": "Thiên Chúa cho tất cả những người cùng đi tàu với ông được sống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu mắc cạn, nhưng mọi người đều vào được bờ. Đảo ấy tên là Manta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân đảo đốt một đống lửa to đón tiếp họ rất tử tế."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi ông Phaolô đến Rôma, ở nhà riêng, suốt hai năm tiếp đón mọi người đến với ông."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Ông Phaolô không sợ bão biển sao Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Thiên sứ dặn ông đừng sợ. Ông tin Chúa luôn ở bên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con tàu gặp bão giữa biển."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mọi người vào được bờ đảo Manta bình an."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phaolô ở nhà riêng tại Rôma và rao giảng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đức mến là điều lớn nhất",
+   "nguon": "1 Cr 13,4-7.13; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phaolô còn viết thư cho các tín hữu ở nhiều nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong thư gửi tín hữu Côrintô, ông viết về đức mến, tức là tình yêu thương:"
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "Đức mến thì nhẫn nhục, hiền hậu, không ghen tuông, không vênh vang."
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "Đức mến tha thứ tất cả, tin tưởng tất cả, hy vọng tất cả."
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "Hiện nay đức tin, đức cậy, đức mến, cả ba đều tồn tại,"
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "nhưng cao trọng hơn cả là đức mến."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, \"nhẫn nhục\" là gì ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Là biết kiên nhẫn, không nóng giận. Chúa dạy mình yêu như vậy."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lạy Chúa, xin dạy chúng con biết yêu thương nhau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn một trang cuối nữa! Tớ thấy nó sáng lung linh kìa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Phaolô viết thư gửi tín hữu Côrintô."
+    },
+    {
+     "ai": "phaolo",
+     "ten": "Saolô",
+     "loi": "Cao trọng hơn cả là đức mến."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thư của ông được giữ trong Kinh Thánh đến ngày nay."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Anh què ngồi xin ở cửa nào?",
+   "luaChon": [
+    "Cửa Đẹp",
+    "Cửa Sổ",
+    "Cửa Biển"
+   ],
+   "dung": "Cửa Đẹp",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Anh ngồi xin bên Cửa Đẹp."
+  },
+  {
+   "cauHoi": "Saolô thấy gì trên đường Đamát?",
+   "luaChon": [
+    "Một con rồng",
+    "Cầu vồng",
+    "Ánh sáng từ trời"
+   ],
+   "dung": "Ánh sáng từ trời",
+   "goiY": "Con xem lại trang thứ hai nhé.",
+   "khen": "Đúng rồi! Có ánh sáng từ trời chiếu xuống."
+  },
+  {
+   "cauHoi": "Ông Phaolô đi tàu gặp gì?",
+   "luaChon": [
+    "Tuyết rơi",
+    "Bão biển",
+    "Mưa kẹo"
+   ],
+   "dung": "Bão biển",
+   "goiY": "Con xem lại trang thứ tư nhé.",
+   "khen": "Đúng rồi! Tàu gặp bão biển, nhưng mọi người bình an."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Rôma!"
+}

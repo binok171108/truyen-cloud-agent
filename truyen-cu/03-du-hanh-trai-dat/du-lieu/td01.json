@@ -1,0 +1,416 @@
+{
+ "truyen": "traidat",
+ "chuong": "td01",
+ "so": 1,
+ "ten": "Chiếc máy thời gian của Doraemon",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chủ nhật ở phòng Nobita",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chủ nhật, Cốm và Sao Ước sang nhà Nobita chơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nobita ơi, sao mặt cậu nhăn nhó thế? Leng keng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chào hai cậu! Tớ đang đau đầu vì bài tập này."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cô giáo hỏi: Trái Đất bao nhiêu tuổi?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Từ xưa đến nay, nó đã trải qua những chuyện gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Câu hỏi to quá nhỉ! Tớ cũng chưa biết câu trả lời nữa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sách chỉ toàn chữ, tớ chẳng hình dung nổi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phải chi được tận mắt nhìn thì hay biết mấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita thở dài. Ngoài cửa sổ, nắng chủ nhật thật đẹp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vở trắng tinh, chưa ghi được chữ nào."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ làm mãi mà chưa xong bài."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ cũng thích học hỏi lắm!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ngăn kéo thần kỳ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon mỉm cười, rồi kéo ngăn kéo bàn học ra."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, đừng buồn. Tớ có cách giúp cậu đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một luồng sáng xanh lấp lánh bay ra khỏi ngăn kéo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, ngăn kéo sáng quá! Bên trong có gì thế, Doraemon ơi?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngăn kéo này nối thẳng tới cỗ máy thời gian của tớ đấy, Cốm ạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy từ từ bay lên. Đó là một chiếc đĩa bay màu xanh lam, có hai ghế đỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, to hơn tớ nghĩ! Mình đi ngay được không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Từ từ đã nào, Nobita."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy này đưa chúng mình về quá khứ, để tận mắt xem Trái Đất ngày xưa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngăn kéo này mở ra thế giới thời gian!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cái gì tớ cũng có trong túi thần kỳ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngăn kéo cũng lấp lánh như sao!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ba quy tắc an toàn",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trước khi đi, tớ nhắc ba quy tắc an toàn nhé."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả ba cậu nghe kỹ nào!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Một: luôn ở trong bong bóng bảo vệ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong đó có không khí để thở, không nóng cũng không lạnh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, có ai chạm vào bong bóng được không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không ai chạm được đâu, Sao Ước. Bong bóng giữ chúng mình thật an toàn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hai: chỉ nhìn, không chạm vào thứ gì ở quá khứ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ba: không mang gì về, dù chỉ là một viên sỏi nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ nhớ rồi! Ở trong bong bóng, chỉ nhìn, không chạm, không mang gì về."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng nhớ rồi. Nhìn thật kỹ để còn ghi vào vở nữa chứ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ba quy tắc này ai cũng phải nhớ nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bong bóng này bảo vệ chúng mình đó!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "An toàn là điều quan trọng nhất."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Một ngày của Trái Đất",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita ơi, đáp án cho bài tập của cậu đây: Trái Đất khoảng bốn tỉ rưỡi năm tuổi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn tỉ rưỡi ư? Nhiều quá, tớ không đếm nổi, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Một tỉ bằng một nghìn triệu đấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để dễ hình dung, mình gói cả đời Trái Đất vào một ngày 24 giờ nhé."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nửa đêm là lúc Trái Đất vừa ra đời."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đến gần 11 giờ đêm, khủng long mới xuất hiện."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy loài người xuất hiện lúc mấy giờ hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chỉ khoảng 6 giây cuối cùng của ngày thôi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Loài người là chấm đỏ bé xíu này nè."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ồ, loài người mới đến gần đây thật!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Trái Đất khoảng bốn tỉ rưỡi năm tuổi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chấm đỏ nhỏ xíu là loài người đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bốn tỉ rưỡi năm, tớ nhớ rồi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khủng long biến mất lúc gần nửa đêm."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bấm nút, cổng thời gian mở ra",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lên máy thôi! Tớ chỉnh đồng hồ về bốn tỉ sáu trăm triệu năm trước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hồi hộp quá! Tay tớ run run này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ cũng hồi hộp, nhưng vui lắm! Sao Ước ơi, cậu sẵn sàng chưa?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sẵn sàng rồi, Cốm ơi! Leng keng, leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ba, hai, một… bấm nút!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kim đồng hồ quay ngược thật nhanh. Một cánh cổng sáng xanh mở ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, đẹp quá! Mình bước vào nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm nắm tay nhau, bước qua cánh cổng thời gian."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian sẵn sàng khởi hành!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cánh cổng lấp lánh như sao trời!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ sắp được xem Trái Đất ngày xưa rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trái Đất khoảng bao nhiêu tuổi?",
+   "luaChon": [
+    "Khoảng 4,5 tỉ năm",
+    "Khoảng 100 năm",
+    "Khoảng 1 nghìn năm"
+   ],
+   "dung": "Khoảng 4,5 tỉ năm",
+   "goiY": "Doraemon nói bốn tỉ rưỡi năm. Một tỉ là một nghìn triệu.",
+   "khen": "Giỏi quá! Trái Đất khoảng bốn tỉ rưỡi năm tuổi."
+  },
+  {
+   "cauHoi": "Loài người xuất hiện lúc nào trong ngày Trái Đất?",
+   "luaChon": [
+    "6 giây cuối ngày",
+    "Giữa trưa",
+    "Sáng sớm"
+   ],
+   "dung": "6 giây cuối ngày",
+   "goiY": "Chấm đỏ bé xíu nằm sát nửa đêm. Đó là mấy giây cuối?",
+   "khen": "Đúng rồi! Loài người chỉ xuất hiện khoảng 6 giây cuối cùng."
+  },
+  {
+   "cauHoi": "Trên cỗ máy thời gian, bé chỉ được làm gì?",
+   "luaChon": [
+    "Nhìn, không chạm",
+    "Chạm mọi thứ",
+    "Mang đồ về nhà"
+   ],
+   "dung": "Nhìn, không chạm",
+   "goiY": "Quy tắc của Doraemon: ở trong bong bóng, chỉ nhìn thôi.",
+   "khen": "Chính xác! Chỉ nhìn, không chạm, không mang gì về."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Chiếc máy thời gian!"
+}

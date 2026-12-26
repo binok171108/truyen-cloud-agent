@@ -1,0 +1,496 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt17",
+ "so": 17,
+ "ten": "Đêm Giáng Sinh",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Sứ thần"
+  },
+  {
+   "ma": "mucdong",
+   "ten": "Người chăn chiên"
+  },
+  {
+   "ma": "simeon",
+   "ten": "Simêon"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Đi Bêlem",
+   "nguon": "khung truyện (không phải cảnh Kinh Thánh); Lc 2,1-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy mới vẽ một con đường dài dẫn đến thành Bêlem."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bêlem! Chỗ có hang đá đêm Giáng sinh con vừa đọc đó Mẹ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Giờ mình nghe kỹ từng chút một nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thời ấy, hoàng đế Augútô ra chiếu chỉ, truyền kiểm tra dân số khắp cả thiên hạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Kiểm tra dân số là đếm xem mỗi nơi có bao nhiêu người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai nấy đều phải về thành của mình mà khai tên tuổi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giuse thuộc dòng dõi vua Đavít, nên từ Nadarét đi lên thành Bêlem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria đi cùng ông. Lúc ấy bà đang có thai."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giuse từ Nadarét lên thành Bêlem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria đi cùng ông Giuse, lúc ấy bà đang có thai."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đêm Giáng sinh nào nhà mình cũng đọc đoạn này."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Máng cỏ",
+   "nguon": "Lc 2,6-7; Lc 1,31-32",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi hai người đang ở Bêlem, bà Maria đã tới ngày sinh nở."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai ông bà không tìm được chỗ trong nhà trọ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà sinh con trai đầu lòng, lấy tã bọc con, rồi đặt nằm trong máng cỏ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Máng cỏ là cái gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là chỗ đựng cỏ cho vật nuôi ăn. Chúa Giêsu nằm ở nơi nghèo khó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Em bé ấy chính là Giêsu, Con Thiên Chúa, như sứ thần Gabrien đã báo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa đến với thế gian thật nhỏ bé, như một em bé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria sinh con trai đầu lòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà đặt con nằm trong máng cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà lấy tã bọc con."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tin vui cho người chăn chiên",
+   "nguon": "Lc 2,8-12",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gần đó, có những người chăn chiên sống ngoài đồng, thức đêm canh giữ đàn vật."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng sứ thần Chúa đứng bên họ. Vinh quang Chúa chiếu toả chung quanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ sợ hãi kinh hoàng."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Anh em đừng sợ! Tôi loan báo cho anh em một tin mừng trọng đại."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Tin ấy sẽ là niềm vui cho toàn dân."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Hôm nay, một Đấng Cứu Độ đã sinh ra cho anh em trong thành vua Đavít."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Người là Đấng Kitô, là Đức Chúa."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đấng Cứu Độ, hay Đấng Kitô, là Đấng Chúa chọn để cứu mọi người."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Anh em cứ dấu này mà nhận ra Người:"
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Một trẻ sơ sinh bọc tã, nằm trong máng cỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người chăn chiên thức đêm canh giữ đàn vật ngoài đồng."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Anh em đừng sợ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vinh quang Chúa chiếu toả chung quanh."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Các thiên thần ca hát",
+   "nguon": "Lc 2,13-20",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có muôn vàn thiên binh hợp với sứ thần cất tiếng ngợi khen Thiên Chúa."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Vinh danh Thiên Chúa trên trời."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Bình an dưới thế cho loài người Chúa thương."
+    },
+    {
+     "ai": "mucdong",
+     "ten": "Người chăn chiên",
+     "loi": "Nào ta sang Bêlem, xem sự việc Chúa đã cho ta biết."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ liền hối hả ra đi, và gặp bà Maria, ông Giuse, cùng Hài Nhi nằm trong máng cỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ kể lại điều đã nghe về Hài Nhi. Ai nghe cũng ngạc nhiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn bà Maria thì ghi nhớ tất cả, và suy đi nghĩ lại trong lòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các người chăn chiên ra về, vừa đi vừa ca tụng Thiên Chúa."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Họ chạy đi liền luôn! Chắc vui lắm Mẹ nhỉ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ. Nghe tin mừng, ai cũng muốn đến gặp Chúa ngay."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienthan",
+     "ten": "Sứ thần",
+     "loi": "Vinh danh Thiên Chúa trên trời."
+    },
+    {
+     "ai": "mucdong",
+     "ten": "Người chăn chiên",
+     "loi": "Nào ta sang Bêlem xem sao!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Maria ghi nhớ tất cả trong lòng."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Dâng Hài Nhi trong Đền Thờ",
+   "nguon": "Lc 2,22-32",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi đã đủ thời gian, bà Maria và ông Giuse đem con lên Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ lên để dâng con cho Chúa, theo Luật Chúa dạy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông bà cũng dâng của lễ: một đôi chim gáy hay một cặp bồ câu non."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Giêrusalem có một người tên là Simêon, công chính và sùng đạo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thánh Thần báo cho ông biết: ông sẽ được thấy Đấng Kitô của Chúa trước khi từ giã cuộc đời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Được Thần Khí thúc đẩy, ông lên Đền Thờ, ẵm Hài Nhi trên tay và chúc tụng Chúa."
+    },
+    {
+     "ai": "simeon",
+     "ten": "Simêon",
+     "loi": "Chính mắt con được thấy ơn cứu độ Chúa đã dành sẵn cho muôn dân."
+    },
+    {
+     "ai": "simeon",
+     "ten": "Simêon",
+     "loi": "Đó là ánh sáng soi đường cho dân ngoại, là vinh quang của dân Ítraen."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Dân ngoại là những dân không thuộc Ítraen. Ánh sáng ấy dành cho mọi người."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "simeon",
+     "ten": "Simêon",
+     "loi": "Chính mắt con được thấy ơn cứu độ của Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông bà dâng đôi chim gáy hay cặp bồ câu non."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Simêon ẵm Hài Nhi trên tay."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Bà Anna",
+   "nguon": "Lc 2,36-40; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lại có một nữ ngôn sứ tên là Anna, đã rất nhiều tuổi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà không rời Đền Thờ, đêm ngày ăn chay cầu nguyện, thờ phượng Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cũng vào lúc ấy, bà tiến lại gần và cảm tạ Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà nói về Hài Nhi cho tất cả những ai đang mong chờ Chúa cứu chuộc Giêrusalem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xong mọi việc theo Luật Chúa, hai ông bà trở về thành Nadarét, miền Galilê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn Hài Nhi ngày càng lớn lên, vững mạnh, đầy khôn ngoan, và hằng được ân nghĩa cùng Thiên Chúa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Chúa Giêsu lại đến làm một em bé nhỏ xíu hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vì Chúa yêu chúng ta. Người đến để cứu và ở với chúng ta."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa Giêsu, cảm ơn Chúa đã đến với chúng con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang kế tiếp có một ngôi sao sáng, dẫn đường cho những vị khách lạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Anna ăn chay cầu nguyện đêm ngày trong Đền Thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hài Nhi ngày càng lớn lên, đầy khôn ngoan."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con mừng vì Chúa Giêsu đã đến với mình."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Em bé Giêsu nằm ở đâu?",
+   "luaChon": [
+    "Máng cỏ",
+    "Giường to",
+    "Nôi vàng"
+   ],
+   "dung": "Máng cỏ",
+   "goiY": "Ông bà không có chỗ trong nhà trọ; em bé nằm chỗ cho vật nuôi.",
+   "khen": "Đúng rồi! Em bé Giêsu nằm trong máng cỏ."
+  },
+  {
+   "cauHoi": "Ai nghe tin mừng đầu tiên?",
+   "luaChon": [
+    "Nhà vua",
+    "Các thầy giáo",
+    "Người chăn chiên"
+   ],
+   "dung": "Người chăn chiên",
+   "goiY": "Tin mừng báo cho những người thức đêm ngoài đồng.",
+   "khen": "Giỏi quá! Người chăn chiên nghe tin mừng đầu tiên."
+  },
+  {
+   "cauHoi": "Các thiên thần làm gì?",
+   "luaChon": [
+    "Ngủ say",
+    "Ca hát ngợi khen",
+    "Chơi đùa"
+   ],
+   "dung": "Ca hát ngợi khen",
+   "goiY": "Các thiên thần cất tiếng ngợi khen Thiên Chúa.",
+   "khen": "Chính xác! Các thiên thần ca hát ngợi khen Chúa."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bêlem!"
+}

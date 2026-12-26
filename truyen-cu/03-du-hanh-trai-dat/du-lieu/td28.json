@@ -1,0 +1,389 @@
+{
+ "truyen": "traidat",
+ "chuong": "td28",
+ "so": 28,
+ "ten": "Máy hơi nước và Trái Đất ấm lên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Nước Anh, khoảng năm 1769",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống nước Anh, khoảng năm 1769. Trong một xưởng gạch, một cỗ máy lạ đang kêu phì phò."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, cái máy này chạy bằng gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là máy hơi nước, Cốm ạ. Ông Giêm Oát cải tiến nó khoảng năm 1769 để máy chạy tốt hơn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta đốt than dưới nồi nước. Nước sôi thành hơi, đẩy pít-tông chạy lên chạy xuống."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hơi nước mà đẩy được cả cỗ máy to thế sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế, Nobita. Hơi nước nóng nở ra rất mạnh, nên làm quay được bánh đà lớn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ máy hơi nước, người ta dựng được nhiều nhà máy, dệt vải nhanh hơn rất nhiều."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phì phò, phì phò! Nghe như con rồng nhỏ vậy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Than cháy làm nước sôi, hơi đẩy pít-tông."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khói bay lên, bánh xe quay vù vù!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đường ray, năm 1825",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới năm 1825, ở nước Anh. Một đoàn tàu hoả hơi nước đang đợi trên đường ray."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa! Một chiếc xe chạy trên đường sắt kìa, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ông Xtê-phen-sần làm ra đầu tàu hơi nước đầu tiên chở khách và hàng, năm 1825."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu phì phò chạy, ống khói nhả khói đen bay lên trời."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khói đen từ đâu ra vậy, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Từ than đá cháy, Nobita ạ. Than cháy tạo ra khói và một thứ khí không nhìn thấy, gọi là khí các-bô-níc, viết tắt là xê ô hai."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khí không nhìn thấy ư? Sao Ước tìm không ra! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Sao Ước. Nhưng nó cứ bay lên cao và ở lại trong không khí rất lâu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu chạy phì phò, vui ghê!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ngồi tàu hoả đi chơi nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khói bay cao tới tận mây!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Rừng than đá, 300 triệu năm trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy ngược về quá khứ xa lắm. Khu rừng than đá hiện ra, toàn dương xỉ khổng lồ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm còn nhớ khu rừng này không? Hồi đó cây cối chết đi, bị chôn sâu dưới đất, hàng trăm triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhớ chứ, Doraemon ơi! Bọn mình đã thấy rừng này rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây bị chôn dưới đất, bị ép chặt, hoá thành những cục đen cứng gọi là than đá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Than đá chính là cây rừng cổ xưa đó. Cây hút khí xê ô hai để lớn, nên than giữ lại rất nhiều thứ ấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế đốt than lên thì sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khí xê ô hai được thả ra lại trong không khí, Nobita ạ. Thả nhiều khí trong thời gian ngắn là không tốt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây nghìn xưa nói chuyện với mình bằng khói! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Than đen bóng, có cả hình lá dương xỉ!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thích rừng xanh hơn than đen!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dương xỉ khổng lồ cao như toà nhà!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Không khí hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đưa cả nhóm về nhiều năm gần đây. Doraemon đặt quả địa cầu nhỏ xuống đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trước khi có nhà máy, không khí có khoảng hai trăm tám mươi phần triệu là khí xê ô hai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai cột cao dần lên: một cột xanh cho thời xưa, một cột đỏ cho ngày nay."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ngày nay nó đã tăng lên hơn bốn trăm hai mươi phần triệu, cao hơn nhiều, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khí xê ô hai nhiều thì làm sao, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó giống như một tấm chăn quanh Trái Đất. Chăn càng dày thì giữ nhiệt càng nhiều, Nobita ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì thế Trái Đất ấm thêm khoảng một độ hai so với ngày xưa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một độ hai nghe ít, nhưng cả Trái Đất ấm lên thì to lắm nhỉ! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chăn khí giữ hơi ấm cho Trái Đất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cột đỏ cao hơn cột xanh nhiều!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ không muốn đắp chăn dày quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Biển cực hôm nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian đáp xuống vùng biển lạnh gần cực, hôm nay. Một khối băng trôi lững lờ trên mặt nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, băng ở đây đẹp quá! Nhưng sao nó nhỏ vậy?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời ấm lên, khối băng tan dần, nước biển dâng cao thêm một chút."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất ấm lên làm băng ở hai cực tan bớt, Cốm ạ. Nước tan chảy ra biển nên biển dâng lên từ từ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Các bạn nhỏ sống trên băng sẽ thế nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhiều bạn phải tìm chỗ mới, Nobita ạ. Nhưng đừng buồn, chúng ta có thể giúp được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Đốt nhiều than đá thì khí xê ô hai nhiều lên, Trái Đất ấm lên, băng tan, biển dâng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cả nhóm mình về thăm nhà và xem mỗi bạn nhỏ làm được gì cho Trái Đất nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sẽ làm thật nhiều việc tốt! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khối băng nhỏ dần, tớ thấy thương quá!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ tiết kiệm điện cho băng khỏi tan!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Biển xanh lấp lánh như viên ngọc!"
+    }
+   ],
+   "phim": [
+    "phim/ep23-trai-dat-hom-nay-va-mai-sau.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Đốt nhiều than đá làm Trái Đất thế nào?",
+   "luaChon": [
+    "Ấm lên",
+    "Lạnh đi",
+    "Không đổi"
+   ],
+   "dung": "Ấm lên",
+   "goiY": "Khí xê ô hai giữ nhiệt như tấm chăn.",
+   "khen": "Giỏi quá! Đốt nhiều than đá làm Trái Đất ấm lên."
+  },
+  {
+   "cauHoi": "Than đá được tạo thành từ gì?",
+   "luaChon": [
+    "Cây cổ xưa",
+    "Cát",
+    "Nước biển"
+   ],
+   "dung": "Cây cổ xưa",
+   "goiY": "Nhớ khu rừng than đá ngày xưa.",
+   "khen": "Đúng rồi! Than đá là cây cổ xưa bị chôn dưới đất."
+  },
+  {
+   "cauHoi": "Ai cải tiến máy hơi nước năm 1769?",
+   "luaChon": [
+    "Giêm Oát",
+    "Nobita",
+    "Sao Ước"
+   ],
+   "dung": "Giêm Oát",
+   "goiY": "Ông tên là Giêm Oát.",
+   "khen": "Giỏi lắm! Giêm Oát cải tiến máy hơi nước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Máy hơi nước!"
+}

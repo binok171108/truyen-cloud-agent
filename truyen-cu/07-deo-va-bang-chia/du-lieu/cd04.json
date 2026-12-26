@@ -1,0 +1,612 @@
+{
+ "truyen": "cuuchia",
+ "chuong": "cd04",
+ "so": 4,
+ "ten": "Vua đầu bếp tí hon",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "bedeo",
+   "ten": "Bé Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "catrat",
+   "ten": "Catrat"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trường quay đã sáng đèn. Giữa sân khấu, cuốn vở ô li của Cốm rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụp! Dẻo bật ra trước. Bộp, bộp! Dẻo em và Bé Dẻo rơi theo, ngay dưới ánh đèn."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Chào cả nhà, tớ dẫn chương trình Vua Đầu Bếp Tí Hon hôm nay!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Tớ là giám khảo Catrat. Luật thi: món nào cũng phải chia đều cho bốn bạn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn bạn là những ai hả Catrat?"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Cậu, Gabby, Dẻo em và tớ. Tớ vừa nếm vừa chấm xem có đều không."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Em là người nếm thử! Chị nhớ chia phần em to hơn nhé!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia đều là bốn phần bằng nhau. Không phần nào to hơn đâu em!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chia cho bốn có một mẹo: cắt đôi, rồi cắt đôi thêm lần nữa."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Vòng một làm pizza ở tiệm bánh! Tớ dẻo thế này, nhào bột là số một!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vòng một ở tiệm bánh. Trên quầy có hai đế pizza nóng hổi. Gabby vẫy tay chào."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đề bài một: pizza có bốn lát xúc xích, chia đều cho bốn bạn. Mỗi bạn mấy lát?",
+     "phepTinh": "4 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby xếp từng lát xúc xích lên đế thứ nhất: một, hai, ba, bốn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby lăn dao cắt đôi chiếc pizza, rồi cắt đôi thêm lần nữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn lát chia bốn phần, mỗi phần một lát. Bốn chia bốn bằng một!",
+     "phepTinh": "4 : 4 = 1"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phần trước bên phải là của Dẻo em. Dẻo em nhìn chằm chằm lát xúc xích của mình."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Giám khảo ơi, phần của em nhỏ hơn! Lát xúc xích của em bé tí!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Bốn lát cắt từ cùng một cây xúc xích, to bằng nhau em ạ. Hợp lệ!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đề bài hai: tám lát xúc xích, vẫn chia đều cho bốn bạn.",
+     "phepTinh": "8 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm xếp tám lát xúc xích lên đế thứ hai, rải đều khắp mặt bánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay dài của Dẻo lăn dao cắt đôi: mỗi nửa bốn lát. Cắt đôi lần nữa: mỗi phần hai lát."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tám lát chia bốn phần, mỗi phần hai lát. Tám chia bốn bằng hai!",
+     "phepTinh": "8 : 4 = 2"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị Gabby ơi, từ dưới này nhìn lên, phần của em bé tẹo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em kiễng chân nhìn qua mép quầy. Ơ, phần nào cũng đúng hai lát."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ối, hết bột làm đế thứ ba rồi! Chương trình sắp hỏng mất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ dẻo y như bột mà! Lấy tớ làm đế bánh đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nằm bẹp dí, lăn tròn lên quầy, thành một đế bánh có mắt chớp chớp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Dẻo lăn dao: cắt đôi Dẻo, rồi cắt đôi lần nữa. Bốn mẩu Dẻo chớp mắt!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ơ, tớ thành bốn phần bằng nhau rồi! Nhưng đừng ai ăn tớ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốp! Bốn mẩu dính lại. Dẻo bật dậy nguyên vẹn, người phủ đầy bột trắng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thấy chưa em? Chia bốn là cắt đôi rồi cắt đôi. Tám chia bốn vẫn bằng hai!",
+     "phepTinh": "8 : 4 = 2"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Ting! Lò nướng xong đế thứ ba rồi. Đề bài ba: mười hai lát xúc xích!",
+     "phepTinh": "12 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay dài của Dẻo rắc từng lát xúc xích, đủ mười hai lát trên đế thứ ba."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cắt đôi: mỗi nửa sáu lát. Cắt đôi lần nữa: mỗi phần ba lát."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Mỗi phần ba lát. Mười hai chia bốn bằng ba, vì bốn nhân ba bằng mười hai!",
+     "phepTinh": "12 : 4 = 3"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Vòng hai: bánh quy, ở căn bếp nhỏ bên cạnh. Đi thôi cả nhà!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Căn bếp nhỏ thơm mùi bơ. Trên bàn có ba khay nướng trống, chờ bột bánh quy."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Boing! Vòng hai: xếp bánh quy thành hàng, mỗi hàng bốn chiếc, mỗi bạn một chiếc."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Dẻo ơi, hay lấy cậu làm bột bánh quy nhỉ? Cậu dẻo thế cơ mà!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thôi thôi! Tớ làm đế pizza một lần là đủ rồi!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Khay thứ nhất: mười sáu chiếc bánh quy. Xếp hàng bốn thì được mấy hàng?",
+     "phepTinh": "16 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm bóp bột thành từng hàng bốn chiếc, đủ mười sáu chiếc bánh quy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bánh chín vàng, dính liền một tấm. Cốm lăn dao cắt giữa các hàng."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Mười sáu chiếc, mỗi hàng bốn chiếc, được bốn hàng. Mười sáu chia bốn bằng bốn!",
+     "phepTinh": "16 : 4 = 4"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Giám khảo ơi, bánh của em ít hạt sô-cô-la hơn!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Luật thi chỉ đếm bánh, không đếm hạt sô-cô-la đâu em!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Khay thứ hai của tớ: hai mươi chiếc bánh quy, cũng xếp hàng bốn.",
+     "phepTinh": "20 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby bóp bột nhanh thoăn thoắt, mỗi hàng bốn chiếc, đủ hai mươi chiếc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gabby lăn dao cắt: rẹt, rẹt, rẹt, rẹt. Năm hàng bánh tách nhau ra."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Hai mươi chiếc, mỗi hàng bốn chiếc, được năm hàng. Hai mươi chia bốn bằng năm!",
+     "phepTinh": "20 : 4 = 5"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Khay cuối của tớ: hai mươi tư chiếc. Tớ bóp bột bằng tay cao su nhé!",
+     "phepTinh": "24 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo bóp bột thành từng hàng bốn chiếc, đủ hai mươi tư chiếc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo lăn dao cắt giữa các hàng. Sáu hàng bánh quy nằm tách nhau."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai mươi tư chiếc, mỗi hàng bốn chiếc, được sáu hàng. Hai mươi tư chia bốn bằng sáu!",
+     "phepTinh": "24 : 4 = 6"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế là mỗi bạn được sáu chiếc. Vòng chung kết ở trường quay, nhanh lên!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vòng chung kết trên sân khấu. Bảy hộp cơm trưa trống xếp một hàng, chờ bánh mì cuộn cho khán giả."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đề bài cuối: hai mươi tám chiếc bánh mì cuộn, mỗi hộp bốn chiếc. Cần mấy hộp?",
+     "phepTinh": "28 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Catrat, Cốm và Gabby đóng hộp, mỗi hộp bốn chiếc: một, hai, ba, bốn, năm hộp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo em đóng thêm hai hộp nữa: sáu, bảy. Hết sạch bánh!"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Bảy hộp, mỗi hộp bốn chiếc. Hai mươi tám chia bốn bằng bảy!",
+     "phepTinh": "28 : 4 = 7"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chị ơi, hộp của em ít bánh hơn!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Đếm đi em: một, hai, ba, bốn. Hộp nào cũng bốn chiếc!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Khán giả đến thêm! Bếp gửi thêm bốn chiếc, thành ba mươi hai chiếc. Cần mấy hộp?",
+     "phepTinh": "32 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay dài của Dẻo đặt thêm hộp thứ tám. Bé Dẻo đóng bốn chiếc vào."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tám hộp, mỗi hộp bốn chiếc. Ba mươi hai chia bốn bằng tám!",
+     "phepTinh": "32 : 4 = 8"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Lại thêm bốn chiếc nữa: ba mươi sáu chiếc bánh. Mấy hộp đây?",
+     "phepTinh": "36 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo đặt hộp thứ chín. Bé Dẻo đóng bốn chiếc bánh vào."
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chín hộp, mỗi hộp bốn chiếc. Ba mươi sáu chia bốn bằng chín!",
+     "phepTinh": "36 : 4 = 9"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Mẻ bánh cuối đây! Thêm bốn chiếc, thành bốn mươi chiếc. Cần mấy hộp?",
+     "phepTinh": "40 : 4 = ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo đặt hộp thứ mười ở cuối hàng, rồi tự tay đóng bốn chiếc cuối cùng."
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Mười hộp, hết cột rồi! Bốn mươi chia bốn bằng mười!",
+     "phepTinh": "40 : 4 = 10"
+    },
+    {
+     "ai": "catrat",
+     "ten": "Catrat",
+     "loi": "Cả ba vòng, phần nào cũng bằng nhau. Mời cả đội ra giữa sân khấu nhận giải!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đèn sân khấu bật sáng rực. Bé Dẻo nhún tóc lò xo: boing, boing, boing!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Kết quả: ba vòng đều chia đều cho bốn. Ai cũng là Vua Đầu Bếp Tí Hon!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, viết lại cả ba vòng thành bảng chia bốn nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn chia bốn bằng một, tám chia bốn bằng hai, cứ thế đến bốn mươi chia bốn bằng mười.",
+     "phepTinh": "4 : 4 = 1"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ngược với bảng nhân bốn hôm mười cái bàn bốn chân đấy: bốn nhân mười bằng bốn mươi!",
+     "phepTinh": "40 : 4 = 10"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Lát pizza, hàng bánh quy, hộp bánh mì: phần em bằng hệt phần mọi người!"
+    },
+    {
+     "ai": "bedeo",
+     "ten": "Bé Dẻo",
+     "loi": "Chia đều thì không ai to hơn ai. Em chịu chưa?"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Chịu rồi! Nhưng mai chị mở cửa hàng, em trả bằng lá cây được không?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả ba bạn Dẻo trượt dẹp lép vào vở ô li trên sân khấu. Cốm vẫy tay: Hẹn mai nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 36 : 4 = ?",
+   "luaChon": [
+    "8",
+    "9",
+    "10"
+   ],
+   "dung": "9",
+   "goiY": "Bốn nhân mấy thì bằng ba mươi sáu?",
+   "khen": "Đúng rồi! Ba mươi sáu chia bốn bằng chín."
+  },
+  {
+   "cauHoi": "Có hai mươi tư chiếc bánh chia đều vào bốn hộp. Mỗi hộp mấy chiếc bánh?",
+   "luaChon": [
+    "24",
+    "6",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Chia lần lượt, mỗi hộp một chiếc bánh.",
+   "khen": "Giỏi lắm! Hai mươi tư chia bốn bằng sáu."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 40",
+   "luaChon": [
+    "11",
+    "9",
+    "10"
+   ],
+   "dung": "10",
+   "goiY": "Đếm thêm bốn đến bốn mươi.",
+   "khen": "Đúng! Bốn nhân mười bằng bốn mươi, nên bốn mươi chia bốn bằng mười."
+  },
+  {
+   "cauHoi": "Có hai mươi tám chiếc bánh, mỗi hộp bốn chiếc bánh. Được mấy hộp?",
+   "luaChon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Cứ bốn chiếc bánh là một hộp.",
+   "khen": "Đúng rồi! Hai mươi tám chia bốn bằng bảy."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 32 : 4 = 7",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Thử lại: bốn nhân bảy bằng mấy?",
+   "khen": "Đúng là sai rồi! 32 : 4 = 8. Ba mươi hai chia bốn bằng tám."
+  },
+  {
+   "cauHoi": "Nhìn phép nhân. Vậy bốn chia bốn bằng mấy? 4 × 1 = 4",
+   "luaChon": [
+    "3",
+    "4",
+    "1"
+   ],
+   "dung": "1",
+   "goiY": "Phép chia là phép nhân đi ngược lại.",
+   "khen": "Đúng rồi! Bốn chia bốn bằng một."
+  },
+  {
+   "cauHoi": "Từ hai mươi nhảy lùi, mỗi bước bốn, về số không. Mấy bước?",
+   "luaChon": [
+    "6",
+    "5",
+    "4"
+   ],
+   "dung": "5",
+   "goiY": "Mỗi bước bớt bốn, đếm số bước.",
+   "khen": "Giỏi quá! Hai mươi chia bốn bằng năm."
+  },
+  {
+   "cauHoi": "Mỗi hộp bốn chiếc bánh. Có mấy hộp?",
+   "luaChon": [
+    "4",
+    "2",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Đếm số hộp.",
+   "khen": "Đúng rồi! Mười hai chia bốn bằng ba.",
+   "hinh": {
+    "item": "🍱",
+    "each": 4,
+    "groups": 3,
+    "holder": "box"
+   }
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 4 × ? = 8",
+   "luaChon": [
+    "3",
+    "1",
+    "2"
+   ],
+   "dung": "2",
+   "goiY": "Đếm thêm bốn đến tám.",
+   "khen": "Đúng! Bốn nhân hai bằng tám, nên tám chia bốn bằng hai."
+  },
+  {
+   "cauHoi": "Phép chia nào bằng bốn?",
+   "luaChon": [
+    "16 : 4",
+    "12 : 4",
+    "20 : 4"
+   ],
+   "dung": "16 : 4",
+   "goiY": "Thử tính từng phép chia xem.",
+   "khen": "Đúng rồi! Mười sáu chia bốn bằng bốn."
+  }
+ ]
+}

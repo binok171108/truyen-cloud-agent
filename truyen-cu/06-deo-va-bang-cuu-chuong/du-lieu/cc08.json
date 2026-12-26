@@ -1,0 +1,449 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc08",
+ "so": 8,
+ "ten": "Bảy ngày một bước nhảy",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "tien",
+   "ten": "Cô Tiên"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ hai, mưa vẫn rơi lộp độp. Ba dựng tờ lịch thời tiết trong phòng Cốm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba tuần nay ngày nào cũng mưa. Hết mưa là có cầu vồng, cả nhà mình đi đuổi theo nó!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con muốn chạy tới tận chân cầu vồng ạ! Mình đã chờ bao nhiêu ngày rồi hả Ba?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang vở ô li trên bàn rung rinh. Bộp! Dẻo bật ra như một chiếc lò xo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cháu chào chú ạ! Cháu đếm giúp nhé: mỗi tuần bảy ngày, mình đánh dấu từng hàng một."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba cầm bút, đánh dấu bảy ngày mưa của tuần thứ nhất."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một tuần có bảy ngày. Bảy nhân một bằng bảy: lấy bảy, một lần.",
+     "phepTinh": "7 × 1 = 7"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con đánh dấu tuần thứ hai ạ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai tuần: bảy ngày, thêm bảy ngày nữa. Bảy nhân hai bằng mười bốn!",
+     "phepTinh": "7 × 2 = 14"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tuần thứ ba để tớ! Tớ nhún lò xo một cái là tới nơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún lò xo, bật vút lên, đập trúng hàng tuần thứ tư. Boing! Dẻo nảy văng ra sàn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ha ha, cháu nhảy lố một tuần rồi! Hàng thứ tư là tuần này, có ông mặt trời đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lần này Dẻo vươn tay thật khẽ, đánh dấu đủ bảy ngày mưa của tuần thứ ba."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm từng tuần nhé: bảy, mười bốn, hai mươi mốt!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, bảy cộng bảy cộng bảy bằng hai mươi mốt đấy.",
+     "phepTinh": "7 + 7 + 7 = 21"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba tuần mưa là bảy nhân ba bằng hai mươi mốt ngày, chú ạ!",
+     "phepTinh": "7 × 3 = 21"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi! Kìa, nắng lên rồi. Mình ra công viên đuổi theo cầu vồng nào!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau cơn mưa, công viên đầy vũng nước lấp lánh. Một cô tiên nhỏ bay tới."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Chào các cháu! Cô là Tiên Cầu Vồng. Nắng chiếu vào giọt nước là cầu vồng hiện ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô Tiên vẫy đũa. Ba vũng nước đầu tiên bắn tung tóe, ba chiếc cầu vồng nhỏ mọc lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba cầu vồng, mỗi cái bảy màu: hai mươi mốt màu. Bằng số ngày mưa ba tuần!",
+     "phepTinh": "7 × 3 = 21"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Cháu thử nhảy vào vũng nước thứ tư xem nào!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạy tới, nhảy bùm một cái. Nước bắn lên, chiếc cầu vồng thứ tư hiện ra."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đỏ, cam, vàng, lục, lam, chàm, tím! Bốn cầu vồng: bảy nhân bốn bằng hai mươi tám.",
+     "phepTinh": "7 × 4 = 28"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún lò xo, nhảy tưng tưng mấy bước, đáp trúng vũng nước thứ năm."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm cầu vồng, ba mươi lăm màu. Bảy nhân năm bằng ba mươi lăm!",
+     "phepTinh": "7 × 5 = 35"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đến lượt Ba! Ba dậm vào vũng nước thứ sáu nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu cầu vồng, bốn mươi hai màu. Bảy nhân sáu bằng bốn mươi hai ạ!",
+     "phepTinh": "7 × 6 = 42"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Vũng nước cuối cùng để cô! Cô xoay một vòng là cầu vồng hiện ngay."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy cầu vồng, mỗi cái bảy màu. Bảy nhân bảy bằng bốn mươi chín!",
+     "phepTinh": "7 × 7 = 49"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Muốn tới chân cầu vồng thật thì vào rừng nhé. Các bạn bọ rùa bảy chấm sẽ dẫn đường."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong rừng, mười chiếc lá to nằm thành một hàng trên thảm cỏ. Cô Tiên khẽ huýt sáo gọi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù vù! Bảy chú bọ rùa bay về, mỗi chú đậu trên một chiếc lá."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mỗi chú bảy chấm. Bảy chú là bốn mươi chín chấm, bằng số màu của bảy cầu vồng!",
+     "phepTinh": "7 × 7 = 49"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cô Tiên ơi, chân cầu vồng ở đâu ạ? Cháu chưa thấy gì cả."
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Còn ba chú bọ rùa chưa về. Đủ mười chú, cầu vồng lớn sẽ hiện ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẫy tay gọi. Chú bọ rùa thứ tám vù vù bay tới, đậu xuống lá."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám chú, năm mươi sáu chấm. Bảy nhân tám bằng năm mươi sáu!",
+     "phepTinh": "7 × 8 = 56"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chìa ngón tay ra. Chú thứ chín bay một vòng quanh Ba rồi đậu xuống lá."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chín chú, sáu mươi ba chấm. Bảy nhân chín bằng sáu mươi ba, con nhỉ!",
+     "phepTinh": "7 × 9 = 63"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú cuối cùng còn ở tít trên cây. Tớ bật lò xo lên đón chú ấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn cánh tay dài làm cành cây. Chú bọ rùa thứ mười bò theo tay, rồi bay xuống lá."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười chú, bảy mươi chấm. Bảy nhân mười bằng bảy mươi. Mười nhóm là hết cột!",
+     "phepTinh": "7 × 10 = 70"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả mười chú bọ rùa cùng tỏa sáng. Một chiếc cầu vồng thật lớn mọc lên giữa rừng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, chân cầu vồng ở ngay đây! Mình đuổi kịp cầu vồng rồi ạ!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắng chiều chiếu qua cầu vồng lớn. Cốm và Dẻo đọc lại cả bảng bảy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy, mười bốn, hai mươi mốt, hai mươi tám, ba mươi lăm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn mươi hai, bốn mươi chín, năm mươi sáu, sáu mươi ba, bảy mươi!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi tuần bảy ngày, con nhớ nhé. Mười tuần là bảy mươi ngày đấy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Thêm mẹo nè: bảy nhân sáu đổi chỗ thành sáu nhân bảy. Bảng sáu cậu học rồi, cũng bốn mươi hai!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giỏi lắm Cốm. Sáu bạn bọ rùa đầu tiên có bốn mươi hai chấm: bảy nhân sáu bằng bốn mươi hai.",
+     "phepTinh": "7 × 6 = 42"
+    },
+    {
+     "ai": "tien",
+     "ten": "Cô Tiên",
+     "loi": "Các cháu giỏi lắm! Chiếc cầu vồng này cô tặng các cháu. Tạm biệt nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai mình gặp bạn bạch tuộc tám tay nhé. Tớ với bạn ấy thi xem tay ai dài hơn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở nằm trên cỏ. Trang vở khẽ rung rinh như vẫy chào."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 7 × 5 = ?",
+   "luaChon": [
+    "35",
+    "34",
+    "42"
+   ],
+   "dung": "35",
+   "goiY": "Lấy bảy, năm lần.",
+   "khen": "Đúng rồi! Bảy nhân năm bằng ba mươi lăm."
+  },
+  {
+   "cauHoi": "Có tám cầu vồng, mỗi cầu vồng bảy màu. Tất cả mấy màu?",
+   "luaChon": [
+    "8",
+    "63",
+    "56"
+   ],
+   "dung": "56",
+   "goiY": "Bảy nhân tám.",
+   "khen": "Giỏi lắm! Bảy nhân tám bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 7 × ? = 63",
+   "luaChon": [
+    "10",
+    "9",
+    "8"
+   ],
+   "dung": "9",
+   "goiY": "Lấy bảy mấy lần thì được sáu mươi ba?",
+   "khen": "Đúng! Bảy nhân chín bằng sáu mươi ba."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 7 + 7 + 7",
+   "luaChon": [
+    "7 × 4",
+    "3 × 3",
+    "7 × 3"
+   ],
+   "dung": "7 × 3",
+   "goiY": "Có mấy số bảy cộng với nhau?",
+   "khen": "Đúng rồi! Lấy bảy, ba lần. Bảy nhân ba bằng hai mươi mốt."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 7 × 7 = 49",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại bảy nhân bảy xem nào.",
+   "khen": "Chính xác! Bảy nhân bảy bằng bốn mươi chín."
+  },
+  {
+   "cauHoi": "Đếm thêm bảy: số tiếp theo là? 21, 28, 35, ?",
+   "luaChon": [
+    "42",
+    "49",
+    "43"
+   ],
+   "dung": "42",
+   "goiY": "Lấy số cuối cộng thêm bảy.",
+   "khen": "Đúng rồi! Bảy nhân sáu bằng bốn mươi hai."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 7?",
+   "luaChon": [
+    "7 × 3",
+    "7 × 1",
+    "7 × 2"
+   ],
+   "dung": "7 × 1",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Bảy nhân một bằng bảy."
+  },
+  {
+   "cauHoi": "Có hai con bọ rùa, mỗi con bọ rùa bảy chấm. Tất cả mấy chấm?",
+   "luaChon": [
+    "2",
+    "21",
+    "14"
+   ],
+   "dung": "14",
+   "goiY": "Bảy nhân hai.",
+   "khen": "Giỏi lắm! Bảy nhân hai bằng mười bốn."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 7 × ? = 70",
+   "luaChon": [
+    "9",
+    "10",
+    "11"
+   ],
+   "dung": "10",
+   "goiY": "Lấy bảy mấy lần thì được bảy mươi?",
+   "khen": "Đúng! Bảy nhân mười bằng bảy mươi."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 7 × 4  ?  7 × 5",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "7 × 4 = 28. Còn 7 × 5?",
+   "khen": "Đúng rồi! 28 < 35."
+  }
+ ]
+}

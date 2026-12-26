@@ -1,0 +1,426 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt08",
+ "so": 8,
+ "ten": "Lễ Vượt Qua và Biển Đỏ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "mose",
+   "ten": "Môsê"
+  },
+  {
+   "ma": "pharao",
+   "ten": "Pharaô"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "miriam",
+   "ten": "Miriam"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Hãy thả cho dân Ta đi",
+   "nguon": "khung truyện; Xh 1,13-14; 4,27-31; 5,1-9",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều ấy, Cốm lại tìm thấy một trang giấy cũ, mép còn ướt nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, có thêm một trang nữa này!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chuyện này kể về dân Ítraen ở xứ Ai Cập. Để Mẹ đọc nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Ai Cập, dân Ítraen bị bắt làm việc cực nhọc, trộn hồ làm gạch suốt ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê và anh ông là Aharon đến gặp Pharaô, vua Ai Cập."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Đức Chúa, Thiên Chúa của Ítraen, phán thế này: hãy thả cho dân Ta đi."
+    },
+    {
+     "ai": "pharao",
+     "ten": "Pharaô",
+     "loi": "Đức Chúa là ai, mà ta phải nghe lời Người?"
+    },
+    {
+     "ai": "pharao",
+     "ten": "Pharaô",
+     "loi": "Ta chẳng biết Đức Chúa. Ta cũng sẽ không thả Ítraen đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pharaô còn ra lệnh bắt dân làm việc nặng nhọc hơn nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen phải trộn hồ làm gạch, làm việc nặng nhọc."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Hãy thả cho dân Ta đi."
+    },
+    {
+     "ai": "pharao",
+     "ten": "Pharaô",
+     "loi": "Ta cũng sẽ không thả Ítraen đi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Những tai ương",
+   "nguon": "Xh 7,14-25; 8,1-11; 8,12-28; 9,13-26; 10,12-15.21-27 (kể tóm)",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pharaô không chịu thả dân đi. Thế là lần lượt những tai ương đến với Ai Cập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đầu tiên, nước sông Nin biến thành máu, người Ai Cập không uống được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi ếch nhái ngoi lên, lan tràn khắp đất Ai Cập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau đó là muỗi, ruồi nhặng, mưa đá, và châu chấu ăn sạch cỏ cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có lần, bóng tối bao trùm Ai Cập suốt ba ngày. Nhưng chỗ dân Ítraen ở vẫn có ánh sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có lần khổ quá, Pharaô hứa cho dân đi. Rồi yên rồi, ông lại đổi ý."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Sao Pharaô cứ không chịu nghe vậy Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Vì lòng ông cứng như đá. Chúa thì luôn thương người bị bắt làm khổ sai."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước sông Nin biến thành máu, người Ai Cập không uống được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ếch nhái ngoi lên, lan tràn khắp đất Ai Cập."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai Cập tối đen ba ngày, nơi dân Ítraen ở vẫn sáng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đêm Vượt Qua",
+   "nguon": "Xh 12,1-14; 12,29-34 (kể nhẹ)",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Thiên Chúa dặn dân Ítraen chuẩn bị cho một đêm đặc biệt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi nhà nướng một con chiên, ăn với rau đắng và bánh không men."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ lấy máu chiên bôi lên khung cửa nhà mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ ăn vội vã: lưng thắt gọn, chân đi dép, tay cầm gậy."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Thấy máu, Ta sẽ vượt qua. Các ngươi sẽ không bị tai ương tiêu diệt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nửa đêm, một tai ương nặng nề giáng xuống Ai Cập. Nhà dân Ítraen thì được tha."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngay đêm ấy, Pharaô cho gọi Môsê và Aharon. Ông bảo dân Ítraen hãy ra đi."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Vượt Qua nghĩa là Chúa đi ngang qua nhà mình mà che chở hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi con. Chúa vượt qua, và giữ dân Ítraen được bình an."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi nhà nướng một con chiên để ăn trong đêm ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ bôi máu chiên lên khung cửa nhà mình."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bánh không men là bánh làm vội, không có men."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cột mây và cột lửa",
+   "nguon": "Xh 13,21-22; 14,5-14",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen lên đường, và Thiên Chúa đi trước dẫn lối cho họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ban ngày, Người ở trong cột mây. Ban đêm, Người ở trong cột lửa để soi sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng Pharaô đổi ý. Ông đem chiến xa đuổi theo dân Ítraen."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen kinh hãi, lớn tiếng kêu cầu Đức Chúa."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Đừng sợ! Cứ đứng vững mà xem Đức Chúa cứu anh em hôm nay."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Đức Chúa sẽ chiến đấu cho anh em. Anh em chỉ có việc ngồi yên."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Họ sợ thật hả Mẹ? Con ở đó chắc cũng sợ lắm."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Sợ thật đấy. Nhưng Môsê nhắc họ: có Chúa ở cùng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ban ngày, Thiên Chúa đi trước trong cột mây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ban đêm, Người đi trong cột lửa để soi sáng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pharaô đem chiến xa đuổi theo dân Ítraen."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Biển rẽ đôi",
+   "nguon": "Xh 14,15-31 (kể nhẹ); 15,19-21; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê giơ tay trên Biển Sậy, biển mà nhiều người quen gọi là Biển Đỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió đông thổi mạnh suốt đêm. Nước rẽ ra hai bên, hiện ra con đường khô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước đứng sừng sững như bức tường hai bên, và dân Ítraen đi qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi họ sang tới bờ bên kia, nước biển ập lại như cũ, phủ lấp đoàn xe ngựa đuổi theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà Miriam, em của Aharon, cầm trống. Các phụ nữ đánh trống, nhảy múa theo bà."
+    },
+    {
+     "ai": "miriam",
+     "ten": "Miriam",
+     "loi": "Hãy hát mừng Đức Chúa, Đấng cao cả uy hùng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, bây giờ Chúa còn cứu mình như thế không?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Còn chứ. Chúa Giêsu dẫn chúng ta vượt qua sự chết để sống mãi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, cảm ơn Chúa luôn dẫn đường cho con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dân đi tiếp thì sao nhỉ? Trang sau lạc đâu rồi?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước biển rẽ ra hai bên, giữa biển có con đường khô."
+    },
+    {
+     "ai": "miriam",
+     "ten": "Miriam",
+     "loi": "Hãy hát mừng Đức Chúa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê cầm gậy, giơ tay trên mặt biển."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Dân bôi máu chiên lên đâu?",
+   "luaChon": [
+    "Khung cửa",
+    "Mái nhà",
+    "Bức tường"
+   ],
+   "dung": "Khung cửa",
+   "goiY": "Họ bôi lên chỗ lối ra vào của nhà.",
+   "khen": "Đúng rồi! Họ bôi máu chiên lên khung cửa."
+  },
+  {
+   "cauHoi": "Môsê giơ tay, nước biển thế nào?",
+   "luaChon": [
+    "Đóng băng",
+    "Rẽ đôi",
+    "Đổi màu"
+   ],
+   "dung": "Rẽ đôi",
+   "goiY": "Nước đứng như hai bức tường.",
+   "khen": "Giỏi quá! Nước biển rẽ đôi."
+  },
+  {
+   "cauHoi": "Ai đánh trống mừng chiến thắng?",
+   "luaChon": [
+    "Ông Aharon",
+    "Vua Pharaô",
+    "Bà Miriam"
+   ],
+   "dung": "Bà Miriam",
+   "goiY": "Bà là em của ông Aharon.",
+   "khen": "Đúng rồi! Bà Miriam đánh trống."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Biển Sậy!"
+}

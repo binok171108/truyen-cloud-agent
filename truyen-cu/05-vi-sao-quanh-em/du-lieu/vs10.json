@@ -1,0 +1,339 @@
+{
+ "truyen": "visao",
+ "chuong": "vs10",
+ "so": 10,
+ "ten": "Mùa nước nổi ở phố cổ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Vạch nước trên tường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ mười bay về phố cổ Hội An, rơi bên bức tường vàng gần Chùa Cầu."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm nhìn này. Trên tường có mấy vạch sơn ở những độ cao khác nhau."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, mấy vạch này để làm gì ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đó là vạch nước lũ. Mùa mưa, nước sông Hoài dâng vào phố, ngập tới đó đấy con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Người Hội An còn chèo thuyền đi lại ngay trong phố nữa, con ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chú ơi, trang sổ hỏi: vì sao có mùa nước nổi ạ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi vạch là một lần nước lên, con ạ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Phố cổ đẹp lắm, con nhỉ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ mười đây rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đất no nước",
+   "loi": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mưa nhiều ngày liền, đất uống nước no rồi, không thấm thêm được nữa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ thử cho con xem bằng miếng bọt biển nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lúc đầu bọt biển hút hết nước. Một lúc sau, bọt biển no nước, nước tràn ra khay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đất cũng giống miếng bọt biển này phải không Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi con. Nước không thấm kịp thì tràn về chỗ thấp, gây ngập."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Trên núi, sườn đất ngấm no nước có thể bị sạt lở. Mưa lớn kéo dài thì mình tránh xa sườn dốc."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bọt biển no nước rồi, tràn ra kìa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mưa lớn thì tránh xa sườn dốc nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đất no nước như bọt biển!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Khi trời thiếu mưa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ kể cho Cốm nghe về những tháng mùa khô rất ít mưa."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nhiều tháng không mưa, suối cạn, hồ rút nước, đất nứt nẻ, cây héo rũ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, cây non này khát nước quá!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Thiếu nước lâu ngày như vậy gọi là hạn hán, con ạ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Lũ là thừa nước, hạn hán là thiếu nước. Cả hai đều làm cây cối và con người vất vả."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cô ơi, vậy mình phải giữ nước thật cẩn thận ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây ơi, cố lên nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mùa khô phải tiết kiệm nước con nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đất khô nứt cả ra rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cây giữ đất, giữ nước",
+   "loi": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba làm thí nghiệm nhé. Hai khay đất dốc: một khay có cỏ, một khay đất trống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba tưới nước như mưa lên cả hai khay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốc dưới khay cỏ nước gần trong. Cốc dưới khay đất trống nước đục ngầu!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Rễ cỏ, rễ cây giữ đất lại và giúp nước thấm xuống. Đất trống thì bị nước cuốn trôi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Rừng cũng vậy đấy. Cháy rừng thường do một mồi lửa gặp lá khô, chứ nắng không tự đốt rừng."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Lửa lan rất nhanh, nên không bao giờ nghịch lửa gần cây cỏ khô, con nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Có cỏ thì nước trong, đất không trôi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Giữ rừng là giữ nước, con ạ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con sẽ trồng thật nhiều cây!"
+    }
+   ],
+   "phim": [
+    "phim/ep10-thua-nuoc-hoac-thieu-nuoc.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ mười",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên bờ sông Hoài, Cốm mở Sổ Vì Sao."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con ghi nhé: Nước vừa đủ là tốt nhất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ mười hiện lên. Mười trang về trời và nước đã đủ cả!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Nhớ nhé con: gặp dòng nước lũ chảy xiết thì tránh xa, không lội qua. Nghe theo cảnh báo của người lớn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình giữ cây xanh và dùng nước tiết kiệm nữa nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, gió lại thổi trang sổ tiếp theo về trang trại nhà Peppa rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ở đó có ruộng đậu! Chắc câu hỏi tiếp theo về cây cối đây."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười tem rồi! Đủ trang trời và nước!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giỏi lắm con!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đi trang trại nhà Peppa nào!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gặp dòng nước lũ chảy xiết, em làm gì?",
+   "luaChon": [
+    "Tránh xa, không lội",
+    "Lội thật nhanh",
+    "Thả thuyền giấy"
+   ],
+   "dung": "Tránh xa, không lội",
+   "goiY": "Ba dặn Cốm làm gì với dòng nước lũ?",
+   "khen": "Đúng rồi! Tránh xa, không lội qua dòng nước lũ."
+  },
+  {
+   "cauHoi": "Khay đất nào cho nước trong hơn?",
+   "luaChon": [
+    "Khay có cỏ",
+    "Khay đất trống",
+    "Hai khay như nhau"
+   ],
+   "dung": "Khay có cỏ",
+   "goiY": "Rễ cỏ giữ lại cái gì?",
+   "khen": "Giỏi quá! Cây cỏ giữ đất, nước trong hơn."
+  },
+  {
+   "cauHoi": "Hạn hán là khi nào?",
+   "luaChon": [
+    "Lâu ngày thiếu mưa",
+    "Mưa rất to",
+    "Có tuyết rơi"
+   ],
+   "dung": "Lâu ngày thiếu mưa",
+   "goiY": "Đất nứt nẻ, cây héo vì thiếu gì?",
+   "khen": "Đúng rồi! Hạn hán là lâu ngày thiếu mưa."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Mùa nước nổi!"
+}

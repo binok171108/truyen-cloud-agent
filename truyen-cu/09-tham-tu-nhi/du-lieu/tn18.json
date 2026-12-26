@@ -1,0 +1,350 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn18",
+ "so": 18,
+ "ten": "Lời Cảm Ơn Thầm Lặng",
+ "ghiChuNguon": "Nguồn đã mở 27/11: Harvard Making Caring Common \"Help Kids Show Gratitude\" https://mcc.gse.harvard.edu/resources-for-families/help-kids-show-gratitude (nói về những người đã giúp mình; cảm ơn cả người mình ít để ý, như người đưa thư; cảm ơn bằng lời, mẩu giấy hay một bức vẽ; bày tỏ biết ơn không cần to tát). Chương không có nội dung sức khoẻ; bỏ rác vào thùng là thói quen giữ nơi chung sạch, không nêu nhận định khoa học. Robot Bin là NPC có sẵn ở Đảo Khởi Đầu.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "robotbin",
+   "ten": "Robot Bin"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bến sạch bong",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một sáng sớm, Cốm và Doozie đi thuyền tới bến Đảo Khởi Đầu."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Hôm qua ở đây có hội chợ đông lắm. Chắc bến nhiều rác lắm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng bến gỗ sạch bong. Không còn một mẩu rác nào."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, ai đã dọn bến sạch thế nhỉ?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vụ án mới: người dọn bến bí ẩn!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ ghi vào Sổ Manh Mối: bến sạch, ván gỗ còn ướt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kính Lúp ơi, soi giúp tớ với!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thùng rác có nắp."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Ván gỗ còn ướt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai dọn bến nhỉ?"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Vệt bánh xe nhỏ",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ thấy rồi! Một vệt bánh xe nhỏ xíu trên ván gỗ ướt."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Vệt bánh xe chỉ là gợi ý thôi. Mình đi theo rồi hỏi nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một cơn gió thổi qua. Tờ giấy gói bánh của Doozie bay khỏi tay."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Ối! Tớ phải nhặt lại, kẻo bến bẩn mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie nhặt tờ giấy, cầm trong tay, đi tìm thùng rác."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thùng rác kia rồi! Mình bỏ vào thùng nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie mở nắp, bỏ giấy vào thùng, rồi đậy nắp lại."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Vệt bánh xe nhỏ xíu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỏ rác vào thùng."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Bến phải sạch!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Robot Bin lặng lẽ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vệt bánh xe dẫn tới cuối bến. Ở đó có Robot Bin."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Robot Bin đang lặng lẽ nhặt từng vỏ chai, từng mẩu giấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Robot Bin! Bạn dọn bến mỗi sáng à?"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bin dọn mỗi sáng, trước khi mọi người tới. Bin thích bến sạch."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Thế mà bọn tớ chẳng biết. Ngày nào cũng có người dọn cho mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Người giúp mình lặng lẽ, mình hay quên để ý!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Ít ai thấy Bin lắm. Bin quen rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bin thích bến sạch."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Robot Bin!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Để ý người giúp mình nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cảm ơn Bin!",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ muốn cảm ơn Bin. Nhưng tớ hơi ngại."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy ngại vì sao?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vì trước giờ tớ chưa cảm ơn Bin lần nào."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Cảm ơn muộn vẫn tốt hơn không cảm ơn đâu!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm hít một hơi, bước tới trước Robot Bin."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Bin đã dọn bến cho bọn tớ mỗi sáng!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Ồ! Bin vui quá! Đèn của Bin sáng hết lên rồi này!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bin vui quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cảm ơn Bin nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy thế nào?"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tấm thiệp cảm ơn",
+   "loi": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ vẽ tặng Bin tấm thiệp này: bến sạch và ông mặt trời."
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Bin sẽ giữ thiệp thật kỹ. Cảm ơn hai bạn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Từ nay có rác, tớ cầm theo, thấy thùng rác mới bỏ vào."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Thấy người giúp mình thì nói cảm ơn. Vụ án giải xong rồi!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Một lời cảm ơn nhỏ thôi mà làm bạn vui cả ngày."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Cảm ơn người giúp mình, bỏ rác đúng chỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Ngọn núi sau trường."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Thiệp tặng Bin đây!"
+    },
+    {
+     "ai": "robotbin",
+     "ten": "Robot Bin",
+     "loi": "Cảm ơn hai bạn!"
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Nói cảm ơn nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai đã dọn bến mỗi sáng?",
+   "luaChon": [
+    "Robot Bin",
+    "Doozie",
+    "Không ai cả"
+   ],
+   "dung": "Robot Bin",
+   "goiY": "Vệt bánh xe dẫn tới đâu?",
+   "khen": "Đúng rồi! Robot Bin lặng lẽ dọn bến."
+  },
+  {
+   "cauHoi": "Có rác mà chưa thấy thùng, con làm gì?",
+   "luaChon": [
+    "Cầm theo, tìm thùng",
+    "Vứt xuống đất",
+    "Nhét dưới ghế"
+   ],
+   "dung": "Cầm theo, tìm thùng",
+   "goiY": "Cốm hứa gì?",
+   "khen": "Giỏi quá! Bỏ rác đúng chỗ."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Vụ án Bến Sạch!"
+}

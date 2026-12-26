@@ -1,0 +1,389 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn15",
+ "so": 15,
+ "ten": "Đứng Núi Này Trông Núi Nọ",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Đứng núi này trông núi nọ': có việc này lại ham việc khác; nên làm xong rồi hẵng đổi. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Khỉ và Mọt không bị chê.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "mot",
+   "ten": "Bé Mọt Giấy"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cây to, chú khỉ và chuối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ mười lăm rơi xuống cây to trong công viên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú khỉ con đang cầm nải chuối thơm."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chuối ngon quá, khỉ ơi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Mọt Giấy thì thầm: bên kia có táo đỏ kìa!"
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Khỉ ơi, bỏ chuối đi, hái táo đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khỉ ăn hết chuối đã nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khỉ con đang ăn chuối."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Mình chỉ thấy táo hay thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chuối rồi lại táo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khỉ bỏ nải chuối, chạy sang cành táo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vừa cầm táo, Mọt lại chỉ chuối. Khỉ lại quay sang."
+    },
+    {
+     "ai": "mot",
+     "ten": "Bé Mọt Giấy",
+     "loi": "Chuối ngon hơn! À, táo hơn!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khỉ chạy qua chạy lại, mệt quá!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đứng núi này trông núi nọ thì chẳng xong việc!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Làm xong một món rồi mới đổi nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Quả táo đỏ xinh."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Làm xong rồi mới đổi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Ba bước cho khỉ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khỉ cần ba bước để xong việc."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xếp ba bước cho khỉ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khỉ ăn hết chuối. Vỏ chuối vào thùng rác nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi khỉ mới hái quả táo đỏ."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Khỉ làm xong từng việc rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống sáng lên cạnh thùng rác."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Vỏ chuối vào thùng nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khỉ làm từng việc một."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "order",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xếp ba bước cho khỉ nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Thử xếp lại thứ tự nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ăn chuối, bỏ vỏ, rồi hái táo."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Khỉ làm đủ ba bước rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cất rồi mới lấy món khác",
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em muốn chơi xe, rồi muốn chơi bóng nữa!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Chơi xong xe, cất rồi mới chơi bóng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình cùng cất xe vào hộp nhé."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Xong rồi! Giờ em lấy bóng!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chơi xong một món, cất rồi mới lấy món khác."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gọn gàng, vui hơn nhiều!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Xong một món rồi đổi."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Em cất xe rồi nè!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào hai ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười lăm mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mười lăm hạt đã về. Còn mười lăm hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết làm xong rồi mới đổi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới đồng hoa giấc mơ, dưới cây sung."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có mười lăm lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Mười lăm hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn mười lăm hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Đứng ___ này trông núi ___",
+     "oTrong": [
+      {
+       "the": [
+        "núi",
+        "đồi"
+       ],
+       "dung": "núi"
+      },
+      {
+       "the": [
+        "nọ",
+        "đó"
+       ],
+       "dung": "nọ"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Khỉ nhìn hết bên này lại bên kia."
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khỉ làm gì trước tiên?",
+   "luaChon": [
+    "Ăn hết chuối",
+    "Hái táo",
+    "Bỏ đi chơi"
+   ],
+   "dung": "Ăn hết chuối",
+   "goiY": "Việc nào xếp thứ nhất?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Chơi xong xe, làm gì?",
+   "luaChon": [
+    "Cất rồi mới lấy",
+    "Bỏ bừa",
+    "Lấy hết"
+   ],
+   "dung": "Cất rồi mới lấy",
+   "goiY": "Peppa dặn George điều gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Đứng núi này trông núi nọ!"
+}

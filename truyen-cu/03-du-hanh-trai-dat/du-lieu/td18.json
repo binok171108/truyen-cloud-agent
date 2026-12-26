@@ -1,0 +1,409 @@
+{
+ "truyen": "traidat",
+ "chuong": "td18",
+ "so": 18,
+ "ten": "Ngôi sao băng khổng lồ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 66 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cách đây khoảng sáu mươi sáu triệu năm, máy thời gian hạ xuống một đồng bằng xanh mát."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, mình đang ở cuối thời của các khủng long đấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn khủng long ba sừng kia đang ăn lá cây này!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, bạn ấy hiền lắm. Mình ngồi trong bong bóng và chỉ ngắm thôi nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trên trời có một chấm sáng đang to dần kìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chấm sáng đó là gì vậy, Doraemon? Tớ hơi hồi hộp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Là một ngôi sao băng khổng lồ, Nobita ạ. Mình đứng rất xa nên rất an toàn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, cậu bay sát cạnh tớ nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khủng long ba sừng chỉ ăn lá cây, không ăn thịt đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây dương xỉ to quá, cao hơn cả tớ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian đang đứng yên chờ chúng ta."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tớ thấy chấm sáng rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Một ngôi sao băng khổng lồ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngôi sao băng lao xuống, đuôi lửa dài sáng rực cả bầu trời."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, nó to quá! Có to bằng cả ngọn núi không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gần đúng đấy. Ngôi sao băng khổng lồ này gọi là thiên thạch."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó rộng khoảng mười ki-lô-mét, như một ngọn núi lớn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, nó rơi xuống xa mình lắm, đúng không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy, Cốm. Nó rơi ở nơi ngày nay là nước Mê-hi-cô, rất xa chỗ mình đứng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, đừng sợ nhé. Mình đang ở trong bong bóng bảo vệ mà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở nơi xa, chỉ thấy ánh sáng loé lên ở chân trời rồi mặt đất khẽ rung."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Một thiên thạch khoảng mười ki-lô-mét rơi xuống Trái Đất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn khủng long ba sừng đang ngước nhìn trời."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ phải ghi thật cẩn thận để nộp bài!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bong bóng của tớ rất chắc chắn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cốm ơi, tớ ở ngay đây."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bụi che Mặt Trời",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụi và khói bay lên cao, che gần kín Mặt Trời. Trời tối và lạnh dần."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trời tối và lạnh rồi. Bạn khủng long ba sừng sẽ ra sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cây cỏ thiếu nắng nên héo dần, các bạn ăn lá cây thiếu thức ăn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhiều loài, trong đó có các khủng long lớn, đã không sống nổi, Cốm ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ buồn quá, Sao Ước ơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm đừng buồn nhé. Các bạn ấy không còn trên Trái Đất nữa, nhưng câu chuyện chưa hết đâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đúng đấy, Cốm ơi. Mình xem tiếp nhé, chắc còn nhiều điều hay lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bạn ấy đã sống rất lâu trên Trái Đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trong bong bóng, mình luôn ấm áp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cốm ơi, tớ ôm cậu nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bụi nhiều quá, may mà có bong bóng!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nhiều năm sau, trời vẫn lạnh",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều năm trôi qua, trời vẫn còn lạnh. Nhưng không phải ai cũng biến mất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm nhìn kìa, chú rùa nhỏ vẫn đang bò đi tìm nước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, trong tổ còn mấy quả trứng nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhiều loài rùa, chim, cá, côn trùng và thú nhỏ trốn trong hang vẫn sống sót."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Còn cây cối thì sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hạt giống nằm yên trong đất. Hễ trời sáng lại là nảy mầm đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, cây non nhú lên rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sự sống mạnh mẽ thật đó!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chú rùa bò chậm mà kiên nhẫn ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trứng chim nằm yên trong tổ ấm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ thấy yên tâm hơn rồi đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cây non xanh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Trời sáng lại",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ánh nắng ấm chiếu xuống. Cây cỏ xanh mướt, vang tiếng chim hót."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, chú chim nhỏ này hót hay quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm biết không? Các nhà khoa học nghĩ rằng chim là con cháu của một nhóm khủng long nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thật hả Doraemon? Vậy bạn khủng long vẫn còn ở quanh mình!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế. Các khủng long lớn không còn nữa, nhưng sự sống vẫn tiếp tục."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Chim là họ hàng còn sống của khủng long."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào các bạn chim nhỏ! Cảm ơn các bạn nhé!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nào, mình đi tiếp thôi. Phía trước có những chú thú nhỏ đang lớn lên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chim ơi, hát tiếp đi nào!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chân chim và chân khủng long có nhiều điểm giống nhau đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bài tập của tớ sắp đầy rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Hôm nay trời đẹp ghê!"
+    }
+   ],
+   "phim": [
+    "phim/ep14-khung-long-cuoi-cung.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chim là họ hàng còn sống của loài nào?",
+   "luaChon": [
+    "Khủng long",
+    "Cá",
+    "Ếch"
+   ],
+   "dung": "Khủng long",
+   "goiY": "Doraemon nói chim và khủng long là họ hàng.",
+   "khen": "Giỏi quá! Chim là họ hàng còn sống của khủng long."
+  },
+  {
+   "cauHoi": "Thiên thạch rộng khoảng bao nhiêu?",
+   "luaChon": [
+    "Khoảng 10 ki-lô-mét",
+    "Bằng quả bóng",
+    "Bằng ngôi nhà"
+   ],
+   "dung": "Khoảng 10 ki-lô-mét",
+   "goiY": "Doraemon nói nó to như một ngọn núi lớn.",
+   "khen": "Đúng rồi! Rộng khoảng mười ki-lô-mét."
+  },
+  {
+   "cauHoi": "Bụi bay lên che mất cái gì?",
+   "luaChon": [
+    "Mặt Trời",
+    "Mặt biển",
+    "Bãi cỏ"
+   ],
+   "dung": "Mặt Trời",
+   "goiY": "Trời tối đi vì bụi che mất nguồn sáng.",
+   "khen": "Đúng rồi! Bụi che gần kín Mặt Trời nên trời tối và lạnh."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ngôi sao băng khổng lồ và chú chim nhỏ!"
+}

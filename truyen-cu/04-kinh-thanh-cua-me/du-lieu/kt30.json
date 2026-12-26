@@ -1,0 +1,412 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt30",
+ "so": 30,
+ "ten": "Trời mới đất mới",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gioan",
+   "ten": "Gioan"
+  },
+  {
+   "ma": "tiengngai",
+   "ten": "Tiếng từ ngai"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Ông Gioan thấy trời mới đất mới",
+   "nguon": "khung truyện; Kh 21,1",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy cuối cùng sáng dịu trên tay Cốm, như một ngọn đèn nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, đây là trang cuối rồi phải không?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Trang này kể điều đẹp nhất mà Chúa hứa cho mọi người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan là người theo Chúa. Ông viết lại những điều ông được thấy."
+    },
+    {
+     "ai": "gioan",
+     "ten": "Gioan",
+     "loi": "Bấy giờ tôi thấy trời mới đất mới,"
+    },
+    {
+     "ai": "gioan",
+     "ten": "Gioan",
+     "loi": "vì trời cũ đất cũ đã biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mọi sự được đổi mới, sáng tươi như buổi sáng đầu tiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Và ông còn thấy nhiều điều đẹp nữa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "gioan",
+     "ten": "Gioan",
+     "loi": "Tôi thấy trời mới đất mới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Gioan viết lại những điều ông được thấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mọi sự được đổi mới, sáng tươi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Thành Thánh",
+   "nguon": "Kh 21,2-3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông thấy Thành Thánh, là Giêrusalem mới, từ trời, từ nơi Thiên Chúa mà xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thành sẵn sàng như một cô dâu trang điểm để đón chú rể."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi ông nghe từ phía ngai có tiếng hô to:"
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Đây là nhà tạm Thiên Chúa ở cùng nhân loại."
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Người sẽ cư ngụ cùng với họ."
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Họ sẽ là dân của Người,"
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "còn chính Người sẽ là Thiên Chúa ở cùng họ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Nhà tạm là gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là nơi Chúa ở. Chúa sẽ ở cùng chúng ta mãi mãi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thành Thánh từ trời mà xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thành sẵn sàng như cô dâu trang điểm để đón chú rể."
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Thiên Chúa ở cùng nhân loại!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chúa lau khô nước mắt",
+   "nguon": "Kh 21,4-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng ấy nói tiếp những lời dịu dàng nhất."
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Thiên Chúa sẽ lau sạch nước mắt họ."
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "Sẽ không còn sự chết, cũng chẳng còn tang tóc, kêu than và đau khổ nữa,"
+    },
+    {
+     "ai": "tiengngai",
+     "ten": "Tiếng từ ngai",
+     "loi": "vì những điều cũ đã biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Đấng ngự trên ngai phán:"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Này đây Ta đổi mới mọi sự."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa lau nước mắt cho từng người luôn sao Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Chúa thương chúng ta như vậy đấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa sẽ lau sạch nước mắt họ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Này đây Ta đổi mới mọi sự."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sẽ không còn tang tóc, kêu than và đau khổ nữa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Dòng sông nước trường sinh",
+   "nguon": "Kh 22,1-2",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một thiên thần chỉ cho ông Gioan thấy một con sông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đó là sông có nước trường sinh, sáng chói như pha lê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sông chảy ra từ ngai của Thiên Chúa và của Con Chiên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở giữa quảng trường của thành, giữa hai nhánh sông, có cây Sự Sống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây sinh trái mười hai lần, mỗi tháng một lần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lá cây dùng làm thuốc chữa lành các dân."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Con Chiên là ai hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là Chúa Giêsu. Nước trường sinh nói về sự sống Người ban cho chúng ta."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sông có nước trường sinh, sáng chói như pha lê."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây Sự Sống sinh trái mười hai lần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lá cây dùng làm thuốc chữa lành các dân."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Không còn đêm tối",
+   "nguon": "Kh 22,3-5; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó sẽ không còn lời nguyền rủa nào nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các tôi tớ của Chúa sẽ được nhìn thấy tôn nhan Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sẽ không còn đêm tối nữa. Họ không cần đèn đuốc hay ánh sáng mặt trời."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vì chính Đức Chúa là Thiên Chúa sẽ chiếu sáng trên họ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chúa Nhật, cả nhà đi lễ. Về nhà, Cốm gắn trang cuối vào cuốn sách của Mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hồi Giáng sinh, trang đầu rơi ra. Giờ trang cuối đã về đúng chỗ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sách đủ trang rồi. Cảm ơn Chúa vì Lời Chúa, và vì cả nhà mình."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thấy ấm áp, như đêm hang đá Bêlem đầu tiên ấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cũng vậy. Chúa Giêsu ở cùng nhà mình mà!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang cuối được gắn vào cuốn Kinh Thánh của Mẹ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sẽ không còn đêm tối nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhà cùng đi lễ Chúa Nhật."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ông Gioan thấy trời đất ra sao?",
+   "luaChon": [
+    "Trời đất mới",
+    "Trời đất cũ",
+    "Trời đất tối"
+   ],
+   "dung": "Trời đất mới",
+   "goiY": "Con xem lại trang đầu nhé.",
+   "khen": "Giỏi quá! Ông Gioan thấy trời đất mới."
+  },
+  {
+   "cauHoi": "Chúa lau gì cho mỗi người?",
+   "luaChon": [
+    "Bàn tay",
+    "Nước mắt",
+    "Giày dép"
+   ],
+   "dung": "Nước mắt",
+   "goiY": "Con xem lại trang thứ ba nhé.",
+   "khen": "Đúng rồi! Chúa lau sạch nước mắt mọi người."
+  },
+  {
+   "cauHoi": "Ở thành mới, ai chiếu sáng?",
+   "luaChon": [
+    "Mặt trời",
+    "Đèn dầu",
+    "Chính Đức Chúa"
+   ],
+   "dung": "Chính Đức Chúa",
+   "goiY": "Con xem lại trang cuối nhé.",
+   "khen": "Đúng rồi! Chính Đức Chúa chiếu sáng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Thành thánh!"
+}

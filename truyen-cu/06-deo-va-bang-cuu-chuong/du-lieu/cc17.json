@@ -1,0 +1,436 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc17",
+ "so": 17,
+ "ten": "Đêm kịch Ba chú heo con",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay ở bưu điện, Cốm, Peppa và George mang theo một xấp vé mời màu vàng."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tối nay nhà hát của Gabby diễn kịch Ba chú heo con. Ba đứa mình đóng ba chú heo!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị ơi, em mời chín nhà hàng xóm. Nhà nào cũng có bố, mẹ và một bé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên sàn rung rinh. Bộp! Dẻo rơi ra, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đi mời xem kịch hả? Cho tớ đóng một vai với!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hai mươi bảy vé, chia đều vào chín phong bì. Mỗi phong bì mấy vé nhỉ?",
+     "phepTinh": "? × 9 = 27"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ chia lần lượt nhé: mỗi phong bì một vé, hết một vòng lại sang vòng mới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay cao su của Dẻo vươn dài tít, nhét tiếp vòng hai: mỗi phong bì thêm một vé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi vòng ba, vé cuối cùng! Hết sạch vé, phong bì nào cũng căng phồng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mỗi phong bì ba vé, có chín phong bì. Ba nhân chín bằng hai mươi bảy!",
+     "phepTinh": "3 × 9 = 27"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Bố, mẹ, bé, mỗi nhà vừa đúng ba vé. Dẻo ơi, cậu đóng vai gì?"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cậu làm cơn gió nhé! Gió của sói thổi bay nhà rơm, nhà gỗ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chín phong bì được gửi đi. Cả nhóm chạy ra ga tàu để tới nhà hát."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ga tàu đông vui. Nhà hát của Gabby ở thị trấn bên kia, phải đi tàu mới tới."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Vé đi mỗi người ba xu. Tớ đặt xu lên hai vé đầu nhé."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai vé còn lại để tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn vé, mỗi vé ba xu. Ba nhân bốn bằng mười hai xu.",
+     "phepTinh": "3 × 4 = 12"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị ơi, diễn xong thì mình về bằng gì? Đi bộ xa lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phải mua thêm vé về, mỗi người thêm ba xu. Dẻo ơi, tay dài của cậu đâu rồi?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tay cao su của Dẻo vươn dài, đặt ba xu vào hàng VỀ trên từng vé."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Bốn vé, mỗi vé giờ sáu xu. Sáu nhân bốn bằng hai mươi bốn xu!",
+     "phepTinh": "6 × 4 = 24"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi mười hai xu, về thêm mười hai xu. Gấp đôi, đúng hai mươi bốn!",
+     "phepTinh": "3 × 4 + 3 × 4 = 24"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ví tớ có đúng hai mươi bốn xu. Hết sạch luôn, nhưng đủ vé đi lẫn vé về!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tu tu! Tàu chạy xình xịch, đưa cả nhóm tới nhà hát của Gabby."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà hát nhỏ của Gabby có rèm nhung đỏ. Dưới sân khấu là ba hàng ghế trống."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Chào các cậu! Hai mươi bảy khách sắp tới. Không biết có đủ ghế không đây?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm từng ghế lâu lắm. Bên trái lối đi, mỗi hàng ba ghế, có ba hàng. Ba nhân ba bằng chín!",
+     "phepTinh": "3 × 3 = 9"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bên phải, mỗi hàng sáu ghế, cũng ba hàng. Sáu nhân ba bằng mười tám!",
+     "phepTinh": "6 × 3 = 18"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Chín thêm mười tám là hai mươi bảy ghế. Vừa khít hai mươi bảy khách!",
+     "phepTinh": "3 × 3 + 6 × 3 = 27"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn cả khối nhé: mỗi hàng chín ghế, ba hàng. Chín nhân ba cũng bằng hai mươi bảy!",
+     "phepTinh": "9 × 3 = 27"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cửa mở. Chín nhà thỏ, gấu, mèo cầm vé vàng, lần lượt ngồi kín cả ba hàng ghế."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Kín chỗ rồi! Các diễn viên vào chuẩn bị nhé, sắp kéo rèm!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Chị ơi… em lỡ mời thêm ba nhà nữa. Họ đang đứng ngoài cửa kìa!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "George! Hết sạch ghế rồi mà!"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Đừng lo! Nhà hát có một hàng ghế gấp. Bật ra là thêm chín ghế!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bố, mẹ, bé của ba nhà mới lần lượt ngồi vào hàng ghế gấp."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Kín cả chín ghế rồi! Nhà hát đầy ắp khán giả."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba hàng cũ là chín nhân ba, thêm chín ghế mới. Tất cả ba mươi sáu!",
+     "phepTinh": "9 × 3 + 9 = 36"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Giờ có bốn hàng, mỗi hàng chín ghế. Chín nhân bốn bằng ba mươi sáu!",
+     "phepTinh": "9 × 4 = 36"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rèm mở, kịch bắt đầu! Nhưng cái quạt làm gió của sân khấu hỏng mất rồi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ làm cơn gió! Tay cao su của tớ quay như chong chóng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vù vù! Dẻo quay tay mạnh quá. Cả khán giả bay vèo lên, xoay tròn, rồi rơi đúng về ghế mình."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ối, chóng mặt quá! May mà ai cũng về đúng ghế. Vẫn chín nhân bốn bằng ba mươi sáu!",
+     "phepTinh": "9 × 4 = 36"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Cơn gió mạnh nhất thế giới! Khán giả cười nghiêng ngả kìa."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà gạch của ba chú heo đứng vững. Sói Gabby thổi mãi không đổ, khán giả reo hò."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Chín phong bì, bốn vé tàu, ba mươi sáu ghế. Hôm nay toàn số ba, sáu, chín!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, đếm theo hàng, theo nhóm rồi nhân, nhanh hơn đếm từng cái nhiều!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cảm ơn cơn gió Dẻo! Mai diễn nữa nhé, nhưng quay tay nhẹ thôi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tớ về vở ô li đây. Hẹn gặp ở buổi diễn sau!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khán giả thỏ, gấu, mèo vỗ tay mãi. Gabby kéo rèm, đêm kịch khép lại."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có chín phong bì, mỗi phong bì ba vé. Tất cả mấy vé?",
+   "luaChon": [
+    "27",
+    "9",
+    "30"
+   ],
+   "dung": "27",
+   "goiY": "Ba nhân chín.",
+   "khen": "Giỏi lắm! Ba nhân chín bằng hai mươi bảy."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 6 × 4 = ?",
+   "luaChon": [
+    "23",
+    "24",
+    "30"
+   ],
+   "dung": "24",
+   "goiY": "Lấy sáu, bốn lần.",
+   "khen": "Đúng rồi! Sáu nhân bốn bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 9 × ? = 36",
+   "luaChon": [
+    "4",
+    "3",
+    "5"
+   ],
+   "dung": "4",
+   "goiY": "Lấy chín mấy lần thì được ba mươi sáu?",
+   "khen": "Đúng! Chín nhân bốn bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 3 × 4  ?  3 × 5",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "3 × 4 = 12. Còn 3 × 5?",
+   "khen": "Đúng rồi! 12 < 15."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 18?",
+   "luaChon": [
+    "6 × 3",
+    "6 × 2",
+    "6 × 4"
+   ],
+   "dung": "6 × 3",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Sáu nhân ba bằng mười tám."
+  },
+  {
+   "cauHoi": "Đếm thêm chín: số tiếp theo là? 9, 18, ?",
+   "luaChon": [
+    "27",
+    "28",
+    "36"
+   ],
+   "dung": "27",
+   "goiY": "Lấy số cuối cộng thêm chín.",
+   "khen": "Đúng rồi! Chín nhân ba bằng hai mươi bảy."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 3 + 3 + 3",
+   "luaChon": [
+    "3 × 4",
+    "3 × 2",
+    "3 × 3"
+   ],
+   "dung": "3 × 3",
+   "goiY": "Có mấy số ba cộng với nhau?",
+   "khen": "Đúng rồi! Lấy ba, ba lần. Ba nhân ba bằng chín."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 6 × 6 = 37",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại sáu nhân sáu xem nào.",
+   "khen": "Đúng là sai rồi! 6 × 6 = 36. Sáu nhân sáu bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Có sáu hàng ghế, mỗi hàng chín ghế. Tất cả mấy ghế?",
+   "luaChon": [
+    "54",
+    "63",
+    "6"
+   ],
+   "dung": "54",
+   "goiY": "Chín nhân sáu.",
+   "khen": "Giỏi lắm! Chín nhân sáu bằng năm mươi tư."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 42",
+   "luaChon": [
+    "6",
+    "7",
+    "8"
+   ],
+   "dung": "7",
+   "goiY": "Lấy sáu mấy lần thì được bốn mươi hai?",
+   "khen": "Đúng! Sáu nhân bảy bằng bốn mươi hai."
+  }
+ ]
+}

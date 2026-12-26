@@ -1,0 +1,450 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt13",
+ "so": 13,
+ "ten": "Ngôn sứ Êlia",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "bagoa",
+   "ten": "Bà goá"
+  },
+  {
+   "ma": "elia",
+   "ten": "Êlia"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienthan",
+   "ten": "Thiên thần"
+  },
+  {
+   "ma": "elisa",
+   "ten": "Êlisa"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Chim quạ nuôi ông",
+   "nguon": "khung truyện; 1 V 17,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy hôm nay cháy xém ở mép, như vừa hơ gần lửa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, trang này có mùi khói nhè nhẹ!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay mình đọc về ngôn sứ Êlia, người nói thay lời Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia nói với vua Akháp: sắp tới sẽ chẳng có mưa, cũng chẳng có sương."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi hãy ẩn mình bên suối Cơrít. Ngươi sẽ uống nước suối."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đã truyền cho quạ nuôi ngươi ở đấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chiều, quạ mang bánh và thịt đến cho ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng trời mãi không mưa, nên một ngày kia suối cạn khô."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chiều, quạ mang bánh và thịt đến cho ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trời không mưa, nên suối cạn khô."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi sẽ uống nước suối."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Bà goá ở Xarépta",
+   "nguon": "1 V 17,8-16",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa bảo Êlia đến thành Xarépta, nơi có một bà goá sẽ nuôi ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở cổng thành, ông gặp bà đang lượm củi. Ông xin bà chút nước uống và miếng bánh."
+    },
+    {
+     "ai": "bagoa",
+     "ten": "Bà goá",
+     "loi": "Tôi chỉ còn nắm bột trong hũ và chút dầu trong vò."
+    },
+    {
+     "ai": "bagoa",
+     "ten": "Bà goá",
+     "loi": "Tôi đang lượm củi về nấu bữa cuối cho mẹ con tôi."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Bà đừng sợ. Bà cứ làm cho tôi một chiếc bánh nhỏ trước."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Đức Chúa phán: hũ bột sẽ không vơi, vò dầu sẽ chẳng cạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà đi và làm đúng như lời ông nói."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thế là mẹ con bà và Êlia có đủ ăn lâu ngày. Hũ bột không vơi, vò dầu chẳng cạn."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Bà chỉ còn chút xíu mà vẫn chia cho Êlia. Bà tốt bụng quá!"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Bà tin lời Chúa, nên Chúa chăm sóc bà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "bagoa",
+     "ten": "Bà goá",
+     "loi": "Tôi chỉ còn nắm bột trong hũ và chút dầu trong vò."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Hũ bột sẽ không vơi, vò dầu sẽ chẳng cạn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở cổng thành, ông gặp bà đang lượm củi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lửa trên núi Cácmen",
+   "nguon": "1 V 18,19-24.30-39.44-45",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen tụ họp trên núi Cácmen, cùng các ngôn sứ của thần Baan."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều người đang lưỡng lự, nửa theo Chúa, nửa theo thần Baan."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Nếu Đức Chúa là Thiên Chúa, hãy theo Người."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Vị thần nào đáp lại bằng lửa, vị ấy chính là Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ngôn sứ Baan kêu cầu từ sáng đến trưa. Chẳng có tiếng nào đáp lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến lượt Êlia. Ông xây bàn thờ bằng mười hai phiến đá, rồi đào rãnh quanh bàn thờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông cho đổ nước lên củi và lễ vật ba lần, nước chảy tràn cả rãnh."
+    },
+    {
+     "ai": "elia",
+     "ten": "Êlia",
+     "loi": "Lạy Đức Chúa, xin đáp lời con, để dân này nhận biết Ngài là Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lửa của Đức Chúa ập xuống! Lửa thiêu lễ vật, củi, đá, và hút cạn cả nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả dân phủ phục sát đất: Đức Chúa quả là Thiên Chúa! Rồi mưa lớn đổ xuống."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia xây bàn thờ bằng mười hai phiến đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lửa của Đức Chúa ập xuống thiêu lễ vật."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây nhỏ bay lên từ biển, rồi mưa lớn đổ xuống."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tiếng gió hiu hiu",
+   "nguon": "1 V 19,1-13",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia nghe có người doạ hại ông, nên sợ và chạy vào hoang địa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mệt lả, ông nằm xuống ngủ dưới một gốc cây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một thiên thần chạm vào người ông."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Thiên thần",
+     "loi": "Dậy mà ăn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phía đầu ông có một chiếc bánh nướng và một hũ nước. Ông ăn uống rồi lại nằm xuống."
+    },
+    {
+     "ai": "thienthan",
+     "ten": "Thiên thần",
+     "loi": "Dậy mà ăn, vì ngươi còn phải đi đường xa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhờ bánh ấy, ông đi suốt bốn mươi ngày bốn mươi đêm, tới Khôrếp, núi của Thiên Chúa."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy ra ngoài, đứng trên núi trước mặt Đức Chúa. Kìa Đức Chúa đang đi qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió to xẻ núi, rồi động đất, rồi lửa. Nhưng Đức Chúa không ở trong những điều ấy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau lửa có tiếng gió hiu hiu. Êlia lấy áo choàng che mặt, rồi bước ra."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienthan",
+     "ten": "Thiên thần",
+     "loi": "Dậy mà ăn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phía đầu ông có một chiếc bánh nướng và một hũ nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau lửa có tiếng gió hiu hiu."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cỗ xe lửa",
+   "nguon": "2 V 2,1-12; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến ngày Thiên Chúa đem Êlia lên trời, ông cùng người học trò là Êlisa lên đường."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mấy lần Êlia bảo Êlisa ở lại, nhưng Êlisa nhất định không rời thầy."
+    },
+    {
+     "ai": "elisa",
+     "ten": "Êlisa",
+     "loi": "Có Đức Chúa hằng sống, con xin thề sẽ không bỏ thầy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến bờ sông Giođan, Êlia cuộn áo choàng lại, đập xuống nước. Nước rẽ ra, hai thầy trò đi qua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một cỗ xe đỏ như lửa và những con ngựa đỏ như lửa tách hai người ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia lên trời trong cơn gió lốc. Êlisa kêu lên: Cha ơi, cha ơi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Êlia nghe Chúa trong tiếng gió hiu hiu. Sao Chúa không nói to hơn hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chúa nói nhẹ nhàng. Khi lòng mình yên lặng, mình mới nghe được."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin cho con biết lắng nghe Chúa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sau có vẽ một con cá thật to! Mình đọc tiếp nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ xe lửa và ngựa lửa tách hai thầy trò ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia đập áo choàng xuống nước, nước rẽ ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Êlia lên trời trong cơn gió lốc."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chim quạ mang gì cho Êlia?",
+   "luaChon": [
+    "Cá và tôm",
+    "Kẹo và sữa",
+    "Bánh và thịt"
+   ],
+   "dung": "Bánh và thịt",
+   "goiY": "Sáng chiều, quạ mang đồ ăn đến bên suối.",
+   "khen": "Đúng rồi! Quạ mang bánh và thịt."
+  },
+  {
+   "cauHoi": "Hũ bột của bà goá thế nào?",
+   "luaChon": [
+    "Không vơi",
+    "Bị vỡ",
+    "Đầy sâu"
+   ],
+   "dung": "Không vơi",
+   "goiY": "Êlia nói: hũ bột và vò dầu sẽ không hết.",
+   "khen": "Giỏi quá! Hũ bột không vơi."
+  },
+  {
+   "cauHoi": "Êlia nghe Chúa trong tiếng gì?",
+   "luaChon": [
+    "Tiếng sấm to",
+    "Tiếng gió hiu hiu",
+    "Tiếng động đất"
+   ],
+   "dung": "Tiếng gió hiu hiu",
+   "goiY": "Sau gió, động đất và lửa, có một tiếng rất nhẹ.",
+   "khen": "Chính xác! Chúa ở trong tiếng gió hiu hiu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Núi Cácmen!"
+}

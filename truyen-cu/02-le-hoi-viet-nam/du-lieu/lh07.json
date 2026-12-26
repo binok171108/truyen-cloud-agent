@@ -1,0 +1,518 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh07",
+ "so": 7,
+ "ten": "Lễ Phục Sinh",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng Chủ nhật 28 tháng 3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng Chủ nhật 28 tháng 3, nắng xuân ấm áp chiếu vào nhà."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ôi, Mẹ có một rổ trứng đủ màu sắc kìa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay là Lễ Phục Sinh đấy con."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đây là ngày những người theo đạo Kitô mừng Chúa Giêsu sống lại."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mỗi năm Lễ Phục Sinh rơi vào một ngày khác nhau, nhưng bao giờ cũng là ngày Chủ nhật."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, sao lại có trứng tô màu ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vì quả trứng là biểu tượng của sự sống mới. Từ quả trứng sẽ nở ra một chú gà con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống như hạt thông nảy mầm thành cây vậy!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hay quá! Cốm cũng muốn tô trứng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trong rổ có năm quả trứng đẹp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông có thêm lá mới rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ đặt rổ trứng lên bàn nhé."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cốm tô trứng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba luộc trứng, còn Cốm bày màu vẽ và cọ ra bàn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm muốn tô trứng màu gì nào?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ tô màu hồng, màu xanh và màu vàng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm tô những đường sọc hồng, rồi vẽ thêm những làn sóng xanh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quả trứng nào cũng đẹp như viên ngọc!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mỗi quả trứng một vẻ, cũng như mỗi bạn nhỏ một vẻ riêng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm sẽ mang trứng ra công viên chơi với các bạn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hay lắm! Con đi chơi trò săn trứng với các bạn nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn chén màu thơm mùi sơn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bàn đầy màu sắc quá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trứng sọc hồng xinh ghê!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Công viên mùa xuân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Công viên rực rỡ hoa anh đào, các bạn đã đến đông đủ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chào Cốm! Hôm nay tụi mình chơi trò săn trứng nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trứng giấu ở đâu vậy? Mình háo hức quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở châu Âu, người ta kể rằng chú thỏ Phục Sinh sẽ mang trứng đến cho các bạn nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thỏ con và quả trứng đều là dấu hiệu báo mùa xuân đã về."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chú thỏ bông này dễ thương ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Để mình đi giấu trứng nhé! Mọi người nhắm mắt lại nào."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba... mười! Mở mắt ra thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tai thỏ mềm như bông!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rổ này để đựng trứng tìm được."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bụi hoa thơm quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Săn trứng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm cúi xuống, khẽ vạch từng chiếc lá trong bụi hoa hồng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tìm thấy rồi! Có một quả trứng xanh nằm dưới lá!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình cũng thấy một quả trứng vàng cạnh bụi hoa này!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hu hu, mình vẫn chưa tìm được quả nào cả."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nobita ơi, nhìn xuống chân cậu kìa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một quả trứng màu cam nằm ngay trước mũi giày của Nobita."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "A, thấy rồi! Mình tìm được rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chú gà con lông vàng cũng lon ton chạy đến xem."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gà con kêu chiếp chiếp!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trứng được giấu dưới bụi hoa."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bụi hoa vàng thơm ngát."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chia trứng cho bạn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian tìm được nhiều trứng nhất, tận năm quả!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mình chỉ tìm được có một quả thôi à?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Mình chia cho cậu hai quả nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thật hả? Cảm ơn Jaian nhiều lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cũng mang trứng tô màu chia cho các bạn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Biết chia sẻ với nhau thì ai cũng vui hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Phục Sinh là ngày vui, mọi người được ở bên nhau!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm cười vang khắp công viên."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Rổ trứng của mình đó!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Quả trứng tím này là của mình."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trứng hồng chấm trắng xinh quá!"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Mầm xanh sự sống mới",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều hôm đó, Cốm ngồi ngắm cây thông con bên cửa sổ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông có thêm lá xanh mới rồi kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mùa xuân đến, cây nào cũng đâm chồi nảy lộc."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ gieo mấy hạt đậu vào vỏ trứng này nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, vỏ trứng biến thành chậu cây xinh xinh!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Quả trứng và mầm cây đều là sự sống mới đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn mầm cây xanh, Cốm thấy vui ơi là vui."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thông con cao thêm một tầng lá rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mầm đậu có hai chiếc lá nhỏ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nắng xuân chiếu qua cửa sổ."
+    }
+   ]
+  },
+  {
+   "trang": 7,
+   "noi": "Sổ Ngày Vui buổi tối",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm nằm trên giường nhớ lại một ngày thật vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay Cốm nhớ nhất điều gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhớ nhất lúc cả nhóm chia trứng cho nhau."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ vui vì Cốm đã biết chia sẻ với bạn bè."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm vẽ một quả trứng tô màu vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông của Cốm lại lớn thêm rồi đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài hôm nữa là ngày Cá tháng Tư, ngày 1 tháng 4!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai quả trứng còn lại đây."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cây thông con đã có hai tầng lá."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Quả trứng là biểu tượng của điều gì?",
+   "luaChon": [
+    "Sự sống mới",
+    "Cơn mưa to",
+    "Ngày tựu trường"
+   ],
+   "dung": "Sự sống mới",
+   "goiY": "Mẹ nói từ quả trứng sẽ nở ra một chú gà con, giống như hạt thông nảy mầm thành cây.",
+   "khen": "Đúng rồi! Quả trứng là biểu tượng của sự sống mới."
+  },
+  {
+   "cauHoi": "Jaian làm gì với số trứng của mình?",
+   "luaChon": [
+    "Chia cho Nobita",
+    "Giữ một mình",
+    "Giấu đi hết"
+   ],
+   "dung": "Chia cho Nobita",
+   "goiY": "Jaian tìm được năm quả, còn Nobita chỉ có một quả. Jaian đã nói gì với Nobita?",
+   "khen": "Giỏi quá! Jaian chia trứng cho Nobita, ai cũng vui."
+  },
+  {
+   "cauHoi": "Lễ Phục Sinh luôn rơi vào ngày nào trong tuần?",
+   "luaChon": [
+    "Chủ nhật",
+    "Thứ Hai",
+    "Thứ Sáu"
+   ],
+   "dung": "Chủ nhật",
+   "goiY": "Nhớ câu đầu truyện: sáng hôm ấy là ngày gì trong tuần? Mẹ bảo năm nào cũng đúng ngày đó.",
+   "khen": "Đúng rồi! Lễ Phục Sinh luôn vào ngày Chủ nhật."
+  }
+ ],
+ "cauKet": "Phố Doraemon có thêm: rổ trứng Phục Sinh!"
+}

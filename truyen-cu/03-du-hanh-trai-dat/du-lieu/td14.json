@@ -1,0 +1,585 @@
+{
+ "truyen": "traidat",
+ "chuong": "td14",
+ "so": 14,
+ "ten": "Pangaea và đại tuyệt chủng",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 300 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian dừng giữa một vùng đất rộng và khô. Đồng hồ chỉ: cách đây khoảng ba trăm triệu năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mặt đất này có đứng yên mãi không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không đâu, Cốm. Vỏ Trái Đất chia thành những mảng khổng lồ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cậu xem mô hình tớ mang theo đây."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mảng khổng lồ á? Chúng đứng yên hay đi hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chúng trôi rất chậm. Mỗi năm chỉ vài xăng-ti-mét, bằng tốc độ móng tay mọc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Móng tay tớ mọc chậm rì! Vậy mà đất cũng đi như thế sao?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy cây cối và núi đồi trên mảng đất cũng trôi theo hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy! Trôi hàng triệu năm, đất liền sẽ đổi khác rất nhiều."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mảng đất trôi chậm như móng tay mọc."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Máy thời gian của tụi mình đứng vững lắm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Đất cũng biết đi dạo!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Siêu lục địa Pangaea",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon lấy từ túi thần kỳ ra một tấm bản đồ xếp hình thật đẹp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là bản đồ ghép các lục địa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khoảng ba trăm triệu năm trước, mọi vùng đất dồn lại thành một khối khổng lồ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Giống bộ xếp hình chưa tháo ra miếng nào ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khối đất ấy tên là Pangaea, đọc là Pan-gê-a, nghĩa là toàn bộ đất liền."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nam Mỹ nằm sát châu Phi nè! Hai miếng khớp nhau luôn!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Giỏi quá, Cốm! Các nhà khoa học cũng nhận ra điều đó nhờ hình dạng bờ biển của hai châu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Vậy xung quanh khối đất chỉ có một vùng biển rất to thôi hả?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ừ, một đại dương mênh mông bao quanh cả khối đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên khối đất khổng lồ ấy có nhiều bạn lạ. Một bạn có chiếc buồm lớn trên lưng đang bò qua."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Dimetrodon, sống vào đầu kỷ Permi. Bạn ấy không phải khủng long đâu, Cốm ạ. Khủng long chưa ra đời."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chiếc buồm để làm gì vậy hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ buồm giúp bạn ấy sưởi nắng cho ấm, hoặc toả bớt nóng khi trời quá nóng, Nobita ạ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Các mảnh ghép khít với nhau!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Pangaea là một khối đất to đùng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ muốn ghép thử từng mảnh quá!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chiếc buồm lớn như tấm quạt trên lưng bạn ấy."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Cách đây khoảng 252 triệu năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới cách đây khoảng hai trăm năm mươi hai triệu năm. Bầu trời đỏ nâu, đầy khói tro."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhiều núi lửa đang phun lửa kìa! Cả mặt đất rực đỏ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ở vùng Siberia, nhiều khe nứt phun dung nham và khí rất lâu, có thể hàng trăm nghìn năm, Sao Ước ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ khói tro che bớt nắng, rồi khí làm Trái Đất nóng lên, biển thiếu ôxy và nước biển chua dần."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ối! Vậy các bạn thú, các bạn cá có sao không hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là lần tuyệt chủng lớn nhất lịch sử. Khoảng chín phần mười số loài ở biển biến mất, trên cạn cũng mất rất nhiều bạn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Buồn quá! Có bạn nào sống sót không hả Doraemon?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có chứ! Một bạn to cỡ con lợn, có hai chiếc nanh, bước ra từ đám khói."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đây là Lystrosaurus. Bạn ấy sống sót, rồi lan rộng khắp nơi. Từ những bạn sống sót, một thế giới mới sẽ bắt đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi lửa phun khói tro đen kịt cả bầu trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy sống sót giỏi quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cả bầu trời đỏ rực!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Khối đất nứt ra",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thời gian trôi đi rất lâu. Khoảng hai trăm triệu năm trước, khối đất khổng lồ bắt đầu nứt ra."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nứt ra á? Doraemon ơi, mình có bị rơi xuống khe không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng lo, Nobita. Đất nứt rất chậm, mà mình lại đứng trong bong bóng an toàn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cậu nhìn bản đồ này nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, các mảnh đất đang tách nhau ra dần dần kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khe nứt rộng dần, nước biển tràn vào, thành những đại dương mới."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giống chiếc bánh quy bị bẻ ra, nhưng chậm hơn nhiều! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi mảnh trôi theo một hướng riêng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cuối cùng, chúng thành những lục địa như ngày nay."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy là tụi mình đang đứng trên một mảnh đất đi dạo! Hay quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhìn các lục địa tách ra nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang đi dạo trên đất đây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Đại dương mới ra đời!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hai mảng đất va nhau",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các mảnh đất lúc trôi đi, lúc lại va vào nhau. Doraemon bày ra một mô hình khác."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hai mảng đất đẩy vào nhau, chỗ gặp nhau bị đội lên cao thành núi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy núi cao cũng nhờ đất va nhau sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Phải đó! Dãy Himalaya cao nhất thế giới được đội lên như thế."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mảng Ấn Độ húc vào mảng châu Á, cách đây khoảng năm mươi triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Húc nhau cơ à? Chắc là húc chậm lắm nhỉ!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chậm lắm, nhưng sức đẩy rất mạnh vì mảng đất rất nặng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Núi vẫn còn cao thêm một chút mỗi năm đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn khi hai mảng đất cọ vào nhau mạnh thì sao hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc đó mặt đất có thể rung lên, gọi là động đất. Mình sẽ tìm hiểu kỹ hơn sau nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hai mảng đất đẩy nhau thành núi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Núi cao là nhờ đất đẩy nhau!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Núi cao thật là cao!"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Dãy núi dưới đáy biển",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon bấm nút. Bong bóng an toàn chở cả nhóm lặn sâu xuống đáy đại dương."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ kìa! Dưới đáy biển cũng có núi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi! Ở đây, hai mảng đất không va vào nhau mà tách xa nhau ra."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá nóng chảy bên dưới trào lên khe hở, rồi nguội lại thành đá mới."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá mới chồng lên dần dần, thành một dãy núi dài dưới biển."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dãy núi này dài cỡ nào hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dài nhất Trái Đất luôn! Nó chạy vòng quanh các đại dương, như đường may trên quả bóng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có ngọn núi dưới biển nào nhô lên khỏi mặt nước không, Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có chứ! Đảo Iceland, đọc là Ai-xơ-len, là một khúc của dãy núi ấy nhô lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy mà tớ cứ tưởng núi chỉ có trên đất liền thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đá mới trồi lên giữa hai mảng đất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Núi dưới biển to quá trời!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Núi lặn dưới nước!"
+    }
+   ],
+   "phim": [
+    "phim/ep11-sieu-luc-dia-pangaea.mp4"
+   ]
+  },
+  {
+   "trang": 7,
+   "noi": "Bản đồ ngày nay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Qua rất nhiều triệu năm, các mảnh đất trôi tới chỗ như ngày nay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bây giờ đất liền còn đang trôi không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn chứ! Các mảng đất vẫn trôi, nhưng chậm tới mức mình không nhận ra."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nếu chờ thêm thật nhiều triệu năm nữa, bản đồ sẽ khác đi phải không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Rất có thể! Bản đồ Trái Đất luôn đổi thay, rất, rất chậm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nhớ ghi bài vào vở nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Các lục địa trôi rất chậm, mỗi năm chỉ vài xăng-ti-mét."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Xong rồi! Chuyến sau mình đi đâu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chặng sau, mình sẽ gặp những chú khủng long đầu tiên. Cả nhóm chuẩn bị nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thử ghép các lục địa lại nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi bài đầy đủ nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Bản đồ đổi thay mãi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khoảng 252 triệu năm trước đã xảy ra chuyện gì?",
+   "luaChon": [
+    "Đại tuyệt chủng",
+    "Băng tan nhanh",
+    "Người ra đời"
+   ],
+   "dung": "Đại tuyệt chủng",
+   "goiY": "Nhiều núi lửa phun khói tro mù mịt.",
+   "khen": "Giỏi quá! Đó là lần tuyệt chủng lớn nhất lịch sử, mất khoảng chín phần mười số loài ở biển."
+  },
+  {
+   "cauHoi": "Siêu lục địa cổ xưa tên là gì?",
+   "luaChon": [
+    "Pangaea",
+    "Atlantis",
+    "Hoa Lư"
+   ],
+   "dung": "Pangaea",
+   "goiY": "Tên có nghĩa là toàn bộ đất liền.",
+   "khen": "Đúng rồi! Siêu lục địa tên là Pangaea."
+  },
+  {
+   "cauHoi": "Hai mảng đất va nhau thì có thể tạo ra gì?",
+   "luaChon": [
+    "Núi cao",
+    "Cầu vồng",
+    "Bãi cát"
+   ],
+   "dung": "Núi cao",
+   "goiY": "Doraemon cho xem mô hình đẩy đất lên.",
+   "khen": "Giỏi lắm! Đất va nhau đội lên thành núi."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lục địa trôi!"
+}

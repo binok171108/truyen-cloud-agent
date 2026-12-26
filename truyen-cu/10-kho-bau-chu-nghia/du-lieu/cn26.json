@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn26",
+ "so": 26,
+ "ten": "Ngựa Quen Đường Cũ",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Ngựa quen đường cũ': giữ mãi thói quen cũ (thường là chưa tốt), khó bỏ. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào (CHƯA mở lại, người soát mở đọc). Truyện dạy thay thói quen cũ bằng thói quen tốt hơn, không chê Pixie.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "pixie",
+   "ten": "Pixie Pup"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cổng Vườn Cún",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi sáu rơi xuống cổng Vườn Cún."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pixie Pup ngậm đôi dép bông, gặm nhẹ từng góc."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Lại là dép của tớ! Dép nào cũng xơ hết rồi."
+    },
+    {
+     "ai": "pixie",
+     "ten": "Pixie Pup",
+     "loi": "Gâu! Tớ quen gặm dép mất rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm dưới giỏ dép kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình giúp Pixie nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Dép bông của tớ đó."
+    },
+    {
+     "ai": "pixie",
+     "ten": "Pixie Pup",
+     "loi": "Gâu gâu!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Thói quen gặm dép",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pixie ngồi cạnh giỏ dép, mắt nhìn đôi dép bông."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ đã nhắc Pixie nhiều lần mà cún vẫn quên."
+    },
+    {
+     "ai": "pixie",
+     "ten": "Pixie Pup",
+     "loi": "Gâu... Dép mềm thích quá mà."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Có khúc gặm trong giỏ nè!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thay dép bằng khúc gặm nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm đưa khúc gặm cho Pixie!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khúc gặm của Pixie."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đưa khúc gặm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có hai món: đôi dép bông và khúc gặm hình xương."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đưa khúc gặm tới miệng Pixie. Đôi dép được cất lên giỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pixie gặm khúc gặm, đuôi vẫy tít. Dép nguyên lành."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bên giỏ dép sáng lên."
+    },
+    {
+     "ai": "pixie",
+     "ten": "Pixie Pup",
+     "loi": "Gâu! Khúc gặm vui hơn dép nhiều!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cảm ơn Cốm! Dép của tớ nguyên rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pixie gặm vui quá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo khúc gặm tới miệng Pixie nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Dép để Pixie gặm sao? Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chọn món dành riêng cho cún."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Pixie gặm vui rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thói quen mới tốt hơn",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Ngựa quen đường cũ. Thói quen cũ khó bỏ lắm."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Vậy làm sao để bỏ ạ?"
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Đừng la mắng. Hãy thay bằng một thói quen tốt hơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu hay cắn móng tay. Cháu sẽ cầm quả bóng nhỏ thay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thay từng chút một nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ cất dép lên giỏ mỗi tối!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Thay thói quen tốt hơn."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ cất dép gọn!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi sáu mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi sáu hạt đã về. Còn bốn hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết thay thói quen, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới quầy bánh đảo Ngon Miệng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mươi sáu lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi sáu hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sắp đủ hạt rồi!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Ngựa ___ đường ___",
+     "oTrong": [
+      {
+       "the": [
+        "lạ",
+        "quen",
+        "chạy"
+       ],
+       "dung": "quen"
+      },
+      {
+       "the": [
+        "mới",
+        "dài",
+        "cũ"
+       ],
+       "dung": "cũ"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Ngựa đã quen đường nào?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Pixie hay gặm gì?",
+   "luaChon": [
+    "Đôi dép",
+    "Quả táo",
+    "Cái bàn"
+   ],
+   "dung": "Đôi dép",
+   "goiY": "Doozie nói gì về dép?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Bỏ thói quen xấu bằng cách nào?",
+   "luaChon": [
+    "Thay thói quen tốt",
+    "Mặc kệ",
+    "La mắng"
+   ],
+   "dung": "Thay thói quen tốt",
+   "goiY": "Bác Cú dặn gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Ngựa quen đường cũ!"
+}

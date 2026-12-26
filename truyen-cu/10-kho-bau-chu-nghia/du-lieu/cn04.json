@@ -1,0 +1,387 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn04",
+ "so": 4,
+ "ten": "Đẽo Cày Giữa Đường",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Đẽo cày giữa đường': nghe ai góp ý cũng theo thì việc hỏng; nên tự nghĩ rồi chọn ý hợp lý. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc). Không ai bị chê.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "tanaka",
+   "ten": "Bác Tanaka"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân quán mì Bác Tanaka",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ tư rơi xuống sân quán mì của Bác Tanaka."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác đang đẽo một cái cày gỗ mới."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bác ơi, cán cày dài hơn đi, cho oai!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ừ, bác đẽo dài hơn nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cái cày thay đổi hoài kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xem kỹ nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Cái cày này của bác đó."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bác làm cày cho cả xóm."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cái cày méo xệch",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Suneo chạy tới, nhìn cái cày rồi chê."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Dài quá! Phải ngắn lại mới đẹp!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ừ, bác gọt ngắn lại vậy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai góp ý, bác cũng nghe theo. Cái cày méo xệch."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đẽo cày giữa đường thì không xong đâu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác ơi, mình tự nghĩ thử nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nghe góp ý rồi tự nghĩ."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ chỉ muốn cày đẹp thôi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chọn ý hợp lý",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn bong bóng ý kiến bay quanh cái cày."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Có ý hợp lý, có ý nghe là lạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm chạm hai ý hợp lý. Hai bong bóng sáng lên."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bào nhẵn cán, gọt vừa tay. Bác hiểu rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cái cày thẳng thớn. Hạt giống lăn ra khỏi khúc gỗ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nghe góp ý rồi tự nghĩ. Giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đôi đũa thì không cày được!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Cái cày này vừa tay rồi."
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "pick",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chạm hai ý hợp lý nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Ý này lạ quá. Thử ý khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Cán nhẵn thì cầm êm tay."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Đúng hai ý hợp lý rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Nghe bạn nói hết",
+   "loi": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nghe bạn nói hết rồi mới trả lời nhé."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ kể về cái diều của tớ, dài lắm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ nghe cậu nói hết rồi mới trả lời."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Hay quá, cậu nghe tớ thật kỹ!"
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nghe kỹ, rồi tự nghĩ. Hai việc nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình cùng nghe bạn nói hết nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Nghe hết rồi hẵng trả lời."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ kể tiếp nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghép câu, hạt về sách",
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ bốn mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốn hạt đã về. Còn hai mươi sáu hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm nghe rồi còn tự nghĩ nữa đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới ngôi làng đá chân Ngũ Hành Sơn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có bốn lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Bốn hạt đã về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn hai mươi sáu hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Đẽo cày giữa ___",
+     "oTrong": [
+      {
+       "the": [
+        "đường",
+        "nhà",
+        "chợ"
+       ],
+       "dung": "đường"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Bác đẽo cày ở nơi nào?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Nghe góp ý xong, Cốm làm gì?",
+   "luaChon": [
+    "Tự nghĩ rồi chọn",
+    "Theo mọi người",
+    "Bỏ đi"
+   ],
+   "dung": "Tự nghĩ rồi chọn",
+   "goiY": "Cốm chọn ý nào hợp lý?",
+   "khen": "Đúng rồi! Tự nghĩ nữa."
+  },
+  {
+   "cauHoi": "Cốm chọn ý nào?",
+   "luaChon": [
+    "Bào nhẵn cán",
+    "Đẽo đôi đũa",
+    "Làm cái bút"
+   ],
+   "dung": "Bào nhẵn cán",
+   "goiY": "Ý nào giúp cày dễ cầm?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Đẽo cày giữa đường!"
+}

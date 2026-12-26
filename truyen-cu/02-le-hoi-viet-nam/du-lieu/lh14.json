@@ -1,0 +1,401 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh14",
+ "so": 14,
+ "ten": "Sinh nhật Cốm",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng sinh nhật",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 29 tháng 5, Cốm vừa mở mắt đã thấy bóng bay khắp phòng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chào buổi sáng! Phòng mình đầy bóng bay luôn này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, hôm nay là sinh nhật của Cốm!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sinh nhật là gì thế, Cốm ơi?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Là ngày Cốm được sinh ra đó, Sao Ước!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cứ mỗi năm đến ngày này, con lại lớn thêm một tuổi."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hôm nay cả nhà sẽ tổ chức một bữa tiệc nhỏ cho con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông nhỏ cũng lớn thêm rồi này!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoan hô! Cốm đi giúp Mẹ chuẩn bị nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bóng bay nhiều màu quá!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tấm thiệp Ba Mẹ viết tặng con đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt thông đã lớn thành cây non rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mẹ làm bánh kem",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong bếp, Mẹ đang làm bánh kem sinh nhật cho Cốm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ đánh kem màu hồng thật bông, thật mịn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm nhặt những quả dâu đỏ xinh nhất ra đĩa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chẳng mấy chốc, chiếc bánh kem hai tầng phủ kem hồng đã hoàn thành."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cho tớ nếm thử một chút kem thôi nha!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Chưa được đâu. Phải đợi cả nhà đông đủ đã."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hu hu, thôi tớ chờ vậy!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Tối nay con sẽ thổi nến và ước một điều ước nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Kem hồng thơm mùi sữa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Sáu quả dâu đỏ mọng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chiếc bánh to như một toà lâu đài!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Dây cờ và chiếc bánh nghiêng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba treo những dây cờ đủ màu sắc khắp phòng khách."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đẹp quá! Cốm đội mũ sinh nhật lên nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ bưng chiếc bánh kem ra, đặt lên giữa bàn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh to ghê! Để tớ bay lên xem cho rõ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vút! Đuôi của Sao Ước quét ngang qua mép bàn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ối! Tớ làm bánh bị nghiêng mất rồi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Không sao đâu. Cả nhà mình cùng sửa lại nhé."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm giữ chặt đĩa giúp Ba, Ba sẽ phết lại kem cho mịn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiếc bánh kem lại tròn trịa và xinh đẹp như lúc đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mũ hồng có quả bông vàng trên chóp!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mũ xanh sọc trắng đẹp nè!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bàn trải khăn hồng cho bữa tiệc đó."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thổi nến, ước một điều ước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba tắt đèn, chiếc bánh kem lung linh trong ánh nến."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nào, cả nhà cùng hát chúc mừng sinh nhật!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chúc mừng sinh nhật Cốm yêu của Ba Mẹ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tớ hát to nhất nhà luôn!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm nhắm mắt lại, thầm ước một điều ước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Điều ước này Cốm sẽ giữ bí mật trong lòng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phù! Cốm thổi một hơi, tắt hết những ngọn nến."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoan hô! Cả nhà vỗ tay nào!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cảm ơn cả nhà ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bánh thơm mùi sữa, thích ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mũ sinh nhật của Cốm nè!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chiếc mũ xanh này là của Ba."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mở quà và lời cảm ơn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ trao cho Cốm một hộp quà thắt nơ xinh xắn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm mở quà nhé! Hồi hộp quá đi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Là một cuốn sách tranh có hình ngôi sao!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba Mẹ chọn cuốn sách này để tối nào Cốm cũng được đọc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm cảm ơn Ba Mẹ đã sinh ra Cốm và chăm sóc Cốm."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cũng cảm ơn con, vì có con mà nhà mình vui hơn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Món quà lớn nhất chính là cả nhà mình được ở bên nhau."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ những ngọn nến sinh nhật vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vài hôm nữa là đến Ngày Quốc tế Thiếu nhi 1 tháng 6!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hộp quà bí mật, mở thử đi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bìa sách màu xanh có ngôi sao vàng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con xanh mướt ghê!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trước khi thổi nến, Cốm làm gì?",
+   "luaChon": [
+    "Ước một điều ước",
+    "Đi ngủ ngay",
+    "Rửa bát đĩa"
+   ],
+   "dung": "Ước một điều ước",
+   "goiY": "Cốm nhắm mắt lại nhé.",
+   "khen": "Đúng rồi! Cốm ước một điều ước."
+  },
+  {
+   "cauHoi": "Sao Ước đã làm gì với chiếc bánh kem?",
+   "luaChon": [
+    "Làm bánh bị nghiêng",
+    "Ăn hết cái bánh",
+    "Thổi tắt hết nến"
+   ],
+   "dung": "Làm bánh bị nghiêng",
+   "goiY": "Nhớ lúc Sao Ước bay lên xem bánh cho rõ. Vút! Đuôi Sao Ước quét qua đâu nhỉ?",
+   "khen": "Giỏi quá! Sao Ước làm bánh nghiêng, cả nhà cùng sửa."
+  },
+  {
+   "cauHoi": "Ngày sinh nhật, Cốm cảm ơn ai?",
+   "luaChon": [
+    "Ba và Mẹ",
+    "Chú bảo vệ",
+    "Chú mèo"
+   ],
+   "dung": "Ba và Mẹ",
+   "goiY": "Nhớ lúc mở quà sách tranh: Cốm cảm ơn những người đã sinh ra và chăm sóc Cốm.",
+   "khen": "Đúng rồi! Cốm cảm ơn Ba Mẹ đã sinh ra và chăm sóc Cốm."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: bánh kem sinh nhật!"
+}

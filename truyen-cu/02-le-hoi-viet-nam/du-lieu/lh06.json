@@ -1,0 +1,458 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh06",
+ "so": 6,
+ "ten": "Quốc tế Phụ nữ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sáng mùng 8 tháng 3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng ngày 8 tháng 3, Cốm dậy từ rất sớm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay là ngày gì mà Cốm dậy sớm thế?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay là ngày Quốc tế Phụ nữ, ngày để chúc mừng các bà, các mẹ và các cô."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, rất nhiều phụ nữ đã cùng nhau lên tiếng,"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "đòi được đối xử công bằng như mọi người."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Từ năm 1975, Liên Hợp Quốc cũng chính thức kỷ niệm ngày này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ai cũng đáng được tôn trọng, đúng không Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng rồi! Hay là hai ba con mình làm bữa sáng tặng Mẹ nhé?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoan hô! Cốm sẽ phụ Ba làm bữa sáng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa tulip hồng thơm ghê!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm vừa mới ngủ dậy xong."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mầm thông vẫn xanh mướt!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Làm bữa sáng cho Mẹ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba rán trứng kêu xèo xèo, Cốm xếp bánh mì lên đĩa."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Cốm bưng ly sữa thật cẩn thận nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm bưng bằng cả hai tay, không làm đổ đâu ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thơm quá đi! Cho tớ ăn thử một miếng nhé!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bữa sáng này là dành tặng Mẹ đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hu hu, vậy tớ chỉ đứng ngắm thôi vậy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khay bữa sáng đã xong, Cốm cắm thêm một bông hoa nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ thức dậy nhìn thấy chắc sẽ vui lắm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ba rán trứng vàng ươm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ấm nước sôi rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có một bông tulip trên khay nè!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hoa tặng Mẹ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ thức dậy, thấy khay bữa sáng thơm phức đặt sẵn trên bàn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ôi! Ai làm bữa sáng cho Mẹ thế này?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúc mừng Mẹ ngày 8 tháng 3! Con tặng Mẹ bông hoa này."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mẹ cảm ơn Ba và Cốm nhiều lắm."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mẹ đi làm vất vả, nên việc nhà Ba Mẹ cùng chia nhau làm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Việc nhà là việc của cả nhà, đúng không ạ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi! Cả nhà giúp đỡ nhau, và cảm ơn nhau."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm giỏi ghê, tớ cũng muốn tặng hoa cho Mẹ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoa tulip hồng đẹp quá!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bánh mì này là Cốm tự xếp đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bàn ăn sáng của cả nhà mình."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Gọi video cho Bà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm gọi video cho Bà ở Đà Nẵng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bà ơi! Cháu chúc mừng Bà ngày 8 tháng 3 ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên màn hình điện thoại, Bà cười thật hiền."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà bảo: \"Bà thương cháu nhiều lắm.\""
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm chụp ảnh bó hoa gửi tặng Bà nhé!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ngày xưa, Bà cũng vất vả chăm lo cho cả nhà mình đấy con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gọi video vui ghê, ở xa mà vẫn nhìn thấy Bà!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngày mai Cốm sẽ tặng hoa cho cô giáo nữa!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bà đang vẫy tay kìa!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoa cắm trong chiếc bình xanh."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Điện thoại đặt trên bàn nè."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Cô giáo và các nghề",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến lớp, Cốm tặng cô giáo một bó hoa thật đẹp."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cô cảm ơn Cốm! Cô vui lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trên tường có nhiều tranh vẽ các cô quá!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đây là cô bác sĩ, người chữa bệnh cho mọi người."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đây là cô phi công, người lái máy bay bay cao trên bầu trời."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Còn đây là cô lao công, người giữ cho trường mình luôn sạch sẽ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cô nào cũng giỏi, cô nào cũng đáng được cảm ơn!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Ngày xưa, nước ta còn có Hai Bà Trưng, hai chị em rất tài giỏi."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Hai Bà đã đứng lên đánh giặc, bảo vệ đất nước."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Phụ nữ Việt Nam được khen là: giỏi việc nước, đảm việc nhà!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cô bác sĩ đeo ống nghe."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cô phi công đội mũ xanh."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Cô lao công cầm chiếc chổi dài."
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "noi": "Ước mơ của Cốm",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lớn lên, Cốm muốn làm nghề gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm muốn làm phi công, lái máy bay bay qua những đám mây!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con gái cũng có thể làm được mọi điều mình mơ ước."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dù là bạn trai hay bạn gái, ai cũng có thể làm được rất nhiều nghề."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình luôn tôn trọng nhau, dù bạn là ai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ một bông hoa tulip vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày 28 tháng 3 sắp tới là Lễ Phục Sinh!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cây thông con đang lớn dần lên."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đây là bàn học của Cốm."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày 8 tháng 3 là ngày gì?",
+   "luaChon": [
+    "Quốc tế Phụ nữ",
+    "Tết Trung Thu",
+    "Ngày Nhà giáo"
+   ],
+   "dung": "Quốc tế Phụ nữ",
+   "goiY": "Ngày mừng các mẹ, các cô.",
+   "khen": "Đúng rồi! Đó là Quốc tế Phụ nữ."
+  },
+  {
+   "cauHoi": "Cốm và Ba làm gì tặng Mẹ?",
+   "luaChon": [
+    "Làm bữa sáng",
+    "Dọn xe đạp",
+    "Đi chợ xa"
+   ],
+   "dung": "Làm bữa sáng",
+   "goiY": "Nhớ trong bếp: Ba rán trứng kêu xèo xèo, Cốm xếp bánh mì và bưng ly sữa.",
+   "khen": "Giỏi quá! Ba và Cốm làm bữa sáng, Mẹ vui lắm."
+  },
+  {
+   "cauHoi": "Con gái có thể làm được điều gì?",
+   "luaChon": [
+    "Mọi điều mình mơ ước",
+    "Không điều nào",
+    "Chỉ việc nhà"
+   ],
+   "dung": "Mọi điều mình mơ ước",
+   "goiY": "Nhớ lúc Cốm kể muốn làm phi công nhé. Mẹ đã nói gì với Cốm?",
+   "khen": "Đúng rồi! Con gái làm được mọi điều mình mơ ước."
+  }
+ ],
+ "cauKet": "Nhà Cốm có thêm: bó hoa tulip ngày 8/3!"
+}

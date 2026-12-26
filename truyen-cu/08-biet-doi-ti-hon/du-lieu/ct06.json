@@ -1,0 +1,344 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct06",
+ "so": 6,
+ "ten": "Mê Cung Ruột Non",
+ "ghiChuNguon": "KidsHealth \"Digestive System\" (ruột non người lớn dài khoảng 6 mét; lông nhung hút chất bổ vào máu; vi khuẩn có ích sống trong ruột).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "deoem",
+   "ten": "Dẻo em"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "loikhuan",
+   "ten": "Bé Lợi Khuẩn"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cơm đi đâu rồi?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ăn hết khay cơm, rồi xoa bụng, ngáp một cái thật dài."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Nobita ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cũng không biết nữa, Dẻo em ạ. Chắc là… vào bụng rồi nằm im ở đó?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình vào xem đi! Doraemon ơi, cho Dẻo em đi cùng nhé!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Hay quá! Tớ được đi tàu tí hon!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi. Tớ ngáp thêm cái nữa đây. Oáp…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cơm, rau, thịt, canh, tớ ăn hết rồi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn món tráng miệng?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sân trường rộng quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đường hầm rất dài",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đi qua dạ dày, chui vào một đường hầm mềm, cong qua cong lại. Đó là ruột non."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ruột non rất dài. Ở người lớn, nó dài khoảng sáu mét, cuộn gọn trong bụng."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Sáu mét á? Thế còn bụng Nobita, sao chứa vừa?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì nó cuộn lại, như sợi dây thừng cuộn tròn trong hộp đó, Dẻo em."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, nhìn vách ruột kìa! Toàn ngón tay mềm vẫy vẫy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là lông nhung. Có rất nhiều lông nhung, như một rừng cây nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lông nhung vẫy vẫy như rừng cây!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn đường hầm này dài bao nhiêu?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu lượn qua từng khúc cong."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Lông nhung hút chất bổ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thức ăn đã nhuyễn trôi qua rừng lông nhung. Trong đó lấp lánh những hạt nhỏ đủ màu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là chất bổ. Lông nhung hút chất bổ vào máu, đưa đi nuôi khắp cơ thể."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy cơm Nobita ăn không nằm im, mà biến thành sức khoẻ cho bạn ấy!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn hạt vàng, hạt nâu, hạt cam, hạt xanh là gì?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vàng cho sức chạy nhảy, nâu giúp lớn, cam giữ ấm, xanh giúp khoẻ. Ăn nhiều món thì có đủ màu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đủ màu như cầu vồng luôn! Tớ thích hạt xanh nhất!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bốn màu chất bổ nuôi cơ thể!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lông nhung hút chất bổ thật giỏi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Tớ muốn có đủ bốn màu!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Gặp Bé Lợi Khuẩn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng có một bạn nhỏ màu kem hồng bơi tới, hai râu vẫy vẫy."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Chào các cậu! Tớ là Bé Lợi Khuẩn, tớ sống ở đây nè."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Doraemon ơi, bạn ấy là vi khuẩn à? Vi khuẩn có xấu không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có vi khuẩn xấu, cũng có vi khuẩn tốt. Bé Lợi Khuẩn là vi khuẩn tốt, giúp ruột làm việc."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Tớ thích rau xanh, trái cây và sữa chua lắm! Ăn no là tớ làm việc chăm chỉ!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Thế còn cậu có muốn làm bạn với tụi tớ không?"
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Có chứ! Hí hí! Cho tớ đi tàu cùng nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Tớ là vi khuẩn tốt!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Bạn mới của tớ đây!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bé Lợi Khuẩn sống giữa rừng lông nhung."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Bạn mới lên tàu",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bé Lợi Khuẩn nhảy lên tàu, chui vào trong Bong Bóng Êm cùng cả đội."
+    },
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Tớ biết đường trong bụng Nobita lắm! Lần sau tớ dẫn đường cho!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm."
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Giờ tớ biết cơm đi đâu rồi! Thế còn ngày mai mình đi đâu?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Ruột non hút chất bổ nuôi cơ thể."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía trang trại nhà Peppa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "loikhuan",
+     "ten": "Bé Lợi Khuẩn",
+     "loi": "Hí hí! Tớ đi theo Cốm đây!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hết giờ rồi, về thôi!"
+    },
+    {
+     "ai": "deoem",
+     "ten": "Dẻo em",
+     "loi": "Mai mình đi tiếp nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lông nhung làm gì?",
+   "luaChon": [
+    "Hút chất bổ",
+    "Nhai thức ăn",
+    "Nghe âm thanh"
+   ],
+   "dung": "Hút chất bổ",
+   "goiY": "Như rừng ngón tay trong ruột non.",
+   "khen": "Đúng rồi! Lông nhung hút chất bổ vào máu."
+  },
+  {
+   "cauHoi": "Bé Lợi Khuẩn thích ăn gì?",
+   "luaChon": [
+    "Rau, trái cây",
+    "Kẹo dẻo",
+    "Nước có ga"
+   ],
+   "dung": "Rau, trái cây",
+   "goiY": "Bạn ấy còn thích sữa chua.",
+   "khen": "Giỏi quá! Rau và trái cây nuôi vi khuẩn tốt."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ruột non!"
+}

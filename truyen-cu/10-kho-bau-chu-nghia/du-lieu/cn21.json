@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn21",
+ "so": 21,
+ "ten": "Lá Lành Đùm Lá Rách",
+ "ghiChuNguon": "Nghĩa thành ngữ 'Lá lành đùm lá rách': người lành lặn, đủ đầy giúp đỡ người đang gặp khó khăn. Nguồn tra: Nguyễn Lân; Vũ Dung - Vũ Thúy Anh - Vũ Quang Hào; vdict.com (CHƯA mở lại, người soát mở đọc).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sân trường Nobita",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi mốt rơi xuống sân trường Nobita."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả lớp xúm quanh một chiếc xe quà nhỏ còn trống."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Các bạn nhỏ ở làng bên bị mất đồ sau cơn mưa lớn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mình góp quà cho các bạn nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm trong xe quà kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm giúp chọn quà nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Xe quà của cả lớp đó."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nhiều món quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chọn quà cho bạn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên bàn có đủ thứ đồ: áo, vở, bút, chăn và một đồ chơi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chiếc xe đồ chơi này gãy bánh rồi. Tặng được không?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bạn nhỏ cần đồ dùng được. Mình chọn món còn tốt nhé."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn bốn món dùng được nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chọn món còn tốt thôi nha!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng, Cốm chọn đây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Món còn tốt thì tặng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xếp quà lên xe",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có bốn món dùng được và một đồ chơi gãy bánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm kéo từng món còn tốt lên xe quà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Áo ấm, vở mới, bút, chăn: xe quà đầy. Đồ chơi gãy ở lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống trên xe quà sáng lên."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Các bạn nhỏ sẽ ấm hơn nhiều!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ sửa chiếc xe đồ chơi gãy bánh rồi tặng sau!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Xe quà đầy rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "drag",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Kéo món còn dùng được lên xe nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Món này chưa hợp làm quà. Thử lại!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Chọn đồ còn dùng được."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xe quà đầy rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Góp món đồ còn tốt",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Lá lành đùm lá rách. Ai khỏe thì giúp người đang gặp khó."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình góp áo ấm cũ còn tốt của tớ."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Món nhỏ thôi cũng ấm lòng bạn lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cũng góp một quyển vở còn mới ạ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi người một món, xe quà đầy liền!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cảm ơn Cốm đã giúp cả lớp!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Giúp bạn là việc tốt."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình cùng góp quà nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi mốt mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi mốt hạt đã về. Còn chín hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm biết giúp bạn, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới siêu thị, bên kệ đồ chơi gỗ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai mốt lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi mốt hạt về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn chín hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "Lá ___ đùm lá ___",
+     "oTrong": [
+      {
+       "the": [
+        "xanh",
+        "lành",
+        "to"
+       ],
+       "dung": "lành"
+      },
+      {
+       "the": [
+        "khô",
+        "vàng",
+        "rách"
+       ],
+       "dung": "rách"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Lá nào giúp lá nào?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Quà cho bạn nên là gì?",
+   "luaChon": [
+    "Đồ còn dùng được",
+    "Đồ hỏng",
+    "Không có gì"
+   ],
+   "dung": "Đồ còn dùng được",
+   "goiY": "Xe quà chọn món nào?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Lá lành đùm lá rách nghĩa là gì?",
+   "luaChon": [
+    "Giúp người khó khăn",
+    "Chỉ giúp mình",
+    "Nhờ bạn làm"
+   ],
+   "dung": "Giúp người khó khăn",
+   "goiY": "Bác Cú nói ai giúp ai?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Lá lành đùm lá rách!"
+}

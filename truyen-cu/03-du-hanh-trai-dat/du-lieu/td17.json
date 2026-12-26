@@ -1,0 +1,411 @@
+{
+ "truyen": "traidat",
+ "chuong": "td17",
+ "so": 17,
+ "ten": "Ba sừng, vua thằn lằn và bông hoa đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Khoảng 130 triệu năm trước: những bông hoa đầu tiên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian đáp xuống một ngọn đồi xanh. Đồng hồ chỉ: cách đây khoảng một trăm ba mươi triệu năm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa! Có hoa kìa! Hoa to và đẹp quá, Doraemon ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi. Đây là những bông hoa đầu tiên trên Trái Đất."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng hoa bắt đầu nở vào khoảng thời này."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rừng lúc trước chỉ có lá xanh, giờ có hoa vui ghê!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hoa mời côn trùng đến chơi. Côn trùng bay từ bông này sang bông khác, mang phấn hoa theo."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ong ơi, bướm ơi, chào các bạn nhé! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhờ hoa mà về sau có thêm quả và hạt cho chúng ta ăn đấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Vậy là trái cây cũng nhờ hoa à? Tớ cảm ơn bông hoa nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bông hoa nở to như chiếc chén!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bướm ơi, bay vòng cho tớ xem!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Ong đi tìm phấn hoa đó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Khủng long mẹ và tổ trứng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhảy tới khoảng bảy mươi lăm triệu năm trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm đi tới bờ sông, nơi có một khủng long mẹ đang canh giữ tổ trứng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tổ có nhiều trứng quá! Trứng to hơn cả trứng gà ở nhà!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Maiasaura, đọc là Mai-a-sau-ra, nghĩa là thằn lằn mẹ tốt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Người ta tìm thấy cả tổ trứng và khủng long con của bạn ấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Có bạn nhỏ chui ra khỏi trứng rồi nè!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bé xíu à! Chắc bạn ấy đang kêu chút chít đó!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng khủng long mẹ chăm sóc con nhỏ, mang thức ăn về cho con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống Mẹ của tớ ghê! Mẹ nào cũng thương con!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng thế. Mình chỉ nhìn thôi nhé, đừng làm phiền gia đình bạn ấy."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trứng nở ra khủng long con!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Khủng long mẹ cúi xuống thăm con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thương các bạn nhỏ quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Triceratops ba sừng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Máy thời gian nhích tới gần bảy mươi triệu năm trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tiếng bước chân nặng nề vang lên, và một chú khủng long có tấm khiên lớn sau đầu bước tới."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa, bạn ấy có sừng! Doraemon ơi, bạn ấy tên gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là Triceratops, nghĩa là mặt ba sừng. Cậu thử đếm xem nào."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba! Có ba cái sừng nè! Leng keng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn tấm khiên to sau đầu để làm gì vậy Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng tấm khiên giúp bạn ấy tự vệ hoặc làm dáng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Triceratops ăn lá cây nên rất hiền. Miệng bạn ấy giống mỏ vẹt đó."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mỏ vẹt mà có tới ba sừng! Lạ thật đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một, hai, ba sừng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy gật đầu chào mình này!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tấm khiên đẹp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Vua thằn lằn bạo chúa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở xa, trên sườn đồi, có một khủng long thật lớn đang đứng nhìn về phía cả nhóm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ôi, to quá! Doraemon ơi, bạn ấy có ăn thịt không?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có đấy. Đó là Tyrannosaurus rex, một khủng long ăn thịt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tên bạn ấy nghĩa là vua thằn lằn bạo chúa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng đừng lo, mình đứng trong bong bóng và ở rất xa. Bạn ấy không chạm tới mình được đâu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy ngáp kìa! Chắc bạn ấy buồn ngủ rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai tay bạn ấy bé tí tẹo à! Buồn cười quá! Leng keng!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tyrannosaurus rex sống vào cuối thời khủng long, khoảng bảy mươi triệu năm trước."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tạm biệt bạn ấy nhé! Tớ vẫy tay thật xa nha!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn ấy ngáp một cái thật to!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhờ bong bóng, tớ hết sợ rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Tay bạn ấy bé quá!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chiều Phấn Trắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió chiều thổi qua đồi hoa. Cả nhóm ngồi nghỉ, ngắm những điều đã thấy."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thời này tên là kỷ Phấn Trắng, vì người ta tìm thấy rất nhiều lớp đá phấn màu trắng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Phấn viết bảng hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gần giống vậy đó. Phấn tự nhiên là đá mềm màu trắng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nó được tạo từ xác những sinh vật bé xíu trong biển."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu nhớ ghi những điều mình đã thấy vào vở nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Triceratops có ba sừng, và những bông hoa đầu tiên đã nở."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Còn một chuyện thật lớn sắp xảy ra. Mình cùng đi xem nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cỗ máy thời gian sáng lên, sẵn sàng đưa cả nhóm đi tiếp."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hoa vẫn nở đẹp lắm!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ghi bài đầy đủ nè!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy sắp đưa mình đi tiếp rồi!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Triceratops có mấy cái sừng?",
+   "luaChon": [
+    "Ba",
+    "Một",
+    "Năm"
+   ],
+   "dung": "Ba",
+   "goiY": "Tên có nghĩa là mặt ba sừng.",
+   "khen": "Giỏi quá! Triceratops có ba sừng."
+  },
+  {
+   "cauHoi": "Khủng long mẹ làm gì với tổ trứng?",
+   "luaChon": [
+    "Canh giữ",
+    "Ném đi",
+    "Ăn hết"
+   ],
+   "dung": "Canh giữ",
+   "goiY": "Maiasaura là thằn lằn mẹ tốt.",
+   "khen": "Đúng rồi! Khủng long mẹ làm tổ và trông con."
+  },
+  {
+   "cauHoi": "Vua thằn lằn bạo chúa ăn gì?",
+   "luaChon": [
+    "Thịt",
+    "Lá cây",
+    "Hoa"
+   ],
+   "dung": "Thịt",
+   "goiY": "Doraemon nói đó là khủng long ăn thịt.",
+   "khen": "Giỏi lắm! Tyrannosaurus rex ăn thịt."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Kỷ Phấn Trắng!"
+}

@@ -1,0 +1,506 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc16",
+ "so": 16,
+ "ten": "Nhà trên cây thủng một lỗ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Xưởng gỗ của Ba thơm mùi mùn cưa. Sáng nay Pandy mang tới một bức tranh rất đặc biệt."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chú ơi, cháu ước có một ngôi nhà trên cây, tối nay ngồi ngắm sao ạ!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Được! Nhưng thợ giỏi phải tính trước. Thiếu một tấm là thủng sàn đấy cháu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cuốn vở ô li trên bàn thợ rung rinh. Bộp! Dẻo rơi xuống đống mùn cưa, dẹp lép rồi bật dậy."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hắt xì! Mùn cưa chui vào mũi tớ rồi. Ở đây đang làm gì thế?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tụi mình xây nhà trên cây cho Pandy! Có vách kính, sàn ván và mái ngói."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Việc đầu tiên: vách cửa sổ có sáu hàng, mỗi hàng tám ô. Ba phải cắt bao nhiêu tấm kính?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, đếm từng hàng một, mỗi hàng tám ô kính."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con đếm từng hàng nhé: tám, mười sáu, hai mươi tư, ba mươi hai, bốn mươi, bốn mươi tám!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng bốn mươi tám tấm. Ba cắt kính đây, các con lắp từng hàng nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài như sợi mì, Cốm và Pandy chuyền kính. Từng hàng tám ô sáng lấp lánh."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú ơi, vừa khít ạ! Sáu hàng, mỗi hàng tám ô. Tám nhân sáu bằng bốn mươi tám.",
+     "phepTinh": "8 × 6 = 48"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giờ tớ đếm theo cột xem sao. Tám cột, mỗi cột sáu ô. Sáu nhân tám bằng mấy nhỉ?",
+     "phepTinh": "6 × 8 = ?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Sáu nhân tám khó quá, tớ chưa thuộc!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Mẹo của thợ mộc đây cháu: số khó thì chẻ ra năm với phần còn lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bên trái năm cột, mỗi cột sáu ô. Sáu nhân năm bằng ba mươi.",
+     "phepTinh": "6 × 5 = 30"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Bên phải ba cột, mỗi cột sáu ô. Sáu nhân ba bằng mười tám.",
+     "phepTinh": "6 × 3 = 18"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú ơi, ghép lại ạ! Ba mươi với mười tám là bốn mươi tám.",
+     "phepTinh": "6 × 8 = 6 × 5 + 6 × 3"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sáu nhân tám bằng bốn mươi tám. Theo hàng hay theo cột đều bốn mươi tám ô!",
+     "phepTinh": "6 × 8 = 48"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Vách xong rồi! Giờ mang ra gốc cây cổ thụ trong rừng, đóng sàn thôi."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dưới gốc cây cổ thụ, Ba dựng khung sàn: bảy hàng, mỗi hàng chín tấm. Bên cạnh là chồng ván của Dẻo."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Chín nhân bảy là bao nhiêu tấm? Thiếu một tấm là thủng sàn đấy!",
+     "phepTinh": "9 × 7 = ?"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chú ơi, chín nhân bảy khó quá ạ! Mình chẻ số như vách kính được không ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Được! Chẻ bảy hàng thành năm hàng với hai hàng. Hai đội, mỗi đội một phần."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đội tớ với Ba đóng năm hàng trên. Cậu với Pandy lo hai hàng dưới nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cộc cộc cộc! Ba và Cốm đóng ván từng hàng, mỗi hàng chín tấm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, năm hàng xong rồi ạ! Chín nhân năm bằng bốn mươi lăm.",
+     "phepTinh": "9 × 5 = 45"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai hàng là mười tám tấm. Dễ ợt! Tớ ôm hết một lần cho nhanh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo ôm cả chồng ván, bước hai bước thì vấp rễ cây. Ván bay vèo lên cành cây!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ối! Ván mắc hết trên cành rồi. Sàn còn thủng hai hàng kìa!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thấy chưa cháu? Thiếu một tấm là thủng sàn. Giờ lấy ván xuống kiểu gì đây?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú đừng lo ạ! Chân cháu là lò xo, bật một cái là tới cành!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo bật vút lên, lắc cành cây. Ván rơi lộp độp, rơi đúng vào hai hàng còn trống!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bộp! Dẻo rơi xuống sau cùng, dẹp lép như cái bánh tráng rồi phồng lại."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hai hàng, mỗi hàng chín tấm. Chín nhân hai bằng mười tám!",
+     "phepTinh": "9 × 2 = 18"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chú ơi, năm hàng với hai hàng là bảy hàng. Bốn mươi lăm cộng mười tám bằng sáu mươi ba ạ!",
+     "phepTinh": "9 × 7 = 9 × 5 + 9 × 2"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đúng! Chín nhân bảy bằng sáu mươi ba. Sàn kín bưng, không thủng lỗ nào.",
+     "phepTinh": "9 × 7 = 63"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đếm theo cột cũng vậy: chín cột, mỗi cột bảy tấm. Bảy nhân chín bằng sáu mươi ba!",
+     "phepTinh": "7 × 9 = 63"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Giỏi lắm! Ba kéo sàn lên cây. Giờ chỉ còn thiếu mái ngói thôi."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong nhà trên cây, vách kính lấp lánh, sàn ván chắc nịch. Chỉ còn khung mái trống trơn."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Ba cậu mua mười bó ngói, mỗi bó bảy viên. Cậu đếm giúp tớ với!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười bó, mỗi bó bảy viên. Bảy nhân mười bằng bảy mươi viên ngói!",
+     "phepTinh": "7 × 10 = 70"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, mái có tám hàng, mỗi hàng bảy viên. Một bó lợp vừa một hàng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Tay mì của tớ với tới tận nóc nhà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhấc từng bó trên giá, lợp từng hàng. Bó này lên mái, rồi bó nữa, đều tăm tắp."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, lợp xong tám hàng mà trên giá còn thừa hai bó!"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Hai bó, mỗi bó bảy viên. Bảy nhân hai bằng mười bốn viên thừa.",
+     "phepTinh": "7 × 2 = 14"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tám bó trên mái với hai bó thừa là đủ mười bó.",
+     "phepTinh": "7 × 8 + 7 × 2 = 7 × 10"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Vậy bảy mươi bớt mười bốn là năm mươi sáu. Bảy nhân tám bằng năm mươi sáu!",
+     "phepTinh": "7 × 8 = 56"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đếm theo cột: bảy cột, mỗi cột tám viên. Tám nhân bảy cũng bằng năm mươi sáu!",
+     "phepTinh": "8 × 7 = 56"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai bó thừa để dành nhé. Mưa bão có viên nào vỡ, tớ thay ngay!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều tối, cả nhà ngồi trong nhà trên cây mới. Ngoài khung kính, sao bắt đầu lấp lánh."
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Chú ơi, nhà đẹp quá ạ! Cháu ngắm sao được rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhớ không: vách kính là sáu nhân tám, chẻ thành sáu nhân năm với sáu nhân ba.",
+     "phepTinh": "6 × 8 = 6 × 5 + 6 × 3"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Còn cái sàn suýt thủng thì sao hả cháu?"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín nhân bảy là chín nhân năm cộng chín nhân hai ạ! Hai hàng đó cháu bật lò xo lấy về mà.",
+     "phepTinh": "9 × 7 = 9 × 5 + 9 × 2"
+    }
+   ]
+  },
+  {
+   "trang": 6,
+   "loi": [
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Còn mái ngói: bảy nhân tám cộng bảy nhân hai bằng bảy nhân mười.",
+     "phepTinh": "7 × 8 + 7 × 2 = 7 × 10"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Thợ giỏi tính trước, nên nhà mình không thiếu một tấm nào. Còn dư hai bó ngói nữa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, khuya rồi. Dẻo phải về vở thôi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tạm biệt nhé! Mưa bão nhớ gọi tớ lên thay ngói!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Có tám cột, mỗi cột sáu ô kính. Tất cả mấy ô kính?",
+   "luaChon": [
+    "54",
+    "48",
+    "8"
+   ],
+   "dung": "48",
+   "goiY": "Sáu nhân tám.",
+   "khen": "Giỏi lắm! Sáu nhân tám bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 8 × ? = 48",
+   "luaChon": [
+    "5",
+    "6",
+    "7"
+   ],
+   "dung": "6",
+   "goiY": "Lấy tám mấy lần thì được bốn mươi tám?",
+   "khen": "Đúng! Tám nhân sáu bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Chạm vào từng cột để đếm ô kính nhé! 🪟🪟🪟🪟🪟🪟 · 🪟🪟🪟🪟🪟🪟 · 🪟🪟🪟🪟🪟🪟",
+   "luaChon": [
+    "18",
+    "24",
+    "12"
+   ],
+   "dung": "18",
+   "goiY": "Đếm thêm sáu mỗi lần chạm.",
+   "khen": "Giỏi quá! Sáu nhân ba bằng mười tám."
+  },
+  {
+   "cauHoi": "Có năm hàng, mỗi hàng chín tấm ván. Tất cả mấy tấm ván?",
+   "luaChon": [
+    "5",
+    "45",
+    "54"
+   ],
+   "dung": "45",
+   "goiY": "Chín nhân năm.",
+   "khen": "Giỏi lắm! Chín nhân năm bằng bốn mươi lăm."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 9 + 9",
+   "luaChon": [
+    "2 × 2",
+    "9 × 3",
+    "9 × 2"
+   ],
+   "dung": "9 × 2",
+   "goiY": "Có mấy số chín cộng với nhau?",
+   "khen": "Đúng rồi! Lấy chín, hai lần. Chín nhân hai bằng mười tám."
+  },
+  {
+   "cauHoi": "Bằng mấy nhỉ? 9 × 7 = ?",
+   "luaChon": [
+    "62",
+    "72",
+    "63"
+   ],
+   "dung": "63",
+   "goiY": "Lấy chín, bảy lần.",
+   "khen": "Đúng rồi! Chín nhân bảy bằng sáu mươi ba."
+  },
+  {
+   "cauHoi": "Có mấy viên ngói? 🧱🧱🧱🧱🧱🧱🧱 · 🧱🧱🧱🧱🧱🧱🧱",
+   "luaChon": [
+    "14",
+    "7",
+    "21"
+   ],
+   "dung": "14",
+   "goiY": "Có hai bó, mỗi bó bảy viên ngói.",
+   "khen": "Đúng rồi! Bảy nhân hai bằng mười bốn."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 7 × 9 = 63",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại bảy nhân chín xem nào.",
+   "khen": "Chính xác! Bảy nhân chín bằng sáu mươi ba."
+  },
+  {
+   "cauHoi": "Đếm thêm bảy: số tiếp theo là? 35, 42, 49, ?",
+   "luaChon": [
+    "63",
+    "56",
+    "57"
+   ],
+   "dung": "56",
+   "goiY": "Lấy số cuối cộng thêm bảy.",
+   "khen": "Đúng rồi! Bảy nhân tám bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 56?",
+   "luaChon": [
+    "8 × 6",
+    "8 × 8",
+    "8 × 7"
+   ],
+   "dung": "8 × 7",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Tám nhân bảy bằng năm mươi sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 6 × 5  ?  6 × 6",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "6 × 5 = 30. Còn 6 × 6?",
+   "khen": "Đúng rồi! 30 < 36."
+  }
+ ]
+}

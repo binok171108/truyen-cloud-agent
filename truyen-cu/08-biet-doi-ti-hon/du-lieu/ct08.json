@@ -1,0 +1,329 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct08",
+ "so": 8,
+ "ten": "Pháo Đài Gan",
+ "ghiChuNguon": "KidsHealth \"Liver\" (gan là cơ quan lớn nhất trong bụng, ở bên phải; lọc chất có hại; làm mật giúp tiêu hoá chất béo).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "boxpup",
+   "ten": "Box Pup"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Gói kẹo không nhãn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay lên Đảo Thủ Công của Nhà Doozie, đậu cạnh mấy thùng tái chế."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Ú òa! Chào các bạn! Tớ đang phân loại giấy, nhựa và lon đây."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Nobita ơi, có bạn lạ cho tớ gói kẹo màu tím này. Không có nhãn, nhưng đẹp chưa!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita bóc ngay một viên bỏ vào miệng. Một lúc sau, bạn ấy nhăn mặt."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Kẹo này đắng đắng, lạ lạ. Bụng tớ hơi cồn cào rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem ngay! Box Pup đi cùng nhé, cậu phân loại giỏi mà!"
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Ú òa! Tớ đi! Nobita ơi, há miệng nào!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Kẹo không nhãn, tớ không biết làm từ gì."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Giấy một thùng, nhựa một thùng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đảo Thủ Công nhiều hộp quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Pháo đài bên phải",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu theo dòng máu từ ruột đi lên, tới một toà nhà to, màu nâu đỏ nhạt. Đó là gan."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Gan là cơ quan lớn nhất trong bụng. Gan nằm ở bên phải, ngay dưới xương sườn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gan to như một pháo đài! Pháo đài này canh gác gì vậy?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mọi thứ ruột hút vào đều chạy qua gan trước. Gan có màn lọc, giữ lại chất có hại."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Ú òa! Gan cũng phân loại giống tớ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Màn lọc của gan như tổ ong!"
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Phân loại là việc của tớ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Pháo đài gan ở bên phải bụng."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hạt vàng, hạt tím",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một dòng hạt trôi tới cửa pháo đài. Có hạt vàng tròn trịa, có hạt tím lởm chởm."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Hạt vàng là chất bổ, được đi tiếp. Hạt tím là chất có hại từ viên kẹo lạ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màn lọc mở cửa cho hạt vàng, rồi giữ hạt tím lại."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gan biến hạt tím thành chất ít hại hơn, rồi đưa ra ngoài, đúng không Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Cốm! Nhưng gặp nhiều hạt tím quá, gan phải làm việc rất vất vả."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Hạt tím nhiều quá, tớ phụ gan một tay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vàng đi tiếp, tím ở lại!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cửa lọc mở, đóng thật nhanh!"
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Phân loại nhanh như chớp!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Túi mật xanh lá",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu đừng ăn thêm kẹo lạ đó nữa nhé! Uống nước lọc rồi ngồi nghỉ đi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ trả gói kẹo cho Suneo rồi. Tớ uống nước đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Không còn hạt tím mới chạy tới. Cốm và Box Pup giúp màn lọc xếp nốt các hạt còn lại."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, cái túi nhỏ xanh lá cạnh gan là gì thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là túi mật. Gan làm ra mật, cất vào túi. Mật giúp ruột tiêu hoá đồ ăn béo."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Ú òa! Gan vừa lọc, vừa làm mật. Gan giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mật nhỏ giọt giúp tiêu hoá đồ béo."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ không ăn kẹo lạ nữa đâu!"
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Xếp xong hết rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hỏi người lớn trước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên Đảo Thủ Công."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bụng tớ hết cồn cào rồi. Cảm ơn gan của tớ, cảm ơn cả đội!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ xin lỗi. Lần sau ai cho đồ ăn lạ, tớ sẽ hỏi người lớn trước."
+    },
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Gói kẹo không nhãn này, mình đưa cho người lớn xem nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Đồ ăn lạ, hỏi người lớn trước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay vụt về phía Khu tốc độ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "boxpup",
+     "ten": "Box Pup",
+     "loi": "Đưa người lớn xem trước đã!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ biết lỗi rồi mà!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gan ơi, cảm ơn nhé!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gan nằm ở bên nào?",
+   "luaChon": [
+    "Bên phải bụng",
+    "Trên đỉnh đầu",
+    "Trong bàn chân"
+   ],
+   "dung": "Bên phải bụng",
+   "goiY": "Ngay dưới xương sườn.",
+   "khen": "Đúng rồi! Gan ở bên phải bụng."
+  },
+  {
+   "cauHoi": "Có đồ ăn lạ, em làm gì?",
+   "luaChon": [
+    "Hỏi người lớn",
+    "Ăn thử ngay",
+    "Giấu đi ăn"
+   ],
+   "dung": "Hỏi người lớn",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Giỏi quá! Luôn hỏi người lớn trước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Lá gan!"
+}

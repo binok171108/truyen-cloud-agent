@@ -1,0 +1,374 @@
+{
+ "truyen": "traidat",
+ "chuong": "td04",
+ "so": 4,
+ "ten": "Mặt Trăng ra đời",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cách đây khoảng 4,5 tỉ năm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cánh cổng đưa cả nhóm tới ngay bên cạnh Trái Đất nóng rực."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đồng hồ chỉ: cách đây khoảng bốn tỉ rưỡi năm. Trái Đất vẫn còn nóng lắm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nhìn kìa, Trái Đất có những đường nứt vàng vàng như lửa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ơ, có một quả cầu đá khác đang bay tới, Cốm ơi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là một quả cầu đá khổng lồ, to cỡ một hành tinh nhỏ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hành tinh nhỏ ư? Nó sắp lao vào Trái Đất kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bình tĩnh nào. Mình đứng xa và có bong bóng bảo vệ mà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất mới sinh nóng rực, nứt toác."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quả cầu đá lạ này từ đâu tới nhỉ?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ hơi hồi hộp đó nha!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cú va chạm lớn",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quả cầu đá lao tới thật nhanh rồi đâm vào Trái Đất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rầm! Trái Đất rung lên một cái."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ rằng chuyện này đã xảy ra thật đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rất nhiều mảnh vỡ nóng bị hất tung lên trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trời ơi, Trái Đất có đau không hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất đâu biết đau, Cốm ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc đó nó chỉ là một quả cầu đá nóng thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mảnh vỡ bay lấp lánh như tia lửa vậy! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cú va chạm làm Trái Đất rung chuyển."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mảnh vỡ quay quanh Trái Đất kìa!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Oa! Mạnh quá đi mất!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mảnh vỡ vón lại",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các mảnh vỡ quay vòng quanh Trái Đất như một chiếc nhẫn lửa."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chúng quay mãi, quay mãi, rồi dính lại với nhau."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Dính lại thành gì hả Doraemon? Tớ đoán ra rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các mảnh vỡ vón lại thành một quả cầu tròn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó chính là Mặt Trăng, người bạn của Trái Đất!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt Trăng mới sinh còn hồng hồng, nóng nóng!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chào Mặt Trăng nhé! Tớ rất vui được gặp cậu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mặt Trăng mới sinh còn nóng hổi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trái Đất có thêm người bạn mới."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Các nhà khoa học nghĩ như vậy đó."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mặt Trăng to trên trời",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cánh cổng đưa cả nhóm xuống mặt đất thuở ấy. Một quả cầu to đùng sáng trên trời."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Oa, Mặt Trăng to quá! To hơn Mặt Trăng tớ vẫn thấy!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc mới ra đời, Mặt Trăng ở rất gần Trái Đất nên trông to lắm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gần thế này, lỡ rơi xuống thì sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không rơi đâu, nó cứ quay quanh Trái Đất mãi thôi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc đó Trái Đất quay rất nhanh, một ngày chỉ dài vài giờ thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một ngày chỉ vài giờ á? Ngủ chưa kịp mơ đã sáng rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Máy thời gian đậu trên mặt đất cam."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mặt Trăng xưa gần và to hơn nay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt Trăng to như cái mâm!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Mặt Trăng xa dần",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng Mặt Trăng không đứng yên đâu."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi năm, nó xa Trái Đất thêm khoảng bốn xăng-ti-mét."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bốn xăng-ti-mét là bao nhiêu hả Doraemon?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bằng đúng tốc độ móng tay của cậu mọc đấy, Cốm ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Móng tay mọc chậm xíu mà! Chậm thế mà cũng xa được sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Chậm nhưng không ngừng. Qua hàng tỉ năm, Mặt Trăng đã xa dần."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì vậy, bây giờ nhìn nó nhỏ hơn trên trời."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hôm nay Mặt Trăng vẫn quay quanh Trái Đất đó, Cốm ơi! Leng keng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghi vào vở: Mặt Trăng quay quanh Trái Đất."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mặt Trăng ơi, xa dần mà vẫn quay quanh!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Móng tay tớ cũng đang mọc nè!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mặt Trăng quay quanh Trái Đất, tớ nhớ rồi!"
+    }
+   ],
+   "phim": [
+    "phim/ep01-hoa-thanh.mp4"
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Mặt Trăng quay quanh gì?",
+   "luaChon": [
+    "Trái Đất",
+    "Mặt Trời",
+    "Đám mây"
+   ],
+   "dung": "Trái Đất",
+   "goiY": "Mặt Trăng là bạn đồng hành của Trái Đất.",
+   "khen": "Đúng rồi! Mặt Trăng quay quanh Trái Đất."
+  },
+  {
+   "cauHoi": "Mặt Trăng xa dần nhanh bằng gì?",
+   "luaChon": [
+    "Móng tay mọc",
+    "Xe đua chạy",
+    "Tên lửa bay"
+   ],
+   "dung": "Móng tay mọc",
+   "goiY": "Doraemon bảo bằng tốc độ móng tay của Cốm.",
+   "khen": "Giỏi quá! Mỗi năm xa dần khoảng bốn xăng-ti-mét."
+  },
+  {
+   "cauHoi": "Mặt Trăng ra đời từ đâu?",
+   "luaChon": [
+    "Từ mảnh vỡ nóng",
+    "Từ đám mây bông",
+    "Từ quả bóng"
+   ],
+   "dung": "Từ mảnh vỡ nóng",
+   "goiY": "Các mảnh vỡ nóng bay lên rồi vón lại.",
+   "khen": "Chính xác! Các nhà khoa học nghĩ nó ra đời từ mảnh vỡ nóng."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Mặt Trăng ra đời!"
+}

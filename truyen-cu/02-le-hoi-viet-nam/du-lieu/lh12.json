@@ -1,0 +1,381 @@
+{
+ "truyen": "lehoi",
+ "chuong": "lh12",
+ "so": 12,
+ "ten": "Ngày thống nhất đất nước",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "ba",
+   "ten": "Ba"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phố cờ hoa sáng 30 tháng 4",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng 30 tháng 4, khắp Thành phố Hồ Chí Minh rực rỡ cờ hoa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba ơi, cờ đỏ sao vàng treo ở đâu cũng thấy!"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay cả nước vui mừng kỷ niệm ngày thống nhất đất nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Thống nhất là gì hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Là miền Bắc và miền Nam được về chung một nhà."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Từ năm 1975, đất nước mình liền một dải từ Bắc vào Nam, sống trong hoà bình."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm thích đất nước mình được hoà bình lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sau đó, Ba dẫn cả nhà đi thăm Dinh Độc Lập."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cờ bay phấp phới đẹp ghê!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoa nở đón ngày vui của cả nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Cờ hoa rực rỡ khắp phố!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trước Dinh Độc Lập",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trước mắt Cốm là một toà nhà màu trắng rất rộng lớn."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đây là Dinh Độc Lập, còn được gọi là Hội trường Thống Nhất."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tên dài ghê! Bây giờ toà nhà này là của ai ạ?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Bây giờ đây là một di tích, ai cũng có thể vào tham quan."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Năm 2009, nơi này được công nhận là di tích quốc gia đặc biệt."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Di tích là nơi lưu giữ những câu chuyện ngày xưa hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi, để con cháu đời sau luôn nhớ và biết ơn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm biết ơn những người đã giữ gìn hoà bình cho đất nước."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dinh Độc Lập nay là nơi tham quan."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hoa thơm quá, nở ngay trước cổng Dinh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Toà nhà trắng to như cung điện!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Gọi video cho Ông Bà",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngồi nghỉ trong vườn hoa, Mẹ gọi video cho Ông Bà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Bà nội và Ông Bà ngoại của Cốm đều ở Đà Nẵng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu chào Ông Bà ạ! Cốm nhớ Ông Bà lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Bà cười thật tươi, chúc cả nhà một ngày lễ vui vẻ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ở xa nhau mà vẫn được nhìn thấy nhau, vui con nhỉ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Ngày xưa, có nhiều gia đình phải sống xa cách nhau ở hai miền."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bây giờ đất nước đã là một nhà, người Bắc người Nam gặp nhau dễ dàng rồi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm mong cả nhà mình lúc nào cũng được ở bên nhau."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ông Bà ơi, Cốm yêu Ông Bà!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ghế đá để cả nhà ngồi nghỉ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Dù ở xa, mình vẫn luôn gần nhau trong lòng."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bản đồ chữ S và tàu Thống Nhất",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong sảnh lớn, Ba chỉ cho Cốm xem một tấm bản đồ."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Đất nước mình có hình dáng dài như chữ S đấy con."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm thấy Hà Nội ở phía trên!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn Thành phố Hồ Chí Minh ở phía dưới."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Từ trên xuống dưới chắc là xa lắm hả Ba?"
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Xa lắm, nhưng đã có tàu Thống Nhất chạy suốt từ Bắc vào Nam."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên bàn có một chú tàu Thống Nhất đồ chơi nho nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chuyến tàu nối hai miền Bắc Nam về một nhà!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tu tu! Tàu nối hai miền đến đây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hà Nội ở phía trên, Sài Gòn ở phía dưới."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chiếc bàn nhỏ đặt chú tàu đồ chơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai đầu đất nước được nối liền với nhau!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chiều tà cờ hoa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, nắng vàng nhuộm cả bầu trời."
+    },
+    {
+     "ai": "ba",
+     "ten": "Ba",
+     "loi": "Hôm nay, điều gì làm con thấy vui nhất?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Là được ngắm cờ hoa, và thấy Ông Bà cười thật tươi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con nhớ luôn biết ơn và yêu quý hoà bình nhé."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ ước đất nước mình mãi mãi hoà bình!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối đó, Cốm vẽ lá cờ đỏ sao vàng vào Sổ Ngày Vui."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ngày mai là 1 tháng 5, Ngày Quốc tế Lao động!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sổ Ngày Vui có thêm một trang!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cờ đỏ sao vàng của nước mình!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Hoà bình là điều quý giá nhất."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ngày thống nhất đất nước là ngày nào?",
+   "luaChon": [
+    "30 tháng 4",
+    "2 tháng 9",
+    "1 tháng 6"
+   ],
+   "dung": "30 tháng 4",
+   "goiY": "Hôm sau là Quốc tế Lao động.",
+   "khen": "Đúng rồi! Đó là ngày 30 tháng 4."
+  },
+  {
+   "cauHoi": "Dinh Độc Lập còn được gọi là gì?",
+   "luaChon": [
+    "Hội trường Thống Nhất",
+    "Văn Miếu",
+    "Đền Hùng"
+   ],
+   "dung": "Hội trường Thống Nhất",
+   "goiY": "Cốm khen cái tên dài ghê! Tên ấy có chữ giống tên ngày lễ hôm nay.",
+   "khen": "Giỏi quá! Dinh Độc Lập là Hội trường Thống Nhất."
+  },
+  {
+   "cauHoi": "Hôm đó cả nhà gọi video cho ai?",
+   "luaChon": [
+    "Ông Bà",
+    "Cô giáo",
+    "Bác Cú"
+   ],
+   "dung": "Ông Bà",
+   "goiY": "Nhớ lúc ngồi nghỉ trong vườn hoa: Ông Bà ở Đà Nẵng cười thật tươi chúc cả nhà.",
+   "khen": "Đúng rồi! Cả nhà gọi video cho Ông Bà ở xa."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Dinh Độc Lập!"
+}

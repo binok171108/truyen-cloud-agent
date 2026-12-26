@@ -1,0 +1,450 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt22",
+ "so": 22,
+ "ten": "Những phép lạ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "monde",
+   "ten": "Các môn đệ"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "philipphe",
+   "ten": "Philípphê"
+  },
+  {
+   "ma": "anre",
+   "ten": "Anrê"
+  },
+  {
+   "ma": "giaia",
+   "ten": "Giaia"
+  },
+  {
+   "ma": "dan2",
+   "ten": "Người từ nhà ông Giaia"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Cơn bão trên biển hồ",
+   "nguon": "khung truyện; Mc 4,35-38",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối nay gió thổi ào ào ngoài cửa sổ. Cốm ôm trang giấy cũ, hơi run."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, gió to quá, con hơi sợ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vậy mình đọc chuyện về một cơn gió lớn nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều đến, Chúa Giêsu nói với các môn đệ:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chúng ta sang bờ bên kia đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông chở Người đi, vì Người đã ở sẵn trên thuyền."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một trận cuồng phong nổi lên, sóng ập vào thuyền, đến nỗi thuyền đầy nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu đang ở đàng lái, dựa đầu vào chiếc gối mà ngủ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ đánh thức Người dậy và nói:"
+    },
+    {
+     "ai": "monde",
+     "ten": "Các môn đệ",
+     "loi": "Thầy ơi, chúng ta chết đến nơi rồi, Thầy chẳng lo gì sao?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sóng ập vào thuyền, thuyền đầy nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu dựa đầu vào chiếc gối mà ngủ ở đàng lái."
+    },
+    {
+     "ai": "monde",
+     "ten": "Các môn đệ",
+     "loi": "Thầy ơi, chúng ta chết đến nơi rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Gió và biển nghe lời",
+   "nguon": "Mc 4,39-41",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu thức dậy, ngăm đe gió, và truyền cho biển:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Im đi! Câm đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió liền tắt, và biển lặng như tờ."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Sao nhát thế?"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Làm sao mà anh em vẫn chưa có lòng tin?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ông hoảng sợ và nói với nhau:"
+    },
+    {
+     "ai": "monde",
+     "ten": "Các môn đệ",
+     "loi": "Vậy người này là ai, mà cả đến gió và biển cũng tuân lệnh?"
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa chỉ nói một câu mà gió dừng luôn!"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Vì gió và biển cũng nghe lời Người, con ạ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Im đi! Câm đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió tắt, biển lặng như tờ."
+    },
+    {
+     "ai": "monde",
+     "ten": "Các môn đệ",
+     "loi": "Người này là ai, mà cả gió và biển cũng tuân lệnh?"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Năm cái bánh và hai con cá",
+   "nguon": "Ga 6,1-13",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu sang bờ bên kia biển hồ Galilê. Đông đảo dân chúng đi theo Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người nhìn thấy đoàn người kéo đến, và hỏi ông Philípphê:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ta mua đâu ra bánh cho họ ăn đây?"
+    },
+    {
+     "ai": "philipphe",
+     "ten": "Philípphê",
+     "loi": "Có mua đến hai trăm quan tiền bánh cũng chẳng đủ cho mỗi người một chút."
+    },
+    {
+     "ai": "anre",
+     "ten": "Anrê",
+     "loi": "Ở đây có một em bé có năm chiếc bánh lúa mạch và hai con cá,"
+    },
+    {
+     "ai": "anre",
+     "ten": "Anrê",
+     "loi": "nhưng với ngần ấy người thì thấm vào đâu!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Anh em cứ bảo người ta ngồi xuống đi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ ngồi xuống trên cỏ. Chỉ riêng đàn ông đã khoảng năm ngàn người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cầm lấy bánh, dâng lời tạ ơn, rồi phân phát cho người ngồi đó. Cá cũng vậy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai muốn ăn bao nhiêu tuỳ ý, và ai cũng no nê. Bánh thừa chất đầy mười hai thúng."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Năm chiếc bánh lúa mạch và hai con cá."
+    },
+    {
+     "ai": "anre",
+     "ten": "Anrê",
+     "loi": "Có một em bé có năm chiếc bánh và hai con cá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những miếng bánh thừa đầy mười hai thúng."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Ông Giaia xin Chúa",
+   "nguon": "Mc 5,21-24.35-36",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu xuống thuyền sang bờ bên kia. Một đám rất đông tụ lại quanh Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giaia, trưởng hội đường, đi tới và sụp xuống dưới chân Người."
+    },
+    {
+     "ai": "giaia",
+     "ten": "Giaia",
+     "loi": "Con bé nhà tôi gần chết rồi."
+    },
+    {
+     "ai": "giaia",
+     "ten": "Giaia",
+     "loi": "Xin Ngài đến đặt tay lên cháu, để nó được cứu thoát và được sống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu liền đi với ông. Một đám rất đông đi theo và chen lấn Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dọc đường, có mấy người từ nhà ông chạy đến."
+    },
+    {
+     "ai": "dan2",
+     "ten": "Người từ nhà ông Giaia",
+     "loi": "Con gái ông chết rồi, làm phiền Thầy chi nữa?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu nghe được, liền bảo ông Giaia:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ông đừng sợ, chỉ cần tin thôi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "giaia",
+     "ten": "Giaia",
+     "loi": "Xin Ngài đến đặt tay lên cháu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một đám rất đông đi theo và chen lấn Người."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Ông đừng sợ, chỉ cần tin thôi."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Này bé, trỗi dậy đi",
+   "nguon": "Mc 5,37-43; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu chỉ đem theo Phêrô, Giacôbê và Gioan. Tới nhà, người ta đang khóc lóc ầm ĩ."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Đứa bé có chết đâu, nó ngủ đấy!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người đưa cha mẹ đứa bé vào nơi nó đang nằm, và cầm lấy tay nó."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Talitha kum!"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Này bé, Thầy truyền cho con: trỗi dậy đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lập tức con bé đứng dậy và đi lại được, vì nó đã mười hai tuổi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ai cũng sửng sốt. Chúa Giêsu bảo họ cho con bé ăn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Chúa làm được cả những chuyện không ai làm được!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Phép lạ là dấu cho mình biết Chúa quyền năng và yêu thương mình."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau toàn chuyện Chúa kể. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu cầm lấy tay con bé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con bé đứng dậy và đi lại được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu bảo họ cho con bé ăn."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khi bão nổi, Chúa Giêsu đang làm gì?",
+   "luaChon": [
+    "Ngủ",
+    "Câu cá",
+    "Chèo thuyền"
+   ],
+   "dung": "Ngủ",
+   "goiY": "Con xem lại trang đầu: Chúa ở đàng lái thuyền.",
+   "khen": "Giỏi quá! Chúa Giêsu đang ngủ trên thuyền."
+  },
+  {
+   "cauHoi": "Em bé có mấy chiếc bánh?",
+   "luaChon": [
+    "Hai",
+    "Mười",
+    "Năm"
+   ],
+   "dung": "Năm",
+   "goiY": "Con xem lại trang có đám đông và em bé.",
+   "khen": "Đúng rồi! Em bé có năm chiếc bánh."
+  },
+  {
+   "cauHoi": "Chúa cầm tay cô bé, cô làm gì?",
+   "luaChon": [
+    "Ngủ tiếp",
+    "Đứng dậy đi lại",
+    "Khóc to"
+   ],
+   "dung": "Đứng dậy đi lại",
+   "goiY": "Con xem lại trang cuối nhé.",
+   "khen": "Đúng rồi! Cô bé đứng dậy và đi lại được."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Biển hồ Galilê!"
+}

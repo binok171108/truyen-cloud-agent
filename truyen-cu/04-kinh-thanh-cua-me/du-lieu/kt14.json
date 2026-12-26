@@ -1,0 +1,446 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt14",
+ "so": 14,
+ "ten": "Ông Giôna và con cá lớn",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "thuyentruong",
+   "ten": "Thuyền trưởng"
+  },
+  {
+   "ma": "giona",
+   "ten": "Giôna"
+  },
+  {
+   "ma": "thuythu",
+   "ten": "Thuỷ thủ"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Trang giấy ướt sũng",
+   "nguon": "khung truyện (không phải cảnh Kinh Thánh); Gn 1,1-3",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang giấy cũ này ướt sũng, mực nhoè đi một chút."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm hong cho khô từ từ nhé, kẻo rách mất!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trên trang có vẽ một con cá thật to, Mẹ ơi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "À, đây là chuyện ông Giôna. Ông là ngôn sứ, người nói thay lời Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, Thiên Chúa phán với ông Giôna."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy đứng dậy, đi đến Ninivê, thành phố lớn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy hô cho dân thành biết: sự gian ác của họ đã lên thấu tới Ta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giôna đứng dậy, nhưng để trốn đi Tácsít, tránh mặt Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông xuống Giaphô, trả tiền và lên một chiếc tàu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông trả tiền, xuống tàu để đi Tácsít."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Con cá lớn ở phần sau câu chuyện đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang giấy khô dần rồi, chữ hiện rõ hơn!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cơn bão lớn",
+   "nguon": "Gn 1,4-16",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng Thiên Chúa tung ra một cơn gió to, và bão nổi lên ngoài khơi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu tưởng chừng sắp vỡ tan. Các thuỷ thủ sợ hãi, ném hàng hoá xuống biển cho nhẹ bớt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Còn ông Giôna đã xuống hầm tàu, nằm ngủ say."
+    },
+    {
+     "ai": "thuyentruong",
+     "ten": "Thuyền trưởng",
+     "loi": "Sao lại ngủ thế này? Dậy! Kêu cầu thần của ông đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các thuỷ thủ bắt thăm xem tai hoạ này do ai. Thăm rơi trúng ông Giôna."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Tôi kính sợ Đức Chúa, Đấng đã làm ra biển khơi và đất liền."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Hãy ném tôi xuống biển, thì biển sẽ lặng. Cơn bão này là tại tôi."
+    },
+    {
+     "ai": "thuythu",
+     "ten": "Thuỷ thủ",
+     "loi": "Lạy Đức Chúa, xin đừng để chúng con phải chết vì người này."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ ném ông Giôna xuống biển. Biển liền dừng cơn giận dữ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Con sợ quá! Ông Giôna có sao không Mẹ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bão lớn đến nỗi tàu tưởng chừng sắp vỡ tan."
+    },
+    {
+     "ai": "thuyentruong",
+     "ten": "Thuyền trưởng",
+     "loi": "Dậy! Kêu cầu thần của ông đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giôna nằm ngủ say dưới hầm tàu."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Trong bụng cá",
+   "nguon": "Gn 2,1-3.11; 3,1-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa khiến một con cá lớn nuốt ông Giôna."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ở trong bụng cá ba ngày ba đêm."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Từ cảnh ngặt nghèo, con kêu lên Đức Chúa."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Và Ngài đã thương đáp lời con."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi Thiên Chúa bảo con cá, và nó nhả ông ra trên đất liền."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy đứng dậy, đi đến Ninivê, và hô cho dân thành biết lời Ta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lần này, ông Giôna đi đến Ninivê, đúng như lời Chúa phán."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ninivê là thành phố rộng lớn, đi ngang qua phải mất ba ngày đường."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Còn bốn mươi ngày nữa, Ninivê sẽ bị phá đổ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ninivê tin vào Thiên Chúa, từ người lớn đến trẻ nhỏ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con cá lớn nuốt ông Giôna, ba ngày ba đêm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con cá nhả ông ra trên đất liền."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ninivê rộng đến nỗi đi ngang phải mất ba ngày."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Thành Ninivê trở lại",
+   "nguon": "Gn 3,5-10; 4,1-7",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ninivê ăn chay, mặc áo vải thô và hết sức kêu cầu Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua cũng rời ngai, khoác áo vải thô, ngồi trên tro."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Họ sám hối, nghĩa là nhận lỗi và bỏ đường xấu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa thấy họ bỏ đường gian ác mà trở lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người không giáng tai hoạ xuống thành nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhưng ông Giôna bực mình, bực lắm."
+    },
+    {
+     "ai": "giona",
+     "ten": "Giôna",
+     "loi": "Con biết Ngài là Thiên Chúa từ bi nhân hậu, chậm giận, giàu tình thương!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông ra ngoài thành, làm một cái lều, ngồi bên dưới xem thành sẽ ra sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cho một cây thầu dầu mọc lên che nắng cho ông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giôna vui lắm. Nhưng hôm sau, một con sâu cắn cây, và cây héo đi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua rời ngai, ngồi trên tro để kêu cầu Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giôna ngồi trong lều, xem thành phố sẽ ra sao."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cây thầu dầu mọc lên cho ông bóng mát."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Chúa thương mọi người",
+   "nguon": "Gn 4,7-11; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mặt trời mọc, gió nóng thổi, nắng giội xuống đầu ông Giôna."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông mệt lả, và giận vì cây thầu dầu héo mất."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi thương cái cây mà ngươi đâu có vất vả vì nó."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Còn Ta, chẳng lẽ Ta lại không thương Ninivê, thành phố lớn?"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Trong thành có hơn một trăm hai mươi ngàn người, và cả nhiều thú vật."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy Chúa thương cả những người làm sai hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đúng rồi. Chúa thương mọi người, và chờ ai cũng quay về với Người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin giúp con biết nhận lỗi và biết thương người khác."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chúa thương mọi người thật nhiều! Mình đi tìm trang tiếp theo nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắng gắt giội xuống đầu ông Giôna."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ngươi thương cái cây, còn Ta thương Ninivê."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ sẽ giúp Cốm tìm trang tiếp theo!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ai nuốt ông Giôna?",
+   "luaChon": [
+    "Con sóng",
+    "Con cá lớn",
+    "Con tàu"
+   ],
+   "dung": "Con cá lớn",
+   "goiY": "Chúa khiến một con vật lớn dưới biển nuốt ông.",
+   "khen": "Đúng rồi! Con cá lớn nuốt ông Giôna."
+  },
+  {
+   "cauHoi": "Ông Giôna ở trong bụng cá mấy ngày?",
+   "luaChon": [
+    "Một ngày",
+    "Mười ngày",
+    "Ba ngày"
+   ],
+   "dung": "Ba ngày",
+   "goiY": "Nhớ lại: ông ở trong bụng cá bao nhiêu đêm?",
+   "khen": "Giỏi quá! Ông ở trong bụng cá ba ngày."
+  },
+  {
+   "cauHoi": "Cây gì che nắng cho ông Giôna?",
+   "luaChon": [
+    "Cây thầu dầu",
+    "Cây thông",
+    "Cây chuối"
+   ],
+   "dung": "Cây thầu dầu",
+   "goiY": "Cây mọc lên che nắng cho ông, bên cái lều.",
+   "khen": "Chính xác! Cây thầu dầu che nắng cho ông."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Ninivê!"
+}

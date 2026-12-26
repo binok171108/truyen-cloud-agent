@@ -1,0 +1,354 @@
+{
+ "truyen": "thamtu",
+ "chuong": "tn29",
+ "so": 29,
+ "ten": "Đại Hội Siêu Anh Hùng Cảm Xúc",
+ "ghiChuNguon": "Nguồn đã mở 27/11: KidsHealth \"Understanding Your Emotions\" https://kidshealth.org/en/teens/understand-emotions.html (\"There are no good or bad emotions, but there are good and bad ways of expressing (or acting on) emotions.\"; \"Both positive and negative emotions are normal.\"; \"We might judge ourselves for feeling a certain way, like if we feel jealous ... it's better to notice how we actually feel.\"; \"Notice that each emotion passes\"; \"Share your feelings with the people closest to you.\"). Cách làm dịu dùng lại nguồn đã mở ở chương trước: đếm đến 10, thở chậm (NHS \"Anger\", tn02); nói \"Tớ thấy… khi…\" (KidsHealth \"Sibling Rivalry\", tn09); khóc cũng được, ở bên, lắng nghe (KidsHealth, tn23); gần nước phải có người lớn trông (CDC, AAP, tn17). Mẹ Cốm ngồi trông trên cát khô suốt chương.",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doozie",
+   "ten": "Doozie"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "kinhlup",
+   "ten": "Kính Lúp"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Lâu đài cát",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm Chủ nhật, cả đội ra Bãi Mỹ Khê. Mẹ Cốm ngồi trên cát khô gần đó, trông các bạn."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Hôm nay là Đại Hội Siêu Anh Hùng Cảm Xúc! Mình xây lâu đài trước nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie cắm chiếc vỏ sò hồng lên đỉnh tháp. Lâu đài đẹp quá!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ào! Một con sóng to tràn lên. Tháp lâu đài đổ, vỏ sò biến mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian giậm chân. Shizuka lùi lại, run run. Doozie mếu máo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba đám mây bay lên: Mây Giận, Mây Sợ, Mây Buồn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụ án mới: làm sao để mây dịu đi?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Lâu đài của tụi mình!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Giận phồng to."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Buồn rơi nước mắt."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ba đám mây",
+   "loi": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi rồi! Mây Giận đỏ, Mây Sợ tím, Mây Buồn xanh."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Mây không xấu đâu. Mây chỉ cho biết bạn đang thấy gì. Manh mối chỉ là gợi ý thôi nhé!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Mình hỏi nhau nhé. Cậu thấy thế nào?"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ giận! Tớ xây mãi mà sóng làm đổ hết."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ sợ sóng to lắm."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Còn tớ buồn. Vỏ sò hồng của tớ mất rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba bạn đều có mây. Mình làm gì đây?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Mây không xấu đâu!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cậu thấy thế nào?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Sợ run run."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Chọn cách làm dịu",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giận, sợ, buồn đều bình thường. Mình chọn cách làm dịu nhé!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ nhớ rồi: hít thật sâu, đếm đến mười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian hít vào, thở ra, đếm một, hai… đến mười. Mây Giận nhỏ dần."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Sóng to làm tớ sợ. Tớ lùi lên cát khô, ngồi cạnh cô nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka ngồi cạnh mẹ Cốm, thở thật chậm. Mây Sợ nhỏ dần."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai mây nhỏ rồi! Còn Mây Buồn của Doozie."
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Tớ vẫn buồn lắm…"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Một, hai, ba…"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ở cạnh người lớn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Giận nhỏ lại rồi."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Mây Buồn, Mây Ghen",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie khóc. Mây Buồn càng lúc càng to."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Đừng khóc nữa! Có cái vỏ sò thôi mà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Buồn thì khóc cũng được. Tớ ngồi cạnh cậu nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm và Shizuka ôm Doozie, lắng nghe Doozie kể về vỏ sò. Mây Buồn nhỏ dần."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Tớ soi thấy rồi! Một mép hồng nhô lên trong cát."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doozie reo lên. Cốm cũng muốn có vỏ sò đẹp thế, Mây Ghen bay lên."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thấy ghen khi vỏ sò đẹp không phải của tớ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Vỏ sò của tớ đây rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Khóc cũng được mà."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Ghen phồng má."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Siêu anh hùng cảm xúc",
+   "loi": [
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cảm ơn cậu đã nói thật. Mình cắm vỏ sò lên lâu đài chung nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả đội xây lại lâu đài, xa mép nước hơn. Mây Ghen nhỏ dần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mây Buồn và Mây Ghen tan thành mưa bụi lấp lánh."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Cảm xúc nào cũng bình thường. Chọn cách làm dịu, các cậu là siêu anh hùng!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đại Hội vui quá!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Thám Tử: Cảm xúc nào cũng được, mình chọn cách làm dịu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Ngũ Hành Sơn."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lâu đài mới đẹp hơn!"
+    },
+    {
+     "ai": "doozie",
+     "ten": "Doozie",
+     "loi": "Cảm ơn cậu nói thật."
+    },
+    {
+     "ai": "kinhlup",
+     "ten": "Kính Lúp",
+     "loi": "Siêu anh hùng cảm xúc!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Thấy giận, sợ, buồn, có sao không?",
+   "luaChon": [
+    "Bình thường, ai cũng có",
+    "Xấu lắm, phải giấu",
+    "Phải cười ngay"
+   ],
+   "dung": "Bình thường, ai cũng có",
+   "goiY": "Kính Lúp nói gì về mây?",
+   "khen": "Đúng rồi! Cảm xúc nào cũng bình thường."
+  },
+  {
+   "cauHoi": "Sóng to làm con sợ thì sao?",
+   "luaChon": [
+    "Lùi lên, cạnh người lớn",
+    "Chạy ra chỗ sóng",
+    "Đứng một mình"
+   ],
+   "dung": "Lùi lên, cạnh người lớn",
+   "goiY": "Shizuka đã làm gì?",
+   "khen": "Giỏi quá! Lùi lên, ở cạnh người lớn."
+  }
+ ],
+ "cauKet": "Sổ Thám Tử có thêm: Đại Hội Siêu Anh Hùng Cảm Xúc!"
+}

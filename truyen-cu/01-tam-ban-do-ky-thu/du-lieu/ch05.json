@@ -1,0 +1,401 @@
+{
+ "truyen": "com",
+ "chuong": "ch05",
+ "so": 5,
+ "ten": "Chong chóng mắc trên cây",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  },
+  {
+   "ma": "co",
+   "ten": "Cô giáo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phố Doraemon",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió thổi vi vu trên phố Doraemon."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Xem nè! Chong chóng của tớ quay nhanh chưa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đẹp quá! Cho tớ chạy cùng với!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita, chạy chậm thôi, coi chừng vấp!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ… ơ… á!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita vấp chân, chong chóng tuột khỏi tay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió cuốn chong chóng bay vèo lên cao."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Gió thổi vào cánh làm chong chóng quay."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ… tớ lại vấp rồi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Trường của Nobita ở cuối phố đó."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Cây cao cạnh sân trường",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chong chóng mắc trên cành cây cao nhất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hu hu… chong chóng của tớ!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cao quá. Mình không với tới được."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cành ấy còn cao hơn mái trường!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Ơ, hình như có ai vừa bay đi."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đừng buồn, Nobita. Ta cùng nghĩ cách."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cây cao lắm, không được trèo đâu."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chong chóng ơi, xuống đây!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một chiếc lông chim cạnh chong chóng!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình phải cẩn thận nhé."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Dưới gốc cây",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian và Suneo chạy tới."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Dễ ợt! Để tớ trèo lên lấy cho!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Trèo làm gì? Tớ mua cái mới cho!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Trèo nhanh hơn chứ!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Mua thì đỡ phải trèo!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn cãi nhau to, Nobita càng mếu."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Dừng lại! Trèo cây cao dễ ngã lắm."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình cùng nghĩ một cách thật an toàn nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Carlita dạy tớ: đi chậm mà chắc là giỏi!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng vậy. Tớ chia việc cho từng bạn nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Tớ khoẻ nhất xóm đấy!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Nhà tớ có nhiều đồ chơi lắm!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "An toàn là trên hết."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ… các cậu đừng cãi nữa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Sân trường",
+   "loi": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Shizuka và Cốm đi mời cô giáo nhé."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Jaian khiêng thang, Suneo mang sào của trường."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nobita chỉ chỗ chong chóng cho cô nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mỗi bạn một việc, chẳng ai cãi nữa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nó ở cành cao nhất, bên trái ạ!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Các con đứng xa gốc cây nhé. Để cô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon giữ chặt chân thang cho cô."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô bước lên thang thấp, cầm sào thật chắc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô khều nhẹ. Chong chóng rơi xuống, xoay tròn!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bắt được rồi! Nobita ơi, của cậu này!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Đứng thang phải có người giữ chân thang."
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Có việc khó, các con nhờ người lớn nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chong chóng sắp xuống rồi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sân trường",
+   "loi": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cảm ơn mọi người! Con cảm ơn cô ạ!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Hì, không trèo mà vẫn lấy được."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Cũng chẳng cần mua cái mới!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mỗi bạn một việc, việc khó thành dễ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Gió lại thổi. Chong chóng quay tít."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm nắm tay nhau, nhảy vòng tròn."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ chiếc chong chóng nhỏ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Phố Doraemon lên bản đồ rồi! Đi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Quay tít, quay tít!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Làm cùng nhau vui hơn nhiều!"
+    },
+    {
+     "ai": "co",
+     "ten": "Cô giáo",
+     "loi": "Các con giỏi lắm!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Đồ chơi mắc trên cây cao, mình nên làm gì?",
+   "luaChon": [
+    "Nhờ người lớn giúp",
+    "Tự trèo lên",
+    "Ném đá lên"
+   ],
+   "dung": "Nhờ người lớn giúp",
+   "goiY": "Ai đã lấy chong chóng xuống giúp các bạn?",
+   "khen": "Đúng rồi! Không trèo cây cao nhé."
+  },
+  {
+   "cauHoi": "Doraemon giúp cả nhóm bằng cách nào?",
+   "luaChon": [
+    "Chia việc cho từng bạn",
+    "Tự làm hết",
+    "Mua cái mới"
+   ],
+   "dung": "Chia việc cho từng bạn",
+   "goiY": "Mỗi bạn được làm một việc đó.",
+   "khen": "Giỏi quá! Mỗi bạn một việc."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Phố Doraemon!"
+}

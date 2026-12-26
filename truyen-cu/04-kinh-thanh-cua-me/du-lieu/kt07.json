@@ -1,0 +1,408 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt07",
+ "so": 7,
+ "ten": "Cậu bé trong chiếc giỏ",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "mose",
+   "ten": "Môsê"
+  },
+  {
+   "ma": "thienchua",
+   "ten": "Thiên Chúa"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Dân Ítraen ở Ai Cập",
+   "nguon": "khung truyện; Xh 1,7-14.22",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều muộn, Cốm ngồi bên bờ nước, nắm trang giấy mới trong tay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm đọc to đi, tớ muốn nghe!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ở xứ Ai Cập, con cháu ông Giacóp ngày càng đông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Rồi một vị vua mới lên ngôi, không biết ông Giuse là ai."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua sợ dân Ítraen đông, nên bắt họ làm việc nặng nhọc suốt ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ phải trộn hồ làm gạch, xây thành, đời sống cứ cay đắng mãi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua còn ra một lệnh rất độc ác về những bé trai mới sinh."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ôi, thương các em bé quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Ítraen phải làm gạch, xây thành mỗi ngày."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhà vua mới không biết ông Giuse là ai."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nghe mà thương dân Ítraen quá."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Chiếc giỏ trên sông",
+   "nguon": "Xh 2,1-10",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một bà mẹ sinh được một bé trai kháu khỉnh. Bà giấu bé suốt ba tháng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi không giấu được nữa, bà lấy một chiếc giỏ cói, trét nhựa chống nước."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà đặt bé vào giỏ, rồi để giỏ giữa đám lau sậy bên bờ sông."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chị của bé đứng xa xa để xem chuyện gì sẽ xảy ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Công chúa, con gái vua Pharaô, xuống sông tắm. Cô thấy chiếc giỏ, liền sai người lấy lên."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mở giỏ ra, bé đang khóc. Cô động lòng thương bé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chị bé liền hỏi: để em đi gọi một người nuôi bé cho cô nhé?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cô đồng ý. Thế là chính mẹ ruột của bé được nuôi bé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khi bé lớn, cô nhận bé làm con, đặt tên là Môsê, nghĩa là \"được vớt lên khỏi nước\"."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bà mẹ lấy giỏ cói, trét nhựa rồi đặt bé vào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chị của bé đứng xa xa canh chừng."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Con gái vua Pharaô thấy giỏ và thương bé."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bụi gai cháy",
+   "nguon": "Xh 3,1-6",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê lớn lên, và chăn chiên cho cha vợ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một hôm, ông dẫn đàn chiên đến núi của Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông thấy bụi cây cháy bừng, nhưng bụi cây không bị thiêu rụi."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Mình phải lại xem cảnh lạ này: sao bụi cây không cháy rụi?"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Môsê! Môsê!"
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Dạ, tôi đây!"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Đừng lại gần. Hãy cởi dép ra, vì chỗ con đứng là đất thánh."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta là Thiên Chúa của cha ông con: Ápraham, Isaác và Giacóp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê che mặt lại, vì ông sợ nhìn vào Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bụi gai cháy bừng mà không bị thiêu rụi."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Hãy cởi dép ra, vì chỗ con đứng là đất thánh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê chăn chiên ở núi của Thiên Chúa."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Chúa sai Môsê",
+   "nguon": "Xh 3,7-12",
+   "loi": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đã thấy rõ cảnh khổ cực của dân Ta bên Ai Cập."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đã nghe tiếng họ kêu than, và Ta biết nỗi đau của họ."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta xuống giải thoát họ, đưa họ đến một miền đất tốt tươi, rộng lớn."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Bây giờ, Ta sai con đến với Pharaô, để đưa dân Ta ra khỏi Ai Cập."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Con là ai mà dám đến với Pharaô?"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta sẽ ở với con."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa nghe thấy cả tiếng kêu của dân, Mẹ nhỉ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ừ con. Chúa luôn nghe tiếng kêu của người đau khổ."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đã thấy cảnh khổ cực của dân Ta bên Ai Cập."
+    },
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Con là ai mà dám đến với Pharaô?"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta đưa họ đến một miền đất tốt tươi, rộng lớn."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ta là Đấng Hiện Hữu",
+   "nguon": "Xh 3,13-14; 4,10-16; khung truyện",
+   "loi": [
+    {
+     "ai": "mose",
+     "ten": "Môsê",
+     "loi": "Nếu dân hỏi tên Ngài, con phải nói sao?"
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta là Đấng Hiện Hữu."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Môsê lại thưa rằng ông không có tài ăn nói, vì cứng miệng cứng lưỡi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thiên Chúa cho anh của Môsê là Aharon đi cùng, để nói thay ông với dân."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, \"Đấng Hiện Hữu\" nghĩa là gì?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Nghĩa là Chúa luôn ở đó, ở với mình, mãi mãi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, con cảm ơn Chúa luôn ở với con."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Pharaô có chịu cho dân đi không? Trang sau lạc đâu rồi nhỉ?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Aharon, anh của Môsê, đi cùng để nói thay ông."
+    },
+    {
+     "ai": "thienchua",
+     "ten": "Thiên Chúa",
+     "loi": "Ta là Đấng Hiện Hữu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Con cảm ơn Chúa luôn ở với con."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bà mẹ đặt bé vào cái gì?",
+   "luaChon": [
+    "Cái chậu",
+    "Cái hòm",
+    "Chiếc giỏ cói"
+   ],
+   "dung": "Chiếc giỏ cói",
+   "goiY": "Bà trét nhựa để giỏ khỏi thấm nước.",
+   "khen": "Đúng rồi! Bà đặt bé vào chiếc giỏ cói."
+  },
+  {
+   "cauHoi": "Chúa bảo Môsê cởi gì ra?",
+   "luaChon": [
+    "Mũ",
+    "Dép",
+    "Áo"
+   ],
+   "dung": "Dép",
+   "goiY": "Chỗ Môsê đứng là đất thánh.",
+   "khen": "Giỏi quá! Môsê phải cởi dép ra."
+  },
+  {
+   "cauHoi": "Ai vớt bé lên khỏi sông?",
+   "luaChon": [
+    "Công chúa",
+    "Chị của bé",
+    "Bác thuỷ thủ"
+   ],
+   "dung": "Công chúa",
+   "goiY": "Một người con gái nhà vua xuống tắm.",
+   "khen": "Đúng rồi! Công chúa vớt bé lên."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Sông Nin!"
+}

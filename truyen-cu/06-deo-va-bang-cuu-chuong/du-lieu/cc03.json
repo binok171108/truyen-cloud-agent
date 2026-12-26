@@ -1,0 +1,462 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc03",
+ "so": 3,
+ "ten": "Xe ba bánh vượt dốc",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  },
+  {
+   "ma": "ongrua",
+   "ten": "Ông Rùa"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chủ nhật, Cốm mở vở ô li trên bãi cỏ công viên. Trang vở bỗng rung rinh."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bộp! Dẻo nhảy ra khỏi vở, đáp xuống bãi cỏ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Cốm! Ơ, sáng nay công viên đông vui thế?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Cuộc đua xe ba bánh vượt dốc đấy cháu. Ông làm trọng tài!"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Đường đua đi từ công viên, lên đồi qua rừng, rồi xuống tận bãi biển. Về đích có quà!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa và George đã chờ sẵn từ sớm. George nhảy cẫng lên: Đua! Đua!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ông ơi, cháu không có xe. Cháu chạy bộ theo các bạn được không ạ?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Được chứ. Chân cháu dẻo thế, chạy nhanh lắm. Nhưng nhớ: chậm mà chắc nhé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Mời các tay đua đưa xe vào vạch xuất phát. Xe ba bánh: một bánh trước, hai bánh sau."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Xe đỏ của tớ lăn tới vạch trước nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một xe có ba bánh. Ba nhân một bằng ba: lấy ba, một lần.",
+     "phepTinh": "3 × 1 = 3"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Xe xanh! Xe George bé nhất!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai xe: ba bánh, thêm ba bánh nữa. Ba nhân hai bằng sáu!",
+     "phepTinh": "3 × 2 = 6"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tới lượt tớ! Xe vàng lăn vào chỗ cuối cùng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm cách ba nhé: ba, sáu, chín!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, ba cộng ba cộng ba bằng chín đấy.",
+     "phepTinh": "3 + 3 + 3 = 9"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba xe, mỗi xe ba bánh. Viết gọn là ba nhân ba bằng chín: lấy ba, ba lần!",
+     "phepTinh": "3 × 3 = 9"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Sẵn sàng… Tuýt! Xuất phát!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chặng hai: dốc đồi trong rừng. Dốc quá, cả đội dựng xe dưới chân đồi, chạy bộ lên."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Ông đi chậm, nên ông đi từ sáng sớm. Mỗi ụ đất có cờ là một trạm."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Tới trạm nào, giậm chân thật mạnh. Một cây cỏ ba lá sẽ bật lên làm quà!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa chạy qua ba trạm đầu. Giậm! Giậm! Giậm! Ba cây cỏ bật lên."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba cây cỏ, mỗi cây ba lá. Giống ba chiếc xe ở vạch xuất phát!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tới George! Giậm!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn cây cỏ, mỗi cây ba lá. Ba nhân bốn bằng mười hai!",
+     "phepTinh": "3 × 4 = 12"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trạm thứ năm của tớ! Giậm thật mạnh nào!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Năm cây, mười lăm lá. Ba nhân năm bằng mười lăm!",
+     "phepTinh": "3 × 5 = 15"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo nhún chân như lò xo, bật tưng lên cao, đáp xuống trạm sáu. Bịch!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu cây, mười tám lá. Ba nhân sáu bằng mười tám!",
+     "phepTinh": "3 × 6 = 18"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn trạm cuối. Ông Rùa ơi, ông giậm đi ạ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Rùa bước chậm thật chậm tới trạm bảy. Giậm… một cái thật nhẹ. Cỏ vẫn bật lên!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy cây cỏ, hai mươi mốt lá. Ba nhân bảy bằng hai mươi mốt!",
+     "phepTinh": "3 × 7 = 21"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Chậm mà chắc, các cháu nhé. Giờ lấy xe, đổ dốc ra biển. Đích ở đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả đội lấy xe, đổ dốc ào ào ra bãi biển. Cổng đích kẻ ô đen trắng hiện ra!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Rùa giật sợi dây. Bảy chùm bóng từ trên cao từ từ hạ xuống, đậu lên cổng đích."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy chùm, mỗi chùm ba quả. Giống bảy cây cỏ trên đồi: hai mươi mốt!",
+     "phepTinh": "3 × 7 = 21"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Peppa lao về đích đầu tiên! Ông Rùa giật dây, chùm thứ tám hạ xuống."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám chùm, hai mươi bốn quả. Ba nhân tám bằng hai mươi bốn!",
+     "phepTinh": "3 × 8 = 24"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ về đích thứ hai! Chùm thứ chín màu đỏ kìa!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín chùm, hai mươi bảy quả. Ba nhân chín bằng hai mươi bảy!",
+     "phepTinh": "3 × 9 = 27"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Dẻo! Đạp xe George đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài thật dài, nắm yên xe bé xíu. Đẩy tới, kéo lui… xe lăn lốc cốc, suýt chạy mất!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bốp! Đầu Dẻo húc trúng chùm thứ mười đang hạ xuống. Chùm bóng nảy vút lên trời!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay dài thật dài, tóm được dây bóng, thả nó đậu lên cổng đích."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hì hì! Xe vẫn đủ ba bánh, chùm bóng vẫn đủ ba quả!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười chùm, ba mươi quả. Ba nhân mười bằng ba mươi. Mười nhóm là hết cột!",
+     "phepTinh": "3 × 10 = 30"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều xuống, mặt trời đỏ ửng trên biển. Ông Rùa lấy que vẽ bảng ba lên bờ cát."
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Lễ trao giải! Phần thưởng là cả bảng ba các cháu đếm suốt đường đua."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba, sáu, chín, mười hai, mười lăm, mười tám, hai mươi mốt, hai mươi bốn, hai mươi bảy, ba mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bánh xe, lá cỏ, bóng bay: cái gì cũng có ba. Cứ thêm ba là ra dòng sau ạ!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, điều thú vị nè: ba nhân chín bằng hai mươi bảy. Hai cộng bảy bằng chín!",
+     "phepTinh": "3 × 9 = 27"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ông ơi, thế ai thắng cuộc đua ạ?"
+    },
+    {
+     "ai": "ongrua",
+     "ten": "Ông Rùa",
+     "loi": "Ai cũng về đích, ai cũng đếm đúng. Chậm mà chắc, tất cả cùng thắng!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai mình học bảng bốn nhé. Giờ tớ về vở ngủ đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép chui tọt vào trang vở. Đêm ấy, trong bếp nhà Cốm, cái bàn nhỏ bốn chân khẽ cựa mình…"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 3 × 7 = ?",
+   "luaChon": [
+    "21",
+    "20",
+    "24"
+   ],
+   "dung": "21",
+   "goiY": "Lấy ba, bảy lần.",
+   "khen": "Đúng rồi! Ba nhân bảy bằng hai mươi mốt."
+  },
+  {
+   "cauHoi": "Có năm xe, mỗi xe ba bánh. Tất cả mấy bánh?",
+   "luaChon": [
+    "18",
+    "15",
+    "5"
+   ],
+   "dung": "15",
+   "goiY": "Ba nhân năm.",
+   "khen": "Giỏi lắm! Ba nhân năm bằng mười lăm."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 6",
+   "luaChon": [
+    "2",
+    "1",
+    "3"
+   ],
+   "dung": "2",
+   "goiY": "Lấy ba mấy lần thì được sáu?",
+   "khen": "Đúng! Ba nhân hai bằng sáu."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 3 + 3 + 3",
+   "luaChon": [
+    "3 × 3",
+    "3 × 2",
+    "3 × 4"
+   ],
+   "dung": "3 × 3",
+   "goiY": "Có mấy số ba cộng với nhau?",
+   "khen": "Đúng rồi! Lấy ba, ba lần. Ba nhân ba bằng chín."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 3 × 9 = 30",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại ba nhân chín xem nào.",
+   "khen": "Đúng là sai rồi! 3 × 9 = 27. Ba nhân chín bằng hai mươi bảy."
+  },
+  {
+   "cauHoi": "Đếm thêm ba: số tiếp theo là? 15, 18, 21, ?",
+   "luaChon": [
+    "27",
+    "25",
+    "24"
+   ],
+   "dung": "24",
+   "goiY": "Lấy số cuối cộng thêm ba.",
+   "khen": "Đúng rồi! Ba nhân tám bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 30?",
+   "luaChon": [
+    "3 × 11",
+    "3 × 10",
+    "3 × 9"
+   ],
+   "dung": "3 × 10",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Ba nhân mười bằng ba mươi."
+  },
+  {
+   "cauHoi": "Có bốn cây, mỗi cây ba lá. Tất cả mấy lá?",
+   "luaChon": [
+    "4",
+    "15",
+    "12"
+   ],
+   "dung": "12",
+   "goiY": "Ba nhân bốn.",
+   "khen": "Giỏi lắm! Ba nhân bốn bằng mười hai."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 3 × ? = 3",
+   "luaChon": [
+    "2",
+    "1",
+    "3"
+   ],
+   "dung": "1",
+   "goiY": "Lấy ba mấy lần thì được ba?",
+   "khen": "Đúng! Ba nhân một bằng ba."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 3 × 6  ?  3 × 8",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": "<",
+   "goiY": "3 × 6 = 18. Còn 3 × 8?",
+   "khen": "Đúng rồi! 18 < 24."
+  }
+ ]
+}

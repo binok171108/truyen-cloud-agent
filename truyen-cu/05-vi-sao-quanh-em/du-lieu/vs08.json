@@ -1,0 +1,344 @@
+{
+ "truyen": "visao",
+ "chuong": "vs08",
+ "so": 8,
+ "ten": "Đất dưới chân từ đâu ra?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "suneo",
+   "ten": "Suneo"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Bãi đất trống",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ thứ tám bay về bãi đất trống. Jaian và Suneo đang chơi cạnh mấy ống cống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên bãi có đá to, sỏi nhỏ, cát vàng và đất nâu mềm."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ biết rồi! Đất là đá bị nghiền nhỏ ra, phải không?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ hỏi: Đất dưới chân từ đâu ra?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Suneo nói đúng một phần thôi. Trong đất còn nhiều thứ nữa cơ!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nhiều thứ gì? Sao Ước kể nghe đi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang thứ tám đây rồi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Bãi đất này là của tụi tớ!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Tớ thông minh nhất mà!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đá nứt ra",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạnh ống cống có một tảng đá nứt. Một cây non mọc ngay trong khe."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rễ cây len vào khe đá. Rễ lớn lên, đẩy khe nứt rộng thêm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ban ngày nắng nóng, ban đêm lạnh. Đá cứ nở ra rồi co lại, lâu dần cũng nứt."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Còn nước và gió thì sao?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước và gió cứ mài mãi, đá vỡ dần thành mảnh nhỏ."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cây nhỏ xíu mà làm nứt được đá to. Khỏe ghê!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rễ cây khỏe lắm đó!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Cây ơi, cố lên!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đá cũng biết nứt cơ à!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Đá thành sỏi, thành cát",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình thử nhé! Tớ bỏ mấy viên đường vuông vào lọ, giả làm đá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian đậy nắp, lắc lọ thật lâu. Lắc, lắc, lắc!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Ồ! Viên vuông thành viên tròn, dưới đáy có bột trắng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ngoài sông cũng vậy: nước cuốn đá lăn, va vào nhau, mòn tròn thành sỏi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Sỏi nhỏ dần thành cát. Sông, sóng và gió mang cát đi xa, làm thành bãi cát, đụn cát."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lắc mỏi cả tay! Sông chắc phải lăn đá lâu lắm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lắc nữa, lắc nữa!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Viên tròn như sỏi suối!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đá to, sỏi nhỏ, cát mịn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Trong đất có gì?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước dẫn các bạn ra góc vườn đầy lá rụng, rồi làm phép ra một hộp đất có kính ở mặt trước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đất thật gồm hạt đá vụn, mùn từ lá mục, thêm cả nước và không khí."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Có cả giun đang bò kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giun đào đường hầm cho không khí và nước đi vào đất. Đất có giun là đất tốt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn bao nhiêu sinh vật nhỏ xíu sống trong đất nữa, phải không Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng rồi! Đất là nhà của muôn sinh vật nhỏ."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Vậy đất đâu chỉ là đá nghiền, Suneo ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá mục ở trên, đá vụn ở dưới!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Chào bạn giun!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đất cũng có sự sống!"
+    }
+   ],
+   "phim": [
+    "phim/ep08-da-thanh-soi-cat-va-dat.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời thứ tám",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao cạnh góc vườn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi nhé: Đất có đá vụn, mùn và sự sống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tem trả lời thứ tám hiện lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Lá rụng mục ra thành mùn, lại nuôi cây mới lớn lên."
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Từ nay tớ không vứt lá khô đi nữa, để nó làm mùn!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Ơ, trang sổ bay lên ngôi đền trên đồi kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nobita đang ở đó, kể chuyện suối nước nóng đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tám tem rồi!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Lên đền thôi!"
+    },
+    {
+     "ai": "suneo",
+     "ten": "Suneo",
+     "loi": "Đất quý lắm đó!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trong đất có gì?",
+   "luaChon": [
+    "Đá vụn, mùn và giun",
+    "Chỉ có đá nghiền",
+    "Chỉ có cát"
+   ],
+   "dung": "Đá vụn, mùn và giun",
+   "goiY": "Hộp đất của Sao Ước có những lớp gì?",
+   "khen": "Đúng rồi! Đất có đá vụn, mùn và sự sống."
+  },
+  {
+   "cauHoi": "Cái gì làm đá nứt dần?",
+   "luaChon": [
+    "Rễ cây, nắng, nước",
+    "Con mèo",
+    "Tiếng hát"
+   ],
+   "dung": "Rễ cây, nắng, nước",
+   "goiY": "Cây non mọc ở đâu trên tảng đá?",
+   "khen": "Giỏi quá! Rễ cây, nóng lạnh, nước và gió làm đá nứt."
+  },
+  {
+   "cauHoi": "Giun giúp gì cho đất?",
+   "luaChon": [
+    "Đào đường cho khí, nước",
+    "Ăn hết đá",
+    "Làm đất khô"
+   ],
+   "dung": "Đào đường cho khí, nước",
+   "goiY": "Đường hầm của giun để cho gì đi vào?",
+   "khen": "Đúng rồi! Giun đào đường cho không khí và nước."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đá và đất!"
+}

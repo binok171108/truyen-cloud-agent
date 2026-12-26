@@ -1,0 +1,358 @@
+{
+ "truyen": "visao",
+ "chuong": "vs30",
+ "so": 30,
+ "ten": "Bếp của Bác Tanaka",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "tanaka",
+   "ten": "Bác Tanaka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Quán ramen của Bác Tanaka",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ cuối cùng bay qua tấm rèm xanh, đáp xuống quầy quán ramen của Bác Tanaka."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác Tanaka ơi, trang sổ hỏi: \"Vì sao nấu thì thức ăn đổi khác?\" Bác chỉ cho cháu với ạ!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Được chứ, các cháu. Nhìn nồi nước dùng đang sôi sùng sục này."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốc trà đá đặt cạnh bếp, đá tan nhanh ơi là nhanh!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nhiệt luôn đi từ chỗ nóng sang chỗ lạnh hơn. Bếp nóng sưởi ấm nồi, trà ấm làm tan đá."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thế nên đứng gần bếp thấy nóng mặt ạ!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Đúng rồi cháu. Bếp nóng thì để người lớn đứng nấu nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nồi nước dùng này Bác ninh từ sáng sớm đấy!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ cuối cùng đây rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thơm quá, bụng tớ réo ùng ục!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Luộc, hấp, áp chảo",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trên quầy có ba món đang nấu: nồi trứng luộc, xửng bánh bao hấp, chảo bánh xếp áp chảo."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ba món, ba cách đưa nhiệt tới thức ăn."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Luộc là nước sôi ôm lấy quả trứng. Hấp là hơi nước nóng bao quanh chiếc bánh bao."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Áp chảo là chảo nóng chạm thẳng vào đáy bánh, làm đáy vàng giòn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bánh bao của Bác nở to, xốp mềm. Vì sao vậy ạ?"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Trong bột có men tạo ra bọt khí. Gặp nóng, bọt khí nở ra, bánh phồng lên."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bác ơi, cháu ngửi thấy mùi bánh thơm lừng rồi ạ! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bánh bao nóng hổi, tớ chỉ thích bánh rán thôi!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Món nào cũng phải canh lửa vừa phải."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Bỏng ngô và trứng ốp",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác Tanaka rắc một nắm hạt bắp vào chảo có nắp kính, rồi đặt lên bếp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lụp bụp! Hạt bắp nổ bung thành bỏng ngô trắng xốp!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bác ơi, vì sao hạt bắp nổ được ạ?"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Trong hạt bắp có một chút nước. Nóng lên, nước biến thành hơi, đẩy mạnh làm vỏ hạt bung ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bên cạnh, quả trứng ốp trong chảo nhỏ: lòng trắng còn trong veo."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lòng trắng đổi từ trong veo sang trắng đục, đông lại rồi!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nhiệt làm thức ăn đổi khác: trứng đông lại, rau mềm ra, bánh vàng thơm."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bỏng ngô nảy tưng tưng trong chảo!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bỏng ngô này để dành các cháu ăn sau nhé."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tủ lạnh làm lạnh thế nào?",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở góc bếp là chiếc tủ lạnh hai ngăn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm mở tủ ra xem nào. Ngăn trên là ngăn đá, ngăn dưới là ngăn mát."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngăn đá lạnh tới mức nước trong khay đông thành đá viên!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhưng tớ sờ lưng tủ lạnh thì lại thấy ấm. Lạ chưa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tủ lạnh không tạo ra cái lạnh. Nó đưa nhiệt từ bên trong ra ngoài, qua tấm lưới sau lưng tủ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lạnh làm vi khuẩn lớn chậm lại, nên đồ ăn để lâu hơn. Nhưng không giữ được mãi đâu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tủ lạnh là chiếc hộp đuổi hơi nóng ra ngoài! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mát lạnh! Tớ muốn chui vào ngồi luôn!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bánh rán để tủ lạnh vẫn ngon nhất!"
+    }
+   ],
+   "phim": [
+    "phim/ep30-nhiet-va-thuc-an.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Sổ Vì Sao đầy tem",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao, dán chiếc tem cuối cùng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba mươi trang, ba mươi tem! Sổ Vì Sao đầy kín rồi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Nhiệt đi từ chỗ nóng sang chỗ lạnh.\""
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Các cháu nhớ nhé: bếp nóng, dao sắc, dầu sôi thì để người lớn làm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tớ có món quà cho cậu. Một trang sổ trắng tinh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Câu hỏi tiếp theo là của Cốm! Cậu muốn hỏi \"Vì sao\" điều gì?"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ có nhiều câu hỏi lắm! Vì sao mèo kêu meo meo? Vì sao trăng đi theo mình?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Câu nào cũng hay. Mình cùng đi tìm câu trả lời nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nhưng ăn bỏng ngô trước đã!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ba mươi tem lấp lánh như ba mươi ngôi sao!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Quán của Bác luôn mở cửa đón các cháu!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bỏng ngô ngon nhất quả đất!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Vì sao hạt bắp nổ bung?",
+   "luaChon": [
+    "Nước trong hạt thành hơi",
+    "Bắp sợ nóng",
+    "Có người đập"
+   ],
+   "dung": "Nước trong hạt thành hơi",
+   "goiY": "Trong hạt có một chút nước.",
+   "khen": "Giỏi quá! Hơi nước đẩy vỏ hạt bung ra."
+  },
+  {
+   "cauHoi": "Nhiệt đi từ đâu sang đâu?",
+   "luaChon": [
+    "Nóng sang lạnh hơn",
+    "Lạnh sang nóng hơn",
+    "Đứng yên một chỗ"
+   ],
+   "dung": "Nóng sang lạnh hơn",
+   "goiY": "Nhớ cốc trà đá cạnh bếp.",
+   "khen": "Đúng rồi! Nhiệt đi từ chỗ nóng sang chỗ lạnh."
+  },
+  {
+   "cauHoi": "Bếp đang nóng, ai nên nấu?",
+   "luaChon": [
+    "Người lớn",
+    "Em bé",
+    "Chú mèo"
+   ],
+   "dung": "Người lớn",
+   "goiY": "Bếp nóng rất nguy hiểm.",
+   "khen": "Đúng! Bếp nóng để người lớn nấu nhé."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Bếp nóng!"
+}

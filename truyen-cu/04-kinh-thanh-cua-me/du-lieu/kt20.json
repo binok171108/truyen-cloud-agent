@@ -1,0 +1,441 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt20",
+ "so": 20,
+ "ten": "Những người bạn đầu tiên",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "giesu",
+   "ten": "Chúa Giêsu"
+  },
+  {
+   "ma": "phero",
+   "ten": "Simon"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "maria",
+   "ten": "Đức Maria"
+  },
+  {
+   "ma": "quantiec",
+   "ten": "Quản tiệc"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Từ trên thuyền",
+   "nguon": "khung truyện; Lc 5,1-5",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng hôm sau, nhà thơm mùi bánh mì nướng. Sao Ước reo lên:"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, tớ vừa tìm được một trang giấy cũ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Để con đọc. \"Chúa Giêsu đứng bên bờ hồ Ghennêxarét.\""
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân chúng chen lấn nhau đến gần Người để nghe lời Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có hai chiếc thuyền đậu dọc bờ. Những người đánh cá đang giặt lưới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu xuống thuyền của ông Simon, xin ông chèo ra xa bờ một chút."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ngồi trên thuyền giảng dạy đám đông. Giảng xong, Người bảo ông Simon:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Chèo ra chỗ nước sâu mà thả lưới bắt cá."
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon",
+     "loi": "Thưa Thầy, chúng tôi vất vả suốt đêm mà không bắt được gì cả."
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon",
+     "loi": "Nhưng vâng lời Thầy, tôi sẽ thả lưới."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bờ hồ Ghennêxarét, dân chúng chen lấn nghe Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu xuống thuyền của ông Simon."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Những người đánh cá đang giặt lưới."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mẻ cá lạ",
+   "nguon": "Lc 5,6-11",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ thả lưới xuống và bắt được rất nhiều cá, đến nỗi lưới gần rách."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ làm hiệu cho các bạn ở thuyền kia đến giúp. Hai thuyền đầy cá, nặng đến gần chìm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thấy vậy, ông Simon Phêrô sấp mặt dưới chân Chúa Giêsu."
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon",
+     "loi": "Lạy Chúa, xin tránh xa con, vì con là kẻ tội lỗi!"
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Sao ông ấy lại sợ vậy, Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Ông thấy Chúa quyền năng quá, nên thấy mình thật nhỏ bé."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Đừng sợ."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Từ nay anh sẽ là người thu phục người ta."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ đưa thuyền vào bờ, bỏ hết mọi sự mà theo Người."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai thuyền đầy cá đến gần chìm."
+    },
+    {
+     "ai": "phero",
+     "ten": "Simon",
+     "loi": "Lạy Chúa, xin tránh xa con, vì con là kẻ tội lỗi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lưới nặng cá đến nỗi gần rách."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hãy đi theo tôi",
+   "nguon": "Mt 4,18-22",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Thánh Matthêu kể: Chúa Giêsu đi dọc biển hồ Galilê, thấy hai anh em đang quăng chài."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đó là ông Simon, cũng gọi là Phêrô, và người anh là ông Anrê."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Các anh hãy theo tôi,"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "tôi sẽ làm cho các anh thành những kẻ lưới người như lưới cá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lập tức hai ông bỏ chài lưới mà đi theo Người."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đi thêm một quãng, Người thấy hai anh em khác: ông Giacôbê và ông Gioan, đang cùng cha vá lưới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người gọi các ông, và các ông bỏ thuyền, bỏ cha lại mà theo Người."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Môn đệ là gì hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Là học trò đi theo Thầy mọi nơi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Simon, cũng gọi là Phêrô, làm nghề đánh cá."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông Giacôbê và ông Gioan đang vá lưới cùng cha."
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Các anh hãy theo tôi."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Tiệc cưới ở Cana",
+   "nguon": "Ga 2,1-8",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở Cana miền Galilê có tiệc cưới. Đức Maria, Chúa Giêsu và các môn đệ đều có mặt."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đang tiệc thì hết rượu. Đức Maria nói với Chúa Giêsu:"
+    },
+    {
+     "ai": "maria",
+     "ten": "Đức Maria",
+     "loi": "Họ hết rượu rồi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu đáp rằng giờ của Người chưa đến."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đức Maria liền nói với những người phục vụ:"
+    },
+    {
+     "ai": "maria",
+     "ten": "Đức Maria",
+     "loi": "Người bảo gì, các anh cứ việc làm theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ở đó có sáu chum đá lớn. Chúa Giêsu bảo những người phục vụ:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Các anh đổ đầy nước vào chum đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ đổ nước đầy tới miệng chum. Người lại bảo:"
+    },
+    {
+     "ai": "giesu",
+     "ten": "Chúa Giêsu",
+     "loi": "Bây giờ các anh múc và đem cho ông quản tiệc."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu chum đá lớn được đổ đầy nước tới miệng."
+    },
+    {
+     "ai": "maria",
+     "ten": "Đức Maria",
+     "loi": "Người bảo gì, các anh cứ việc làm theo."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chúa Giêsu và các môn đệ cũng được mời dự tiệc cưới."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Nước hoá thành rượu",
+   "nguon": "Ga 2,9-11; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông quản tiệc nếm thử nước đã hoá thành rượu, mà không biết rượu từ đâu ra."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông gọi chú rể lại và nói:"
+    },
+    {
+     "ai": "quantiec",
+     "ten": "Quản tiệc",
+     "loi": "Ai cũng thết rượu ngon trước, khi khách ngà ngà mới đãi rượu xoàng hơn."
+    },
+    {
+     "ai": "quantiec",
+     "ten": "Quản tiệc",
+     "loi": "Còn anh, anh lại giữ rượu ngon mãi cho đến bây giờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đó là dấu lạ đầu tiên. Chúa Giêsu bày tỏ vinh quang, và các môn đệ tin vào Người."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đức Maria chỉ bảo mọi người nghe lời Chúa Giêsu thôi nhỉ."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ. Mình cũng xin Đức Mẹ cầu cùng Chúa cho mình."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Mình đọc một kinh Kính mừng nhé."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Trang sau Chúa ngồi dạy trên núi. Mai mình đi tìm nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nước trong chum đã hoá thành rượu ngon."
+    },
+    {
+     "ai": "quantiec",
+     "ten": "Quản tiệc",
+     "loi": "Anh lại giữ rượu ngon mãi cho đến bây giờ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các môn đệ đã tin vào Chúa Giêsu."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Chúa Giêsu giảng dạy từ đâu?",
+   "luaChon": [
+    "Trên cây",
+    "Trên xe",
+    "Trên thuyền"
+   ],
+   "dung": "Trên thuyền",
+   "goiY": "Người đứng trên thuyền của ông Simon để giảng.",
+   "khen": "Đúng rồi! Chúa giảng dạy từ trên thuyền."
+  },
+  {
+   "cauHoi": "Thả lưới xong, họ bắt được gì?",
+   "luaChon": [
+    "Rất nhiều cá",
+    "Rong biển",
+    "Giày cũ"
+   ],
+   "dung": "Rất nhiều cá",
+   "goiY": "Lưới nặng đến nỗi gần rách.",
+   "khen": "Giỏi quá! Họ bắt được rất nhiều cá."
+  },
+  {
+   "cauHoi": "Nước trong chum hoá thành gì?",
+   "luaChon": [
+    "Sữa",
+    "Rượu",
+    "Mật ong"
+   ],
+   "dung": "Rượu",
+   "goiY": "Người bảo múc ra cho ông quản tiệc nếm thử.",
+   "khen": "Chính xác! Nước trong chum hoá thành rượu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Cana!"
+}

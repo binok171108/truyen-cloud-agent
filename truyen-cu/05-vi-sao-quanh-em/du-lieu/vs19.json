@@ -1,0 +1,348 @@
+{
+ "truyen": "visao",
+ "chuong": "vs19",
+ "so": 19,
+ "ten": "Nóng quá, lạnh quá, khát quá",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Hải Vân Quan trên đỉnh đèo Hải Vân",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Vì Sao mắc ở Hải Vân Quan, trên đỉnh đèo Hải Vân."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Doraemon ơi, phía bắc mây xám lạnh, phía nam lại nắng ấm!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Dãy núi này chắn gió lạnh từ phía bắc thổi xuống, Nobita ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nên vào mùa đông, phía bắc đèo lạnh hơn phía nam."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, ở chỗ nóng, chỗ lạnh, con vật sống thế nào nhỉ?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Mỗi nơi, mỗi loài sống một kiểu. Mình mở Cánh cửa thần kỳ đi xem nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Leng keng! Đi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cổng thành cổ này đứng trên đỉnh đèo."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Gió trên đèo thổi mạnh ghê!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một bên mây, một bên nắng!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Đồng cỏ nắng chang chang",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cánh cửa mở ra một đồng cỏ nắng chang chang. Cả nhóm đứng xa mà nhìn."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn thằn lằn nằm phơi nắng trên đá kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thằn lằn phơi nắng cho ấm người, nóng quá thì chui vào bóng râm, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Còn bạn voi vẫy đôi tai to làm gì thế?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Voi vẫy tai cho mát. Voi còn phun nước và tắm bùn nữa, Nobita ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống bạn cún thè lưỡi thở hổn hển cho đỡ nóng!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mỗi bạn một cách làm mát! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tai voi to như cái quạt!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nóng quá, tớ cũng cần quạt mát!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nước voi phun mát rượi!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Sa mạc cát vàng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cánh cửa mở ra sa mạc mênh mông cát vàng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Nóng quá! Ở đây chẳng thấy nước đâu cả."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, bạn lạc đà sống ở đây được sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lạc đà uống rất nhiều nước một lần, rồi đi được nhiều ngày, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ biết rồi! Bướu lạc đà đựng nước!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Không phải đâu, Nobita. Bướu chứa mỡ, dùng làm sức khi thiếu ăn."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bàn chân lạc đà to bè, nên đi trên cát không bị lún."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bướu chứa mỡ, không chứa nước. Nhớ nhé! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bạn lạc đà có lông mi dài che cát!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ khát nước quá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cát nóng như chảo rang!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Miền băng tuyết lạnh giá",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cánh cửa mở ra miền băng tuyết lạnh giá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lạnh cóng! Doraemon ơi, các bạn ở đây giữ ấm thế nào?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thú xứ lạnh có lông dày và lớp mỡ dưới da. Chim thì xù lông cho ấm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Các bạn chim cánh cụt đứng sát vào nhau kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đứng sát nhau thì đỡ lạnh hơn, Cốm ạ."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Có loài tích thức ăn, có loài ngủ đông. Chim én thì bay đi tìm nơi ấm áp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đi xa cũng là một cách vượt lạnh! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cho tớ đứng sát vào với!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Brrr, đóng cửa về thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Băng trắng lấp lánh như kim cương!"
+    }
+   ],
+   "phim": [
+    "phim/ep19-dong-vat-vuot-nong-lanh-thieu-nuoc.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đèo Hải Vân lúc chiều",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm trở về đèo Hải Vân lúc chiều."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, tớ dán tem vào Sổ nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm ghi vào Sổ: Cơ thể, thói quen và đi xa giúp muôn loài."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nhưng nếu thời tiết đổi quá nhanh, các loài cũng khó theo kịp, Cốm ạ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế mình phải giữ gìn rừng và biển, đúng không Doraemon?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ sau bay về Phòng thủ công nhà Gabby! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem hình bạn lạc đà!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ trồng thêm cây!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chim én bay về phương nam kìa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bướu lạc đà chứa gì?",
+   "luaChon": [
+    "Mỡ",
+    "Nước",
+    "Cát"
+   ],
+   "dung": "Mỡ",
+   "goiY": "Không phải nước đâu nhé.",
+   "khen": "Giỏi quá! Bướu lạc đà chứa mỡ."
+  },
+  {
+   "cauHoi": "Voi làm mát bằng cách nào?",
+   "luaChon": [
+    "Vẫy đôi tai to",
+    "Mặc áo len",
+    "Đứng giữa nắng"
+   ],
+   "dung": "Vẫy đôi tai to",
+   "goiY": "Tai voi to như cái quạt.",
+   "khen": "Đúng rồi! Voi vẫy tai cho mát."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Nóng quá, lạnh quá, khát quá!"
+}

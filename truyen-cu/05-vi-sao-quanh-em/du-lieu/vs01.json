@@ -1,0 +1,399 @@
+{
+ "truyen": "visao",
+ "chuong": "vs01",
+ "so": 1,
+ "ten": "Vũng nước đi đâu?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "peppa",
+   "ten": "Peppa"
+  },
+  {
+   "ma": "george",
+   "ten": "George"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sổ Vì Sao bay tung",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sao Ước mang tới Phòng Cốm một cuốn Sổ Vì Sao. Mỗi trang là một câu hỏi \"Vì sao\" mà bạn bè từng hỏi."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng một cơn gió lùa qua cửa sổ, thổi tung các trang sổ bay đi khắp nơi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, trang sổ rơi ở đâu thì câu trả lời ở đó. Mình đi tìm nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang đầu tiên rơi xuống vườn nhà Peppa. Mưa vừa tạnh, Peppa và George đang nhảy vũng bùn."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Cốm ơi, lại đây nhảy vũng bùn với tớ! Tõm, tõm!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ nằm ngay cạnh vũng nước nè!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nắng lên. Đến chiều, vũng nước nhỏ dần rồi khô hẳn. Áo ướt của George cũng khô."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cốm ơi, nước đi đâu rồi? Tớ không thấy nó chạy đi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ hỏi đúng câu đó, George ạ: Vũng nước đi đâu?"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang đầu tiên của Sổ Vì Sao đây rồi!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Vũng bùn là chỗ chơi vui nhất!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tõm! Bùn bắn tung toé!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Hai chiếc khăn ướt",
+   "loi": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Mình thử nhé! Peppa phơi hai chiếc khăn ướt: một chiếc ngoài nắng, một chiếc trong bóng râm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm chờ một lúc rồi sờ thử hai chiếc khăn."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Khăn ngoài nắng khô trước rồi! Khăn trong bóng râm vẫn còn ướt, Cốm ơi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Nắng làm nước ấm lên và bay hơi. Nước biến thành hơi nước, bay vào không khí."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hơi nước rất nhẹ và vô hình, nên mắt mình không nhìn thấy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy nước vũng bùn cũng bay hơi lên trời hả Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng rồi! Lên cao, không khí lạnh hơn. Hơi nước lạnh đi thì gom lại thành những giọt nước rất nhỏ."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Rất nhiều giọt nhỏ ấy họp lại, làm thành mây."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Mây làm bằng nước á? Hay quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Khăn hồng trong bóng râm vẫn nhỏ giọt kìa!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hơi nước bay lên mà chẳng ai thấy!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tớ thích mây!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Mây nặng thì mưa rơi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều đó, mây xám kéo tới. Sao Ước làm phép ra một mô hình nhỏ về đường đi của nước."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trong mây, các giọt nước nhỏ va vào nhau, nhập lại thành giọt to hơn."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Giọt to dần, nặng quá, mây không giữ nổi nữa. Thế là giọt nước rơi xuống thành mưa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Lộp độp, lộp độp! Mưa rơi xuống đồi xanh."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Nước mưa rơi xuống rồi đi đâu hả Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Một ít thấm vào đất cho rễ cây uống. Phần còn lại chảy thành suối, suối ra sông, sông ra biển."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Rồi nắng lại làm nước biển bay hơi lên, phải không Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm giỏi quá! Nước cứ đi mãi một vòng như thế."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Nước đi vòng tròn! Vòng tròn!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Bay lên, thành mây, rơi xuống, rồi lại bay lên!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Mưa xong lại có vũng bùn mới!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tớ thích nghe mưa lộp độp!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Cầu vồng sau mưa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mưa sắp tạnh. Nắng ló ra phía sau lưng các bạn, còn phía trước vẫn lất phất mưa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Các cậu quay lưng về phía Mặt Trời, rồi nhìn về phía còn mưa nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chiếc cầu vồng hiện ra trên bầu trời!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Ôi, cầu vồng! Ai vẽ cầu vồng vậy, Sao Ước?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Không ai vẽ cả! Ánh nắng chui vào từng giọt mưa, bị bẻ cong và tách ra thành nhiều màu."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Màu đỏ nằm ở vòng ngoài, màu tím nằm ở vòng trong."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ thử làm cầu vồng nhỏ bằng bình xịt nước nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm quay lưng về Mặt Trời, xịt nước thành màn sương. Trong màn sương hiện một dải màu nhỏ xíu."
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Cầu vồng tí hon! Cốm giỏi quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đỏ, cam, vàng, lục, lam, chàm, tím!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Quay lưng về Mặt Trời rồi xịt nhẹ thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cầu vồng thật cần nắng và giọt mưa đó!"
+    }
+   ],
+   "phim": [
+    "phim/ep01-hanh-trinh-cua-nuoc.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Tem trả lời đầu tiên",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao. Trang đầu tiên đã được gắn lại vào sổ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi câu trả lời nhé: Nước bay lên, thành mây, rồi rơi xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một chiếc tem trả lời vàng óng hiện lên trên trang sổ."
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Vậy cơn mưa sau sẽ mang vũng bùn quay lại!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cầu vồng phép của tớ khác cầu vồng thật đấy! Cầu vồng thật cần nắng và giọt mưa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, trang sổ tiếp theo bay đi đâu rồi?"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Gió thổi nó về phía bếp nhà Gabby. Mình đi tìm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tem đầu tiên của Sổ Vì Sao!"
+    },
+    {
+     "ai": "peppa",
+     "ten": "Peppa",
+     "loi": "Tạm biệt Cốm! Nhớ quay lại nhảy bùn nhé!"
+    },
+    {
+     "ai": "george",
+     "ten": "George",
+     "loi": "Tạm biệt!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn thấy cầu vồng, Mặt Trời ở đâu?",
+   "luaChon": [
+    "Sau lưng em",
+    "Trước mặt em",
+    "Trên đỉnh đầu"
+   ],
+   "dung": "Sau lưng em",
+   "goiY": "Cốm quay lưng về phía nào nhỉ?",
+   "khen": "Đúng rồi! Quay lưng về Mặt Trời, nhìn về phía mưa."
+  },
+  {
+   "cauHoi": "Nắng làm nước vũng bùn biến thành gì?",
+   "luaChon": [
+    "Hơi nước",
+    "Bùn khô",
+    "Cát vàng"
+   ],
+   "dung": "Hơi nước",
+   "goiY": "Khăn ngoài nắng khô vì nước đi đâu?",
+   "khen": "Giỏi quá! Nước bay hơi thành hơi nước vô hình."
+  },
+  {
+   "cauHoi": "Mây được làm từ gì?",
+   "luaChon": [
+    "Những giọt nước nhỏ",
+    "Bông gòn",
+    "Khói bếp"
+   ],
+   "dung": "Những giọt nước nhỏ",
+   "goiY": "Hơi nước lạnh đi thì thành gì?",
+   "khen": "Đúng rồi! Mây là rất nhiều giọt nước nhỏ xíu."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Vũng nước!"
+}

@@ -1,0 +1,435 @@
+{
+ "truyen": "kinhthanh",
+ "chuong": "kt15",
+ "so": 15,
+ "ten": "Chờ Đấng Cứu Thế",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "vua",
+   "ten": "Vua"
+  },
+  {
+   "ma": "com_v",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "me_v",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "danien",
+   "ten": "Đanien"
+  },
+  {
+   "ma": "kyro",
+   "ten": "Vua Kyrô"
+  },
+  {
+   "ma": "isaia",
+   "ten": "Isaia"
+  },
+  {
+   "ma": "mikha",
+   "ten": "Mikha"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Xa quê",
+   "nguon": "khung truyện; Đn 1,1-6; 3,1-18",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một trang giấy mới lại nằm gọn trong tay Cốm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang này vẽ một lò lửa đỏ rực. Con sợ quá Mẹ ơi!"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đừng sợ con. Chuyện này kết thúc tốt đẹp."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dân Giuđa bị đưa đi sống xa quê, trong nước của vua Babylon."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Bị lưu đày nghĩa là bị bắt sống xa quê hương."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua dựng một bức tượng vàng, và bắt mọi người phải thờ lạy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Có ba chàng thanh niên Giuđa không chịu lạy, vì chỉ thờ một mình Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chàng ấy tên là Sátrác, Mêsác và Avết Nơgô."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lò lửa đỏ rực, nhìn mà sợ!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bức tượng vàng, vua bắt mọi người phải lạy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chàng thanh niên Giuđa không chịu lạy tượng vàng."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Trong lò lửa",
+   "nguon": "Đn 3,19-28 (+ 3,24)",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua nổi giận, truyền đốt lò nóng gấp bảy lần, rồi quăng ba chàng đang bị trói vào."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa ngọn lửa, họ vừa đi lại, vừa ngợi khen chúc tụng Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua nhìn vào lò, ngạc nhiên đứng bật dậy."
+    },
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Chẳng phải ta đã quăng ba người bị trói vào lửa sao?"
+    },
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Sao ta thấy bốn người đi lại tự do trong lò mà không hề hấn gì?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua gọi, ba chàng bước ra. Tóc không cháy sém, áo không hư, mùi lửa cũng không bám vào họ."
+    },
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Chúc tụng Thiên Chúa của họ! Người đã sai thiên sứ giải thoát các tôi tớ."
+    },
+    {
+     "ai": "com_v",
+     "ten": "Cốm",
+     "loi": "Chúa ở bên các bạn ấy trong lò lửa hả Mẹ?"
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đúng con. Ai tin cậy Chúa, Người không bỏ rơi đâu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Sao ta thấy bốn người đi lại tự do trong lò?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giữa ngọn lửa, họ vừa đi lại vừa ngợi khen Thiên Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ba chàng bước ra, tóc và áo không hề hấn gì."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Hầm sư tử",
+   "nguon": "Đn 6,11-24",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nơi đất khách, ông Đanien ngày nào cũng cầu nguyện ba lần."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua ra lệnh: suốt ba mươi ngày, không ai được cầu xin thần nào ngoài vua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các quan bắt gặp ông Đanien vẫn cầu nguyện, liền tâu lên vua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua rất đau lòng, cố tìm cách cứu ông. Nhưng luật đã ban thì không đổi được."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Người ta quăng ông Đanien vào hầm sư tử, rồi đặt phiến đá lên miệng hầm."
+    },
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Vị thần mà ngươi bền lòng phụng sự, chính vị ấy sẽ cứu ngươi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng sớm, vua vội ra hầm, gọi vọng xuống."
+    },
+    {
+     "ai": "vua",
+     "ten": "Vua",
+     "loi": "Hỡi Đanien, vị Thần ngươi bền lòng phụng sự có cứu được ngươi không?"
+    },
+    {
+     "ai": "danien",
+     "ten": "Đanien",
+     "loi": "Thiên Chúa của thần đã sai thiên sứ khoá hàm sư tử."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Ông được kéo lên, không một vết thương, vì đã tin cậy Thiên Chúa."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Phiến đá đặt trên miệng hầm sư tử."
+    },
+    {
+     "ai": "danien",
+     "ten": "Đanien",
+     "loi": "Thiên Chúa đã sai thiên sứ khoá hàm sư tử."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua lo, suốt đêm không ngủ được."
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Về xây lại Nhà Chúa",
+   "nguon": "Er 1,1-6; 1 Mcb 4,36-59",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Đến thời vua Kyrô của nước Ba Tư, Thiên Chúa tác động trên tâm trí nhà vua."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Vua thông báo cho cả vương quốc một sắc chỉ."
+    },
+    {
+     "ai": "kyro",
+     "ten": "Vua Kyrô",
+     "loi": "Ai thuộc dân Chúa, hãy lên Giêrusalem và xây Nhà Đức Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều người được Thiên Chúa thúc đẩy trong lòng, liền trỗi dậy về xây lại Nhà Chúa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hàng xóm láng giềng mạnh tay giúp họ: bạc, vàng, của cải và nhiều lễ vật."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Nhà Chúa là Đền Thờ ở Giêrusalem, nơi dân cầu nguyện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nhiều năm sau, Đền Thờ lại tan hoang và dơ bẩn. Ông Giuđa Macabê cùng anh em lên xem."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ xé áo, khóc than. Rồi họ cùng nhau dọn sạch Đền Thờ và xây bàn thờ mới."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ ca hát, dâng lễ, và mừng lễ cung hiến suốt tám ngày."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "kyro",
+     "ten": "Vua Kyrô",
+     "loi": "Hãy lên Giêrusalem và xây Nhà Đức Chúa."
+    },
+    {
+     "ai": "me_v",
+     "ten": "Mẹ",
+     "loi": "Đền Thờ là nơi dân Chúa cầu nguyện."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Họ dựng bàn thờ mới và mừng lễ tám ngày."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Lời hứa của các ngôn sứ",
+   "nguon": "Is 9,1.5; 11,6; Mk 5,1; khung truyện",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Qua bao đời, dân Chúa vẫn chờ Đấng Cứu Độ mà Thiên Chúa đã hứa."
+    },
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Dân đang lần bước giữa tối tăm đã thấy một ánh sáng huy hoàng."
+    },
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Một trẻ thơ đã chào đời để cứu ta."
+    },
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Danh hiệu của Người là Cố Vấn kỳ diệu, Thủ Lãnh hoà bình."
+    },
+    {
+     "ai": "mikha",
+     "ten": "Mikha",
+     "loi": "Hỡi Bêlem nhỏ bé, từ nơi ngươi sẽ xuất hiện vị thống lãnh Ítraen."
+    },
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Sói sẽ ở với chiên con, và một cậu bé sẽ chăn dắt chúng."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Chúa lại chọn thành Bêlem nhỏ xíu hả Mẹ?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Vì Chúa yêu những điều nhỏ bé, con ạ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lạy Chúa, xin dạy con biết kiên nhẫn chờ đợi Chúa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chúa hứa rồi, mình cùng chờ nhé! Trang sau là lúc lời hứa thành sự thật."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Dân đã thấy một ánh sáng huy hoàng."
+    },
+    {
+     "ai": "isaia",
+     "ten": "Isaia",
+     "loi": "Sói sẽ ở với chiên con, một cậu bé chăn dắt chúng."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Ba chàng thanh niên bị quăng vào đâu?",
+   "luaChon": [
+    "Hồ nước",
+    "Lò lửa",
+    "Hang tối"
+   ],
+   "dung": "Lò lửa",
+   "goiY": "Vua ra lệnh đốt nóng gấp bảy lần.",
+   "khen": "Đúng rồi! Ba chàng bị quăng vào lò lửa."
+  },
+  {
+   "cauHoi": "Vua thấy mấy người trong lò?",
+   "luaChon": [
+    "Bốn",
+    "Ba",
+    "Hai"
+   ],
+   "dung": "Bốn",
+   "goiY": "Vua ngạc nhiên vì thấy nhiều hơn ba người.",
+   "khen": "Giỏi quá! Vua thấy bốn người trong lò."
+  },
+  {
+   "cauHoi": "Ông Đanien bị quăng vào hầm gì?",
+   "luaChon": [
+    "Hầm bánh",
+    "Hầm gấu",
+    "Hầm sư tử"
+   ],
+   "dung": "Hầm sư tử",
+   "goiY": "Hầm nhốt những con vật có bờm to.",
+   "khen": "Chính xác! Hầm sư tử, nhưng Chúa bảo vệ Đanien."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Babylon!"
+}

@@ -1,0 +1,329 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct18",
+ "so": 18,
+ "ten": "Đường Hầm Âm Thanh",
+ "ghiChuNguon": "KidsHealth \"Ears\" (âm thanh làm màng nhĩ rung: \"Sounds hit the eardrum, making it move\"; không ngoáy tai: \"Don't stick things like cotton swabs… into them\"); WHO \"Deafness and hearing loss\" (nghe tiếng to không an toàn gây mất thính lực vĩnh viễn, phòng được).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "swaggy",
+   "ten": "Swaggy Waggy"
+  },
+  {
+   "ma": "jaian",
+   "ten": "Jaian"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Loa to hết cỡ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay lên Đảo Âm Nhạc của Nhà Doozie, đậu cạnh cái loa to."
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Chào Cốm! Hội diễn Đảo Âm Nhạc bắt đầu rồi! Ca sĩ mở màn là Jaian!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Jaian vặn loa to hết cỡ. Nobita đứng sát ngay bên loa, vỗ tay theo nhịp."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Nghe đây các cậu! Tớ là ca sĩ hay nhất! La la la la!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cốm ơi, tai tớ cứ ù ù. Cậu nói gì tớ nghe không rõ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, mình vào xem tai của Nobita nhé! Swaggy đi cùng tụi tớ không?"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Tớ mê âm thanh nhất. Đi thôi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Loa của tớ to nhất đảo!"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Nhảy theo nhịp nào!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tai tớ ù ù rồi…"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Mặt trống trong tai",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Doraemon chiếu đầu xanh. Nobita há miệng ngạc nhiên, tàu vù vào, theo một ống nhỏ từ cổ họng lên tai."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cốm ơi, mình đang ở trong tai. Âm thanh là rung động, chạy trong không khí vào tai."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tấm da căng tròn kia rung bần bật như mặt trống kìa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đó là màng nhĩ. Âm thanh gõ vào, màng nhĩ rung theo, như mặt trống được đánh."
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Bùm, chát, bùm, chát! Màng nhĩ nhảy theo nhạc kìa, Cốm!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Màng nhĩ rung như mặt trống!"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Bùm chát!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tàu êm ru trong tai."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Tin nhắn lên não",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màng nhĩ rung, rồi tai gửi tin nhắn lên não, nhanh như chớp."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Não nhận tin, thế là Nobita biết: Jaian đang hát! Tai giúp mình nghe đó, Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hay ghê! Tai nghe được cả tiếng chim hót lẫn tiếng mẹ gọi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng loa ngoài kia gầm lên to hết cỡ. Màng nhĩ rung bần bật, không ngừng."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tiếng quá to làm tai ù, nghe không rõ. Đó là tai đang kêu mệt."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tiếng quá to, nghe quá lâu, nhiều lần, làm tai hỏng dần. Tai hỏng thì không lành lại được."
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Ôi không! Tớ mê nhạc, nhưng tớ không muốn tai Nobita bị hỏng đâu!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tai gửi tin lên não!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Màng nhĩ rung theo tiếng hát."
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Nhạc hay phải vừa tai!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Vặn nhỏ, lùi xa",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu lùi xa loa ra nhé! Nhờ Jaian vặn nhỏ loa lại!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ lùi xa rồi. Jaian đang vặn nhỏ loa đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Màng nhĩ rung nhẹ dần, nhịp nhàng theo tiếng hát vừa tai."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Tiếng to thì lùi xa, vặn nhỏ. Đừng ngoáy tai nhé. Tai ù mãi hay đau tai thì báo người lớn."
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Nhạc vừa tai mới là nhạc hay!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Màng nhĩ rung nhẹ nhàng rồi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đứng xa loa rồi nè!"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Vặn nhỏ mà vẫn vui!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Hát nhỏ vẫn hay",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại cạnh sàn nhảy."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita đứng xa loa một chút, tai hết ù. Jaian vặn loa nhỏ vừa, rồi hát tiếp."
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Hát nhỏ mà vẫn hay nhất! Đúng không, Swaggy?"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Hay nhất luôn! Cả đảo nhảy theo Jaian nè!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Tiếng to thì lùi xa, vặn nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía lò bánh trên Đảo Khởi Đầu."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "Vặn vừa tai thôi nhé!"
+    },
+    {
+     "ai": "jaian",
+     "ten": "Jaian",
+     "loi": "La la la, nhỏ mà hay!"
+    },
+    {
+     "ai": "swaggy",
+     "ten": "Swaggy Waggy",
+     "loi": "Yo yo! Cả đảo cùng nhảy!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Gần loa to quá thì làm gì?",
+   "luaChon": [
+    "Lùi xa, vặn nhỏ",
+    "Lại gần hơn",
+    "Hét to hơn"
+   ],
+   "dung": "Lùi xa, vặn nhỏ",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Đúng rồi! Đôi tai cảm ơn em."
+  },
+  {
+   "cauHoi": "Tai giúp mình làm gì?",
+   "luaChon": [
+    "Nghe âm thanh",
+    "Ngửi mùi",
+    "Nếm vị"
+   ],
+   "dung": "Nghe âm thanh",
+   "goiY": "Nobita nghe Jaian hát.",
+   "khen": "Giỏi quá! Tai để nghe."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đôi tai!"
+}

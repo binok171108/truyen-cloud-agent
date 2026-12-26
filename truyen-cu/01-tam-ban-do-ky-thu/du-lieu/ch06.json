@@ -1,0 +1,389 @@
+{
+ "truyen": "com",
+ "chuong": "ch06",
+ "so": 6,
+ "ten": "Bát mì của Bác Tanaka",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "tanaka",
+   "ten": "Bác Tanaka"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Phòng Cốm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng nay, đèn sao vẫn nằm trên bàn Cốm."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi! Cakey gửi cậu một gói quà."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, chiếc thìa vàng! Có cả giấy nhắn nữa."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cakey nhờ cậu mang tặng Bác Tanaka đó."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mẹ ơi, con ra quán ramen nhé?"
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Ừ, nhớ đi trên vỉa hè, về trước bữa trưa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Dạ! Con chào mẹ ạ!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đèn sao Baby Box tặng tớ đó!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Giấy nhắn: Tặng Bác Tanaka. Cakey."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Đi cẩn thận nhé con!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thìa vàng của Cakey!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Quán ramen của Bác Tanaka",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Quán ramen hôm nay đông nghịt khách."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Chào cháu! Hôm nay đông quá, bác bận tíu tít."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Cháu giúp bác! Cháu bưng bát nhé!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Loảng xoảng! Nobita vội quá, đổ cả chồng bát."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ… tớ lại hậu đậu rồi."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Không sao. Bát nhựa, không vỡ đâu cháu."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình giúp việc vừa sức thôi, Nobita ạ."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Muốn giúp bác, trước hết rửa tay nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai bạn xoa xà phòng, rửa kỹ từng ngón tay."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Xoa lòng bàn tay, kẽ ngón, mu bàn tay."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Bọt xà phòng cuốn trôi vi khuẩn!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Mời vào, mời vào!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Bát nhựa, may quá!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Quầy mì",
+   "loi": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Bác cần mười bát cho mười vị khách."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình đếm nhé: một, hai, ba, bốn, năm…"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Sáu, bảy, tám, chín, mười! Đủ rồi!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Mỗi bát cần một đôi đũa nữa nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mười bát thì cần mười đôi đũa."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ xếp chậm thôi, không đổ nữa đâu."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Giỏi lắm! Xếp ngay ngắn, đẹp quá."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Một, hai, ba… mười cái bát!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Hai chiếc đũa là một đôi."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Chậm mà chắc, giống Carlita!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Bếp quán ramen",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nồi nước dùng sôi sùng sục, hơi bốc nghi ngút."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nồi rất nóng. Các cháu đứng xa ra nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita ghé lại gần. Kính bỗng mờ trắng!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ơ! Tớ không nhìn thấy gì cả!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Hơi nước gặp mặt kính lạnh hơn, đọng thành giọt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Giống gương nhà tắm mờ đi khi tắm nước nóng!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita lùi lại, lau kính. Lại thấy rõ rồi."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Hơi nước bay lên, gặp lạnh thành giọt nhỏ."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Nóng lắm! Đừng chạm nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Kính tớ lại trong rồi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Lau nhẹ là kính hết mờ."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Quầy mì",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khách về hết. Quán yên tĩnh trở lại."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Cảm ơn hai cháu. Bác mời bát mì nhỏ!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cháu cảm ơn bác! Cakey gửi bác cái này ạ."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Thìa vàng đẹp quá! Bác sẽ giữ thật kỹ."
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Sáng nay có vị khách lạ để lại tranh vẽ quán."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Mì ngon quá! Lần sau cháu lại giúp bác."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bác Tanaka cúi chào. Hai bạn cúi chào lại."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bản đồ sáng lên, vẽ bát mì bốc khói."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Quán ramen lên bản đồ rồi! Thơm quá!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Góc tranh có ngôi sao bút chì bé xíu!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Ồ, lông chim ở quầy của bác?"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thổi phù phù cho bớt nóng đã!"
+    },
+    {
+     "ai": "tanaka",
+     "ten": "Bác Tanaka",
+     "loi": "Cảm ơn các cháu nhiều lắm."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Trước khi giúp làm đồ ăn, mình cần làm gì?",
+   "luaChon": [
+    "Rửa tay sạch",
+    "Chạy thật nhanh",
+    "Nếm thử trước"
+   ],
+   "dung": "Rửa tay sạch",
+   "goiY": "Bác Tanaka dặn hai bạn làm gì đầu tiên?",
+   "khen": "Đúng rồi! Rửa tay sạch trước đã."
+  },
+  {
+   "cauHoi": "Vì sao kính Nobita bị mờ?",
+   "luaChon": [
+    "Hơi nước đọng thành giọt",
+    "Kính dính mực",
+    "Trời tối"
+   ],
+   "dung": "Hơi nước đọng thành giọt",
+   "goiY": "Nhớ nồi nước dùng bốc hơi nghi ngút.",
+   "khen": "Giỏi quá! Hơi nước đọng trên kính."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm Quán ramen!"
+}

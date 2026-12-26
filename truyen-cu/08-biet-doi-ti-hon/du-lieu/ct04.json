@@ -1,0 +1,335 @@
+{
+ "truyen": "cothe",
+ "chuong": "ct04",
+ "so": 4,
+ "ten": "Đường Trượt Thực Quản",
+ "ghiChuNguon": "KidsHealth \"Digestive System\" (nắp thanh quản đậy ống thở khi nuốt; thực quản co bóp đẩy thức ăn xuống dạ dày).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "doraemon",
+   "ten": "Doraemon"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Sặc bánh mì",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang Sổ Tí Hon bay ra công viên, đậu trên thảm cỏ. Các bạn đang ăn dã ngoại ở đó."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita vừa nhai bánh mì vừa kể chuyện cười. Bạn ấy cười to quá, rồi ho sặc sụa."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nobita ơi, cậu có sao không? Cậu ho mạnh ra nào!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khụ khụ… tớ ổn rồi, Shizuka. Miếng bánh đi lạc đường!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi lạc đường là sao nhỉ? Doraemon ơi, mình vào xem cổ họng Nobita nhé!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Cho tớ đi cùng với! Tớ muốn ghi lại để nhắc Nobita."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, các cậu vào đi. Tớ há miệng đây!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Bánh mì, táo và nước lọc nè!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Lần sau tớ nuốt xong mới cười!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ăn dã ngoại vui quá!"
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ngã ba cổ họng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu Hạt Đậu trôi qua lưỡi, tới một ngã ba. Trước mặt có hai cái cửa hang."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Cửa phía trước là ống thở, dẫn xuống phổi. Cửa phía sau là thực quản, dẫn xuống dạ dày."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hai cửa sát nhau thế này, lỡ miếng ăn đi nhầm thì sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đã có người gác cửa rồi! Đó là nắp thanh quản, như một chiếc nắp lá."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Lúc mình nuốt, nắp đóng ống thở lại. Miếng ăn trượt sang thực quản."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi lại nhé: nuốt thì nắp đóng, thở thì nắp mở."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Nắp thanh quản gác cửa ống thở!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi chép thật cẩn thận!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ngã ba có hai cửa hang!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Vì sao bị sặc",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Doraemon ơi, vừa rồi Nobita bị sặc là vì sao?"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Vì Nobita vừa nuốt vừa cười. Lúc cười, mình phải thở, nên nắp mở ra."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Một vụn bánh lọt vào cửa ống thở. Cơ thể liền ho thật mạnh để đẩy nó ra."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Vậy ho là cơ thể đang tự bảo vệ mình!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Đúng rồi, Shizuka! Nhưng nếu ho mãi không hết hoặc khó thở, phải gọi người lớn ngay."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ nhớ rồi: nhai xong, nuốt xong, rồi mới nói cười!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vụn bánh suýt đi nhầm cửa!"
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thở thì nắp mở, nuốt thì nắp đóng."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ho là cơ thể tự bảo vệ đó!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Gác cửa nắp lá",
+   "loi": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Nobita ơi, cậu ăn tiếp đi. Nhai xong, nuốt hết rồi hãy kể chuyện nhé!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Ừ, Cốm! Tớ ngậm miệng nhai đây, không nói nữa."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một miếng bánh mềm trượt tới ngã ba. Cốm nhìn chằm chằm vào nắp lá."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, miếng bánh tới rồi! Nắp đóng chưa?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cạch! Nắp thanh quản đóng đúng lúc. Miếng bánh trượt êm vào thực quản."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hoan hô! Lần này không đi lạc nữa rồi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cạch! Nắp đóng đúng lúc!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ đang nhai, không nói đâu!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hoan hô Nobita!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Đường trượt mềm",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tàu đi theo miếng bánh vào thực quản. Đó là một đường ống mềm, dài, chạy thẳng xuống."
+    },
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Thành thực quản bóp lại từng đoạn, đẩy miếng ăn xuống dạ dày. Giống mình bóp tuýp kem đánh răng vậy."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Thực quản đẩy giỏi ghê! Miếng bánh không cần rơi mà vẫn đi xuống."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu quay lên, bay ra theo hơi thở của Nobita."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ ăn hết bánh rồi, không sặc lần nào! Giờ tớ kể chuyện cười nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ ghi vào Sổ Tí Hon nhé: Nuốt xong rồi mới nói cười."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ sáng lên, rồi bay về phía Siêu thị."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "doraemon",
+     "ten": "Doraemon",
+     "loi": "Bóp từng đoạn, như tuýp kem!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hết giờ rồi, mình ra thôi!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ ghi đủ rồi nè!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Khi nuốt, nắp thanh quản làm gì?",
+   "luaChon": [
+    "Đậy ống thở",
+    "Mở toang ra",
+    "Rơi xuống bụng"
+   ],
+   "dung": "Đậy ống thở",
+   "goiY": "Nó gác cửa ống thở.",
+   "khen": "Đúng rồi! Nắp đóng, miếng ăn đi đúng đường."
+  },
+  {
+   "cauHoi": "Đang nhai, em nên làm gì?",
+   "luaChon": [
+    "Nuốt xong mới nói",
+    "Vừa nhai vừa cười",
+    "Chạy nhảy"
+   ],
+   "dung": "Nuốt xong mới nói",
+   "goiY": "Sổ Tí Hon ghi gì?",
+   "khen": "Giỏi quá! Nuốt xong rồi mới nói cười."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Thực quản!"
+}

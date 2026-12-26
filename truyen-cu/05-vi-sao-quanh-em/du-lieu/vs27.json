@@ -1,0 +1,334 @@
+{
+ "truyen": "visao",
+ "chuong": "vs27",
+ "so": 27,
+ "ten": "Đường đi đâu mất?",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Tiệm trà sữa",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sổ bay qua cửa, đáp xuống quầy của tiệm trà sữa."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Trang sổ hỏi: \"Đường đi đâu mất?\" Lạ thật!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ vừa khuấy đường vào trà. Đường biến đâu mất, mà trà vẫn ngọt lịm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong cốc trà, những viên đá nhỏ dần rồi tan hết."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đá gặp ấm thì tan thành nước. Còn bát nước ấm úp đĩa lạnh kia, mép đĩa đọng đầy giọt."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hơi nước gặp đĩa lạnh thì đọng lại, giống cốc nước đá của Cakey!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đúng rồi! Giờ mình đi tìm xem đường trốn ở đâu nhé."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Trà sữa của tớ mát lạnh!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ thơm mùi trà sữa!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình thích trà sữa ít đường thôi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Ba cốc nước",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka xếp ba cốc nước. Cốc thứ nhất bỏ đường, cốc thứ hai bỏ muối, cốc thứ ba bỏ cát."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Mình cùng khuấy đều nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đường tan biến, muối cũng tan biến. Còn cát vẫn nằm im dưới đáy!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đường và muối tan thành những hạt nhỏ xíu, nhỏ tới mức mắt mình không nhìn thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế đường vẫn ở trong nước à? Thảo nào trà vẫn ngọt!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đúng vậy, Nobita. Còn cát không tan nên lắng xuống đáy cốc."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốc cát vẫn đục đục dưới đáy!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Đường giỏi trốn thật đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Nước ấm và nước mát",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai cốc nước, cùng một thìa đường. Một cốc nước ấm, một cốc nước mát có đá."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ cá là cốc nào cũng tan như nhau thôi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cả nhóm cùng khuấy hai cốc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốc nước ấm tan hết rồi, cốc nước mát vẫn còn một lớp đường!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nước ấm và khuấy đều làm đường tan nhanh hơn."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thảo nào mẹ tớ pha nước chanh bằng nước ấm trước rồi mới cho đá!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Khuấy tít thò lò, đường chạy hết vào nước! Leng keng!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Hơi nước bốc lên từ cốc ấm đấy."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tớ thích cốc ấm hơn!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Lọc và phơi nắng",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Shizuka trộn muối và cát vào một cốc nước, rồi đổ qua phễu có lót giấy lọc."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cát nằm lại trên giấy lọc, nước trong chảy xuống lọ!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nhưng muối đã tan, nên muối đi qua giấy lọc cùng với nước."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Thế làm sao lấy muối ra được?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Đổ nước muối ra đĩa, đặt chỗ có nắng. Nước bay hơi hết, muối sẽ hiện ra."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Những hạt muối trắng tinh xuất hiện rồi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Ở ven biển nước mình, người ta phơi nước biển trên ruộng muối, nắng làm nước bay hơi để lấy muối đấy!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Giấy lọc giữ lại cát, không giữ được muối."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Hạt muối lấp lánh như viên kim cương tí hon!"
+    }
+   ],
+   "phim": [
+    "phim/ep27-bien-doi-cua-nuoc.mp4"
+   ]
+  },
+  {
+   "trang": 5,
+   "noi": "Ghi vào Sổ Vì Sao",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở Sổ Vì Sao trên bàn của tiệm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tớ dán tem trả lời đây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đọc câu ghi nhớ: \"Chất tan không mất đi đâu cả.\""
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Nhớ nhé: nước trông trong veo chưa chắc đã uống được. Và không bao giờ nếm thử hoá chất."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ chỉ nếm đường khi mẹ cho phép thôi!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Trang sổ tiếp theo bay về khu vườn nhà Gabby, chỗ xích đu cánh hoa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đi thôi, Sao Ước ơi!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Chỉ còn ba trang nữa thôi!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ gọi thêm một cốc trà sữa nữa!"
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Lọc nước muối, muối ở đâu?",
+   "luaChon": [
+    "Vẫn ở trong nước",
+    "Nằm trên giấy",
+    "Biến mất"
+   ],
+   "dung": "Vẫn ở trong nước",
+   "goiY": "Muối đã tan rồi.",
+   "khen": "Giỏi quá! Muối tan đi qua giấy cùng nước."
+  },
+  {
+   "cauHoi": "Chất nào không tan trong nước?",
+   "luaChon": [
+    "Cát",
+    "Đường",
+    "Muối"
+   ],
+   "dung": "Cát",
+   "goiY": "Chất nào nằm lại dưới đáy?",
+   "khen": "Đúng rồi! Cát không tan, lắng xuống đáy."
+  },
+  {
+   "cauHoi": "Muốn đường tan nhanh, dùng nước gì?",
+   "luaChon": [
+    "Nước ấm",
+    "Nước đá",
+    "Không cần nước"
+   ],
+   "dung": "Nước ấm",
+   "goiY": "Nhớ hai cốc của Nobita.",
+   "khen": "Đúng! Nước ấm làm đường tan nhanh hơn."
+  }
+ ],
+ "cauKet": "Bản đồ có thêm: Đường tan!"
+}

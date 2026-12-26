@@ -1,0 +1,412 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc02",
+ "so": 2,
+ "ten": "Một ngày đi đôi",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "me",
+   "ten": "Mẹ"
+  },
+  {
+   "ma": "gabby",
+   "ten": "Gabby"
+  },
+  {
+   "ma": "pandy",
+   "ten": "Pandy"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng chủ nhật, Cốm mở vở ô li ra ôn bảng hai. Chiều nay các bạn sẽ đến nhà chơi."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Sao Ước ơi, bảng hai có tận mười dòng. Tớ sợ nhớ lộn mất."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ô li trên trang vở rung rinh. Bộp! Dẻo nhảy ra, đáp xuống sàn nhà."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào Cốm! Bảng hai là bảng của những cái đi đôi. Hôm nay mình đi tìm thật nhiều đôi nhé!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Đôi giày! Mỗi đôi có hai chiếc, một chiếc trái, một chiếc phải."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Kính coong! Chuông cửa reo. Các bạn đến rồi, bạn nào cũng đi giày."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ chỉ cái kệ giày dọc tường. Kệ còn trống trơn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Các con cởi giày, xếp lên kệ nhé. Mỗi ngăn một đôi, chiếc trái cạnh chiếc phải."
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Tớ xếp trước! Đôi giày hồng của tớ đây."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một đôi có hai chiếc. Hai nhân một bằng hai: lấy hai, một lần.",
+     "phepTinh": "2 × 1 = 2"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Đôi giày xanh của tớ, xếp ngay bên cạnh nhé."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai đôi: hai chiếc, thêm hai chiếc nữa. Hai nhân hai bằng bốn!",
+     "phepTinh": "2 × 2 = 4"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Tới lượt tớ! Đôi giày vàng của Cốm đặt vào ngăn thứ ba."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đếm từng đôi nhé: hai, bốn, sáu!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, hai cộng hai cộng hai bằng sáu đấy.",
+     "phepTinh": "2 + 2 + 2 = 6"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba đôi, mỗi đôi hai chiếc. Viết gọn là hai nhân ba bằng sáu: lấy hai, ba lần.",
+     "phepTinh": "2 × 3 = 6"
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trưa đến, Mẹ bày bảy bát cơm lên bàn cho cả nhà và các bạn."
+    },
+    {
+     "ai": "me",
+     "ten": "Mẹ",
+     "loi": "Cốm ơi, bày đũa giúp Mẹ. Mỗi bát một đôi đũa nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt đôi đũa đỏ cạnh bát thứ nhất, rồi đôi xanh cạnh bát thứ hai."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Để tớ! Tay tớ dài tới tận bát thứ ba, thứ tư cơ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn đôi đũa, mỗi đôi hai chiếc. Hai nhân bốn bằng tám!",
+     "phepTinh": "2 × 4 = 8"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Mẹ đặt đôi đũa thứ năm cạnh bát của Mẹ."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm đôi rồi Mẹ ơi! Hai nhân năm bằng mười.",
+     "phepTinh": "2 × 5 = 10"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo vươn tay đặt tiếp đôi đũa thứ sáu."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu đôi, mười hai chiếc. Hai nhân sáu bằng mười hai!",
+     "phepTinh": "2 × 6 = 12"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn bát cuối cùng, bát của Dẻo đấy!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một chiếc đũa thì không gắp được cơm. Phải đủ một đôi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy đôi đũa, mười bốn chiếc. Hai nhân bảy bằng mười bốn!",
+     "phepTinh": "2 × 7 = 14"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chiều, cả nhóm ra công viên chơi. Bãi xe đã có bảy chiếc xe đạp đỗ ngay ngắn."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy chiếc xe, mỗi chiếc hai bánh. Giống bảy đôi đũa lúc trưa: mười bốn!",
+     "phepTinh": "2 × 7 = 14"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Xe của tớ đỗ vào chỗ thứ tám nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám chiếc xe, mười sáu bánh. Hai nhân tám bằng mười sáu!",
+     "phepTinh": "2 × 8 = 16"
+    },
+    {
+     "ai": "gabby",
+     "ten": "Gabby",
+     "loi": "Xe hồng của tớ là chiếc thứ chín!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín chiếc, mười tám bánh. Hai nhân chín bằng mười tám!",
+     "phepTinh": "2 × 9 = 18"
+    },
+    {
+     "ai": "pandy",
+     "ten": "Pandy",
+     "loi": "Dẻo ơi, cậu đạp thử xe tím của tớ đi!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chân Dẻo dài quá, đầu gối đụng cả cằm. Xe lắc lư, Dẻo ngã oạch, bánh xe quay tít!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hì hì, xe vẫn đủ hai bánh, chẳng mất bánh nào!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Pandy dắt xe vào chỗ cuối cùng của bãi."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười chiếc xe, hai mươi bánh. Hai nhân mười bằng hai mươi. Mười nhóm là hết cột!",
+     "phepTinh": "2 × 10 = 20"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối về phòng, Cốm và Dẻo viết cả bảng hai lên tấm bảng nhỏ."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mình đọc một lượt nhé: hai, bốn, sáu, tám, mười, mười hai, mười bốn, mười sáu, mười tám, hai mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ơ, toàn là số chẵn! Giày, đũa, bánh xe, cái gì cũng đi đôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Đúng rồi Cốm. Bảng hai là nhân đôi: bảy đôi đũa là mười bốn chiếc.",
+     "phepTinh": "2 × 7 = 14"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai mình học bảng ba nhé. Cái gì có ba bánh nhỉ?"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở. Đôi giày cam của Dẻo còn ló ra vẫy chào."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 2 × 6 = ?",
+   "luaChon": [
+    "12",
+    "14",
+    "11"
+   ],
+   "dung": "12",
+   "goiY": "Lấy hai, sáu lần.",
+   "khen": "Đúng rồi! Hai nhân sáu bằng mười hai."
+  },
+  {
+   "cauHoi": "Có chín đôi, mỗi đôi hai chiếc giày. Tất cả mấy chiếc giày?",
+   "luaChon": [
+    "18",
+    "9",
+    "20"
+   ],
+   "dung": "18",
+   "goiY": "Hai nhân chín.",
+   "khen": "Giỏi lắm! Hai nhân chín bằng mười tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 2 × ? = 10",
+   "luaChon": [
+    "6",
+    "4",
+    "5"
+   ],
+   "dung": "5",
+   "goiY": "Lấy hai mấy lần thì được mười?",
+   "khen": "Đúng! Hai nhân năm bằng mười."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 2 + 2",
+   "luaChon": [
+    "2 × 2",
+    "2 × 3",
+    "2 × 1"
+   ],
+   "dung": "2 × 2",
+   "goiY": "Có mấy số hai cộng với nhau?",
+   "khen": "Đúng rồi! Lấy hai, hai lần. Hai nhân hai bằng bốn."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 2 × 8 = 16",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Đúng",
+   "goiY": "Tính lại hai nhân tám xem nào.",
+   "khen": "Chính xác! Hai nhân tám bằng mười sáu."
+  },
+  {
+   "cauHoi": "Đếm thêm hai: số tiếp theo là? 2, 4, 6, ?",
+   "luaChon": [
+    "9",
+    "8",
+    "10"
+   ],
+   "dung": "8",
+   "goiY": "Lấy số cuối cộng thêm hai.",
+   "khen": "Đúng rồi! Hai nhân bốn bằng tám."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 2?",
+   "luaChon": [
+    "2 × 3",
+    "2 × 2",
+    "2 × 1"
+   ],
+   "dung": "2 × 1",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Hai nhân một bằng hai."
+  },
+  {
+   "cauHoi": "Có bảy đôi, mỗi đôi hai chiếc đũa. Tất cả mấy chiếc đũa?",
+   "luaChon": [
+    "16",
+    "14",
+    "7"
+   ],
+   "dung": "14",
+   "goiY": "Hai nhân bảy.",
+   "khen": "Giỏi lắm! Hai nhân bảy bằng mười bốn."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 2 × ? = 6",
+   "luaChon": [
+    "4",
+    "3",
+    "2"
+   ],
+   "dung": "3",
+   "goiY": "Lấy hai mấy lần thì được sáu?",
+   "khen": "Đúng! Hai nhân ba bằng sáu."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 2 × 10  ?  2 × 7",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "2 × 10 = 20. Còn 2 × 7?",
+   "khen": "Đúng rồi! 20 > 14."
+  }
+ ]
+}

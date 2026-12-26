@@ -1,0 +1,386 @@
+{
+ "truyen": "chunghia",
+ "chuong": "cn22",
+ "so": 22,
+ "ten": "Chậm Mà Chắc",
+ "ghiChuNguon": "Nghĩa 'Chậm mà chắc': làm cẩn thận, chắc tay thì tốt hơn vội vàng. Nguồn tra: vdict.com; Nguyễn Như Ý, Đại từ điển tiếng Việt (CHƯA mở lại; KIỂM LẠI nguồn in giấy theo bible mục 5, số 22).",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "nobita",
+   "ten": "Nobita"
+  },
+  {
+   "ma": "shizuka",
+   "ten": "Shizuka"
+  },
+  {
+   "ma": "butlong",
+   "ten": "Bút Lông Thần"
+  },
+  {
+   "ma": "baccu",
+   "ten": "Bác Cú"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "noi": "Kệ đồ chơi gỗ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt thứ hai mươi hai rơi xuống kệ đồ chơi gỗ trong siêu thị."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Nobita xếp tháp thật nhanh. Rầm! Khối gỗ lăn xuống thảm."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ xếp nhanh mà tháp cứ đổ!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ xếp chậm, từng khối một thôi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống nằm dưới khối to nhất kìa!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Mình xếp thử chậm nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Khối gỗ nhiều màu ghê."
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Tớ xếp từ từ thôi."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "noi": "Tháp đổ rồi",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu khối gỗ nằm lăn trên thảm, to nhỏ đủ cỡ."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ vội quá nên xếp sai. Làm sao cho vững?"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Khối to đặt dưới, khối nhỏ đặt trên."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Xếp từ to đến nhỏ nhé!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Từ từ thôi, không có ai thúc đâu!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Cốm xếp từng khối nhé!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Tớ viết chữ cậu tìm thấy."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tháp lại đổ rồi..."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "noi": "Xếp tháp từ to đến nhỏ",
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu khối gỗ chờ được xếp, từ to đến nhỏ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt từng khối thật nhẹ tay."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khối nào sai chỗ thì lắc nhẹ rồi nảy về. Tháp vẫn đứng vững."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Khối cuối cùng đặt xong. Hạt giống sáng lên trên đỉnh tháp."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tháp cao mà vững ghê!"
+    },
+    {
+     "ai": "shizuka",
+     "ten": "Shizuka",
+     "loi": "Chậm mà chắc đó, Nobita!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Tháp đứng vững rồi."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Hạt giống sáng quá!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "order",
+     "loi": {
+      "start": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Xếp khối to dưới, nhỏ trên nhé!"
+      },
+      "wrong": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Tháp lắc rồi. Thử lại chậm nhé!"
+      },
+      "hint": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Khối to nhất đặt dưới cùng."
+      },
+      "done": {
+       "ai": "sao",
+       "ten": "Sao Ước",
+       "loi": "Tháp đứng vững rồi!"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "noi": "Làm xong thì dò lại",
+   "loi": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Chậm mà chắc. Cẩn thận thì ít sai hơn vội vàng."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Hôm qua tớ làm bài nhanh nên sai mấy câu."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Làm xong, cháu dò lại một lượt nhé."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vâng ạ! Cháu sẽ đọc lại bài trước khi nộp."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Dò bài như xếp tháp, từng bước một!"
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Từ nay tớ dò bài lại một lượt!"
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Dò lại một lượt nhé."
+    },
+    {
+     "ai": "nobita",
+     "ten": "Nobita",
+     "loi": "Tớ sẽ dò bài kỹ."
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Ghép câu nào! Kéo chữ vào ô trống."
+    },
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Đúng rồi! Để tớ viết câu lên trang."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hạt giống bay tới tay Cốm."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi hai mọc trên Cây Thành Ngữ."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Hai mươi hai hạt đã về. Còn tám hạt nữa."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Cốm cẩn thận, giỏi lắm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trang sách bay tới đường đi Bà Nà."
+    }
+   ],
+   "loiKhiCham": [
+    {
+     "ai": "butlong",
+     "ten": "Bút Lông Thần",
+     "loi": "Cây đã có hai hai lá."
+    },
+    {
+     "ai": "baccu",
+     "ten": "Bác Cú",
+     "loi": "Hai mươi hai hạt về sách."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Còn tám hạt nữa!"
+    }
+   ],
+   "viecBeLam": [
+    {
+     "kieu": "word",
+     "cau": "___ mà ___",
+     "oTrong": [
+      {
+       "the": [
+        "nhanh",
+        "chậm",
+        "cao"
+       ],
+       "dung": "chậm"
+      },
+      {
+       "the": [
+        "vui",
+        "to",
+        "chắc"
+       ],
+       "dung": "chắc"
+      }
+     ],
+     "loi": {
+      "start": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Kéo chữ đúng vào ô trống nhé!"
+      },
+      "wrong": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Chữ này chưa đúng. Thử chữ khác!"
+      },
+      "hint": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Làm cẩn thận thì sao?"
+      },
+      "done": {
+       "ai": "butlong",
+       "ten": "Bút Lông Thần",
+       "loi": "Đúng rồi! Giờ kéo hạt vào sách."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Muốn tháp vững, đặt khối to ở đâu?",
+   "luaChon": [
+    "Dưới cùng",
+    "Trên cùng",
+    "Bên cạnh"
+   ],
+   "dung": "Dưới cùng",
+   "goiY": "Shizuka xếp thế nào?",
+   "khen": "Đúng rồi!"
+  },
+  {
+   "cauHoi": "Làm bài xong, Nobita nên làm gì?",
+   "luaChon": [
+    "Dò lại một lượt",
+    "Nộp liền",
+    "Đi chơi"
+   ],
+   "dung": "Dò lại một lượt",
+   "goiY": "Bác Cú dặn gì?",
+   "khen": "Giỏi quá!"
+  }
+ ],
+ "cauKet": "Cây Thành Ngữ có thêm lá: Chậm mà chắc!"
+}

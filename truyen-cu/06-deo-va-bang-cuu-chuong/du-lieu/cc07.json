@@ -1,0 +1,440 @@
+{
+ "truyen": "cuuchuong",
+ "chuong": "cc07",
+ "so": 7,
+ "ten": "Sáu quả trứng nhảy múa",
+ "nhanVat": [
+  {
+   "ma": "ke",
+   "ten": "Dẫn truyện"
+  },
+  {
+   "ma": "com",
+   "ten": "Cốm"
+  },
+  {
+   "ma": "deo",
+   "ten": "Dẻo"
+  },
+  {
+   "ma": "sao",
+   "ten": "Sao Ước"
+  },
+  {
+   "ma": "dj",
+   "ten": "DJ Catnip"
+  },
+  {
+   "ma": "pillow",
+   "ten": "Pillow"
+  }
+ ],
+ "trang": [
+  {
+   "trang": 1,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáng thứ bảy, Cốm ngồi ôn bảng sáu bên bàn bếp. Tối nay trường có buổi hòa nhạc."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Cốm ơi, tớ làm DJ tối nay! Nhưng tớ chưa có vũ công, chưa có ban nhạc."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Các ô li rung rinh. Bộp! Dẻo nhảy ra khỏi vở, đáp xuống sàn bếp."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chào DJ! Mình đi tìm những thứ có sáu cho buổi diễn nhé: sáu quả, sáu chân, sáu dây!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Bỗng tủ lạnh rung lạch cạch, như có ai đang nhún nhảy bên trong."
+    }
+   ]
+  },
+  {
+   "trang": 2,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Cốm mở cửa tủ lạnh. DJ Catnip bật nhạc: bùm, chát, bùm, chát!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Sáu quả trứng nhảy ra khỏi tủ lạnh, nhún nhảy vào sáu ô của hộp thứ nhất."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Một hộp, sáu quả trứng. Sáu nhân một bằng sáu: lấy sáu, một lần.",
+     "phepTinh": "6 × 1 = 6"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Nhạc to hơn nào! Các bạn trứng ơi, nhảy vào hộp thứ hai đi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hai hộp: sáu quả, thêm sáu quả nữa. Sáu nhân hai bằng mười hai!",
+     "phepTinh": "6 × 2 = 12"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Còn hộp màu hồng! Trứng ơi, nhảy tiếp nào!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Trứng biết nhảy thì tớ tung hứng được! Xem này, Cốm!"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trứng bay tứ tung! Dẻo giăng hai cánh tay cao su thành tấm lưới, hứng trọn sáu quả."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tưng, tưng! Sáu quả trứng nảy khỏi lưới, rơi đúng sáu ô. Dẻo thì ngã oạch."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Trứng nhảy giỏi quá! Nhưng cứ để trứng tự nhảy thôi nhé, Dẻo."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Đếm lại nào: sáu, mười hai, mười tám!"
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Cốm ơi, sáu cộng sáu cộng sáu bằng mười tám đấy.",
+     "phepTinh": "6 + 6 + 6 = 18"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba hộp, mỗi hộp sáu quả. Sáu nhân ba bằng mười tám: lấy sáu, ba lần!",
+     "phepTinh": "6 × 3 = 18"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Có vũ công rồi! Giờ mình vào rừng tìm ban nhạc nhé."
+    }
+   ]
+  },
+  {
+   "trang": 3,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Trong rừng, ba chú kiến đội mũ vàng ngồi trên ba cây nấm. Bên cạnh, Pillow đang ngủ gật."
+    },
+    {
+     "ai": "sao",
+     "ten": "Sao Ước",
+     "loi": "Kiến có sáu chân đấy, Cốm: ba chân bên trái, ba chân bên phải."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Ba chú kiến, mười tám cái chân. Bằng ba hộp trứng sáng nay: mười tám!",
+     "phepTinh": "6 × 3 = 18"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Ban nhạc còn thiếu bạn! Tớ bật nhạc diễu hành gọi cả đội kiến nhé."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Một, hai, một, hai! Chú kiến xanh dương diễu hành ra, nhảy lên cây nấm thứ tư."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bốn chú kiến, mỗi chú sáu chân. Sáu nhân bốn bằng hai mươi tư!",
+     "phepTinh": "6 × 4 = 24"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Chú kiến xanh lá diễu hành theo sau, nhảy lên cây nấm thứ năm."
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Năm chú kiến, ba mươi cái chân. Sáu nhân năm bằng ba mươi!",
+     "phepTinh": "6 × 5 = 30"
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tùng, tùng! Pillow giật mình tỉnh giấc. Chú kiến hồng diễu hành tới cây nấm thứ sáu."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu chú kiến, ba mươi sáu cái chân. Sáu nhân sáu bằng ba mươi sáu!",
+     "phepTinh": "6 × 6 = 36"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tớ dậy rồi đây! Kìa, chú kiến vàng đi cuối hàng."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy chú kiến, mỗi chú sáu chân. Sáu nhân bảy bằng bốn mươi hai!",
+     "phepTinh": "6 × 7 = 42"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Đủ ban nhạc rồi! Về sân khấu trường thôi, các cây đàn đang chờ đấy!"
+    }
+   ]
+  },
+  {
+   "trang": 4,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Tối, sân khấu của trường lên đèn. Mười cây đàn ghi-ta đứng thành một hàng."
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Bảy cây đàn đã sáng dây rồi. Cây nào cũng có sáu dây!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Bảy cây đàn, bốn mươi hai dây. Giống bảy chú kiến, bốn mươi hai cái chân!",
+     "phepTinh": "6 × 7 = 42"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Tớ gảy cây đàn thứ tám cho dây sáng lên nhé!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Tám cây đàn, bốn mươi tám dây. Sáu nhân tám bằng bốn mươi tám!",
+     "phepTinh": "6 × 8 = 48"
+    },
+    {
+     "ai": "dj",
+     "ten": "DJ Catnip",
+     "loi": "Cây thứ chín là của tớ!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Chín cây đàn, năm mươi tư dây. Sáu nhân chín bằng năm mươi tư!",
+     "phepTinh": "6 × 9 = 54"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Cây cuối cùng, tay cao su của tớ với tới!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mười cây đàn, sáu mươi dây. Sáu nhân mười bằng sáu mươi. Mười nhóm là hết cột!",
+     "phepTinh": "6 × 10 = 60"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Có vũ công, có ban nhạc, đàn đã sáng. Bắt đầu buổi hòa nhạc thôi!"
+    }
+   ]
+  },
+  {
+   "trang": 5,
+   "loi": [
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Buổi hòa nhạc bắt đầu! DJ Catnip viết lời bài hát bảng sáu lên tấm bảng lớn."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Hát theo tớ nào: sáu, mười hai, mười tám, hai mươi tư, ba mươi!"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Ba mươi sáu, bốn mươi hai, bốn mươi tám, năm mươi tư, sáu mươi!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mẹo nè: sáu là một bàn tay năm ngón, thêm một ngón nữa."
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Sáu nhân tám? Tám nhóm năm là bốn mươi, thêm tám nữa là bốn mươi tám!",
+     "phepTinh": "6 × 8 = 48"
+    },
+    {
+     "ai": "com",
+     "ten": "Cốm",
+     "loi": "Vậy sáu nhân bảy: bảy nhóm năm là ba mươi lăm, thêm bảy là bốn mươi hai!",
+     "phepTinh": "6 × 7 = 42"
+    },
+    {
+     "ai": "pillow",
+     "ten": "Pillow",
+     "loi": "Nhạc hay quá, tớ chẳng buồn ngủ chút nào!"
+    },
+    {
+     "ai": "deo",
+     "ten": "Dẻo",
+     "loi": "Mai mình học bảng bảy nhé, Cốm ơi! Tớ về vở đây."
+    },
+    {
+     "ai": "ke",
+     "ten": "Dẫn truyện",
+     "loi": "Dẻo dẹp lép như tờ giấy, chui tọt vào trang vở. Trang vở còn rung rinh một chút rồi yên lại."
+    }
+   ]
+  }
+ ],
+ "cauHoi": [
+  {
+   "cauHoi": "Bằng mấy nhỉ? 6 × 2 = ?",
+   "luaChon": [
+    "11",
+    "12",
+    "18"
+   ],
+   "dung": "12",
+   "goiY": "Lấy sáu, hai lần.",
+   "khen": "Đúng rồi! Sáu nhân hai bằng mười hai."
+  },
+  {
+   "cauHoi": "Có bảy hộp, mỗi hộp sáu quả trứng. Tất cả mấy quả trứng?",
+   "luaChon": [
+    "48",
+    "42",
+    "7"
+   ],
+   "dung": "42",
+   "goiY": "Sáu nhân bảy.",
+   "khen": "Giỏi lắm! Sáu nhân bảy bằng bốn mươi hai."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 6",
+   "luaChon": [
+    "1",
+    "6",
+    "2"
+   ],
+   "dung": "1",
+   "goiY": "Lấy sáu mấy lần thì được sáu?",
+   "khen": "Đúng! Sáu nhân một bằng sáu."
+  },
+  {
+   "cauHoi": "Viết thành phép nhân nào? 6 + 6 + 6 + 6",
+   "luaChon": [
+    "6 × 4",
+    "4 × 4",
+    "6 × 5"
+   ],
+   "dung": "6 × 4",
+   "goiY": "Có mấy số sáu cộng với nhau?",
+   "khen": "Đúng rồi! Lấy sáu, bốn lần. Sáu nhân bốn bằng hai mươi tư."
+  },
+  {
+   "cauHoi": "Đúng hay sai? 6 × 6 = 35",
+   "luaChon": [
+    "Đúng",
+    "Sai"
+   ],
+   "dung": "Sai",
+   "goiY": "Tính lại sáu nhân sáu xem nào.",
+   "khen": "Đúng là sai rồi! 6 × 6 = 36. Sáu nhân sáu bằng ba mươi sáu."
+  },
+  {
+   "cauHoi": "Đếm thêm sáu: số tiếp theo là? 12, 18, 24, ?",
+   "luaChon": [
+    "30",
+    "31",
+    "36"
+   ],
+   "dung": "30",
+   "goiY": "Lấy số cuối cộng thêm sáu.",
+   "khen": "Đúng rồi! Sáu nhân năm bằng ba mươi."
+  },
+  {
+   "cauHoi": "Phép nhân nào bằng 54?",
+   "luaChon": [
+    "6 × 9",
+    "6 × 8",
+    "6 × 10"
+   ],
+   "dung": "6 × 9",
+   "goiY": "Thử tính từng phép xem.",
+   "khen": "Đúng rồi! Sáu nhân chín bằng năm mươi tư."
+  },
+  {
+   "cauHoi": "Có tám chú kiến, mỗi chú kiến sáu chân. Tất cả mấy chân?",
+   "luaChon": [
+    "48",
+    "8",
+    "54"
+   ],
+   "dung": "48",
+   "goiY": "Sáu nhân tám.",
+   "khen": "Giỏi lắm! Sáu nhân tám bằng bốn mươi tám."
+  },
+  {
+   "cauHoi": "Số nào còn thiếu? 6 × ? = 18",
+   "luaChon": [
+    "4",
+    "2",
+    "3"
+   ],
+   "dung": "3",
+   "goiY": "Lấy sáu mấy lần thì được mười tám?",
+   "khen": "Đúng! Sáu nhân ba bằng mười tám."
+  },
+  {
+   "cauHoi": "Chọn dấu đúng nhé! 6 × 10  ?  6 × 7",
+   "luaChon": [
+    "<",
+    "=",
+    ">"
+   ],
+   "dung": ">",
+   "goiY": "6 × 10 = 60. Còn 6 × 7?",
+   "khen": "Đúng rồi! 60 > 42."
+  }
+ ]
+}

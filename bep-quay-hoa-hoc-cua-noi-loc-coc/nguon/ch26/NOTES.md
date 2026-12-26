@@ -1,0 +1,11 @@
+# Chương 26: Chai nước phồng bụng trong ngăn đá
+- **Đổi so với thiết kế:** chuyện chính là chai phồng bụng; "băng nổi" chỉ nhắc lại qua chiếc nắp băng trên hồ. Cảnh ba đổi từ đêm sang hoàng hôn vì mô hình xanh trên nền đêm xanh khó nhìn.
+- **Phép thử công bằng:** hai hộp nhựa giống nhau, cùng lượng nước, cùng nắp đậy, mũi tên đỏ dán ngang mặt nước. Chỉ khác một thứ: một hộp trên lò sưởi, một hộp trong khay tuyết.
+- **Mô hình khổng lồ:** đúng 24 hạt nước trước và sau. Lúc lỏng chúng chen nhau, trượt qua nhau; lúc đông mỗi hạt đi thẳng về chỗ của mình trong tổ ong bảy ô (đường đi tính trong src/hat.py, không hạt nào đâm vào hạt nào). Hạt không to ra, chỉ đứng xa nhau.
+- **Vẽ phóng đại:** ngoài đời đá chỉ to hơn khoảng chín phần trăm; chai khổng lồ phồng nhiều hơn để bé thấy rõ. Con số đúng nằm ở kệ "11 cốc nước, 12 cốc đá". Phần đá nhô lên trong hộp cũng được làm dày thêm.
+- **An toàn:** không tự bước lên băng (có biển, bờ kính, cầu có lan can, phao và dây cứu); không sờ chai đông bằng tay trần; không để chai thủy tinh trong ngăn đá dù chỉ đựng vơi; lỡ vỡ thì đứng xa, gọi người lớn. Trà đã nguội bớt mới mời.
+- **Manh mối hạt tiêu:** Nồi hắt-xì-cốc (quay đi, che khăn, tuyết rơi lả tả), Cún Bơ thấy một hạt đen đen ló ra dưới vành nắp rồi lăn vào lại.
+- **Trò chơi:** phủi sương (vuốt), dán mũi tên (kéo), xoay kim đồng hồ cho đêm trôi (xoay), tìm ba bạn cá (chạm), mời ba hạt nước vào vòng (kéo), kéo nhiệt kế (thanh trượt), rót tới vạch xanh (giữ rồi buông), chọn cách cất chai thủy tinh, lau kính, 2 câu đố.
+- **Nguồn:** facts/ch26.md.
+- **QA máy cloud:** world.glb 1630 KB, tối đa 126 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, đường đi 0 chỗ chạm, chạy thử cả truyện 0 chỗ xuyên, các phần chuyển động đã dừng hình soi. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; V9-5 (WebKit) và xoay dọc của V9-6 chưa đạt được trên máy này; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** hai bạn nhỏ chưa có áo ấm (dùng chung mô hình của cả bộ); trong hộp lạnh, phần đá nhô cao hơn mũi tên hơi mảnh trên màn điện thoại; màn dọc cảnh 1 không thấy Cún Bơ lúc mở đầu.

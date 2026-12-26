@@ -1,0 +1,15 @@
+# Chương 35: Quả ớt đánh lừa cái lưỡi
+- **Đổi so với thiết kế:** chương mới (thay "hạt gạo nở thành cơm"). Ý chính: ớt không nóng, chất cay bấm nhầm chiếc chuông báo nóng, báo đau; cay không phải là vị.
+- **Mạch truyện:** Nồi tưởng hũ sa tế là mứt dâu, nếm một thìa rồi kêu cháy; Cún Bơ đụng nhầm chuông đồng ở xe mì (chuông reo mà không có khách) là hình ảnh gợi trước cho "chuông reo nhầm" trên lưỡi. Nồi đoán trong ớt có lửa thật.
+- **Hai phép thử công bằng ở ruộng ớt:** (1) hai nhiệt kế giống nhau cắm vào bát tương ớt và bát nước để cạnh nhau từ sáng, hai cột bằng nhau; (2) chú Sáu nếm ba giọt tương bằng nhau, uống ba cốc cùng độ mát: nước, nước có ga, sữa.
+- **Cần nói khéo:** số chuông (nước 5 còn 4, nước có ga 5 còn 4, sữa 5 còn 1) là cách vẽ cho bé đếm, không phải số đo trong nghiên cứu; nguồn chỉ nói sữa đỡ hơn nước, nước có ga kém. Lời kể không nói nước vô ích, không nói "sữa diệt chất cay", chỉ nói "giúp gỡ". Không bảo cơn rát là giả: "không bị bỏng, mà vẫn rát thật".
+- **Lưỡi khổng lồ:** nụ vị nhiều màu đứng yên; bảy chuông đỏ rải khắp nơi (không vẽ "vùng cay"), ổ khoá hình ngọn lửa; hạt cay cầm chìa khoá hình lửa. Nước gỡ một hạt, hai giọt sữa gỡ năm hạt, còn một chuông reo khẽ rồi tự dịu. Đó là hình vẽ cho dễ hiểu, không đúng tỉ lệ thật.
+- **Lưỡi chim:** ổ khoá vuông, hạt cay không vừa, lửa thật vẫn làm reo (nghiên cứu thử ở gà). Chưa kể chuyện chim gieo hạt vì chương đã đủ ý.
+- **An toàn:** chú Sáu là người nếm, không phải bé; người lớn đeo găng hái, cắt ớt; lỡ chạm thì rửa tay, đừng dụi mắt; không thi ăn cay; ai không uống được sữa thì nhấp nước và chờ; mì cho trẻ con mức không cay; Cún Bơ có bát riêng không ớt, không hành.
+- **Bối cảnh:** phố đèn lồng có xe mì bánh xe (không có phòng, để khác lớp bánh quy và tiệm mì ch25) · ruộng ớt có dù tròn, giàn phơi xâu ớt, bù nhìn · cổng miệng cười có lưỡi khổng lồ và đầu chim há mỏ. Tên chú Sáu, tên quán là tự đặt.
+- **Màu đêm:** cảnh 4 dùng `moods.night` riêng của chương (ấm và sáng hơn đêm chung) vì đêm chung làm phố hội tối dưới ngưỡng bảng màu.
+- **Chuông lắc:** `calls.reo` trong chapter-script.js lắc chuông theo danh sách tên; chuông treo trước cần cong nên lắc ngang không vướng.
+- **Trò chơi:** rung chuông (chạm), cắm nhiệt kế (kéo), đưa ba cốc (kéo), đốm lửa và hạt cay (kéo), nước và sữa (kéo), lưỡi chim (chạm), kéo kim mức cay (thanh trượt), lau kính, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch35.md.
+- **QA máy cloud:** world.glb 1738 KB, tối đa 120 lệnh vẽ (ảnh từng câu), bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, walks và runs 0 chỗ chạm, không chồng nhân vật. Các trò kéo và thanh trượt đã chụp từng nhịp, không thấy xuyên nhau. Cổng: V9-0, 1, 2, 4 đạt; V9-3 (mất thiết bị WebGPU), mục xoay dọc của V9-6 và WebKit không chạy được trên máy cloud. Đã chụp riêng 5 câu khung dọc 390x844. Chưa thử iPhone thật.
+- **Chưa hoàn hảo:** màn dọc cảnh 3 hẹp nên Cốm, chú Sáu bị cắt ở mép và chỉ thấy một món trên bệ (món kế tự nhích vào chỗ đó); vài câu gần chân nhân vật nằm sau phụ đề; cảnh 3 có 7 câu.

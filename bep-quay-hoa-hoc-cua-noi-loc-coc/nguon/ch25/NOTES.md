@@ -1,0 +1,11 @@
+# Chương 25: Bột mì dẻo hay bở?
+- **Đổi so với thiết kế:** "nhào lâu kích hoạt gluten" sửa thành: bột gặp nước là lưới bắt đầu nối, nhào làm lưới thẳng hàng và chắc thêm. "Cứng như viên sỏi" sửa thành "vừa khô vừa dai". Thêm vai bơ (bọc quanh hạt bột, nước khó vào). Bỏ nhà Gabby.
+- **Hình đoán sai:** ghép hai ý trong phiếu: Nồi tin "nhào càng lâu càng ngon" (cảnh 1), rồi đoán có người giấu dây thun trong bột (vẽ lên kính). Cảnh 4 sửa cả hai.
+- **Phép thử công bằng:** hai cục cùng bột, cùng nước, cùng cỡ, nghỉ lâu bằng nhau; chỉ khác là cục xanh được nhào. Kéo cùng lúc: cục cam đứt sớm, cục xanh thành màng dài.
+- **Tự chọn:** lớp học màu hồng có mái bằng đội chiếc bánh quy khổng lồ, lò tường cửa kính, vạch vàng cho bé, phố nhà hẹp nhiều màu; tiệm mì mái ngói xanh cong, cột san hô, đèn lồng, giàn phơi mì; sân lúc hoàng hôn có cổng là cây cán bột gác trên hai muỗng gỗ. Mặt trống bột khổng lồ: bóng trắng là tinh bột, lò xo cam và bi vàng là hai loại đạm, khối vàng mềm là bơ.
+- **Cần nói khéo:** không có bột nào xấu; bánh quy vẫn có lưới, chỉ là "ít và ngắn"; mì kéo cần bột nhiều đạm, chút muối và nghỉ lâu, không chỉ nhào giỏi. "Glu-ten" viết có gạch để máy đọc đúng.
+- **An toàn:** bột sống không nếm, chạm xong rửa tay; người lớn lo lò nướng và nồi nước sôi; bạn dị ứng lúa mì chọn món khác; Cún Bơ có bánh riêng, không liếm bột sống.
+- **Trò chơi:** khuấy quá tay (xoay), nhào cục xanh (vuốt), kéo hai cục (thanh trượt), gập đôi sợi mì 2 đến 64 (chạm), kéo giọt nước vào bột (kéo), xếp thẳng lưới (vuốt), thả bóng lên hai lưới (chạm), trộn vừa đủ rồi buông (giữ), lau kính, chọn rửa tay, 2 câu đố.
+- **Nguồn:** facts/ch25.md.
+- **QA máy cloud:** world.glb 1743 KB, tối đa 119 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, 49 lượt đi không chạm vật nào, cảnh chạy qua khu mới 0 điểm xuyên. Các phần chuyển động đã dừng hình soi. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; V9-5 (WebKit) và xoay dọc của V9-6 chưa đạt được trên máy này; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** vài cảnh gần thì chân nhân vật nằm sau phụ đề; lưới bánh quy vỡ ra khá nhanh, bé xem lại bằng cách bấm nút lùi; màn dọc không thấy hết chú Kéo Sợi ở cảnh lưới.

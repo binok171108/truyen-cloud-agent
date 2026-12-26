@@ -1,0 +1,5 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+make('04', ve=[lambda d: d.oval(225, 62, 415, 212), lambda d: d.line([(262, 104), (302, 126)], 11), lambda d: d.line([(378, 104), (338, 126)], 11), lambda d: d.dot(290, 142, 7), lambda d: d.dot(350, 142, 7), lambda d: d.arc(290, 168, 350, 204, 180, 360, 10), lambda d: d.line([(196, 120), (170, 100)], 9), lambda d: d.line([(444, 120), (470, 100)], 9), lambda d: d.line([(110, 250)]+[(110+20*i, 250+(12 if i % 2 else -12)) for i in range(1, 22)], 11), lambda d: d.dot(280, 292, 7), lambda d: d.dot(360, 292, 7), lambda d: d.arc(296, 312, 344, 340, 180, 360, 9), lambda d: d.line([(395, 300), (395, 326)], 8)],
+     ve_chu='Dầu giận nước?', ro=[shot('anhtach', 105, 178, 200), shot('anhtron', 335, 178, 200), shot('anhgiot', 220, 150, 128), text('chỉ dầu, giấm', 108, 300, 21, '#2f7ca0'), text('có mù tạt', 335, 300, 21, '#d0603c'), text('mù tạt bắc cầu', 221, 236, 18, INK)],
+     label='Dầu nhẹ nằm trên, mù tạt bắc cầu', notes=['Nước bám nước', 'Dầu nhẹ thì nổi', 'Lắc: lẫn một lát', 'Mù tạt níu cả hai', 'Hỏi dị ứng trước!'])

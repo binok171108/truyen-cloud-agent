@@ -1,0 +1,11 @@
+# Chương 15: Nho khô nhảy múa trong nước có ga
+- **Đổi so với thiết kế:** bỏ chanh với muối nở (trùng chương 7), bọt đến từ khí các-bô-níc nén sẵn trong chai; chanh chỉ để pha vị. Suối là các thềm đá khoáng có vũng nhỏ sủi bọt, không phải mạch phun. Không nói nho "nhẹ đi", chỉ nói bọt là chiếc phao nhỏ.
+- **Phép thử công bằng:** hai cốc, hai phần nho, cùng một bài nhạc, chỉ khác nước thường và nước có ga; sau đó tắt loa mà nho vẫn nhảy nên không phải nhờ nhạc.
+- **Mô hình khổng lồ:** chai nước to. Hạt trắng là khí tan trong nước, giọt xanh ôm quanh; mở nắp thì khí tụ thành bọt ở nếp nhăn; bé chạm cho phao lớn, nho nổi; chạm cho phao vỡ, nho chìm.
+- **Tự chọn:** nho vẽ to gấp mấy lần thật để bé dễ thấy. Điệu nhảy trong truyện nhanh hơn thật (ngoài đời chờ vài giây tới vài phút).
+- **An toàn:** chai thật do cô Sủi mở, nới từ từ, quay miệng xa mặt; suối đứng ngoài dây, không cúi sát, không tự uống; Cún Bơ không nếm nho, có bát nước riêng. Chưa nhắc chuyện nho khô dễ hóc với em nhỏ.
+- **Trò chơi:** giữ để nới nắp, kéo hai thìa nho, kéo thanh tắt loa, xoay nắp khổng lồ, chạm năm phao, chạm vỡ ba phao, kéo đá và chanh vào cốc, chọn thói quen, lau kính, 2 câu đố.
+- **Kỹ thuật:** nho nhảy, bọt trôi và bác Khe đi vòng ra sau bàn dùng `calls` trong chapter-script.js; mỗi hạt nho có một cột riêng nên không chạm nhau.
+- **Nguồn:** facts/ch15.md.
+- **QA máy cloud:** world.glb 1576 KB, tối đa 123 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, đã soi 5 câu ở khung dọc. Cổng: V9-0, 1, 2, 4 đạt; V9-3 (không có GPU thật) và mục xoay dọc của V9-6 báo không đạt trên máy cloud; V9-5 (WebKit) chưa chạy; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở vài câu gần, chân nhân vật nằm sau phụ đề; nốt nhạc đôi lúc bay qua mặt bác Khe; màn dọc s1b1 Cún Bơ nằm sát mép trái, s2b3 bảng tên suối bị khung gợi ý che.

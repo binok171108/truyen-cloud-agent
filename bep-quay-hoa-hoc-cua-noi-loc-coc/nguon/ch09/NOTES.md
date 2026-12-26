@@ -1,0 +1,11 @@
+# Chương 9: Vì sao quả táo bị nâu?
+- **Đổi so với thiết kế:** "táo bị gỉ như đinh sắt" chỉ là lời đoán sai của Nồi. Lời đúng: men trong táo (vẽ thành "bác thợ sơn") ở cách "hộp màu" một vách ngăn; cắt là vách vỡ, thêm ô-xy thì mới nâu. Nước chanh "làm chậm lại", không nói "không bao giờ nâu". "Rửa và ăn ngay sau khi cắt" đổi thành rửa trước, cắt vừa đủ, ăn sớm.
+- **Mùa:** kế hoạch ghi hoa táo trắng, nhưng chương có hái táo chín, nên vườn là mùa táo chín (lá xanh, quả đỏ, không hoa trên cành).
+- **Tự chọn:** thử hai lát (để yên, nhúng chanh), không làm lát nhúng nước lọc vì nguồn không ghi rõ kết quả. Lát thử không ăn. Nước táo ép được chú Phan đun rồi mới uống. Người lớn cắt táo, bỏ lõi và hạt cho Cún Bơ.
+- **Mô hình khổng lồ:** quả táo bốn ngăn, mỗi ngăn có thợ sơn, vách xanh ngọc, hộp màu. Hai ngăn dưới còn nguyên vách nên vẫn trắng: trả lời câu hỏi "sao chỉ chỗ cắt bị nâu" của Cún Bơ.
+- **Hắt-xì-cốc:** Nồi quay đi, che khăn; quả táo trên cành rụng trúng nắp rồi lăn xuống cỏ.
+- **Trò chơi:** hái táo (chạm), vặn trục vít ép (xoay), nhúng chanh (kéo), 40 phút trôi (thanh trượt), đổ vách và gọi ô-xy (chạm theo thứ tự), quét nước chanh (vuốt), vắt chanh (giữ nút), chọn thói quen, lau kính, 2 câu đố.
+- **Nguồn:** facts/ch09.md. Chưa có nguồn riêng (lời khuyên chung): nâng xoay khi hái, bỏ hạt cho cún, đun nước ép, cắt vừa đủ.
+- **QA máy cloud:** world.glb 1592 KB, tối đa 111 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi (chạm lướt không bỏ qua bước), không chồng nhân vật. Cổng: V9-0, 1, 2, 4 đạt; V9-3 báo mất thiết bị WebGPU và mục xoay dọc không đạt vì máy cloud không có GPU thật (đã soi riêng 4 câu ở khung dọc 390x844); V9-5 (WebKit) chưa chạy; chưa thử iPhone thật.
+- **Lỗi dùng chung đã né trong chương:** `shared/chapter-kit.js` chờ sự kiện `postupdate` mà PlayCanvas không phát, nên ảnh bị nâng lên khoảng 65 px còn kẹt lại ở khung cận cảnh. `ch09/world-stage.js` tự phát sự kiện này. Khi sửa ở phần chung thì bỏ dòng đó.
+- **Chưa hoàn hảo:** câu 6 cảnh 1 (hái táo) thấy biển "Vườn táo Đảo Cún" bị mép trên cắt; mô hình quả táo khổng lồ khoảng 11.000 tam giác, nhiều hơn mức gợi ý 6.000, nhưng tổng lệnh vẽ của cảnh vẫn thấp.

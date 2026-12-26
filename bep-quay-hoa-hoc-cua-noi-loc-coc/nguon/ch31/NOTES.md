@@ -1,0 +1,13 @@
+# Chương 31: Nải chuối xanh chín nhanh
+- **Đổi so với thiết kế:** chương mới, bản cũ không có. Bí kíp là túi GIẤY, không phải túi ni-lông. Trò phân loại chỉ dùng trái có nguồn rõ (xoài, bơ, cà chua / cam, nho, dâu tây); chôm chôm, khế, nhãn, thanh long không đưa vào.
+- **Mạch truyện:** Nồi sốt ruột, quét nước nghệ cho chuối vàng; vỏ vàng mà vẫn cứng, chẳng thơm, nên đoán ban đêm có chú thợ sơn tí hon. Ra chợ nổi thử thật, nhìn vào túi khổng lồ, rồi về sửa hình.
+- **Phép thử công bằng:** một nải chia ba phần, cùng bàn, cùng số ngày, chỉ khác cái túi và trái bạn. Lời chỉ nói "mấy ngày", "nhanh hơn", "còn tùy trời nóng lạnh", không hứa số ngày.
+- **Cần nói khéo:** khí ê-ti-len không màu nên lời nói rõ đốm vàng có cánh chỉ là hình vẽ cho dễ hiểu. Chuối ngọt vì tinh bột của chính nó đổi thành đường, không phải khí mang đường tới. Không nói "một trái chín làm hỏng cả rổ".
+- **An toàn:** túi chỉ để đựng trái cây, đừng trùm lên đầu (lời Cốm ở s4b4 và trên kính); bác Bảy cắt buồng, cắt lát; rửa tay rồi ngồi ăn; trên bến có phao tròn. Không nhắc đất đèn, không nhắc rấm chuối bằng hương.
+- **Tự chọn:** tên bác Bảy Bẹo theo "cây bẹo" ở chợ nổi. Ghe, nhà, bảng tên là tự đặt.
+- **Màu chuối thật:** chuối tô sẵn màu vàng, chapter-script.js phủ sắc lục lên vật liệu rồi bỏ dần (`calls.mau`), nên màu vàng hiện ra từ từ. `calls.khi` lo 14 đốm khí bay. Không sửa file chung.
+- **Bối cảnh:** vườn chuối có chòi lá tròn, võng, giá treo buồng · bến ván giữa chợ nổi, ghe chuối cặp bến, ghe trái cây phía sau · chiếc nia khổng lồ với túi giấy mở hông và trái chuối cắt dọc.
+- **Trò chơi:** quét nghệ (vuốt), bỏ chuối vào túi (kéo), kéo ngày trôi (thanh trượt), mở túi (chạm), gửi lời nhắn (chạm), gập miệng túi (thanh trượt), tách chuỗi tinh bột (chạm), xếp hai rổ (kéo), lau kính, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch31.md.
+- **QA máy cloud:** world.glb 1732 KB, tối đa 124 lệnh vẽ (ảnh từng câu), bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, walks và runs 0 chỗ chạm. Hai thanh trượt đã dừng hình soi ở 1/3, 2/3 và cuối; chuối được thu nhỏ trên miệng túi rồi mới thả vào nên không chọc qua giấy. Cổng: V9-0, 1, 2, 4 đạt; V9-3 báo lỗi thiết bị WebGPU, mục xoay dọc của V9-6 không đạt và V9-5 (WebKit) chưa chạy vì máy cloud không có GPU thật và WebKit (đã chụp riêng 5 câu khung dọc 390x844). Chưa thử iPhone thật.
+- **Chưa hoàn hảo:** màn dọc cảnh 3 và trò xếp rổ các vòng chạm hơi chồng nhau; ở vài câu cảnh 4 mặt bác Bảy bị nải chuối che một phần vì bác đứng sau bàn.

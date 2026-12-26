@@ -1,0 +1,11 @@
+# Chương 13: Mật ong ngàn năm không hỏng
+- **Đổi so với thiết kế:** "vi khuẩn không sống nổi" → "không lớn lên được"; trong hũ khổng lồ các bạn vi khuẩn xẹp rồi ngủ khò, không chết. Chuyện "ngàn năm vẫn ăn được" do Doozie kể lại, nói rõ là có dấu vết mật rất cổ thật nhưng chưa ai tìm ra ghi chép chắc chắn chuyện nếm. Không tên vua, không cảnh mộ.
+- **Tự chọn:** món hỏng là ổ bánh Nồi để dành năm ngày mọc râu mốc (nói rõ là bỏ, không ăn), đặt cạnh hũ mật từ hè năm ngoái. Đoán sai "bùa phép" bị thử thẳng: hai hũ ở kho đều vẽ con ong, cùng một loại mật, hũ đậy kín còn tốt, hũ hở và thêm nước thì sủi bọt, vậy đâu phải nhờ hình vẽ. Bác Hũ nói rõ thật ra phải chờ nhiều ngày.
+- **An toàn:** quạt trên mô hình tổ ong bằng gỗ, không lại gần tổ thật (thùng ong ở sau hàng rào). Em bé chưa tròn một tuổi chưa được ăn mật ong (câu chọn ở cảnh 4 và thẻ cuối). Không ai nếm hũ hỏng. Cún Bơ có đĩa bánh riêng.
+- **Mô hình khổng lồ:** viên vàng là đường, giọt xanh là nước, ba bạn tròn có cửa bụng là vi khuẩn. Cửa bụng mở ra phía trước như cầu kéo, giọt nước đi vòng trước mặt cửa nên không xuyên qua gì.
+- **Trò chơi:** vuốt cho ong quạt, kéo nắp đậy hũ, giữ để rót nước, kéo vòng ngày đêm, chạm ba bạn vi khuẩn, kéo cho nước ra, kéo nắp lớn, xoay que rưới mật, lau kính, chọn thói quen, 2 câu đố.
+- **Chưa đưa vào lời:** men của ong tạo chất chống vi khuẩn, mật kết hạt không phải hỏng (đúng nhưng nhiều ý quá cho một chương); mất đúng bao nhiêu ngày thì hũ hở hỏng (chưa có nguồn).
+- **Nguồn:** facts/ch13.md.
+- **Ảnh mặt kính trong:** hai ảnh riêng chụp bằng `ANH=1 bpy311 props.py` (vào `src/_raw/anh`, không đóng gói), rồi chạy `pages.py`.
+- **QA máy cloud:** world.glb 1630 KB, tối đa 120 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi (chạm lướt không bỏ qua bước), không chồng nhân vật. Đã soi từng chặng cửa bụng, giọt nước, nắp hũ, bình rót, que mật: không vật nào xuyên qua nhau. Cổng: V9-0, 1, 2, 4 đạt; V9-3 báo mất thiết bị WebGPU và mục xoay dọc không đạt vì máy cloud không có GPU thật (đã soi riêng 4 câu ở khung dọc 390x844); WebKit chưa chạy; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở vài câu gần, chân nhân vật nằm sau phụ đề; trong ba trò ở kho hũ chỉ thấy bác Hũ, các bạn nhỏ đứng ngoài khung; khung dọc cảnh 1 mở đầu không thấy hết Cốm và Cún Bơ.

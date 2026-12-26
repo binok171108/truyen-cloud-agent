@@ -1,0 +1,6 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+make('32', ve=[lambda d: d.arc(190, 130, 430, 420, 180, 360), lambda d: d.line([(190, 275), (175, 318), (445, 318), (430, 275)]), lambda d: d.dot(272, 225, 9), lambda d: d.dot(348, 225, 9), lambda d: d.arc(280, 250, 340, 290, 200, 340, 10), lambda d: d.line([(335, 268), (398, 240)], 14), lambda d: d.oval(396, 222, 424, 250, 10),
+               lambda d: d.oval(480, 70, 560, 150), lambda d: [d.line([(520+52*math.cos(a), 110+52*math.sin(a)), (520+76*math.cos(a), 110+76*math.sin(a))], 9) for a in [k*math.pi/4 for k in range(8)]], lambda d: d.line([(215, 175), (206, 192), (217, 200)], 8), lambda d: d.line([(160, 215), (150, 234), (163, 242)], 8), lambda d: d.line([(465, 230), (456, 249), (468, 257)], 8)],
+     ve_chu='Thạch cảm nắng?', ro=[shot('gel', 135, 190, 165), shot('agar', 312, 190, 165), shot('keo', 200, 125, 95, 24), text('GELATIN', 135, 68, 23, '#d0486c'), text('RAU CÂU', 312, 68, 23, '#23877c'), text('kéo dứa cắt đứt', 135, 288, 20, INK), text('kéo cắt không nổi', 312, 288, 20, INK), text('thạch lỏng', 135, 316, 21, '#d0486c'), text('thạch đông', 312, 316, 21, '#23877c')],
+     label='Dứa tươi hợp với rau câu', notes=['Dứa tươi có kéo', 'Kéo cắt sợi đạm', 'Dứa hộp nấu rồi:', 'kéo ngủ khì', 'Rau câu từ rong'])

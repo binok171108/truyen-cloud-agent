@@ -1,0 +1,16 @@
+# Chương 30: Nồi Lốc Cốc bị xỉn màu
+- **Đổi so với thiết kế:** chương mới, bản cũ không có. Đáp án "đồng gặp ô-xy trong không khí thì khoác thêm áo nâu", không phải già, không phải dơ, không gọi là "gỉ" (gỉ là chuyện của sắt).
+- **Mạch truyện:** Nồi soi gương, tưởng bạn nâu xì trong gương là người lạ; lau khăn khô thì hết bụi mà vẫn nâu; đoán mình già. Bác Gò có mâm mới gò năm nay đã xỉn và chậu của ông nội vẫn sáng, nên không phải cứ già là xỉn.
+- **Phép thử công bằng:** bốn miếng đồng xỉn giống nhau, lau số vòng bằng nhau, chỉ khác nước lã, nước muối, chanh, chanh muối.
+- **Cần nói khéo:** kết quả riêng của miếng chỉ muối và miếng chỉ chanh chưa có nguồn đo (facts/ch30.md), nên lời chỉ nói "gần như chưa đổi", "sáng lên một ít". Nên thử thật trước khi thu lời. Đốm xanh chỉ gọi là "lấm tấm xanh", không nêu tên chất; mốc một giờ nói theo giấm với muối đúng như nguồn.
+- **Chốt cho cả bộ:** lòng Nồi tráng thiếc, chanh muối chỉ lau áo ngoài (nói ở s4b3).
+- **Tự chọn:** hạt đồng cam có mặt cười, ô-xy là đôi bóng đỏ, hạt chua vàng nắm tay hạt muối trắng; áo nâu là bảy mảnh sáu cạnh. Đó là hình vẽ cho dễ hiểu, không đúng tỉ lệ thật.
+- **Nồi đổi màu thật:** lớp áo nâu tô thẳng lên ảnh sơn của Nồi, loang ra từng mảng khi bé chà (`calls.xin` trong chapter-script.js, bản đồ textures/noi-xin.webp làm bằng src/noixin.py). File nhân vật dùng chung không bị sửa; chương khác không ảnh hưởng. Đổi ảnh sơn của noi.glb thì chạy lại noixin.py.
+- **Gương:** trong khung tròn có một Nồi thứ hai (`bong`) làm y hệt Nồi thật; chỉ Nồi có bóng, các bạn khác đứng ngoài tầm gương.
+- **An toàn:** bác Gò cắt chanh, đeo găng vì chanh muối làm rát tay; nước lau nồi đổ đi, rửa tay, không nếm; bếp lò có dây chắn; muốn thử thì nhờ người lớn; không chà thường xuyên vì mỗi lần mất chút xíu đồng.
+- **Bối cảnh:** sân nhà bác Gò có bình phong gương tròn · xưởng gò mở vách treo mâm (không dựng lò nấu đồng vì làng đã dời lò) · giá treo mặt đồng khổng lồ có vòi nước. Tên làng, tên bác là tự đặt.
+- **Trò chơi:** lau khăn khô (vuốt), nhỏ bốn lọ (chạm), lau bốn miếng (vuốt), kéo ngày trôi (thanh trượt), mời cặp chanh muối (chạm), vặn vòi (xoay), chà chanh cho Nồi sáng dần (vuốt), tráng và lau khô (kéo), lau kính, chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch30.md.
+- **QA máy cloud:** world.glb 1552 KB, tối đa 126 lệnh vẽ (ảnh từng câu), bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, walks và runs 0 chỗ chạm. Các trò có phần chuyển động đã dừng hình soi, không thấy xuyên nhau. Cổng: V9-0, 1, 2, 4 đạt; V9-3 báo lỗi thiết bị WebGPU, mục xoay dọc của V9-6 không đạt và V9-5 (WebKit) chưa chạy vì máy cloud không có GPU thật và WebKit (đã chụp riêng 5 câu khung dọc 390x844). Chưa thử iPhone thật.
+- **Cần thử trên iPhone:** lớp áo nâu của Nồi đổi ảnh sơn ngay lúc chạy, trên máy cloud mới kiểm bằng WebGL.
+- **Chưa hoàn hảo:** vài câu gần thì chân nhân vật nằm sau phụ đề; màn dọc cảnh 3 các vòng chạm sát nhau; cảnh 4 có 7 câu thay vì 6.

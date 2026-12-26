@@ -1,0 +1,12 @@
+# Chương 32: Thạch dứa không chịu đông
+- **Đổi so với thiết kế:** chương mới, bản cũ không có. Dời "tiệc sinh nhật" thành làm thử hôm trước, sáng hôm sau mới là sinh nhật Cún Bơ, để có thời gian cho thạch đông. Bổ sung: dứa hộp thì được, dứa đông lạnh thì chưa được.
+- **Mạch truyện:** úp khuôn thạch dứa ra đĩa thì chảy lênh láng; Nồi đoán thạch bị cảm nắng; Doozie nhắc thạch nằm tủ lạnh cả đêm. Ra bãi rong thử bốn ly cho công bằng, phóng to thấy men dứa cắt lưới gelatin mà không cắt được lưới rau câu.
+- **Phép thử công bằng:** bốn ly nước bằng nhau, cùng khay đá, cùng bốn giờ: gelatin không trái, gelatin và dứa tươi, gelatin và dứa hộp, rau câu và dứa tươi. Chỉ ly thứ hai còn lỏng.
+- **Cần nói khéo:** "men" là chất cắt đạm (enzyme), khác men nở bánh mì ở chương 6, nên lời gọi là "một chất biết cắt đạm, mình vẽ thành chiếc kéo". Chưa có nguồn rau câu mất bao lâu thì đông, nên chỉ nói bốn giờ cho cả khay. Trái rất chua có thể làm thạch rau câu mềm: không nhắc trong lời.
+- **Tự chọn:** lưới gelatin hồng, lưới rau câu xanh ngọc, bóng nước xanh có mặt cười, men dứa là chiếc kéo vàng. Đó là hình vẽ cho dễ hiểu, không đúng tỉ lệ thật. Màu hồng và xanh ngọc giữ suốt chương (ly, bảng tên, khuôn, khối thạch).
+- **An toàn:** nồi sôi để cô lo, có dây chắn; bé đứng trên cát cạnh cô, không tự lội xuống nước; dứa đun thì nhờ người lớn; thạch cắt nhỏ, ngồi ăn, nhai kỹ. Cún Bơ ăn bánh xương riêng. Người ăn chay dùng rau câu.
+- **Bối cảnh:** vườn tiệc cạnh biển có vòm bóng bay, bếp mái ngói lam · bãi rong có chòi lợp bằng thuyền úp, giàn tre phơi rong, bếp nấu rong · bãi cát có hai khối thạch khổng lồ, quả dứa khổng lồ, chồ rớ sau lưng. Tên cô, tên bãi là tự đặt.
+- **Trò chơi:** vỗ khuôn (chạm), vớt rong vào rổ (kéo), thả trái vào ly (kéo), kéo bốn giờ trôi (thanh trượt), nghiêng từng ly (chạm), đan lưới (vuốt), thả kéo vào hai lưới (kéo), phả hơi nóng (giữ), lau kính, xếp trái vào khuôn (kéo), chọn thói quen, 2 câu đố.
+- **Chuyển động không xuyên nhau:** bóng nước đi ra trước mặt lưới rồi mới lăn xuống; mặt nước ly lỏng nghiêng bằng khối nêm riêng nằm gọn trong ly; lúc đun chỉ để một chiếc kéo cho hai tay cầm không chạm nhau.
+- **Nguồn:** facts/ch32.md.
+- **QA máy cloud:** world.glb 1718 KB, 57 đến 92 lệnh vẽ mỗi cảnh, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, walks và runs 0 chỗ chạm. Cổng kit còn trượt V9-3, V9-6 (không có GPU thật, đo xoay dọc) và V9-5 (thiếu WebKit) trên máy này. Chưa thử trên iPhone thật.

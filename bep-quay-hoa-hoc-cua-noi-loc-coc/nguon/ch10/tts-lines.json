@@ -1,0 +1,216 @@
+{
+ "chapter": "bephoahoc-ch10",
+ "title": "Chương 10: Bơ lắc tay từ kem tươi",
+ "lines": [
+  {
+   "id": "bephoahoc-ch10-s1-b1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên trại bò lưng chừng núi, cô Mây để yên tô sữa. Lớp kem béo nhẹ hơn nên nổi lên trên. Cô hớt kem, đổ vào hũ rồi vặn nắp thật kín."
+  },
+  {
+   "id": "bephoahoc-ch10-s1-b2",
+   "scene": "s1",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Đây là kem tươi làm từ sữa bò, không phải kem lạnh đâu nhé! Nồi giữ hũ giúp cô, lát nữa cả nhà quết lên bánh mì."
+  },
+  {
+   "id": "bephoahoc-ch10-s1-b3",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Được ôm hũ kem, tớ vui quá! Tớ nhảy ra sân, tớ nhảy vào nhà, tớ nhảy thêm một vòng. Lốc cốc, lốc cốc, lốc cốc!"
+  },
+  {
+   "id": "bephoahoc-ch10-s1-b4",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Nồi ơi, cậu ôm hũ nhảy gần hai mươi phút rồi đó! Đưa đây, mình quết bánh mì nào. Bé vặn nắp hũ giúp tớ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s1-b5",
+   "scene": "s1",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kem đâu mất, chỉ còn cục bơ vàng trong nước trắng đục! Chắc có cô bò tí hon trong hũ làm ra. Tớ vẽ lên Kính Mờ Bếp đây!"
+  },
+  {
+   "id": "bephoahoc-ch10-s1-b6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lắc lắc mà thành bơ, lạ ghê! Có phải hũ nào lắc cũng ra bơ không? Mình sang kho rơm lắc thử hai hũ cho biết nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b1",
+   "scene": "s2",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Mời cả nhà vào kho rơm nhảy múa! Thùng gỗ đánh bơ này của bà cô để lại. Hôm nay mình lắc hũ, vừa lắc vừa nhảy cho vui!"
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai hũ to bằng nhau, đựng nhiều bằng nhau, lắc cùng một nhịp. Hũ nắp vàng là kem tươi, hũ nắp xanh là sữa hộp thường."
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b3",
+   "scene": "s2",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Kem mát vừa, không nóng. Nắp cô đã vặn chặt và kiểm tra lại rồi. Bé vuốt cho bập bênh lắc cả hai hũ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b4",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Kem đặc quánh, lắc không thấy sóng sánh nữa. Đó là kem bông, chưa phải bơ đâu! Nhảy tiếp nào, nghe tiếng bộp thì dừng nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b5",
+   "scene": "s2",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Hũ kem ra cục vàng trùng tên Bơ này! Còn hũ sữa hộp lắc y như thế mà vẫn là sữa, chẳng thấy cục bơ nào."
+  },
+  {
+   "id": "bephoahoc-ch10-s2-b6",
+   "scene": "s2",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Ngoài đời phải lắc năm tới hai mươi phút, mỏi tay lắm! Còn vì sao kem ra bơ thì phải nhìn tận bên trong. Nồi ơi, nhờ con!"
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b1",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Có ngay! Để xem cô bò tí hon trốn ở đâu nào. Lốc cốc, lốc cốc, to lên nào!"
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b2",
+   "scene": "s3",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Mấy quả bóng vàng là giọt béo trong kem. Giọt nào cũng mặc một chiếc áo mỏng, nên chạm nhau là nảy ra, chẳng dính được."
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bé giã nhé! Mấy nhịp đầu, bóng khí chui vào, giọt béo bám quanh: đó là kem bông. Giã nữa thì áo rách, béo dính vào béo!"
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b4",
+   "scene": "s3",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Giờ chùm này gặp chùm kia, dính thành cục to dần. Bé gom ba chùm vàng lại giúp cô nào!"
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Còn sữa hộp thường thì giọt béo ít lắm, lại bé tí xíu, áo thì dày. Lắc mãi chúng vẫn chạy vòng quanh, khó gặp nhau để dính."
+  },
+  {
+   "id": "bephoahoc-ch10-s3-b6",
+   "scene": "s3",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "À! Chẳng có cô bò tí hon nào cả, chỉ có giọt béo va nhau, rách áo rồi ôm chặt nhau thôi. Về sửa hình nào!"
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b1",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Kính Mờ Bếp ơi, tớ sửa hình đây! Bé lau lớp hơi nước giúp tớ, xem trong hũ kem thật sự có ai nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lắc mạnh thì áo rách, giọt béo dính vào nhau thành bơ. Bơ không đông vì lạnh đâu nhé! Phần nước còn lại là nước sữa bơ."
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b3",
+   "scene": "s4",
+   "voice": "comay",
+   "speaker": "Cô Mây",
+   "text": "Cô gạn nước sữa bơ và nhào bơ cho mịn rồi. Ai dị ứng sữa thì đừng chạm, đừng nếm nhé! Bé quết bơ lên bánh mì giúp cô nào!"
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b4",
+   "scene": "s4",
+   "voice": "cunbo",
+   "speaker": "Cún Bơ",
+   "text": "Gâu! Bơ có bánh riêng rồi, bơ này để phần các bạn. Mà bơ làm xong ăn chưa hết thì mình để ở đâu nhỉ?"
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm ngồi hóng gió núi bên lát bánh mì quết bơ. Bé ơi, trả lời hai câu hỏi nhỏ để nhận Thẻ Bí Kíp bơ lắc nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-q1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lắc kem tươi thật lâu thì được gì?"
+  },
+  {
+   "id": "bephoahoc-ch10-q1-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bộp một cái là có cục bơ!"
+  },
+  {
+   "id": "bephoahoc-ch10-q1-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ chiếc hũ nắp vàng trên bập bênh nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-q2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao các giọt béo dính được vào nhau?"
+  },
+  {
+   "id": "bephoahoc-ch10-q2-khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Rách áo là béo dính vào béo!"
+  },
+  {
+   "id": "bephoahoc-ch10-q2-goi-y",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ những chiếc áo trong thùng khổng lồ nhé!"
+  },
+  {
+   "id": "bephoahoc-ch10-s4-b6",
+   "scene": "s4",
+   "voice": "noi",
+   "speaker": "Nồi Lốc Cốc",
+   "text": "Ơ, dưới nắp tớ lại nhột nhột, chắc tại nhảy nhiều quá! Hẹn bé chương sau: có một thứ củ làm cả nhà khóc nhè!"
+  }
+ ]
+}

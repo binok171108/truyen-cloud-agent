@@ -1,0 +1,12 @@
+# Chương 33: Hạt đậu hóa đậu phụ
+- **Đổi so với thiết kế:** chương mới, bản cũ không có. Thêm bước quan trọng "phải nấu chín trước": đạm bung ra rồi mới gặp nước chua. Nước đậu vừa xay được gọi rõ là nước đậu sống, chưa uống được.
+- **Mạch truyện:** Nồi vắt chanh vào bát nước đậu còn ấm, thấy lợn cợn trắng, đoán là tuyết rơi. Cốm nhận ra tuyết rơi vào bát ấm thì phải tan, nên rủ đi thử.
+- **Phép thử công bằng:** hai bát nước đậu đã nấu chín, nóng và đầy như nhau; bát xanh rót nước ấm, bát cam rót nước chua. Không nói thời gian đông vì chưa có nguồn.
+- **Mô hình khổng lồ:** cái khuôn gỗ ép đậu. Hạt đạm là cuộn len có mặt cười, mặc áo gai nên đẩy nhau; hơi nóng làm thò tay ra; giọt nước chua cởi áo gai; mười bạn nắm tay thành lưới, giữ nước (bóng xanh) và giọt béo (bóng vàng); đá ép xuống thì nước chảy ra máng, lưới khít lại. Đây là hình vẽ cho dễ hiểu, không đúng tỉ lệ thật.
+- **Cần nói khéo:** chỉ dùng nước chua, không nhắc thạch cao; không cho công thức. Lời "nước đậu sống dễ làm đau bụng" ở câu gợi ý nên đọc lại cùng nguồn trước khi thu.
+- **An toàn:** bếp có vạch vàng, bà nấu và rót; quay cối chỉ cầm cán, không thò tay vào khe; chỉ ép khi óc đậu đã nguội bớt; nhắc dị ứng đậu nành. Cún Bơ không ăn đậu.
+- **Nồi hắt-xì-cốc:** quay ra ruộng, che khăn, sương trên lá rụng ướt Cún Bơ.
+- **Bối cảnh:** xưởng đậu mái ngói xanh lam lúc mờ sương, sân cối đá · chòi lá giữa ruộng đậu nành (luống xanh, luống chín vàng, bù nhìn, nong phơi hạt) · sân khuôn ép khổng lồ có dây phơi vải lọc. Tên bà và tên xưởng là tự đặt.
+- **Trò chơi:** quay cối đá (xoay), chạm bình rót nước ấm (chạm), rót nước chua tới vạch xanh (giữ rồi buông), múc thử hai bát (chạm), thổi hơi nóng (vuốt), cởi áo gai (chạm), ép khuôn (thanh trượt), phủ vải, đậy nắp, đặt đá (kéo), lau kính, chọn thói quen, 2 câu đố.
+- **Phần thưởng:** Thìa Gỗ Bay (theo tools/meta.mjs); chiếc thìa gỗ to có trong cảnh múc thử.
+- **Nguồn:** facts/ch33.md.

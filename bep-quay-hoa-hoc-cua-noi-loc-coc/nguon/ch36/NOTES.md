@@ -1,0 +1,13 @@
+# Chương 36: Đại tiệc khoa học nhà bếp (chương cuối)
+- **Mạch truyện:** cả đảo dọn tiệc, Nồi hắt hơi, may quay đi nên chỉ khăn trải bàn bay. Nồi đoán "tại tớ vui quá". Thử ở bếp chung: Nồi làm mặt nghiêm mà vẫn hắt hơi, trên bảng còn có một chấm đen không ai rắc. Nhìn vào vành nắp khổng lồ thì gặp hạt tiêu nứt (nhắc lại manh mối lạo xạo, nhột một chỗ, hạt đen ở chương 12, 19, 26). Đêm tiệc: ba mươi lăm Thẻ Bí Kíp thành giàn đèn, bé thắp từng món.
+- **Đổi so với thiết kế (theo facts/ch36.md):** khăn tay đổi thành khăn giấy, dùng xong bỏ thùng có nắp rồi rửa tay hai mươi giây; không nói lấy hạt tiêu ra là hết hắt hơi (cảnh 4 Nồi vẫn hắt hơi vì phấn hoa, lần này đủ các bước); không nêu tốc độ hắt hơi; dặn đừng nín, đừng bịt mũi.
+- **Năm món:** kem (chương 2), bánh mì (6), trà hoa đậu biếc (hoa của chương 23, đổi màu với chanh như chương 8), bánh phồng tôm (20), bánh quy (29). Chiều chỉ xếp thử: kem trong thùng ủ, bánh quy trong hộp kín, món dễ hỏng cất tủ lạnh, tối mới dọn ra. Mỗi món một kẹp riêng, một nhãn dị ứng bằng hình. Cún Bơ có đĩa bánh riêng.
+- **Khách cũ:** cô Sương, bác Tơ, bà Nếp, cô Út Phồng, đứng sau món của mình, chỉ có mặt ở cảnh 4. Model chép nguyên bằng `src/chep.sh` (cả mẹt bánh phồng của chương 20 và đĩa bánh của chương 2): chạy lại file này trước khi dựng lại từ đầu, và khi model gốc đổi.
+- **Thẻ:** ba mươi lăm hình phẳng ở `src/icon.py`, mỗi chương một hình, không chữ. Năm thẻ lớn: kem, bánh mì, hoa đậu biếc, bánh phồng tôm, bánh quy.
+- **Năm câu nhớ khi thắp đèn** hiện trên khung gợi ý (`NHO` trong chapter-script.js). Chúng chưa nằm trong danh sách thu giọng, vì công cụ chỉ lấy lời của từng câu truyện. Muốn có giọng thì phải thêm vào phần dùng chung.
+- **Phép thử:** cùng Nồi, cùng ba lọ bột màu, hai bảng cách đều hai bên, chỉ khác khăn giấy. Đây là mô phỏng, chưa có nguồn cho đúng cách làm này, nên lời chỉ kể điều nhìn thấy.
+- **Tưởng tượng:** hạt tiêu kẹt "từ ngày đầu"; sợi cù và chuông là hình vẽ cho dễ hiểu. Hạt tiêu nứt dễ rắc bụi hơn hạt nguyên là suy luận, không nói thành sự thật.
+- **Bối cảnh:** quảng trường bên vịnh có sân khấu, bàn tiệc dài, góc rửa tay · bếp chung có mái vòm hình nắp nồi · chiếc nồi đồng khổng lồ quấn khăn ca-rô, khe hở dưới vành nắp nhìn thẳng vào được.
+- **Ánh sáng:** thêm hai kiểu đèn riêng `toi` (đêm chưa lên đèn) và `dem` (đêm hội); cảnh 1 tắt hết đèn.
+- **Trò chơi:** bày năm món (kéo), rắc bột màu (chạm), đưa khăn giấy (kéo), bỏ khăn vào thùng (kéo), lần theo vệt bụi (chạm), múc hạt tiêu (kéo), thổi hơi lần nữa (bấm), lau kính, rửa hai quai (xoay), thắp năm thẻ (chạm), chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch36.md.

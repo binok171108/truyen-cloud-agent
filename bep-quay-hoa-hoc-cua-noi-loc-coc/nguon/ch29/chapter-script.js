@@ -1,0 +1,137 @@
+// Chương 29 · Giữ bánh quy giòn rụm như thế nào? (bánh khô hút hơi ẩm, đậy kín thì giòn lâu). Nguồn: facts/ch29.md
+// Ba khu trên một lối đi: a hội chợ, gian bánh quy cô Giòn Tan (x -12,5) · b bến cảng sương mù (x 0) · c góc sân chơi có bánh quy khổng lồ (x 12,5)
+const A = -12.5, B = 0, C = 12.5;
+const ban = (x, y, z) => ({ at: 'ban', d: [x, y, z] }), thu = (x, y, z) => ({ at: 'banthu', d: [x, y, z] }), san = (x, y, z) => ({ at: 'sankhau', d: [x, y, z] }), hu = (x, y, z) => ({ at: 'hu', d: [x, y, z] });
+// tiếng "rắc": bánh gãy đôi, ngôi sao trên tháp nhảy tới chuông; tiếng "bịch": bánh gập xuống, ngôi sao chỉ nhích một chút
+const RAC = (p, t) => [['turn', `${p}/nua0`, [0, 0, 16], 130], ['turn', `${p}/nua1`, [0, 0, -16], 130], ['move', `${p}/nua0`, [-0.045, 0, 0], 130], ['move', `${p}/nua1`, [0.045, 0, 0], 130], ['emit', 'star', p, { n: 7 }], ['emit', 'dust', p, { n: 6, area: [0.02, 0.02, 0.05] }]].map((c) => ['delay', t, c]);
+const CUP = (p, a, ms, from) => [['turn', `${p}/trai`, [0, 0, a], ms, ...(from === undefined ? [] : [[0, 0, from]])], ['turn', `${p}/phai`, [0, 0, -a], ms, ...(from === undefined ? [] : [[0, 0, -from]])]];
+const SAO = (t) => [['delay', t, ['move', 'thap/chay', [0, 0.97, 0], 520]], ...[0, 1, 2, 3].map((k) => ['delay', t + 540 + k * 130, ['turn', 'thap/chuong', [0, 0, [14, -12, 7, 0][k]], 120]]), ['delay', t + 560, ['emit', 'notes', { at: 'thap', d: [0, 1.6, 0.1] }, { n: 4 }]], ['delay', t + 2300, ['move', 'thap/chay', [0, 0, 0], 700]]];
+// năm giọt hơi ẩm: chỗ đứng ban đầu, hốc bánh mà giọt chui vào (tính cả khi hai đầu bánh võng xuống), chỗ lơ lửng ngoài hộp
+const NHA = [[-0.95, 1.44, 0.30], [-0.48, 1.64, 0.30], [0, 1.46, 0.30], [0.48, 1.64, 0.30], [0.95, 1.44, 0.30]];
+const HOC = [[-0.80, 0.72], [-0.62, 0.56], [-0.20, 0.58], [0.60, 0.76], [0.80, 0.56]], HZ = 0.235, VONG = 15;
+const vao = (k, goc, z = HZ) => { const [x, y] = HOC[k], s = x < -0.33 ? -1 : x > 0.33 ? 1 : 0, a = -s * goc * Math.PI / 180, dx = x - s * 0.33, dy = y - 0.96, c = s ? Math.cos(a) : 1, n = s ? Math.sin(a) : 0; return [s * 0.33 + dx * c - dy * n - NHA[k][0], 0.96 + dx * n + dy * c - NHA[k][1], z - NHA[k][2]]; };
+const NGOAI = [[-1.52, 1.18], [-1.66, 1.56], [-1.46, 1.94], [1.62, 1.66], [1.50, 1.24]].map(([x, y], k) => [x - NHA[k][0], y - NHA[k][1], 0]);
+const MEMTO = (goc, ms, from) => [['turn', 'banhto/trai', [0, 0, goc], ms, ...(from === undefined ? [] : [[0, 0, from]])], ['turn', 'banhto/phai', [0, 0, -goc], ms, ...(from === undefined ? [] : [[0, 0, -from]])]];
+const CHUI = (k) => { const g0 = k * 3, g = (k + 1) * 3; return [['move', `bong/b${k}`, vao(k, g0, 0.30), 750], ['delay', 780, ['move', `bong/b${k}`, vao(k, g0), 230]], ['delay', 1000, ['emit', 'drops', san(HOC[k][0], HOC[k][1] - 0.1, 0.3), { n: 5, area: [0.05, 0.03, 0.02] }]], ...MEMTO(g, 480).map((c) => ['delay', 1060, c]), ...[0, 1, 2, 3, 4].filter((j) => j <= k).map((j) => ['delay', 1060, ['move', `bong/b${j}`, vao(j, g), 480]])]; };
+const NHAPNHO = [0, 1, 2, 3, 4].flatMap((k) => [['delay', 500 + k * 160, ['turn', `bong/b${k}`, [0, 0, 14], 260]], ['delay', 800 + k * 160, ['turn', `bong/b${k}`, [0, 0, 0], 300, [0, 0, 14]]]]);
+const DONG = [['k1', -0.085], ['k2', -0.015], ['k3', 0.055]].map(([p, z]) => ['put', p, { at: 'hop', d: [0, 0.112, z] }, [82, 0, 0], 0]).concat([['put', 'naphop', { at: 'hop', d: [0, 0.216, 0] }, [0, 0, 0], 0]]);   // bánh đã nằm trong hộp đậy kín
+const MO = -112;   // góc nắp hộp khổng lồ khi mở
+export const CHAPTER_SCRIPT = {
+  n: 29, id: 'bephoahoc-ch29', v: 2, icon: '🍪', title: 'Giữ bánh quy giòn rụm như thế nào?',
+  lesson: 'Bánh quy mềm vì hút hơi ẩm trong không khí. Lấy bánh xong, đậy nắp thật kín. Muốn sấy cho giòn lại thì nhờ người lớn nhé!',
+  cast: [['cogion', 'Cô Giòn Tan', 1.13], ['chulai', 'Chú Lái Tàu Sương', 1.16]],
+  props: {
+    thap: { zone: 'a', at: 'thap' },
+    dia: { zone: 'a', scale: 1.25, at: ban(0.50, 0, 0.05) }, banh: { zone: 'a', scale: 1.25, at: ban(0.50, 0.038, 0.05), rot: [0, 12, 0] },
+    dianoi: { zone: 'a', scale: 1.25, at: ban(-0.42, 0, 0.05) }, m1: { zone: 'a', model: 'mem', scale: 1.25, at: ban(-0.42, 0.038, 0.05), rot: [0, -8, 0] }, m2: { zone: 'a', model: 'mem', scale: 1.25, at: ban(-0.42, 0.077, 0.05), rot: [0, 14, 0] },
+    giadenguoi: { zone: 'a', at: ban(-0.50, 0, 0.04), hidden: true }, hop: { zone: 'a', at: ban(0.28, 0, 0), hidden: true }, naphop: { zone: 'a', at: ban(0.80, 0, 0.04), hidden: true }, kep: { zone: 'a', at: ban(-0.50, 0, 0.265), rot: [0, 82, 0], hidden: true }, goi: { zone: 'a', scale: 2.2, at: ban(0.80, 0, 0.12), rot: [0, -14, 0], hidden: true },
+    k1: { zone: 'a', model: 'banh', at: ban(-0.80, 0.041, 0.04), hidden: true }, k2: { zone: 'a', model: 'banh', at: ban(-0.50, 0.041, 0.04), hidden: true }, k3: { zone: 'a', model: 'banh', at: ban(-0.20, 0.041, 0.04), hidden: true },
+    banhcun: { zone: 'a', at: [A - 1.05, 0.045, -0.12], scale: 1.1, hidden: true },
+    khay: { zone: 'b', scale: 1.1, at: thu(-0.62, 0, 0.08) }, h1: { zone: 'b', model: 'mem', scale: 1.04, at: thu(-0.796, 0.076, 0.08) }, h2: { zone: 'b', model: 'mem', scale: 1.04, at: thu(-0.444, 0.076, 0.08) },
+    banhmi: { zone: 'b', at: thu(1.02, 0, 0.02), rot: [0, -16, 0], scale: 1.1 }, dongho: { zone: 'b', at: thu(-0.10, 0, -0.18), scale: 1.25 },
+    hu: { zone: 'b', scale: 1.13, at: thu(0.55, 0, 0), glass: ['vo'] }, naphu: { zone: 'b', scale: 1.13, at: hu(0, 0.407, 0) }, dongho2: { zone: 'b', model: 'dongho', scale: 0.92, at: hu(0, 0.023, -0.147) },
+    d1: { zone: 'b', model: 'banh', scale: 1.04, at: hu(0, 0.024, 0.04) }, d2: { zone: 'b', model: 'banh', scale: 1.04, at: hu(0, 0.058, 0.04), rot: [0, 4, 0] },
+    duquay: { zone: 'c', at: 'duquay' },
+    hopto: { zone: 'c', at: 'sankhau', hidden: true, glass: ['kinh'] }, banhto: { zone: 'c', at: 'sankhau', hidden: true }, bong: { zone: 'c', at: 'sankhau', hidden: true }, hoiam: { zone: 'c', at: 'sankhau', hidden: true },
+  },
+  // trang trí quanh sân (shared/dress.js)
+  dress: [['camTuCau', -15.4, 1.3, 13, 1.1], ['duongXi', -9.63, 1.36, -34, 1.15], ['chauHoa', -3.11, 1.33, -6, 0.99], ['duongXi', 3.31, 1.31, 4, 0.94], ['tulip', 8.74, 1.28, 24, 0.98], ['duongXi', 16.06, 1.39, -16, 1.04], ['chauHoa', 16.8, -2.28, -16, 1.13], ['haiAu', 7.65, -0.55, 30, 1.05], ['camTuCau', 17.27, -0.75, -11, 1.0], ['duongXi', 7.12, -1.36, 1, 1.01], ['haiAu', 17.85, -2.59, 18, 0.97]],
+  butterflies: [['Vang', -17.1, 1.0, -0.4, 0.55, 1], ['Hong', -8.6, 1.0, -0.5, 0.55, 0.8], ['Hong', -3.6, 1.0, -0.5, 0.55, 0.8], ['Vang', 3.9, 1.0, -0.5, 0.55, 0.8], ['Vang', 8.6, 1.1, -0.6, 0.55, 1.1], ['Xanh', 17.2, 1.1, -0.5, 0.55, 1.1]],
+  scenes: [
+    { id: 's1', title: 'Chiếc bánh quy mềm xìu', zone: 'a', light: 'day',
+      camera: { target: [A + 0.1, 1.08, -0.6], yaw: 0, pitch: 6, dist: 6.0, fov: 41 }, close: { target: [A + 0.2, 0.88, -0.6], yaw: 0, pitch: 6, dist: 4.3, fov: 41 },
+      startActors: { cogion: { x: A + 0.05, z: -1.98, yaw: 0 }, com: { x: A - 1.75, z: -0.1, yaw: 35 }, noi: { x: A - 0.95, z: -0.45, yaw: 10 }, doozie: { x: A + 2.35, z: -0.25, yaw: -35 }, cunbo: { x: A + 1.55, z: 0.2, yaw: -30 } },
+      beats: [
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Hội chợ Đảo Trò Chơi mở cửa rồi! Gian bánh quy của cô Giòn Tan có trò Nghe Tiếng Rắc: bánh càng giòn, ngôi sao càng nhảy cao.',
+          do: [['delay', 700, ['pose', 'cogion', 'wave', [A + 0.1, 3]]], ['delay', 1600, ['rattle', 1000]], ['delay', 1700, ['pose', 'noi', 'cheer', [A - 0.8, 3]]], ['delay', 2600, ['pose', 'com', 'wave', [A - 1.4, 3]]]] },
+        { voice: 'cogion', speaker: 'Cô Giòn Tan', text: 'Bánh có bột mì, bơ và trứng, bạn nào dị ứng nhớ nói cô trước nhé. Bé chạm vào chiếc bánh mới để nghe thử nào!',
+          focus: { target: [A + 0.25, 0.90, -1.2], yaw: 0, pitch: 11, dist: 2.75, fov: 41, up: 0.03 }, do: [['pose', 'cogion', 'pointAt', [A + 0.5, -0.4], true], ['walk', 'noi', [A - 1.28, -1.0], [A - 0.4, 0.6], 1.2], ['walk', 'com', [A - 1.95, -0.3], [A - 0.8, 1.2], 1.2], ['walk', 'cunbo', [A + 3.0, 0.2], [A + 2, 2], 1.6], ['face', 'doozie', [A + 1.4, 1.2]]],
+          interactive: { type: 'tap', hint: '👂 Chạm vào chiếc bánh mới', settleMs: 2300, doneText: '⭐ Rắc! Ngôi sao nhảy tới chuông!',
+            targets: [{ at: 'banh', size: 120, do: [['put', 'banh', ban(0.50, 0.30, 0.22), [52, 0, 0], 480], ...RAC('banh', 600), ...SAO(650), ['delay', 1200, ['pose', 'noi', 'cheer', [A - 0.7, 3]]], ['delay', 1200, ['pose', 'cogion', 'cheer', [A + 0.1, 3]]]] }] } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Đến lượt tớ! Đĩa bánh này tớ để quên ngoài bến cảng từ chiều qua. Ngôi sao ơi, nhảy lên... Ơ, bịch? Bánh mềm xìu rồi!',
+          focus: { target: [A + 0.1, 0.88, -1.1], yaw: 0, pitch: 9, dist: 2.9, fov: 41, up: 0.05 },
+          do: [['reset', 'banh'], ['hide', 'banh'], ['pose', 'noi', 'cheer', [A - 0.9, 3], true], ['delay', 1700, ['put', 'm2', ban(-0.42, 0.36, 0.14), [16, 0, 0], 500]], ...CUP('m2', 52, 620).map((c) => ['delay', 2500, c]), ['delay', 2700, ['move', 'thap/chay', [0, 0.10, 0], 260]], ['delay', 3000, ['move', 'thap/chay', [0, 0, 0], 300]], ['delay', 3100, ['pose', 'noi', 'gasp', [A - 0.7, 3], true]], ['delay', 3200, ['rattle', 900]], ['delay', 3200, ['pose', 'cogion', 'gasp', [A - 0.2, 2]]], ['delay', 3200, ['pose', 'doozie', 'gasp', [A + 1.4, 2]]]] },
+        { voice: 'cunbo', speaker: 'Cún Bơ', text: 'Gâu! Bánh cụp xuống y như tai của tớ này! Hôm qua còn giòn cơ mà. Ai làm cho bánh mềm thế nhỉ?',
+          focus: { target: [A + 0.1, 1.0, -0.6], yaw: 0, pitch: 6, dist: 5.0, fov: 41 },
+          do: [['put', 'm2', ban(-0.42, 0.36, 0.14), [16, 0, 0], 0], ...CUP('m2', 52, 0), ['walk', 'cunbo', [A + 0.40, 0.0], [A + 0.2, 3], 1.7], ['delay', 1400, ['pose', 'cunbo', 'pointAt', [A + 0.05, 2.6], true]], ['pose', 'com', 'inspectGlasses', [A - 1.1, 1.2]], ['face', 'noi', [A - 0.4, 2]]] },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Tớ biết rồi! Bánh bị bỏ quên nên tủi thân, khóc nhè cả đêm. Nước mắt thấm vào, thế là mềm! Tớ vẽ ngay đây!',
+          focus: { target: [A - 2.35, 0.78, -0.5], yaw: 0, pitch: 5, dist: 3.2, fov: 41, up: 0.05 },
+          do: [['put', 'm2', ban(-0.42, 0.077, 0.05), [0, 14, 0], 450], ...CUP('m2', 0, 450, 52), ['walk', 'com', [A - 0.55, 0.10], [A - 1.4, 2], 1.7], ['walk', 'cunbo', [A + 0.40, 0.15], [A - 1, 2], 1.4], ['walk', 'noi', [A - 1.68, -0.20], [A - 1.9, 2], 1.6], ['delay', 1500, ['kinh', 've']], ['delay', 2000, ['pose', 'noi', 'pointAt', [A - 2.3, 0.9], true]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Bánh đâu có mắt để khóc! Mình ra bến cảng thử cho biết: bánh cùng một mẻ, chỗ để hở, chỗ đậy kín. Đi thôi!',
+          do: [['kinh', 've'], ['walk', 'com', [A - 0.35, 0.15], [A - 0.3, 3], 1.4], ['delay', 900, ['pose', 'com', 'cheer', [A - 0.3, 3], true]], ['walk', 'noi', [A - 1.25, 0.05], [A - 0.8, 3], 1.5, 'clap'], ['pose', 'cunbo', 'cheer', [A + 0.3, 3]], ['pose', 'doozie', 'cheer', [A + 1.9, 3]], ['pose', 'cogion', 'wave', [A, 3]]] },
+      ] },
+    { id: 's2', title: 'Một đêm sương mù', zone: 'b', light: 'cloudy',
+      camera: { target: [B + 0.1, 1.08, -0.6], yaw: 0, pitch: 6, dist: 6.0, fov: 41 }, close: { target: [B + 0.1, 0.88, -0.6], yaw: 0, pitch: 6, dist: 4.3, fov: 41 },
+      startActors: { chulai: { x: B + 0.08, z: -1.9, yaw: 0 }, com: { x: B - 1.62, z: -0.85, yaw: 40 }, doozie: { x: B + 1.62, z: -0.85, yaw: -35 }, noi: { x: B + 2.45, z: -0.1, yaw: -35 }, cunbo: { x: B - 2.45, z: 0.1, yaw: 45 } },
+      setup: [['move', 'naphu/nap', [0, 0.04, 0], 0], ['turn', 'dongho/kim', [0, 0, -40], 0], ['turn', 'dongho2/kim', [0, 0, -40], 0], ['emit', 'steam', [B, 0.5, -2.75], { loop: true, rate: 3, area: [4, 0.2, 0.2] }]],
+      beats: [
+        { voice: 'chulai', speaker: 'Chú Lái Tàu Sương', text: 'Chào các cháu! Sương mù là những giọt nước li ti đấy. Sương dày thế này nghĩa là không khí ở bến đang rất ẩm.',
+          do: [['pose', 'chulai', 'wave', [B + 0.1, 3], true], ['delay', 2400, ['pose', 'chulai', 'cheer', [B + 0.1, 3], true]], ['delay', 900, ['pose', 'com', 'wave', [B - 1, 2]]], ['delay', 1500, ['rattle', 900]]] },
+        { voice: 'com', speaker: 'Cốm', text: 'Bốn chiếc bánh cùng một mẻ. Hai chiếc nằm khay hở, hai chiếc vào hũ. Bé xoay nắp cho hũ thật kín nhé!',
+          focus: { target: [B - 0.05, 0.84, -1.2], yaw: 0, pitch: 14, dist: 2.45, fov: 41 }, do: [['move', 'naphu/nap', [0, 0.04, 0], 0], ['walk', 'com', [B - 1.52, -1.0], [B - 0.7, 0.6], 1.3], ['delay', 700, ['pose', 'com', 'pointAt', [B - 0.8, 0.4], true]], ['pose', 'chulai', 'clap', [B + 0.1, 3]]],
+          interactive: { type: 'spin', hint: '🫙 Xoay tròn trên nắp hũ', at: { at: 'hu', d: [0, 0.38, 0] }, size: 170, turns: 2.5, drive: [['turn', 'naphu/nap', [0, -900, 0], [0, 0, 0]], ['move', 'naphu/nap', [0, 0, 0], [0, 0.04, 0]]], onDone: [['emit', 'sparkle', { at: 'hu', d: [0, 0.36, 0.1] }, { n: 10 }]], doneText: '🔒 Kín rồi, hơi ẩm ở ngoài hết!' } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Để qua một đêm nào! Kim đỏ càng nghiêng về phía xanh đậm, không khí càng ẩm. Bé kéo cho đêm sương trôi qua nhé!',
+          focus: { target: [B - 0.05, 0.82, -1.2], yaw: 0, pitch: 13, dist: 2.4, fov: 41 }, do: [['move', 'naphu/nap', [0, 0, 0], 0], ['face', 'com', [B - 0.8, 1]], ['delay', 600, ['pose', 'com', 'inspectGlasses', [B - 0.9, 0.9]]]],
+          interactive: { type: 'slider', from: '🌙', to: '☀️', hint: '🌙 Kéo cho đêm sương trôi qua', drive: [...['h1', 'h2'].flatMap((h) => [['turn', `${h}/trai`, [0, 0, 24], [0, 0, 0]], ['turn', `${h}/phai`, [0, 0, -24], [0, 0, 0]]]), ['turn', 'dongho/kim', [0, 0, -98], [0, 0, -40]], ['turn', 'dongho2/kim', [0, 0, 34], [0, 0, -40]]],
+            steps: [{ at: 0.18, do: [['light', 'night', 900], ['emit', 'steam', thu(-0.6, 0.3, 0.3), { ms: 2500, rate: 7, area: [0.6, 0.1, 0.1] }]], hint: '🌫️ Sương phủ kín bến cảng' }, { at: 0.8, do: [['light', 'cloudy', 900]], hint: '☀️ Sắp sáng rồi!' }], onDone: [['light', 'cloudy', 600]], doneText: '👀 Bánh trên khay cong xuống rồi!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Sáng rồi! Mình bẻ bánh gần tai để nghe nhé. Bé chạm chiếc bánh trên khay trước, rồi chạm hũ kín!',
+          focus: { target: [B + 0.05, 0.88, -1.2], yaw: 0, pitch: 13, dist: 2.5, fov: 41 }, do: [['light', 'cloudy', 0], ...CUP('h1', 24, 0), ...CUP('h2', 24, 0), ['turn', 'dongho/kim', [0, 0, -98], 0], ['turn', 'dongho2/kim', [0, 0, 34], 0], ['walk', 'doozie', [B + 1.55, -1.0], [B + 0.8, 0.8], 1.3], ['delay', 700, ['pose', 'doozie', 'pointAt', [B + 0.9, 0.4], true]], ['walk', 'noi', [B + 2.3, -0.05], [B + 1.2, 2], 1.3]],
+          interactive: { type: 'tap', seq: true, hint: '👂 Chạm bánh ngoài khay, rồi chạm hũ', settleMs: 3000, doneText: '🍪 Khay hở kêu bịch, hũ kín kêu rắc!',
+            targets: [{ at: 'h1', size: 104, do: [['put', 'h1', thu(-0.72, 0.36, 0.2), [16, 0, 0], 450], ...CUP('h1', 56, 520, 24).map((c) => ['delay', 520, c]), ['delay', 900, ['pose', 'com', 'gasp', [B - 0.9, 2]]]] },
+              { at: { at: 'hu', d: [0, 0.16, 0.1] }, size: 120, do: [['put', 'naphu', thu(0.02, 0.052, 0.145), [0, 0, 0], 600, 0.16], ['delay', 560, ['put', 'd2', hu(0, 0.10, 0.012), [0, 0, 0], 180]], ['delay', 760, ['put', 'd2', hu(0, 0.50, 0.012), [0, 0, 0], 420]], ['delay', 1200, ['put', 'd2', hu(0, 0.55, 0.18), [50, 0, 0], 300]], ...RAC('d2', 1600), ['delay', 1900, ['pose', 'doozie', 'cheer', [B + 1.2, 3]]], ['delay', 1900, ['rattle', 900]]] }] } },
+        { voice: 'chulai', speaker: 'Chú Lái Tàu Sương', text: 'Trong hũ kín, bánh vẫn giòn. Còn bánh mì để ngoài lại cứng đơ, lạ chưa? Bột trong ruột bánh mì tự xếp lại thành khối cứng.',
+          focus: { target: [B + 0.15, 0.90, -1.2], yaw: 0, pitch: 9, dist: 2.7, fov: 41, up: 0.03 }, do: [...CUP('h1', 56, 0), ['pose', 'chulai', 'pointAt', [B + 0.7, -0.3], true], ...[0, 1, 2].flatMap((k) => [['delay', 2400 + k * 420, ['turn', 'banhmi', [0, 0, 7], 110]], ['delay', 2520 + k * 420, ['turn', 'banhmi', [0, 0, 0], 160, [0, 0, 7]]]]), ['delay', 2400, ['emit', 'notes', { at: 'banhmi', d: [0, 0.24, 0.05] }, { n: 3 }]], ['pose', 'com', 'inspectGlasses', [B - 1.0, 1]], ['delay', 3200, ['pose', 'doozie', 'gasp', [B + 0.8, 2]]]] },
+      ] },
+    { id: 's3', title: 'Bên trong chiếc bánh quy', zone: 'c', light: 'day',
+      camera: { target: [C, 1.16, -0.7], yaw: 0, pitch: 6, dist: 6.2, fov: 41 }, close: { target: [C, 1.0, -1.1], yaw: 0, pitch: 7, dist: 4.5, fov: 41 },
+      startActors: { noi: { x: C + 0.0, z: 0.1, yaw: 0 }, com: { x: C - 2.75, z: 0.05, yaw: 40 }, doozie: { x: C - 2.08, z: -0.95, yaw: 35 }, cogion: { x: C + 2.10, z: -0.95, yaw: -30 }, cunbo: { x: C + 1.9, z: 0.4, yaw: -30 } },
+      setup: [['stop', 'steam'], ['spin', 'duquay/quay', 'z', 9], ['turn', 'hopto/nap', [MO, 0, 0], 0]],
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Cũng xa tớ cả đêm mà bánh trong hũ đâu có khóc! Phải xem bên trong mới được. Lốc cốc, lốc cốc, to lên nào!',
+          do: [['pose', 'noi', 'cheer', [C, 3], true], ['delay', 900, ['rattle', 1300]], ['delay', 2000, ['lid', 1, 350]], ['delay', 2100, ['emit', 'steam', 'noi/top', { ms: 2400, rate: 26 }]], ['delay', 2300, ['emit', 'steam', san(0, 0.4, 0.3), { ms: 1600, rate: 34, area: [1.0, 0.2, 0.4] }]], ['turn', 'hopto/nap', [MO, 0, 0], 0],
+            ...['hopto', 'banhto'].flatMap((p) => [['size', p, 0.05, 0], ['hide', p], ['delay', 2700, ['show', p]], ['delay', 2720, ['size', p, 1, 1100, 0.05]]]), ['delay', 3900, ['fx', san(0, 1.5, 0.5)]], ['delay', 3900, ['pose', 'com', 'gasp', [C - 1.6, 1]]], ['delay', 3900, ['pose', 'doozie', 'gasp', [C - 1.2, 1]]], ['delay', 4700, ['lid', 0, 500]]] },
+        { voice: 'cogion', speaker: 'Cô Giòn Tan', text: 'Cô cắt đôi cả bánh lẫn hộp cho dễ nhìn này. Vách bánh khô và cứng, giữa là hốc rỗng. Viên trắng lấp lánh là đường đấy!',
+          focus: { target: [C, 0.92, -1.2], yaw: 0, pitch: 7, dist: 3.25, fov: 41 }, do: [['walk', 'noi', [C + 2.75, 0.1], [C + 1.6, 2], 2.4], ['walk', 'cunbo', [C + 1.62, 0.3], [C + 1, 3], 1.2], ['pose', 'cogion', 'pointAt', [C + 1.3, 0.3], true], ['delay', 3600, ['emit', 'sparkle', san(-0.5, 0.66, 0.25), { n: 8, area: [0.3, 0.15, 0.02] }]], ['delay', 3900, ['emit', 'sparkle', san(0.55, 0.7, 0.25), { n: 8, area: [0.3, 0.15, 0.02] }]]] },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Các bạn xanh là hơi ẩm trong không khí, ngoài đời mình không nhìn thấy đâu. Bé chạm từng bạn, xem các bạn ấy chui đi đâu nhé!',
+          focus: { target: [C, 1.05, -1.2], yaw: 0, pitch: 7, dist: 3.4, fov: 41 }, do: [['size', 'bong', 0.05, 0], ['show', 'bong'], ['size', 'bong', 1, 700, 0.05], ...NHAPNHO, ['pose', 'doozie', 'pointAt', [C - 1.4, 0.8], true], ['walk', 'cunbo', [C + 2.0, 0.42], [C + 1, 3], 1.2], ['face', 'cogion', [C + 1.0, 1.5]]],
+          interactive: { type: 'tap', seq: true, hint: '💧 Chạm từng giọt hơi ẩm', settleMs: 2600, doneText: '🥴 Đường và bột hút nước, bánh võng xuống!', targets: [0, 1, 2, 3, 4].map((k) => ({ at: san(...NHA[k]), size: 72, do: CHUI(k) })),
+            onDone: [['delay', 1700, ['pose', 'com', 'gasp', [C - 1.6, 1.4]]], ['delay', 1700, ['pose', 'cogion', 'gasp', [C + 1.2, 1.6]]]] } },
+        { voice: 'cogion', speaker: 'Cô Giòn Tan', text: 'Đường và bột giữ nước nên bánh mềm. Muốn giòn lại, người lớn sấy bánh trong lò. Bé kéo hơi ấm lên, xem nước bay ra nhé!',
+          focus: { target: [C, 1.05, -1.2], yaw: 0, pitch: 7, dist: 3.4, fov: 41 }, do: [['show', 'bong'], ...MEMTO(VONG, 0), ...[0, 1, 2, 3, 4].map((k) => ['move', `bong/b${k}`, vao(k, VONG), 0]), ['size', 'hoiam/song', [1, 0.03, 1], 0], ['show', 'hoiam'], ['pose', 'cogion', 'pointAt', [C + 1.3, 0.4], true], ['pose', 'doozie', 'inspectGlasses', [C - 1.2, 0.8]]],
+          interactive: { type: 'slider', from: '❄️', to: '🔥', hint: '♨️ Kéo hơi ấm lên', drive: [['size', 'hoiam/song', [1, 1, 1], [1, 0.03, 1]], ['turn', 'banhto/trai', [0, 0, 0], [0, 0, VONG]], ['turn', 'banhto/phai', [0, 0, 0], [0, 0, -VONG]], ...[0, 1, 2, 3, 4].map((k) => ['move', `bong/b${k}`, [0, 0, 0.04], vao(k, VONG)])],
+            steps: [{ at: 0.4, do: [['emit', 'steam', san(0, 1.0, 0.1), { ms: 1500, rate: 14, area: [0.8, 0.05, 0.1] }]], hint: '💨 Nước đang bay ra' }], onDone: [...[0, 1, 2, 3, 4].map((k) => ['delay', 300 + k * 90, ['move', `bong/b${k}`, NGOAI[k], 900]]), ['delay', 900, ['size', 'hoiam/song', [1, 0.03, 1], 700]], ['delay', 1650, ['hide', 'hoiam']]], doneText: '🍪 Vách khô lại, để nguội hẳn là giòn!' } },
+        { voice: 'com', speaker: 'Cốm', text: 'Bánh nguội hẳn là giòn lại rồi! Giờ phải chặn hơi ẩm ở ngoài. Bé vuốt để đóng chiếc nắp khổng lồ nhé!',
+          focus: { target: [C, 1.08, -1.2], yaw: 0, pitch: 7, dist: 3.5, fov: 41 }, do: [['hide', 'hoiam'], ['show', 'bong'], ...MEMTO(0, 0), ...[0, 1, 2, 3, 4].map((k) => ['move', `bong/b${k}`, NGOAI[k], 0]), ['turn', 'hopto/nap', [MO, 0, 0], 0], ['walk', 'doozie', [C - 2.72, 0.12], [C - 1.6, 2], 1.6], ['walk', 'com', [C - 2.08, -0.95], [C - 1.2, 0.8], 1.6], ['delay', 1300, ['pose', 'com', 'pointAt', [C - 1.4, 0.7], true]], ['face', 'cogion', [C + 1.2, 1.5]]],
+          interactive: { type: 'swipe', hint: '👇 Vuốt để đóng nắp', at: san(0, 1.05, 0.4), size: 250, need: 900, drive: [['turn', 'hopto/nap', [0, 0, 0], [MO, 0, 0]]],
+            onDone: [['emit', 'sparkle', san(0, 1.25, 0.5), { n: 12, area: [0.9, 0.03, 0.05] }], ...[0, 1, 2, 3, 4].flatMap((k) => [['delay', 500 + k * 130, ['move', `bong/b${k}`, [0, k % 2 ? -0.20 : 0, 0], 520]], ['delay', 1040 + k * 130, ['move', `bong/b${k}`, [NGOAI[k][0] * 0.5, 0.42, 0], 260]], ['delay', 1320 + k * 130, ['move', `bong/b${k}`, NGOAI[k], 700]]])], doneText: '🔒 Cộp! Hơi ẩm bật ra ngoài hết!' } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'À, bánh hút hơi ẩm nên mềm, chứ có khóc nhè đâu! Tớ đoán trật rồi mà vui ghê. Về sửa hình thôi!',
+          focus: { target: [C + 0.3, 1.32, -0.9], yaw: 0, pitch: 6, dist: 5.2, fov: 41, up: 0.04 }, do: [['turn', 'hopto/nap', [0, 0, 0], 0], ['walk', 'noi', [C + 1.35, 0.2], [C + 1.0, 3], 2.0], ['walk', 'cunbo', [C + 2.75, 0.35], [C + 2, 3], 1.6, 'cheer'], ['delay', 1200, ['pose', 'noi', 'cheer', [C + 1.0, 3], true]], ['delay', 900, ['rattle', 1000]], ['pose', 'com', 'clap', [C - 1.4, 3]], ['pose', 'doozie', 'cheer', [C - 2.2, 3]], ['pose', 'cogion', 'clap', [C + 1.6, 3]]] },
+      ] },
+    { id: 's4', title: 'Chiếc hộp sáng bóng', zone: 'a', light: 'dusk',
+      camera: { target: [A - 0.3, 1.02, -0.6], yaw: 0, pitch: 6, dist: 5.7, fov: 41 }, close: { target: [A + 0.1, 0.86, -0.6], yaw: 0, pitch: 7, dist: 4.2, fov: 41 },
+      startActors: { cogion: { x: A + 0.05, z: -1.98, yaw: 0 }, noi: { x: A - 1.68, z: -0.12, yaw: -15 }, doozie: { x: A - 3.42, z: -0.2, yaw: 35 }, com: { x: A + 1.35, z: -0.4, yaw: -30 }, cunbo: { x: A + 2.2, z: 0.1, yaw: -30 } },
+      setup: [...['dia', 'banh', 'dianoi', 'm1', 'm2'].map((p) => ['hide', p]), ...['giadenguoi', 'hop', 'naphop', 'kep', 'k1', 'k2', 'k3'].map((p) => ['show', p])],
+      beats: [
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Kính Mờ Bếp ơi, tớ về sửa đây! Bé lau lớp hơi nước giúp tớ, xem ai làm bánh mềm xìu nhé!',
+          focus: { target: [A - 2.58, 0.72, -0.5], yaw: 0, pitch: 5, dist: 2.9, fov: 40, up: 0.05 }, do: [['pose', 'noi', 'pointAt', [A - 2.2, 0.8], true], ['face', 'doozie', [A - 2.6, 1.4]]],
+          interactive: { type: 'erase', doneText: '🍪 Kính sáng rồi, hình đúng hiện ra!' } },
+        { voice: 'doozie', speaker: 'Doozie', text: 'Rõ rồi nhé: hơi ẩm chui vào, đường và bột giữ lại, thế là bánh mềm. Đậy kín thì hơi ẩm ở ngoài, bánh giòn lâu!',
+          focus: { target: [A - 2.6, 0.72, -0.5], yaw: 0, pitch: 5, dist: 2.75, fov: 40, up: 0.05 }, do: [['kinh', 'ro'], ['pose', 'doozie', 'pointAt', [A - 2.9, 0.9], true], ['pose', 'noi', 'clap', [A - 1.8, 3]]] },
+        { voice: 'cogion', speaker: 'Cô Giòn Tan', text: 'Cô sấy lại bánh cho Nồi, để nguội hẳn rồi đây. Bé gắp từng chiếc vào hộp, xong thì đậy nắp thật kín nhé!',
+          focus: { target: [A + 0.08, 0.84, -1.3], yaw: 0, pitch: 19, dist: 2.15, fov: 40 }, do: [['kinh', 'ro'], ['pose', 'cogion', 'pointAt', [A - 0.3, -0.5], true], ['walk', 'com', [A + 2.35, -0.4], [A + 0.8, 0.6], 1.2], ['walk', 'noi', [A - 1.25, -0.25], [A - 0.6, 1], 1.4]],
+          interactive: { type: 'drag', seq: true, hint: '🍪 Gắp bánh vào hộp, rồi đậy nắp', settleMs: 900, doneText: '🔒 Tách! Hộp kín, bánh giòn lâu!',
+            items: [...[['k1', -0.085], ['k2', -0.015], ['k3', 0.055]].map(([p, z]) => ({ prop: p, to: { at: 'hop', d: [0, 0.112, z] }, rot: [82, 0, 0], size: 76, goalSize: 84 })), { prop: 'naphop', to: { at: 'hop', d: [0, 0.216, 0] }, rot: [0, 0, 0], size: 90, goalSize: 96 }],
+            onDone: [['emit', 'sparkle', { at: 'hop', d: [0, 0.28, 0.1] }, { n: 14 }], ['pose', 'com', 'cheer', [A + 1.0, 3]], ['pose', 'cogion', 'cheer', [A, 3]]] } },
+        { voice: 'cunbo', speaker: 'Cún Bơ', text: 'Gâu! Gói nhỏ hút ẩm trong hộp không phải kẹo: đừng mở, đừng ngậm! Còn lấy bánh xong thì mình làm gì nhỉ?',
+          focus: { target: [A + 0.75, 0.76, -0.9], yaw: 0, pitch: 11, dist: 2.9, fov: 41, up: 0.05 }, do: [...DONG, ['show', 'goi'], ['hide', 'kep'], ['walk', 'noi', [A - 1.35, 0.0], [A - 0.6, 3], 1.2], ['walk', 'cunbo', [A + 1.42, -0.35], [A + 1.2, 3], 1.7], ['delay', 1300, ['pose', 'cunbo', 'wave', [A + 1.2, 3], true]], ['face', 'com', [A + 1.6, 2.2]]],
+          interactive: { type: 'pick', hint: '🍪 Lấy bánh xong thì...', options: ['Để hộp mở cho thoáng', 'Đậy nắp kín lại ngay'], answer: 1, wrong: '🤔 Để mở thì hơi ẩm chui vào mất. Chọn lại nhé!', doneText: '🔒 Đúng rồi, đậy kín ngay cho giòn!' } },
+        { voice: 'ke', speaker: 'Dẫn truyện', text: 'Rắc! Ngôi sao nhảy tới tận chuông. Cún Bơ cũng có bánh riêng cho cún. Bé trả lời hai câu hỏi để nhận Thẻ Bí Kíp Bánh Giòn nhé!',
+          do: [...DONG, ['hide', 'goi'], ['hide', 'kep'], ['hide', 'giadenguoi'], ['show', 'banhcun'], ['walk', 'cunbo', [A - 0.62, 0.1], [A - 0.6, 3], 1.6, 'cheer'], ['show', 'banh'], ['put', 'banh', ban(0.78, 0.26, 0.22), [52, 0, 0], 0], ...RAC('banh', 500), ...SAO(550), ['walk', 'com', [A + 2.35, -0.1], [A + 1.6, 3], 1.2, 'cheer'], ['pose', 'cogion', 'cheer', [A, 4]], ['pose', 'noi', 'cheer', [A - 1.0, 4]], ['pose', 'doozie', 'cheer', [A - 2.8, 4]]],
+          interactive: { type: 'quiz', questions: [
+            { q: 'Vì sao bánh quy để hở bị mềm?', options: ['Vì bánh khóc nhè', 'Vì gió thổi mạnh', 'Vì bánh hút hơi ẩm'], answer: 2, praise: '🎉 Đúng rồi! Đường và bột trong bánh hút hơi ẩm!', hint: 'Nhớ các giọt xanh chui vào hốc bánh khổng lồ nhé!' },
+            { q: 'Muốn bánh quy giòn lâu thì cất ở đâu?', options: ['Trên khay để hở', 'Trong hộp đậy kín', 'Ngoài bến sương mù'], answer: 1, praise: '🎉 Giỏi lắm! Nắp kín chặn hơi ẩm ở ngoài!', hint: 'Nhớ chiếc hũ của chú Lái Tàu Sương nhé!' } ] } },
+        { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Hộp thiếc sáng như gương! Để tớ soi thử... Ôi, ai mà nâu xỉn thế kia? Là tớ à? Hẹn bé chương sau tìm hiểu nhé!',
+          focus: { target: [A + 0.1, 1.04, -0.7], yaw: 0, pitch: 6, dist: 5.0, fov: 41 }, do: [...DONG, ['hide', 'banh'], ['hide', 'goi'], ['hide', 'kep'], ['hide', 'giadenguoi'], ['show', 'banhcun'], ['walk', 'noi', [A + 0.72, -0.28], [A + 0.5, 1.5], 1.8], ['delay', 1900, ['pose', 'noi', 'inspectGlasses', [A + 0.3, 0.8], true]], ['delay', 3600, ['pose', 'noi', 'gasp', [A + 0.6, 3], true]], ['delay', 3700, ['rattle', 1300]], ['pose', 'com', 'clap', [A + 1, 3]], ['delay', 1500, ['fx', [A + 0.3, 1.5, 0.2]]], ['delay', 1600, ['emit', 'confetti', [A + 0.3, 1.9, 0.1], { n: 26, area: [0.9, 0.1, 0.2] }]]] },
+      ] },
+  ],
+};

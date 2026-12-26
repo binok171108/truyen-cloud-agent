@@ -1,0 +1,7 @@
+import sys, math; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+def sao(cx, cy, r): return [lambda d, a=a: d.line([(cx-r*math.cos(a), cy-r*math.sin(a)), (cx+r*math.cos(a), cy+r*math.sin(a))], 8) for a in (0, math.pi/3, 2*math.pi/3)]
+make('33', ve=[lambda d: d.arc(180, 214, 420, 344, 0, 180, 13), lambda d: d.line([(168, 236), (432, 236)], 13), lambda d: d.oval(178, 214, 422, 262, 12), lambda d: d.oval(130, 222, 172, 268, 10), lambda d: d.oval(428, 222, 470, 268, 10),
+     lambda d: d.arc(150, 72, 240, 132, 90, 290, 12), lambda d: d.arc(204, 40, 326, 120, 185, 330, 12), lambda d: d.arc(296, 52, 396, 120, 215, 355, 12), lambda d: d.arc(364, 78, 446, 132, 270, 450, 12), lambda d: d.line([(192, 132), (406, 132)], 12)]+sao(212, 178, 15)+sao(300, 170, 17)+sao(386, 180, 15)+sao(258, 203, 11)+sao(342, 205, 11),
+     ve_chu='Tuyết rơi vào nồi?', ro=[shot('g_cuon', 100, 112, 92), text('đậu sống', 100, 176, 19, '#c8502c'), arrow(152, 112, 186, 112, '#e8703c', 8), text('nấu', 168, 88, 18, '#c8502c'), shot('g_tay', 240, 112, 98), text('bung ra,', 338, 96, 19, '#c8502c'), text('thò tay', 338, 120, 19, '#c8502c'), arrow(240, 166, 240, 200, '#d0a800', 8), text('+ nước chua', 322, 184, 19, '#a87c10'), shot('g_luoi', 226, 260, 102), text('nắm tay thành lưới giữ nước', 222, 326, 19, '#2f7ca0')],
+     label='Đạm đậu nắm tay thành lưới', notes=['Nấu chín kỹ', 'Rót từ từ', 'Ép cho chắc', 'Bếp nóng:', 'người lớn làm'])

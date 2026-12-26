@@ -1,0 +1,10 @@
+# Chương 20: Chiếc bánh phồng tôm nở gấp ba
+- **Đổi so với thiết kế:** bỏ cảnh bánh bật tung nắp chảo (không đúng và nguy hiểm), thay bằng bánh nở tràn vợt. Thêm bước hấp chín bột và phơi vừa khô vì đó là lý do thật khiến bánh nở. Không nói "càng khô càng tốt". "Gấp ba" nói thành "có miếng nở to gấp hai, gấp ba".
+- **Thử công bằng:** cùng mẻ bột, cùng cỡ, cùng một chảo, thả cùng lúc, chỉ khác độ khô: vừa khô nở to nhất, ướt nở chút xíu, khô kiệt gần như nằm im. Kết quả suy từ nghiên cứu trên miếng bột, chưa có số đo riêng cho bánh Việt Nam.
+- **Tự chọn:** Nồi đoán có "bạn gió tí hon" thổi bánh. Cô Út mang chảo sang sân phơi để chính cô chiên. Trong mô hình, giọt nước biến mất thành đám hơi rồi buồng tròn mới lớn lên (giọt nước không phình to). Khung cảnh 3 là chiếc vợt tre khổng lồ trên sàn gỗ cạnh sông.
+- **Các phần không xuyên nhau:** sáu ô bột là khối riêng, ô nằm trên được nâng đúng bằng phần ô dưới cao thêm (`calls.banh`), chạm theo thứ tự nào cũng khớp. Bánh được nhấc cao hơn bán kính rồi mới lật. Vợt và bánh chỉ xuống tới mặt dầu.
+- **An toàn:** dầu nóng chỉ cô Út làm; bé đưa các bạn ra sau vạch vàng rồi cô mới thả bánh. Nồi quay đi xa chảo mới hắt xì. Bánh nguội mới cầm. Có câu hỏi trước nếu dị ứng tôm, trứng. Cún Bơ có bát bánh riêng.
+- **Trò chơi:** chạm chỗ đứng sau vạch, chạm lật sáu miếng bánh, giữ để phơi tới "vừa khô", kéo ba miếng vào ba đĩa, bấm gọi cô Út chiên, kéo thanh cho bếp nóng, chạm giọt nước cho bánh nở, vuốt quạt cho nguội, chạm bẻ bánh, chọn thói quen, lau kính, 2 câu đố.
+- **Nguồn:** facts/ch20.md.
+- **QA máy cloud:** world.glb 1743 KB, tối đa 131 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật, màn dọc xem được. Cổng V9-0, 1, 2, 4 đạt; V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật; portraitRot và V9-5 (WebKit) chưa chạy được ở đây; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở cảnh bấm gọi cô Út chiên, các bạn nhỏ đứng ngoài khung hình; ba miếng bánh bay từ đĩa sang vợt chứ không có ai cầm; mô hình khổng lồ khoảng 12.000 tam giác lúc đủ mọi phần (mỗi lúc chỉ hiện một nửa).

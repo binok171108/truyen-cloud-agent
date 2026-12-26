@@ -1,0 +1,5 @@
+// node tools/qa/drive.mjs NN  — every activity that turns / moves / resizes parts is stopped at 1/3, 2/3 and the end: look for parts that go through one another. Pictures /tmp/drive/chNN
+import { open } from './lib.mjs'; import fs from 'node:fs'; const n = process.argv[2], O = `/tmp/drive/ch${n}`; fs.rmSync(O, { recursive: true, force: true }); fs.mkdirSync(O, { recursive: true }); const { p, snap, errs, close } = await open(n);
+const L = await p.evaluate(() => window.__story.script.scenes.flatMap((s, i) => s.beats.flatMap((b, j) => (b.interactive?.drive?.length ? [[i, j]] : []))));
+for (const [s, b] of L) { await p.evaluate(([s, b]) => { window.__drive = null; window.__story.goToScene(s, { instant: true, targetBeat: b }); }, [s, b]); await p.waitForTimeout(1100); for (const [i, k] of [[1, .3], [2, .65], [3, 1]]) { await p.evaluate((k) => window.__drive?.(k), k); await snap(`${O}/s${s + 1}b${b + 1}-${i}.jpg`); } }
+console.log(n, L.length, 'activities', errs.length ? 'ERR' : 'ok'); await close();

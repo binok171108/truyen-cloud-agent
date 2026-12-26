@@ -1,0 +1,6 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+make('09', ve=[lambda d: d.line([(262, 118), (236, 92), (196, 92), (160, 122), (148, 178), (162, 238), (198, 280), (232, 286), (262, 276), (292, 286), (326, 280), (362, 238), (376, 178), (364, 122), (328, 92), (288, 92), (262, 118)]), lambda d: d.line([(262, 118), (274, 72)], 12), lambda d: d.dot(215, 160, 8), lambda d: d.dot(300, 160, 8), lambda d: d.arc(226, 196, 296, 240, 180, 360, 10), lambda d: d.dot(190, 215, 6), lambda d: d.dot(335, 205, 6), lambda d: d.dot(318, 246, 6), lambda d: d.dot(205, 250, 6),
+     lambda d: d.line([(430, 110), (510, 110)], 15), lambda d: d.line([(470, 110), (470, 262)], 13), lambda d: d.line([(470, 262), (470, 292)], 7), lambda d: d.dot(448, 170, 5), lambda d: d.dot(492, 205, 5), lambda d: d.dot(449, 238, 5)],
+     ve_chu='Táo bị gỉ như đinh?', ro=[shot('anh', 222, 158, 232), text('thợ + hộp màu + ô-xy', 140, 296, 17, '#8a4a2c'), text('thêm nước chanh', 320, 296, 17, '#c08a10'), text('= NÂU', 140, 320, 20, '#8a4a2c'), text('= nâu chậm', 320, 320, 20, '#c08a10')],
+     label='Vách vỡ, gặp ô-xy thì táo ngả nâu', notes=['Cắt là vỡ vách', 'Thợ gặp hộp màu', 'Ô-xy bay vào', 'Chanh làm chậm', 'Cắt vừa đủ ăn'])

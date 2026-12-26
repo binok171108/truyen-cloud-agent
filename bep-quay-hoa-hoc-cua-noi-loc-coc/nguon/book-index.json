@@ -1,0 +1,610 @@
+{
+ "book": "bephoahoc",
+ "title": "Bếp Quậy Hóa Học Của Nồi Lốc Cốc",
+ "count": 36,
+ "note": "map / minigame: tên theo bản thiết kế; phần thưởng theo danh sách chốt 25/12/2026; id trong game để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "title": "Quả trứng biết xoay",
+   "topic": "Trứng chín, trứng sống",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "title": "Kem tươi không cần tủ lạnh",
+   "topic": "Muối và đá lạnh",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cooking",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "title": "Kẹo đường pha lê lấp lánh",
+   "topic": "Tinh thể đường",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Bộ Váy Kẹo Pha Lê",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "title": "Cuộc chiến dầu và nước",
+   "topic": "Dầu và nước",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "title": "Quả trứng biết bơi trên biển muối",
+   "topic": "Nước muối đẩy trứng nổi",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "title": "Bánh mì thở phì phò",
+   "topic": "Nấm men",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cake",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "title": "Núi lửa giấm và muối nở",
+   "topic": "Giấm gặp muối nở",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Nồi Lốc Cốc mini",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "title": "Nước bắp cải tím đổi màu phép thuật",
+   "topic": "Màu báo chua hay kiềm",
+   "map": {
+    "name": "Vườn Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "drinks",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "title": "Vì sao quả táo bị nâu?",
+   "topic": "Táo gặp không khí",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "title": "Bơ lắc tay từ kem tươi",
+   "topic": "Giọt béo thành bơ",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Bò Sữa Lắc Bơ",
+    "type": "thú cưỡi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "title": "Hành tây gây khóc nhè",
+   "topic": "Khí cay của hành",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "title": "Bí mật miếng bánh mì nướng thơm phức",
+   "topic": "Nướng vàng dậy mùi thơm",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "title": "Mật ong ngàn năm không hỏng",
+   "topic": "Mật ong ít nước",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "title": "Phô mai kéo sợi dài như dây thừng",
+   "topic": "Sợi đạm trong phô mai",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cooking",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Xe Phô Mai Kéo Sợi",
+    "type": "vật cưỡi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "title": "Nho khô nhảy múa trong nước có ga",
+   "topic": "Khí trong nước có ga",
+   "map": {
+    "name": "Biển Đà Nẵng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "drinks",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "title": "Rau héo sống dậy trong nước mát",
+   "topic": "Nước vào ra tế bào",
+   "map": {
+    "name": "Vườn Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Bộ Váy Xà Lách",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "title": "Tủ lạnh giữ đồ tươi ra sao?",
+   "topic": "Lạnh làm vi khuẩn chậm lại",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "title": "Bột bắp kỳ lạ vừa rắn vừa lỏng",
+   "topic": "Bột bắp với nước",
+   "map": {
+    "name": "Đảo Thủ Công",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "draw",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "title": "Sữa chua lên men thần kỳ",
+   "topic": "Vi khuẩn lành trong sữa",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "title": "Chiếc bánh phồng tôm nở gấp ba",
+   "topic": "Hơi nước thổi phồng bánh",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cooking",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Tôm Phồng",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "title": "Sô-cô-la tan chảy trong lòng bàn tay",
+   "topic": "Bơ ca cao",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "title": "Lòng trắng trứng biến thành mây trắng",
+   "topic": "Bọt khí trong lòng trắng",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cake",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Bộ Mây Đánh Trứng",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "title": "Đĩa xôi nhiều màu từ vườn nhà",
+   "topic": "Màu thích nước, màu thích dầu",
+   "map": {
+    "name": "Vườn Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "title": "Dưa muối chua giòn nhờ đâu?",
+   "topic": "Muối và vi khuẩn lành",
+   "map": {
+    "name": "Đảo Cún",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "ludo",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "title": "Bột mì dẻo hay bở?",
+   "topic": "Lưới bột mì",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "title": "Chai nước phồng bụng trong ngăn đá",
+   "topic": "Nước đóng băng thì nở ra",
+   "map": {
+    "name": "Đảo Nghỉ Ngơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Bé Đá Viên",
+    "type": "pet",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "title": "Rửa chén sạch bong nhờ đuôi hút dầu",
+   "topic": "Xà phòng kéo dầu mỡ",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "title": "Vì sao nước sôi lại sủi bọt từ đáy nồi?",
+   "topic": "Bọt nước sôi",
+   "map": {
+    "name": "Nhà Doozie",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "title": "Giữ bánh quy giòn rụm như thế nào?",
+   "topic": "Bánh quy hút ẩm",
+   "map": {
+    "name": "Đảo Trò Chơi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "title": "Nồi Lốc Cốc bị xỉn màu",
+   "topic": "Đồng, chanh và muối",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 31,
+   "dir": "ch31",
+   "title": "Nải chuối xanh chín nhanh",
+   "topic": "Khí báo chín",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 32,
+   "dir": "ch32",
+   "title": "Thạch dứa không chịu đông",
+   "topic": "Men dứa và rau câu",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 33,
+   "dir": "ch33",
+   "title": "Hạt đậu hóa đậu phụ",
+   "topic": "Đạm đậu nành",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": {
+    "name": "Thìa Gỗ Bay",
+    "type": "vật cưỡi",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  },
+  {
+   "n": 34,
+   "dir": "ch34",
+   "title": "Lát bánh mì mọc râu",
+   "topic": "Nấm mốc",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 35,
+   "dir": "ch35",
+   "title": "Quả ớt đánh lừa cái lưỡi",
+   "topic": "Cay không phải là vị",
+   "map": {
+    "name": null,
+    "id": null,
+    "status": "chưa chọn bản đồ, cần kiểm local"
+   },
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 36,
+   "dir": "ch36",
+   "title": "Đại tiệc khoa học nhà bếp",
+   "topic": "Ôn cả bộ, mở nắp bí mật",
+   "map": {
+    "name": "Đảo Ngon Miệng",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "minigame": {
+    "name": "cooking",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "reward": {
+    "name": "Bộ Nồi Lốc Cốc",
+    "type": "trang phục",
+    "id": null,
+    "status": "cần kiểm local"
+   },
+   "ready": true
+  }
+ ]
+}

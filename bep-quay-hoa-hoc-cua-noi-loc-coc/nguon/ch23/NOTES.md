@@ -1,0 +1,11 @@
+# Chương 23: Đĩa xôi nhiều màu từ vườn nhà
+- **Đổi so với thiết kế:** bỏ trà đậu biếc gặp chanh (trùng chương 8). Thêm nghệ và lá dứa cho đủ nhóm thích dầu. Nói rõ cái bẫy: nước nghệ vẫn vàng vì vụn rất nhỏ lơ lửng rồi bám vào gạo, không phải vì tan.
+- **Nói cho bé dễ hiểu:** hạt màu có nhiều tay nắm được giọt nước, hạt màu áo trơn thì không; Doozie nói rõ là mình vẽ thêm mặt. Trong bể, mỗi màu lan một góc cho dễ nhìn; ngoài đời các màu trộn vào nhau.
+- **Tự chọn:** hai bể riêng (nước, dầu) thay vì một bể hai lớp để khác bể chương 4. Đậu biếc gọi là hoa trong vườn của bà, không nói là truyền thống; chỉ nói "xôi nhà bà", không nói thay cho cả vùng.
+- **Trang phục:** áo chàm, khăn vấn đơn giản, không ghi tên dân tộc nào, vì chưa tra được ảnh bảo tàng. Hoa văn vải là hình thoi tự vẽ. Boss muốn đúng một dân tộc thì cần tra thêm rồi may lại.
+- **An toàn:** cây lạ không tự hái, hỏi người lớn; anh Chõ trông chõ nóng, các bạn đứng xa; gấc bổ sẵn; lời truyện chỉ nhắc dầu, không nhắc rượu.
+- **Bối cảnh:** bếp dưới nhà sàn mái tranh, giàn phơi vải chàm · vườn năm cây cho màu và chòi tranh · sân hai bể khổng lồ bên cọn nước. Ruộng bậc thang chạy liền sau cả ba khu.
+- **Trò chơi:** giã lá theo nhịp (chạm), vặn khăn lọc (xoay), hái năm thứ (chạm), lắc hai lọ (vuốt), giữ yên chờ tách lớp (giữ), đưa hạt màu về bể (kéo), giã nghệ khổng lồ (chạm), lau kính, xếp hoa xôi (kéo), chọn thói quen, 2 câu đố.
+- **Nguồn:** facts/ch23.md. Kết quả hai lọ thử là suy từ tính tan, chưa thử thật.
+- **QA máy cloud:** world.glb 1731 KB, tối đa 115 lệnh vẽ (ảnh từng câu), bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật. Cổng: V9-0, 1, 2, 4 đạt; V9-3 báo lỗi thiết bị WebGPU và mục xoay dọc của V9-6 không đạt trên máy cloud không có GPU thật (đã chụp riêng 5 câu khung dọc 390x844); V9-5 (WebKit) chưa chạy; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở các trò trên bàn bếp, Cốm và Nồi chỉ lộ một phần ở mép khung, chỉ thấy rõ mặt bà Nếp.

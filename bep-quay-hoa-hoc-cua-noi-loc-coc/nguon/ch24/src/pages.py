@@ -1,0 +1,7 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+make('24', ve=[lambda d: d.line([(210, 96), (196, 120), (168, 160), (158, 220), (172, 286), (204, 332), (436, 332), (468, 286), (482, 220), (472, 160), (444, 120), (430, 96)], 14), lambda d: d.oval(208, 74, 432, 116, 12),
+     lambda d: d.oval(246, 172, 384, 282, 13), lambda d: d.line([(376, 200), (408, 212), (416, 228), (406, 242), (376, 256)], 12), lambda d: d.line([(254, 200), (222, 212), (214, 228), (224, 242), (254, 256)], 12), lambda d: d.line([(316, 172), (326, 146), (356, 134), (372, 144), (352, 162), (322, 168)], 10), lambda d: d.dot(290, 214, 9), lambda d: d.dot(340, 214, 9), lambda d: d.arc(292, 218, 338, 256, 10, 170, 9),
+     lambda d: d.line([(296, 292), (288, 314)], 9), lambda d: d.line([(332, 292), (340, 314)], 9), lambda d: d.arc(80, 130, 130, 200, 120, 240, 9), lambda d: d.arc(510, 130, 560, 200, -60, 60, 9)],
+     ve_chu='Chanh trốn trong vại?', ro=[shot('g_vaito', 142, 200, 142), text('nén cho cải chìm', 142, 100, 19, '#2f7ca0'), shot('g_lanh', 320, 114, 34), text('vi khuẩn lành', 320, 74, 19, '#1f8c84'), arrow(320, 142, 320, 172, '#e8a800', 8), shot('g_chua', 320, 206, 56), text('giọt chua', 320, 252, 19, '#b87c10'), shot('g_muoi', 268, 296, 42), text('muối', 268, 328, 16, INK), shot('g_xau', 356, 296, 44), text('lùi xa', 356, 328, 16, '#7c4ca0')],
+     label='Muối + nước ngập: vi khuẩn lành thắng', notes=['Phơi cho ráo', 'Đủ muối, nén chìm', 'Chua vàng mới ăn', 'Có mốc: bỏ hết', 'Gắp đũa sạch'])

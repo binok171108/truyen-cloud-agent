@@ -1,0 +1,10 @@
+# Chương 27: Rửa chén sạch bong nhờ đuôi hút dầu
+- **Đổi so với thiết kế:** không rửa dưới suối; Doozie xách nước lên bãi cỏ cách suối chừng sáu mươi mét, cuối truyện lọc vụn thức ăn rồi rải nước ra cỏ. Không phải một hạt kéo cả giọt dầu mà rất nhiều hạt quây quanh, rồi nước tráng mới cuốn đi: bé phải mở vòi thì dầu mới rời đĩa.
+- **Phép thử công bằng:** hai đĩa nhựa giống nhau, cùng thìa dầu, cùng nước ấm, cùng hai mươi cái chà; chỉ đĩa xanh có một giọt nước rửa chén. Tráng xong đĩa cam còn dầu, nước trong có váng vàng; đĩa xanh sạch, nước quanh đĩa đục. Nhờ vậy Nồi tự thấy bọt không nuốt mất dầu.
+- **Tự chọn:** xe nhà gỗ và bạt sọc trên bãi cỏ; xưởng có vạc trên bếp gạch, ống khói tròn, khuôn rạch ô, tháp bánh xà phòng xếp thưa; bồn rửa khổng lồ có vòi cong và giá úp đĩa to. Hạt xà phòng: đầu xanh đậm, đuôi vàng; hạt nước: xanh nhạt, nắm tay nhau.
+- **Cần nói khéo:** "hút dầu" là nói cho vui, dầu vẫn nằm trong nước rửa. "Đầu", "đuôi" là cách vẽ. Không nói nhiều bọt thì sạch hơn. Xà phòng ngày xưa và nước rửa chén là hai thứ khác nhau, cùng một mẹo.
+- **An toàn:** vạc xà phòng nóng, rát da, chỉ thợ lớn làm, trẻ đứng sau dây; không nếm bọt, không dụi mắt. Cún Bơ không ăn uống gì trong chương.
+- **Trò chơi:** chà đĩa bằng nước lã (vuốt), xếp bánh lên tháp (kéo), nhỏ một giọt (chạm), chà hai đĩa (vuốt), đưa hạt xà phòng tới giọt dầu (kéo), chà cho giọt to vỡ nhỏ (vuốt), mở vòi (giữ rồi buông), rửa đĩa (xoay), chọn nơi đổ nước, lau kính, 2 câu đố.
+- **Nguồn:** facts/ch27.md.
+- **QA máy cloud:** world.glb 1640 KB, tối đa 116 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi; 41 đường đi không chạm vật, cho truyện tự chạy không ai đi xuyên đồ; các phần chuyển động đã dừng hình soi. Cổng V9-3 báo lỗi thiết bị WebGPU vì máy cloud không có GPU thật, V9-5 cần WebKit; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở câu chà đĩa đầu tiên, Cún Bơ bị phụ đề che nửa người; ở các câu gần trong cảnh ba, chân Cốm và bác Khuôn Bọt nằm sau phụ đề; vòi nước khổng lồ bị cắt đầu trong khung gần khi màn hình ngang (màn dọc thấy đủ).

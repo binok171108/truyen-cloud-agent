@@ -1,0 +1,5 @@
+import sys; sys.path.insert(0, '/home/user/book/tools')
+from glass import *
+make('01', ve=[lambda d: d.oval(150, 70, 420, 330), lambda d: d.oval(245, 150, 325, 225), lambda d: d.dot(270, 178, 6), lambda d: d.dot(302, 178, 6), lambda d: d.line([(278, 194), (286, 204), (294, 194)], 9), lambda d: d.oval(222, 215, 345, 310), lambda d: d.line([(228, 250), (180, 225)]), lambda d: d.line([(340, 250), (388, 225)]), lambda d: d.line([(262, 308), (258, 322)], 9), lambda d: d.line([(306, 308), (310, 322)], 9), lambda d: d.arc(80, 120, 140, 260, 110, 250), lambda d: d.arc(430, 120, 490, 260, -70, 70)],
+     ve_chu='Gà con đẩy?', ro=[shot('bigchin', 135, 170, 120), shot('bigsong', 315, 170, 120), text('CHÍN', 135, 80, 26, '#d0603c'), text('SỐNG', 315, 80, 26, '#2f7ca0'), text('đặc, một khối', 135, 262, 21, INK), text('lỏng, sóng sánh', 315, 262, 21, INK), text('xoay tít', 135, 300, 21, '#d0603c'), text('lắc lư', 315, 300, 21, '#2f7ca0')],
+     label='Đặc thì xoay đều, lỏng thì lắc lư', notes=['Xoay nhẹ trên khay', 'Chạm cho dừng', 'Buông ra ngay:', 'quay tiếp là sống', 'Nhớ rửa tay!'])

@@ -1,0 +1,10 @@
+# Chương 12: Bí mật miếng bánh mì nướng thơm phức
+- **Đổi so với thiết kế:** "nhiệt độ cao tạo màu" thêm vế "và mặt bánh phải khô": nước bay hơi trước, rồi Đường gặp Đạm mới nâu. Có một câu phân biệt với táo bị nâu (chương 9): táo cần không khí, bánh cần nóng. Bỏ địa điểm và nhân vật của hãng khác.
+- **Tự chọn:** Nồi cho lát bánh đeo kính râm nằm ghế dài phơi nắng (lời đoán sai "bánh rám nắng"). Thử công bằng ba lát cùng ổ, chỉ khác thời gian nướng; rồi lát hấp trong bụng Nồi vẫn trắng và ướt. Khu c là mặt lát bánh thành sàn nhảy trước máy nướng khổng lồ; bạn Đường sáu cạnh hồng, hạt Đạm xanh tách từ chuỗi; dải ruy băng là mùi thơm (vẽ cho dễ thấy, mùi thật không có màu).
+- **Cần nói khéo:** không nêu số độ của lò, chỉ nói "nóng hơn nước sôi nhiều". "Đường và Đạm" là nói gọn: đúng ra là mảnh nhỏ của đạm và một số loại đường. Phản ứng Maillard đọc là "Mai-a" (bác sĩ người Pháp, năm 1912, "hơn một trăm năm trước"). Phần cháy chỉ nói khét, bỏ đi, không dọa.
+- **An toàn:** chỉ bác Bảy chạm lò, có vạch đỏ, hơi nước sôi cũng do bác thả bánh; bánh nguội mới cầm; hỏi trước khi mời vì có bạn kiêng bánh mì; Cún Bơ chỉ ăn bánh nhạt đã nguội.
+- **Hắt-xì-cốc:** Nồi quay ra đường, che khăn; tay quơ trúng cây dù tí hon, dù bay cắm vào chậu hoa.
+- **Trò chơi:** chạm lần theo bốn dải mùi, giữ rồi buông khi bánh vàng nâu, chạm so ba lát, kéo thanh cho sàn khô, kéo ghép đôi Đường và Đạm, xoay núm nhỏ lửa, xếp trái cây thành mặt cười, chọn thói quen, lau kính, 2 câu đố.
+- **Nguồn:** facts/ch12.md. Chưa có nguồn riêng (lời khuyên chung): chờ nguội, bánh nhạt cho cún.
+- **QA máy cloud:** world.glb 1730 KB, tối đa 114 lệnh vẽ, bảng màu đạt 4/4 cảnh, chơi hết bằng chạm không lỗi, không chồng nhân vật; đã soi khung dọc 390x844. Cổng V9-3 báo mất thiết bị WebGPU và mục xoay dọc không đạt vì máy cloud không có GPU thật; V9-5 (WebKit) chưa chạy; chưa thử iPhone thật.
+- **Chưa hoàn hảo:** ở vài câu gần, chân nhân vật nằm sau phụ đề; khung dọc cảnh 1 thiếu Cún Bơ ở mép trái; chữ trên ba bảng tên nhỏ trước bàn hơi mờ khi nhìn gần.

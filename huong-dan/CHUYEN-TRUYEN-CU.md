@@ -1,7 +1,7 @@
 # Chuyển một truyện cũ sang kiểu 3D mới
 Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo riêng tư `binok171108/truyen-cloud-agent`.
 
-**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `MOT-CHUONG.md` trong khung vừa tạo. `REPO` = nơi clone repo, `CC` = thư mục `cong-cu/` cạnh file này, `NN` = số chương. `KBCN`, `VET`, `BEP`, `GAU` = bốn truyện đã xong, giải thích ở đầu `CHUNG.md`. Thư mục `tham-khao/` chỉ cần khi làm truyện mới.
+**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `MOT-CHUONG.md` trong khung vừa tạo. `REPO` = nơi clone repo, `CC` = thư mục `cong-cu/` cạnh file này, `NN` = số chương. `KBCN`, `VET`, `BEP`, `GAU` = bốn truyện đã xong, giải thích ở đầu `CHUNG.md`. Thư mục `tham-khao/` chỉ cần khi làm truyện mới.
 
 **Mẫu đã làm xong để nhìn theo:** truyện 10, `kho-bau-chu-nghia/` (README, `game/`, `nguon/`, `nhan-vat/`).
 
@@ -48,7 +48,7 @@ Boss đã duyệt thế nào ở truyện 10: xem chương 1 mẫu trước, r�
 | `06-deo-va-bang-cuu-chuong` | cuuchuong | 21 | 2.439 | 100 (100) | 300 phép tính phải hiện trên màn hình. Không có lời chạm, câu kết. 3 đến 11 câu hỏi mỗi chương. Dẻo là vai chính: **dùng mẫu gốc, không nặn lại** (Boss, 28/12), khung đã cài sẵn cả nét mặt và lệnh giãn tay chân |
 | `07-deo-va-bang-chia` | cuuchia | 17 | 2.676 | 150 (150) | Như trên, 409 phép tính. Dẻo em, Bé Dẻo, Dẻo là ba vai chính, **mẫu gốc, không nặn lại**, khung đã cài sẵn |
 | `03-du-hanh-trai-dat` | traidat | 30 | 2.378 | 377 (357) | Doraemon nói nhiều nhất (693 câu), Nobita 264. 22 phim. Cỗ máy thời gian, túi thần kỳ cũng của hãng khác |
-| `08-biet-doi-ti-hon` | cothe | 30 | 1.761 | 397 (381) | Doraemon 251 câu, Nobita 181. Cơ thể đúng vị trí thật, không máu me, không có chuyện tiêm vắc-xin |
+| `08-biet-doi-ti-hon` | cothe | 30 | 1.761 | 397 (381) | Doraemon 251 câu, Nobita 181. Cơ thể đúng vị trí thật, không máu me, không có chuyện tiêm vắc-xin. Màu từng bộ phận: `BANG-MAU-CO-THE.md` |
 | `10-kho-bau-chu-nghia` | chunghia | 30 | 1.927 | 81 (63) | **Đã xong**, ở `kho-bau-chu-nghia/` |
 
 Còn 9 truyện, 222 chương. Trước khi nhận một truyện, `git fetch` rồi xem gốc repo đã có thư mục làm lại của nó chưa. Mỗi lần chỉ làm một truyện.
@@ -84,7 +84,7 @@ Làm mục 6. **Dừng ở đây hỏi Boss một lần** nếu truyện có câ
 ### Bước 5. Kế hoạch bối cảnh
 Điền `loi/KE-HOACH.md` (khu A, B, C, việc bé làm, lời buộc cảnh phải thế nào) và `loi/BOI-CANH.md` (cây cỏ, lối đi, nét riêng, ánh sáng), mỗi chương một dòng. Mẫu: bảng ở mục 6 của `KBCN/nguon/loi/KE-HOACH.md` và cả file `KBCN/nguon/loi/BOI-CANH.md`.
 - Bối cảnh không lặp giữa các chương. Tra những gì đã dùng: `KBCN/nguon/loi/BOI-CANH.md`, `GAU/nguon/PLAN.md`, `BEP/nguon/PLAN.md`, `VET/nguon/PLAN.md`.
-- Mỗi chương cũ có 4 đến 7 trang, còn thế giới 3D thường có ba khu a, b, c. Hai trang liền nhau dùng chung một khu thì đổi ánh sáng và góc máy. Khung tự chia khu theo thứ tự; cứ sửa lại theo lời: được quay về khu cũ (a, b, c, b, a), được thêm khu d.
+- Mỗi chương cũ có 4 đến 7 trang, còn thế giới 3D thường có ba khu a, b, c. Hai trang liền nhau dùng chung một khu thì đổi ánh sáng và góc máy. Khung tự chia khu theo thứ tự; cứ sửa lại theo lời: được quay về khu cũ (a, b, c, b, a), được thêm khu d. Cách chia và số đo: `THE-GIOI.md`.
 - **Trò chơi:** trừ truyện 10, dữ liệu cũ không ghi việc bé làm. Tự thêm 2 đến 3 trò mỗi chương, gắn vào câu `l` có sẵn mà việc đó khớp với lời. Chữ gợi ý trên bảng trò (`hint`, `doneText`) được viết mới vì không ai đọc thành tiếng. Truyện 06, 07 có 3 đến 11 câu hỏi mỗi chương nên một trò là đủ.
 - Tên trang có tên hãng khác (vd "Phố Doraemon đêm cuối năm") cũng phải đổi. Truyện 10 dùng "phố Đảo Đồng Hồ" cho nhà Doraemon. Đổi ở `title` của cảnh trong `chapter-script.js`.
 - Nơi chốn của hãng khác (nhà Gabby, phòng Nobita) thay bằng nơi mới của bạn mới. Lời nhắc tên nơi đó cũng vào danh sách câu phải đổi.
@@ -160,7 +160,7 @@ Vai cũ đổi sang bạn mới mà câu không nêu tên thì chữ giữ y, ti
 
 ## 7. Chỗ nhạy cảm, hỏi Boss cùng lúc với tên
 - Truyện 02: Bác Hồ và Lăng Chủ tịch (lh10, lh19), hang đá Chúa Giêsu (lh24), Quốc kỳ. Mặc định đề xuất: không nặn chân dung người có thật, cho Ba, Mẹ kể trước khung cảnh thật.
-- Truyện 04: các luật ở mục 4. Truyện 08: hình cơ thể.
+- Truyện 04: các luật ở mục 4. Truyện 08: hình cơ thể; và **đi vào cơ thể ai**. Lời cũ cho cả nhóm vào người Nobita, là nhân vật của hãng khác. Bạn thay vào phải là một em bé người, không phải con vật, thì tim gan mới đúng hình.
 
 ## 8. Danh sách kiểm cuối
 - [ ] Đủ số chương ở mục 4, tên chương y như `muc-luc.json`.

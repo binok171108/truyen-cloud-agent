@@ -40,6 +40,8 @@ Người đứng trước tường nhạt thì mặc màu nhấn; đứng trư�
 
 **Ngoại lệ:** gia đình Dẻo thân đen, giày cam, khăn cam là thiết kế gốc Boss giữ nguyên. Không tô lại. Cho họ đứng trước nền sáng để nổi dáng.
 
+**Bên trong cơ thể người** (truyện 08) có bảng riêng: `BANG-MAU-CO-THE.md`.
+
 ## 3. Màu theo giờ
 Đổi giờ bằng `light:` của từng cảnh, không tô lại đồ vật. Bộ sáng nằm ở `shared/sky.js`.
 

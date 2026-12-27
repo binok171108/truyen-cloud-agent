@@ -1,7 +1,7 @@
 # Làm một truyện 3D mới từ đầu
 Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo riêng tư `binok171108/truyen-cloud-agent`.
 
-**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `GUIDE.md` và `AGENT.md` trong khung vừa tạo. Viết tắt `KBCN`, `VET`, `BEP`, `GAU`, `REPO`, `CC`, `NN` giải thích ở đầu `CHUNG.md`.
+**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `GUIDE.md` và `AGENT.md` trong khung vừa tạo. Viết tắt `KBCN`, `VET`, `BEP`, `GAU`, `REPO`, `CC`, `NN` giải thích ở đầu `CHUNG.md`.
 
 Bé đọc 5 đến 8 tuổi, một mình, trên iPhone cầm ngang. Mẫu nhìn theo: `VET` (mới nhất, dùng làm khung), `BEP`, `GAU`.
 
@@ -71,6 +71,8 @@ Tên và id nhân vật mới cũng không được trùng: tra `KBCN/nhan-vat/N
 | 2 | b | Đi xem tận nơi hoặc làm thử. Bé làm 2 việc |
 | 3 | c | Mô hình khổng lồ cho thấy vì sao. Bé làm 2 đến 3 việc trên mô hình. Nhân vật vui tự thấy mình sai |
 | 4 | a, ánh sáng khác | Tẩy hình sai, nói lại cho đúng, một thói quen tốt, 2 câu đố, câu cuối hé chương sau |
+
+Ba khu nằm ngang trên một lối đi, các bạn chạy a → b → c rồi về a: `THE-GIOI.md`.
 
 Trò chơi: ít nhất 3 kiểu khác nhau, chưa kể tẩy, chọn, câu đố. Việc bé làm phải giống việc thật (khuấy bơ thì vuốt vòng, soi tim thì kéo kính). Kiểu có sẵn: `spin hold swipe slider drag tap button pick soi tin erase quiz`, cách viết ở `GUIDE.md` và đầu `shared/interact.js`. Truyện khác nhau nên có một trò riêng làm dấu ấn; bảng đoán sai và cách đính chính cũng nên đổi, đừng chép nguyên Bảng Tin của `VET`.
 

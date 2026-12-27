@@ -13,7 +13,7 @@ def cai(R,ma,title,n,mota):
     os.makedirs(R+'/tools/trinh-bay/chuan',exist_ok=True); B=H+'/trinh-bay'
     shutil.copy(B+'/muc-luc.html',R+'/tools/trinh-bay/'); shutil.copy(B+'/mktrang.mjs',R+'/tools/'); shutil.copy(B+'/trinh-bay.mjs',R+'/tools/qa/'); shutil.copy(H+'/mau.py',R+'/tools/qa/'); shutil.copy(B+'/chapter.css',R+'/shared/'); shutil.copy(H+'/xem-thu.mjs',R+'/tools/')
     os.makedirs(R+'/huong-dan',exist_ok=True)      # để subagent làm chương đọc được
-    for f in ('CHUNG.md','MODEL.md','BANG-MAU.md','BANG-MAU.jpg','TRINH-BAY.md','TRINH-BAY.jpg'): shutil.copy(H+'/../'+f,R+'/huong-dan/')
+    for f in ('CHUNG.md','MODEL.md','BANG-MAU.md','BANG-MAU.jpg','BANG-MAU-CO-THE.md','BANG-MAU-CO-THE.jpg','THE-GIOI.md','THE-GIOI.jpg','TRINH-BAY.md','TRINH-BAY.jpg'): shutil.copy(H+'/../'+f,R+'/huong-dan/')
     # màn hết chương: câu dự phòng giống nhau ở mọi truyện (khi chương không có lesson)
     s=open(R+'/shared/book.js',encoding='utf-8').read(); s,k=re.subn(r"script\.lesson \|\| (?:`[^`]*`|'[^']*')","script.lesson || `Bé đã đọc ${n} trên ${idx?.chapters?.length || n} chương.`",s); assert k==1,'book.js'; open(R+'/shared/book.js','w',encoding='utf-8').write(s)
     # trang chương: tên truyện lấy từ trinh-bay.json, một biểu tượng chung khi chương không ghi icon

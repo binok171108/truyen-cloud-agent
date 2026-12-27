@@ -9,6 +9,7 @@ REPO = thư mục repo truyen-cloud-agent trên máy này (người giao việc 
 2. `sed -n '24,42p;51,77p' GUIDE.md`: chuẩn hình, lệnh trong kịch bản, worldlib, claylib. Viết cho truyện khác, nên bỏ qua Gấu Trúc, cuốn sổ, `erase`, `facts`, `pages.py`, câu đố tự viết.
 3. Mẫu cách viết: `REPO/kho-bau-chu-nghia/nguon/ch02/` (`chapter-script.js`, `src/world.py`, `src/props.py`). KHÔNG chép bối cảnh, màu nhà, góc máy. Bỏ qua `trang5`, `dov5`, `SACH`, `gia_sach`, `butlong`, `baccu`: chỉ truyện Kho Báu Chữ Nghĩa có.
 4. `huong-dan/BANG-MAU.md` mục 1, 2 và ảnh `huong-dan/BANG-MAU.jpg` (màu tươi mà dịu, đừng đậm quá); `huong-dan/TRINH-BAY.md` mục 4, 5 (khung hình, biển hiệu, ảnh bìa). Không tự viết CSS.
+   `huong-dan/THE-GIOI.md` mục 2, 4, 5, 6: ba khu nằm ngang, chừa lối chạy, chạy sang khu mới. Chương trong cơ thể người: đọc thêm `huong-dan/BANG-MAU-CO-THE.md`.
 5. Khi cần: `sed -n 1,14p shared/interact.js` (các trò), `cut -c1-200 tools/blender/lite.py | grep ^def` (cây, đồ trang trí), `beast.py` (con vật có khớp), `kitchen.py`, `deco.py`, `wild.py` (nhà, bếp, cây lạ).
 
 ## 2. Lời đã khóa
@@ -20,7 +21,7 @@ REPO = thư mục repo truyen-cloud-agent trên máy này (người giao việc 
 
 ## 3. Ba file phải viết
 - `src/props.py`: `from claylib import *`, `P = Props('/home/user/book/chNN/src/_raw/props')`, rồi `@P('ten')` cho từng món, cuối cùng `P.run()`.
-- `src/world.py`: `from worldlib import *`, `from lite import *`, `W = World('/home/user/book/chNN', zones=dict(a=-12,b=0,c=12), theme=…, seed=<số riêng>, path=…)`, `track(W); small(W, 1.0)`; ba khu cách nhau 11 đến 13 m; cuối cùng `W.zone('all',0); forest_dry(W,1.0); W.mountains('soft'); W.finish(bake='nobake' not in sys.argv)`.
+- `src/world.py`: `from worldlib import *`, `from lite import *`, `W = World('/home/user/book/chNN', zones=dict(a=-12,b=0,c=12), theme=…, seed=<số riêng>, path=…)`, `track(W); small(W, 1.0)`; ba khu cách nhau 11 đến 13 m, để trống lối chạy z 0,3 tới 1,0; cuối cùng `W.zone('all',0); forest_dry(W,1.0); W.mountains('soft'); W.finish(bake='nobake' not in sys.argv)`.
 - `chapter-script.js`: `cast: ['ti','may']` chỉ ghi id; Cốm `com` và Sao Ước `sao` có sẵn. Bạn bay thì `y` là đáy hình. `dress: []`, `cham` cho mọi cảnh.
 - Người riêng của chương: `src/cast.py` với `people2.py` (mẫu ở `REPO/doi-cuu-ho-dong-vat-cua-vet-loa-phong-thanh/nguon/ch02/src/cast.py`).
 

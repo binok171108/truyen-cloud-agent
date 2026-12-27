@@ -1,7 +1,7 @@
 # Phần chung cho mọi truyện 3D của Cốm's world
 Cập nhật 28/12/2026. Dùng cho cả hai việc: chuyển truyện cũ (`CHUYEN-TRUYEN-CU.md`) và làm truyện mới (`LAM-TRUYEN-MOI.md`).
 
-**Thứ tự đọc:** file việc của bạn → file này → `BANG-MAU.md` (màu) → `TRINH-BAY.md` (mục lục, phụ đề, nút, khung hình) → `MODEL.md` (nhân vật, đồ vật có sẵn) → `LINK-XEM-THU.md` (khi chương đầu xong) → `MOT-CHUONG.md` (truyện cũ) hoặc `AGENT.md` (truyện mới) trong bản nguồn. Chỗ nào khác nhau thì lời mới nhất của Boss thắng, rồi tới file việc, rồi tới file này.
+**Thứ tự đọc:** file việc của bạn → file này → `BANG-MAU.md` (màu) → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` (mục lục, phụ đề, nút, khung hình) → `MODEL.md` (nhân vật, đồ vật có sẵn) → `LINK-XEM-THU.md` (khi chương đầu xong) → `MOT-CHUONG.md` (truyện cũ) hoặc `AGENT.md` (truyện mới) trong bản nguồn. Chỗ nào khác nhau thì lời mới nhất của Boss thắng, rồi tới file việc, rồi tới file này.
 
 Mọi đường dẫn tính từ gốc repo `binok171108/truyen-cloud-agent`, trừ khi bắt đầu bằng `/`. Viết tắt:
 - `KBCN` = `kho-bau-chu-nghia` · `VET` = `doi-cuu-ho-dong-vat-cua-vet-loa-phong-thanh` · `BEP` = `bep-quay-hoa-hoc-cua-noi-loc-coc` · `GAU` = `kho-bau-phat-minh-cua-gau-truc-mo-mang`
@@ -97,7 +97,7 @@ tools/cai-may.sh        # cài bpy (Blender chạy lệnh), Playwright, Chromium
 
 ## 5. Chuẩn hình và ngân sách
 Bản đủ: `GUIDE.md` (chuẩn hình, lệnh kịch bản), `LOOK.md` (nhân vật), `README_AGENT.md` (luật kit v9) trong bản nguồn. Tóm tắt:
-- Một thế giới 3D liền, ba khu cách nhau 11 đến 13 m. Máy quay lướt, nhân vật chạy sang khu mới. Không cắt cảnh, không dịch chuyển tức thì.
+- Một thế giới 3D liền, ba khu cách nhau 11 đến 13 m. Máy quay lướt, nhân vật chạy sang khu mới. Không cắt cảnh, không dịch chuyển tức thì. Số đo, sơ đồ, cách viết: `THE-GIOI.md`.
 - Mọi thứ di chuyển hay chạm được là model Blender thật, đúng chỗ, đúng cỡ, có thứ đỡ bên dưới.
 - Truyện chờ tới khi bé làm xong. Luôn có nút "Giúp bé". Tẩy là vuốt thật.
 - Lửa, dao, điện, thuốc, nước sâu do người lớn làm hoặc đứng cạnh.

@@ -10,6 +10,8 @@ Dành cho agent mới, chưa biết gì về dự án. Chọn một trong hai fi
 |---|---|
 | [CHUNG.md](CHUNG.md) | ba cửa kiểm bắt buộc, lỗi đã gặp, máy, đóng gói, GitHub, chia việc |
 | [BANG-MAU.md](BANG-MAU.md), [ảnh](BANG-MAU.jpg) | màu tươi mà dịu, không đậm quá, và lệnh kiểm |
+| [BANG-MAU-CO-THE.md](BANG-MAU-CO-THE.md), [ảnh](BANG-MAU-CO-THE.jpg) | màu từng bộ phận cơ thể người, cho truyện Biệt Đội Tí Hon |
+| [THE-GIOI.md](THE-GIOI.md), [ảnh](THE-GIOI.jpg) | thế giới nằm ngang, các bạn chạy qua lại giữa ba khu |
 | [TRINH-BAY.md](TRINH-BAY.md), [ảnh](TRINH-BAY.jpg) | mục lục, phụ đề, nút, khung hình giống nhau ở mọi truyện |
 | [MODEL.md](MODEL.md), [ảnh](MODEL-DUNG-LAI.jpg) | nhân vật, đồ vật dùng lại được, cái nào làm mới |
 | [LINK-XEM-THU.md](LINK-XEM-THU.md) | xong chương đầu là có link xem thử cho Boss |

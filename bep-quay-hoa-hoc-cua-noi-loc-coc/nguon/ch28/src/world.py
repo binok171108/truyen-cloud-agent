@@ -186,4 +186,5 @@ for x, z, q in ((4.0, -1.75, .26), (7.4, -2.0, .32), (4.9, -1.75, .2), (-6.6, -1
 for x, z, s in ((-7.2, -3.0, 1.1), (-1.6, -6.0, 1.3), (1.6, -5.4, 1.2), (7.9, -4.0, 1.2)): W.tree(x, z, s, 'pine')
 W.bench(-6.0, -1.35, 1.1, '#4a90b0'); pt(W, -3.35, -1.05, .19, .3, '#3f86a4', fl='#f29eb6'); pt(W, 3.85, -1.0, .19, .3, '#e08a5c', fl='#ffd85a'); shr(W, 4.6, -.95, .34, fl='#f29eb6'); shr(W, -7.5, -1.2, .36, fl='#ffd85a')
 W.zone('all', 0); W.orchard(kinds=('pine',), n=5, avoid=((-9, 9),)) if False else None; _t = W.tree; W.tree = lambda x, z, *a, **k: None if abs(x) < 12 and z > -31 else _t(x, z, *a, **k); forest_dry(W, .38, ('pine', 'pine', 'round')); W.tree = _t; W.mountains('alps', amp=1.05)
+W.nograss = [(-7.4, 7.4)]   # tuyết trên đỉnh: không mọc cỏ
 os.environ.get('LIST') and report(); W.finish(bake='nobake' not in sys.argv)

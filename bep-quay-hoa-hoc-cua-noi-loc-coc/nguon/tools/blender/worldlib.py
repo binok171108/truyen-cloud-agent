@@ -583,7 +583,8 @@ class World:
         cs = .3; X = np.arange(self.xmin-6, self.xmax+6, cs); Z = np.arange(self.mz[0], self.mz[1], cs); GX, GZ = np.meshgrid(X, Z); D = np.full(GX.shape, 99.)
         for f in self.foot: D = np.minimum(D, np.hypot(np.maximum(0, np.maximum(f[0]-GX, GX-f[1])), np.maximum(0, np.maximum(f[2]-GZ, GZ-f[3]))))
         t = np.clip(D/.46, 0, 1); M = t*t*(3-2*t); M[D <= .03] = 0; hs = np.array([[self.h(float(x), float(z)) for x in X] for z in Z])
-        for w in self.waters: M[hs < w[4]+.08] = 0
+        for w in self.waters: M[(hs < w[4]+.08) & (GX > w[0]-w[5]-1) & (GX < w[1]+w[5]+1) & (GZ > w[2]-w[5]-1) & (GZ < w[3]+w[5]+1)] = 0   # only round the water itself: a high pond must not clear the whole flat world
+        for a_, b_ in getattr(self, 'nograss', []): M[(GX > a_) & (GX < b_)] = 0   # world x from..to without grass (snow, sand)
         j = dict(name=self.name, zones=self.zones, theme=self.theme, leaf=self.T['leaf'], grass=self.T['grass'], density=self.T['density'], flowers=self.T['flowers'], snow=bool(self.T.get('snow')), lightmap=lm, signs=bool(self.signs), tex=sorted({k[2] for k in self.B if k[2] not in ('none',)}), decks=self.decks, obstacles=self.obs, marks=self.marks,
                  trees=[[round(v, 2) for v in t_] for t_ in self.trees], water=[[round(v, 2) for v in w] for w in self.waters], bounds=[self.xmin, self.xmax],
                  meadow=dict(x0=float(X[0]), z0=float(Z[0]), cs=cs, nx=len(X), nz=len(Z), mask=base64.b64encode((M*255).astype(np.uint8).tobytes()).decode(), hmin=-3.0, hs=.02, h=base64.b64encode(np.clip((hs+3)/.02, 0, 65535).astype('<u2').tobytes()).decode()))

@@ -5,7 +5,7 @@ Truyện tương tác 36 chương cho game Cốm's world. Mọi tệp ở đây 
 | Thư mục | Bên trong | Đọc trước |
 |---|---|---|
 | `game/bephoahoc/` | Bản đưa vào game: mục lục, 36 chương, danh sách câu thu giọng đọc | [README-TICH-HOP.md](game/bephoahoc/README-TICH-HOP.md) |
-| `thiet-ke-phan-thuong/` | Thiết kế và ảnh nhiều góc của 10 phần thưởng | [DANH-SACH-PHAN-THUONG.md](thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md) |
+| `thiet-ke-phan-thuong/` | Thiết kế và ảnh nhiều góc của 10 phần thưởng, trang phục lấy từ kho Nexxi | [DANH-SACH-PHAN-THUONG.md](thiet-ke-phan-thuong/DANH-SACH-PHAN-THUONG.md) |
 | `nguon/` | Bản nguồn để sửa chương và chạy kiểm định Story Kit v9 | [README_AGENT.md](nguon/README_AGENT.md), [GUIDE.md](nguon/GUIDE.md) |
 
 ## Bắt đầu từ đâu

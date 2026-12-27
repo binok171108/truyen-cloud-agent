@@ -5,7 +5,7 @@ const D = 'Nhà Doozie', N = 'Đảo Ngon Miệng', V = 'Vườn Nhà Doozie', P
 const MAP = { 1: D, 2: N, 3: D, 5: B, 6: D, 7: N, 8: V, 9: P, 10: N, 11: D, 13: P, 14: N, 15: B, 16: V, 17: D, 18: 'Đảo Thủ Công', 20: N, 21: R, 22: D, 23: V, 24: P, 26: R, 27: D, 28: D, 29: 'Đảo Trò Chơi', 36: N };
 const GAME = { 2: 'cooking', 6: 'cake', 8: 'drinks', 10: 'doozie', 14: 'cooking', 15: 'drinks', 18: 'draw', 20: 'cooking', 22: 'cake', 24: 'ludo', 27: 'doozie', 36: 'cooking' };
 // phan-thuong/DANH-SACH-PHAN-THUONG.md (chốt 25/12/2026)
-const GIFT = { 3: ['trang phục', 'Bộ Váy Kẹo Pha Lê'], 7: ['pet', 'Nồi Lốc Cốc mini'], 10: ['thú cưỡi', 'Bò Sữa Lắc Bơ'], 14: ['vật cưỡi', 'Xe Phô Mai Kéo Sợi'], 16: ['trang phục', 'Bộ Váy Xà Lách'], 20: ['pet', 'Tôm Phồng'], 22: ['trang phục', 'Bộ Mây Đánh Trứng'], 26: ['pet', 'Bé Đá Viên'], 33: ['vật cưỡi', 'Thìa Gỗ Bay'], 36: ['trang phục', 'Bộ Nồi Lốc Cốc'] };
+const GIFT = { 3: ['trang phục', 'Bộ Váy Kẹo Pha Lê'], 7: ['pet', 'Nồi Lốc Cốc mini'], 10: ['thú cưỡi', 'Bò Sữa Lắc Bơ'], 14: ['vật cưỡi', 'Xe Phô Mai Kéo Sợi'], 16: ['trang phục', 'Bộ Tiệc Vườn Caro'], 20: ['pet', 'Tôm Phồng'], 22: ['trang phục', 'Bộ Mây Đánh Trứng'], 26: ['pet', 'Bé Đá Viên'], 33: ['vật cưỡi', 'Thìa Gỗ Bay'], 36: ['trang phục', 'Bộ Nồi Lốc Cốc'] };
 const C = 'cần kiểm local'; const tag = (o, n) => (o[n] ? { name: o[n], id: null, status: C } : null);
 export const COUNT = T.length - 1, TITLE = 'Bếp Quậy Hóa Học Của Nồi Lốc Cốc';
 export const meta = (n) => ({ n, dir: `ch${String(n).padStart(2, '0')}`, title: T[n], topic: SUB[n], map: tag(MAP, n) || { name: null, id: null, status: 'chưa chọn bản đồ, ' + C }, minigame: tag(GAME, n), reward: GIFT[n] ? { name: GIFT[n][1], type: GIFT[n][0], id: null, status: C } : null });

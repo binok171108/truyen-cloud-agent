@@ -95,7 +95,7 @@ export const CHAPTER_SCRIPT = {
             drive: [['size', 'banhhoi/lop', [1, 1, 1], [0.9, 0.9, 0.5]]], during: BOM, duringMs: 300,
             onDone: [['move', 'bom/tayquay', [0, 0, 0], 0], ['size', 'banhhoi/lop', [1, 1, 1], 0], ...LAN1, ['delay', 2900, ['pose', 'com', 'cheer', [C + 1.4, 2]]], ['delay', 2900, ['pose', 'doozie', 'cheer', [C + 2.0, 2]]]], doneText: '🏁 Nhìn xem, bánh bơm hơi lăn xa hơn!' } },
       ] },
-    { id: 's4', title: 'Đội mũ ngay ngắn rồi mới đi', zone: 'a', light: 'morning', travelMs: 5800,
+    { id: 's4', title: 'Đội mũ ngay ngắn rồi mới đi', zone: 'a', light: 'morning', travelMs: 5800, leave: [['hide', 'xechay']],   // the running machine on the path of scene 2 makes way for the friends running home
       camera: { target: [A - 0.1, 1.08, -0.5], yaw: 0, pitch: 6, dist: 5.9, fov: 41 }, close: { target: [A - 0.1, 0.88, -0.2], yaw: 0, pitch: 6, dist: 4.4, fov: 41 },
       startActors: { com: { x: A - 1.2, z: -0.05, yaw: 30 }, doozie: { x: A + 1.1, z: 0.0, yaw: -30 }, gautruc: { x: A - 0.05, z: 0.25, yaw: 0 }, sao: { x: A + 2.1, y: 1.7, z: 0.1, yaw: -30 } },
       setup: [['put', 'xenho', [A - 2.05, 0.0, -0.15], [0, -18, 0], 0]],

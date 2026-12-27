@@ -1,0 +1,7 @@
+// node tools/qa/zoom.mjs NN OUT s1b2,s3b4 [play] — sharp stills of a few lines on the controlled clock (play = the story walks there line by line, so what is left over from earlier lines shows too)
+import { open } from './lib.mjs'; import fs from 'node:fs'; process.env.DPR ||= '1.2';
+const [, , n, out, pick, how] = process.argv; fs.mkdirSync(out, { recursive: true }); const { p, close } = await open(n, { clock: true }), want = pick.split(',');
+const beats = await p.evaluate(() => __story.script.scenes.flatMap((s, i) => s.beats.map((b, j) => [i, j]))); let k = 0;
+for (const [s, b] of beats) { const id = `s${s + 1}b${b + 1}`; if (how !== 'play' && !want.includes(id)) continue; if (how === 'play') { if (k++) await p.evaluate(([s, b]) => __story.step(s, b), [s, b]); await p.clock.runFor(b ? 2500 : 7000); } else { await p.evaluate(([s, b]) => __story.goToScene(s, { instant: true, targetBeat: b }), [s, b]); await p.clock.runFor(1700); }
+  if (!want.includes(id)) continue; const u = await p.evaluate(() => { const a = pc.Application.getApplication(), pn = performance.now; let t = pn.call(performance); performance.now = () => t; for (let i = 0; i < 40; i++) { t += 50; a.fire('prerender'); } performance.now = pn; a.render(); return a.graphicsDevice.canvas.toDataURL('image/jpeg', .9); }); fs.writeFileSync(`${out}/${n}-${id}.jpg`, Buffer.from(u.split(',')[1], 'base64')); if (id === want.at(-1)) break; }
+await close();

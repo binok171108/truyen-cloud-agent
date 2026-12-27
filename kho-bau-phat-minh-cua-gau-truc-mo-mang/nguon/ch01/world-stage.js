@@ -6,7 +6,7 @@
 // Interactive / moving props are separate Blender-sculpted GLBs (models/props), real size, placed in the set.
 // Palette: kit preset a-day-out-meadow + storybook-shader.js on every mesh. Night and dawn are the same
 // garden re-lit by the shell's single static sun (no extra lights).
-import { installGpuWatchdog } from '../shared/gpu-watch.js?v=6';
+import { installGpuWatchdog } from '../shared/gpu-watch.js?v=7';
 import { installNavWalk } from '../shared/nav-walk.js?v=2';
 import { SOFT } from './soft.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
@@ -591,6 +591,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
       fromKey, toKey, ms, glide, acc: 0,
       p0: cam ? cam.getPosition().clone() : null,
       r0: cam ? cam.getRotation().clone() : null,
+      f0: cam ? cam.camera.fov : null,
     };
     curLight = toKey;
   }
@@ -612,6 +613,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
       tmpQ.slerp(travel.r0, rs, e);
       cam.setPosition(tmpP);
       cam.setRotation(tmpQ);
+      cam.camera.fov = mixN(travel.f0, cam.camera.fov, e);   // the lens eases with the ride, it does not snap out of the close-up
     }
     if (t >= 1) { travel = null; applyLightMix(curLight, curLight, 1); }
   }
@@ -633,7 +635,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
     focus.goal = cfg || null; focus.k = instant ? 1 : 0;
   }
   function stepFocus(dt) {
-    const cam = camEnt(); if (!cam || travel) return;
+    const cam = camEnt(); if (!cam || (travel && travel.glide)) return;   // a change of light alone leaves the framing free to ease
     focus.k = Math.min(1, focus.k + dt / 1.15); const e = ease(focus.k);
     if (!focus.goal && (!focus.from || focus.k >= 1)) return;                      // the scene's own framing
     const g = focus.goal ? focusPose(focus.goal) : { p: cam.getPosition().clone(), q: cam.getRotation().clone(), f: cam.camera.fov };
@@ -925,7 +927,7 @@ export function createChapterActions({ app, world, cast, script, nextBeat }) {
         const cs = window.__story?.getSceneIdx?.() ?? s;
         const snap = curJumpBeats.has(`${s}_${i}`);
         if (cs !== curScene || i === 0 || s !== curScene) enterScene(s, i);
-        if (travelBeat > 0 && i === 0) { world.focus(null, true); if (b.focus) later(travelBeat, () => world.focus(b.focus)); } else world.focus(b.focus || null, snap);
+        if (travelBeat > 0 && i === 0) { world.focus(null, sc.zone !== (script.scenes[s - 1] || sc).zone || snap); if (b.focus) later(travelBeat, () => world.focus(b.focus)); } else world.focus(b.focus || null, snap);
         // a jump back into the middle of a scene replays the earlier beats' end states first
         for (let j = 0; j < i; j++) for (const cmd of sc.beats[j].do || []) {
           if (cmd[0] === 'state' || (cmd[0] === 'custom' && ['ensureHeld', 'showProp', 'hideActor', 'placeActor'].includes(cmd[1]))) {

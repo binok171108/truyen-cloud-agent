@@ -30,7 +30,7 @@ export const CHAPTER_SCRIPT = {
     bennha: { zone: 'c', at: [C + 9.0, -0.08, -8.2], scale: 1.25 },
   },
   // trang trí quanh sân (shared/dress.js)
-  dress: [['duongXi', -2.97, 1.33, 8, 0.92], ['camTuCau', 3.24, 1.26, 39, 0.95], ['haiAu', -5.09, -0.95, 36, 1.13], ['camTuCau', -2.55, -2.1, 20, 0.95], ['duongXi', -5.01, -2.29, 0, 0.95], ['tulip', 5.33, -0.58, 39, 1.07], ['haiAu', -14.55, -2.75, 30, 1.1], ['haiAu', -10.0, -2.7, -30, 1.1]],
+  dress: [['duongXi', -2.97, 1.33, 8, 0.92], ['camTuCau', 3.24, 1.26, 39, 0.95], ['haiAu', -5.09, -0.95, 36, 1.13], ['camTuCau', -2.55, -2.1, 20, 0.95], ['duongXi', -5.01, -2.29, 0, 0.95], ['tulip', 5.33, -0.58, 39, 1.07], ['haiAu', -14.55, -2.75, 30, 1.1, -0.2], ['haiAu', -10.0, -2.7, -30, 1.1, -0.2]],
   butterflies: [['Hong', -4.6, 1.0, -0.4, 0.5, 0.8], ['Vang', 3.6, 0.95, -0.5, 0.5, 0.8], ['Xanh', 5.6, 1.0, -0.8, 0.5, 0.9]],
   scenes: [
     { id: 's1', title: 'Sương giăng trắng bến', zone: 'a', light: 'cloudy',

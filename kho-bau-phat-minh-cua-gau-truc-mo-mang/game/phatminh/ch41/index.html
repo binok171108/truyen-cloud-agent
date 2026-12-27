@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Kho Báu Phát Minh · Chương 41: Triển lãm sáng chế nhí của Cốm</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%93%92%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=6" />
-  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.2" />
+  <link rel="modulepreload" href="../shared/stage.js?v=7" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
 </head>
@@ -25,13 +25,13 @@
       <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=6"></script>
+  <script src="../shared/gpu-guard.js?v=7"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/gautruc.glb=shared/models/cast/v2/gautruc.glb,../shared/models/cast/v2/sao.glb=shared/models/cast/v2/sao.glb,../shared/models/props/bachkhoa.glb=shared/models/props/bachkhoa.glb,../shared/models/props/cuctay.glb=shared/models/props/cuctay.glb,../shared/models/props/so.glb=shared/models/props/so.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/ando.glb=ch41/models/cast/ando.glb,./models/cast/bagiu.glb=ch41/models/cast/bagiu.glb,./models/cast/betty.glb=ch41/models/cast/betty.glb,./models/cast/louis.glb=ch41/models/cast/louis.glb,./models/world.glb=ch41/models/world.glb ./late-props.bin|./models/props/bang.glb=ch41/models/props/bang.glb,./models/props/bi.glb=ch41/models/props/bi.glb,./models/props/bikip.glb=ch41/models/props/bikip.glb,./models/props/bong.glb=ch41/models/props/bong.glb,./models/props/chuongroi.glb=ch41/models/props/chuongroi.glb,./models/props/dongvo.glb=ch41/models/props/dongvo.glb,./models/props/hopke.glb=ch41/models/props/hopke.glb,./models/props/keo.glb=ch41/models/props/keo.glb,./models/props/maybi.glb=ch41/models/props/maybi.glb,./models/props/ongroi.glb=ch41/models/props/ongroi.glb,./models/props/phao1.glb=ch41/models/props/phao1.glb,./models/props/phao2.glb=ch41/models/props/phao2.glb,./models/props/phao3.glb=ch41/models/props/phao3.glb,./models/props/sogap.glb=ch41/models/props/sogap.glb,../ch01/models/props/quekem.glb=ch01/models/props/quekem.glb,../ch10/models/props/kinhco.glb=ch10/models/props/kinhco.glb,../ch02/models/props/giay_dan.glb=ch02/models/props/giay_dan.glb,../ch27/models/props/tau500.glb=ch27/models/props/tau500.glb,../ch13/models/props/lo.glb=ch13/models/props/lo.glb,../ch02/models/props/hatke.glb=ch02/models/props/hatke.glb,../ch27/models/props/chim.glb=ch27/models/props/chim.glb,../ch13/models/props/keochay.glb=ch13/models/props/keochay.glb,../ch11/models/props/ogiay.glb=ch11/models/props/ogiay.glb,../ch08/models/props/kinhhv.glb=ch08/models/props/kinhhv.glb,../ch14/models/props/bongthu.glb=ch14/models/props/bongthu.glb,../ch21/models/props/thapchac.glb=ch21/models/props/thapchac.glb,../ch24/models/props/goimi.glb=ch24/models/props/goimi.glb,../ch15/models/props/maybay.glb=ch15/models/props/maybay.glb,../ch18/models/props/kinhgali.glb=ch18/models/props/kinhgali.glb,../ch38/models/props/maytinh.glb=ch38/models/props/maytinh.glb,../ch09/models/props/sachnoi.glb=ch09/models/props/sachnoi.glb,../ch17/models/props/hopbang.glb=ch17/models/props/hopbang.glb,../ch23/models/props/hopsua.glb=ch23/models/props/hopsua.glb,../ch37/models/props/dtban.glb=ch37/models/props/dtban.glb,../ch16/models/props/dentoy.glb=ch16/models/props/dentoy.glb,../ch34/models/props/thobong.glb=ch34/models/props/thobong.glb,../ch32/models/props/laban.glb=ch32/models/props/laban.glb,../ch29/models/props/pinxoay.glb=ch29/models/props/pinxoay.glb,../ch36/models/props/xechay.glb=ch36/models/props/xechay.glb"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=7';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.6';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.7';
     import { setup } from '../shared/setup.js';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

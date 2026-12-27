@@ -44,6 +44,7 @@ export function createChoreo({ app, world, cast, script }) {
     const id = e.__anim = {}; if (now || ms <= 0) step(1); else world.tween(ms, (k) => { if (e.__anim === id) step(k); });
   }
   function place(id, at, face) { const a = cast.actors[id]; if (!a || !at) return; const f = xz(face), yaw = f ? Math.atan2(f[0] - at[0], f[1] - at[1]) * 180 / Math.PI : a.curYaw; if (hidden[id]) setVisible(id, true); cast.setActorImmediate(id, { x: at[0], z: at[1], yaw, pose: 'idle' }); }
+  let onward = false;   // the story moves on to the next line: things take their end state at once, the camera still glides
   // `now` = jump: end states only
   function run(cmd, now = false) {
     const [op, ...a] = cmd;
@@ -74,7 +75,7 @@ export function createChoreo({ app, world, cast, script }) {
       case 'so': if (a[0] === 'dung' || a[0] === 'sai') world.book.setMode(a[0]); if (a[0] === 'dung') world.props.cuctay.enabled = false; break;
       case 'fx': if (!now) { world.starFx(a[0]); } break;
       case 'delay': if (now) run(a[1], true); else later(a[0], () => run(a[1])); break;
-      case 'focus': world.camera.focus(a[0], now); break;
+      case 'focus': world.camera.focus(a[0], now && !onward); break;
       case 'call': script.calls?.[a[0]]?.({ run, later, cast, world, now }, ...a.slice(1)); break;
       default: console.error('UNKNOWN_OP', op);
     }
@@ -134,9 +135,9 @@ export function createChoreo({ app, world, cast, script }) {
   script.scenes.forEach((sc, s) => sc.beats.forEach((b, i) => {
     actions[b.action] = () => {
       clearTimers(); const mine = pend && pend.beat === b ? pend : null;
-      const plen = last ? script.scenes[last.s].beats.length : 0, natural = !forced && last && ((s === last.s && i === last.i + 1) || (s === last.s + 1 && i === 0 && last.i === plen - 1)); forced = false;
+      const plen = last ? script.scenes[last.s].beats.length : 0, natural = !forced && last && ((s === last.s && i === last.i + 1) || (s === last.s + 1 && i === 0 && last.i === plen - 1)); forced = false; onward = natural;
       // moved on without finishing the last activity: put its result in place so the story still makes sense
-      if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); }
+      if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); } onward = false;
       last = { s, i }; pend = mine;
       if (!natural) {
         enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; const it = pb.interactive, laid = ((it?.kind || it?.type) === 'drag' ? it.items : []).flatMap((m) => [['put', m.prop, m.to, m.rot, 0], ...(m.do || [])]);   // what the child laid in its place stays there

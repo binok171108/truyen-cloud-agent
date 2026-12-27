@@ -67,15 +67,15 @@
       </div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=6"></script>
+  <script src="../shared/gpu-guard.js?v=7"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|./models/cast/com.glb=shared/models/cast/v2/com.glb,./models/cast/doozie.glb=shared/models/cast/v2/doozie.glb,./models/cast/gautruc.glb=shared/models/cast/v2/gautruc.glb,./models/cast/sao.glb=shared/models/cast/v2/sao.glb ./pack.bin|./models/cast/frank.glb=ch01/models/cast/frank.glb,./models/world.glb=ch01/models/world.glb ../shared/late-ch01-ch02.bin|./models/props/bachkhoa.glb=ch01/models/props/bachkhoa.glb,./models/props/cuctay.glb=ch01/models/props/cuctay.glb,./models/props/so.glb=ch01/models/props/so.glb ./late-props.bin|./models/props/ban.glb=ch01/models/props/ban.glb,./models/props/ly.glb=ch01/models/props/ly.glb,./models/props/nhietke.glb=ch01/models/props/nhietke.glb,./models/props/quekem.glb=ch01/models/props/quekem.glb ../shared/late-set-winter.bin|./models/set/winter.glb=shared/models/set/winter.glb"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=7';
     import { adopt, withVoice } from '../shared/adopt.js';
     import { installBook } from '../shared/book.js';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=7';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=19';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=20';
 
     installBook(adopt(CHAPTER_SCRIPT, {"n":1,"lesson":"Một phút lỡ quên cũng có thể thành phát minh, nếu mình tò mò nhìn kỹ điều bất ngờ!"}));
     bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: withVoice(createChapterActions) }).catch((err) => {

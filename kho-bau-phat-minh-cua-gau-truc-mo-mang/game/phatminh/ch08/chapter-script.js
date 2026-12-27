@@ -99,7 +99,7 @@ export const CHAPTER_SCRIPT = {
       ] },
     { id: 's4', title: 'Sửa trang tám cuốn sổ', zone: 'a', light: 'day', travelMs: 5200,
       camera: { target: [A + 0.1, 1.02, -0.4], yaw: 0, pitch: 6, dist: 5.8, fov: 41 }, close: { target: [A + 0.1, 0.84, 0.1], yaw: 0, pitch: 6, dist: 4.2, fov: 41 },
-      startActors: { com: { x: A - 0.95, z: 0.4, yaw: 40 }, doozie: { x: A + 1.25, z: 0.35, yaw: -35 }, gautruc: { x: A + 0.15, z: 0.35, yaw: 0 }, sao: { x: A + 2.1, y: 1.6, z: 0.1, yaw: -30 } },
+      startActors: { com: { x: A - 0.95, z: 0.4, yaw: 40 }, doozie: { x: A + 1.25, z: 0.12, yaw: -35 }, gautruc: { x: A + 0.15, z: 0.35, yaw: 0 }, sao: { x: A + 2.1, y: 1.6, z: 0.1, yaw: -30 } },
       beats: [
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Tôi tỉnh ngủ hẳn rồi! Giọt mưa không phải kính hiển vi, nó chỉ như kính lúp bé xíu thôi. Bé giúp tôi xóa hình sai ở trang tám nhé!',
           focus: { target: [A + 0.15, 0.62, 0.55], yaw: 0, pitch: 6, dist: 2.3, fov: 40, up: 0.07 }, do: [['hold', 'gautruc', 'so'], ['pose', 'gautruc', 'holdShow', [A + 0.15, 3]]],

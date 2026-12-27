@@ -68,7 +68,7 @@ export const CHAPTER_SCRIPT = {
         { voice: 'doozie', speaker: 'Doozie', text: 'Ôi, hai bạn mặt tròn xoe nằm ngửa, bồng bềnh như hai chiếc thuyền lông! Mà nhìn kìa, tay bạn này nắm tay bạn kia!',
           focus: XA, do: [['pose', 'doozie', 'gasp', [A - 0.5, 3]]] },
         { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Lần này tớ cầm đúng đầu ống nhòm hẳn hoi! Hai bên nắm chặt, chẳng ai chịu buông. Tin nóng đây: rái cá biển thi kéo co!',
-          focus: BANG,
+          focus: BANG, via: [-1.0, 0.4],
           do: [['walk', 'vet', [A + 2.95, 0.05], [A + 3.2, 3], 2.6], ['walk', 'cunkl', [A + 1.35, 0.3], [A + 2.4, 3], 2.0], ['walk', 'taobe', [A + 1.35, -0.75], [A + 2.2, 2], 1.5], ['delay', 1700, ['pose', 'vet', 'pointAt', [A + 3.7, 0.9], true]], ['delay', 2000, ['kinh', 've']], ['delay', 3600, ['loa', 2600, [A + 3.0, 4]]]] },
         { voice: 'cunkl', speaker: 'Cún Kiểm Lâm', text: 'Gâu! Kéo co gì mà mắt nhắm tít, bụng phập phồng thế kia? Hay mình lên thuyền, nhờ chú Tảo Bẹ chỉ cho rõ?',
           do: [['walk', 'cunkl', [A + 2.05, 0.45], [A + 2.2, 4], 1.6], ['walk', 'vet', [A + 2.85, 0.42], [A + 2.6, 4], 1.4], ['delay', 900, ['pose', 'cunkl', 'pointAt', [A + 2.6, 2.2], true]], ['walk', 'com', [A + 0.6, 0.35], [A + 1.2, 3], 1.4], ['delay', 2600, ['xu', 1600]], ['delay', 3000, ['pose', 'taobe', 'wave', [A + 1.6, 3]]]] },

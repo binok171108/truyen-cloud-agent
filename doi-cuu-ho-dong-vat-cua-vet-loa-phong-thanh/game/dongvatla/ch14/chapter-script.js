@@ -76,7 +76,7 @@ export const CHAPTER_SCRIPT = {
           focus: XA,
           do: [['put', 'xagau', [A - 4.1, -0.27, -20], [0, -16, 0]], ['turn', 'xagau/co', [0, 0, -22], 0], ['delay', 2300, ['turn', 'xagau/co', [0, 0, 6], 1500, [0, 0, -22]]], ['delay', 3300, ['put', 'xagau', [A - 4.1, 0.15, -20], [0, -16, 0], 1500]], ['delay', 4300, ['put', 'xacon', [A - 2.75, 0.15, -19.3], [0, 198, 0], 1100]], ...chop('xagau', 5600), ...chop('xacon', 6300), ['delay', 3300, ['emit', 'snow', [A - 4.0, 0.6, -19.4], { n: 14, area: [0.8, 0.2, 0.2] }]]] },
         { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Tin nóng đây! Có ai đó quét sơn trắng kín người bạn gấu Bắc Cực! Quác, tớ viết ngay kẻo nguội tin!',
-          focus: BANG,
+          focus: BANG, via: [1.5, 0.4],
           do: [['put', 'xagau', [A - 4.1, 0.15, -20], [0, -16, 0]], ['turn', 'xagau/co', [0, 0, 0], 300], ['put', 'xacon', [A - 2.75, 0.15, -19.3], [0, 198, 0]], ['walk', 'vet', [A + 2.72, 0.05], [A + 3.0, 3], 2.6], ['walk', 'bangtroi', [A + 1.7, -0.6], [A + 2.4, 2], 1.2], ['walk', 'cunkl', [A + 1.0, 0.35], [A + 2.2, 3], 2.2], ['delay', 1700, ['pose', 'vet', 'pointAt', [A + 3.4, 0.9], true]], ['delay', 2000, ['kinh', 've']], ['delay', 3600, ['loa', 2600, [A + 2.8, 4]]]] },
         { voice: 'cunkl', speaker: 'Cún Kiểm Lâm', text: 'Gâu, sơn á? Cậu có thấy xô sơn nào đâu? Đi, mình nhờ chú Băng Trôi dẫn tới chỗ ngắm, nhìn cho kỹ đã!',
           focus: { target: [A + 1.95, 0.72, -0.2], yaw: 0, pitch: 5, dist: 3.5, fov: 41, up: 0.05 },

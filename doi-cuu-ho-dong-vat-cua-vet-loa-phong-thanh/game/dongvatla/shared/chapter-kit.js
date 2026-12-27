@@ -284,11 +284,29 @@ export function createLighting(app, root, world, keys) {
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
 // update(dt) must run after the shell has placed its own camera (that is, from world.update)
-export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = {}) {
+export function createCamera(app, lighting, { farClip = 130, farZones = 9.4, crowd = () => [] } = {}) {
   const cam = () => app.root.findByName('MainCamera');
   const safe = installSubtitleSafeFrame(app);
   let travel = null, relit = null;
-  const focus = { goal: null, last: null, k: 0, ms: 1100 };
+  const focus = { goal: null, last: null, k: 0, ms: 1100, from: null, b: 1, bms: 1100, lift: 0, side: 0 };   // k: wide view → close-up · b: one close-up → the next
+  // where the camera stands for a framing, and how long a glide of that length takes: a far-away bear is not reached in one second
+  const eye = (F, d = F.dist) => { const y = F.yaw * Math.PI / 180, h = F.pitch * Math.PI / 180; return [F.target[0] + Math.sin(y) * Math.cos(h) * d, F.target[1] + Math.sin(h) * d, F.target[2] + Math.cos(y) * Math.cos(h) * d]; };
+  const pace = (a, b) => Math.max(1100, Math.min(3300, 1100 + 125 * (Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) - 3)));
+  // the close-up as it stands right now: gliding from the previous one, never jumping (yaw takes the short way round)
+  const framing = () => {
+    const F = focus.last, A = focus.from; if (!A || focus.b >= 1 || !F) return F; const e = ease(focus.b);
+    return { target: mixA(A.target, F.target, e), yaw: A.yaw + (((F.yaw - A.yaw) % 360 + 540) % 360 - 180) * e, pitch: mixN(A.pitch, F.pitch, e), dist: mixN(A.dist, F.dist, e), fov: mixN(A.fov, F.fov, e), up: mixN(A.up ?? 0, F.up ?? 0, e), lift: focus.lift * Math.sin(Math.PI * e), side: focus.side * Math.sin(Math.PI * e) };
+  };
+  // a glide that would run through somebody goes over the heads instead: how high it has to rise on the way (crowd = [[x, z, top], …])
+  const over = () => {
+    const A = focus.from, F = focus.last, C = crowd(); let up = 0;
+    for (let i = 1; i < 40; i++) {
+      const e = i / 40, s = Math.sin(Math.PI * e), yaw = A.yaw + (((F.yaw - A.yaw) % 360 + 540) % 360 - 180) * e;
+      const [x, y, z] = eye({ target: mixA(A.target, F.target, e), yaw, pitch: mixN(A.pitch, F.pitch, e), dist: mixN(A.dist, F.dist, e) });
+      for (const [cx, cz, top] of C) if (Math.hypot(x - cx, z - cz) < .85) up = Math.max(up, Math.min(1.7, (top + .32 - y) / Math.max(.3, s)));
+    }
+    return up;
+  };
   const p = new pc.Vec3(), q = new pc.Quat(), goalP = new pc.Vec3(), goalT = new pc.Vec3();
   const probe = new pc.Entity('FocusProbe');
   app.root.addChild(probe);
@@ -307,10 +325,11 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     // change the light where we are; the framing stays
     relight(toKey, ms = 2400) { relit = { from: lighting.current || toKey, to: toKey, ms, acc: 0 }; lighting.current = toKey; },
     // close-up for one beat: { target:[x,y,z], yaw, pitch, dist, fov } or null to go back to the scene's own framing
-    focus(cfg, instant = false) {
+    // via = [dx, up]: swing this far aside and up half way, where the straight way would cut through a house (tools/qa/xuyen.py, vong.py)
+    focus(cfg, instant = false, via = null) {
+      if (cfg && cfg !== focus.last) { focus.from = !instant && focus.k > 0 ? framing() : null; focus.b = focus.from ? 0 : 1; focus.lift = focus.side = 0; focus.last = cfg; if (focus.from) { focus.bms = pace(eye(focus.from), eye(cfg)); focus.lift = over() + (via?.[1] || 0); focus.side = via?.[0] || 0; } }
       focus.goal = cfg || null;
-      if (cfg) focus.last = cfg;
-      if (instant) focus.k = cfg ? 1 : 0;
+      if (instant) { focus.k = cfg ? 1 : 0; focus.b = 1; }
     },
     get focused() { return focus.goal ? focus.k : 0; },
     update(dt) {
@@ -334,16 +353,16 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
         return;
       }
       const goingIn = Boolean(focus.goal);
+      if (focus.last && focus.k < 1) { const w = c.getPosition(); focus.ms = pace([w.x, w.y, w.z], eye(focus.last)); }
       focus.k = Math.max(0, Math.min(1, focus.k + (goingIn ? 1 : -1) * (dt * 1000) / focus.ms));
       safe.enabled = !goingIn;
       if (focus.k > 0 && focus.last) {
-        const F = focus.last, e = ease(focus.k);
+        focus.b = Math.min(1, focus.b + (dt * 1000) / focus.bms);
+        const F = framing(), e = ease(focus.k);
         const cv = app.graphicsDevice.canvas.getBoundingClientRect();
         const aspect = cv.width / Math.max(1, cv.height);
         const d = F.dist * (aspect < 1.35 ? 1.35 / Math.max(0.42, aspect) : 1);   // portrait: step back, same width in view
-        const yr = F.yaw * Math.PI / 180, pr = F.pitch * Math.PI / 180;
-        goalT.set(...F.target);
-        goalP.set(F.target[0] + Math.sin(yr) * Math.cos(pr) * d, F.target[1] + Math.sin(pr) * d, F.target[2] + Math.cos(yr) * Math.cos(pr) * d);
+        goalT.set(...F.target); goalP.set(...eye(F, d)); goalP.y += F.lift || 0; goalP.x += F.side || 0;
         probe.setPosition(goalP); probe.lookAt(goalT);
         p.lerp(c.getPosition(), goalP, e);
         q.slerp(c.getRotation(), probe.getRotation(), e);
@@ -358,7 +377,7 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     const c = cam();
     if (!c || focus.k <= 0) return;
     const H = app.graphicsDevice.canvas.getBoundingClientRect().height || 1;
-    const up = focus.last?.up ?? 0;                                        // fraction of the screen height to lift the subject
+    const up = framing()?.up ?? 0;                                        // fraction of the screen height to lift the subject
     off.set(0, mixN(-2 * safe.shift / H, -2 * up, ease(focus.k)));
     c.camera.camera.projectionOffset = off;
   });

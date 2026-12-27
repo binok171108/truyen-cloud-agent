@@ -16,7 +16,8 @@ Work only in `/home/user/book/chNN/`. **Chapter 1 (`ch01/`) is the finished exem
 - `NOBAKE=1 tools/build.sh NN world` (8 s, layout) · `tools/build.sh NN world` (20 s, baked light: needed before judging) · `tools/build.sh NN props cast animals` (run them side by side) · one animal: `cd chNN/src && bpy311 animals.py -- ten`; one prop: `bpy311 props.py -- ten1,ten2` then `tools/build.sh NN props`
 - models: `bpy311 tools/sheet.py /tmp/mNN.jpg 6 260 chNN/src/_raw/props/_shots/*.png` → Read it. `@P('ten', elev=46, azim=-10)` / `@A('ten', J, elev=, azim=)` set that snapshot's camera (the same picture is used by `shot('ten',…)` on the board)
 - `cd chNN/src && bpy311 pages.py` · `node tools/autodress.mjs NN write` (pots, ferns, butterflies; empty for savanna, outback, arctic, reef) · `node tools/mkindex.mjs NN` (index.html; again after a new title or `v`)
-- after every world build: `bpy311 tools/qa/solidmap.py -- NN fix`
+- after every world build: `bpy311 tools/qa/solidmap.py -- NN fix` · then the lawn: `bpy311 tools/qa/comat.py fix NN` (no grass through paving, decks, steps) and `bpy311 tools/qa/soico.py NN` (no slivers of grass between a dock and the water)
+- camera and lawn over the whole chapter: `node tools/qa/quay.mjs NN` (must say `nhay 0`) · `node tools/qa/co.mjs NN` (pictures `/tmp/co/chNN`, triangles). On sandy ground keep `density` ≤ .2
 - **pictures: `tools/qa/look.sh NN`** = every beat, contact sheet `/tmp/NN.jpg`, draws, palette. Only some: `tools/qa/look.sh NN "s1b2,s1b3 s3b1"` (space = side by side). Single beats at full size `/tmp/shots/chNN/sXbY.jpg`; `DPR=1.5` in front for detail
 - **play: `tools/qa/playall.sh NN`** = whole chapter by touch (SKIPPED_BY_TAP must never show), sheet `/tmp/play_NN.jpg`: look at the `-after` pictures (did the thing really happen?)
 - parts through one another: `NODE_PATH=/opt/node-tools/node_modules tools/slot.sh timeout 110 node tools/qa/drive.mjs NN` → `/tmp/drive/chNN/`

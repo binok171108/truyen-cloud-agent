@@ -1,6 +1,6 @@
 import sys, os; sys.path.insert(0, '/home/user/book/tools/blender')
 from wild import *
-W = World('/home/user/book/ch05', zones=dict(a=-12.5, b=0, c=12.5), theme='coast', seed=5, path='board', theme_over=dict(ground=['#f0dcae', '#fbecc8', '#dcc494'])); W_init(W)
+W = World('/home/user/book/ch05', zones=dict(a=-12.5, b=0, c=12.5), theme='coast', seed=5, path='board', theme_over=dict(ground=['#f0dcae', '#fbecc8', '#dcc494'], density=.15)); W_init(W)
 CR, BL, TE, RE, YE, OR = '#fffaf0', '#3c80a6', '#458a88', '#e8604c', '#ffc84a', '#f08a4c'
 # ── a · cầu cảng lặn: nhà để bình khí, màn hình máy quay dưới nước
 W.zone('a'); W.water(-40, 4.7, -46, -3.15, y=-.14, shore=.5)

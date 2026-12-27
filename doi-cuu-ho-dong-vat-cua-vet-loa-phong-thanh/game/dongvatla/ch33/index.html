@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Đội Cứu Hộ Động Vật · Chương 33: Thạch sùng đi trên trần nhà</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%A6%9C%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=4" />
-  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1" />
+  <link rel="modulepreload" href="../shared/stage.js?v=7" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
 </head>
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 33 · Thạch sùng đi trên trần nhà</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-expect-kb="1597"><div class="loader-badge">🦎</div><div class="loader-text">Đang mở chương 33: Thạch sùng đi trên trần nhà</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1597"><div class="loader-badge">🦎</div><div class="loader-text">Đang mở chương 33: Thạch sùng đi trên trần nhà</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -30,8 +30,8 @@
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/cunkl.glb=shared/models/cast/v2/cunkl.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/vet.glb=shared/models/cast/v2/vet.glb,../shared/models/props/ca1.glb=shared/models/props/ca1.glb,../shared/models/props/ca2.glb=shared/models/props/ca2.glb,../shared/models/props/ca3.glb=shared/models/props/ca3.glb,../shared/models/props/chim.glb=shared/models/props/chim.glb,../shared/models/props/gia.glb=shared/models/props/gia.glb,../shared/models/props/khan.glb=shared/models/props/khan.glb,../shared/models/props/kinh.glb=shared/models/props/kinh.glb,../shared/models/props/nhom.glb=shared/models/props/nhom.glb,../shared/models/props/thiep.glb=shared/models/props/thiep.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/bacden.glb=ch33/models/cast/bacden.glb,./models/world.glb=ch33/models/world.glb ./late-props.bin|./models/props/gan.glb=ch33/models/props/gan.glb,./models/props/mattuong.glb=ch33/models/props/mattuong.glb,./models/props/muoi.glb=ch33/models/props/muoi.glb,./models/props/nac.glb=ch33/models/props/nac.glb,./models/props/nap.glb=ch33/models/props/nap.glb,./models/props/ngon.glb=ch33/models/props/ngon.glb,./models/props/soi.glb=ch33/models/props/soi.glb,./models/props/suong.glb=ch33/models/props/suong.glb,./models/props/tamkinh.glb=ch33/models/props/tamkinh.glb,./models/props/thachsung.glb=ch33/models/props/thachsung.glb"></script>
   <script type="module">
     import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
-    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.4';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.6';
     import { setup } from '../shared/setup.js?v=1';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

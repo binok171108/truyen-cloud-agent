@@ -1,7 +1,7 @@
 import sys, os; sys.path.insert(0, '/home/user/book/tools/blender')
 from wild import *
 SAND = ['#f3e2b8', '#fdf2d2', '#dccb9c']
-W = World('/home/user/book/ch21', zones=dict(a=-12.5, b=0, c=12.5), theme='coast', seed=21, path='sand', theme_over=dict(ground=SAND)); W_init(W); r = W.rs
+W = World('/home/user/book/ch21', zones=dict(a=-12.5, b=0, c=12.5), theme='coast', seed=21, path='sand', theme_over=dict(ground=SAND, density=.2)); W_init(W); r = W.rs
 over = lambda c, col, m: mix(c, col, np.clip(m, 0, 1))
 CR, BL, TE, CO, YE, MI, DK = '#fffaf0', '#3c80a6', '#2f8f96', '#f0687c', '#ffc84a', '#bfe8d8', '#2f5f80'
 def dai(L_, c0, c1, zone=None, y0=None):   # nhiều lá cỏ biển dẹt trong một tấm lưới: [(x, z, cao, nửa bề rộng, ngả, mặt đất)]

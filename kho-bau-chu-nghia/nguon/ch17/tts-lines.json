@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch17",
+ "title": "Chương 17: Thất Bại Là Mẹ Thành Công",
+ "lines": [
+  {
+   "id": "chunghia-ch17-t1-l1",
+   "goc": "cn17.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười bảy rơi xuống bãi cỏ cuối sân bóng chày."
+  },
+  {
+   "id": "chunghia-ch17-t1-l2",
+   "goc": "cn17.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí thả diều hồng. Diều bay lên một chút rồi rơi xuống cỏ."
+  },
+  {
+   "id": "chunghia-ch17-t1-l3",
+   "goc": "cn17.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lại rơi nữa rồi! Tớ thả diều dở quá!"
+  },
+  {
+   "id": "chunghia-ch17-t1-l4",
+   "goc": "cn17.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cậu mới thử hai lần thôi mà. Đừng bỏ vội."
+  },
+  {
+   "id": "chunghia-ch17-t1-l5",
+   "goc": "cn17.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm dưới đuôi diều kìa!"
+  },
+  {
+   "id": "chunghia-ch17-t1-l6",
+   "goc": "cn17.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xem diều giúp Tí nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t1-c1",
+   "goc": "cn17.t1.c1",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Diều của tớ đó!"
+  },
+  {
+   "id": "chunghia-ch17-t1-c2",
+   "goc": "cn17.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cuộn dây trắng đỏ xinh quá."
+  },
+  {
+   "id": "chunghia-ch17-t2-l1",
+   "goc": "cn17.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nhặt diều lên và nhìn thật kỹ."
+  },
+  {
+   "id": "chunghia-ch17-t2-l2",
+   "goc": "cn17.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ buồn quá. Tớ không thả nữa đâu."
+  },
+  {
+   "id": "chunghia-ch17-t2-l3",
+   "goc": "cn17.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Diều rơi là chuyện thường. Mình tìm xem sai ở đâu nhé."
+  },
+  {
+   "id": "chunghia-ch17-t2-l4",
+   "goc": "cn17.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Tìm chỗ sai trên diều nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t2-l5",
+   "goc": "cn17.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhìn kỹ đuôi diều và sợi dây đi!"
+  },
+  {
+   "id": "chunghia-ch17-t2-l6",
+   "goc": "cn17.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm tìm giúp Tí nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t2-c1",
+   "goc": "cn17.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch17-t2-c2",
+   "goc": "cn17.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ không thả nữa..."
+  },
+  {
+   "id": "chunghia-ch17-t3-l1",
+   "goc": "cn17.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Diều hồng nằm trên cỏ. Có hai chỗ chưa ổn đó."
+  },
+  {
+   "id": "chunghia-ch17-t3-l2",
+   "goc": "cn17.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chạm vào chỗ sai, diều tự sửa."
+  },
+  {
+   "id": "chunghia-ch17-t3-v1-start",
+   "goc": "cn17.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào chỗ chưa ổn của diều nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t3-v1-wrong",
+   "goc": "cn17.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỗ này ổn rồi. Thử chỗ khác nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t3-v1-hint",
+   "goc": "cn17.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhìn đuôi diều và sợi dây."
+  },
+  {
+   "id": "chunghia-ch17-t3-v1-done",
+   "goc": "cn17.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Diều đã sửa xong!"
+  },
+  {
+   "id": "chunghia-ch17-t3-l3",
+   "goc": "cn17.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đuôi diều dài ra, dây buộc thẳng lại. Diều bay vút lên cao!"
+  },
+  {
+   "id": "chunghia-ch17-t3-l4",
+   "goc": "cn17.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một hạt giống rơi xuống cỏ, sáng lên."
+  },
+  {
+   "id": "chunghia-ch17-t3-l5",
+   "goc": "cn17.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bay rồi! Diều bay rồi!"
+  },
+  {
+   "id": "chunghia-ch17-t3-l6",
+   "goc": "cn17.t3.l6",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Sai rồi sửa là bay được đó!"
+  },
+  {
+   "id": "chunghia-ch17-t3-c1",
+   "goc": "cn17.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Diều bay cao quá!"
+  },
+  {
+   "id": "chunghia-ch17-t3-c2",
+   "goc": "cn17.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch17-t4-l1",
+   "goc": "cn17.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Thất bại là mẹ thành công. Sai thì sửa, lần sau sẽ tốt hơn."
+  },
+  {
+   "id": "chunghia-ch17-t4-l2",
+   "goc": "cn17.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hóa ra diều rơi là để tớ biết chỗ cần sửa!"
+  },
+  {
+   "id": "chunghia-ch17-t4-l3",
+   "goc": "cn17.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đúng thế. Làm sai không sao, cứ sửa rồi làm lại."
+  },
+  {
+   "id": "chunghia-ch17-t4-l4",
+   "goc": "cn17.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hôm qua cháu làm đổ nước, cháu lau rồi rót lại ạ."
+  },
+  {
+   "id": "chunghia-ch17-t4-l5",
+   "goc": "cn17.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm nói câu thần kỳ đi!"
+  },
+  {
+   "id": "chunghia-ch17-t4-l6",
+   "goc": "cn17.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử lại nhé! Cháu hứa sẽ nói thế ạ."
+  },
+  {
+   "id": "chunghia-ch17-t4-c1",
+   "goc": "cn17.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Diều nhắc cháu: sai thì sửa."
+  },
+  {
+   "id": "chunghia-ch17-t4-c2",
+   "goc": "cn17.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mình thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t5-l1",
+   "goc": "cn17.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch17-t5-v1-start",
+   "goc": "cn17.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch17-t5-v1-wrong",
+   "goc": "cn17.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch17-t5-v1-hint",
+   "goc": "cn17.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Sai rồi sửa, sẽ được gì?"
+  },
+  {
+   "id": "chunghia-ch17-t5-v1-done",
+   "goc": "cn17.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch17-t5-l2",
+   "goc": "cn17.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch17-t5-l3",
+   "goc": "cn17.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch17-t5-l4",
+   "goc": "cn17.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười bảy mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch17-t5-l5",
+   "goc": "cn17.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười bảy hạt đã về. Còn mười ba hạt nữa."
+  },
+  {
+   "id": "chunghia-ch17-t5-l6",
+   "goc": "cn17.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm không sợ sai, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch17-t5-l7",
+   "goc": "cn17.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới đảo Nghỉ Ngơi."
+  },
+  {
+   "id": "chunghia-ch17-q1-cauHoi",
+   "goc": "cn17.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Diều rơi rồi, Tí nên làm gì?"
+  },
+  {
+   "id": "chunghia-ch17-q1-khen",
+   "goc": "cn17.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Sai thì sửa."
+  },
+  {
+   "id": "chunghia-ch17-q1-goiY",
+   "goc": "cn17.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây khuyên gì?"
+  },
+  {
+   "id": "chunghia-ch17-q1-lc1",
+   "goc": "cn17.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tìm lỗi rồi sửa"
+  },
+  {
+   "id": "chunghia-ch17-q1-lc2",
+   "goc": "cn17.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ luôn"
+  },
+  {
+   "id": "chunghia-ch17-q1-lc3",
+   "goc": "cn17.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giận diều"
+  },
+  {
+   "id": "chunghia-ch17-q2-cauHoi",
+   "goc": "cn17.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm sai thì Cốm nói gì?"
+  },
+  {
+   "id": "chunghia-ch17-q2-khen",
+   "goc": "cn17.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch17-q2-goiY",
+   "goc": "cn17.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dạy câu gì?"
+  },
+  {
+   "id": "chunghia-ch17-q2-lc1",
+   "goc": "cn17.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mình thử lại nhé"
+  },
+  {
+   "id": "chunghia-ch17-q2-lc2",
+   "goc": "cn17.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chán quá"
+  },
+  {
+   "id": "chunghia-ch17-q2-lc3",
+   "goc": "cn17.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thôi bỏ"
+  },
+  {
+   "id": "chunghia-ch17-ket",
+   "goc": "cn17.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Thất bại là mẹ thành công!"
+  },
+  {
+   "id": "chunghia-ch17-t5-c1",
+   "goc": "cn17.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười bảy lá."
+  },
+  {
+   "id": "chunghia-ch17-t5-c2",
+   "goc": "cn17.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười bảy hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch17-t5-c3",
+   "goc": "cn17.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười ba hạt nữa!"
+  }
+ ]
+}

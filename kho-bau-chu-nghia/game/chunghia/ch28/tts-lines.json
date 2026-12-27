@@ -1,0 +1,542 @@
+{
+ "chapter": "chunghia-ch28",
+ "title": "Chương 28: Lạt Mềm Buộc Chặt",
+ "lines": [
+  {
+   "id": "chunghia-ch28-t1-l1",
+   "goc": "cn28.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi tám rơi xuống bên cầu gỗ nhỏ bắc qua kênh."
+  },
+  {
+   "id": "chunghia-ch28-t1-l2",
+   "goc": "cn28.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghé đứng trước cầu, lắc đầu, chưa muốn qua."
+  },
+  {
+   "id": "chunghia-ch28-t1-l3",
+   "goc": "cn28.t1.l3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Đi mau lên, Nghé! Tớ kéo mạnh cho mà xem!"
+  },
+  {
+   "id": "chunghia-ch28-t1-l4",
+   "goc": "cn28.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp càng kéo, Nghé càng đứng yên, mắt nhìn bãi cỏ bên kia."
+  },
+  {
+   "id": "chunghia-ch28-t1-l5",
+   "goc": "cn28.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo mạnh thì Nghé đứng lại thôi!"
+  },
+  {
+   "id": "chunghia-ch28-t1-l6",
+   "goc": "cn28.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình nói nhẹ nhàng thử nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t1-c1",
+   "goc": "cn28.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghé đứng yên kìa."
+  },
+  {
+   "id": "chunghia-ch28-t1-c2",
+   "goc": "cn28.t1.c2",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cầu gỗ nhỏ thôi mà."
+  },
+  {
+   "id": "chunghia-ch28-t2-l1",
+   "goc": "cn28.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghé lắc đầu, nhìn bó cỏ xanh nằm cạnh bờ."
+  },
+  {
+   "id": "chunghia-ch28-t2-l2",
+   "goc": "cn28.t2.l2",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ la to Nghé cũng không nghe. Giờ làm sao?"
+  },
+  {
+   "id": "chunghia-ch28-t2-l3",
+   "goc": "cn28.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn lời nói đúng nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t2-l4",
+   "goc": "cn28.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có ba lời nói. Chọn lời mềm mỏng nhất!"
+  },
+  {
+   "id": "chunghia-ch28-t3-v1-start",
+   "goc": "cn28.t3.v1.start",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn lời nói nhẹ nhàng nhất nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t3-v1-wrong",
+   "goc": "cn28.t3.v1.wrong",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lời này chưa dịu. Thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t3-v1-hint",
+   "goc": "cn28.t3.v1.hint",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lời nói nào nghe dễ chịu?"
+  },
+  {
+   "id": "chunghia-ch28-t3-v1-done",
+   "goc": "cn28.t3.v1.done",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lời nói dịu dàng quá!"
+  },
+  {
+   "id": "chunghia-ch28-t2-l5",
+   "goc": "cn28.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm chọn lời dịu dàng!"
+  },
+  {
+   "id": "chunghia-ch28-t2-l6",
+   "goc": "cn28.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống nằm gần cầu, chờ Cốm."
+  },
+  {
+   "id": "chunghia-ch28-t2-c1",
+   "goc": "cn28.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch28-t2-c2",
+   "goc": "cn28.t2.c2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghé nhìn cỏ kìa."
+  },
+  {
+   "id": "chunghia-ch28-t3-l1",
+   "goc": "cn28.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nói: Nghé ơi, qua cầu ăn cỏ xanh nhé. Giọng thật dịu."
+  },
+  {
+   "id": "chunghia-ch28-t3-l2",
+   "goc": "cn28.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt từng bó cỏ dọc cây cầu cho Nghé đi theo."
+  },
+  {
+   "id": "chunghia-ch28-t3-v2-start",
+   "goc": "cn28.t3.v2.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo bó cỏ dọc cây cầu nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t3-v2-wrong",
+   "goc": "cn28.t3.v2.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đặt cỏ dọc theo cầu nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t3-v2-hint",
+   "goc": "cn28.t3.v2.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo cỏ tới đường trên cầu."
+  },
+  {
+   "id": "chunghia-ch28-t3-v2-done",
+   "goc": "cn28.t3.v2.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghé qua cầu rồi!"
+  },
+  {
+   "id": "chunghia-ch28-t3-l3",
+   "goc": "cn28.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghé bước từng bước nhẹ, qua cầu an toàn rồi nhai cỏ."
+  },
+  {
+   "id": "chunghia-ch28-t3-l4",
+   "goc": "cn28.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bên cầu sáng lên."
+  },
+  {
+   "id": "chunghia-ch28-t3-l5",
+   "goc": "cn28.t3.l5",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Lạ ghê! Nói nhẹ mà Nghé nghe thật!"
+  },
+  {
+   "id": "chunghia-ch28-t3-l6",
+   "goc": "cn28.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lạt mềm buộc chặt đó, Bắp!"
+  },
+  {
+   "id": "chunghia-ch28-t3-c1",
+   "goc": "cn28.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghé qua cầu rồi."
+  },
+  {
+   "id": "chunghia-ch28-t3-c2",
+   "goc": "cn28.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch28-t4-l1",
+   "goc": "cn28.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Lạt mềm buộc chặt. Nói nhẹ nhàng thì dễ được nghe hơn."
+  },
+  {
+   "id": "chunghia-ch28-t4-l2",
+   "goc": "cn28.t4.l2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ quát to mà Nghé chẳng đi. Tớ hiểu rồi."
+  },
+  {
+   "id": "chunghia-ch28-t4-l3",
+   "goc": "cn28.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Khi nhờ bạn việc gì, cháu hãy nói nhẹ và nói lời cảm ơn."
+  },
+  {
+   "id": "chunghia-ch28-t4-l4",
+   "goc": "cn28.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu sẽ nói: Bạn giúp mình nhé, cảm ơn bạn!"
+  },
+  {
+   "id": "chunghia-ch28-t4-l5",
+   "goc": "cn28.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhẹ nhàng, ai cũng muốn giúp!"
+  },
+  {
+   "id": "chunghia-ch28-t4-l6",
+   "goc": "cn28.t4.l6",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Từ nay tớ nói nhẹ nhàng hơn!"
+  },
+  {
+   "id": "chunghia-ch28-t4-c1",
+   "goc": "cn28.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Nói nhẹ, ai cũng nghe."
+  },
+  {
+   "id": "chunghia-ch28-t4-c2",
+   "goc": "cn28.t4.c2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Nhờ bạn nhẹ nhàng!"
+  },
+  {
+   "id": "chunghia-ch28-t5-l1",
+   "goc": "cn28.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch28-t5-v1-start",
+   "goc": "cn28.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch28-t5-v1-wrong",
+   "goc": "cn28.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch28-t5-v1-hint",
+   "goc": "cn28.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Lạt thế nào thì buộc được chặt?"
+  },
+  {
+   "id": "chunghia-ch28-t5-v1-done",
+   "goc": "cn28.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch28-t5-l2",
+   "goc": "cn28.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch28-t5-l3",
+   "goc": "cn28.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch28-t5-l4",
+   "goc": "cn28.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi tám mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch28-t5-l5",
+   "goc": "cn28.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi tám hạt đã về. Còn hai hạt nữa."
+  },
+  {
+   "id": "chunghia-ch28-t5-l6",
+   "goc": "cn28.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm nói nhẹ nhàng, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch28-t5-l7",
+   "goc": "cn28.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới đỉnh núi sau trường, nơi có sân đá."
+  },
+  {
+   "id": "chunghia-ch28-q1-cauHoi",
+   "goc": "cn28.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghé chưa muốn qua cầu, nên làm gì?"
+  },
+  {
+   "id": "chunghia-ch28-q1-khen",
+   "goc": "cn28.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch28-q1-goiY",
+   "goc": "cn28.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt gì dẫn Nghé?"
+  },
+  {
+   "id": "chunghia-ch28-q1-lc1",
+   "goc": "cn28.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói nhẹ nhàng"
+  },
+  {
+   "id": "chunghia-ch28-q1-lc2",
+   "goc": "cn28.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kéo mạnh"
+  },
+  {
+   "id": "chunghia-ch28-q1-lc3",
+   "goc": "cn28.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quát to"
+  },
+  {
+   "id": "chunghia-ch28-q2-cauHoi",
+   "goc": "cn28.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ bạn, Cốm nói thế nào?"
+  },
+  {
+   "id": "chunghia-ch28-q2-khen",
+   "goc": "cn28.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch28-q2-goiY",
+   "goc": "cn28.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dặn gì?"
+  },
+  {
+   "id": "chunghia-ch28-q2-lc1",
+   "goc": "cn28.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhẹ và cảm ơn"
+  },
+  {
+   "id": "chunghia-ch28-q2-lc2",
+   "goc": "cn28.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quát to"
+  },
+  {
+   "id": "chunghia-ch28-q2-lc3",
+   "goc": "cn28.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không nói"
+  },
+  {
+   "id": "chunghia-ch28-ket",
+   "goc": "cn28.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Lạt mềm buộc chặt!"
+  },
+  {
+   "id": "chunghia-ch28-t5-c1",
+   "goc": "cn28.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi tám lá."
+  },
+  {
+   "id": "chunghia-ch28-t5-c2",
+   "goc": "cn28.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi tám hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch28-t5-c3",
+   "goc": "cn28.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

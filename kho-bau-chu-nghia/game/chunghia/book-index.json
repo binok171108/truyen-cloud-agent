@@ -1,0 +1,308 @@
+{
+ "book": "chunghia",
+ "title": "Cốm và Kho Báu Chữ Nghĩa",
+ "count": 30,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "cn01",
+   "title": "Ếch Ngồi Đáy Giếng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "cn02",
+   "title": "Có Công Mài Sắt, Có Ngày Nên Kim",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "cn03",
+   "title": "Nước Đến Chân Mới Nhảy",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "cn04",
+   "title": "Đẽo Cày Giữa Đường",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "cn05",
+   "title": "Đi Một Ngày Đàng, Học Một Sàng Khôn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "cn06",
+   "title": "Một Cây Làm Chẳng Nên Non",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "cn07",
+   "title": "Uống Nước Nhớ Nguồn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "cn08",
+   "title": "Học Thầy Không Tày Học Bạn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "cn09",
+   "title": "Lửa Thử Vàng, Gian Nan Thử Sức",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "cn10",
+   "title": "Cái Khó Ló Cái Khôn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "cn11",
+   "title": "Gần Mực Thì Đen, Gần Đèn Thì Sáng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "cn12",
+   "title": "Ăn Quả Nhớ Kẻ Trồng Cây",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "cn13",
+   "title": "Tốt Gỗ Hơn Tốt Nước Sơn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "cn14",
+   "title": "Lời Nói Chẳng Mất Tiền Mua",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "cn15",
+   "title": "Đứng Núi Này Trông Núi Nọ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "cn16",
+   "title": "Há Miệng Chờ Sung",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "cn17",
+   "title": "Thất Bại Là Mẹ Thành Công",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "old": "cn18",
+   "title": "Kiến Tha Lâu Cũng Đầy Tổ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "old": "cn19",
+   "title": "Tay Làm Hàm Nhai",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "old": "cn20",
+   "title": "Khéo Ăn Thì No, Khéo Co Thì Ấm",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "old": "cn21",
+   "title": "Lá Lành Đùm Lá Rách",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "old": "cn22",
+   "title": "Chậm Mà Chắc",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "old": "cn23",
+   "title": "Trăm Nghe Không Bằng Một Thấy",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "old": "cn24",
+   "title": "Đói Cho Sạch, Rách Cho Thơm",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "old": "cn25",
+   "title": "Mất Bò Mới Lo Làm Chuồng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "old": "cn26",
+   "title": "Ngựa Quen Đường Cũ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "old": "cn27",
+   "title": "Vẽ Đường Cho Hươu Chạy",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "old": "cn28",
+   "title": "Lạt Mềm Buộc Chặt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "old": "cn29",
+   "title": "Học Ăn, Học Nói, Học Gói, Học Mở",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "old": "cn30",
+   "title": "Có Chí Thì Nên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  }
+ ]
+}

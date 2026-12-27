@@ -1,0 +1,76 @@
+// Chương 2 · Có Công Mài Sắt, Có Ngày Nên Kim.  a: sân trường làng (x -12) · b: nhà mát dưới cây phượng (x 0) · c: vườn trường (x 12)
+import { trang5, dov5 } from '../shared/khuon.js';
+import { SACH } from './sach.js';
+const A = -12, B = 0, C = 12, DA = [A - 1.15, 0.347, -1.02], HAT = { at: 'damai', d: [0.27, 0.075, 0.02] };
+const chi = (id, at, noi_ = true) => ['pose', id, 'pointAt', at, noi_];
+export const CHAPTER_SCRIPT = {
+  n: 2, id: 'chunghia-ch02', v: 1, icon: '🪡',
+  cast: ['bacu', 'ti'],
+  props: {
+    ...dov5(SACH, { zone: 'c' }),
+    sat: { zone: 'a', at: { at: 'damai', d: [0, 0.048, 0] }, rot: [0, 0, 0], off: ['nhon', 'kim'] },
+    hat: { at: HAT, rot: [0, 0, -18], hold: { socket: 'FRONT', offset: [0, 0.05, 0.2] } },
+    vo: { zone: 'a', at: { at: 'banti', d: [-0.16, 0, 0.06] }, rot: [0, 6, 0], off: ['dong1', 'dong2', 'dong3'] },
+    but: { zone: 'a', at: { at: 'banti', d: [0.12, 0.012, 0.16] }, rot: [90, 60, 0] },
+  },
+  dress: [],
+  scenes: [
+    { zone: 'a', light: 'morning', title: 'Sân trường của Tí',
+      camera: { target: [A + 0.1, 1.08, -1.1], yaw: 0, pitch: 5, dist: 5.6, fov: 41 }, close: { target: [A - 1.0, 0.78, -1.0], yaw: 3, pitch: 7, dist: 3.1, fov: 41 },
+      startActors: { com: { x: A + 0.05, z: -0.42, yaw: 215 }, bacu: { x: A - 1.18, z: -1.62, yaw: 5 }, sao: { x: A + 0.42, y: 1.35, z: -1.35, yaw: -20 }, ti: { x: A + 2.02, z: -2.13, yaw: -8 }, butlong: { x: A + 0.95, y: 1.15, z: -1.75, yaw: -15 } },
+      cham: [{ goc: 't1.c1', at: 'bacu', d: [0, 0.62, 0], tu: 3 }, { goc: 't1.c2', at: 'damai', d: [-0.42, 0.12, 0.1], tu: 1 }, { goc: 't1.c3', at: 'sao', d: [0, 0.3, 0] }],
+      beats: [
+        { goc: 't1.l1', do: [['show', 'hat'], ['put', 'hat', [A + 2.6, 3.4, -2.2], [0, 0, 0], 0, 0], ['delay', 400, ['put', 'hat', HAT, [0, 0, -18], 2300, 0.5]], ['delay', 400, ['emit', 'sparkle', 'hat', { ms: 2300, rate: 14, area: [0.05, 0.05, 0.05] }]], ['delay', 2750, ['fx', HAT]], ['pose', 'com', 'gasp', DA.filter((_, i) => i !== 1)], ['pose', 'bacu', 'bendPull', [A - 1.1, 0.4]]] },
+        { goc: 't1.l2', focus: { target: [A - 1.12, 0.72, -1.1], yaw: 2, pitch: 8, dist: 2.7, fov: 40 }, do: [...mai(6, 420), ['pose', 'bacu', 'bendPull', [A - 1.1, 0.4]]] },
+        { goc: 't1.l3', focus: { target: [A - 0.62, 0.72, -0.95], yaw: -4, pitch: 6, dist: 2.7, fov: 40 }, do: [['walk', 'com', [A - 0.32, -0.98], [A - 0.9, -0.2], 1.2], ['delay', 900, ['pose', 'com', 'pointAt', [A - 0.75, 0.2], true]], ['delay', 600, ['pose', 'bacu', 'idle', 'com']]] },
+        { goc: 't1.l4', focus: { target: [A - 1.05, 0.86, -1.25], yaw: 5, pitch: 5, dist: 2.35, fov: 40 }, do: [['pose', 'bacu', 'holdShow', [A - 0.7, 1.0], true], ['delay', 1300, ['pose', 'bacu', 'wave', [A - 0.7, 1.0], true]], ['face', 'com', 'bacu']] },
+        { goc: 't1.l5', focus: { target: [A - 0.55, 0.74, -0.95], yaw: -4, pitch: 6, dist: 2.5, fov: 40 }, do: [['pose', 'com', 'gasp', [A + 0.1, 1.8], true], ['delay', 1700, ['pose', 'com', 'pointAt', [A - 0.8, 0.3], true]]] },
+        { goc: 't1.l6', focus: { target: [A - 1.0, 0.84, -1.2], yaw: 4, pitch: 6, dist: 2.6, fov: 40 }, do: [['pose', 'bacu', 'pointAt', [A - 0.9, 1.4], true], ['delay', 1500, ['pose', 'bacu', 'bendPull', [A - 1.0, 0.8], true]], ...mai(3, 420, 1500), ['pose', 'com', 'idle', [A - 0.7, 0.8]], ['delay', 600, ['pose', 'sao', 'cheer', [A, 2]]]] },
+      ] },
+    { zone: 'a', light: 'day', title: 'Bàn học dưới giàn hoa giấy',
+      camera: { target: [A + 1.35, 0.98, -1.2], yaw: 0, pitch: 5, dist: 4.7, fov: 41 }, close: { target: [A + 1.9, 0.86, -1.5], yaw: 0, pitch: 6, dist: 3.0, fov: 41 }, travelMs: 2600,
+      startActors: { com: { x: A + 0.66, z: -1.42, yaw: 62 }, ti: { x: A + 2.02, z: -2.13, yaw: -8 }, sao: { x: A + 1.05, y: 1.5, z: -1.35, yaw: 15 }, butlong: { x: A + 0.25, y: 1.12, z: -1.95, yaw: 20 }, bacu: { x: A - 1.18, z: -1.62, yaw: 5 } },
+      setup: [['put', 'hat', HAT, [0, 0, -18], 0, 0]],
+      cham: [{ goc: 't2.c1', at: 'ti', d: [0, 0.42, 0], tu: 0, den: 2 }, { goc: 't2.c2', at: 'butlong', d: [0, 0.42, 0] }, { goc: 't2.c3', at: 'sao', d: [0, 0.3, 0], tu: 2 }],
+      beats: [
+        { goc: 't2.l1', focus: { target: [A + 1.95, 0.84, -1.5], yaw: 0, pitch: 7, dist: 2.9, fov: 40 }, do: [['pose', 'ti', 'idle', [A + 1.8, 0.6]], ['delay', 1300, ['pose', 'ti', 'bendPull', [A + 1.8, 0.6]]], ['face', 'com', 'ti']] },
+        { goc: 't2.l2', focus: { target: [A + 1.95, 0.82, -1.6], yaw: -3, pitch: 9, dist: 2.3, fov: 40 }, do: [['pose', 'ti', 'gasp', [A + 1.6, 1.2], true], ['delay', 1500, ['turn', 'vo', [0, 16, 0], 260]], ['delay', 1500, ['pose', 'ti', 'pointAt', [A + 1.8, 0.2], true]]] },
+        { goc: 't2.l3', focus: { target: [A + 1.2, 1.0, -1.15], yaw: 3, pitch: 5, dist: 2.7, fov: 40 }, do: [['pose', 'sao', 'pointAt', [A + 0.2, 1.4], true], ['delay', 1700, ['pose', 'sao', 'wave', [A + 1.2, 2.2], true]], ['pose', 'com', 'idle', [A + 0.3, 1.0]], ['pose', 'ti', 'idle', [A + 1.0, 0.6]]] },
+        { goc: 't2.l4', focus: { target: [A - 0.55, 0.86, -1.0], yaw: 4, pitch: 7, dist: 3.0, fov: 40 }, do: [['fly', 'butlong', [A - 0.42, 0.86, -0.75], [A - 0.75, 0.6], 1.9], ['delay', 1100, ['pose', 'butlong', 'pointAt', [A - 0.7, 0.4], true]], ['delay', 600, ['glow', 'hat', 0.6, 700, 0]], ['delay', 900, ['emit', 'sparkle', 'hat', { ms: 2200, rate: 9, area: [0.06, 0.06, 0.03] }]], ['walk', 'com', [A - 0.3, -0.98], [A - 0.95, -0.3], 1.6]] },
+        { goc: 't2.l5', focus: { target: [A - 0.95, 0.84, -1.2], yaw: 4, pitch: 6, dist: 2.7, fov: 40 }, do: [['pose', 'bacu', 'holdShow', [A - 0.7, 1.2], true], ['delay', 1800, ['pose', 'bacu', 'pointAt', [A - 0.8, 0.6], true]], ['fly', 'butlong', [A + 0.3, 1.18, -1.95], [A - 0.2, 1.5]], ['face', 'com', 'bacu']] },
+        { goc: 't2.l6', focus: { target: [A - 0.5, 0.74, -0.95], yaw: -4, pitch: 6, dist: 2.6, fov: 40 }, do: [['pose', 'com', 'cheer', [A + 0.05, 1.9], true], ['delay', 1300, ['pose', 'com', 'reachTouch', [A - 0.8, 0.1], true]], ['pose', 'bacu', 'clap', [A - 0.6, 1.2]]] },
+      ] },
+    { zone: 'a', light: 'day', title: 'Mài sắt trên đá',
+      camera: { target: [A - 0.6, 1.02, -1.0], yaw: 0, pitch: 4, dist: 4.2, fov: 41 }, close: { target: [A - 0.95, 0.76, -1.0], yaw: 0, pitch: 8, dist: 2.9, fov: 41 }, travelMs: 1800,
+      startActors: { com: { x: A - 0.32, z: -0.98, yaw: 262 }, bacu: { x: A - 1.18, z: -1.62, yaw: 5 }, sao: { x: A - 0.1, y: 1.36, z: -1.55, yaw: -10 }, butlong: { x: A - 2.15, y: 0.98, z: -1.05, yaw: 25 }, ti: { x: A + 2.02, z: -2.13, yaw: -8 } },
+      setup: [['put', 'hat', HAT, [0, 0, -18], 0, 0]],
+      cham: [{ goc: 't3.c1', at: 'bacu', d: [0, 0.62, 0], tu: 3 }, { goc: 't3.c2', at: 'damai', d: [-0.42, 0.12, 0.1], tu: 2 }, { goc: 't3.c3', at: 'sao', d: [0, 0.3, 0], tu: 4, pose: 'cheer' }],
+      beats: [
+        { goc: 't3.l1', do: [['pose', 'com', 'reachTouch', [A - 1.0, -0.9]], ...mai(2, 520, 1000)] },
+        { goc: 't3.l2', do: [['pose', 'com', 'bendPull', [A - 1.0, -0.9]]],
+          interactive: { type: 'swipe', goc: 't3.v1', strokes: 12, at: { at: 'damai', d: [0, 0.06, 0.05] }, size: 210, focus: { target: [A - 0.98, 0.66, -1.0], yaw: 0, pitch: 11, dist: 2.35, fov: 40 },
+            drive: [['size', 'sat/to', [1, 0.30, 0.30]], ['size', 'sat/nhon', [1, 0.42, 0.42], [1, 1.35, 1.35]]],
+            each: [['emit', 'sparks', { at: 'damai', d: [0.1, 0.05, 0.05] }, { n: 5 }], ['move', 'sat', [0.075, 0, 0], 90], ['delay', 95, ['move', 'sat', [0, 0, 0], 90, [0.075, 0, 0]]]], steps: [{ at: 0.45, do: [['show', 'sat/nhon'], ['hide', 'sat/to']] }],
+            onDone: [['hide', 'sat/to'], ['hide', 'sat/nhon'], ['show', 'sat/kim'], ['size', 'sat/kim', 1, 420, 0.5], ['fx', { at: 'damai', d: [0.1, 0.1, 0.05] }], ['put', 'hat', { at: 'damai', d: [0.33, 0.065, 0.02] }, [0, 0, -18], 300, 0.06], ['pose', 'com', 'cheer', [A - 0.5, 1.6]], ['pose', 'bacu', 'clap', [A - 0.7, 1.4]]] } },
+        { goc: 't3.l3', focus: { target: [A - 1.0, 0.56, -1.0], yaw: 0, pitch: 12, dist: 1.75, fov: 40 }, do: [['hide', 'sat/to'], ['hide', 'sat/nhon'], ['show', 'sat/kim'], ['size', 'sat/kim', 1, 0], ['glow', 'sat/kim', 0.35, 900, 0], ['emit', 'sparkle', { at: 'damai', d: [0.12, 0.06, 0.05] }, { ms: 2300, rate: 9, area: [0.2, 0.03, 0.02] }]] },
+        { goc: 't3.l4', focus: { target: [A - 0.85, 0.86, -1.2], yaw: 2, pitch: 6, dist: 2.6, fov: 40 }, do: [['pose', 'bacu', 'clap', [A - 0.7, 1.4], true], ['delay', 1300, ['pose', 'bacu', 'holdShow', [A - 0.7, 1.4], true]], ['pose', 'com', 'idle', [A - 0.7, 0.6]]] },
+        { goc: 't3.l5', focus: { target: [A - 0.78, 0.6, -1.0], yaw: 0, pitch: 10, dist: 1.7, fov: 40 }, do: [['glow', 'hat', 0.8, 900, 0], ['fx', 'hat'], ['emit', 'light', 'hat', { ms: 2000, rate: 6, area: [0.08, 0.06, 0.04] }], ['delay', 900, ['put', 'hat', { at: 'damai', d: [0.36, 0.17, 0.05] }, [0, 0, 0], 900, 0.03]]] },
+        { goc: 't3.l6', focus: { target: [A - 0.35, 1.0, -1.2], yaw: 0, pitch: 5, dist: 2.7, fov: 40 }, do: [['pose', 'sao', 'cheer', [A - 0.1, 2.2], true], ['pose', 'com', 'cheer', [A - 0.1, 1.8]], ['put', 'hat', { at: 'com', d: [-0.02, -0.12, 0.26] }, [0, 0, 0], 900, 0.25], ['delay', 950, ['hold', 'com', 'hat']], ['delay', 960, ['pose', 'com', 'holdShow', [A - 0.1, 1.8]]]] },
+      ] },
+    { zone: 'b', light: 'golden', title: 'Việc nhỏ mỗi ngày',
+      camera: { target: [B + 0.1, 1.12, -1.6], yaw: 0, pitch: 5, dist: 5.2, fov: 41 }, close: { target: [B + 0.05, 0.92, -1.5], yaw: 0, pitch: 6, dist: 3.4, fov: 41 }, travelMs: 5400,
+      startActors: { bacu: { x: B + 0.55, z: -2.2, yaw: -10 }, com: { x: B + 1.2, z: -1.8, yaw: -38 }, ti: { x: B - 0.32, z: -2.3, yaw: 8 }, sao: { x: B - 1.35, y: 1.25, z: -1.25, yaw: 25 }, butlong: { x: B + 1.82, y: 1.12, z: -0.72, yaw: -25 } },
+      setup: [['put', 'vo', { at: 'banhien', d: [0.02, 0, 0.02] }, [0, 8, 0], 0, 0], ['put', 'but', { at: 'banhien', d: [0.32, 0.012, 0.08] }, [90, 60, 0], 0, 0], ['hide', 'hat'], ['hide', 'sat/to'], ['hide', 'sat/nhon'], ['show', 'sat/kim']],
+      cham: [{ goc: 't4.c1', at: 'bacu', d: [0, 0.62, 0], tu: 0 }, { goc: 't4.c2', at: 'butlong', d: [0, 0.42, 0], tu: 1 }, { goc: 't4.c3', at: 'sao', d: [0, 0.3, 0], tu: 4 }],
+      beats: [
+        { goc: 't4.l1', focus: { target: [B + 0.45, 1.0, -1.7], yaw: -2, pitch: 5, dist: 3.4, fov: 40 }, do: [['pose', 'bacu', 'holdShow', [B + 0.5, 1.4], true], ['delay', 1900, ['pose', 'bacu', 'pointAt', [B - 0.2, 0.6], true]], ['face', 'com', 'bacu'], ['face', 'ti', 'bacu']] },
+        { goc: 't4.l2', focus: { target: [B - 0.45, 0.92, -1.9], yaw: 3, pitch: 7, dist: 2.6, fov: 40 }, do: [['pose', 'ti', 'pointAt', [B - 0.3, 1.2], true], ['delay', 1500, ['pose', 'ti', 'holdShow', [B + 0.1, 1.2], true]]] },
+        { goc: 't4.l3', focus: { target: [B + 0.5, 1.02, -1.7], yaw: -4, pitch: 5, dist: 2.9, fov: 40 }, do: [['pose', 'bacu', 'clap', [B + 0.2, 1.2], true], ['delay', 1500, ['pose', 'bacu', 'wave', [B + 0.2, 1.2], true]], ['pose', 'ti', 'cheer', [B + 0.4, 0.6]]] },
+        { goc: 't4.l4', focus: { target: [B + 1.0, 0.84, -1.2], yaw: -6, pitch: 5, dist: 2.7, fov: 40 }, do: [['pose', 'com', 'cheer', [B + 1.0, 1.6], true], ['delay', 1200, ['pose', 'com', 'clap', [B + 0.8, 1.2]]]] },
+        { goc: 't4.l5', focus: { target: [B - 0.8, 1.05, -1.6], yaw: 5, pitch: 6, dist: 3.0, fov: 40 }, do: [['pose', 'sao', 'pointAt', [B - 0.9, 0.4], true], ['delay', 1300, ['pose', 'sao', 'cheer', [B - 0.7, 1.6], true]], ['pose', 'ti', 'idle', [B - 0.6, 0.6]]] },
+        { goc: 't4.l6', focus: { target: [B - 0.75, 0.74, -2.2], yaw: 4, pitch: 15, dist: 1.9, fov: 40 }, do: [['pose', 'ti', 'reachTouch', [B - 0.8, -2.3], true], ['put', 'but', { at: 'banhien', d: [0.05, 0.04, -0.05] }, [-20, 0, -24], 500, 0.1], ...[1, 2].map((k) => ['delay', 500 + (k - 1) * 100, ['show', `vo/dong${k}`]]).slice(0, 1), ['delay', 520, ['size', 'vo/dong1', [1, 1, 1], 1700, [0.05, 1, 1]]], ['delay', 520, ['put', 'but', { at: 'banhien', d: [0.17, 0.04, -0.05] }, [-20, 0, -24], 1700, 0]]] },
+      ] },
+    trang5(SACH, { zone: 'c', x: C + 1.05, light: 'dusk', travelMs: 5200, ban: { ti: { x: -1.72, z: -1.22, yaw: 35 } }, sao: { x: -2.05, y: 1.22, z: -1.35 } }),
+  ],
+};
+function mai(n, ms, t0 = 0) { return Array.from({ length: n }, (_, i) => [['delay', t0 + i * ms, ['move', 'sat', [0.09, 0, 0], ms * 0.42, [0, 0, 0]]], ['delay', t0 + i * ms + ms * 0.5, ['move', 'sat', [0, 0, 0], ms * 0.42, [0.09, 0, 0]]]]).flat(); }

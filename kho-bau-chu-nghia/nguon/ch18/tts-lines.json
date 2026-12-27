@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch18",
+ "title": "Chương 18: Kiến Tha Lâu Cũng Đầy Tổ",
+ "lines": [
+  {
+   "id": "chunghia-ch18-t1-l1",
+   "goc": "cn18.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười tám rơi xuống Đảo Nghỉ Ngơi."
+  },
+  {
+   "id": "chunghia-ch18-t1-l2",
+   "goc": "cn18.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một chú kiến nhỏ tha hạt gạo về chân bàn, nơi có cái tổ bé xíu."
+  },
+  {
+   "id": "chunghia-ch18-t1-l3",
+   "goc": "cn18.t1.l3",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Cốm ơi! Mai tớ phải học cả trăm từ mới!"
+  },
+  {
+   "id": "chunghia-ch18-t1-l4",
+   "goc": "cn18.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cả trăm từ? Nhiều quá trời!"
+  },
+  {
+   "id": "chunghia-ch18-t1-l5",
+   "goc": "cn18.t1.l5",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tớ học mãi mà rối tung lên."
+  },
+  {
+   "id": "chunghia-ch18-t1-l6",
+   "goc": "cn18.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xem chú kiến làm thế nào nhé."
+  },
+  {
+   "id": "chunghia-ch18-t1-c1",
+   "goc": "cn18.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chú kiến chăm quá."
+  },
+  {
+   "id": "chunghia-ch18-t1-c2",
+   "goc": "cn18.t1.c2",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Chum gạo nhà tớ đó."
+  },
+  {
+   "id": "chunghia-ch18-t2-l1",
+   "goc": "cn18.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú kiến tha một hạt, nghỉ một lát, rồi tha hạt nữa."
+  },
+  {
+   "id": "chunghia-ch18-t2-l2",
+   "goc": "cn18.t2.l2",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Một hạt bé xíu. Bao giờ mới đầy chum?"
+  },
+  {
+   "id": "chunghia-ch18-t2-l3",
+   "goc": "cn18.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hạt giống nằm dưới đáy chum gạo kìa!"
+  },
+  {
+   "id": "chunghia-ch18-t2-l4",
+   "goc": "cn18.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chum còn trống trơn ạ."
+  },
+  {
+   "id": "chunghia-ch18-t2-l5",
+   "goc": "cn18.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình giúp kiến tha gạo mỗi ngày nhé!"
+  },
+  {
+   "id": "chunghia-ch18-t2-l6",
+   "goc": "cn18.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi hạt gạo là công của một ngày."
+  },
+  {
+   "id": "chunghia-ch18-t2-c1",
+   "goc": "cn18.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch18-t2-c2",
+   "goc": "cn18.t2.c2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kiến chăm chỉ quá."
+  },
+  {
+   "id": "chunghia-ch18-t3-l1",
+   "goc": "cn18.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm hạt gạo là năm ngày. Chiếc chum còn trống."
+  },
+  {
+   "id": "chunghia-ch18-t3-l2",
+   "goc": "cn18.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kéo từng hạt vào chum, ngày một hạt."
+  },
+  {
+   "id": "chunghia-ch18-t3-v1-start",
+   "goc": "cn18.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo từng hạt gạo vào chum nhé!"
+  },
+  {
+   "id": "chunghia-ch18-t3-v1-wrong",
+   "goc": "cn18.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt gạo cần vào chum nhé!"
+  },
+  {
+   "id": "chunghia-ch18-t3-v1-hint",
+   "goc": "cn18.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo hạt gạo tới miệng chum."
+  },
+  {
+   "id": "chunghia-ch18-t3-v1-done",
+   "goc": "cn18.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chum đầy rồi!"
+  },
+  {
+   "id": "chunghia-ch18-t3-l3",
+   "goc": "cn18.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngày một, ngày hai, ngày ba... Gạo trong chum đầy dần lên."
+  },
+  {
+   "id": "chunghia-ch18-t3-l4",
+   "goc": "cn18.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đáy chum sáng lên, hạt giống hiện ra."
+  },
+  {
+   "id": "chunghia-ch18-t3-l5",
+   "goc": "cn18.t3.l5",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ơ, chum đầy thật rồi!"
+  },
+  {
+   "id": "chunghia-ch18-t3-l6",
+   "goc": "cn18.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kiến giỏi quá, ngày nào cũng tha!"
+  },
+  {
+   "id": "chunghia-ch18-t3-c1",
+   "goc": "cn18.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mỗi hạt là một ngày."
+  },
+  {
+   "id": "chunghia-ch18-t3-c2",
+   "goc": "cn18.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch18-t4-l1",
+   "goc": "cn18.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Kiến tha lâu cũng đầy tổ. Mỗi ngày một chút, lâu ngày sẽ thành nhiều."
+  },
+  {
+   "id": "chunghia-ch18-t4-l2",
+   "goc": "cn18.t4.l2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Vậy mỗi ngày tớ học một từ thôi, được không?"
+  },
+  {
+   "id": "chunghia-ch18-t4-l3",
+   "goc": "cn18.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Được chứ. Một ngày một từ, một tháng đã ba mươi từ."
+  },
+  {
+   "id": "chunghia-ch18-t4-l4",
+   "goc": "cn18.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hôm nay cháu học từ \"kiên trì\" ạ."
+  },
+  {
+   "id": "chunghia-ch18-t4-l5",
+   "goc": "cn18.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình học cùng nhau nhé!"
+  },
+  {
+   "id": "chunghia-ch18-t4-l6",
+   "goc": "cn18.t4.l6",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Ừ, ngày nào tớ cũng học một từ!"
+  },
+  {
+   "id": "chunghia-ch18-t4-c1",
+   "goc": "cn18.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mỗi ngày một từ nhé."
+  },
+  {
+   "id": "chunghia-ch18-t4-c2",
+   "goc": "cn18.t4.c2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tớ học từ đầu tiên đây!"
+  },
+  {
+   "id": "chunghia-ch18-t5-l1",
+   "goc": "cn18.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch18-t5-v1-start",
+   "goc": "cn18.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch18-t5-v1-wrong",
+   "goc": "cn18.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch18-t5-v1-hint",
+   "goc": "cn18.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tha từng hạt, lâu thì sao?"
+  },
+  {
+   "id": "chunghia-ch18-t5-v1-done",
+   "goc": "cn18.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch18-t5-l2",
+   "goc": "cn18.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch18-t5-l3",
+   "goc": "cn18.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch18-t5-l4",
+   "goc": "cn18.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười tám mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch18-t5-l5",
+   "goc": "cn18.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười tám hạt đã về. Còn mười hai hạt nữa."
+  },
+  {
+   "id": "chunghia-ch18-t5-l6",
+   "goc": "cn18.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm chăm chỉ như chú kiến!"
+  },
+  {
+   "id": "chunghia-ch18-t5-l7",
+   "goc": "cn18.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới vườn nhà Én."
+  },
+  {
+   "id": "chunghia-ch18-q1-cauHoi",
+   "goc": "cn18.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi ngày một chút, lâu thì sao?"
+  },
+  {
+   "id": "chunghia-ch18-q1-khen",
+   "goc": "cn18.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch18-q1-goiY",
+   "goc": "cn18.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chum gạo đầy thế nào?"
+  },
+  {
+   "id": "chunghia-ch18-q1-lc1",
+   "goc": "cn18.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thành nhiều"
+  },
+  {
+   "id": "chunghia-ch18-q1-lc2",
+   "goc": "cn18.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẫn trống"
+  },
+  {
+   "id": "chunghia-ch18-q1-lc3",
+   "goc": "cn18.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mất hết"
+  },
+  {
+   "id": "chunghia-ch18-q2-cauHoi",
+   "goc": "cn18.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Doozie hứa học mấy từ mỗi ngày?"
+  },
+  {
+   "id": "chunghia-ch18-q2-khen",
+   "goc": "cn18.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch18-q2-goiY",
+   "goc": "cn18.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú khuyên gì?"
+  },
+  {
+   "id": "chunghia-ch18-q2-lc1",
+   "goc": "cn18.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một từ"
+  },
+  {
+   "id": "chunghia-ch18-q2-lc2",
+   "goc": "cn18.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả trăm từ"
+  },
+  {
+   "id": "chunghia-ch18-q2-lc3",
+   "goc": "cn18.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không từ nào"
+  },
+  {
+   "id": "chunghia-ch18-ket",
+   "goc": "cn18.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Kiến tha lâu cũng đầy tổ!"
+  },
+  {
+   "id": "chunghia-ch18-t5-c1",
+   "goc": "cn18.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười tám lá."
+  },
+  {
+   "id": "chunghia-ch18-t5-c2",
+   "goc": "cn18.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười tám hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch18-t5-c3",
+   "goc": "cn18.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười hai hạt nữa!"
+  }
+ ]
+}

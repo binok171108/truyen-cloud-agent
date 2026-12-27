@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch26",
+ "title": "Chương 26: Ngựa Quen Đường Cũ",
+ "lines": [
+  {
+   "id": "chunghia-ch26-t1-l1",
+   "goc": "cn26.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi sáu rơi xuống cổng Vườn Cún."
+  },
+  {
+   "id": "chunghia-ch26-t1-l2",
+   "goc": "cn26.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Pixie Pup ngậm đôi dép bông, gặm nhẹ từng góc."
+  },
+  {
+   "id": "chunghia-ch26-t1-l3",
+   "goc": "cn26.t1.l3",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Lại là dép của tớ! Dép nào cũng xơ hết rồi."
+  },
+  {
+   "id": "chunghia-ch26-t1-l4",
+   "goc": "cn26.t1.l4",
+   "scene": "s1",
+   "voice": "pixie",
+   "speaker": "Pixie Pup",
+   "text": "Gâu! Tớ quen gặm dép mất rồi!"
+  },
+  {
+   "id": "chunghia-ch26-t1-l5",
+   "goc": "cn26.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm dưới giỏ dép kìa!"
+  },
+  {
+   "id": "chunghia-ch26-t1-l6",
+   "goc": "cn26.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình giúp Pixie nhé!"
+  },
+  {
+   "id": "chunghia-ch26-t1-c1",
+   "goc": "cn26.t1.c1",
+   "scene": "s1",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Dép bông của tớ đó."
+  },
+  {
+   "id": "chunghia-ch26-t1-c2",
+   "goc": "cn26.t1.c2",
+   "scene": "s1",
+   "voice": "pixie",
+   "speaker": "Pixie Pup",
+   "text": "Gâu gâu!"
+  },
+  {
+   "id": "chunghia-ch26-t2-l1",
+   "goc": "cn26.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Pixie ngồi cạnh giỏ dép, mắt nhìn đôi dép bông."
+  },
+  {
+   "id": "chunghia-ch26-t2-l2",
+   "goc": "cn26.t2.l2",
+   "scene": "s2",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tớ đã nhắc Pixie nhiều lần mà cún vẫn quên."
+  },
+  {
+   "id": "chunghia-ch26-t2-l3",
+   "goc": "cn26.t2.l3",
+   "scene": "s2",
+   "voice": "pixie",
+   "speaker": "Pixie Pup",
+   "text": "Gâu... Dép mềm thích quá mà."
+  },
+  {
+   "id": "chunghia-ch26-t2-l4",
+   "goc": "cn26.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Có khúc gặm trong giỏ nè!"
+  },
+  {
+   "id": "chunghia-ch26-t2-l5",
+   "goc": "cn26.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thay dép bằng khúc gặm nhé!"
+  },
+  {
+   "id": "chunghia-ch26-t2-l6",
+   "goc": "cn26.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm đưa khúc gặm cho Pixie!"
+  },
+  {
+   "id": "chunghia-ch26-t2-c1",
+   "goc": "cn26.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch26-t2-c2",
+   "goc": "cn26.t2.c2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khúc gặm của Pixie."
+  },
+  {
+   "id": "chunghia-ch26-t3-l1",
+   "goc": "cn26.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có hai món: đôi dép bông và khúc gặm hình xương."
+  },
+  {
+   "id": "chunghia-ch26-t3-v1-start",
+   "goc": "cn26.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo khúc gặm tới miệng Pixie nhé!"
+  },
+  {
+   "id": "chunghia-ch26-t3-v1-wrong",
+   "goc": "cn26.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dép để Pixie gặm sao? Thử lại!"
+  },
+  {
+   "id": "chunghia-ch26-t3-v1-hint",
+   "goc": "cn26.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn món dành riêng cho cún."
+  },
+  {
+   "id": "chunghia-ch26-t3-v1-done",
+   "goc": "cn26.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Pixie gặm vui rồi!"
+  },
+  {
+   "id": "chunghia-ch26-t3-l2",
+   "goc": "cn26.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đưa khúc gặm tới miệng Pixie. Đôi dép được cất lên giỏ."
+  },
+  {
+   "id": "chunghia-ch26-t3-l3",
+   "goc": "cn26.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Pixie gặm khúc gặm, đuôi vẫy tít. Dép nguyên lành."
+  },
+  {
+   "id": "chunghia-ch26-t3-l4",
+   "goc": "cn26.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bên giỏ dép sáng lên."
+  },
+  {
+   "id": "chunghia-ch26-t3-l5",
+   "goc": "cn26.t3.l5",
+   "scene": "s3",
+   "voice": "pixie",
+   "speaker": "Pixie Pup",
+   "text": "Gâu! Khúc gặm vui hơn dép nhiều!"
+  },
+  {
+   "id": "chunghia-ch26-t3-l6",
+   "goc": "cn26.t3.l6",
+   "scene": "s3",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Cảm ơn Cốm! Dép của tớ nguyên rồi!"
+  },
+  {
+   "id": "chunghia-ch26-t3-c1",
+   "goc": "cn26.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Pixie gặm vui quá."
+  },
+  {
+   "id": "chunghia-ch26-t3-c2",
+   "goc": "cn26.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch26-t4-l1",
+   "goc": "cn26.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ngựa quen đường cũ. Thói quen cũ khó bỏ lắm."
+  },
+  {
+   "id": "chunghia-ch26-t4-l2",
+   "goc": "cn26.t4.l2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Vậy làm sao để bỏ ạ?"
+  },
+  {
+   "id": "chunghia-ch26-t4-l3",
+   "goc": "cn26.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đừng la mắng. Hãy thay bằng một thói quen tốt hơn."
+  },
+  {
+   "id": "chunghia-ch26-t4-l4",
+   "goc": "cn26.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu hay cắn móng tay. Cháu sẽ cầm quả bóng nhỏ thay."
+  },
+  {
+   "id": "chunghia-ch26-t4-l5",
+   "goc": "cn26.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thay từng chút một nhé!"
+  },
+  {
+   "id": "chunghia-ch26-t4-l6",
+   "goc": "cn26.t4.l6",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tớ cất dép lên giỏ mỗi tối!"
+  },
+  {
+   "id": "chunghia-ch26-t4-c1",
+   "goc": "cn26.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Thay thói quen tốt hơn."
+  },
+  {
+   "id": "chunghia-ch26-t4-c2",
+   "goc": "cn26.t4.c2",
+   "scene": "s4",
+   "voice": "doozie",
+   "speaker": "Doozie",
+   "text": "Tớ cất dép gọn!"
+  },
+  {
+   "id": "chunghia-ch26-t5-l1",
+   "goc": "cn26.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch26-t5-v1-start",
+   "goc": "cn26.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch26-t5-v1-wrong",
+   "goc": "cn26.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch26-t5-v1-hint",
+   "goc": "cn26.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ngựa đã quen đường nào?"
+  },
+  {
+   "id": "chunghia-ch26-t5-v1-done",
+   "goc": "cn26.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch26-t5-l2",
+   "goc": "cn26.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch26-t5-l3",
+   "goc": "cn26.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch26-t5-l4",
+   "goc": "cn26.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi sáu mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch26-t5-l5",
+   "goc": "cn26.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi sáu hạt đã về. Còn bốn hạt nữa."
+  },
+  {
+   "id": "chunghia-ch26-t5-l6",
+   "goc": "cn26.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết thay thói quen, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch26-t5-l7",
+   "goc": "cn26.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới quầy bánh đảo Ngon Miệng."
+  },
+  {
+   "id": "chunghia-ch26-q1-cauHoi",
+   "goc": "cn26.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Pixie hay gặm gì?"
+  },
+  {
+   "id": "chunghia-ch26-q1-khen",
+   "goc": "cn26.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch26-q1-goiY",
+   "goc": "cn26.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Doozie nói gì về dép?"
+  },
+  {
+   "id": "chunghia-ch26-q1-lc1",
+   "goc": "cn26.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đôi dép"
+  },
+  {
+   "id": "chunghia-ch26-q1-lc2",
+   "goc": "cn26.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả táo"
+  },
+  {
+   "id": "chunghia-ch26-q1-lc3",
+   "goc": "cn26.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái bàn"
+  },
+  {
+   "id": "chunghia-ch26-q2-cauHoi",
+   "goc": "cn26.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ thói quen xấu bằng cách nào?"
+  },
+  {
+   "id": "chunghia-ch26-q2-khen",
+   "goc": "cn26.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch26-q2-goiY",
+   "goc": "cn26.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dặn gì?"
+  },
+  {
+   "id": "chunghia-ch26-q2-lc1",
+   "goc": "cn26.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thay thói quen tốt"
+  },
+  {
+   "id": "chunghia-ch26-q2-lc2",
+   "goc": "cn26.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mặc kệ"
+  },
+  {
+   "id": "chunghia-ch26-q2-lc3",
+   "goc": "cn26.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "La mắng"
+  },
+  {
+   "id": "chunghia-ch26-ket",
+   "goc": "cn26.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Ngựa quen đường cũ!"
+  },
+  {
+   "id": "chunghia-ch26-t5-c1",
+   "goc": "cn26.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi sáu lá."
+  },
+  {
+   "id": "chunghia-ch26-t5-c2",
+   "goc": "cn26.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi sáu hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch26-t5-c3",
+   "goc": "cn26.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

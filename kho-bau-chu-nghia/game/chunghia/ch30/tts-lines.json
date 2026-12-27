@@ -1,0 +1,518 @@
+{
+ "chapter": "chunghia-ch30",
+ "title": "Chương 30: Có Chí Thì Nên",
+ "lines": [
+  {
+   "id": "chunghia-ch30-t1-l1",
+   "goc": "cn30.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ ba mươi, hạt cuối cùng, rơi xuống Phòng Cốm."
+  },
+  {
+   "id": "chunghia-ch30-t1-l2",
+   "goc": "cn30.t1.l2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cốm ơi, bọn tớ đến chúc mừng cậu đây!"
+  },
+  {
+   "id": "chunghia-ch30-t1-l3",
+   "goc": "cn30.t1.l3",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cậu đã tìm được gần đủ ba mươi hạt rồi!"
+  },
+  {
+   "id": "chunghia-ch30-t1-l4",
+   "goc": "cn30.t1.l4",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Xin lỗi Cốm. Tớ đã gặm sách của cậu hồi đầu."
+  },
+  {
+   "id": "chunghia-ch30-t1-l5",
+   "goc": "cn30.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống cuối nằm dưới cuốn sách kìa!"
+  },
+  {
+   "id": "chunghia-ch30-t1-l6",
+   "goc": "cn30.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm tha lỗi cho Mọt nhé!"
+  },
+  {
+   "id": "chunghia-ch30-t1-c1",
+   "goc": "cn30.t1.c1",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Tớ xin lỗi thật lòng."
+  },
+  {
+   "id": "chunghia-ch30-t1-c2",
+   "goc": "cn30.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sách còn một chỗ trống."
+  },
+  {
+   "id": "chunghia-ch30-t2-l1",
+   "goc": "cn30.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một bảng vàng treo lên tường, có ba ô trống."
+  },
+  {
+   "id": "chunghia-ch30-t2-l2",
+   "goc": "cn30.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bảng này để khắc tên cậu đấy, Cốm!"
+  },
+  {
+   "id": "chunghia-ch30-t2-l3",
+   "goc": "cn30.t2.l3",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhưng phải ghép đủ ba chữ mới đẹp."
+  },
+  {
+   "id": "chunghia-ch30-t2-l4",
+   "goc": "cn30.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Ghép danh hiệu của cậu nhé!"
+  },
+  {
+   "id": "chunghia-ch30-t2-l5",
+   "goc": "cn30.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có chí thì nên, Cốm làm được!"
+  },
+  {
+   "id": "chunghia-ch30-t2-l6",
+   "goc": "cn30.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm ghép từng chữ nhé!"
+  },
+  {
+   "id": "chunghia-ch30-t2-c1",
+   "goc": "cn30.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch30-t2-c2",
+   "goc": "cn30.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bảng vàng đẹp quá!"
+  },
+  {
+   "id": "chunghia-ch30-t3-l1",
+   "goc": "cn30.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảng vàng có ba ô, mỗi ô chờ một chữ."
+  },
+  {
+   "id": "chunghia-ch30-t3-v1-start",
+   "goc": "cn30.t3.v1.start",
+   "scene": "s3",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép ba chữ thành danh hiệu nhé!"
+  },
+  {
+   "id": "chunghia-ch30-t3-v1-wrong",
+   "goc": "cn30.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch30-t3-v1-hint",
+   "goc": "cn30.t3.v1.hint",
+   "scene": "s3",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Danh hiệu có chữ Trạng đầu tiên."
+  },
+  {
+   "id": "chunghia-ch30-t3-v1-done",
+   "goc": "cn30.t3.v1.done",
+   "scene": "s3",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Danh hiệu của Cốm đây rồi!"
+  },
+  {
+   "id": "chunghia-ch30-t3-l2",
+   "goc": "cn30.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kéo từng chữ vào ô: Trạng, Nguyên, Nhí."
+  },
+  {
+   "id": "chunghia-ch30-t3-l3",
+   "goc": "cn30.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba chữ ghép đủ. Bảng vàng sáng rực cả căn phòng."
+  },
+  {
+   "id": "chunghia-ch30-t3-l4",
+   "goc": "cn30.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống cuối cùng hiện ra, lấp lánh."
+  },
+  {
+   "id": "chunghia-ch30-t3-l5",
+   "goc": "cn30.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Trạng Nguyên Nhí! Hoan hô Cốm!"
+  },
+  {
+   "id": "chunghia-ch30-t3-l6",
+   "goc": "cn30.t3.l6",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cốm kiên trì nên mới làm được!"
+  },
+  {
+   "id": "chunghia-ch30-t3-c1",
+   "goc": "cn30.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Trạng Nguyên Nhí!"
+  },
+  {
+   "id": "chunghia-ch30-t3-c2",
+   "goc": "cn30.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch30-t4-l1",
+   "goc": "cn30.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Có chí thì nên. Kiên trì thì sẽ làm nên việc."
+  },
+  {
+   "id": "chunghia-ch30-t4-l2",
+   "goc": "cn30.t4.l2",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba thấy con kiên trì tìm đủ ba mươi hạt."
+  },
+  {
+   "id": "chunghia-ch30-t4-l3",
+   "goc": "cn30.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cháu đặt cho mình một mục tiêu nhỏ cho ngày mai nhé."
+  },
+  {
+   "id": "chunghia-ch30-t4-l4",
+   "goc": "cn30.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngày mai cháu sẽ đọc một trang sách ạ."
+  },
+  {
+   "id": "chunghia-ch30-t4-l5",
+   "goc": "cn30.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mục tiêu nhỏ, mình làm được liền!"
+  },
+  {
+   "id": "chunghia-ch30-t4-l6",
+   "goc": "cn30.t4.l6",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba sẽ ngồi đọc cùng con."
+  },
+  {
+   "id": "chunghia-ch30-t4-c1",
+   "goc": "cn30.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Có chí thì nên."
+  },
+  {
+   "id": "chunghia-ch30-t4-c2",
+   "goc": "cn30.t4.c2",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba đọc cùng con."
+  },
+  {
+   "id": "chunghia-ch30-t5-l1",
+   "goc": "cn30.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu cuối nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch30-t5-v1-start",
+   "goc": "cn30.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch30-t5-v1-wrong",
+   "goc": "cn30.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch30-t5-v1-hint",
+   "goc": "cn30.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Có ý chí thì sao?"
+  },
+  {
+   "id": "chunghia-ch30-t5-v1-done",
+   "goc": "cn30.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch30-t5-l2",
+   "goc": "cn30.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Có chí thì nên!"
+  },
+  {
+   "id": "chunghia-ch30-t5-l3",
+   "goc": "cn30.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống thứ ba mươi bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch30-t5-l4",
+   "goc": "cn30.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào sách. Ba mươi lá trên Cây Thành Ngữ cùng sáng lên."
+  },
+  {
+   "id": "chunghia-ch30-t5-l5",
+   "goc": "cn30.t5.l5",
+   "scene": "s5",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Gáy sách lành rồi! Tớ hứa chỉ đọc sách, không gặm nữa!"
+  },
+  {
+   "id": "chunghia-ch30-t5-l6",
+   "goc": "cn30.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ba mươi thành ngữ, ba mươi việc tốt. Cốm làm được rồi!"
+  },
+  {
+   "id": "chunghia-ch30-t5-l7",
+   "goc": "cn30.t5.l7",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba và Mẹ tự hào về con. Ngày mai thử đặt mục tiêu nhỏ nhé."
+  },
+  {
+   "id": "chunghia-ch30-t5-l8",
+   "goc": "cn30.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngày mai con sẽ đọc một trang sách! Con hứa ạ!"
+  },
+  {
+   "id": "chunghia-ch30-q1-cauHoi",
+   "goc": "cn30.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có chí thì nên nghĩa là gì?"
+  },
+  {
+   "id": "chunghia-ch30-q1-khen",
+   "goc": "cn30.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch30-q1-goiY",
+   "goc": "cn30.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú nói gì?"
+  },
+  {
+   "id": "chunghia-ch30-q1-lc1",
+   "goc": "cn30.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kiên trì sẽ thành công"
+  },
+  {
+   "id": "chunghia-ch30-q1-lc2",
+   "goc": "cn30.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ cần may mắn"
+  },
+  {
+   "id": "chunghia-ch30-q1-lc3",
+   "goc": "cn30.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần cố"
+  },
+  {
+   "id": "chunghia-ch30-q2-cauHoi",
+   "goc": "cn30.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt mục tiêu nào cho ngày mai?"
+  },
+  {
+   "id": "chunghia-ch30-q2-khen",
+   "goc": "cn30.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch30-q2-goiY",
+   "goc": "cn30.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba sẽ làm gì cùng Cốm?"
+  },
+  {
+   "id": "chunghia-ch30-q2-lc1",
+   "goc": "cn30.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đọc một trang sách"
+  },
+  {
+   "id": "chunghia-ch30-q2-lc2",
+   "goc": "cn30.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ cả ngày"
+  },
+  {
+   "id": "chunghia-ch30-q2-lc3",
+   "goc": "cn30.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không làm gì"
+  },
+  {
+   "id": "chunghia-ch30-ket",
+   "goc": "cn30.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Có chí thì nên!"
+  },
+  {
+   "id": "chunghia-ch30-t5-c1",
+   "goc": "cn30.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ba mươi lá sáng rồi."
+  },
+  {
+   "id": "chunghia-ch30-t5-c2",
+   "goc": "cn30.t5.c2",
+   "scene": "s5",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Tớ chỉ đọc thôi!"
+  },
+  {
+   "id": "chunghia-ch30-t5-c3",
+   "goc": "cn30.t5.c3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ yêu con."
+  }
+ ]
+}

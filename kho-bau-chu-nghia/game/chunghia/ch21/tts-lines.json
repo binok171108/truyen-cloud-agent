@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch21",
+ "title": "Chương 21: Lá Lành Đùm Lá Rách",
+ "lines": [
+  {
+   "id": "chunghia-ch21-t1-l1",
+   "goc": "cn21.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi mốt rơi xuống sân trường của Tí."
+  },
+  {
+   "id": "chunghia-ch21-t1-l2",
+   "goc": "cn21.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả lớp xúm quanh một chiếc xe quà nhỏ còn trống."
+  },
+  {
+   "id": "chunghia-ch21-t1-l3",
+   "goc": "cn21.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Các bạn nhỏ ở làng bên bị mất đồ sau cơn mưa lớn."
+  },
+  {
+   "id": "chunghia-ch21-t1-l4",
+   "goc": "cn21.t1.l4",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mình góp quà cho các bạn nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t1-l5",
+   "goc": "cn21.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm trong xe quà kìa!"
+  },
+  {
+   "id": "chunghia-ch21-t1-l6",
+   "goc": "cn21.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm giúp chọn quà nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t1-c1",
+   "goc": "cn21.t1.c1",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Xe quà của cả lớp đó."
+  },
+  {
+   "id": "chunghia-ch21-t1-c2",
+   "goc": "cn21.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhiều món quá!"
+  },
+  {
+   "id": "chunghia-ch21-t2-l1",
+   "goc": "cn21.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên bàn có đủ thứ đồ: áo, vở, bút, chăn và một đồ chơi."
+  },
+  {
+   "id": "chunghia-ch21-t2-l2",
+   "goc": "cn21.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chiếc xe đồ chơi này gãy bánh rồi. Tặng được không?"
+  },
+  {
+   "id": "chunghia-ch21-t2-l3",
+   "goc": "cn21.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bạn nhỏ cần đồ dùng được. Mình chọn món còn tốt nhé."
+  },
+  {
+   "id": "chunghia-ch21-t2-l4",
+   "goc": "cn21.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn bốn món dùng được nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t2-l5",
+   "goc": "cn21.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn món còn tốt thôi nha!"
+  },
+  {
+   "id": "chunghia-ch21-t2-l6",
+   "goc": "cn21.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng, Cốm chọn đây!"
+  },
+  {
+   "id": "chunghia-ch21-t2-c1",
+   "goc": "cn21.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch21-t2-c2",
+   "goc": "cn21.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Món còn tốt thì tặng."
+  },
+  {
+   "id": "chunghia-ch21-t3-l1",
+   "goc": "cn21.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có bốn món dùng được và một đồ chơi gãy bánh."
+  },
+  {
+   "id": "chunghia-ch21-t3-l2",
+   "goc": "cn21.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kéo từng món còn tốt lên xe quà."
+  },
+  {
+   "id": "chunghia-ch21-t3-v1-start",
+   "goc": "cn21.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo món còn dùng được lên xe nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t3-v1-wrong",
+   "goc": "cn21.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Món này chưa hợp làm quà. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch21-t3-v1-hint",
+   "goc": "cn21.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn đồ còn dùng được."
+  },
+  {
+   "id": "chunghia-ch21-t3-v1-done",
+   "goc": "cn21.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xe quà đầy rồi!"
+  },
+  {
+   "id": "chunghia-ch21-t3-l3",
+   "goc": "cn21.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Áo ấm, vở mới, bút, chăn: xe quà đầy. Đồ chơi gãy ở lại."
+  },
+  {
+   "id": "chunghia-ch21-t3-l4",
+   "goc": "cn21.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống trên xe quà sáng lên."
+  },
+  {
+   "id": "chunghia-ch21-t3-l5",
+   "goc": "cn21.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Các bạn nhỏ sẽ ấm hơn nhiều!"
+  },
+  {
+   "id": "chunghia-ch21-t3-l6",
+   "goc": "cn21.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sẽ sửa chiếc xe đồ chơi gãy bánh rồi tặng sau!"
+  },
+  {
+   "id": "chunghia-ch21-t3-c1",
+   "goc": "cn21.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xe quà đầy rồi."
+  },
+  {
+   "id": "chunghia-ch21-t3-c2",
+   "goc": "cn21.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch21-t4-l1",
+   "goc": "cn21.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Lá lành đùm lá rách. Ai khỏe thì giúp người đang gặp khó."
+  },
+  {
+   "id": "chunghia-ch21-t4-l2",
+   "goc": "cn21.t4.l2",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình góp áo ấm cũ còn tốt của tớ."
+  },
+  {
+   "id": "chunghia-ch21-t4-l3",
+   "goc": "cn21.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Món nhỏ thôi cũng ấm lòng bạn lắm."
+  },
+  {
+   "id": "chunghia-ch21-t4-l4",
+   "goc": "cn21.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu cũng góp một quyển vở còn mới ạ."
+  },
+  {
+   "id": "chunghia-ch21-t4-l5",
+   "goc": "cn21.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mỗi người một món, xe quà đầy liền!"
+  },
+  {
+   "id": "chunghia-ch21-t4-l6",
+   "goc": "cn21.t4.l6",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cảm ơn Cốm đã giúp cả lớp!"
+  },
+  {
+   "id": "chunghia-ch21-t4-c1",
+   "goc": "cn21.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Giúp bạn là việc tốt."
+  },
+  {
+   "id": "chunghia-ch21-t4-c2",
+   "goc": "cn21.t4.c2",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình cùng góp quà nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t5-l1",
+   "goc": "cn21.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch21-t5-v1-start",
+   "goc": "cn21.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch21-t5-v1-wrong",
+   "goc": "cn21.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch21-t5-v1-hint",
+   "goc": "cn21.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Lá nào giúp lá nào?"
+  },
+  {
+   "id": "chunghia-ch21-t5-v1-done",
+   "goc": "cn21.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch21-t5-l2",
+   "goc": "cn21.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch21-t5-l3",
+   "goc": "cn21.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch21-t5-l4",
+   "goc": "cn21.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi mốt mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch21-t5-l5",
+   "goc": "cn21.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi mốt hạt đã về. Còn chín hạt nữa."
+  },
+  {
+   "id": "chunghia-ch21-t5-l6",
+   "goc": "cn21.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết giúp bạn, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch21-t5-l7",
+   "goc": "cn21.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới siêu thị, bên kệ đồ chơi gỗ."
+  },
+  {
+   "id": "chunghia-ch21-q1-cauHoi",
+   "goc": "cn21.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quà cho bạn nên là gì?"
+  },
+  {
+   "id": "chunghia-ch21-q1-khen",
+   "goc": "cn21.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch21-q1-goiY",
+   "goc": "cn21.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe quà chọn món nào?"
+  },
+  {
+   "id": "chunghia-ch21-q1-lc1",
+   "goc": "cn21.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ còn dùng được"
+  },
+  {
+   "id": "chunghia-ch21-q1-lc2",
+   "goc": "cn21.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ hỏng"
+  },
+  {
+   "id": "chunghia-ch21-q1-lc3",
+   "goc": "cn21.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không có gì"
+  },
+  {
+   "id": "chunghia-ch21-q2-cauHoi",
+   "goc": "cn21.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lá lành đùm lá rách nghĩa là gì?"
+  },
+  {
+   "id": "chunghia-ch21-q2-khen",
+   "goc": "cn21.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch21-q2-goiY",
+   "goc": "cn21.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú nói ai giúp ai?"
+  },
+  {
+   "id": "chunghia-ch21-q2-lc1",
+   "goc": "cn21.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giúp người khó khăn"
+  },
+  {
+   "id": "chunghia-ch21-q2-lc2",
+   "goc": "cn21.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ giúp mình"
+  },
+  {
+   "id": "chunghia-ch21-q2-lc3",
+   "goc": "cn21.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ bạn làm"
+  },
+  {
+   "id": "chunghia-ch21-ket",
+   "goc": "cn21.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Lá lành đùm lá rách!"
+  },
+  {
+   "id": "chunghia-ch21-t5-c1",
+   "goc": "cn21.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mốt lá."
+  },
+  {
+   "id": "chunghia-ch21-t5-c2",
+   "goc": "cn21.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi mốt hạt về sách."
+  },
+  {
+   "id": "chunghia-ch21-t5-c3",
+   "goc": "cn21.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn chín hạt nữa!"
+  }
+ ]
+}

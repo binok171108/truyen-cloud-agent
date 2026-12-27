@@ -1,0 +1,558 @@
+{
+ "chapter": "chunghia-ch01",
+ "title": "Chương 1: Ếch Ngồi Đáy Giếng",
+ "lines": [
+  {
+   "id": "chunghia-ch01-t1-l1",
+   "goc": "cn01.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối ấy, kệ sách nhà Cốm bỗng sáng lên."
+  },
+  {
+   "id": "chunghia-ch01-t1-l2",
+   "goc": "cn01.t1.l2",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Chào cháu Cốm! Bác là Bác Cú, người giữ Cuốn Sách Cổ."
+  },
+  {
+   "id": "chunghia-ch01-t1-l3",
+   "goc": "cn01.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu chào bác ạ! Cuốn sách này đẹp quá!"
+  },
+  {
+   "id": "chunghia-ch01-t1-l4",
+   "goc": "cn01.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Mọt Giấy tò mò gặm thử gáy sách. Rắc! Gáy sách rách toạc."
+  },
+  {
+   "id": "chunghia-ch01-t1-l5",
+   "goc": "cn01.t1.l5",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Ối! Tớ chỉ nếm thử một tí thôi mà!"
+  },
+  {
+   "id": "chunghia-ch01-t1-l6",
+   "goc": "cn01.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi Hạt Giống Thành Ngữ bay vụt ra cửa sổ."
+  },
+  {
+   "id": "chunghia-ch01-t1-l7",
+   "goc": "cn01.t1.l7",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ông bà gói lời khuyên vào câu ngắn. Mất hạt, ai cũng nói hụt chữ."
+  },
+  {
+   "id": "chunghia-ch01-t1-l8",
+   "goc": "cn01.t1.l8",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm là Sứ Giả Chữ Nghĩa. Cầm Bút Lông Thần này đi tìm hạt giúp bác nhé."
+  },
+  {
+   "id": "chunghia-ch01-t1-c1",
+   "goc": "cn01.t1.c1",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cuốn Sách Cổ giữ ba mươi hạt đó."
+  },
+  {
+   "id": "chunghia-ch01-t1-c2",
+   "goc": "cn01.t1.c2",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Tớ xin lỗi mà!"
+  },
+  {
+   "id": "chunghia-ch01-t1-c3",
+   "goc": "cn01.t1.c3",
+   "scene": "s1",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ là Bút Lông Thần!"
+  },
+  {
+   "id": "chunghia-ch01-t2-l1",
+   "goc": "cn01.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt đầu tiên rơi xuống một giếng làng cũ. Cốm và Sao Ước chạy đi tìm."
+  },
+  {
+   "id": "chunghia-ch01-t2-l2",
+   "goc": "cn01.t2.l2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ là Bút Lông Thần! Tớ chỉ viết được chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch01-t2-l3",
+   "goc": "cn01.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới đáy giếng có một chú ếch. Hạt giống nằm ngay trên lưng ếch."
+  },
+  {
+   "id": "chunghia-ch01-t2-l4",
+   "goc": "cn01.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ếch phồng má, nói: Trời chỉ to bằng cái vung thôi!"
+  },
+  {
+   "id": "chunghia-ch01-t2-l5",
+   "goc": "cn01.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vì ếch chỉ nhìn qua miệng giếng nhỏ, đúng không?"
+  },
+  {
+   "id": "chunghia-ch01-t2-l6",
+   "goc": "cn01.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đưa ếch lên xem trời thật nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t2-c1",
+   "goc": "cn01.t2.c1",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch ơi, trời to hơn cậu nghĩ!"
+  },
+  {
+   "id": "chunghia-ch01-t2-c2",
+   "goc": "cn01.t2.c2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Giếng sâu mà tối quá."
+  },
+  {
+   "id": "chunghia-ch01-t2-c3",
+   "goc": "cn01.t2.c3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết được chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch01-t3-l1",
+   "goc": "cn01.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ơi, giúp ếch leo lên xem bầu trời thật nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t3-l2",
+   "goc": "cn01.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nhẹ nhàng dẫn ếch men theo thành giếng."
+  },
+  {
+   "id": "chunghia-ch01-t3-v1-start",
+   "goc": "cn01.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo ếch men theo thành giếng nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t3-v1-wrong",
+   "goc": "cn01.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch trượt xuống rồi. Thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t3-v1-hint",
+   "goc": "cn01.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo ếch dọc theo đường sáng."
+  },
+  {
+   "id": "chunghia-ch01-t3-v1-done",
+   "goc": "cn01.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch lên tới miệng giếng rồi!"
+  },
+  {
+   "id": "chunghia-ch01-t3-l3",
+   "goc": "cn01.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ếch lên tới miệng giếng. Ồ! Trời rộng mênh mông, chẳng thấy bờ."
+  },
+  {
+   "id": "chunghia-ch01-t3-l4",
+   "goc": "cn01.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có mây trắng bồng bềnh, có đàn chim bay ngang."
+  },
+  {
+   "id": "chunghia-ch01-t3-l5",
+   "goc": "cn01.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ếch tròn mắt, kêu lên: Ôi, tớ đã nghĩ sai rồi!"
+  },
+  {
+   "id": "chunghia-ch01-t3-l6",
+   "goc": "cn01.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch biết thêm một điều mới rồi. Vui quá!"
+  },
+  {
+   "id": "chunghia-ch01-t3-c1",
+   "goc": "cn01.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch vui lắm đó!"
+  },
+  {
+   "id": "chunghia-ch01-t3-c2",
+   "goc": "cn01.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thành giếng có rêu trơn."
+  },
+  {
+   "id": "chunghia-ch01-t3-c3",
+   "goc": "cn01.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm làm được rồi!"
+  },
+  {
+   "id": "chunghia-ch01-t4-l1",
+   "goc": "cn01.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Người biết ít mà tưởng biết hết, ông bà gọi là ếch ngồi đáy giếng."
+  },
+  {
+   "id": "chunghia-ch01-t4-l2",
+   "goc": "cn01.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu cũng từng nghĩ mình giỏi cờ nhất lớp ạ."
+  },
+  {
+   "id": "chunghia-ch01-t4-l3",
+   "goc": "cn01.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Không sao đâu. Ai cũng có lúc như ếch. Quan trọng là chịu học thêm."
+  },
+  {
+   "id": "chunghia-ch01-t4-l4",
+   "goc": "cn01.t4.l4",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Học thêm mỗi ngày thì giếng của cháu sẽ thành bầu trời."
+  },
+  {
+   "id": "chunghia-ch01-t4-l5",
+   "goc": "cn01.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mỗi ngày mình hỏi một câu 'Vì sao?' nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t4-l6",
+   "goc": "cn01.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, mai cháu hỏi bác một điều mới ạ!"
+  },
+  {
+   "id": "chunghia-ch01-t4-c1",
+   "goc": "cn01.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mỗi hạt là một lời khuyên."
+  },
+  {
+   "id": "chunghia-ch01-t4-c2",
+   "goc": "cn01.t4.c2",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mai nhớ hỏi Vì sao nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t4-c3",
+   "goc": "cn01.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng hay hỏi Vì sao!"
+  },
+  {
+   "id": "chunghia-ch01-t5-l1",
+   "goc": "cn01.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch01-t5-v1-start",
+   "goc": "cn01.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch01-t5-v1-wrong",
+   "goc": "cn01.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch01-t5-v1-hint",
+   "goc": "cn01.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ếch ngồi ở đâu trong chuyện?"
+  },
+  {
+   "id": "chunghia-ch01-t5-v1-done",
+   "goc": "cn01.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch01-t5-l2",
+   "goc": "cn01.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch01-t5-l3",
+   "goc": "cn01.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch01-t5-l4",
+   "goc": "cn01.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Một lá mới mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch01-t5-l5",
+   "goc": "cn01.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một hạt đã về. Còn hai mươi chín hạt nữa."
+  },
+  {
+   "id": "chunghia-ch01-t5-l6",
+   "goc": "cn01.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Giỏi lắm, Sứ Giả Chữ Nghĩa!"
+  },
+  {
+   "id": "chunghia-ch01-t5-l7",
+   "goc": "cn01.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới trường học của Tí."
+  },
+  {
+   "id": "chunghia-ch01-q1-cauHoi",
+   "goc": "cn01.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ếch ngồi đáy giếng khuyên điều gì?"
+  },
+  {
+   "id": "chunghia-ch01-q1-khen",
+   "goc": "cn01.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Học thêm mỗi ngày nhé."
+  },
+  {
+   "id": "chunghia-ch01-q1-goiY",
+   "goc": "cn01.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ếch nhìn trời rộng rồi sao?"
+  },
+  {
+   "id": "chunghia-ch01-q1-lc1",
+   "goc": "cn01.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chịu khó học thêm"
+  },
+  {
+   "id": "chunghia-ch01-q1-lc2",
+   "goc": "cn01.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở yên trong nhà"
+  },
+  {
+   "id": "chunghia-ch01-q1-lc3",
+   "goc": "cn01.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đừng xuống giếng"
+  },
+  {
+   "id": "chunghia-ch01-q2-cauHoi",
+   "goc": "cn01.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn biết nhiều hơn, mình làm gì?"
+  },
+  {
+   "id": "chunghia-ch01-q2-khen",
+   "goc": "cn01.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hỏi 'Vì sao?' mỗi ngày."
+  },
+  {
+   "id": "chunghia-ch01-q2-goiY",
+   "goc": "cn01.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hứa hỏi gì mỗi ngày?"
+  },
+  {
+   "id": "chunghia-ch01-q2-lc1",
+   "goc": "cn01.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi và học thêm"
+  },
+  {
+   "id": "chunghia-ch01-q2-lc2",
+   "goc": "cn01.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi yên"
+  },
+  {
+   "id": "chunghia-ch01-q2-lc3",
+   "goc": "cn01.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đóng cửa lại"
+  },
+  {
+   "id": "chunghia-ch01-ket",
+   "goc": "cn01.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm một lá: Ếch ngồi đáy giếng!"
+  },
+  {
+   "id": "chunghia-ch01-t5-c1",
+   "goc": "cn01.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây sẽ có đủ ba mươi lá."
+  },
+  {
+   "id": "chunghia-ch01-t5-c2",
+   "goc": "cn01.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hạt về sách là sách vui."
+  },
+  {
+   "id": "chunghia-ch01-t5-c3",
+   "goc": "cn01.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi chín hạt nữa!"
+  }
+ ]
+}

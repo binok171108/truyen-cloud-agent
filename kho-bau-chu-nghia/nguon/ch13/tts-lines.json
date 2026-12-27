@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch13",
+ "title": "Chương 13: Tốt Gỗ Hơn Tốt Nước Sơn",
+ "lines": [
+  {
+   "id": "chunghia-ch13-t1-l1",
+   "goc": "cn13.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười ba rơi xuống quầy dài trong nhà sách lớn."
+  },
+  {
+   "id": "chunghia-ch13-t1-l2",
+   "goc": "cn13.t1.l2",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ muốn mua cái hộp đỏ bóng này!"
+  },
+  {
+   "id": "chunghia-ch13-t1-l3",
+   "goc": "cn13.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đẹp thật. Nhưng mình xem kỹ nhé?"
+  },
+  {
+   "id": "chunghia-ch13-t1-l4",
+   "goc": "cn13.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên quầy có hai hộp: một hộp bóng, một hộp gỗ mộc."
+  },
+  {
+   "id": "chunghia-ch13-t1-l5",
+   "goc": "cn13.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp nào dùng bền hơn nhỉ?"
+  },
+  {
+   "id": "chunghia-ch13-t1-l6",
+   "goc": "cn13.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình gõ thử xem nhé!"
+  },
+  {
+   "id": "chunghia-ch13-t1-c1",
+   "goc": "cn13.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hộp đỏ bóng loáng!"
+  },
+  {
+   "id": "chunghia-ch13-t1-c2",
+   "goc": "cn13.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình xem kỹ đã."
+  },
+  {
+   "id": "chunghia-ch13-t2-l1",
+   "goc": "cn13.t2.l1",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hộp bóng lóa mắt thế này mà!"
+  },
+  {
+   "id": "chunghia-ch13-t2-l2",
+   "goc": "cn13.t2.l2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Gõ thử sẽ biết bên trong."
+  },
+  {
+   "id": "chunghia-ch13-t2-l3",
+   "goc": "cn13.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp gỗ mộc xỉn màu, nhưng nhìn chắc tay."
+  },
+  {
+   "id": "chunghia-ch13-t2-l4",
+   "goc": "cn13.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tốt gỗ hơn tốt nước sơn đó!"
+  },
+  {
+   "id": "chunghia-ch13-t2-l5",
+   "goc": "cn13.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm gõ từng hộp nhé."
+  },
+  {
+   "id": "chunghia-ch13-t2-l6",
+   "goc": "cn13.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghe tiếng gõ nhé!"
+  },
+  {
+   "id": "chunghia-ch13-t2-c1",
+   "goc": "cn13.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Bên trong tốt mới quý."
+  },
+  {
+   "id": "chunghia-ch13-t2-c2",
+   "goc": "cn13.t2.c2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp nào chắc hơn?"
+  },
+  {
+   "id": "chunghia-ch13-t3-l1",
+   "goc": "cn13.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai hộp nằm cạnh nhau trên quầy."
+  },
+  {
+   "id": "chunghia-ch13-t3-l2",
+   "goc": "cn13.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm gõ thử, rồi chọn hộp chắc nhé!"
+  },
+  {
+   "id": "chunghia-ch13-t3-v1-start",
+   "goc": "cn13.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm gõ thử. Chạm nữa để chọn!"
+  },
+  {
+   "id": "chunghia-ch13-t3-v1-wrong",
+   "goc": "cn13.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp này chưa chắc. Chọn hộp khác!"
+  },
+  {
+   "id": "chunghia-ch13-t3-v1-hint",
+   "goc": "cn13.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp nào kêu cộc cộc?"
+  },
+  {
+   "id": "chunghia-ch13-t3-v1-done",
+   "goc": "cn13.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp gỗ chắc hơn!"
+  },
+  {
+   "id": "chunghia-ch13-t3-l3",
+   "goc": "cn13.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp bóng kêu bụp, mẻ một góc nhỏ."
+  },
+  {
+   "id": "chunghia-ch13-t3-l4",
+   "goc": "cn13.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp gỗ kêu cộc cộc, chắc nịch."
+  },
+  {
+   "id": "chunghia-ch13-t3-l5",
+   "goc": "cn13.t3.l5",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hộp gỗ tốt hơn thật! Tớ hiểu rồi."
+  },
+  {
+   "id": "chunghia-ch13-t3-l6",
+   "goc": "cn13.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch13-t3-c1",
+   "goc": "cn13.t3.c1",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Bụp! Nghe lạ quá."
+  },
+  {
+   "id": "chunghia-ch13-t3-c2",
+   "goc": "cn13.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cộc cộc! Chắc thật."
+  },
+  {
+   "id": "chunghia-ch13-t4-l1",
+   "goc": "cn13.t4.l1",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hôm nay Nhím nhặt giúp tớ cây bút."
+  },
+  {
+   "id": "chunghia-ch13-t4-l2",
+   "goc": "cn13.t4.l2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hả? Tớ chỉ tiện tay thôi mà."
+  },
+  {
+   "id": "chunghia-ch13-t4-l3",
+   "goc": "cn13.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu giúp bạn, tớ khen cậu nhé!"
+  },
+  {
+   "id": "chunghia-ch13-t4-l4",
+   "goc": "cn13.t4.l4",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ôi vui quá! Khen như vậy tớ thích hơn!"
+  },
+  {
+   "id": "chunghia-ch13-t4-l5",
+   "goc": "cn13.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Khen bạn vì việc tốt, không vì đồ đẹp."
+  },
+  {
+   "id": "chunghia-ch13-t4-l6",
+   "goc": "cn13.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Việc tốt đáng khen nhất!"
+  },
+  {
+   "id": "chunghia-ch13-t4-c1",
+   "goc": "cn13.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Khen việc tốt của bạn."
+  },
+  {
+   "id": "chunghia-ch13-t4-c2",
+   "goc": "cn13.t4.c2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ vui lắm!"
+  },
+  {
+   "id": "chunghia-ch13-t5-l1",
+   "goc": "cn13.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch13-t5-v1-start",
+   "goc": "cn13.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch13-t5-v1-wrong",
+   "goc": "cn13.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch13-t5-v1-hint",
+   "goc": "cn13.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hộp nào chắc? Và lớp phủ ngoài là gì?"
+  },
+  {
+   "id": "chunghia-ch13-t5-v1-done",
+   "goc": "cn13.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch13-t5-l2",
+   "goc": "cn13.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch13-t5-l3",
+   "goc": "cn13.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch13-t5-l4",
+   "goc": "cn13.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười ba mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch13-t5-l5",
+   "goc": "cn13.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười ba hạt đã về. Còn mười bảy hạt nữa."
+  },
+  {
+   "id": "chunghia-ch13-t5-l6",
+   "goc": "cn13.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết nhìn cái bên trong rồi!"
+  },
+  {
+   "id": "chunghia-ch13-t5-l7",
+   "goc": "cn13.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới Đảo Ngon Miệng, giữa hai quầy bánh."
+  },
+  {
+   "id": "chunghia-ch13-q1-cauHoi",
+   "goc": "cn13.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp nào chắc hơn?"
+  },
+  {
+   "id": "chunghia-ch13-q1-khen",
+   "goc": "cn13.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch13-q1-goiY",
+   "goc": "cn13.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp nào kêu cộc cộc?"
+  },
+  {
+   "id": "chunghia-ch13-q1-lc1",
+   "goc": "cn13.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp gỗ mộc"
+  },
+  {
+   "id": "chunghia-ch13-q1-lc2",
+   "goc": "cn13.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp sơn bóng"
+  },
+  {
+   "id": "chunghia-ch13-q1-lc3",
+   "goc": "cn13.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp nào cũng chắc"
+  },
+  {
+   "id": "chunghia-ch13-q2-cauHoi",
+   "goc": "cn13.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm khen Nhím vì sao?"
+  },
+  {
+   "id": "chunghia-ch13-q2-khen",
+   "goc": "cn13.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch13-q2-goiY",
+   "goc": "cn13.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím đã làm việc gì?"
+  },
+  {
+   "id": "chunghia-ch13-q2-lc1",
+   "goc": "cn13.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì việc tốt"
+  },
+  {
+   "id": "chunghia-ch13-q2-lc2",
+   "goc": "cn13.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì đồ đẹp"
+  },
+  {
+   "id": "chunghia-ch13-q2-lc3",
+   "goc": "cn13.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì cao to"
+  },
+  {
+   "id": "chunghia-ch13-ket",
+   "goc": "cn13.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Tốt gỗ hơn tốt nước sơn!"
+  },
+  {
+   "id": "chunghia-ch13-t5-c1",
+   "goc": "cn13.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười ba lá."
+  },
+  {
+   "id": "chunghia-ch13-t5-c2",
+   "goc": "cn13.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười ba hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch13-t5-c3",
+   "goc": "cn13.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười bảy hạt nữa!"
+  }
+ ]
+}

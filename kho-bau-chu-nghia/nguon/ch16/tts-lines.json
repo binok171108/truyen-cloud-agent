@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch16",
+ "title": "Chương 16: Há Miệng Chờ Sung",
+ "lines": [
+  {
+   "id": "chunghia-ch16-t1-l1",
+   "goc": "cn16.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười sáu rơi xuống đồng hoa giấc mơ, dưới cây sung."
+  },
+  {
+   "id": "chunghia-ch16-t1-l2",
+   "goc": "cn16.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây sung to, quả chín mọc thành chùm ở thân."
+  },
+  {
+   "id": "chunghia-ch16-t1-l3",
+   "goc": "cn16.t1.l3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ nằm đây, quả sẽ rụng vào miệng thôi!"
+  },
+  {
+   "id": "chunghia-ch16-t1-l4",
+   "goc": "cn16.t1.l4",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Chờ mãi chẳng có gì đâu con."
+  },
+  {
+   "id": "chunghia-ch16-t1-l5",
+   "goc": "cn16.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bắp há miệng chờ lâu rồi kìa!"
+  },
+  {
+   "id": "chunghia-ch16-t1-l6",
+   "goc": "cn16.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ có cách hay hơn nhé!"
+  },
+  {
+   "id": "chunghia-ch16-t1-c1",
+   "goc": "cn16.t1.c1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Quả sung chín thơm lắm."
+  },
+  {
+   "id": "chunghia-ch16-t1-c2",
+   "goc": "cn16.t1.c2",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ chờ quả rụng."
+  },
+  {
+   "id": "chunghia-ch16-t2-l1",
+   "goc": "cn16.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió không thổi. Quả sung vẫn treo trên thân."
+  },
+  {
+   "id": "chunghia-ch16-t2-l2",
+   "goc": "cn16.t2.l2",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Sao chưa rụng nhỉ? Tớ đói rồi!"
+  },
+  {
+   "id": "chunghia-ch16-t2-l3",
+   "goc": "cn16.t2.l3",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Muốn có quả thì phải tự làm."
+  },
+  {
+   "id": "chunghia-ch16-t2-l4",
+   "goc": "cn16.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Há miệng chờ sung thì chẳng được gì!"
+  },
+  {
+   "id": "chunghia-ch16-t2-l5",
+   "goc": "cn16.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm hỏi Ba cách hái an toàn nhé."
+  },
+  {
+   "id": "chunghia-ch16-t2-l6",
+   "goc": "cn16.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có thang thấp để dựa kìa!"
+  },
+  {
+   "id": "chunghia-ch16-t2-c1",
+   "goc": "cn16.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Muốn có thì phải làm."
+  },
+  {
+   "id": "chunghia-ch16-t2-c2",
+   "goc": "cn16.t2.c2",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Thang thấp ba bậc."
+  },
+  {
+   "id": "chunghia-ch16-t3-l1",
+   "goc": "cn16.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có ba cách để lấy quả sung."
+  },
+  {
+   "id": "chunghia-ch16-t3-l2",
+   "goc": "cn16.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn cách đúng cho Bắp nhé!"
+  },
+  {
+   "id": "chunghia-ch16-t3-v1-start",
+   "goc": "cn16.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm cách đúng để lấy quả!"
+  },
+  {
+   "id": "chunghia-ch16-t3-v1-wrong",
+   "goc": "cn16.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cách này chưa hái được. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch16-t3-v1-hint",
+   "goc": "cn16.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba giữ thang, Cốm hái bậc thấp."
+  },
+  {
+   "id": "chunghia-ch16-t3-v1-done",
+   "goc": "cn16.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cách này đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch16-t3-l3",
+   "goc": "cn16.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba giữ thang vững. Cốm hái quả sung chín ở bậc thấp."
+  },
+  {
+   "id": "chunghia-ch16-t3-l4",
+   "goc": "cn16.t3.l4",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ cũng muốn hái! Ba giúp tớ nhé?"
+  },
+  {
+   "id": "chunghia-ch16-t3-l5",
+   "goc": "cn16.t3.l5",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ừ, ba giữ thang. Con hái từng quả nhé."
+  },
+  {
+   "id": "chunghia-ch16-t3-l6",
+   "goc": "cn16.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch16-t3-c1",
+   "goc": "cn16.t3.c1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Nằm chờ thì không có quả."
+  },
+  {
+   "id": "chunghia-ch16-t3-c2",
+   "goc": "cn16.t3.c2",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba giữ thang cho con."
+  },
+  {
+   "id": "chunghia-ch16-t4-l1",
+   "goc": "cn16.t4.l1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Sáng rồi, con dậy gấp chăn nào."
+  },
+  {
+   "id": "chunghia-ch16-t4-l2",
+   "goc": "cn16.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con tự gấp chăn ạ!"
+  },
+  {
+   "id": "chunghia-ch16-t4-l3",
+   "goc": "cn16.t4.l3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cặp của con để đâu?"
+  },
+  {
+   "id": "chunghia-ch16-t4-l4",
+   "goc": "cn16.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con tự cất cặp lên giá!"
+  },
+  {
+   "id": "chunghia-ch16-t4-l5",
+   "goc": "cn16.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Việc của mình, mình tự làm nhé!"
+  },
+  {
+   "id": "chunghia-ch16-t4-l6",
+   "goc": "cn16.t4.l6",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con tự làm giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch16-t4-c1",
+   "goc": "cn16.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Việc của mình tự làm."
+  },
+  {
+   "id": "chunghia-ch16-t4-c2",
+   "goc": "cn16.t4.c2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con của mẹ giỏi quá."
+  },
+  {
+   "id": "chunghia-ch16-t5-l1",
+   "goc": "cn16.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch16-t5-v1-start",
+   "goc": "cn16.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch16-t5-v1-wrong",
+   "goc": "cn16.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch16-t5-v1-hint",
+   "goc": "cn16.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bắp nằm há miệng chờ quả gì?"
+  },
+  {
+   "id": "chunghia-ch16-t5-v1-done",
+   "goc": "cn16.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch16-t5-l2",
+   "goc": "cn16.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch16-t5-l3",
+   "goc": "cn16.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch16-t5-l4",
+   "goc": "cn16.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười sáu mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch16-t5-l5",
+   "goc": "cn16.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười sáu hạt đã về. Còn mười bốn hạt nữa."
+  },
+  {
+   "id": "chunghia-ch16-t5-l6",
+   "goc": "cn16.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết tự làm, không ngồi chờ!"
+  },
+  {
+   "id": "chunghia-ch16-t5-l7",
+   "goc": "cn16.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới sân bóng chày, bãi trống cuối sân."
+  },
+  {
+   "id": "chunghia-ch16-q1-cauHoi",
+   "goc": "cn16.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn có quả sung, làm gì?"
+  },
+  {
+   "id": "chunghia-ch16-q1-khen",
+   "goc": "cn16.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch16-q1-goiY",
+   "goc": "cn16.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba giữ cái gì?"
+  },
+  {
+   "id": "chunghia-ch16-q1-lc1",
+   "goc": "cn16.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cùng Ba hái"
+  },
+  {
+   "id": "chunghia-ch16-q1-lc2",
+   "goc": "cn16.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nằm chờ"
+  },
+  {
+   "id": "chunghia-ch16-q1-lc3",
+   "goc": "cn16.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đợi mưa"
+  },
+  {
+   "id": "chunghia-ch16-q2-cauHoi",
+   "goc": "cn16.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng dậy, Cốm tự làm gì?"
+  },
+  {
+   "id": "chunghia-ch16-q2-khen",
+   "goc": "cn16.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch16-q2-goiY",
+   "goc": "cn16.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm tự làm hai việc gì?"
+  },
+  {
+   "id": "chunghia-ch16-q2-lc1",
+   "goc": "cn16.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gấp chăn, cất cặp"
+  },
+  {
+   "id": "chunghia-ch16-q2-lc2",
+   "goc": "cn16.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nằm ườn"
+  },
+  {
+   "id": "chunghia-ch16-q2-lc3",
+   "goc": "cn16.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắt Mẹ làm"
+  },
+  {
+   "id": "chunghia-ch16-ket",
+   "goc": "cn16.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Há miệng chờ sung!"
+  },
+  {
+   "id": "chunghia-ch16-t5-c1",
+   "goc": "cn16.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười sáu lá."
+  },
+  {
+   "id": "chunghia-ch16-t5-c2",
+   "goc": "cn16.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười sáu hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch16-t5-c3",
+   "goc": "cn16.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười bốn hạt nữa!"
+  }
+ ]
+}

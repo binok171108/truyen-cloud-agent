@@ -1,0 +1,542 @@
+{
+ "chapter": "chunghia-ch02",
+ "title": "Chương 2: Có Công Mài Sắt, Có Ngày Nên Kim",
+ "lines": [
+  {
+   "id": "chunghia-ch02-t1-l1",
+   "goc": "cn02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai rơi xuống sân trường của Tí."
+  },
+  {
+   "id": "chunghia-ch02-t1-l2",
+   "goc": "cn02.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở góc sân, một bà cụ đang ngồi mài thanh sắt trên tảng đá."
+  },
+  {
+   "id": "chunghia-ch02-t1-l3",
+   "goc": "cn02.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bà ơi, bà mài sắt để làm gì ạ?"
+  },
+  {
+   "id": "chunghia-ch02-t1-l4",
+   "goc": "cn02.t1.l4",
+   "scene": "s1",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Bà mài thành một cây kim, cháu ạ."
+  },
+  {
+   "id": "chunghia-ch02-t1-l5",
+   "goc": "cn02.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thanh sắt to thế, sao thành kim được?"
+  },
+  {
+   "id": "chunghia-ch02-t1-l6",
+   "goc": "cn02.t1.l6",
+   "scene": "s1",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Mỗi ngày mài một chút, nhiều ngày sẽ thành kim."
+  },
+  {
+   "id": "chunghia-ch02-t1-c1",
+   "goc": "cn02.t1.c1",
+   "scene": "s1",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Sắt cứng, nhưng không cứng mãi."
+  },
+  {
+   "id": "chunghia-ch02-t1-c2",
+   "goc": "cn02.t1.c2",
+   "scene": "s1",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Đá này mài được nhiều lắm."
+  },
+  {
+   "id": "chunghia-ch02-t1-c3",
+   "goc": "cn02.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kim bé xíu nhưng khó làm!"
+  },
+  {
+   "id": "chunghia-ch02-t2-l1",
+   "goc": "cn02.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ngồi ở bàn học, chống cằm thở dài."
+  },
+  {
+   "id": "chunghia-ch02-t2-l2",
+   "goc": "cn02.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chữ tớ xấu quá. Tớ chán viết lắm rồi!"
+  },
+  {
+   "id": "chunghia-ch02-t2-l3",
+   "goc": "cn02.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bà cụ mài sắt lâu thế mà không chán nhỉ?"
+  },
+  {
+   "id": "chunghia-ch02-t2-l4",
+   "goc": "cn02.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hạt giống nằm ngay đầu thanh sắt kìa!"
+  },
+  {
+   "id": "chunghia-ch02-t2-l5",
+   "goc": "cn02.t2.l5",
+   "scene": "s2",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Muốn lấy hạt thì giúp bà mài vài nhát nhé."
+  },
+  {
+   "id": "chunghia-ch02-t2-l6",
+   "goc": "cn02.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, cháu giúp bà ạ!"
+  },
+  {
+   "id": "chunghia-ch02-t2-c1",
+   "goc": "cn02.t2.c1",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chữ tớ xấu thật mà."
+  },
+  {
+   "id": "chunghia-ch02-t2-c2",
+   "goc": "cn02.t2.c2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ đẹp được nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t2-c3",
+   "goc": "cn02.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống ở đầu sắt kìa!"
+  },
+  {
+   "id": "chunghia-ch02-t3-l1",
+   "goc": "cn02.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm cầm thanh sắt, chà lên tảng đá."
+  },
+  {
+   "id": "chunghia-ch02-t3-l2",
+   "goc": "cn02.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chà thật đều tay, từng nhát một nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t3-v1-start",
+   "goc": "cn02.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chà sắt qua lại trên đá nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t3-v1-wrong",
+   "goc": "cn02.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chà đều tay hơn nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t3-v1-hint",
+   "goc": "cn02.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo qua kéo lại trên tảng đá."
+  },
+  {
+   "id": "chunghia-ch02-t3-v1-done",
+   "goc": "cn02.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ mười hai nhát rồi!"
+  },
+  {
+   "id": "chunghia-ch02-t3-l3",
+   "goc": "cn02.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thanh sắt nhỏ dần, đầu nhọn dần."
+  },
+  {
+   "id": "chunghia-ch02-t3-l4",
+   "goc": "cn02.t3.l4",
+   "scene": "s3",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Giỏi lắm! Cháu thấy chưa, nhát nào cũng có ích."
+  },
+  {
+   "id": "chunghia-ch02-t3-l5",
+   "goc": "cn02.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống trên đầu sắt sáng lên."
+  },
+  {
+   "id": "chunghia-ch02-t3-l6",
+   "goc": "cn02.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy mà chỉ mới mười hai nhát thôi!"
+  },
+  {
+   "id": "chunghia-ch02-t3-c1",
+   "goc": "cn02.t3.c1",
+   "scene": "s3",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Nhát nào cũng có ích."
+  },
+  {
+   "id": "chunghia-ch02-t3-c2",
+   "goc": "cn02.t3.c2",
+   "scene": "s3",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Đá nhẵn là nhờ mài lâu."
+  },
+  {
+   "id": "chunghia-ch02-t3-c3",
+   "goc": "cn02.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch02-t4-l1",
+   "goc": "cn02.t4.l1",
+   "scene": "s4",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Việc khó cứ làm từng chút một, ngày nào cũng làm."
+  },
+  {
+   "id": "chunghia-ch02-t4-l2",
+   "goc": "cn02.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy mỗi ngày tớ viết một dòng chữ thôi, được không?"
+  },
+  {
+   "id": "chunghia-ch02-t4-l3",
+   "goc": "cn02.t4.l3",
+   "scene": "s4",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Được chứ. Mỗi ngày một dòng, chữ sẽ đẹp dần."
+  },
+  {
+   "id": "chunghia-ch02-t4-l4",
+   "goc": "cn02.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu cũng sẽ làm thế ạ."
+  },
+  {
+   "id": "chunghia-ch02-t4-l5",
+   "goc": "cn02.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hôm nay mình viết một dòng nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t4-l6",
+   "goc": "cn02.t4.l6",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ừ, tớ viết ngay đây!"
+  },
+  {
+   "id": "chunghia-ch02-t4-c1",
+   "goc": "cn02.t4.c1",
+   "scene": "s4",
+   "voice": "bacu",
+   "speaker": "Bà cụ",
+   "text": "Cây kim này mài từ sắt đó."
+  },
+  {
+   "id": "chunghia-ch02-t4-c2",
+   "goc": "cn02.t4.c2",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mỗi ngày một dòng nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t4-c3",
+   "goc": "cn02.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng viết một dòng!"
+  },
+  {
+   "id": "chunghia-ch02-t5-l1",
+   "goc": "cn02.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch02-t5-v1-start",
+   "goc": "cn02.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch02-t5-v1-wrong",
+   "goc": "cn02.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch02-t5-v1-hint",
+   "goc": "cn02.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bà cụ mài sắt thành gì?"
+  },
+  {
+   "id": "chunghia-ch02-t5-v1-done",
+   "goc": "cn02.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch02-t5-l2",
+   "goc": "cn02.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch02-t5-l3",
+   "goc": "cn02.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch02-t5-l4",
+   "goc": "cn02.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch02-t5-l5",
+   "goc": "cn02.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai hạt đã về. Còn hai mươi tám hạt nữa."
+  },
+  {
+   "id": "chunghia-ch02-t5-l6",
+   "goc": "cn02.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm kiên trì giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch02-t5-l7",
+   "goc": "cn02.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới hồ sao ước."
+  },
+  {
+   "id": "chunghia-ch02-q1-cauHoi",
+   "goc": "cn02.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn làm việc khó, mình làm sao?"
+  },
+  {
+   "id": "chunghia-ch02-q1-khen",
+   "goc": "cn02.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Từng chút một."
+  },
+  {
+   "id": "chunghia-ch02-q1-goiY",
+   "goc": "cn02.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bà cụ mài mỗi ngày thế nào?"
+  },
+  {
+   "id": "chunghia-ch02-q1-lc1",
+   "goc": "cn02.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm từng chút mỗi ngày"
+  },
+  {
+   "id": "chunghia-ch02-q1-lc2",
+   "goc": "cn02.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ ngay"
+  },
+  {
+   "id": "chunghia-ch02-q1-lc3",
+   "goc": "cn02.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ người khác"
+  },
+  {
+   "id": "chunghia-ch02-q2-cauHoi",
+   "goc": "cn02.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí hứa làm gì mỗi ngày?"
+  },
+  {
+   "id": "chunghia-ch02-q2-khen",
+   "goc": "cn02.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch02-q2-goiY",
+   "goc": "cn02.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chữ Tí xấu, nên làm gì?"
+  },
+  {
+   "id": "chunghia-ch02-q2-lc1",
+   "goc": "cn02.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Viết một dòng chữ"
+  },
+  {
+   "id": "chunghia-ch02-q2-lc2",
+   "goc": "cn02.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi cả ngày"
+  },
+  {
+   "id": "chunghia-ch02-q2-lc3",
+   "goc": "cn02.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ sớm"
+  },
+  {
+   "id": "chunghia-ch02-ket",
+   "goc": "cn02.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Có công mài sắt, có ngày nên kim!"
+  },
+  {
+   "id": "chunghia-ch02-t5-c1",
+   "goc": "cn02.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai lá."
+  },
+  {
+   "id": "chunghia-ch02-t5-c2",
+   "goc": "cn02.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch02-t5-c3",
+   "goc": "cn02.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi tám hạt!"
+  }
+ ]
+}

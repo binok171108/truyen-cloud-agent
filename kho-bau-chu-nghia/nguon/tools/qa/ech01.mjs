@@ -1,0 +1,6 @@
+// chapter 1: does anybody run through the frog on the way from the well to the tree? prints the nearest distance to it
+import { open } from './lib.mjs'; const { p, errs, close } = await open('01', { clock: true }); await p.clock.pauseAt(new Date(Date.now() + 60000));
+await p.evaluate(() => { const st = window.__story; window.__m = {}; pc.Application.getApplication().on('update', () => { const e = st.world.props.ech.getPosition(); if (e.y > .5) return; for (const a of Object.values(st.cast.actors)) { if (!a.wrap.enabled || a.spec.hover) continue; const d = Math.hypot(a.curX - e.x, a.curZ - e.z), k = `s${st.getSceneIdx() + 1}b${st.getBeatIdx() + 1} ${a.spec.id} ${a.waypoints?.length ? 'run' : 'stand'}`; if (d < 1.2 && d < (window.__m[k]?.[0] ?? 9)) window.__m[k] = [+d.toFixed(2), +a.curX.toFixed(2), +a.curZ.toFixed(2)]; } }); });
+await p.evaluate(() => window.__story.goToScene(2, { instant: true, targetBeat: 5 })); await p.clock.runFor(800);
+for (const [s, b] of [[3, 0], [3, 1], [3, 4], [3, 5], [4, 0]]) { await p.evaluate(([s, b]) => window.__story.step(s, b), [s, b]); await p.clock.runFor(b ? 1500 : 9000); }
+console.log(await p.evaluate(() => window.__m), errs.length); await close();

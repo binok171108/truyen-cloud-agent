@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch10",
+ "title": "Chương 10: Cái Khó Ló Cái Khôn",
+ "lines": [
+  {
+   "id": "chunghia-ch10-t1-l1",
+   "goc": "cn10.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười rơi xuống giếng làng ở trang trại của Na."
+  },
+  {
+   "id": "chunghia-ch10-t1-l2",
+   "goc": "cn10.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngô làm rơi cái gàu xuống hố nông bên giếng."
+  },
+  {
+   "id": "chunghia-ch10-t1-l3",
+   "goc": "cn10.t1.l3",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Ôi, gàu nhà em rơi rồi!"
+  },
+  {
+   "id": "chunghia-ch10-t1-l4",
+   "goc": "cn10.t1.l4",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Đừng lo, mình nghĩ cách nhé."
+  },
+  {
+   "id": "chunghia-ch10-t1-l5",
+   "goc": "cn10.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quai gàu thò lên một chút kìa."
+  },
+  {
+   "id": "chunghia-ch10-t1-l6",
+   "goc": "cn10.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Với tay không tới. Phải làm sao?"
+  },
+  {
+   "id": "chunghia-ch10-t1-c1",
+   "goc": "cn10.t1.c1",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Gàu của em đó."
+  },
+  {
+   "id": "chunghia-ch10-t1-c2",
+   "goc": "cn10.t1.c2",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Mình nghĩ ra cách mà."
+  },
+  {
+   "id": "chunghia-ch10-t2-l1",
+   "goc": "cn10.t2.l1",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tay mình ngắn quá, không với tới."
+  },
+  {
+   "id": "chunghia-ch10-t2-l2",
+   "goc": "cn10.t2.l2",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em thử lấy cành cây nhé?"
+  },
+  {
+   "id": "chunghia-ch10-t2-l3",
+   "goc": "cn10.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên hàng rào có một cành cây và sợi dây gai."
+  },
+  {
+   "id": "chunghia-ch10-t2-l4",
+   "goc": "cn10.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cái khó ló cái khôn! Nghĩ thêm cách nữa."
+  },
+  {
+   "id": "chunghia-ch10-t2-l5",
+   "goc": "cn10.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình ghép cành với dây thành gậy móc!"
+  },
+  {
+   "id": "chunghia-ch10-t2-l6",
+   "goc": "cn10.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gậy móc nghe hay đó!"
+  },
+  {
+   "id": "chunghia-ch10-t2-c1",
+   "goc": "cn10.t2.c1",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Cành cây khá dài đó."
+  },
+  {
+   "id": "chunghia-ch10-t2-c2",
+   "goc": "cn10.t2.c2",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Sợi dây gai chắc lắm."
+  },
+  {
+   "id": "chunghia-ch10-t3-l1",
+   "goc": "cn10.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cành cây, dây gai và cái gàu nằm gần giếng."
+  },
+  {
+   "id": "chunghia-ch10-t3-l2",
+   "goc": "cn10.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ghép cành với dây, rồi móc gàu lên!"
+  },
+  {
+   "id": "chunghia-ch10-t3-v1-start",
+   "goc": "cn10.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ghép cành với dây, rồi móc gàu!"
+  },
+  {
+   "id": "chunghia-ch10-t3-v1-wrong",
+   "goc": "cn10.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chưa đúng chỗ. Thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch10-t3-v1-hint",
+   "goc": "cn10.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cành và dây ghép thành gậy móc."
+  },
+  {
+   "id": "chunghia-ch10-t3-v1-done",
+   "goc": "cn10.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gàu lên khỏi hố rồi!"
+  },
+  {
+   "id": "chunghia-ch10-t3-l3",
+   "goc": "cn10.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cành và dây thành gậy móc. Cốm móc quai gàu."
+  },
+  {
+   "id": "chunghia-ch10-t3-l4",
+   "goc": "cn10.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gàu nhấc lên khỏi hố nông. Hạt giống sáng lên!"
+  },
+  {
+   "id": "chunghia-ch10-t3-l5",
+   "goc": "cn10.t3.l5",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Cảm ơn mọi người, gàu về rồi!"
+  },
+  {
+   "id": "chunghia-ch10-t3-l6",
+   "goc": "cn10.t3.l6",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Nghĩ ra cách hay thật!"
+  },
+  {
+   "id": "chunghia-ch10-t3-c1",
+   "goc": "cn10.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gậy móc mới ghép."
+  },
+  {
+   "id": "chunghia-ch10-t3-c2",
+   "goc": "cn10.t3.c2",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Gàu lên rồi!"
+  },
+  {
+   "id": "chunghia-ch10-t4-l1",
+   "goc": "cn10.t4.l1",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em không mở được hộp bánh!"
+  },
+  {
+   "id": "chunghia-ch10-t4-l2",
+   "goc": "cn10.t4.l2",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Dừng lại nào. Mình nghĩ ba cách."
+  },
+  {
+   "id": "chunghia-ch10-t4-l3",
+   "goc": "cn10.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cách một: xoay nắp. Cách hai: kéo nhẹ."
+  },
+  {
+   "id": "chunghia-ch10-t4-l4",
+   "goc": "cn10.t4.l4",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Cách ba: nhờ người lớn giúp."
+  },
+  {
+   "id": "chunghia-ch10-t4-l5",
+   "goc": "cn10.t4.l5",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Mở được rồi! Em nghĩ cách giỏi chưa?"
+  },
+  {
+   "id": "chunghia-ch10-t4-l6",
+   "goc": "cn10.t4.l6",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Gặp khó thì dừng, nghĩ ba cách nhé."
+  },
+  {
+   "id": "chunghia-ch10-t4-c1",
+   "goc": "cn10.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Dừng lại, nghĩ ba cách."
+  },
+  {
+   "id": "chunghia-ch10-t4-c2",
+   "goc": "cn10.t4.c2",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em mở được rồi!"
+  },
+  {
+   "id": "chunghia-ch10-t5-l1",
+   "goc": "cn10.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch10-t5-v1-start",
+   "goc": "cn10.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch10-t5-v1-wrong",
+   "goc": "cn10.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch10-t5-v1-hint",
+   "goc": "cn10.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khó thì ló ra điều gì hay?"
+  },
+  {
+   "id": "chunghia-ch10-t5-v1-done",
+   "goc": "cn10.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch10-t5-l2",
+   "goc": "cn10.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch10-t5-l3",
+   "goc": "cn10.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch10-t5-l4",
+   "goc": "cn10.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch10-t5-l5",
+   "goc": "cn10.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hạt đã về. Còn hai mươi hạt nữa."
+  },
+  {
+   "id": "chunghia-ch10-t5-l6",
+   "goc": "cn10.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm gặp khó biết dừng lại nghĩ cách!"
+  },
+  {
+   "id": "chunghia-ch10-t5-l7",
+   "goc": "cn10.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới phòng thủ công nhà Én."
+  },
+  {
+   "id": "chunghia-ch10-q1-cauHoi",
+   "goc": "cn10.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gàu rơi xuống hố, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch10-q1-khen",
+   "goc": "cn10.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch10-q1-goiY",
+   "goc": "cn10.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cành với dây ghép thành gì?"
+  },
+  {
+   "id": "chunghia-ch10-q1-lc1",
+   "goc": "cn10.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ghép gậy móc"
+  },
+  {
+   "id": "chunghia-ch10-q1-lc2",
+   "goc": "cn10.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khóc to"
+  },
+  {
+   "id": "chunghia-ch10-q1-lc3",
+   "goc": "cn10.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi"
+  },
+  {
+   "id": "chunghia-ch10-q2-cauHoi",
+   "goc": "cn10.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gặp khó, mình nghĩ mấy cách?"
+  },
+  {
+   "id": "chunghia-ch10-q2-khen",
+   "goc": "cn10.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch10-q2-goiY",
+   "goc": "cn10.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na bảo nghĩ mấy cách?"
+  },
+  {
+   "id": "chunghia-ch10-q2-lc1",
+   "goc": "cn10.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba cách"
+  },
+  {
+   "id": "chunghia-ch10-q2-lc2",
+   "goc": "cn10.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cách nào"
+  },
+  {
+   "id": "chunghia-ch10-q2-lc3",
+   "goc": "cn10.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cách"
+  },
+  {
+   "id": "chunghia-ch10-ket",
+   "goc": "cn10.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Cái khó ló cái khôn!"
+  },
+  {
+   "id": "chunghia-ch10-t5-c1",
+   "goc": "cn10.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười lá."
+  },
+  {
+   "id": "chunghia-ch10-t5-c2",
+   "goc": "cn10.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch10-t5-c3",
+   "goc": "cn10.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi hạt nữa!"
+  }
+ ]
+}

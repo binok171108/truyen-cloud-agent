@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "activePreset": "a-day-out-meadow",
+  "notes": "Genshin Impact & A Day Out cozy storybook palette locks: warm sunlit key + cool teal/periwinkle shadows + pastel aerial mist + zero muddy blacks.",
+  "presets": {
+    "a-day-out-meadow": {
+      "label": "A Day Out — Soft Pastel Watercolor Meadow (Billboard Trees + Velvet Grass)",
+      "lighting": {
+        "sunColor": "#fff4dc",
+        "sunIntensity": 1.12,
+        "ambient": "#1a2430",
+        "fillColor": "#dcecff",
+        "fillIntensity": 0.0,
+        "exposure": 0.94,
+        "toneMapping": "NEUTRAL",
+        "clearColor": [0.46, 0.79, 0.92],
+        "skyZenith": "#45a3dc",
+        "skyUpper": "#70bee8",
+        "skyMid": "#8bcfec",
+        "skyHorizon": "#cdeaea",
+        "skyHorizonWarm": "#fff4dc",
+        "fogColor": "#cdeaea",
+        "fogStart": 30.0,
+        "fogEnd": 82.0,
+        "cloudTop": "#ffffff",
+        "cloudWarmRim": "#fffaf2",
+        "cloudShadow": "#bad5e9"
+      },
+      "cyclesBake": {
+        "sunEnergy": 4.2,
+        "sunColorRGB": [1.0, 0.94, 0.80],
+        "worldSkyRGB": [0.34, 0.70, 1.0],
+        "worldStrength": 2.05,
+        "clayBaseRGB": [0.90, 0.90, 0.91]
+      },
+      "swatches": {
+        "grass": { "shadow": "#2e7b5c", "mid": "#84b844", "lit": "#9cd04e", "tip": "#c6e664" },
+        "foliage": { "shadow": "#2a755c", "deep": "#3f9454", "mid": "#64b84a", "lit": "#94d054", "tip": "#c2e46c" },
+        "whiteTrim": { "warm": "#f4ece0", "mid": "#fcf8f0", "lit": "#ffffff" },
+        "bark": { "shadow": "#6a5668", "mid": "#96725a", "lit": "#b89478", "moss": "#6cb654" },
+        "stone": { "mortar": "#94a9bc", "pal": ["#f3ece0", "#e6dcc8", "#faf5eb", "#d8d4c8"], "moss": "#7ca864" },
+        "steppingStone": { "edge": "#d8ceb8", "pal": ["#f7f2e8", "#eee6d4", "#fcf9f2", "#e5dcc8"] },
+        "dirtPath": { "dark": "#cbb594", "mid": "#e4d4b8", "lit": "#f2e8d4" },
+        "soil": { "dark": "#755846", "mid": "#937159", "lit": "#b08d72" },
+        "soilStrata": { "grass": "#84b844", "top": "#85644e", "mid": "#c89e76", "deep": "#998272" },
+        "plaster": { "warm": "#f7f1e6", "mid": "#fdfaf2", "lit": "#ffffff" },
+        "roof": { "dark": "#94526c", "base": "#e47e68", "lit": "#f6a48e" },
+        "timber": { "dark": "#8e6656", "mid": "#c49464", "lit": "#e2b886" },
+        "wicker": { "dark": "#98704e", "mid": "#c49b6c", "lit": "#e0be8e" },
+        "distHill": { "base": "#66b064", "lit": "#94cc62", "haze": "#b4dce0" },
+        "distMountain": { "base": "#94b4d8", "mid": "#b4cae8", "ridge": "#e8f2fc" },
+        "pear": "#a8d64c",
+        "carrot": "#f68438",
+        "oakDark": "#a47a58",
+        "iron": "#5c6d86",
+        "winGlow": "#ffeaa0",
+        "apronGrass": "#84b844"
+      },
+      "shaderParams": {
+        "terrain": {
+          "rampA": 0.08, "rampB": 0.62,
+          "litMult": [1.02, 1.03, 0.84], "shadeCol": [0.075, 0.275, 0.195], "shadeBlend": 0.68,
+          "pastelLift": [0.008, 0.012, 0.005],
+          "rimColor": [0.96, 1.0, 0.90], "rimPower": 4.0, "rimStrength": 0.02,
+          "fogMax": 0.20, "windAmp": 0.0
+        },
+        "grass": {
+          "rampA": 0.08, "rampB": 0.60,
+          "litMult": [1.06, 1.08, 0.80], "shadeCol": [0.055, 0.255, 0.175], "shadeBlend": 0.72,
+          "pastelLift": [0.006, 0.010, 0.004],
+          "rimColor": [0.98, 1.0, 0.84], "rimPower": 3.4, "rimStrength": 0.04,
+          "fogMax": 0.14, "windAmp": 0.085
+        },
+        "foliage": {
+          "rampA": 0.06, "rampB": 0.65,
+          "litMult": [1.00, 1.04, 0.86], "shadeCol": [0.070, 0.250, 0.180], "shadeBlend": 0.68,
+          "pastelLift": [0.008, 0.012, 0.006],
+          "rimColor": [0.94, 1.0, 0.84], "rimPower": 3.0, "rimStrength": 0.08,
+          "fogMax": 0.16, "windAmp": 0.028
+        },
+        "architecture": {
+          "rampA": 0.10, "rampB": 0.58,
+          "litMult": [0.92, 0.90, 0.84], "shadeCol": [0.36, 0.45, 0.62], "shadeBlend": 0.48,
+          "pastelLift": [0.010, 0.010, 0.012],
+          "rimColor": [1.0, 0.98, 0.92], "rimPower": 3.4, "rimStrength": 0.06,
+          "fogMax": 0.14, "windAmp": 0.0, "sidingStride": 0.22
+        },
+        "trim": {
+          "rampA": 0.10, "rampB": 0.58,
+          "litMult": [0.90, 0.87, 0.79], "shadeCol": [0.34, 0.43, 0.58], "shadeBlend": 0.46,
+          "pastelLift": [0.010, 0.010, 0.010],
+          "rimColor": [1.0, 0.97, 0.90], "rimPower": 3.4, "rimStrength": 0.05,
+          "fogMax": 0.14, "windAmp": 0.0
+        },
+        "roof": {
+          "rampA": 0.10, "rampB": 0.58,
+          "litMult": [1.04, 0.96, 0.90], "shadeCol": [0.38, 0.22, 0.34], "shadeBlend": 0.44,
+          "pastelLift": [0.012, 0.008, 0.010],
+          "rimColor": [1.0, 0.95, 0.90], "rimPower": 3.4, "rimStrength": 0.08,
+          "fogMax": 0.14, "windAmp": 0.0
+        },
+        "stone": {
+          "rampA": 0.10, "rampB": 0.60,
+          "litMult": [0.84, 0.82, 0.76], "shadeCol": [0.28, 0.39, 0.52], "shadeBlend": 0.50,
+          "pastelLift": [0.008, 0.008, 0.010],
+          "rimColor": [0.96, 0.99, 1.0], "rimPower": 3.4, "rimStrength": 0.04,
+          "fogMax": 0.14, "windAmp": 0.0
+        },
+        "wood": {
+          "rampA": 0.10, "rampB": 0.60,
+          "litMult": [1.14, 1.04, 0.90], "shadeTintMul": [0.64, 0.54, 0.62], "shadeCol": [0.24, 0.17, 0.22], "shadeBlend": 0.40,
+          "pastelLift": [0.010, 0.008, 0.008],
+          "rimColor": [1.0, 0.96, 0.88], "rimPower": 3.4, "rimStrength": 0.06,
+          "fogMax": 0.14, "windAmp": 0.0
+        },
+        "character": {
+          "rampA": 0.04, "rampB": 0.48, "lightMin": 0.26, "camFill": 0.30,
+          "litMult": [1.06, 1.01, 0.92],
+          "shadeTintMul": [0.74, 0.72, 0.92],
+          "shadeCol": [0.0, 0.0, 0.0], "shadeBlend": 0.0,
+          "pastelLift": [0.0, 0.0, 0.0],
+          "rimColor": [1.0, 0.96, 0.84], "rimPower": 4.5, "rimStrength": 0.03,
+          "fogMax": 0.03, "windAmp": 0.0
+        },
+        "distant": {
+          "rampA": 0.10, "rampB": 0.62,
+          "litMult": [0.98, 1.01, 0.98], "shadeCol": [0.28, 0.44, 0.60], "shadeBlend": 0.42,
+          "pastelLift": [0.020, 0.025, 0.030],
+          "rimColor": [0.94, 0.98, 1.0], "rimPower": 3.4, "rimStrength": 0.04,
+          "fogMax": 0.38, "windAmp": 0.0
+        },
+        "prop": {
+          "rampA": 0.10, "rampB": 0.56,
+          "litMult": [1.02, 1.00, 0.92], "shadeCol": [0.26, 0.34, 0.46], "shadeBlend": 0.36,
+          "pastelLift": [0.010, 0.010, 0.010],
+          "rimColor": [1.0, 0.98, 0.92], "rimPower": 3.0, "rimStrength": 0.08,
+          "fogMax": 0.12, "windAmp": 0.0
+        },
+        "propClean": {
+          "rampA": 0.05, "rampB": 0.50, "lightMin": 0.28, "camFill": 0.26,
+          "litMult": [1.05, 1.01, 0.92],
+          "shadeTintMul": [0.74, 0.70, 0.88],
+          "shadeCol": [0.0, 0.0, 0.0], "shadeBlend": 0.0,
+          "pastelLift": [0.0, 0.0, 0.0],
+          "rimColor": [1.0, 0.97, 0.86], "rimPower": 4.2, "rimStrength": 0.04,
+          "fogMax": 0.06, "windAmp": 0.0
+        },
+        "flower": {
+          "rampA": 0.06, "rampB": 0.52, "lightMin": 0.26, "camFill": 0.18,
+          "litMult": [1.06, 1.03, 0.96],
+          "shadeTintMul": [0.70, 0.72, 0.90],
+          "shadeCol": [0.0, 0.0, 0.0], "shadeBlend": 0.0,
+          "pastelLift": [0.0, 0.0, 0.0],
+          "rimColor": [1.0, 0.99, 0.92], "rimPower": 4.0, "rimStrength": 0.04,
+          "fogMax": 0.14, "windAmp": 0.085, "windPinUvY": true
+        }
+      },
+      "qaBounds": {
+        "minMeanLuma": 125,
+        "maxMeanLuma": 202,
+        "maxMuddyDarkPct": 2.0,
+        "minShadowCoolDelta": -20.0,
+        "minLightmapCoolDelta": 8.0,
+        "minSkyAzurePct": 12.0,
+        "minColorSatMean": 42.0,
+        "maxColorSatMean": 114.0
+      }
+    },
+    "mondstadt-day": {
+      "label": "Mondstadt Morning (Fresh Breeze NPR)",
+      "lighting": {
+        "sunColor": "#fff5d6",
+        "sunIntensity": 0.78,
+        "ambient": "#689ce0",
+        "fillColor": "#8cd0ff",
+        "fillIntensity": 0.30,
+        "exposure": 0.94,
+        "toneMapping": "NEUTRAL",
+        "clearColor": [0.24, 0.62, 0.96],
+        "skyZenith": "#1460d6",
+        "skyUpper": "#2e90f5",
+        "skyMid": "#6ec6ff",
+        "skyHorizon": "#dcf6ff",
+        "skyHorizonWarm": "#f5fae4",
+        "fogColor": "#8ed2fc",
+        "fogStart": 13.5,
+        "fogEnd": 44.0,
+        "cloudTop": "#ffffff",
+        "cloudWarmRim": "#fff8e2",
+        "cloudShadow": "#9ec2ec"
+      },
+      "cyclesBake": {
+        "sunEnergy": 6.0,
+        "sunColorRGB": [1.0, 0.94, 0.76],
+        "worldSkyRGB": [0.38, 0.72, 1.0],
+        "worldStrength": 1.40,
+        "clayBaseRGB": [0.88, 0.88, 0.90]
+      },
+      "swatches": {
+        "grass": { "shadow": "#389e68", "mid": "#68cc48", "lit": "#a4e454", "tip": "#d8f874" },
+        "foliage": { "shadow": "#288470", "deep": "#44ae54", "mid": "#6ed04c", "lit": "#b4ec58", "tip": "#e0fa80" },
+        "bark": { "shadow": "#6a5262", "mid": "#987158", "lit": "#be9878", "moss": "#6ec256" },
+        "stone": { "mortar": "#7492b8", "pal": ["#ede7d8", "#dcd8ca", "#f5f0e2", "#c6d0da"], "moss": "#72c25c" },
+        "dirtPath": { "dark": "#cba474", "mid": "#e8ca98", "lit": "#f7e6c4" },
+        "soil": { "dark": "#6d4e38", "mid": "#8a654a", "lit": "#a67e5f" },
+        "soilStrata": { "grass": "#68cc48", "top": "#7c583e", "mid": "#c99666", "deep": "#947864" },
+        "plaster": { "warm": "#f2e7d2", "mid": "#fcf7ea", "lit": "#fffdf8" },
+        "roof": { "dark": "#8c324a", "base": "#dc5842", "lit": "#f48862" },
+        "timber": { "dark": "#6c484c", "mid": "#a46c44", "lit": "#ca9260" },
+        "wicker": { "dark": "#8c613b", "mid": "#bc8b56", "lit": "#dbb078" },
+        "distHill": { "base": "#4ca878", "lit": "#82cc68", "haze": "#7ec2e8" },
+        "distMountain": { "base": "#669cd0", "mid": "#88bce8", "ridge": "#e8f5ff" },
+        "pear": "#9ee03c",
+        "carrot": "#fa7824",
+        "oakDark": "#8f5e42",
+        "iron": "#4e5c78",
+        "winGlow": "#ffdf7a",
+        "apronGrass": "#68cc48"
+      },
+      "shaderParams": {
+        "foliage": {
+          "celLow": -0.18, "celHigh": 0.24, "shadowFloor": 0.34,
+          "rampA": 0.20, "rampB": 0.72,
+          "shadowTint": [0.46, 0.80, 0.84], "litTint": [1.14, 1.12, 0.84],
+          "termCenter": 0.42, "termTint": [0.95, 1.18, 0.34], "sssStrength": 0.34,
+          "rimColor": [0.88, 1.0, 0.56], "rimPower": 2.6, "rimStrength": 0.26,
+          "fogMax": 0.52, "windAmp": 0.045
+        },
+        "grass": {
+          "celLow": -0.25, "celHigh": 0.28, "shadowFloor": 0.46,
+          "rampA": 0.22, "rampB": 0.76,
+          "shadowTint": [0.58, 0.86, 0.78], "litTint": [1.14, 1.10, 0.82],
+          "termCenter": 0.46, "termTint": [1.0, 1.16, 0.38], "sssStrength": 0.24,
+          "rimColor": [0.94, 1.0, 0.60], "rimPower": 3.0, "rimStrength": 0.16,
+          "fogMax": 0.48, "windAmp": 0.085
+        },
+        "terrain": {
+          "celLow": -0.12, "celHigh": 0.30, "shadowFloor": 0.42,
+          "rampA": 0.24, "rampB": 0.78,
+          "shadowTint": [0.64, 0.82, 0.96], "litTint": [1.06, 1.04, 0.92],
+          "termCenter": 0.45, "termTint": [0.88, 1.08, 0.48], "sssStrength": 0.10,
+          "rimColor": [0.86, 0.96, 1.0], "rimPower": 4.0, "rimStrength": 0.04,
+          "fogMax": 0.68, "windAmp": 0.0
+        },
+        "architecture": {
+          "celLow": 0.04, "celHigh": 0.22, "shadowFloor": 0.40,
+          "rampA": 0.24, "rampB": 0.74,
+          "shadowTint": [0.66, 0.74, 0.98], "litTint": [1.08, 1.02, 0.90],
+          "termCenter": 0.44, "termTint": [1.05, 0.72, 0.52], "sssStrength": 0.08,
+          "rimColor": [1.0, 0.96, 0.84], "rimPower": 3.2, "rimStrength": 0.12,
+          "fogMax": 0.58, "windAmp": 0.0
+        },
+        "stone": {
+          "celLow": 0.02, "celHigh": 0.20, "shadowFloor": 0.42,
+          "rampA": 0.22, "rampB": 0.72,
+          "shadowTint": [0.64, 0.76, 1.0], "litTint": [1.04, 1.02, 0.94],
+          "termCenter": 0.42, "termTint": [0.82, 0.90, 1.05], "sssStrength": 0.05,
+          "rimColor": [0.92, 0.97, 1.0], "rimPower": 3.0, "rimStrength": 0.14,
+          "fogMax": 0.60, "windAmp": 0.0
+        },
+        "wood": {
+          "celLow": 0.00, "celHigh": 0.24, "shadowFloor": 0.36,
+          "rampA": 0.22, "rampB": 0.74,
+          "shadowTint": [0.70, 0.68, 0.92], "litTint": [1.08, 1.01, 0.88],
+          "termCenter": 0.44, "termTint": [1.05, 0.74, 0.46], "sssStrength": 0.08,
+          "rimColor": [1.0, 0.94, 0.78], "rimPower": 3.0, "rimStrength": 0.10,
+          "fogMax": 0.54, "windAmp": 0.0
+        },
+        "character": {
+          "celLow": 0.06, "celHigh": 0.16, "shadowFloor": 0.52,
+          "rampA": 0.28, "rampB": 0.70,
+          "shadowTint": [0.82, 0.78, 0.98], "litTint": [1.05, 1.02, 0.96],
+          "termCenter": 0.48, "termTint": [1.08, 0.78, 0.62], "sssStrength": 0.14,
+          "rimColor": [1.0, 0.98, 0.86], "rimPower": 2.4, "rimStrength": 0.28,
+          "fogMax": 0.18, "windAmp": 0.0
+        },
+        "distant": {
+          "celLow": -0.20, "celHigh": 0.32, "shadowFloor": 0.52,
+          "rampA": 0.28, "rampB": 0.80,
+          "shadowTint": [0.64, 0.82, 1.0], "litTint": [1.02, 1.04, 0.98],
+          "termCenter": 0.48, "termTint": [0.78, 0.94, 1.05], "sssStrength": 0.04,
+          "rimColor": [0.90, 0.97, 1.0], "rimPower": 3.2, "rimStrength": 0.08,
+          "fogMax": 0.78, "windAmp": 0.0
+        },
+        "prop": {
+          "celLow": 0.02, "celHigh": 0.20, "shadowFloor": 0.42,
+          "rampA": 0.24, "rampB": 0.74,
+          "shadowTint": [0.70, 0.78, 0.98], "litTint": [1.08, 1.04, 0.92],
+          "termCenter": 0.46, "termTint": [1.06, 0.88, 0.52], "sssStrength": 0.10,
+          "rimColor": [1.0, 0.98, 0.82], "rimPower": 2.6, "rimStrength": 0.18,
+          "fogMax": 0.42, "windAmp": 0.0
+        }
+      },
+      "qaBounds": {
+        "minMeanLuma": 122,
+        "maxMeanLuma": 205,
+        "maxMuddyDarkPct": 4.0,
+        "minShadowCoolDelta": -26.0,
+        "minLightmapCoolDelta": 8.0,
+        "minSkyAzurePct": 12.0,
+        "minColorSatMean": 45.0,
+        "maxColorSatMean": 112.0
+      }
+    },
+    "liyue-golden": {
+      "label": "Liyue Sunset (Warm Jade & Amber)",
+      "lighting": {
+        "sunColor": "#ffd28a",
+        "sunIntensity": 0.72,
+        "ambient": "#6c648f",
+        "fillColor": "#f0a97c",
+        "fillIntensity": 0.24,
+        "exposure": 0.94,
+        "skyZenith": "#3b6aa8",
+        "skyMid": "#9c94ba",
+        "skyHorizon": "#ffd6a0",
+        "fogColor": "#f5cca6",
+        "fogStart": 15.0,
+        "fogEnd": 42.0
+      },
+      "qaBounds": {
+        "minMeanLuma": 100,
+        "maxMeanLuma": 200,
+        "maxMuddyDarkPct": 8.0,
+        "minShadowCoolDelta": -18.0,
+        "minSkyAzurePct": 0.0,
+        "minColorSatMean": 24.0,
+        "maxColorSatMean": 105.0
+      }
+    },
+    "fontaine-coastal": {
+      "label": "Fontaine Coastal (Crisp Cerulean)",
+      "lighting": {
+        "sunColor": "#f6fbff",
+        "sunIntensity": 0.64,
+        "ambient": "#5a8ec9",
+        "fillColor": "#8cd4fa",
+        "fillIntensity": 0.28,
+        "exposure": 0.98,
+        "skyZenith": "#1f78d8",
+        "skyMid": "#5ebaf8",
+        "skyHorizon": "#dcf5ff",
+        "fogColor": "#b8e6fc",
+        "fogStart": 16.0,
+        "fogEnd": 46.0
+      },
+      "qaBounds": {
+        "minMeanLuma": 122,
+        "maxMeanLuma": 216,
+        "maxMuddyDarkPct": 3.5,
+        "minShadowCoolDelta": 2.0,
+        "minSkyAzurePct": 12.0,
+        "minColorSatMean": 22.0,
+        "maxColorSatMean": 95.0
+      }
+    },
+    "cozy-cottage-interior": {
+      "label": "Cozy Cottage Interior (Warm Hearth & Cool Corners)",
+      "lighting": {
+        "sunColor": "#ffe7bc",
+        "sunIntensity": 0.52,
+        "ambient": "#68627a",
+        "fillColor": "#bfd6f0",
+        "fillIntensity": 0.20,
+        "exposure": 0.92,
+        "fogColor": "#e6d8c0",
+        "fogStart": 20.0,
+        "fogEnd": 55.0
+      },
+      "qaBounds": {
+        "minMeanLuma": 96,
+        "maxMeanLuma": 195,
+        "maxMuddyDarkPct": 8.0,
+        "minShadowCoolDelta": -20.0,
+        "minSkyAzurePct": 0.0,
+        "minColorSatMean": 20.0,
+        "maxColorSatMean": 92.0
+      }
+    }
+  }
+}

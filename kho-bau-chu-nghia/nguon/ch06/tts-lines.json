@@ -1,0 +1,534 @@
+{
+ "chapter": "chunghia-ch06",
+ "title": "Chương 6: Một Cây Làm Chẳng Nên Non",
+ "lines": [
+  {
+   "id": "chunghia-ch06-t1-l1",
+   "goc": "cn06.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ sáu rơi xuống gốc cây lớn trong công viên."
+  },
+  {
+   "id": "chunghia-ch06-t1-l2",
+   "goc": "cn06.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai ngồi picnic. Chiếc bánh bông lan thơm phức."
+  },
+  {
+   "id": "chunghia-ch06-t1-l3",
+   "goc": "cn06.t1.l3",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ôi, một chú kiến đang kéo bánh!"
+  },
+  {
+   "id": "chunghia-ch06-t1-l4",
+   "goc": "cn06.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú kiến nhỏ xíu, bánh thì to hơn cả chú."
+  },
+  {
+   "id": "chunghia-ch06-t1-l5",
+   "goc": "cn06.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chú kiến kéo mãi không nhúc nhích!"
+  },
+  {
+   "id": "chunghia-ch06-t1-l6",
+   "goc": "cn06.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình giúp chú kiến nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t1-c1",
+   "goc": "cn06.t1.c1",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Bánh bông lan của tớ đó."
+  },
+  {
+   "id": "chunghia-ch06-t1-c2",
+   "goc": "cn06.t1.c2",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Chú kiến cố lắm rồi."
+  },
+  {
+   "id": "chunghia-ch06-t2-l1",
+   "goc": "cn06.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú kiến đẩy bánh. Bánh vẫn nằm im."
+  },
+  {
+   "id": "chunghia-ch06-t2-l2",
+   "goc": "cn06.t2.l2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Một mình chú ấy khó quá."
+  },
+  {
+   "id": "chunghia-ch06-t2-l3",
+   "goc": "cn06.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Một mình thì khó. Nhiều bạn mới làm được!"
+  },
+  {
+   "id": "chunghia-ch06-t2-l4",
+   "goc": "cn06.t2.l4",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Gọi thêm bạn kiến đi!"
+  },
+  {
+   "id": "chunghia-ch06-t2-l5",
+   "goc": "cn06.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào bãi cỏ gọi họ nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t2-l6",
+   "goc": "cn06.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm gọi bạn kiến ra giúp nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t2-c1",
+   "goc": "cn06.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chung sức thì nhẹ hơn."
+  },
+  {
+   "id": "chunghia-ch06-t2-c2",
+   "goc": "cn06.t2.c2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Bánh nặng thật đó."
+  },
+  {
+   "id": "chunghia-ch06-t3-l1",
+   "goc": "cn06.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ tổ kiến, từng bạn kiến ló đầu ra."
+  },
+  {
+   "id": "chunghia-ch06-t3-l2",
+   "goc": "cn06.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm từng bạn để rủ giúp nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t3-v1-start",
+   "goc": "cn06.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm từng bạn kiến để rủ giúp!"
+  },
+  {
+   "id": "chunghia-ch06-t3-v1-wrong",
+   "goc": "cn06.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào bạn kiến nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t3-v1-hint",
+   "goc": "cn06.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn bạn kiến nào chưa chạm?"
+  },
+  {
+   "id": "chunghia-ch06-t3-v1-done",
+   "goc": "cn06.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ năm bạn kiến rồi!"
+  },
+  {
+   "id": "chunghia-ch06-t3-l3",
+   "goc": "cn06.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm bạn kiến xếp hàng cạnh chiếc bánh."
+  },
+  {
+   "id": "chunghia-ch06-t3-l4",
+   "goc": "cn06.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả đội cùng đẩy. Bánh lăn về phía tổ."
+  },
+  {
+   "id": "chunghia-ch06-t3-l5",
+   "goc": "cn06.t3.l5",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Nhiều bạn nên nhẹ tênh!"
+  },
+  {
+   "id": "chunghia-ch06-t3-l6",
+   "goc": "cn06.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đoàn kết là sức mạnh!"
+  },
+  {
+   "id": "chunghia-ch06-t3-c1",
+   "goc": "cn06.t3.c1",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Chào bạn kiến thứ nhất!"
+  },
+  {
+   "id": "chunghia-ch06-t3-c2",
+   "goc": "cn06.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bạn kiến thứ hai tới rồi!"
+  },
+  {
+   "id": "chunghia-ch06-t3-c3",
+   "goc": "cn06.t3.c3",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Bạn thứ ba đây!"
+  },
+  {
+   "id": "chunghia-ch06-t3-c4",
+   "goc": "cn06.t3.c4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bạn thứ tư nè!"
+  },
+  {
+   "id": "chunghia-ch06-t3-c5",
+   "goc": "cn06.t3.c5",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Đủ bạn thứ năm rồi!"
+  },
+  {
+   "id": "chunghia-ch06-t4-l1",
+   "goc": "cn06.t4.l1",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Phòng bừa quá, mình dọn một mình lâu lắm."
+  },
+  {
+   "id": "chunghia-ch06-t4-l2",
+   "goc": "cn06.t4.l2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Rủ thêm bạn thì nhanh hơn đó."
+  },
+  {
+   "id": "chunghia-ch06-t4-l3",
+   "goc": "cn06.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình cùng dọn nhé! Ai nhặt gì?"
+  },
+  {
+   "id": "chunghia-ch06-t4-l4",
+   "goc": "cn06.t4.l4",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em nhặt xe nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t4-l5",
+   "goc": "cn06.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mỗi bạn một tay, đồ chơi gọn ngay!"
+  },
+  {
+   "id": "chunghia-ch06-t4-l6",
+   "goc": "cn06.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dọn xong cùng chơi nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t4-c1",
+   "goc": "cn06.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Rủ bạn cùng dọn nhé."
+  },
+  {
+   "id": "chunghia-ch06-t4-c2",
+   "goc": "cn06.t4.c2",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em nhặt xe đây!"
+  },
+  {
+   "id": "chunghia-ch06-t5-l1",
+   "goc": "cn06.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch06-t5-v1-start",
+   "goc": "cn06.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch06-t5-v1-wrong",
+   "goc": "cn06.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch06-t5-v1-hint",
+   "goc": "cn06.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhiều cây chụm lại thành gì?"
+  },
+  {
+   "id": "chunghia-ch06-t5-v1-done",
+   "goc": "cn06.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch06-t5-l2",
+   "goc": "cn06.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch06-t5-l3",
+   "goc": "cn06.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch06-t5-l4",
+   "goc": "cn06.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ sáu mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch06-t5-l5",
+   "goc": "cn06.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu hạt đã về. Còn hai mươi bốn hạt nữa."
+  },
+  {
+   "id": "chunghia-ch06-t5-l6",
+   "goc": "cn06.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết rủ bạn cùng làm rồi đó!"
+  },
+  {
+   "id": "chunghia-ch06-t5-l7",
+   "goc": "cn06.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới giếng đá ở Đảo Khởi Đầu."
+  },
+  {
+   "id": "chunghia-ch06-q1-cauHoi",
+   "goc": "cn06.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc bánh nặng, làm sao?"
+  },
+  {
+   "id": "chunghia-ch06-q1-khen",
+   "goc": "cn06.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch06-q1-goiY",
+   "goc": "cn06.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều bạn kiến làm gì?"
+  },
+  {
+   "id": "chunghia-ch06-q1-lc1",
+   "goc": "cn06.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gọi nhiều bạn"
+  },
+  {
+   "id": "chunghia-ch06-q1-lc2",
+   "goc": "cn06.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ bánh"
+  },
+  {
+   "id": "chunghia-ch06-q1-lc3",
+   "goc": "cn06.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một mình kéo"
+  },
+  {
+   "id": "chunghia-ch06-q2-cauHoi",
+   "goc": "cn06.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dọn đồ chơi, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch06-q2-khen",
+   "goc": "cn06.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch06-q2-goiY",
+   "goc": "cn06.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều tay thì sao?"
+  },
+  {
+   "id": "chunghia-ch06-q2-lc1",
+   "goc": "cn06.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rủ bạn cùng dọn"
+  },
+  {
+   "id": "chunghia-ch06-q2-lc2",
+   "goc": "cn06.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để bừa"
+  },
+  {
+   "id": "chunghia-ch06-q2-lc3",
+   "goc": "cn06.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảo bạn dọn"
+  },
+  {
+   "id": "chunghia-ch06-ket",
+   "goc": "cn06.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Một cây làm chẳng nên non!"
+  },
+  {
+   "id": "chunghia-ch06-t5-c1",
+   "goc": "cn06.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có sáu lá."
+  },
+  {
+   "id": "chunghia-ch06-t5-c2",
+   "goc": "cn06.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Sáu hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch06-t5-c3",
+   "goc": "cn06.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi bốn hạt nữa!"
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch29",
+ "title": "Chương 29: Học Ăn, Học Nói, Học Gói, Học Mở",
+ "lines": [
+  {
+   "id": "chunghia-ch29-t1-l1",
+   "goc": "cn29.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi chín rơi xuống sân đá trên đỉnh núi sau trường."
+  },
+  {
+   "id": "chunghia-ch29-t1-l2",
+   "goc": "cn29.t1.l2",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Tớ là Bé Mọt Giấy! Tớ biết hết thành ngữ, cậu có biết không?"
+  },
+  {
+   "id": "chunghia-ch29-t1-l3",
+   "goc": "cn29.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cậu thách bọn tớ à? Thú vị đó!"
+  },
+  {
+   "id": "chunghia-ch29-t1-l4",
+   "goc": "cn29.t1.l4",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Mình thử xem nào, Cốm!"
+  },
+  {
+   "id": "chunghia-ch29-t1-l5",
+   "goc": "cn29.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm dưới năm bức tranh kìa!"
+  },
+  {
+   "id": "chunghia-ch29-t1-l6",
+   "goc": "cn29.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm nhận lời thách đố!"
+  },
+  {
+   "id": "chunghia-ch29-t1-c1",
+   "goc": "cn29.t1.c1",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Tớ thách các cậu đó!"
+  },
+  {
+   "id": "chunghia-ch29-t1-c2",
+   "goc": "cn29.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Năm bức tranh nhỏ."
+  },
+  {
+   "id": "chunghia-ch29-t2-l1",
+   "goc": "cn29.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm bức tranh nằm thành hàng, mỗi bức một chuyện."
+  },
+  {
+   "id": "chunghia-ch29-t2-l2",
+   "goc": "cn29.t2.l2",
+   "scene": "s2",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Nối mỗi tranh với một thành ngữ. Sai thì cứ thử lại!"
+  },
+  {
+   "id": "chunghia-ch29-t2-l3",
+   "goc": "cn29.t2.l3",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tranh bạn khóc hợp với câu nào nhỉ?"
+  },
+  {
+   "id": "chunghia-ch29-t2-l4",
+   "goc": "cn29.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Nối từng cặp nhé!"
+  },
+  {
+   "id": "chunghia-ch29-t2-l5",
+   "goc": "cn29.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhớ lại năm chương đã đọc nhé!"
+  },
+  {
+   "id": "chunghia-ch29-t2-l6",
+   "goc": "cn29.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm nối từng thẻ nhé!"
+  },
+  {
+   "id": "chunghia-ch29-t2-c1",
+   "goc": "cn29.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch29-t2-c2",
+   "goc": "cn29.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ nhớ câu diều!"
+  },
+  {
+   "id": "chunghia-ch29-t3-l1",
+   "goc": "cn29.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm thẻ thành ngữ chờ được nối với năm bức tranh."
+  },
+  {
+   "id": "chunghia-ch29-t3-l2",
+   "goc": "cn29.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kéo từng thẻ tới đúng tranh."
+  },
+  {
+   "id": "chunghia-ch29-t3-v1-start",
+   "goc": "cn29.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo thẻ thành ngữ tới đúng tranh nhé!"
+  },
+  {
+   "id": "chunghia-ch29-t3-v1-wrong",
+   "goc": "cn29.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thẻ này chưa hợp tranh. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch29-t3-v1-hint",
+   "goc": "cn29.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tranh nào kể chuyện nào?"
+  },
+  {
+   "id": "chunghia-ch29-t3-v1-done",
+   "goc": "cn29.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Năm cặp đúng hết rồi!"
+  },
+  {
+   "id": "chunghia-ch29-t3-l3",
+   "goc": "cn29.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả năm cặp đều đúng. Năm bức tranh sáng lên."
+  },
+  {
+   "id": "chunghia-ch29-t3-l4",
+   "goc": "cn29.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống dưới bức tranh cuối sáng lên."
+  },
+  {
+   "id": "chunghia-ch29-t3-l5",
+   "goc": "cn29.t3.l5",
+   "scene": "s3",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Cậu nối đúng hết! Tớ phục cậu lăn quay!"
+  },
+  {
+   "id": "chunghia-ch29-t3-l6",
+   "goc": "cn29.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cốm nhớ giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch29-t3-c1",
+   "goc": "cn29.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Năm tranh đều sáng."
+  },
+  {
+   "id": "chunghia-ch29-t3-c2",
+   "goc": "cn29.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch29-t4-l1",
+   "goc": "cn29.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Học ăn, học nói, học gói, học mở. Việc gì cũng phải học dần."
+  },
+  {
+   "id": "chunghia-ch29-t4-l2",
+   "goc": "cn29.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bạn khóc mà tớ nói câu về diều thì sai chỗ rồi!"
+  },
+  {
+   "id": "chunghia-ch29-t4-l3",
+   "goc": "cn29.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đúng. Biết thành ngữ còn phải nói đúng chỗ, đúng lúc."
+  },
+  {
+   "id": "chunghia-ch29-t4-l4",
+   "goc": "cn29.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu sẽ nói nhẹ và đúng chuyện, không khoe ạ."
+  },
+  {
+   "id": "chunghia-ch29-t4-l5",
+   "goc": "cn29.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nói đúng lúc, bạn mới vui!"
+  },
+  {
+   "id": "chunghia-ch29-t4-l6",
+   "goc": "cn29.t4.l6",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sẽ nói đúng chỗ!"
+  },
+  {
+   "id": "chunghia-ch29-t4-c1",
+   "goc": "cn29.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Nói đúng chỗ, đúng lúc."
+  },
+  {
+   "id": "chunghia-ch29-t4-c2",
+   "goc": "cn29.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ nhớ rồi!"
+  },
+  {
+   "id": "chunghia-ch29-t5-l1",
+   "goc": "cn29.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch29-t5-v1-start",
+   "goc": "cn29.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch29-t5-v1-wrong",
+   "goc": "cn29.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch29-t5-v1-hint",
+   "goc": "cn29.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Việc gì cũng phải học."
+  },
+  {
+   "id": "chunghia-ch29-t5-v1-done",
+   "goc": "cn29.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch29-t5-l2",
+   "goc": "cn29.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch29-t5-l3",
+   "goc": "cn29.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch29-t5-l4",
+   "goc": "cn29.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi chín mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch29-t5-l5",
+   "goc": "cn29.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi chín hạt đã về. Còn một hạt nữa."
+  },
+  {
+   "id": "chunghia-ch29-t5-l6",
+   "goc": "cn29.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm nhớ và dùng đúng, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch29-t5-l7",
+   "goc": "cn29.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới Hội Thơ, nơi treo đèn lồng đỏ."
+  },
+  {
+   "id": "chunghia-ch29-q1-cauHoi",
+   "goc": "cn29.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Học ăn, học nói nghĩa là gì?"
+  },
+  {
+   "id": "chunghia-ch29-q1-khen",
+   "goc": "cn29.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch29-q1-goiY",
+   "goc": "cn29.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú nói gì?"
+  },
+  {
+   "id": "chunghia-ch29-q1-lc1",
+   "goc": "cn29.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Việc gì cũng phải học"
+  },
+  {
+   "id": "chunghia-ch29-q1-lc2",
+   "goc": "cn29.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ học ăn"
+  },
+  {
+   "id": "chunghia-ch29-q1-lc3",
+   "goc": "cn29.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần học"
+  },
+  {
+   "id": "chunghia-ch29-q2-cauHoi",
+   "goc": "cn29.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói thành ngữ, Cốm cần gì?"
+  },
+  {
+   "id": "chunghia-ch29-q2-khen",
+   "goc": "cn29.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch29-q2-goiY",
+   "goc": "cn29.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí nói sai chỗ nào?"
+  },
+  {
+   "id": "chunghia-ch29-q2-lc1",
+   "goc": "cn29.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng chỗ, đúng lúc"
+  },
+  {
+   "id": "chunghia-ch29-q2-lc2",
+   "goc": "cn29.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói thật to"
+  },
+  {
+   "id": "chunghia-ch29-q2-lc3",
+   "goc": "cn29.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói thật nhanh"
+  },
+  {
+   "id": "chunghia-ch29-ket",
+   "goc": "cn29.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Học ăn, học nói, học gói, học mở!"
+  },
+  {
+   "id": "chunghia-ch29-t5-c1",
+   "goc": "cn29.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi chín lá."
+  },
+  {
+   "id": "chunghia-ch29-t5-c2",
+   "goc": "cn29.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi chín hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch29-t5-c3",
+   "goc": "cn29.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

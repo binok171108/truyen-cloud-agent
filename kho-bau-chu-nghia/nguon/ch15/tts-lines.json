@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch15",
+ "title": "Chương 15: Đứng Núi Này Trông Núi Nọ",
+ "lines": [
+  {
+   "id": "chunghia-ch15-t1-l1",
+   "goc": "cn15.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười lăm rơi xuống cây to trong công viên."
+  },
+  {
+   "id": "chunghia-ch15-t1-l2",
+   "goc": "cn15.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú khỉ con đang cầm nải chuối thơm."
+  },
+  {
+   "id": "chunghia-ch15-t1-l3",
+   "goc": "cn15.t1.l3",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Chuối ngon quá, khỉ ơi!"
+  },
+  {
+   "id": "chunghia-ch15-t1-l4",
+   "goc": "cn15.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Mọt Giấy thì thầm: bên kia có táo đỏ kìa!"
+  },
+  {
+   "id": "chunghia-ch15-t1-l5",
+   "goc": "cn15.t1.l5",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Khỉ ơi, bỏ chuối đi, hái táo đi!"
+  },
+  {
+   "id": "chunghia-ch15-t1-l6",
+   "goc": "cn15.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khỉ ăn hết chuối đã nhé."
+  },
+  {
+   "id": "chunghia-ch15-t1-c1",
+   "goc": "cn15.t1.c1",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khỉ con đang ăn chuối."
+  },
+  {
+   "id": "chunghia-ch15-t1-c2",
+   "goc": "cn15.t1.c2",
+   "scene": "s1",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Mình chỉ thấy táo hay thôi!"
+  },
+  {
+   "id": "chunghia-ch15-t2-l1",
+   "goc": "cn15.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khỉ bỏ nải chuối, chạy sang cành táo."
+  },
+  {
+   "id": "chunghia-ch15-t2-l2",
+   "goc": "cn15.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa cầm táo, Mọt lại chỉ chuối. Khỉ lại quay sang."
+  },
+  {
+   "id": "chunghia-ch15-t2-l3",
+   "goc": "cn15.t2.l3",
+   "scene": "s2",
+   "voice": "mot",
+   "speaker": "Bé Mọt Giấy",
+   "text": "Chuối ngon hơn! À, táo hơn!"
+  },
+  {
+   "id": "chunghia-ch15-t2-l4",
+   "goc": "cn15.t2.l4",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khỉ chạy qua chạy lại, mệt quá!"
+  },
+  {
+   "id": "chunghia-ch15-t2-l5",
+   "goc": "cn15.t2.l5",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đứng núi này trông núi nọ thì chẳng xong việc!"
+  },
+  {
+   "id": "chunghia-ch15-t2-l6",
+   "goc": "cn15.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Làm xong một món rồi mới đổi nhé."
+  },
+  {
+   "id": "chunghia-ch15-t2-c1",
+   "goc": "cn15.t2.c1",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Quả táo đỏ xinh."
+  },
+  {
+   "id": "chunghia-ch15-t2-c2",
+   "goc": "cn15.t2.c2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Làm xong rồi mới đổi."
+  },
+  {
+   "id": "chunghia-ch15-t3-l1",
+   "goc": "cn15.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khỉ cần ba bước để xong việc."
+  },
+  {
+   "id": "chunghia-ch15-t3-l2",
+   "goc": "cn15.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xếp ba bước cho khỉ nhé!"
+  },
+  {
+   "id": "chunghia-ch15-t3-v1-start",
+   "goc": "cn15.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xếp ba bước cho khỉ nhé!"
+  },
+  {
+   "id": "chunghia-ch15-t3-v1-wrong",
+   "goc": "cn15.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thử xếp lại thứ tự nhé!"
+  },
+  {
+   "id": "chunghia-ch15-t3-v1-hint",
+   "goc": "cn15.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ăn chuối, bỏ vỏ, rồi hái táo."
+  },
+  {
+   "id": "chunghia-ch15-t3-v1-done",
+   "goc": "cn15.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khỉ làm đủ ba bước rồi!"
+  },
+  {
+   "id": "chunghia-ch15-t3-l3",
+   "goc": "cn15.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khỉ ăn hết chuối. Vỏ chuối vào thùng rác nhỏ."
+  },
+  {
+   "id": "chunghia-ch15-t3-l4",
+   "goc": "cn15.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi khỉ mới hái quả táo đỏ."
+  },
+  {
+   "id": "chunghia-ch15-t3-l5",
+   "goc": "cn15.t3.l5",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khỉ làm xong từng việc rồi!"
+  },
+  {
+   "id": "chunghia-ch15-t3-l6",
+   "goc": "cn15.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên cạnh thùng rác."
+  },
+  {
+   "id": "chunghia-ch15-t3-c1",
+   "goc": "cn15.t3.c1",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Vỏ chuối vào thùng nhé."
+  },
+  {
+   "id": "chunghia-ch15-t3-c2",
+   "goc": "cn15.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khỉ làm từng việc một."
+  },
+  {
+   "id": "chunghia-ch15-t4-l1",
+   "goc": "cn15.t4.l1",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em muốn chơi xe, rồi muốn chơi bóng nữa!"
+  },
+  {
+   "id": "chunghia-ch15-t4-l2",
+   "goc": "cn15.t4.l2",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Chơi xong xe, cất rồi mới chơi bóng."
+  },
+  {
+   "id": "chunghia-ch15-t4-l3",
+   "goc": "cn15.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình cùng cất xe vào hộp nhé."
+  },
+  {
+   "id": "chunghia-ch15-t4-l4",
+   "goc": "cn15.t4.l4",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Xong rồi! Giờ em lấy bóng!"
+  },
+  {
+   "id": "chunghia-ch15-t4-l5",
+   "goc": "cn15.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chơi xong một món, cất rồi mới lấy món khác."
+  },
+  {
+   "id": "chunghia-ch15-t4-l6",
+   "goc": "cn15.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gọn gàng, vui hơn nhiều!"
+  },
+  {
+   "id": "chunghia-ch15-t4-c1",
+   "goc": "cn15.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Xong một món rồi đổi."
+  },
+  {
+   "id": "chunghia-ch15-t4-c2",
+   "goc": "cn15.t4.c2",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Em cất xe rồi nè!"
+  },
+  {
+   "id": "chunghia-ch15-t5-l1",
+   "goc": "cn15.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch15-t5-v1-start",
+   "goc": "cn15.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch15-t5-v1-wrong",
+   "goc": "cn15.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch15-t5-v1-hint",
+   "goc": "cn15.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khỉ nhìn hết bên này lại bên kia."
+  },
+  {
+   "id": "chunghia-ch15-t5-v1-done",
+   "goc": "cn15.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch15-t5-l2",
+   "goc": "cn15.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch15-t5-l3",
+   "goc": "cn15.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch15-t5-l4",
+   "goc": "cn15.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười lăm mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch15-t5-l5",
+   "goc": "cn15.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười lăm hạt đã về. Còn mười lăm hạt nữa."
+  },
+  {
+   "id": "chunghia-ch15-t5-l6",
+   "goc": "cn15.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết làm xong rồi mới đổi!"
+  },
+  {
+   "id": "chunghia-ch15-t5-l7",
+   "goc": "cn15.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới đồng hoa giấc mơ, dưới cây sung."
+  },
+  {
+   "id": "chunghia-ch15-q1-cauHoi",
+   "goc": "cn15.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khỉ làm gì trước tiên?"
+  },
+  {
+   "id": "chunghia-ch15-q1-khen",
+   "goc": "cn15.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch15-q1-goiY",
+   "goc": "cn15.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Việc nào xếp thứ nhất?"
+  },
+  {
+   "id": "chunghia-ch15-q1-lc1",
+   "goc": "cn15.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn hết chuối"
+  },
+  {
+   "id": "chunghia-ch15-q1-lc2",
+   "goc": "cn15.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hái táo"
+  },
+  {
+   "id": "chunghia-ch15-q1-lc3",
+   "goc": "cn15.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi chơi"
+  },
+  {
+   "id": "chunghia-ch15-q2-cauHoi",
+   "goc": "cn15.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi xong xe, làm gì?"
+  },
+  {
+   "id": "chunghia-ch15-q2-khen",
+   "goc": "cn15.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch15-q2-goiY",
+   "goc": "cn15.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na dặn Ngô điều gì?"
+  },
+  {
+   "id": "chunghia-ch15-q2-lc1",
+   "goc": "cn15.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cất rồi mới lấy"
+  },
+  {
+   "id": "chunghia-ch15-q2-lc2",
+   "goc": "cn15.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ bừa"
+  },
+  {
+   "id": "chunghia-ch15-q2-lc3",
+   "goc": "cn15.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lấy hết"
+  },
+  {
+   "id": "chunghia-ch15-ket",
+   "goc": "cn15.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Đứng núi này trông núi nọ!"
+  },
+  {
+   "id": "chunghia-ch15-t5-c1",
+   "goc": "cn15.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười lăm lá."
+  },
+  {
+   "id": "chunghia-ch15-t5-c2",
+   "goc": "cn15.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười lăm hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch15-t5-c3",
+   "goc": "cn15.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười lăm hạt nữa!"
+  }
+ ]
+}

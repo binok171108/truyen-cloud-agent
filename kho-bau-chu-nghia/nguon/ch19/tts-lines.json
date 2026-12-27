@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch19",
+ "title": "Chương 19: Tay Làm Hàm Nhai",
+ "lines": [
+  {
+   "id": "chunghia-ch19-t1-l1",
+   "goc": "cn19.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười chín rơi xuống vườn rau nhà Én."
+  },
+  {
+   "id": "chunghia-ch19-t1-l2",
+   "goc": "cn19.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na ngồi cạnh luống đất trống, tay ôm bụng."
+  },
+  {
+   "id": "chunghia-ch19-t1-l3",
+   "goc": "cn19.t1.l3",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tớ đói quá! Bao giờ mới có canh rau?"
+  },
+  {
+   "id": "chunghia-ch19-t1-l4",
+   "goc": "cn19.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Luống này còn trống, chưa có rau đâu."
+  },
+  {
+   "id": "chunghia-ch19-t1-l5",
+   "goc": "cn19.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hay mình ngồi chờ rau mọc?"
+  },
+  {
+   "id": "chunghia-ch19-t1-l6",
+   "goc": "cn19.t1.l6",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Ủa, chờ thì rau có mọc không nhỉ?"
+  },
+  {
+   "id": "chunghia-ch19-t1-c1",
+   "goc": "cn19.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Luống đất còn trống."
+  },
+  {
+   "id": "chunghia-ch19-t1-c2",
+   "goc": "cn19.t1.c2",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Bụng tớ kêu rồi."
+  },
+  {
+   "id": "chunghia-ch19-t2-l1",
+   "goc": "cn19.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na nhìn bình tưới, nhìn hạt rau, rồi gãi đầu."
+  },
+  {
+   "id": "chunghia-ch19-t2-l2",
+   "goc": "cn19.t2.l2",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Muốn có rau thì làm sao? Tớ chưa biết."
+  },
+  {
+   "id": "chunghia-ch19-t2-l3",
+   "goc": "cn19.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hạt giống nằm trong luống đất kìa!"
+  },
+  {
+   "id": "chunghia-ch19-t2-l4",
+   "goc": "cn19.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có năm việc từ hạt rau tới nồi canh. Xếp thử nhé!"
+  },
+  {
+   "id": "chunghia-ch19-t2-l5",
+   "goc": "cn19.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình làm từng việc một nhé!"
+  },
+  {
+   "id": "chunghia-ch19-t2-l6",
+   "goc": "cn19.t2.l6",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Ừ! Tớ giúp một tay!"
+  },
+  {
+   "id": "chunghia-ch19-t2-c1",
+   "goc": "cn19.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch19-t2-c2",
+   "goc": "cn19.t2.c2",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Mình làm thôi!"
+  },
+  {
+   "id": "chunghia-ch19-t3-l1",
+   "goc": "cn19.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có năm việc, từ gieo hạt tới nồi canh."
+  },
+  {
+   "id": "chunghia-ch19-t3-l2",
+   "goc": "cn19.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kéo từng việc vào đúng ô."
+  },
+  {
+   "id": "chunghia-ch19-t3-v1-start",
+   "goc": "cn19.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xếp việc theo thứ tự nhé!"
+  },
+  {
+   "id": "chunghia-ch19-t3-v1-wrong",
+   "goc": "cn19.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thử xếp lại thứ tự nhé!"
+  },
+  {
+   "id": "chunghia-ch19-t3-v1-hint",
+   "goc": "cn19.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt có rồi mới tưới được."
+  },
+  {
+   "id": "chunghia-ch19-t3-v1-done",
+   "goc": "cn19.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Canh bốc khói rồi!"
+  },
+  {
+   "id": "chunghia-ch19-t3-l3",
+   "goc": "cn19.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều ngày sau, hạt nảy mầm, rau lớn xanh mướt."
+  },
+  {
+   "id": "chunghia-ch19-t3-l4",
+   "goc": "cn19.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nồi canh bốc khói thơm lừng. Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch19-t3-l5",
+   "goc": "cn19.t3.l5",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Thơm quá! Mình tự làm ra đó!"
+  },
+  {
+   "id": "chunghia-ch19-t3-l6",
+   "goc": "cn19.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm và Na giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch19-t3-c1",
+   "goc": "cn19.t3.c1",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Canh thơm quá đi!"
+  },
+  {
+   "id": "chunghia-ch19-t3-c2",
+   "goc": "cn19.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch19-t4-l1",
+   "goc": "cn19.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Tay làm hàm nhai. Chăm làm thì có cái ăn, cái mặc."
+  },
+  {
+   "id": "chunghia-ch19-t4-l2",
+   "goc": "cn19.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu vừa trồng rau, vừa được ăn canh ạ."
+  },
+  {
+   "id": "chunghia-ch19-t4-l3",
+   "goc": "cn19.t4.l3",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Giờ con giúp mẹ nhặt rau nhé."
+  },
+  {
+   "id": "chunghia-ch19-t4-l4",
+   "goc": "cn19.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng ạ! Con nhặt lá úa bỏ riêng."
+  },
+  {
+   "id": "chunghia-ch19-t4-l5",
+   "goc": "cn19.t4.l5",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con giỏi quá, bếp có thêm một đôi tay."
+  },
+  {
+   "id": "chunghia-ch19-t4-l6",
+   "goc": "cn19.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình giúp mẹ một việc mỗi ngày!"
+  },
+  {
+   "id": "chunghia-ch19-t4-c1",
+   "goc": "cn19.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cảm ơn con nhiều."
+  },
+  {
+   "id": "chunghia-ch19-t4-c2",
+   "goc": "cn19.t4.c2",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Chăm làm là có ăn."
+  },
+  {
+   "id": "chunghia-ch19-t5-l1",
+   "goc": "cn19.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch19-t5-v1-start",
+   "goc": "cn19.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch19-t5-v1-wrong",
+   "goc": "cn19.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch19-t5-v1-hint",
+   "goc": "cn19.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tay làm việc, miệng làm gì?"
+  },
+  {
+   "id": "chunghia-ch19-t5-v1-done",
+   "goc": "cn19.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch19-t5-l2",
+   "goc": "cn19.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch19-t5-l3",
+   "goc": "cn19.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch19-t5-l4",
+   "goc": "cn19.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười chín mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch19-t5-l5",
+   "goc": "cn19.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười chín hạt đã về. Còn mười một hạt nữa."
+  },
+  {
+   "id": "chunghia-ch19-t5-l6",
+   "goc": "cn19.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm chăm làm giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch19-t5-l7",
+   "goc": "cn19.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới Phòng Cốm, bên cái vali nhỏ."
+  },
+  {
+   "id": "chunghia-ch19-q1-cauHoi",
+   "goc": "cn19.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn có canh rau, Cốm làm sao?"
+  },
+  {
+   "id": "chunghia-ch19-q1-khen",
+   "goc": "cn19.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch19-q1-goiY",
+   "goc": "cn19.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có năm việc đó."
+  },
+  {
+   "id": "chunghia-ch19-q1-lc1",
+   "goc": "cn19.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trồng và chăm rau"
+  },
+  {
+   "id": "chunghia-ch19-q1-lc2",
+   "goc": "cn19.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi chờ"
+  },
+  {
+   "id": "chunghia-ch19-q1-lc3",
+   "goc": "cn19.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chơi"
+  },
+  {
+   "id": "chunghia-ch19-q2-cauHoi",
+   "goc": "cn19.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm giúp mẹ việc gì?"
+  },
+  {
+   "id": "chunghia-ch19-q2-khen",
+   "goc": "cn19.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch19-q2-goiY",
+   "goc": "cn19.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bếp nhà Cốm cần gì?"
+  },
+  {
+   "id": "chunghia-ch19-q2-lc1",
+   "goc": "cn19.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhặt rau"
+  },
+  {
+   "id": "chunghia-ch19-q2-lc2",
+   "goc": "cn19.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xem phim"
+  },
+  {
+   "id": "chunghia-ch19-q2-lc3",
+   "goc": "cn19.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ"
+  },
+  {
+   "id": "chunghia-ch19-ket",
+   "goc": "cn19.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Tay làm hàm nhai!"
+  },
+  {
+   "id": "chunghia-ch19-t5-c1",
+   "goc": "cn19.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười chín lá."
+  },
+  {
+   "id": "chunghia-ch19-t5-c2",
+   "goc": "cn19.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười chín hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch19-t5-c3",
+   "goc": "cn19.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười một hạt nữa!"
+  }
+ ]
+}

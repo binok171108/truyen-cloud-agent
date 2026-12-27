@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch20",
+ "title": "Chương 20: Khéo Ăn Thì No, Khéo Co Thì Ấm",
+ "lines": [
+  {
+   "id": "chunghia-ch20-t1-l1",
+   "goc": "cn20.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi rơi xuống chiếc vali nhỏ trong Phòng Cốm."
+  },
+  {
+   "id": "chunghia-ch20-t1-l2",
+   "goc": "cn20.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én và Khoai sắp đi chơi xa. Hai bạn nhét đồ vào vali."
+  },
+  {
+   "id": "chunghia-ch20-t1-l3",
+   "goc": "cn20.t1.l3",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vali nhỏ mà tớ muốn mang thật nhiều đồ!"
+  },
+  {
+   "id": "chunghia-ch20-t1-l4",
+   "goc": "cn20.t1.l4",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Nhét hoài không vừa. Đồ nhàu hết rồi!"
+  },
+  {
+   "id": "chunghia-ch20-t1-l5",
+   "goc": "cn20.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm trong vali kìa!"
+  },
+  {
+   "id": "chunghia-ch20-t1-l6",
+   "goc": "cn20.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xếp lại giúp hai bạn nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t1-c1",
+   "goc": "cn20.t1.c1",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Vali bé xíu à."
+  },
+  {
+   "id": "chunghia-ch20-t1-c2",
+   "goc": "cn20.t1.c2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ mang gấu bông nữa!"
+  },
+  {
+   "id": "chunghia-ch20-t2-l1",
+   "goc": "cn20.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ chất đống trên sàn. Vali có năm ô nhỏ."
+  },
+  {
+   "id": "chunghia-ch20-t2-l2",
+   "goc": "cn20.t2.l2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Mỗi ô một món thôi à? Khó quá!"
+  },
+  {
+   "id": "chunghia-ch20-t2-l3",
+   "goc": "cn20.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Xếp đủ năm món nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t2-l4",
+   "goc": "cn20.t2.l4",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Áo tớ chưa gấp. Gấp xong mới vừa ô được."
+  },
+  {
+   "id": "chunghia-ch20-t2-l5",
+   "goc": "cn20.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gấp áo rồi mới xếp vào vali nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t2-l6",
+   "goc": "cn20.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm giúp hai bạn nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t2-c1",
+   "goc": "cn20.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch20-t2-c2",
+   "goc": "cn20.t2.c2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Đồ nhiều quá đi!"
+  },
+  {
+   "id": "chunghia-ch20-t3-l1",
+   "goc": "cn20.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có năm món: áo, quần, bàn chải, sách và gấu bông."
+  },
+  {
+   "id": "chunghia-ch20-t3-l2",
+   "goc": "cn20.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm gấp áo trước, rồi xếp từng món vào đúng ô."
+  },
+  {
+   "id": "chunghia-ch20-t3-v1-start",
+   "goc": "cn20.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo từng món vào vali nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t3-v1-wrong",
+   "goc": "cn20.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Món này chưa vừa ô. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch20-t3-v1-hint",
+   "goc": "cn20.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Áo cần gấp lại trước."
+  },
+  {
+   "id": "chunghia-ch20-t3-v1-done",
+   "goc": "cn20.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vali đóng vừa khít!"
+  },
+  {
+   "id": "chunghia-ch20-t3-l3",
+   "goc": "cn20.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Món nào cũng vừa khít. Nắp vali đóng nhẹ nhàng."
+  },
+  {
+   "id": "chunghia-ch20-t3-l4",
+   "goc": "cn20.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống trong vali sáng lên."
+  },
+  {
+   "id": "chunghia-ch20-t3-l5",
+   "goc": "cn20.t3.l5",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vừa khít luôn! Đồ không nhàu nữa!"
+  },
+  {
+   "id": "chunghia-ch20-t3-l6",
+   "goc": "cn20.t3.l6",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Xếp gọn thì mang được nhiều thật!"
+  },
+  {
+   "id": "chunghia-ch20-t3-c1",
+   "goc": "cn20.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gấp áo trước nhé."
+  },
+  {
+   "id": "chunghia-ch20-t3-c2",
+   "goc": "cn20.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch20-t4-l1",
+   "goc": "cn20.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Khéo ăn thì no, khéo co thì ấm. Biết xếp đặt, giữ gìn thì đủ dùng."
+  },
+  {
+   "id": "chunghia-ch20-t4-l2",
+   "goc": "cn20.t4.l2",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vậy xếp gọn là cách giữ đồ ạ?"
+  },
+  {
+   "id": "chunghia-ch20-t4-l3",
+   "goc": "cn20.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đúng rồi. Đồ gấp gọn thì lâu hỏng, lại dễ tìm."
+  },
+  {
+   "id": "chunghia-ch20-t4-l4",
+   "goc": "cn20.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu sẽ gấp quần áo gọn mỗi tối ạ."
+  },
+  {
+   "id": "chunghia-ch20-t4-l5",
+   "goc": "cn20.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gấp xong còn giữ cẩn thận nữa!"
+  },
+  {
+   "id": "chunghia-ch20-t4-l6",
+   "goc": "cn20.t4.l6",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ cũng gấp áo gọn từ nay!"
+  },
+  {
+   "id": "chunghia-ch20-t4-c1",
+   "goc": "cn20.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Gọn gàng thì đủ dùng."
+  },
+  {
+   "id": "chunghia-ch20-t4-c2",
+   "goc": "cn20.t4.c2",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ gấp áo giỏi chưa?"
+  },
+  {
+   "id": "chunghia-ch20-t5-l1",
+   "goc": "cn20.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch20-t5-v1-start",
+   "goc": "cn20.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch20-t5-v1-wrong",
+   "goc": "cn20.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch20-t5-v1-hint",
+   "goc": "cn20.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Giữ gìn đồ thì đủ dùng."
+  },
+  {
+   "id": "chunghia-ch20-t5-v1-done",
+   "goc": "cn20.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch20-t5-l2",
+   "goc": "cn20.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch20-t5-l3",
+   "goc": "cn20.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch20-t5-l4",
+   "goc": "cn20.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch20-t5-l5",
+   "goc": "cn20.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi hạt đã về. Còn mười hạt nữa."
+  },
+  {
+   "id": "chunghia-ch20-t5-l6",
+   "goc": "cn20.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết giữ gìn, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch20-t5-l7",
+   "goc": "cn20.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới sân trường của Tí."
+  },
+  {
+   "id": "chunghia-ch20-q1-cauHoi",
+   "goc": "cn20.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn đủ dùng, mình làm sao?"
+  },
+  {
+   "id": "chunghia-ch20-q1-khen",
+   "goc": "cn20.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch20-q1-goiY",
+   "goc": "cn20.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vali vừa khít nhờ gì?"
+  },
+  {
+   "id": "chunghia-ch20-q1-lc1",
+   "goc": "cn20.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xếp gọn, giữ gìn"
+  },
+  {
+   "id": "chunghia-ch20-q1-lc2",
+   "goc": "cn20.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vứt bừa bãi"
+  },
+  {
+   "id": "chunghia-ch20-q1-lc3",
+   "goc": "cn20.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mua thêm"
+  },
+  {
+   "id": "chunghia-ch20-q2-cauHoi",
+   "goc": "cn20.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Áo chưa gấp thì làm gì trước?"
+  },
+  {
+   "id": "chunghia-ch20-q2-khen",
+   "goc": "cn20.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch20-q2-goiY",
+   "goc": "cn20.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én nói gì về áo?"
+  },
+  {
+   "id": "chunghia-ch20-q2-lc1",
+   "goc": "cn20.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gấp lại"
+  },
+  {
+   "id": "chunghia-ch20-q2-lc2",
+   "goc": "cn20.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhét luôn"
+  },
+  {
+   "id": "chunghia-ch20-q2-lc3",
+   "goc": "cn20.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ ra"
+  },
+  {
+   "id": "chunghia-ch20-ket",
+   "goc": "cn20.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Khéo ăn thì no, khéo co thì ấm!"
+  },
+  {
+   "id": "chunghia-ch20-t5-c1",
+   "goc": "cn20.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi lá."
+  },
+  {
+   "id": "chunghia-ch20-t5-c2",
+   "goc": "cn20.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch20-t5-c3",
+   "goc": "cn20.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười hạt nữa!"
+  }
+ ]
+}

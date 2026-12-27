@@ -1,0 +1,582 @@
+{
+ "chapter": "chunghia-ch14",
+ "title": "Chương 14: Lời Nói Chẳng Mất Tiền Mua",
+ "lines": [
+  {
+   "id": "chunghia-ch14-t1-l1",
+   "goc": "cn14.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười bốn rơi xuống Đảo Ngon Miệng, giữa hai quầy bánh."
+  },
+  {
+   "id": "chunghia-ch14-t1-l2",
+   "goc": "cn14.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quầy của Đậu và quầy của Nếp nằm đối diện nhau."
+  },
+  {
+   "id": "chunghia-ch14-t1-l3",
+   "goc": "cn14.t1.l3",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mua gì? Nhanh lên nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t1-l4",
+   "goc": "cn14.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khách xếp hàng trước quầy Nếp, quầy Đậu thì vắng."
+  },
+  {
+   "id": "chunghia-ch14-t1-l5",
+   "goc": "cn14.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vì sao quầy kia vắng nhỉ?"
+  },
+  {
+   "id": "chunghia-ch14-t1-l6",
+   "goc": "cn14.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử đổi lời nói nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t1-c1",
+   "goc": "cn14.t1.c1",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Quầy bánh của mình đó."
+  },
+  {
+   "id": "chunghia-ch14-t1-c2",
+   "goc": "cn14.t1.c2",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Quầy bánh của mình nè."
+  },
+  {
+   "id": "chunghia-ch14-t2-l1",
+   "goc": "cn14.t2.l1",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Sao khách đi hết rồi?"
+  },
+  {
+   "id": "chunghia-ch14-t2-l2",
+   "goc": "cn14.t2.l2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lời nói dịu dàng ai cũng thích."
+  },
+  {
+   "id": "chunghia-ch14-t2-l3",
+   "goc": "cn14.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp nói thêm ạ, cảm ơn, xin lỗi, ai cũng cười."
+  },
+  {
+   "id": "chunghia-ch14-t2-l4",
+   "goc": "cn14.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Lời nói chẳng mất tiền mua!"
+  },
+  {
+   "id": "chunghia-ch14-t2-l5",
+   "goc": "cn14.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lựa lời cho vừa lòng nhau nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t2-l6",
+   "goc": "cn14.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm giúp Đậu chọn câu dịu nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t2-c1",
+   "goc": "cn14.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chọn lời dễ nghe."
+  },
+  {
+   "id": "chunghia-ch14-t2-c2",
+   "goc": "cn14.t2.c2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lời dịu, khách cười."
+  },
+  {
+   "id": "chunghia-ch14-t3-l1",
+   "goc": "cn14.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba lần Đậu nói. Mỗi lần có hai thẻ câu."
+  },
+  {
+   "id": "chunghia-ch14-t3-l2",
+   "goc": "cn14.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm thẻ nói dịu dàng nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v1-start",
+   "goc": "cn14.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm câu nói dịu dàng nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v1-wrong",
+   "goc": "cn14.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu này còn cộc. Thử câu khác!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v1-hint",
+   "goc": "cn14.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu nào có chữ ạ?"
+  },
+  {
+   "id": "chunghia-ch14-t3-v1-done",
+   "goc": "cn14.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu dịu dàng thứ nhất!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v2-start",
+   "goc": "cn14.t3.v2.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm câu nói dịu dàng nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v2-wrong",
+   "goc": "cn14.t3.v2.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu này còn cộc. Thử câu khác!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v2-hint",
+   "goc": "cn14.t3.v2.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu nào nói nhờ lịch sự?"
+  },
+  {
+   "id": "chunghia-ch14-t3-v2-done",
+   "goc": "cn14.t3.v2.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu dịu dàng thứ hai!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v3-start",
+   "goc": "cn14.t3.v3.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm câu nói dịu dàng nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v3-wrong",
+   "goc": "cn14.t3.v3.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu này còn cộc. Thử câu khác!"
+  },
+  {
+   "id": "chunghia-ch14-t3-v3-hint",
+   "goc": "cn14.t3.v3.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Câu nào có xin lỗi?"
+  },
+  {
+   "id": "chunghia-ch14-t3-v3-done",
+   "goc": "cn14.t3.v3.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ ba câu dịu dàng rồi!"
+  },
+  {
+   "id": "chunghia-ch14-t3-l3",
+   "goc": "cn14.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu nói dịu dàng. Khách quay lại đông vui."
+  },
+  {
+   "id": "chunghia-ch14-t3-l4",
+   "goc": "cn14.t3.l4",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mình thích lời nói dịu dàng này!"
+  },
+  {
+   "id": "chunghia-ch14-t3-l5",
+   "goc": "cn14.t3.l5",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Hai quầy cùng đông khách!"
+  },
+  {
+   "id": "chunghia-ch14-t3-l6",
+   "goc": "cn14.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch14-t3-c1",
+   "goc": "cn14.t3.c1",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bạn muốn mua gì ạ?"
+  },
+  {
+   "id": "chunghia-ch14-t3-c2",
+   "goc": "cn14.t3.c2",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bạn trả tiền giúp mình nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t3-c3",
+   "goc": "cn14.t3.c3",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Xin lỗi, bạn đợi xíu nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t4-l1",
+   "goc": "cn14.t4.l1",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Hôm nay mình nói chữ ạ nhiều lắm!"
+  },
+  {
+   "id": "chunghia-ch14-t4-l2",
+   "goc": "cn14.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu còn nói cảm ơn nữa."
+  },
+  {
+   "id": "chunghia-ch14-t4-l3",
+   "goc": "cn14.t4.l3",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lỡ làm rơi, mình nói xin lỗi nhé."
+  },
+  {
+   "id": "chunghia-ch14-t4-l4",
+   "goc": "cn14.t4.l4",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Cảm ơn, xin lỗi, thêm chữ ạ. Dễ mà!"
+  },
+  {
+   "id": "chunghia-ch14-t4-l5",
+   "goc": "cn14.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nói ạ, cảm ơn, xin lỗi nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t4-l6",
+   "goc": "cn14.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ai cũng vui khi nghe lời dịu!"
+  },
+  {
+   "id": "chunghia-ch14-t4-c1",
+   "goc": "cn14.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Lời dịu ai cũng vui."
+  },
+  {
+   "id": "chunghia-ch14-t4-c2",
+   "goc": "cn14.t4.c2",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mình nói dịu hơn rồi!"
+  },
+  {
+   "id": "chunghia-ch14-t5-l1",
+   "goc": "cn14.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch14-t5-v1-start",
+   "goc": "cn14.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch14-t5-v1-wrong",
+   "goc": "cn14.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch14-t5-v1-hint",
+   "goc": "cn14.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình nói ra, không phải mua gì?"
+  },
+  {
+   "id": "chunghia-ch14-t5-v1-done",
+   "goc": "cn14.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch14-t5-l2",
+   "goc": "cn14.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch14-t5-l3",
+   "goc": "cn14.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch14-t5-l4",
+   "goc": "cn14.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười bốn mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch14-t5-l5",
+   "goc": "cn14.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười bốn hạt đã về. Còn mười sáu hạt nữa."
+  },
+  {
+   "id": "chunghia-ch14-t5-l6",
+   "goc": "cn14.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết lựa lời cho vừa lòng nhau!"
+  },
+  {
+   "id": "chunghia-ch14-t5-l7",
+   "goc": "cn14.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới công viên, cây to có cành thấp."
+  },
+  {
+   "id": "chunghia-ch14-q1-cauHoi",
+   "goc": "cn14.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn khách vui, nói thế nào?"
+  },
+  {
+   "id": "chunghia-ch14-q1-khen",
+   "goc": "cn14.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch14-q1-goiY",
+   "goc": "cn14.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp nói thêm gì?"
+  },
+  {
+   "id": "chunghia-ch14-q1-lc1",
+   "goc": "cn14.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dịu dàng, có chữ ạ"
+  },
+  {
+   "id": "chunghia-ch14-q1-lc2",
+   "goc": "cn14.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cộc lốc"
+  },
+  {
+   "id": "chunghia-ch14-q1-lc3",
+   "goc": "cn14.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không nói"
+  },
+  {
+   "id": "chunghia-ch14-q2-cauHoi",
+   "goc": "cn14.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lỡ làm rơi đồ, nói gì?"
+  },
+  {
+   "id": "chunghia-ch14-q2-khen",
+   "goc": "cn14.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch14-q2-goiY",
+   "goc": "cn14.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp dặn nói gì?"
+  },
+  {
+   "id": "chunghia-ch14-q2-lc1",
+   "goc": "cn14.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xin lỗi"
+  },
+  {
+   "id": "chunghia-ch14-q2-lc2",
+   "goc": "cn14.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kệ đi"
+  },
+  {
+   "id": "chunghia-ch14-q2-lc3",
+   "goc": "cn14.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chỗ khác"
+  },
+  {
+   "id": "chunghia-ch14-ket",
+   "goc": "cn14.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Lời nói chẳng mất tiền mua!"
+  },
+  {
+   "id": "chunghia-ch14-t5-c1",
+   "goc": "cn14.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười bốn lá."
+  },
+  {
+   "id": "chunghia-ch14-t5-c2",
+   "goc": "cn14.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười bốn hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch14-t5-c3",
+   "goc": "cn14.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười sáu hạt nữa!"
+  }
+ ]
+}

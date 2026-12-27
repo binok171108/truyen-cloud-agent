@@ -1,0 +1,518 @@
+{
+ "chapter": "chunghia-ch07",
+ "title": "Chương 7: Uống Nước Nhớ Nguồn",
+ "lines": [
+  {
+   "id": "chunghia-ch07-t1-l1",
+   "goc": "cn07.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ bảy rơi xuống cạnh giếng đá ở Đảo Khởi Đầu."
+  },
+  {
+   "id": "chunghia-ch07-t1-l2",
+   "goc": "cn07.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Robot Bin đang lau giếng. Nước trong veo."
+  },
+  {
+   "id": "chunghia-ch07-t1-l3",
+   "goc": "cn07.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nước giếng mát và ngọt ghê!"
+  },
+  {
+   "id": "chunghia-ch07-t1-l4",
+   "goc": "cn07.t1.l4",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Giếng này người xưa đào cho mọi người."
+  },
+  {
+   "id": "chunghia-ch07-t1-l5",
+   "goc": "cn07.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhờ có giếng, ai cũng có nước uống!"
+  },
+  {
+   "id": "chunghia-ch07-t1-l6",
+   "goc": "cn07.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình cảm ơn Robot Bin nhé!"
+  },
+  {
+   "id": "chunghia-ch07-t1-c1",
+   "goc": "cn07.t1.c1",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Giếng sạch nhờ lau mỗi ngày."
+  },
+  {
+   "id": "chunghia-ch07-t1-c2",
+   "goc": "cn07.t1.c2",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin lau giếng mỗi sáng."
+  },
+  {
+   "id": "chunghia-ch07-t2-l1",
+   "goc": "cn07.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bụi bám vào từng viên đá. Bin lau từng viên một."
+  },
+  {
+   "id": "chunghia-ch07-t2-l2",
+   "goc": "cn07.t2.l2",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin lau sạch giếng mỗi ngày."
+  },
+  {
+   "id": "chunghia-ch07-t2-l3",
+   "goc": "cn07.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cậu vất vả quá!"
+  },
+  {
+   "id": "chunghia-ch07-t2-l4",
+   "goc": "cn07.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu giúp mọi người có nước, tụi mình biết ơn."
+  },
+  {
+   "id": "chunghia-ch07-t2-l5",
+   "goc": "cn07.t2.l5",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Uống nước nhớ nguồn! Nhớ người đã giúp mình."
+  },
+  {
+   "id": "chunghia-ch07-t2-l6",
+   "goc": "cn07.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình làm gì để cảm ơn nhỉ?"
+  },
+  {
+   "id": "chunghia-ch07-t2-c1",
+   "goc": "cn07.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nhớ ơn người giúp mình."
+  },
+  {
+   "id": "chunghia-ch07-t2-c2",
+   "goc": "cn07.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nước mát nhờ Bin đó."
+  },
+  {
+   "id": "chunghia-ch07-t3-l1",
+   "goc": "cn07.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên bờ giếng có ly nước, bông hoa và khăn lau."
+  },
+  {
+   "id": "chunghia-ch07-t3-l2",
+   "goc": "cn07.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo từng món tới đúng chỗ nhé!"
+  },
+  {
+   "id": "chunghia-ch07-t3-v1-start",
+   "goc": "cn07.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo từng món tới đúng chỗ nhé!"
+  },
+  {
+   "id": "chunghia-ch07-t3-v1-wrong",
+   "goc": "cn07.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Món này chưa đúng chỗ. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch07-t3-v1-hint",
+   "goc": "cn07.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ly và hoa cho Bin, khăn lau giếng."
+  },
+  {
+   "id": "chunghia-ch07-t3-v1-done",
+   "goc": "cn07.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cảm ơn Bin xong rồi!"
+  },
+  {
+   "id": "chunghia-ch07-t3-l3",
+   "goc": "cn07.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm rót nước mời Bin và tặng Bin bông hoa."
+  },
+  {
+   "id": "chunghia-ch07-t3-l4",
+   "goc": "cn07.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lau sạch giếng. Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch07-t3-l5",
+   "goc": "cn07.t3.l5",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Cảm ơn Cốm! Bin vui lắm!"
+  },
+  {
+   "id": "chunghia-ch07-t3-l6",
+   "goc": "cn07.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Biết ơn thật ấm lòng!"
+  },
+  {
+   "id": "chunghia-ch07-t3-c1",
+   "goc": "cn07.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Một ly nước mát."
+  },
+  {
+   "id": "chunghia-ch07-t3-c2",
+   "goc": "cn07.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bông hoa vàng xinh."
+  },
+  {
+   "id": "chunghia-ch07-t3-c3",
+   "goc": "cn07.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khăn lau gấp gọn."
+  },
+  {
+   "id": "chunghia-ch07-t4-l1",
+   "goc": "cn07.t4.l1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cơm chín rồi, mẹ dọn bát giúp con nhé."
+  },
+  {
+   "id": "chunghia-ch07-t4-l2",
+   "goc": "cn07.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con cảm ơn mẹ ạ!"
+  },
+  {
+   "id": "chunghia-ch07-t4-l3",
+   "goc": "cn07.t4.l3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba chở con đi học nè."
+  },
+  {
+   "id": "chunghia-ch07-t4-l4",
+   "goc": "cn07.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con cảm ơn ba ạ!"
+  },
+  {
+   "id": "chunghia-ch07-t4-l5",
+   "goc": "cn07.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ai giúp mình, nhớ nói cảm ơn nhé."
+  },
+  {
+   "id": "chunghia-ch07-t4-l6",
+   "goc": "cn07.t4.l6",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con của mẹ ngoan quá!"
+  },
+  {
+   "id": "chunghia-ch07-t4-c1",
+   "goc": "cn07.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nói cảm ơn thật lòng."
+  },
+  {
+   "id": "chunghia-ch07-t4-c2",
+   "goc": "cn07.t4.c2",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Con cảm ơn ạ!"
+  },
+  {
+   "id": "chunghia-ch07-t5-l1",
+   "goc": "cn07.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch07-t5-v1-start",
+   "goc": "cn07.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch07-t5-v1-wrong",
+   "goc": "cn07.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch07-t5-v1-hint",
+   "goc": "cn07.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước giếng từ đâu mà có?"
+  },
+  {
+   "id": "chunghia-ch07-t5-v1-done",
+   "goc": "cn07.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch07-t5-l2",
+   "goc": "cn07.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch07-t5-l3",
+   "goc": "cn07.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch07-t5-l4",
+   "goc": "cn07.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ bảy mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch07-t5-l5",
+   "goc": "cn07.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy hạt đã về. Còn hai mươi ba hạt nữa."
+  },
+  {
+   "id": "chunghia-ch07-t5-l6",
+   "goc": "cn07.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết nói cảm ơn rồi đó!"
+  },
+  {
+   "id": "chunghia-ch07-t5-l7",
+   "goc": "cn07.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới nhà sách nhỏ."
+  },
+  {
+   "id": "chunghia-ch07-q1-cauHoi",
+   "goc": "cn07.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai giúp mình, mình nói gì?"
+  },
+  {
+   "id": "chunghia-ch07-q1-khen",
+   "goc": "cn07.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch07-q1-goiY",
+   "goc": "cn07.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nói gì với mẹ?"
+  },
+  {
+   "id": "chunghia-ch07-q1-lc1",
+   "goc": "cn07.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con cảm ơn ạ"
+  },
+  {
+   "id": "chunghia-ch07-q1-lc2",
+   "goc": "cn07.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không nói gì"
+  },
+  {
+   "id": "chunghia-ch07-q1-lc3",
+   "goc": "cn07.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chỗ khác"
+  },
+  {
+   "id": "chunghia-ch07-q2-cauHoi",
+   "goc": "cn07.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm cảm ơn Bin bằng gì?"
+  },
+  {
+   "id": "chunghia-ch07-q2-khen",
+   "goc": "cn07.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch07-q2-goiY",
+   "goc": "cn07.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm rót gì cho Bin?"
+  },
+  {
+   "id": "chunghia-ch07-q2-lc1",
+   "goc": "cn07.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước và hoa"
+  },
+  {
+   "id": "chunghia-ch07-q2-lc2",
+   "goc": "cn07.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ chơi"
+  },
+  {
+   "id": "chunghia-ch07-q2-lc3",
+   "goc": "cn07.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo"
+  },
+  {
+   "id": "chunghia-ch07-ket",
+   "goc": "cn07.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Uống nước nhớ nguồn!"
+  },
+  {
+   "id": "chunghia-ch07-t5-c1",
+   "goc": "cn07.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có bảy lá."
+  },
+  {
+   "id": "chunghia-ch07-t5-c2",
+   "goc": "cn07.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bảy hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch07-t5-c3",
+   "goc": "cn07.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi ba hạt nữa!"
+  }
+ ]
+}

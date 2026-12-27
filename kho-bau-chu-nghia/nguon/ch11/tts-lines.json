@@ -1,0 +1,526 @@
+{
+ "chapter": "chunghia-ch11",
+ "title": "Chương 11: Gần Mực Thì Đen, Gần Đèn Thì Sáng",
+ "lines": [
+  {
+   "id": "chunghia-ch11-t1-l1",
+   "goc": "cn11.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười một rơi xuống bàn trong phòng thủ công nhà Én."
+  },
+  {
+   "id": "chunghia-ch11-t1-l2",
+   "goc": "cn11.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên giá treo năm khung tranh việc làm."
+  },
+  {
+   "id": "chunghia-ch11-t1-l3",
+   "goc": "cn11.t1.l3",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Mình cùng chọn việc làm hôm nay nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t1-l4",
+   "goc": "cn11.t1.l4",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bạn nào làm việc hay, mình học theo!"
+  },
+  {
+   "id": "chunghia-ch11-t1-l5",
+   "goc": "cn11.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cái đèn dầu toả sáng đẹp ghê!"
+  },
+  {
+   "id": "chunghia-ch11-t1-l6",
+   "goc": "cn11.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xem từng khung nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t1-c1",
+   "goc": "cn11.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đèn dầu sáng ấm áp."
+  },
+  {
+   "id": "chunghia-ch11-t1-c2",
+   "goc": "cn11.t1.c2",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lọ mực đen sì."
+  },
+  {
+   "id": "chunghia-ch11-t2-l1",
+   "goc": "cn11.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lọ mực đen nằm cạnh đèn dầu sáng."
+  },
+  {
+   "id": "chunghia-ch11-t2-l2",
+   "goc": "cn11.t2.l2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Mực dính tay thì tay đen. Đèn thì toả sáng."
+  },
+  {
+   "id": "chunghia-ch11-t2-l3",
+   "goc": "cn11.t2.l3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Chơi cùng bạn tốt, mình cũng thấy sáng."
+  },
+  {
+   "id": "chunghia-ch11-t2-l4",
+   "goc": "cn11.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Gần mực thì đen, gần đèn thì sáng!"
+  },
+  {
+   "id": "chunghia-ch11-t2-l5",
+   "goc": "cn11.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình tìm việc tốt trong khung tranh nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t2-l6",
+   "goc": "cn11.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm những việc tốt nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t2-c1",
+   "goc": "cn11.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Bạn tốt toả sáng cho mình."
+  },
+  {
+   "id": "chunghia-ch11-t2-c2",
+   "goc": "cn11.t2.c2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đèn dầu sáng thật."
+  },
+  {
+   "id": "chunghia-ch11-t3-l1",
+   "goc": "cn11.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm khung tranh: đọc sách, giúp bạn, nhặt rác, chạy nhảy, nằm dài."
+  },
+  {
+   "id": "chunghia-ch11-t3-l2",
+   "goc": "cn11.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm ba việc tốt cho mình nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t3-v1-start",
+   "goc": "cn11.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm ba việc tốt cho mình nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t3-v1-wrong",
+   "goc": "cn11.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Việc này vui. Nhưng chưa đủ tốt!"
+  },
+  {
+   "id": "chunghia-ch11-t3-v1-hint",
+   "goc": "cn11.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Việc nào giúp mình, giúp bạn?"
+  },
+  {
+   "id": "chunghia-ch11-t3-v1-done",
+   "goc": "cn11.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ ba việc tốt rồi!"
+  },
+  {
+   "id": "chunghia-ch11-t3-l3",
+   "goc": "cn11.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba khung sáng lên như đèn dầu."
+  },
+  {
+   "id": "chunghia-ch11-t3-l4",
+   "goc": "cn11.t3.l4",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đọc sách, giúp bạn, nhặt rác. Hay quá!"
+  },
+  {
+   "id": "chunghia-ch11-t3-l5",
+   "goc": "cn11.t3.l5",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Làm cùng bạn vui hơn nhiều!"
+  },
+  {
+   "id": "chunghia-ch11-t3-l6",
+   "goc": "cn11.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch11-t3-c1",
+   "goc": "cn11.t3.c1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đọc sách mỗi ngày."
+  },
+  {
+   "id": "chunghia-ch11-t3-c2",
+   "goc": "cn11.t3.c2",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Giúp bạn xách đồ."
+  },
+  {
+   "id": "chunghia-ch11-t3-c3",
+   "goc": "cn11.t3.c3",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhặt rác cho sạch."
+  },
+  {
+   "id": "chunghia-ch11-t3-c4",
+   "goc": "cn11.t3.c4",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Chạy nhảy cũng vui."
+  },
+  {
+   "id": "chunghia-ch11-t4-l1",
+   "goc": "cn11.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoai ơi, mình cùng nhặt rác nhé?"
+  },
+  {
+   "id": "chunghia-ch11-t4-l2",
+   "goc": "cn11.t4.l2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ừ! Tớ rủ Nếp nữa."
+  },
+  {
+   "id": "chunghia-ch11-t4-l3",
+   "goc": "cn11.t4.l3",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Mình tới đây! Có bạn rủ vui quá!"
+  },
+  {
+   "id": "chunghia-ch11-t4-l4",
+   "goc": "cn11.t4.l4",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ba bạn nhặt nhanh hơn nhiều!"
+  },
+  {
+   "id": "chunghia-ch11-t4-l5",
+   "goc": "cn11.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Rủ bạn cùng làm việc tốt nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t4-l6",
+   "goc": "cn11.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sân sạch sẽ rồi, thích quá!"
+  },
+  {
+   "id": "chunghia-ch11-t4-c1",
+   "goc": "cn11.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Rủ bạn cùng làm việc tốt."
+  },
+  {
+   "id": "chunghia-ch11-t4-c2",
+   "goc": "cn11.t4.c2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Nhặt rác cùng nhau!"
+  },
+  {
+   "id": "chunghia-ch11-t5-l1",
+   "goc": "cn11.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch11-t5-v1-start",
+   "goc": "cn11.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch11-t5-v1-wrong",
+   "goc": "cn11.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch11-t5-v1-hint",
+   "goc": "cn11.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mực thì đen, còn gì thì sáng?"
+  },
+  {
+   "id": "chunghia-ch11-t5-v1-done",
+   "goc": "cn11.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch11-t5-l2",
+   "goc": "cn11.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch11-t5-l3",
+   "goc": "cn11.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch11-t5-l4",
+   "goc": "cn11.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười một mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch11-t5-l5",
+   "goc": "cn11.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười một hạt đã về. Còn mười chín hạt nữa."
+  },
+  {
+   "id": "chunghia-ch11-t5-l6",
+   "goc": "cn11.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết rủ bạn làm việc tốt rồi!"
+  },
+  {
+   "id": "chunghia-ch11-t5-l7",
+   "goc": "cn11.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới bếp nhà Én."
+  },
+  {
+   "id": "chunghia-ch11-q1-cauHoi",
+   "goc": "cn11.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gần đèn thì sao?"
+  },
+  {
+   "id": "chunghia-ch11-q1-khen",
+   "goc": "cn11.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch11-q1-goiY",
+   "goc": "cn11.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn dầu toả ra gì?"
+  },
+  {
+   "id": "chunghia-ch11-q1-lc1",
+   "goc": "cn11.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng"
+  },
+  {
+   "id": "chunghia-ch11-q1-lc2",
+   "goc": "cn11.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đen"
+  },
+  {
+   "id": "chunghia-ch11-q1-lc3",
+   "goc": "cn11.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lạnh"
+  },
+  {
+   "id": "chunghia-ch11-q2-cauHoi",
+   "goc": "cn11.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm rủ bạn làm gì?"
+  },
+  {
+   "id": "chunghia-ch11-q2-khen",
+   "goc": "cn11.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch11-q2-goiY",
+   "goc": "cn11.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm rủ Khoai việc gì?"
+  },
+  {
+   "id": "chunghia-ch11-q2-lc1",
+   "goc": "cn11.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhặt rác"
+  },
+  {
+   "id": "chunghia-ch11-q2-lc2",
+   "goc": "cn11.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nằm chơi"
+  },
+  {
+   "id": "chunghia-ch11-q2-lc3",
+   "goc": "cn11.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ"
+  },
+  {
+   "id": "chunghia-ch11-ket",
+   "goc": "cn11.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Gần mực thì đen, gần đèn thì sáng!"
+  },
+  {
+   "id": "chunghia-ch11-t5-c1",
+   "goc": "cn11.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười một lá."
+  },
+  {
+   "id": "chunghia-ch11-t5-c2",
+   "goc": "cn11.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười một hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch11-t5-c3",
+   "goc": "cn11.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười chín hạt nữa!"
+  }
+ ]
+}

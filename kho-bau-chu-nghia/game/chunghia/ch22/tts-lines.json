@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch22",
+ "title": "Chương 22: Chậm Mà Chắc",
+ "lines": [
+  {
+   "id": "chunghia-ch22-t1-l1",
+   "goc": "cn22.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi hai rơi xuống kệ đồ chơi gỗ trong siêu thị."
+  },
+  {
+   "id": "chunghia-ch22-t1-l2",
+   "goc": "cn22.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí xếp tháp thật nhanh. Rầm! Khối gỗ lăn xuống thảm."
+  },
+  {
+   "id": "chunghia-ch22-t1-l3",
+   "goc": "cn22.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ xếp nhanh mà tháp cứ đổ!"
+  },
+  {
+   "id": "chunghia-ch22-t1-l4",
+   "goc": "cn22.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ xếp chậm, từng khối một thôi."
+  },
+  {
+   "id": "chunghia-ch22-t1-l5",
+   "goc": "cn22.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm dưới khối to nhất kìa!"
+  },
+  {
+   "id": "chunghia-ch22-t1-l6",
+   "goc": "cn22.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xếp thử chậm nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t1-c1",
+   "goc": "cn22.t1.c1",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Khối gỗ nhiều màu ghê."
+  },
+  {
+   "id": "chunghia-ch22-t1-c2",
+   "goc": "cn22.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ xếp từ từ thôi."
+  },
+  {
+   "id": "chunghia-ch22-t2-l1",
+   "goc": "cn22.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu khối gỗ nằm lăn trên thảm, to nhỏ đủ cỡ."
+  },
+  {
+   "id": "chunghia-ch22-t2-l2",
+   "goc": "cn22.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ vội quá nên xếp sai. Làm sao cho vững?"
+  },
+  {
+   "id": "chunghia-ch22-t2-l3",
+   "goc": "cn22.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Khối to đặt dưới, khối nhỏ đặt trên."
+  },
+  {
+   "id": "chunghia-ch22-t2-l4",
+   "goc": "cn22.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Xếp từ to đến nhỏ nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t2-l5",
+   "goc": "cn22.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Từ từ thôi, không có ai thúc đâu!"
+  },
+  {
+   "id": "chunghia-ch22-t2-l6",
+   "goc": "cn22.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm xếp từng khối nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t2-c1",
+   "goc": "cn22.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch22-t2-c2",
+   "goc": "cn22.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tháp lại đổ rồi..."
+  },
+  {
+   "id": "chunghia-ch22-t3-l1",
+   "goc": "cn22.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu khối gỗ chờ được xếp, từ to đến nhỏ."
+  },
+  {
+   "id": "chunghia-ch22-t3-l2",
+   "goc": "cn22.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt từng khối thật nhẹ tay."
+  },
+  {
+   "id": "chunghia-ch22-t3-v1-start",
+   "goc": "cn22.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xếp khối to dưới, nhỏ trên nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t3-v1-wrong",
+   "goc": "cn22.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tháp lắc rồi. Thử lại chậm nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t3-v1-hint",
+   "goc": "cn22.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khối to nhất đặt dưới cùng."
+  },
+  {
+   "id": "chunghia-ch22-t3-v1-done",
+   "goc": "cn22.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tháp đứng vững rồi!"
+  },
+  {
+   "id": "chunghia-ch22-t3-l3",
+   "goc": "cn22.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối nào sai chỗ thì lắc nhẹ rồi nảy về. Tháp vẫn đứng vững."
+  },
+  {
+   "id": "chunghia-ch22-t3-l4",
+   "goc": "cn22.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối cuối cùng đặt xong. Hạt giống sáng lên trên đỉnh tháp."
+  },
+  {
+   "id": "chunghia-ch22-t3-l5",
+   "goc": "cn22.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tháp cao mà vững ghê!"
+  },
+  {
+   "id": "chunghia-ch22-t3-l6",
+   "goc": "cn22.t3.l6",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Chậm mà chắc đó, Tí!"
+  },
+  {
+   "id": "chunghia-ch22-t3-c1",
+   "goc": "cn22.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tháp đứng vững rồi."
+  },
+  {
+   "id": "chunghia-ch22-t3-c2",
+   "goc": "cn22.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch22-t4-l1",
+   "goc": "cn22.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Chậm mà chắc. Cẩn thận thì ít sai hơn vội vàng."
+  },
+  {
+   "id": "chunghia-ch22-t4-l2",
+   "goc": "cn22.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hôm qua tớ làm bài nhanh nên sai mấy câu."
+  },
+  {
+   "id": "chunghia-ch22-t4-l3",
+   "goc": "cn22.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Làm xong, cháu dò lại một lượt nhé."
+  },
+  {
+   "id": "chunghia-ch22-t4-l4",
+   "goc": "cn22.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng ạ! Cháu sẽ đọc lại bài trước khi nộp."
+  },
+  {
+   "id": "chunghia-ch22-t4-l5",
+   "goc": "cn22.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dò bài như xếp tháp, từng bước một!"
+  },
+  {
+   "id": "chunghia-ch22-t4-l6",
+   "goc": "cn22.t4.l6",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Từ nay tớ dò bài lại một lượt!"
+  },
+  {
+   "id": "chunghia-ch22-t4-c1",
+   "goc": "cn22.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Dò lại một lượt nhé."
+  },
+  {
+   "id": "chunghia-ch22-t4-c2",
+   "goc": "cn22.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sẽ dò bài kỹ."
+  },
+  {
+   "id": "chunghia-ch22-t5-l1",
+   "goc": "cn22.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch22-t5-v1-start",
+   "goc": "cn22.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch22-t5-v1-wrong",
+   "goc": "cn22.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch22-t5-v1-hint",
+   "goc": "cn22.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Làm cẩn thận thì sao?"
+  },
+  {
+   "id": "chunghia-ch22-t5-v1-done",
+   "goc": "cn22.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch22-t5-l2",
+   "goc": "cn22.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch22-t5-l3",
+   "goc": "cn22.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch22-t5-l4",
+   "goc": "cn22.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi hai mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch22-t5-l5",
+   "goc": "cn22.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi hai hạt đã về. Còn tám hạt nữa."
+  },
+  {
+   "id": "chunghia-ch22-t5-l6",
+   "goc": "cn22.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm cẩn thận, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch22-t5-l7",
+   "goc": "cn22.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới đường đi Bà Nà."
+  },
+  {
+   "id": "chunghia-ch22-q1-cauHoi",
+   "goc": "cn22.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn tháp vững, đặt khối to ở đâu?"
+  },
+  {
+   "id": "chunghia-ch22-q1-khen",
+   "goc": "cn22.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch22-q1-goiY",
+   "goc": "cn22.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây xếp thế nào?"
+  },
+  {
+   "id": "chunghia-ch22-q1-lc1",
+   "goc": "cn22.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới cùng"
+  },
+  {
+   "id": "chunghia-ch22-q1-lc2",
+   "goc": "cn22.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên cùng"
+  },
+  {
+   "id": "chunghia-ch22-q1-lc3",
+   "goc": "cn22.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên cạnh"
+  },
+  {
+   "id": "chunghia-ch22-q2-cauHoi",
+   "goc": "cn22.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm bài xong, Tí nên làm gì?"
+  },
+  {
+   "id": "chunghia-ch22-q2-khen",
+   "goc": "cn22.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch22-q2-goiY",
+   "goc": "cn22.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dặn gì?"
+  },
+  {
+   "id": "chunghia-ch22-q2-lc1",
+   "goc": "cn22.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dò lại một lượt"
+  },
+  {
+   "id": "chunghia-ch22-q2-lc2",
+   "goc": "cn22.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nộp liền"
+  },
+  {
+   "id": "chunghia-ch22-q2-lc3",
+   "goc": "cn22.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chơi"
+  },
+  {
+   "id": "chunghia-ch22-ket",
+   "goc": "cn22.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Chậm mà chắc!"
+  },
+  {
+   "id": "chunghia-ch22-t5-c1",
+   "goc": "cn22.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai hai lá."
+  },
+  {
+   "id": "chunghia-ch22-t5-c2",
+   "goc": "cn22.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi hai hạt về sách."
+  },
+  {
+   "id": "chunghia-ch22-t5-c3",
+   "goc": "cn22.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn tám hạt nữa!"
+  }
+ ]
+}

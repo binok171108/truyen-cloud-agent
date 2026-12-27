@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch23",
+ "title": "Chương 23: Trăm Nghe Không Bằng Một Thấy",
+ "lines": [
+  {
+   "id": "chunghia-ch23-t1-l1",
+   "goc": "cn23.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi ba rơi xuống đường đi gần một thác nhỏ ở Bà Nà."
+  },
+  {
+   "id": "chunghia-ch23-t1-l2",
+   "goc": "cn23.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cốm ơi, thác đẹp lắm! Nước chảy trắng xóa nhiều tầng."
+  },
+  {
+   "id": "chunghia-ch23-t1-l3",
+   "goc": "cn23.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Én tả vậy nhưng cháu chưa hình dung được ạ."
+  },
+  {
+   "id": "chunghia-ch23-t1-l4",
+   "goc": "cn23.t1.l4",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Trăm nghe không bằng một thấy. Ba dẫn hai con đi xem nhé."
+  },
+  {
+   "id": "chunghia-ch23-t1-l5",
+   "goc": "cn23.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm gần thác kìa!"
+  },
+  {
+   "id": "chunghia-ch23-t1-l6",
+   "goc": "cn23.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, cháu đi cùng Ba ạ!"
+  },
+  {
+   "id": "chunghia-ch23-t1-c1",
+   "goc": "cn23.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Thác ở kia kìa."
+  },
+  {
+   "id": "chunghia-ch23-t1-c2",
+   "goc": "cn23.t1.c2",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đi theo đường này nhé."
+  },
+  {
+   "id": "chunghia-ch23-t2-l1",
+   "goc": "cn23.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba nắm tay Cốm, đứng sau lan can trên đường đi."
+  },
+  {
+   "id": "chunghia-ch23-t2-l2",
+   "goc": "cn23.t2.l2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ tả thác rồi. Giờ cậu xem tranh thác nhé."
+  },
+  {
+   "id": "chunghia-ch23-t2-l3",
+   "goc": "cn23.t2.l3",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Nước sâu thì mình đứng xa nhìn thôi con nhé."
+  },
+  {
+   "id": "chunghia-ch23-t2-l4",
+   "goc": "cn23.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Tìm điều Én chưa nói nhé!"
+  },
+  {
+   "id": "chunghia-ch23-t2-l5",
+   "goc": "cn23.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Én chưa kể hết đâu!"
+  },
+  {
+   "id": "chunghia-ch23-t2-l6",
+   "goc": "cn23.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm nhìn kỹ nhé!"
+  },
+  {
+   "id": "chunghia-ch23-t2-c1",
+   "goc": "cn23.t2.c1",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tranh thác tớ vẽ đó."
+  },
+  {
+   "id": "chunghia-ch23-t2-c2",
+   "goc": "cn23.t2.c2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch23-t3-l1",
+   "goc": "cn23.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời Én tả có thác, có nước. Nhưng còn hai điều chưa kể."
+  },
+  {
+   "id": "chunghia-ch23-t3-l2",
+   "goc": "cn23.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nhìn thác thật và chạm vào hai điều mới thấy."
+  },
+  {
+   "id": "chunghia-ch23-t3-v1-start",
+   "goc": "cn23.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào hai điều Én chưa kể!"
+  },
+  {
+   "id": "chunghia-ch23-t3-v1-wrong",
+   "goc": "cn23.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Điều này Én đã kể rồi. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch23-t3-v1-hint",
+   "goc": "cn23.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhìn bụi nước và hòn đá."
+  },
+  {
+   "id": "chunghia-ch23-t3-v1-done",
+   "goc": "cn23.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu tìm đủ rồi!"
+  },
+  {
+   "id": "chunghia-ch23-t3-l3",
+   "goc": "cn23.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cầu vồng nhỏ hiện trong bụi nước. Đá thác phủ rêu xanh."
+  },
+  {
+   "id": "chunghia-ch23-t3-l4",
+   "goc": "cn23.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên cạnh thác."
+  },
+  {
+   "id": "chunghia-ch23-t3-l5",
+   "goc": "cn23.t3.l5",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ồ, tớ chưa kể cầu vồng! Tớ cũng chưa thấy rêu!"
+  },
+  {
+   "id": "chunghia-ch23-t3-l6",
+   "goc": "cn23.t3.l6",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Thấy tận nơi mới biết đủ đó con."
+  },
+  {
+   "id": "chunghia-ch23-t3-c1",
+   "goc": "cn23.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cầu vồng nhỏ xinh quá!"
+  },
+  {
+   "id": "chunghia-ch23-t3-c2",
+   "goc": "cn23.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch23-t4-l1",
+   "goc": "cn23.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Trăm nghe không bằng một thấy. Tự xem tận mắt hiểu rõ hơn nghe kể."
+  },
+  {
+   "id": "chunghia-ch23-t4-l2",
+   "goc": "cn23.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu thấy cầu vồng thật đẹp hơn lời kể ạ."
+  },
+  {
+   "id": "chunghia-ch23-t4-l3",
+   "goc": "cn23.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Có điều gì muốn biết, cháu hãy nhờ ba mẹ đưa đi xem."
+  },
+  {
+   "id": "chunghia-ch23-t4-l4",
+   "goc": "cn23.t4.l4",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba sẽ dẫn con đi xem những nơi con tò mò."
+  },
+  {
+   "id": "chunghia-ch23-t4-l5",
+   "goc": "cn23.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đi xem cùng ba mẹ mới an toàn!"
+  },
+  {
+   "id": "chunghia-ch23-t4-l6",
+   "goc": "cn23.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng, cháu xin hứa ạ!"
+  },
+  {
+   "id": "chunghia-ch23-t4-c1",
+   "goc": "cn23.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Xem thật là hiểu nhất."
+  },
+  {
+   "id": "chunghia-ch23-t4-c2",
+   "goc": "cn23.t4.c2",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba sẽ dẫn con đi."
+  },
+  {
+   "id": "chunghia-ch23-t5-l1",
+   "goc": "cn23.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch23-t5-v1-start",
+   "goc": "cn23.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch23-t5-v1-wrong",
+   "goc": "cn23.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch23-t5-v1-hint",
+   "goc": "cn23.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Xem tận mắt thì hiểu thế nào?"
+  },
+  {
+   "id": "chunghia-ch23-t5-v1-done",
+   "goc": "cn23.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch23-t5-l2",
+   "goc": "cn23.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch23-t5-l3",
+   "goc": "cn23.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch23-t5-l4",
+   "goc": "cn23.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi ba mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch23-t5-l5",
+   "goc": "cn23.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi ba hạt đã về. Còn bảy hạt nữa."
+  },
+  {
+   "id": "chunghia-ch23-t5-l6",
+   "goc": "cn23.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm tận mắt thấy giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch23-t5-l7",
+   "goc": "cn23.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới phố Đảo Đồng Hồ, cạnh ghế đá."
+  },
+  {
+   "id": "chunghia-ch23-q1-cauHoi",
+   "goc": "cn23.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn biết rõ, mình làm sao?"
+  },
+  {
+   "id": "chunghia-ch23-q1-khen",
+   "goc": "cn23.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch23-q1-goiY",
+   "goc": "cn23.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba dẫn Cốm đi đâu?"
+  },
+  {
+   "id": "chunghia-ch23-q1-lc1",
+   "goc": "cn23.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự xem tận nơi"
+  },
+  {
+   "id": "chunghia-ch23-q1-lc2",
+   "goc": "cn23.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ nghe kể"
+  },
+  {
+   "id": "chunghia-ch23-q1-lc3",
+   "goc": "cn23.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đoán thôi"
+  },
+  {
+   "id": "chunghia-ch23-q2-cauHoi",
+   "goc": "cn23.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi xem thác, Cốm đi cùng ai?"
+  },
+  {
+   "id": "chunghia-ch23-q2-khen",
+   "goc": "cn23.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch23-q2-goiY",
+   "goc": "cn23.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai nắm tay Cốm?"
+  },
+  {
+   "id": "chunghia-ch23-q2-lc1",
+   "goc": "cn23.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba"
+  },
+  {
+   "id": "chunghia-ch23-q2-lc2",
+   "goc": "cn23.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi một mình"
+  },
+  {
+   "id": "chunghia-ch23-q2-lc3",
+   "goc": "cn23.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai"
+  },
+  {
+   "id": "chunghia-ch23-ket",
+   "goc": "cn23.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Trăm nghe không bằng một thấy!"
+  },
+  {
+   "id": "chunghia-ch23-t5-c1",
+   "goc": "cn23.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai ba lá."
+  },
+  {
+   "id": "chunghia-ch23-t5-c2",
+   "goc": "cn23.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi ba hạt về sách."
+  },
+  {
+   "id": "chunghia-ch23-t5-c3",
+   "goc": "cn23.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn bảy hạt nữa!"
+  }
+ ]
+}

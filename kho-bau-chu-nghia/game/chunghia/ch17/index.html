@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Cốm và Kho Báu Chữ Nghĩa · Chương 17: Thất Bại Là Mẹ Thành Công</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%93%9C%3C/text%3E%3C/svg%3E" />
+  <link rel="modulepreload" href="../shared/stage.js?v=6" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.2" />
+  <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
+  <link rel="stylesheet" href="../shared/chapter.css?v=1" />
+</head>
+<body>
+  <div id="app-shell">
+    <canvas id="pc-canvas"></canvas>
+    <div id="mode-badge">Chương 17 · Thất Bại Là Mẹ Thành Công</div>
+    <div id="perf-pill">Đang đo hiệu năng...</div>
+    <div id="loader" data-expect-kb="1347"><div class="loader-badge">🪁</div><div class="loader-text">Đang mở chương 17: Thất Bại Là Mẹ Thành Công</div></div>
+    <script src="../engine/boot-progress.js?v=1"></script>
+    <div id="action-zone" class="action-zone"></div>
+    <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
+    <footer class="subtitle-dock" aria-label="Lời dẫn và thoại truyện">
+      <button id="btn-prev" class="nav-btn" type="button" aria-label="Câu trước">‹</button>
+      <p class="sub-line"><span id="speaker-badge" class="speaker-badge">Dẫn truyện</span><span id="subtitle-text" class="subtitle-text">Đang tải...</span></p>
+      <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
+    </footer>
+  </div>
+  <script src="../shared/gpu-guard.js?v=6"></script>
+  <script src="../vendor/playcanvas.min.js?v=v9"></script>
+  <script src="../shared/pack.js?v=p3" data-packs="~../shared/ban-ba.bin|../shared/models/cast/v2/ba.glb=shared/models/cast/v2/ba.glb ../shared/pack.bin|../shared/models/cast/v2/baccu.glb=shared/models/cast/v2/baccu.glb,../shared/models/cast/v2/butlong.glb=shared/models/cast/v2/butlong.glb,../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/sao.glb=shared/models/cast/v2/sao.glb,../shared/models/props/cay.glb=shared/models/props/cay.glb,../shared/models/props/hat.glb=shared/models/props/hat.glb,../shared/models/props/sachbia.glb=shared/models/props/sachbia.glb,../shared/models/props/trangbay.glb=shared/models/props/trangbay.glb ~../shared/ban-bacu.bin|../shared/models/cast/v2/bacu.glb=shared/models/cast/v2/bacu.glb ~../shared/ban-bap.bin|../shared/models/cast/v2/bap.glb=shared/models/cast/v2/bap.glb ~../shared/ban-bin.bin|../shared/models/cast/v2/bin.glb=shared/models/cast/v2/bin.glb ~../shared/ban-covi.bin|../shared/models/cast/v2/covi.glb=shared/models/cast/v2/covi.glb ~../shared/ban-dau.bin|../shared/models/cast/v2/dau.glb=shared/models/cast/v2/dau.glb ~../shared/ban-doozie.bin|../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb ~../shared/ban-en.bin|../shared/models/cast/v2/en.glb=shared/models/cast/v2/en.glb ~../shared/ban-khach1.bin|../shared/models/cast/v2/khach1.glb=shared/models/cast/v2/khach1.glb ~../shared/ban-khach2.bin|../shared/models/cast/v2/khach2.glb=shared/models/cast/v2/khach2.glb ~../shared/ban-khoai.bin|../shared/models/cast/v2/khoai.glb=shared/models/cast/v2/khoai.glb ~../shared/ban-lichnho.bin|../shared/models/cast/v2/lichnho.glb=shared/models/cast/v2/lichnho.glb ../shared/ban-may.bin|../shared/models/cast/v2/may.glb=shared/models/cast/v2/may.glb ~../shared/ban-me.bin|../shared/models/cast/v2/me.glb=shared/models/cast/v2/me.glb ~../shared/ban-mot.bin|../shared/models/cast/v2/mot.glb=shared/models/cast/v2/mot.glb ~../shared/ban-na.bin|../shared/models/cast/v2/na.glb=shared/models/cast/v2/na.glb ~../shared/ban-nep.bin|../shared/models/cast/v2/nep.glb=shared/models/cast/v2/nep.glb ~../shared/ban-ngo.bin|../shared/models/cast/v2/ngo.glb=shared/models/cast/v2/ngo.glb ~../shared/ban-nhim.bin|../shared/models/cast/v2/nhim.glb=shared/models/cast/v2/nhim.glb ~../shared/ban-pixie.bin|../shared/models/cast/v2/pixie.glb=shared/models/cast/v2/pixie.glb ~../shared/ban-puggie.bin|../shared/models/cast/v2/puggie.glb=shared/models/cast/v2/puggie.glb ~../shared/ban-tanaka.bin|../shared/models/cast/v2/tanaka.glb=shared/models/cast/v2/tanaka.glb ../shared/ban-ti.bin|../shared/models/cast/v2/ti.glb=shared/models/cast/v2/ti.glb ~../shared/ban-chim.bin|../shared/models/props/chim.glb=shared/models/props/chim.glb ~../shared/ban-gacon.bin|../shared/models/props/gacon.glb=shared/models/props/gacon.glb ~../shared/ban-khi.bin|../shared/models/props/khi.glb=shared/models/props/khi.glb ~../shared/ban-kien.bin|../shared/models/props/kien.glb=shared/models/props/kien.glb ~../shared/ban-nghe.bin|../shared/models/props/nghe.glb=shared/models/props/nghe.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./late-props.bin|./models/props/cuon.glb=ch17/models/props/cuon.glb,./models/props/dieu.glb=ch17/models/props/dieu.glb,./models/props/la.glb=ch17/models/props/la.glb,./models/props/soi.glb=ch17/models/props/soi.glb,./models/props/the10.glb=ch17/models/props/the10.glb,./models/props/the11.glb=ch17/models/props/the11.glb,./models/props/the12.glb=ch17/models/props/the12.glb,./models/props/the20.glb=ch17/models/props/the20.glb,./models/props/the21.glb=ch17/models/props/the21.glb,./models/props/the22.glb=ch17/models/props/the22.glb,./models/props/trang.glb=ch17/models/props/trang.glb ./pack.bin|./models/world.glb=ch17/models/world.glb"></script>
+  <script type="module">
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.6';
+    import { LOI } from './loi.js?v=1.1';
+    import { setup } from '../shared/setup.js';
+    import { installBook } from '../shared/book.js';
+    if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');
+    installBook(setup(CHAPTER_SCRIPT, LOI));
+    bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: createChapterActions }).catch((err) => {
+      console.error('Story v9 boot error:', err); const m = document.querySelector('.loader-text'); if (m) m.textContent = 'Lỗi tải truyện: ' + err.message;
+    });
+  </script>
+</body>
+</html>

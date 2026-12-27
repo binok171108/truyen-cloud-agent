@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch24",
+ "title": "Chương 24: Đói Cho Sạch, Rách Cho Thơm",
+ "lines": [
+  {
+   "id": "chunghia-ch24-t1-l1",
+   "goc": "cn24.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi bốn rơi xuống ghế đá trên phố Đảo Đồng Hồ."
+  },
+  {
+   "id": "chunghia-ch24-t1-l2",
+   "goc": "cn24.t1.l2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ thèm bánh mà túi tớ hết tiền rồi."
+  },
+  {
+   "id": "chunghia-ch24-t1-l3",
+   "goc": "cn24.t1.l3",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ không mua thêm được, Tí à."
+  },
+  {
+   "id": "chunghia-ch24-t1-l4",
+   "goc": "cn24.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên chân ghế đá có một chiếc ví nâu nằm im."
+  },
+  {
+   "id": "chunghia-ch24-t1-l5",
+   "goc": "cn24.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có ví rơi kìa! Hạt giống nằm ngay cạnh!"
+  },
+  {
+   "id": "chunghia-ch24-t1-l6",
+   "goc": "cn24.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xem ví giúp ai nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t1-c1",
+   "goc": "cn24.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ví của ai nhỉ?"
+  },
+  {
+   "id": "chunghia-ch24-t1-c2",
+   "goc": "cn24.t1.c2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Ghế đá này mát lắm."
+  },
+  {
+   "id": "chunghia-ch24-t2-l1",
+   "goc": "cn24.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc ví nâu còn đóng kín. Không ai ở gần đó."
+  },
+  {
+   "id": "chunghia-ch24-t2-l2",
+   "goc": "cn24.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ nhặt luôn nhé? Có tiền thì mua được bánh."
+  },
+  {
+   "id": "chunghia-ch24-t2-l3",
+   "goc": "cn24.t2.l3",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Của người khác thì mình không lấy, con ạ."
+  },
+  {
+   "id": "chunghia-ch24-t2-l4",
+   "goc": "cn24.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn cách làm đúng nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t2-l5",
+   "goc": "cn24.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có ba cách. Cốm chọn một nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t2-l6",
+   "goc": "cn24.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm nghĩ kỹ rồi chọn!"
+  },
+  {
+   "id": "chunghia-ch24-t2-c1",
+   "goc": "cn24.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch24-t2-c2",
+   "goc": "cn24.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ thèm bánh quá..."
+  },
+  {
+   "id": "chunghia-ch24-t3-l1",
+   "goc": "cn24.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có ba cách chọn: giữ lấy, để lại chỗ cũ, hoặc đưa Mẹ cùng trả."
+  },
+  {
+   "id": "chunghia-ch24-t3-v1-start",
+   "goc": "cn24.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn cách đúng với chiếc ví nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t3-v1-wrong",
+   "goc": "cn24.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cách này chưa ổn. Thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t3-v1-hint",
+   "goc": "cn24.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ví là của người khác."
+  },
+  {
+   "id": "chunghia-ch24-t3-v1-done",
+   "goc": "cn24.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu chọn đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch24-t3-l2",
+   "goc": "cn24.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chọn đưa Mẹ cùng đi trả ví."
+  },
+  {
+   "id": "chunghia-ch24-t3-l3",
+   "goc": "cn24.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cô chạy tới, thở hổn hển. Cô đang đi tìm ví đó."
+  },
+  {
+   "id": "chunghia-ch24-t3-l4",
+   "goc": "cn24.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bên ghế đá sáng lên."
+  },
+  {
+   "id": "chunghia-ch24-t3-l5",
+   "goc": "cn24.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cô ấy vui quá! Tớ cũng thấy vui theo!"
+  },
+  {
+   "id": "chunghia-ch24-t3-l6",
+   "goc": "cn24.t3.l6",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Giữ mình ngay thẳng, lòng nhẹ nhàng con nhỉ?"
+  },
+  {
+   "id": "chunghia-ch24-t3-c1",
+   "goc": "cn24.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ví đã về đúng chủ."
+  },
+  {
+   "id": "chunghia-ch24-t3-c2",
+   "goc": "cn24.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch24-t4-l1",
+   "goc": "cn24.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đói cho sạch, rách cho thơm. Dù thiếu thốn vẫn giữ mình ngay thẳng."
+  },
+  {
+   "id": "chunghia-ch24-t4-l2",
+   "goc": "cn24.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu không lấy ví, cháu đưa Mẹ cùng trả ạ."
+  },
+  {
+   "id": "chunghia-ch24-t4-l3",
+   "goc": "cn24.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Đúng rồi. Nhặt được của rơi, cháu đưa người lớn ngay nhé."
+  },
+  {
+   "id": "chunghia-ch24-t4-l4",
+   "goc": "cn24.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ tự hào về con. Con làm đúng lắm."
+  },
+  {
+   "id": "chunghia-ch24-t4-l5",
+   "goc": "cn24.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhặt được của rơi, mình đưa người lớn nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t4-l6",
+   "goc": "cn24.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng, cháu hứa ạ!"
+  },
+  {
+   "id": "chunghia-ch24-t4-c1",
+   "goc": "cn24.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ngay thẳng là đẹp nhất."
+  },
+  {
+   "id": "chunghia-ch24-t4-c2",
+   "goc": "cn24.t4.c2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con ngoan lắm."
+  },
+  {
+   "id": "chunghia-ch24-t5-l1",
+   "goc": "cn24.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch24-t5-v1-start",
+   "goc": "cn24.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch24-t5-v1-wrong",
+   "goc": "cn24.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch24-t5-v1-hint",
+   "goc": "cn24.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Dù thiếu thốn vẫn giữ mình thế nào?"
+  },
+  {
+   "id": "chunghia-ch24-t5-v1-done",
+   "goc": "cn24.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch24-t5-l2",
+   "goc": "cn24.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch24-t5-l3",
+   "goc": "cn24.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch24-t5-l4",
+   "goc": "cn24.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi bốn mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch24-t5-l5",
+   "goc": "cn24.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi bốn hạt đã về. Còn sáu hạt nữa."
+  },
+  {
+   "id": "chunghia-ch24-t5-l6",
+   "goc": "cn24.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm ngay thẳng, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch24-t5-l7",
+   "goc": "cn24.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới trang trại của Na, bên hàng rào gỗ."
+  },
+  {
+   "id": "chunghia-ch24-q1-cauHoi",
+   "goc": "cn24.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhặt được ví rơi, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch24-q1-khen",
+   "goc": "cn24.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch24-q1-goiY",
+   "goc": "cn24.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ dặn gì?"
+  },
+  {
+   "id": "chunghia-ch24-q1-lc1",
+   "goc": "cn24.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đưa người lớn"
+  },
+  {
+   "id": "chunghia-ch24-q1-lc2",
+   "goc": "cn24.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữ lấy"
+  },
+  {
+   "id": "chunghia-ch24-q1-lc3",
+   "goc": "cn24.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vứt đi"
+  },
+  {
+   "id": "chunghia-ch24-q2-cauHoi",
+   "goc": "cn24.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữ mình ngay thẳng nghĩa là gì?"
+  },
+  {
+   "id": "chunghia-ch24-q2-khen",
+   "goc": "cn24.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch24-q2-goiY",
+   "goc": "cn24.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú nói câu gì?"
+  },
+  {
+   "id": "chunghia-ch24-q2-lc1",
+   "goc": "cn24.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không lấy của người"
+  },
+  {
+   "id": "chunghia-ch24-q2-lc2",
+   "goc": "cn24.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lấy thật nhanh"
+  },
+  {
+   "id": "chunghia-ch24-q2-lc3",
+   "goc": "cn24.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu đồ đi"
+  },
+  {
+   "id": "chunghia-ch24-ket",
+   "goc": "cn24.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Đói cho sạch, rách cho thơm!"
+  },
+  {
+   "id": "chunghia-ch24-t5-c1",
+   "goc": "cn24.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi bốn lá."
+  },
+  {
+   "id": "chunghia-ch24-t5-c2",
+   "goc": "cn24.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi bốn hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch24-t5-c3",
+   "goc": "cn24.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

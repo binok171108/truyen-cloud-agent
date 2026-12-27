@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch12",
+ "title": "Chương 12: Ăn Quả Nhớ Kẻ Trồng Cây",
+ "lines": [
+  {
+   "id": "chunghia-ch12-t1-l1",
+   "goc": "cn12.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ mười hai rơi xuống rổ xoài trong bếp nhà Én."
+  },
+  {
+   "id": "chunghia-ch12-t1-l2",
+   "goc": "cn12.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rổ đầy xoài chín thơm lừng."
+  },
+  {
+   "id": "chunghia-ch12-t1-l3",
+   "goc": "cn12.t1.l3",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Xoài này hái từ cây ngoài cửa sổ đó."
+  },
+  {
+   "id": "chunghia-ch12-t1-l4",
+   "goc": "cn12.t1.l4",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba trồng cây xoài ấy từ hồi con còn bé xíu."
+  },
+  {
+   "id": "chunghia-ch12-t1-l5",
+   "goc": "cn12.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con chưa biết luôn! Ba chăm cây giỏi thật."
+  },
+  {
+   "id": "chunghia-ch12-t1-l6",
+   "goc": "cn12.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cây ngoài cửa sổ nặng trĩu quả kìa!"
+  },
+  {
+   "id": "chunghia-ch12-t1-c1",
+   "goc": "cn12.t1.c1",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Xoài chín thơm quá."
+  },
+  {
+   "id": "chunghia-ch12-t1-c2",
+   "goc": "cn12.t1.c2",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba trồng cây này đó."
+  },
+  {
+   "id": "chunghia-ch12-t2-l1",
+   "goc": "cn12.t2.l1",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Hồi đó ba tưới nước mỗi ngày, mấy năm mới có quả."
+  },
+  {
+   "id": "chunghia-ch12-t2-l2",
+   "goc": "cn12.t2.l2",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Chăm cây lâu, mới có quả ngọt."
+  },
+  {
+   "id": "chunghia-ch12-t2-l3",
+   "goc": "cn12.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba vất vả quá!"
+  },
+  {
+   "id": "chunghia-ch12-t2-l4",
+   "goc": "cn12.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ăn quả nhớ kẻ trồng cây!"
+  },
+  {
+   "id": "chunghia-ch12-t2-l5",
+   "goc": "cn12.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình mời Ba ăn xoài trước nhé!"
+  },
+  {
+   "id": "chunghia-ch12-t2-l6",
+   "goc": "cn12.t2.l6",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Chọn quả ngon nhất cho Ba nào."
+  },
+  {
+   "id": "chunghia-ch12-t2-c1",
+   "goc": "cn12.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nhớ công người trồng cây."
+  },
+  {
+   "id": "chunghia-ch12-t2-c2",
+   "goc": "cn12.t2.c2",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Rổ xoài đầy ắp."
+  },
+  {
+   "id": "chunghia-ch12-t3-l1",
+   "goc": "cn12.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong rổ có một quả xoài to, hồng ửng."
+  },
+  {
+   "id": "chunghia-ch12-t3-l2",
+   "goc": "cn12.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo quả ngon nhất tới người trồng cây!"
+  },
+  {
+   "id": "chunghia-ch12-t3-v1-start",
+   "goc": "cn12.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo xoài ngon nhất tới Ba!"
+  },
+  {
+   "id": "chunghia-ch12-t3-v1-wrong",
+   "goc": "cn12.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xoài chưa tới tay Ba. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch12-t3-v1-hint",
+   "goc": "cn12.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba là người trồng cây xoài."
+  },
+  {
+   "id": "chunghia-ch12-t3-v1-done",
+   "goc": "cn12.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba nhận xoài rồi!"
+  },
+  {
+   "id": "chunghia-ch12-t3-l3",
+   "goc": "cn12.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đưa xoài cho Ba. Ba cười tươi."
+  },
+  {
+   "id": "chunghia-ch12-t3-l4",
+   "goc": "cn12.t3.l4",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cảm ơn con! Con nhớ ba rồi."
+  },
+  {
+   "id": "chunghia-ch12-t3-l5",
+   "goc": "cn12.t3.l5",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con mời ba trước, ngoan quá!"
+  },
+  {
+   "id": "chunghia-ch12-t3-l6",
+   "goc": "cn12.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống sáng lên cạnh rổ xoài."
+  },
+  {
+   "id": "chunghia-ch12-t3-c1",
+   "goc": "cn12.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quả xoài to nhất."
+  },
+  {
+   "id": "chunghia-ch12-t3-c2",
+   "goc": "cn12.t3.c2",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Xoài ngọt lắm."
+  },
+  {
+   "id": "chunghia-ch12-t4-l1",
+   "goc": "cn12.t4.l1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cơm chín rồi. Con mời cả nhà nhé."
+  },
+  {
+   "id": "chunghia-ch12-t4-l2",
+   "goc": "cn12.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con mời ba mẹ ăn cơm ạ!"
+  },
+  {
+   "id": "chunghia-ch12-t4-l3",
+   "goc": "cn12.t4.l3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Con mời ba mẹ trước, ngoan quá."
+  },
+  {
+   "id": "chunghia-ch12-t4-l4",
+   "goc": "cn12.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Có ông bà thì mình mời ông bà trước."
+  },
+  {
+   "id": "chunghia-ch12-t4-l5",
+   "goc": "cn12.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mời người lớn ăn trước nhé."
+  },
+  {
+   "id": "chunghia-ch12-t4-l6",
+   "goc": "cn12.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cả nhà cùng ăn thật vui!"
+  },
+  {
+   "id": "chunghia-ch12-t4-c1",
+   "goc": "cn12.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mời người lớn trước."
+  },
+  {
+   "id": "chunghia-ch12-t4-c2",
+   "goc": "cn12.t4.c2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cả nhà ăn cơm thôi."
+  },
+  {
+   "id": "chunghia-ch12-t5-l1",
+   "goc": "cn12.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào hai ô trống."
+  },
+  {
+   "id": "chunghia-ch12-t5-v1-start",
+   "goc": "cn12.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch12-t5-v1-wrong",
+   "goc": "cn12.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch12-t5-v1-hint",
+   "goc": "cn12.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ai làm ra quả ngọt cho mình?"
+  },
+  {
+   "id": "chunghia-ch12-t5-v1-done",
+   "goc": "cn12.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch12-t5-l2",
+   "goc": "cn12.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch12-t5-l3",
+   "goc": "cn12.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch12-t5-l4",
+   "goc": "cn12.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ mười hai mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch12-t5-l5",
+   "goc": "cn12.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai hạt đã về. Còn mười tám hạt nữa."
+  },
+  {
+   "id": "chunghia-ch12-t5-l6",
+   "goc": "cn12.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm nhớ công người trồng cây rồi!"
+  },
+  {
+   "id": "chunghia-ch12-t5-l7",
+   "goc": "cn12.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới quầy dài trong nhà sách lớn."
+  },
+  {
+   "id": "chunghia-ch12-q1-cauHoi",
+   "goc": "cn12.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn xoài ngọt, nhớ ai?"
+  },
+  {
+   "id": "chunghia-ch12-q1-khen",
+   "goc": "cn12.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch12-q1-goiY",
+   "goc": "cn12.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai tưới cây mỗi ngày?"
+  },
+  {
+   "id": "chunghia-ch12-q1-lc1",
+   "goc": "cn12.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người trồng cây"
+  },
+  {
+   "id": "chunghia-ch12-q1-lc2",
+   "goc": "cn12.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con voi"
+  },
+  {
+   "id": "chunghia-ch12-q1-lc3",
+   "goc": "cn12.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái rổ"
+  },
+  {
+   "id": "chunghia-ch12-q2-cauHoi",
+   "goc": "cn12.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn cơm, Cốm mời ai trước?"
+  },
+  {
+   "id": "chunghia-ch12-q2-khen",
+   "goc": "cn12.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch12-q2-goiY",
+   "goc": "cn12.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lớn ăn lúc nào?"
+  },
+  {
+   "id": "chunghia-ch12-q2-lc1",
+   "goc": "cn12.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mẹ, ông bà"
+  },
+  {
+   "id": "chunghia-ch12-q2-lc2",
+   "goc": "cn12.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mình"
+  },
+  {
+   "id": "chunghia-ch12-q2-lc3",
+   "goc": "cn12.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai"
+  },
+  {
+   "id": "chunghia-ch12-ket",
+   "goc": "cn12.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Ăn quả nhớ kẻ trồng cây!"
+  },
+  {
+   "id": "chunghia-ch12-t5-c1",
+   "goc": "cn12.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có mười hai lá."
+  },
+  {
+   "id": "chunghia-ch12-t5-c2",
+   "goc": "cn12.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mười hai hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch12-t5-c3",
+   "goc": "cn12.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mười tám hạt nữa!"
+  }
+ ]
+}

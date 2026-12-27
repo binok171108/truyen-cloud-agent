@@ -1,0 +1,542 @@
+{
+ "chapter": "chunghia-ch03",
+ "title": "Chương 3: Nước Đến Chân Mới Nhảy",
+ "lines": [
+  {
+   "id": "chunghia-ch03-t1-l1",
+   "goc": "cn03.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ ba rơi xuống bờ hồ sao ước."
+  },
+  {
+   "id": "chunghia-ch03-t1-l2",
+   "goc": "cn03.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí nằm đọc truyện tranh trên bờ đá."
+  },
+  {
+   "id": "chunghia-ch03-t1-l3",
+   "goc": "cn03.t1.l3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tí ơi, ba ngày nữa cậu thi đó!"
+  },
+  {
+   "id": "chunghia-ch03-t1-l4",
+   "goc": "cn03.t1.l4",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Còn lâu mà. Tớ đọc nốt truyện đã!"
+  },
+  {
+   "id": "chunghia-ch03-t1-l5",
+   "goc": "cn03.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước hồ đang dâng lên kìa!"
+  },
+  {
+   "id": "chunghia-ch03-t1-l6",
+   "goc": "cn03.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình giúp Tí nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t1-c1",
+   "goc": "cn03.t1.c1",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Truyện này hay lắm!"
+  },
+  {
+   "id": "chunghia-ch03-t1-c2",
+   "goc": "cn03.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước hồ lấp lánh quá."
+  },
+  {
+   "id": "chunghia-ch03-t1-c3",
+   "goc": "cn03.t1.c3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ba ngày nữa là thi đó."
+  },
+  {
+   "id": "chunghia-ch03-t2-l1",
+   "goc": "cn03.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước hồ dâng lên bờ đá, mỏng thôi, chỉ tới mắt cá chân."
+  },
+  {
+   "id": "chunghia-ch03-t2-l2",
+   "goc": "cn03.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ối! Nước lạnh quá, tớ cuống rồi!"
+  },
+  {
+   "id": "chunghia-ch03-t2-l3",
+   "goc": "cn03.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nước đến chân mới nhảy thì khổ lắm."
+  },
+  {
+   "id": "chunghia-ch03-t2-l4",
+   "goc": "cn03.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình bắt đầu ôn từ hôm nay nhé."
+  },
+  {
+   "id": "chunghia-ch03-t2-l5",
+   "goc": "cn03.t2.l5",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hạt giống nằm ở giữa bờ đá kìa!"
+  },
+  {
+   "id": "chunghia-ch03-t2-l6",
+   "goc": "cn03.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm xếp việc ôn bài giúp cậu nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t2-c1",
+   "goc": "cn03.t2.c1",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước chỉ tới mắt cá thôi."
+  },
+  {
+   "id": "chunghia-ch03-t2-c2",
+   "goc": "cn03.t2.c2",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết được chữ cậu tìm."
+  },
+  {
+   "id": "chunghia-ch03-t2-c3",
+   "goc": "cn03.t2.c3",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lạnh quá, lạnh quá!"
+  },
+  {
+   "id": "chunghia-ch03-t3-l1",
+   "goc": "cn03.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có ba việc: ôn chữ, ôn số, ôn cả hai."
+  },
+  {
+   "id": "chunghia-ch03-t3-l2",
+   "goc": "cn03.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm xếp việc vào đúng ngày giúp Tí nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t3-v1-start",
+   "goc": "cn03.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xếp việc vào đúng ngày nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t3-v1-wrong",
+   "goc": "cn03.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thử xếp lại thứ tự nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t3-v1-hint",
+   "goc": "cn03.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chữ trước, số sau, rồi cả hai."
+  },
+  {
+   "id": "chunghia-ch03-t3-v1-done",
+   "goc": "cn03.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ ba ngày rồi!"
+  },
+  {
+   "id": "chunghia-ch03-t3-l3",
+   "goc": "cn03.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi ngày một việc. Nước từ từ lùi xuống."
+  },
+  {
+   "id": "chunghia-ch03-t3-l4",
+   "goc": "cn03.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bờ đá khô lại. Hạt giống sáng lên."
+  },
+  {
+   "id": "chunghia-ch03-t3-l5",
+   "goc": "cn03.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ồ, nhẹ cả người! Có kế hoạch rồi!"
+  },
+  {
+   "id": "chunghia-ch03-t3-l6",
+   "goc": "cn03.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm xếp ngày giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch03-t3-c1",
+   "goc": "cn03.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba ngày, ba việc nhỏ."
+  },
+  {
+   "id": "chunghia-ch03-t3-c2",
+   "goc": "cn03.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước lùi dần rồi nè."
+  },
+  {
+   "id": "chunghia-ch03-t3-c3",
+   "goc": "cn03.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch03-t4-l1",
+   "goc": "cn03.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có kế hoạch thì không phải cuống đâu."
+  },
+  {
+   "id": "chunghia-ch03-t4-l2",
+   "goc": "cn03.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tối trước cháu soạn sẵn cặp sách ạ."
+  },
+  {
+   "id": "chunghia-ch03-t4-l3",
+   "goc": "cn03.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi. Soạn cặp từ tối hôm trước, sáng ra khỏi vội."
+  },
+  {
+   "id": "chunghia-ch03-t4-l4",
+   "goc": "cn03.t4.l4",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ cũng soạn cặp ngay tối nay!"
+  },
+  {
+   "id": "chunghia-ch03-t4-l5",
+   "goc": "cn03.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình cùng soạn cặp nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t4-l6",
+   "goc": "cn03.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vâng, cháu hứa ạ!"
+  },
+  {
+   "id": "chunghia-ch03-t4-c1",
+   "goc": "cn03.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Sách vở xếp gọn rồi."
+  },
+  {
+   "id": "chunghia-ch03-t4-c2",
+   "goc": "cn03.t4.c2",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Soạn cặp từ tối hôm trước!"
+  },
+  {
+   "id": "chunghia-ch03-t4-c3",
+   "goc": "cn03.t4.c3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ soạn cặp ngay đây!"
+  },
+  {
+   "id": "chunghia-ch03-t5-l1",
+   "goc": "cn03.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch03-t5-v1-start",
+   "goc": "cn03.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch03-t5-v1-wrong",
+   "goc": "cn03.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch03-t5-v1-hint",
+   "goc": "cn03.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tí cuống, nước tới chân thì sao?"
+  },
+  {
+   "id": "chunghia-ch03-t5-v1-done",
+   "goc": "cn03.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch03-t5-l2",
+   "goc": "cn03.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch03-t5-l3",
+   "goc": "cn03.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch03-t5-l4",
+   "goc": "cn03.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ ba mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch03-t5-l5",
+   "goc": "cn03.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba hạt đã về. Còn hai mươi bảy hạt nữa."
+  },
+  {
+   "id": "chunghia-ch03-t5-l6",
+   "goc": "cn03.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết lo xa rồi đó!"
+  },
+  {
+   "id": "chunghia-ch03-t5-l7",
+   "goc": "cn03.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới quán mì của Bác Tanaka."
+  },
+  {
+   "id": "chunghia-ch03-q1-cauHoi",
+   "goc": "cn03.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn không cuống, mình làm sao?"
+  },
+  {
+   "id": "chunghia-ch03-q1-khen",
+   "goc": "cn03.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chuẩn bị sớm."
+  },
+  {
+   "id": "chunghia-ch03-q1-goiY",
+   "goc": "cn03.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ bảo bắt đầu từ lúc nào?"
+  },
+  {
+   "id": "chunghia-ch03-q1-lc1",
+   "goc": "cn03.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chuẩn bị sớm"
+  },
+  {
+   "id": "chunghia-ch03-q1-lc2",
+   "goc": "cn03.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chờ tới phút cuối"
+  },
+  {
+   "id": "chunghia-ch03-q1-lc3",
+   "goc": "cn03.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ qua"
+  },
+  {
+   "id": "chunghia-ch03-q2-cauHoi",
+   "goc": "cn03.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối trước, Cốm soạn gì?"
+  },
+  {
+   "id": "chunghia-ch03-q2-khen",
+   "goc": "cn03.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch03-q2-goiY",
+   "goc": "cn03.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng mai đi học cần gì?"
+  },
+  {
+   "id": "chunghia-ch03-q2-lc1",
+   "goc": "cn03.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cặp sách"
+  },
+  {
+   "id": "chunghia-ch03-q2-lc2",
+   "goc": "cn03.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ chơi"
+  },
+  {
+   "id": "chunghia-ch03-q2-lc3",
+   "goc": "cn03.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Truyện tranh"
+  },
+  {
+   "id": "chunghia-ch03-ket",
+   "goc": "cn03.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Nước đến chân mới nhảy!"
+  },
+  {
+   "id": "chunghia-ch03-t5-c1",
+   "goc": "cn03.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có ba lá."
+  },
+  {
+   "id": "chunghia-ch03-t5-c2",
+   "goc": "cn03.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ba hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch03-t5-c3",
+   "goc": "cn03.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi bảy hạt!"
+  }
+ ]
+}

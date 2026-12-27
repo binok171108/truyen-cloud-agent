@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch27",
+ "title": "Chương 27: Vẽ Đường Cho Hươu Chạy",
+ "lines": [
+  {
+   "id": "chunghia-ch27-t1-l1",
+   "goc": "cn27.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi bảy rơi xuống quầy bánh đảo Ngon Miệng."
+  },
+  {
+   "id": "chunghia-ch27-t1-l2",
+   "goc": "cn27.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khay bánh thơm nằm trong hộp kín có nơ hồng."
+  },
+  {
+   "id": "chunghia-ch27-t1-l3",
+   "goc": "cn27.t1.l3",
+   "scene": "s1",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Bánh thơm quá! Tớ muốn ăn hết trước khi bạn đến."
+  },
+  {
+   "id": "chunghia-ch27-t1-l4",
+   "goc": "cn27.t1.l4",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Hết bánh rồi thì bạn đến ăn gì đây?"
+  },
+  {
+   "id": "chunghia-ch27-t1-l5",
+   "goc": "cn27.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống nằm dưới hộp bánh kìa!"
+  },
+  {
+   "id": "chunghia-ch27-t1-l6",
+   "goc": "cn27.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình nghĩ cách nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t1-c1",
+   "goc": "cn27.t1.c1",
+   "scene": "s1",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Bánh thơm ghê!"
+  },
+  {
+   "id": "chunghia-ch27-t1-c2",
+   "goc": "cn27.t1.c2",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Mời bạn ăn chung nhé."
+  },
+  {
+   "id": "chunghia-ch27-t2-l1",
+   "goc": "cn27.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Puggie nhìn quanh, tìm một chỗ kín để giấu bánh."
+  },
+  {
+   "id": "chunghia-ch27-t2-l2",
+   "goc": "cn27.t2.l2",
+   "scene": "s2",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Cốm chỉ tớ chỗ giấu bánh đi. Tớ ăn một mình!"
+  },
+  {
+   "id": "chunghia-ch27-t2-l3",
+   "goc": "cn27.t2.l3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Làm vậy các bạn buồn đó, Puggie."
+  },
+  {
+   "id": "chunghia-ch27-t2-l4",
+   "goc": "cn27.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ nào cậu tìm thấy, tớ viết chữ đó! Chọn cách đúng nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t2-l5",
+   "goc": "cn27.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỉ chỗ giấu là giúp làm điều không nên!"
+  },
+  {
+   "id": "chunghia-ch27-t2-l6",
+   "goc": "cn27.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm chọn cách khác!"
+  },
+  {
+   "id": "chunghia-ch27-t2-c1",
+   "goc": "cn27.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch27-t2-c2",
+   "goc": "cn27.t2.c2",
+   "scene": "s2",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Cho tớ ăn đi mà!"
+  },
+  {
+   "id": "chunghia-ch27-t3-l1",
+   "goc": "cn27.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có ba cách: giấu bánh, đưa hết cho Puggie, hoặc cất hộp kín."
+  },
+  {
+   "id": "chunghia-ch27-t3-v1-start",
+   "goc": "cn27.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chọn cách đúng với khay bánh nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t3-v1-wrong",
+   "goc": "cn27.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cách này chưa ổn. Thử lại nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t3-v1-hint",
+   "goc": "cn27.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bánh để cả nhóm cùng ăn."
+  },
+  {
+   "id": "chunghia-ch27-t3-v1-done",
+   "goc": "cn27.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu chọn đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch27-t3-l2",
+   "goc": "cn27.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chọn cất bánh vào hộp kín, hẹn ăn chung."
+  },
+  {
+   "id": "chunghia-ch27-t3-l3",
+   "goc": "cn27.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nơ hồng buộc lại. Hộp bánh nằm gọn trên quầy."
+  },
+  {
+   "id": "chunghia-ch27-t3-l4",
+   "goc": "cn27.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bên hộp bánh sáng lên."
+  },
+  {
+   "id": "chunghia-ch27-t3-l5",
+   "goc": "cn27.t3.l5",
+   "scene": "s3",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Ừ, chờ bạn đến ăn chung vui hơn!"
+  },
+  {
+   "id": "chunghia-ch27-t3-l6",
+   "goc": "cn27.t3.l6",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Mình cắt bánh cho cả nhóm nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t3-c1",
+   "goc": "cn27.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bánh nằm gọn trong hộp."
+  },
+  {
+   "id": "chunghia-ch27-t3-c2",
+   "goc": "cn27.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch27-t4-l1",
+   "goc": "cn27.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Vẽ đường cho hươu chạy. Giúp ai làm điều sai thì không nên."
+  },
+  {
+   "id": "chunghia-ch27-t4-l2",
+   "goc": "cn27.t4.l2",
+   "scene": "s4",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Cháu muốn ăn một mình, nhưng cháu sai rồi."
+  },
+  {
+   "id": "chunghia-ch27-t4-l3",
+   "goc": "cn27.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Biết sai rồi sửa là giỏi. Cháu nói nhẹ nhàng với bạn nhé."
+  },
+  {
+   "id": "chunghia-ch27-t4-l4",
+   "goc": "cn27.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu sẽ nói: Mình ăn chung cho vui nhé."
+  },
+  {
+   "id": "chunghia-ch27-t4-l5",
+   "goc": "cn27.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nói nhẹ nhàng thì ai cũng nghe!"
+  },
+  {
+   "id": "chunghia-ch27-t4-l6",
+   "goc": "cn27.t4.l6",
+   "scene": "s4",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Từ nay tớ chia bánh cho bạn!"
+  },
+  {
+   "id": "chunghia-ch27-t4-c1",
+   "goc": "cn27.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Biết sai rồi sửa."
+  },
+  {
+   "id": "chunghia-ch27-t4-c2",
+   "goc": "cn27.t4.c2",
+   "scene": "s4",
+   "voice": "puggie",
+   "speaker": "Puggie Paws",
+   "text": "Mình ăn chung nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t5-l1",
+   "goc": "cn27.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch27-t5-v1-start",
+   "goc": "cn27.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch27-t5-v1-wrong",
+   "goc": "cn27.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch27-t5-v1-hint",
+   "goc": "cn27.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Vẽ gì cho con gì chạy?"
+  },
+  {
+   "id": "chunghia-ch27-t5-v1-done",
+   "goc": "cn27.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch27-t5-l2",
+   "goc": "cn27.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch27-t5-l3",
+   "goc": "cn27.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch27-t5-l4",
+   "goc": "cn27.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi bảy mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch27-t5-l5",
+   "goc": "cn27.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi bảy hạt đã về. Còn ba hạt nữa."
+  },
+  {
+   "id": "chunghia-ch27-t5-l6",
+   "goc": "cn27.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết chọn việc đúng, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch27-t5-l7",
+   "goc": "cn27.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới Cầu gỗ bên kênh Đảo Đồng Hồ."
+  },
+  {
+   "id": "chunghia-ch27-q1-cauHoi",
+   "goc": "cn27.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Puggie muốn giấu bánh, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch27-q1-khen",
+   "goc": "cn27.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch27-q1-goiY",
+   "goc": "cn27.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú nói không nên gì?"
+  },
+  {
+   "id": "chunghia-ch27-q1-lc1",
+   "goc": "cn27.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cất hộp, ăn chung"
+  },
+  {
+   "id": "chunghia-ch27-q1-lc2",
+   "goc": "cn27.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giúp giấu"
+  },
+  {
+   "id": "chunghia-ch27-q1-lc3",
+   "goc": "cn27.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đưa hết"
+  },
+  {
+   "id": "chunghia-ch27-q2-cauHoi",
+   "goc": "cn27.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy bạn sai, Cốm nói thế nào?"
+  },
+  {
+   "id": "chunghia-ch27-q2-khen",
+   "goc": "cn27.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch27-q2-goiY",
+   "goc": "cn27.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nói thế nào với Puggie?"
+  },
+  {
+   "id": "chunghia-ch27-q2-lc1",
+   "goc": "cn27.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhẹ nhàng"
+  },
+  {
+   "id": "chunghia-ch27-q2-lc2",
+   "goc": "cn27.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quát to"
+  },
+  {
+   "id": "chunghia-ch27-q2-lc3",
+   "goc": "cn27.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Im lặng"
+  },
+  {
+   "id": "chunghia-ch27-ket",
+   "goc": "cn27.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Vẽ đường cho hươu chạy!"
+  },
+  {
+   "id": "chunghia-ch27-t5-c1",
+   "goc": "cn27.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi bảy lá."
+  },
+  {
+   "id": "chunghia-ch27-t5-c2",
+   "goc": "cn27.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi bảy hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch27-t5-c3",
+   "goc": "cn27.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "cn01": {
+  "so": 1,
+  "ten": "Ếch Ngồi Đáy Giếng",
+  "noi": [
+   "Kệ sách Phòng Cốm",
+   "Giếng làng cũ",
+   "Đưa ếch lên miệng giếng",
+   "Bác Cú giảng nghĩa",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn02": {
+  "so": 2,
+  "ten": "Có Công Mài Sắt, Có Ngày Nên Kim",
+  "noi": [
+   "Sân trường Nobita",
+   "Bàn học góc sân",
+   "Mài sắt trên đá",
+   "Việc nhỏ mỗi ngày",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn03": {
+  "so": 3,
+  "ten": "Nước Đến Chân Mới Nhảy",
+  "noi": [
+   "Hồ sao ước",
+   "Nước dâng bờ đá",
+   "Xếp việc theo ngày",
+   "Soạn cặp từ tối trước",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn04": {
+  "so": 4,
+  "ten": "Đẽo Cày Giữa Đường",
+  "noi": [
+   "Sân quán mì Bác Tanaka",
+   "Cái cày méo xệch",
+   "Chọn ý hợp lý",
+   "Nghe bạn nói hết",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn05": {
+  "so": 5,
+  "ten": "Đi Một Ngày Đàng, Học Một Sàng Khôn",
+  "noi": [
+   "Làng đá chân núi",
+   "Vườn gốm, rổ đan",
+   "Năm hạt khôn",
+   "Kể lại điều mới",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn06": {
+  "so": 6,
+  "ten": "Một Cây Làm Chẳng Nên Non",
+  "noi": [
+   "Gốc cây lớn, chiếc bánh",
+   "Một mình khó quá",
+   "Gọi năm bạn kiến",
+   "Rủ bạn dọn đồ chơi",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn07": {
+  "so": 7,
+  "ten": "Uống Nước Nhớ Nguồn",
+  "noi": [
+   "Giếng đá Đảo Khởi Đầu",
+   "Bin lau giếng",
+   "Cảm ơn Bin",
+   "Con cảm ơn ạ",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn08": {
+  "so": 8,
+  "ten": "Học Thầy Không Tày Học Bạn",
+  "noi": [
+   "Bàn đọc nhà sách nhỏ",
+   "Hai mảnh ghép",
+   "Ghép mảnh vào khung",
+   "Hỏi bạn, chỉ bạn",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn09": {
+  "so": 9,
+  "ten": "Lửa Thử Vàng, Gian Nan Thử Sức",
+  "noi": [
+   "Sườn núi sau trường",
+   "Lò nung và ba thỏi vàng",
+   "Hơ thử ba thỏi",
+   "Thử thêm một lần",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn10": {
+  "so": 10,
+  "ten": "Cái Khó Ló Cái Khôn",
+  "noi": [
+   "Giếng làng trang trại",
+   "Cành cây và sợi dây",
+   "Ghép gậy, móc gàu",
+   "Nghĩ ba cách",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn11": {
+  "so": 11,
+  "ten": "Gần Mực Thì Đen, Gần Đèn Thì Sáng",
+  "noi": [
+   "Phòng thủ công, đèn và mực",
+   "Đèn sáng, mực đen",
+   "Chọn ba việc tốt",
+   "Rủ bạn làm việc tốt",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn12": {
+  "so": 12,
+  "ten": "Ăn Quả Nhớ Kẻ Trồng Cây",
+  "noi": [
+   "Bếp nhà Gabby, rổ xoài",
+   "Ba tưới cây mỗi ngày",
+   "Xoài ngon nhất cho Ba",
+   "Mời người lớn ăn trước",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn13": {
+  "so": 13,
+  "ten": "Tốt Gỗ Hơn Tốt Nước Sơn",
+  "noi": [
+   "Quầy nhà sách lớn",
+   "Gõ thử để biết",
+   "Gõ hai hộp",
+   "Khen việc tốt",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn14": {
+  "so": 14,
+  "ten": "Lời Nói Chẳng Mất Tiền Mua",
+  "noi": [
+   "Hai quầy bánh Đảo Ngon Miệng",
+   "Lời nói dịu dàng",
+   "Chọn câu dịu dàng",
+   "Thêm ạ, cảm ơn, xin lỗi",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn15": {
+  "so": 15,
+  "ten": "Đứng Núi Này Trông Núi Nọ",
+  "noi": [
+   "Cây to, chú khỉ và chuối",
+   "Chuối rồi lại táo",
+   "Ba bước cho khỉ",
+   "Cất rồi mới lấy món khác",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn16": {
+  "so": 16,
+  "ten": "Há Miệng Chờ Sung",
+  "noi": [
+   "Đồng hoa, cây sung",
+   "Chờ mãi chẳng được",
+   "Chọn cách đúng",
+   "Tự cất cặp, tự gấp chăn",
+   "Ghép câu, hạt về sách"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn17": {
+  "so": 17,
+  "ten": "Thất Bại Là Mẹ Thành Công",
+  "noi": [
+   "Bãi cỏ cuối sân bóng chày",
+   "Diều rơi lần hai",
+   "Tìm chỗ sai trên diều",
+   "Sai thì sửa, làm lại",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn18": {
+  "so": 18,
+  "ten": "Kiến Tha Lâu Cũng Đầy Tổ",
+  "noi": [
+   "Đảo Nghỉ Ngơi",
+   "Chum gạo còn trống",
+   "Mỗi ngày một hạt gạo",
+   "Mỗi ngày học một từ",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn19": {
+  "so": 19,
+  "ten": "Tay Làm Hàm Nhai",
+  "noi": [
+   "Luống rau nhà Gabby",
+   "Việc làm vườn",
+   "Từ hạt rau tới nồi canh",
+   "Giúp mẹ nhặt rau",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn20": {
+  "so": 20,
+  "ten": "Khéo Ăn Thì No, Khéo Co Thì Ấm",
+  "noi": [
+   "Vali nhỏ của Gabby",
+   "Đồ nhiều, vali nhỏ",
+   "Xếp vừa năm ô",
+   "Giữ gìn thì đủ dùng",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn21": {
+  "so": 21,
+  "ten": "Lá Lành Đùm Lá Rách",
+  "noi": [
+   "Sân trường Nobita",
+   "Chọn quà cho bạn",
+   "Xếp quà lên xe",
+   "Góp món đồ còn tốt",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn22": {
+  "so": 22,
+  "ten": "Chậm Mà Chắc",
+  "noi": [
+   "Kệ đồ chơi gỗ",
+   "Tháp đổ rồi",
+   "Xếp tháp từ to đến nhỏ",
+   "Làm xong thì dò lại",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn23": {
+  "so": 23,
+  "ten": "Trăm Nghe Không Bằng Một Thấy",
+  "noi": [
+   "Đường đi gần thác",
+   "Đứng xem trên đường đi",
+   "Xem tận mắt",
+   "Muốn biết thì đi xem",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn24": {
+  "so": 24,
+  "ten": "Đói Cho Sạch, Rách Cho Thơm",
+  "noi": [
+   "Ghế đá dưới cây",
+   "Chiếc ví rơi",
+   "Chọn cách đúng",
+   "Nhặt được thì đưa người lớn",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn25": {
+  "so": 25,
+  "ten": "Mất Bò Mới Lo Làm Chuồng",
+  "noi": [
+   "Hàng rào phía đông",
+   "Ba lỗ hở",
+   "Lắp kín hàng rào",
+   "Lo trước khi muộn",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn26": {
+  "so": 26,
+  "ten": "Ngựa Quen Đường Cũ",
+  "noi": [
+   "Cổng Vườn Cún",
+   "Thói quen gặm dép",
+   "Đưa khúc gặm",
+   "Thói quen mới tốt hơn",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn27": {
+  "so": 27,
+  "ten": "Vẽ Đường Cho Hươu Chạy",
+  "noi": [
+   "Quầy bánh Ngon Miệng",
+   "Puggie nhờ giúp",
+   "Cất bánh hẹn ăn chung",
+   "Không giúp điều sai",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn28": {
+  "so": 28,
+  "ten": "Lạt Mềm Buộc Chặt",
+  "noi": [
+   "Bên cầu gỗ",
+   "Chọn lời nói",
+   "Dẫn Nghé qua cầu",
+   "Nói nhẹ nhàng",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn29": {
+  "so": 29,
+  "ten": "Học Ăn, Học Nói, Học Gói, Học Mở",
+  "noi": [
+   "Sân đá trên đỉnh núi",
+   "Năm bức tranh",
+   "Nối tranh với thành ngữ",
+   "Nói đúng chỗ, đúng lúc",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "cn30": {
+  "so": 30,
+  "ten": "Có Chí Thì Nên",
+  "noi": [
+   "Phòng Cốm, đêm cuối",
+   "Bảng vàng",
+   "Ghép danh hiệu",
+   "Có chí thì nên",
+   "Hội Thơ"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ }
+}

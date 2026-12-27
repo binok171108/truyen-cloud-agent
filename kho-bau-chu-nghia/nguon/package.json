@@ -1,0 +1,12 @@
+{
+  "name": "comworld-story-kit-v9",
+  "version": "9.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "qa": "node qa/v9-gate.mjs",
+    "verify": "node qa/verify-receipt.mjs",
+    "pack": "node qa/pack-release.mjs",
+    "hooks:install": "node hooks/install-hooks.mjs"
+  }
+}

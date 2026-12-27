@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch25",
+ "title": "Chương 25: Mất Bò Mới Lo Làm Chuồng",
+ "lines": [
+  {
+   "id": "chunghia-ch25-t1-l1",
+   "goc": "cn25.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ hai mươi lăm rơi cạnh hàng rào phía đông trang trại."
+  },
+  {
+   "id": "chunghia-ch25-t1-l2",
+   "goc": "cn25.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trời chiều sắp tối. Hàng rào có ba chỗ hở, đàn gà con ngủ trong chuồng."
+  },
+  {
+   "id": "chunghia-ch25-t1-l3",
+   "goc": "cn25.t1.l3",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Hàng rào hở rồi. Mai tớ sửa nhé, giờ buồn ngủ quá!"
+  },
+  {
+   "id": "chunghia-ch25-t1-l4",
+   "goc": "cn25.t1.l4",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Gà... gà nhỏ... chạy ra..."
+  },
+  {
+   "id": "chunghia-ch25-t1-l5",
+   "goc": "cn25.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đợi mai thì gà con chui ra mất!"
+  },
+  {
+   "id": "chunghia-ch25-t1-l6",
+   "goc": "cn25.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình sửa ngay bây giờ nhé!"
+  },
+  {
+   "id": "chunghia-ch25-t1-c1",
+   "goc": "cn25.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba chỗ hở kìa."
+  },
+  {
+   "id": "chunghia-ch25-t1-c2",
+   "goc": "cn25.t1.c2",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tớ buồn ngủ quá."
+  },
+  {
+   "id": "chunghia-ch25-t2-l1",
+   "goc": "cn25.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba tấm ván rời nằm cạnh hàng rào, chờ được lắp."
+  },
+  {
+   "id": "chunghia-ch25-t2-l2",
+   "goc": "cn25.t2.l2",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Ba chỗ hở to quá. Mình làm sao kịp?"
+  },
+  {
+   "id": "chunghia-ch25-t2-l3",
+   "goc": "cn25.t2.l3",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hạt giống nằm gần hàng rào kìa!"
+  },
+  {
+   "id": "chunghia-ch25-t2-l4",
+   "goc": "cn25.t2.l4",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Gà ngủ... Rào kín nhé!"
+  },
+  {
+   "id": "chunghia-ch25-t2-l5",
+   "goc": "cn25.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào từng lỗ hở nhé!"
+  },
+  {
+   "id": "chunghia-ch25-t2-l6",
+   "goc": "cn25.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cốm sửa từng chỗ nhé!"
+  },
+  {
+   "id": "chunghia-ch25-t2-c1",
+   "goc": "cn25.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Tớ viết chữ cậu tìm thấy."
+  },
+  {
+   "id": "chunghia-ch25-t2-c2",
+   "goc": "cn25.t2.c2",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Ván ơi, vào đi!"
+  },
+  {
+   "id": "chunghia-ch25-t3-l1",
+   "goc": "cn25.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng rào còn ba lỗ hở và ba tấm ván rời."
+  },
+  {
+   "id": "chunghia-ch25-t3-l2",
+   "goc": "cn25.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chạm vào từng lỗ hở. Mỗi tấm ván tự lắp vào đúng chỗ."
+  },
+  {
+   "id": "chunghia-ch25-t3-v1-start",
+   "goc": "cn25.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào ba lỗ hở của hàng rào!"
+  },
+  {
+   "id": "chunghia-ch25-t3-v1-wrong",
+   "goc": "cn25.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỗ này đã kín rồi. Thử chỗ khác!"
+  },
+  {
+   "id": "chunghia-ch25-t3-v1-hint",
+   "goc": "cn25.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhìn kỹ từng lỗ hở nhé."
+  },
+  {
+   "id": "chunghia-ch25-t3-v1-done",
+   "goc": "cn25.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hàng rào kín rồi!"
+  },
+  {
+   "id": "chunghia-ch25-t3-l3",
+   "goc": "cn25.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng rào kín từ đầu tới cuối. Đàn gà con vẫn ngủ yên trong chuồng."
+  },
+  {
+   "id": "chunghia-ch25-t3-l4",
+   "goc": "cn25.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bên hàng rào sáng lên."
+  },
+  {
+   "id": "chunghia-ch25-t3-l5",
+   "goc": "cn25.t3.l5",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Kín rồi! Không con gà nào đi lạc!"
+  },
+  {
+   "id": "chunghia-ch25-t3-l6",
+   "goc": "cn25.t3.l6",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Gà ngủ ngon! Hi hi!"
+  },
+  {
+   "id": "chunghia-ch25-t3-c1",
+   "goc": "cn25.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hàng rào kín rồi."
+  },
+  {
+   "id": "chunghia-ch25-t3-c2",
+   "goc": "cn25.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng quá!"
+  },
+  {
+   "id": "chunghia-ch25-t4-l1",
+   "goc": "cn25.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mất bò mới lo làm chuồng. Lo trước thì đỡ muộn."
+  },
+  {
+   "id": "chunghia-ch25-t4-l2",
+   "goc": "cn25.t4.l2",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Hôm nay may quá. Tớ suýt đợi tới mai."
+  },
+  {
+   "id": "chunghia-ch25-t4-l3",
+   "goc": "cn25.t4.l3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Thấy chỗ hỏng, cháu hãy báo ba mẹ ngay nhé."
+  },
+  {
+   "id": "chunghia-ch25-t4-l4",
+   "goc": "cn25.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu thấy bóng đèn chập chờn, cháu sẽ báo Mẹ."
+  },
+  {
+   "id": "chunghia-ch25-t4-l5",
+   "goc": "cn25.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Báo sớm thì sửa sớm!"
+  },
+  {
+   "id": "chunghia-ch25-t4-l6",
+   "goc": "cn25.t4.l6",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Từ nay tớ cũng báo ba mẹ sớm!"
+  },
+  {
+   "id": "chunghia-ch25-t4-c1",
+   "goc": "cn25.t4.c1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Lo trước là khôn."
+  },
+  {
+   "id": "chunghia-ch25-t4-c2",
+   "goc": "cn25.t4.c2",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tớ báo ba mẹ sớm!"
+  },
+  {
+   "id": "chunghia-ch25-t5-l1",
+   "goc": "cn25.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch25-t5-v1-start",
+   "goc": "cn25.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch25-t5-v1-wrong",
+   "goc": "cn25.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch25-t5-v1-hint",
+   "goc": "cn25.t5.v1.hint",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mất con gì mới lo làm gì?"
+  },
+  {
+   "id": "chunghia-ch25-t5-v1-done",
+   "goc": "cn25.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch25-t5-l2",
+   "goc": "cn25.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch25-t5-l3",
+   "goc": "cn25.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch25-t5-l4",
+   "goc": "cn25.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ hai mươi lăm mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch25-t5-l5",
+   "goc": "cn25.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi lăm hạt đã về. Còn năm hạt nữa."
+  },
+  {
+   "id": "chunghia-ch25-t5-l6",
+   "goc": "cn25.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm biết lo trước, giỏi lắm!"
+  },
+  {
+   "id": "chunghia-ch25-t5-l7",
+   "goc": "cn25.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới Vườn Cún, bên cổng gỗ tròn."
+  },
+  {
+   "id": "chunghia-ch25-q1-cauHoi",
+   "goc": "cn25.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy hàng rào hở, nên làm gì?"
+  },
+  {
+   "id": "chunghia-ch25-q1-khen",
+   "goc": "cn25.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch25-q1-goiY",
+   "goc": "cn25.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gà con ngủ ở đâu?"
+  },
+  {
+   "id": "chunghia-ch25-q1-lc1",
+   "goc": "cn25.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sửa sớm"
+  },
+  {
+   "id": "chunghia-ch25-q1-lc2",
+   "goc": "cn25.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đợi mai"
+  },
+  {
+   "id": "chunghia-ch25-q1-lc3",
+   "goc": "cn25.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mặc kệ"
+  },
+  {
+   "id": "chunghia-ch25-q2-cauHoi",
+   "goc": "cn25.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy chỗ hỏng, Cốm báo ai?"
+  },
+  {
+   "id": "chunghia-ch25-q2-khen",
+   "goc": "cn25.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch25-q2-goiY",
+   "goc": "cn25.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dặn gì?"
+  },
+  {
+   "id": "chunghia-ch25-q2-lc1",
+   "goc": "cn25.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mẹ"
+  },
+  {
+   "id": "chunghia-ch25-q2-lc2",
+   "goc": "cn25.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai"
+  },
+  {
+   "id": "chunghia-ch25-q2-lc3",
+   "goc": "cn25.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con vật"
+  },
+  {
+   "id": "chunghia-ch25-ket",
+   "goc": "cn25.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Mất bò mới lo làm chuồng!"
+  },
+  {
+   "id": "chunghia-ch25-t5-c1",
+   "goc": "cn25.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có hai mươi lăm lá."
+  },
+  {
+   "id": "chunghia-ch25-t5-c2",
+   "goc": "cn25.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hai mươi lăm hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch25-t5-c3",
+   "goc": "cn25.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sắp đủ hạt rồi!"
+  }
+ ]
+}

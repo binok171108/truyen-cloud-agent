@@ -1,0 +1,534 @@
+{
+ "chapter": "chunghia-ch05",
+ "title": "Chương 5: Đi Một Ngày Đàng, Học Một Sàng Khôn",
+ "lines": [
+  {
+   "id": "chunghia-ch05-t1-l1",
+   "goc": "cn05.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ năm rơi xuống làng đá dưới chân Ngũ Hành Sơn."
+  },
+  {
+   "id": "chunghia-ch05-t1-l2",
+   "goc": "cn05.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hôm nay Ba dẫn Cốm và Mây đi chơi xa."
+  },
+  {
+   "id": "chunghia-ch05-t1-l3",
+   "goc": "cn05.t1.l3",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đi một đoạn đường, mình sẽ thấy nhiều điều mới."
+  },
+  {
+   "id": "chunghia-ch05-t1-l4",
+   "goc": "cn05.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ mang sổ nhỏ để vẽ lại nè!"
+  },
+  {
+   "id": "chunghia-ch05-t1-l5",
+   "goc": "cn05.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dọc đường có đồ vật lấp lánh kìa!"
+  },
+  {
+   "id": "chunghia-ch05-t1-l6",
+   "goc": "cn05.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình cùng đi xem nhé!"
+  },
+  {
+   "id": "chunghia-ch05-t1-c1",
+   "goc": "cn05.t1.c1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Tượng rùa khắc từ đá núi."
+  },
+  {
+   "id": "chunghia-ch05-t1-c2",
+   "goc": "cn05.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ vẽ lại hết!"
+  },
+  {
+   "id": "chunghia-ch05-t2-l1",
+   "goc": "cn05.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làng đá có tượng đá, vườn gốm và đường mòn nhỏ."
+  },
+  {
+   "id": "chunghia-ch05-t2-l2",
+   "goc": "cn05.t2.l2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bình gốm này vẽ sóng nước đẹp quá!"
+  },
+  {
+   "id": "chunghia-ch05-t2-l3",
+   "goc": "cn05.t2.l3",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Người thợ nặn bằng đất rồi nung lên đó."
+  },
+  {
+   "id": "chunghia-ch05-t2-l4",
+   "goc": "cn05.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba ơi, rổ này đan bằng nan tre ạ?"
+  },
+  {
+   "id": "chunghia-ch05-t2-l5",
+   "goc": "cn05.t2.l5",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đúng rồi. Đi nhiều mới biết nhiều thứ."
+  },
+  {
+   "id": "chunghia-ch05-t2-l6",
+   "goc": "cn05.t2.l6",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mỗi thứ xem được là một hạt khôn đó!"
+  },
+  {
+   "id": "chunghia-ch05-t2-c1",
+   "goc": "cn05.t2.c1",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Sóng nước vẽ tay đó!"
+  },
+  {
+   "id": "chunghia-ch05-t2-c2",
+   "goc": "cn05.t2.c2",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Nan tre đan khít lắm."
+  },
+  {
+   "id": "chunghia-ch05-t3-l1",
+   "goc": "cn05.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm vật lấp lánh nằm dọc con đường mòn."
+  },
+  {
+   "id": "chunghia-ch05-t3-l2",
+   "goc": "cn05.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm từng vật xem nó kể gì nhé!"
+  },
+  {
+   "id": "chunghia-ch05-t3-v1-start",
+   "goc": "cn05.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm từng vật xem nó kể gì!"
+  },
+  {
+   "id": "chunghia-ch05-t3-v1-wrong",
+   "goc": "cn05.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm vào vật lấp lánh nhé!"
+  },
+  {
+   "id": "chunghia-ch05-t3-v1-hint",
+   "goc": "cn05.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn vật nào chưa chạm?"
+  },
+  {
+   "id": "chunghia-ch05-t3-v1-done",
+   "goc": "cn05.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ năm hạt khôn rồi!"
+  },
+  {
+   "id": "chunghia-ch05-t3-l3",
+   "goc": "cn05.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm hạt khôn đã đủ. Cả sàng đầy ắp."
+  },
+  {
+   "id": "chunghia-ch05-t3-l4",
+   "goc": "cn05.t3.l4",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Con thấy không, đi một ngày học được nhiều."
+  },
+  {
+   "id": "chunghia-ch05-t3-l5",
+   "goc": "cn05.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ vẽ vào sổ hết rồi!"
+  },
+  {
+   "id": "chunghia-ch05-t3-l6",
+   "goc": "cn05.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giỏi quá, đủ một sàng khôn!"
+  },
+  {
+   "id": "chunghia-ch05-t3-c1",
+   "goc": "cn05.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bình gốm nặn từ đất sét."
+  },
+  {
+   "id": "chunghia-ch05-t3-c2",
+   "goc": "cn05.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Rổ đan từ nan tre."
+  },
+  {
+   "id": "chunghia-ch05-t3-c3",
+   "goc": "cn05.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tượng rùa khắc từ đá núi."
+  },
+  {
+   "id": "chunghia-ch05-t3-c4",
+   "goc": "cn05.t3.c4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quạt giấy xếp trên nan tre."
+  },
+  {
+   "id": "chunghia-ch05-t3-c5",
+   "goc": "cn05.t3.c5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đèn lồng sáng cả đêm hội."
+  },
+  {
+   "id": "chunghia-ch05-t4-l1",
+   "goc": "cn05.t4.l1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Hôm nay con học được gì nào?"
+  },
+  {
+   "id": "chunghia-ch05-t4-l2",
+   "goc": "cn05.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con học được bình gốm làm từ đất sét ạ."
+  },
+  {
+   "id": "chunghia-ch05-t4-l3",
+   "goc": "cn05.t4.l3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Kể lại thì nhớ lâu hơn đó."
+  },
+  {
+   "id": "chunghia-ch05-t4-l4",
+   "goc": "cn05.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ nghe thích quá!"
+  },
+  {
+   "id": "chunghia-ch05-t4-l5",
+   "goc": "cn05.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Mỗi ngày kể một điều mới nhé!"
+  },
+  {
+   "id": "chunghia-ch05-t4-l6",
+   "goc": "cn05.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm kể giỏi ghê!"
+  },
+  {
+   "id": "chunghia-ch05-t4-c1",
+   "goc": "cn05.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Một điều mới mỗi ngày."
+  },
+  {
+   "id": "chunghia-ch05-t4-c2",
+   "goc": "cn05.t4.c2",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kể lại thì nhớ lâu."
+  },
+  {
+   "id": "chunghia-ch05-t5-l1",
+   "goc": "cn05.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch05-t5-v1-start",
+   "goc": "cn05.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch05-t5-v1-wrong",
+   "goc": "cn05.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch05-t5-v1-hint",
+   "goc": "cn05.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đi nhiều học được điều gì?"
+  },
+  {
+   "id": "chunghia-ch05-t5-v1-done",
+   "goc": "cn05.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch05-t5-l2",
+   "goc": "cn05.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch05-t5-l3",
+   "goc": "cn05.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch05-t5-l4",
+   "goc": "cn05.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ năm mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch05-t5-l5",
+   "goc": "cn05.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm hạt đã về. Còn hai mươi lăm hạt nữa."
+  },
+  {
+   "id": "chunghia-ch05-t5-l6",
+   "goc": "cn05.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm đi một đoạn đường, học bao điều hay!"
+  },
+  {
+   "id": "chunghia-ch05-t5-l7",
+   "goc": "cn05.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới công viên, dưới gốc cây lớn."
+  },
+  {
+   "id": "chunghia-ch05-q1-cauHoi",
+   "goc": "cn05.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi nhiều, xem nhiều thì sao?"
+  },
+  {
+   "id": "chunghia-ch05-q1-khen",
+   "goc": "cn05.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch05-q1-goiY",
+   "goc": "cn05.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một sàng gì nhỉ?"
+  },
+  {
+   "id": "chunghia-ch05-q1-lc1",
+   "goc": "cn05.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Học được nhiều"
+  },
+  {
+   "id": "chunghia-ch05-q1-lc2",
+   "goc": "cn05.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chẳng học được"
+  },
+  {
+   "id": "chunghia-ch05-q1-lc3",
+   "goc": "cn05.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mệt hơn"
+  },
+  {
+   "id": "chunghia-ch05-q2-cauHoi",
+   "goc": "cn05.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối về, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch05-q2-khen",
+   "goc": "cn05.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch05-q2-goiY",
+   "goc": "cn05.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ hỏi Cốm điều gì?"
+  },
+  {
+   "id": "chunghia-ch05-q2-lc1",
+   "goc": "cn05.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kể lại điều mới"
+  },
+  {
+   "id": "chunghia-ch05-q2-lc2",
+   "goc": "cn05.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi ngủ ngay"
+  },
+  {
+   "id": "chunghia-ch05-q2-lc3",
+   "goc": "cn05.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quên hết"
+  },
+  {
+   "id": "chunghia-ch05-ket",
+   "goc": "cn05.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Đi một ngày đàng, học một sàng khôn!"
+  },
+  {
+   "id": "chunghia-ch05-t5-c1",
+   "goc": "cn05.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có năm lá."
+  },
+  {
+   "id": "chunghia-ch05-t5-c2",
+   "goc": "cn05.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Năm hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch05-t5-c3",
+   "goc": "cn05.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi lăm hạt nữa!"
+  }
+ ]
+}

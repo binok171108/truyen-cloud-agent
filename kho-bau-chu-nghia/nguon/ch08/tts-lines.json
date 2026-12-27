@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch08",
+ "title": "Chương 8: Học Thầy Không Tày Học Bạn",
+ "lines": [
+  {
+   "id": "chunghia-ch08-t1-l1",
+   "goc": "cn08.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ tám rơi xuống bàn đọc trong nhà sách nhỏ."
+  },
+  {
+   "id": "chunghia-ch08-t1-l2",
+   "goc": "cn08.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí cắn bút, nhìn một bài toán khó."
+  },
+  {
+   "id": "chunghia-ch08-t1-l3",
+   "goc": "cn08.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ba quả táo, thêm bốn quả nữa. Là mấy nhỉ?"
+  },
+  {
+   "id": "chunghia-ch08-t1-l4",
+   "goc": "cn08.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cậu thử nghĩ cùng tớ nhé."
+  },
+  {
+   "id": "chunghia-ch08-t1-l5",
+   "goc": "cn08.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bài toán nằm trong khung lớn kìa!"
+  },
+  {
+   "id": "chunghia-ch08-t1-l6",
+   "goc": "cn08.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình ghép đáp án giúp Tí nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t1-c1",
+   "goc": "cn08.t1.c1",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Khung này còn hai chỗ trống."
+  },
+  {
+   "id": "chunghia-ch08-t1-c2",
+   "goc": "cn08.t1.c2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ đang nghĩ đây."
+  },
+  {
+   "id": "chunghia-ch08-t2-l1",
+   "goc": "cn08.t2.l1",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ vẽ ba quả táo cho cậu nhìn nè."
+  },
+  {
+   "id": "chunghia-ch08-t2-l2",
+   "goc": "cn08.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ nhớ số bốn. Nhưng chưa biết ghép sao."
+  },
+  {
+   "id": "chunghia-ch08-t2-l3",
+   "goc": "cn08.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây và Tí mỗi người giữ một mảnh."
+  },
+  {
+   "id": "chunghia-ch08-t2-l4",
+   "goc": "cn08.t2.l4",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Học thầy không tày học bạn đó!"
+  },
+  {
+   "id": "chunghia-ch08-t2-l5",
+   "goc": "cn08.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình ghép hai mảnh vào khung nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t2-l6",
+   "goc": "cn08.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mảnh nào cũng cần hết!"
+  },
+  {
+   "id": "chunghia-ch08-t2-c1",
+   "goc": "cn08.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Bạn cũng dạy mình hay."
+  },
+  {
+   "id": "chunghia-ch08-t2-c2",
+   "goc": "cn08.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hình táo tớ vẽ đó!"
+  },
+  {
+   "id": "chunghia-ch08-t3-l1",
+   "goc": "cn08.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mảnh ghép nằm trên bàn đọc."
+  },
+  {
+   "id": "chunghia-ch08-t3-l2",
+   "goc": "cn08.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo cả hai mảnh vào khung nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t3-v1-start",
+   "goc": "cn08.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo hai mảnh vào khung nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t3-v1-wrong",
+   "goc": "cn08.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mảnh này chưa vào được. Thử lại!"
+  },
+  {
+   "id": "chunghia-ch08-t3-v1-hint",
+   "goc": "cn08.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mảnh nào cũng vào khung."
+  },
+  {
+   "id": "chunghia-ch08-t3-v1-done",
+   "goc": "cn08.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai mảnh khít rồi!"
+  },
+  {
+   "id": "chunghia-ch08-t3-l3",
+   "goc": "cn08.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mảnh khít vào khung. Số bảy hiện lên."
+  },
+  {
+   "id": "chunghia-ch08-t3-l4",
+   "goc": "cn08.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ba quả thêm bốn quả là bảy quả!"
+  },
+  {
+   "id": "chunghia-ch08-t3-l5",
+   "goc": "cn08.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tụi mình giải xong rồi!"
+  },
+  {
+   "id": "chunghia-ch08-t3-l6",
+   "goc": "cn08.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hạt giống sáng lên kìa!"
+  },
+  {
+   "id": "chunghia-ch08-t3-c1",
+   "goc": "cn08.t3.c1",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hình ba quả táo."
+  },
+  {
+   "id": "chunghia-ch08-t3-c2",
+   "goc": "cn08.t3.c2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Số bốn của tớ."
+  },
+  {
+   "id": "chunghia-ch08-t4-l1",
+   "goc": "cn08.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Én ơi, tớ chưa hiểu cách gấp thuyền."
+  },
+  {
+   "id": "chunghia-ch08-t4-l2",
+   "goc": "cn08.t4.l2",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Để tớ chỉ cậu từng bước nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t4-l3",
+   "goc": "cn08.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "À, hiểu rồi! Cảm ơn cậu!"
+  },
+  {
+   "id": "chunghia-ch08-t4-l4",
+   "goc": "cn08.t4.l4",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ hỏi bạn cũng học được nhiều."
+  },
+  {
+   "id": "chunghia-ch08-t4-l5",
+   "goc": "cn08.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chưa hiểu thì hỏi. Bạn hỏi thì chỉ giúp."
+  },
+  {
+   "id": "chunghia-ch08-t4-l6",
+   "goc": "cn08.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi và chỉ nhau, vui ghê!"
+  },
+  {
+   "id": "chunghia-ch08-t4-c1",
+   "goc": "cn08.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Hỏi bạn không có gì xấu."
+  },
+  {
+   "id": "chunghia-ch08-t4-c2",
+   "goc": "cn08.t4.c2",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Mình chỉ bạn cũng học thêm."
+  },
+  {
+   "id": "chunghia-ch08-t5-l1",
+   "goc": "cn08.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch08-t5-v1-start",
+   "goc": "cn08.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch08-t5-v1-wrong",
+   "goc": "cn08.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch08-t5-v1-hint",
+   "goc": "cn08.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mây và Tí cùng làm gì?"
+  },
+  {
+   "id": "chunghia-ch08-t5-v1-done",
+   "goc": "cn08.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch08-t5-l2",
+   "goc": "cn08.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch08-t5-l3",
+   "goc": "cn08.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch08-t5-l4",
+   "goc": "cn08.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ tám mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch08-t5-l5",
+   "goc": "cn08.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám hạt đã về. Còn hai mươi hai hạt nữa."
+  },
+  {
+   "id": "chunghia-ch08-t5-l6",
+   "goc": "cn08.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm hỏi bạn và chỉ bạn, hay quá!"
+  },
+  {
+   "id": "chunghia-ch08-t5-l7",
+   "goc": "cn08.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới sườn núi sau trường."
+  },
+  {
+   "id": "chunghia-ch08-q1-cauHoi",
+   "goc": "cn08.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chưa hiểu bài, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch08-q1-khen",
+   "goc": "cn08.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi!"
+  },
+  {
+   "id": "chunghia-ch08-q1-goiY",
+   "goc": "cn08.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hỏi Én điều gì?"
+  },
+  {
+   "id": "chunghia-ch08-q1-lc1",
+   "goc": "cn08.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi bạn"
+  },
+  {
+   "id": "chunghia-ch08-q1-lc2",
+   "goc": "cn08.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu đi"
+  },
+  {
+   "id": "chunghia-ch08-q1-lc3",
+   "goc": "cn08.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ bài"
+  },
+  {
+   "id": "chunghia-ch08-q2-cauHoi",
+   "goc": "cn08.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba quả táo thêm bốn quả là?"
+  },
+  {
+   "id": "chunghia-ch08-q2-khen",
+   "goc": "cn08.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch08-q2-goiY",
+   "goc": "cn08.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mảnh ghép nói gì?"
+  },
+  {
+   "id": "chunghia-ch08-q2-lc1",
+   "goc": "cn08.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy quả"
+  },
+  {
+   "id": "chunghia-ch08-q2-lc2",
+   "goc": "cn08.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm quả"
+  },
+  {
+   "id": "chunghia-ch08-q2-lc3",
+   "goc": "cn08.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín quả"
+  },
+  {
+   "id": "chunghia-ch08-ket",
+   "goc": "cn08.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Học thầy không tày học bạn!"
+  },
+  {
+   "id": "chunghia-ch08-t5-c1",
+   "goc": "cn08.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có tám lá."
+  },
+  {
+   "id": "chunghia-ch08-t5-c2",
+   "goc": "cn08.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Tám hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch08-t5-c3",
+   "goc": "cn08.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi hai hạt nữa!"
+  }
+ ]
+}

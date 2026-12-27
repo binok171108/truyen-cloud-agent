@@ -1,0 +1,575 @@
+{
+"01": {
+"cau": "Ếch ngồi đáy ___",
+"o": [
+{
+"the": [
+"giếng",
+"ao",
+"nồi"
+],
+"dung": "giếng"
+}
+]
+},
+"02": {
+"cau": "Có công mài sắt, có ngày nên ___",
+"o": [
+{
+"the": [
+"kim",
+"đinh",
+"chổi"
+],
+"dung": "kim"
+}
+]
+},
+"03": {
+"cau": "Nước đến chân mới ___",
+"o": [
+{
+"the": [
+"nhảy",
+"bơi",
+"ngủ"
+],
+"dung": "nhảy"
+}
+]
+},
+"04": {
+"cau": "Đẽo cày giữa ___",
+"o": [
+{
+"the": [
+"đường",
+"nhà",
+"chợ"
+],
+"dung": "đường"
+}
+]
+},
+"05": {
+"cau": "Đi một ngày đàng, học một sàng ___",
+"o": [
+{
+"the": [
+"khôn",
+"gạo",
+"cát"
+],
+"dung": "khôn"
+}
+]
+},
+"06": {
+"cau": "Một cây làm chẳng nên ___",
+"o": [
+{
+"the": [
+"non",
+"cây",
+"nhà"
+],
+"dung": "non"
+}
+]
+},
+"07": {
+"cau": "Uống nước nhớ ___",
+"o": [
+{
+"the": [
+"nguồn",
+"bạn",
+"nhà"
+],
+"dung": "nguồn"
+}
+]
+},
+"08": {
+"cau": "Học thầy không tày học ___",
+"o": [
+{
+"the": [
+"bạn",
+"sách",
+"bài"
+],
+"dung": "bạn"
+}
+]
+},
+"09": {
+"cau": "Lửa thử vàng, gian nan thử ___",
+"o": [
+{
+"the": [
+"sức",
+"đồng",
+"nước"
+],
+"dung": "sức"
+}
+]
+},
+"10": {
+"cau": "Cái ___ ló cái ___",
+"o": [
+{
+"the": [
+"khó",
+"vui"
+],
+"dung": "khó"
+},
+{
+"the": [
+"khôn",
+"đẹp"
+],
+"dung": "khôn"
+}
+]
+},
+"11": {
+"cau": "Gần ___ thì đen, gần ___ thì sáng",
+"o": [
+{
+"the": [
+"mực",
+"nước"
+],
+"dung": "mực"
+},
+{
+"the": [
+"đèn",
+"bếp"
+],
+"dung": "đèn"
+}
+]
+},
+"12": {
+"cau": "Ăn ___ nhớ kẻ ___ cây",
+"o": [
+{
+"the": [
+"quả",
+"cơm"
+],
+"dung": "quả"
+},
+{
+"the": [
+"trồng",
+"hái"
+],
+"dung": "trồng"
+}
+]
+},
+"13": {
+"cau": "Tốt ___ hơn tốt nước ___",
+"o": [
+{
+"the": [
+"gỗ",
+"giấy"
+],
+"dung": "gỗ"
+},
+{
+"the": [
+"sơn",
+"vôi"
+],
+"dung": "sơn"
+}
+]
+},
+"14": {
+"cau": "Lời ___ chẳng mất tiền ___",
+"o": [
+{
+"the": [
+"nói",
+"viết"
+],
+"dung": "nói"
+},
+{
+"the": [
+"mua",
+"bán"
+],
+"dung": "mua"
+}
+]
+},
+"15": {
+"cau": "Đứng ___ này trông núi ___",
+"o": [
+{
+"the": [
+"núi",
+"đồi"
+],
+"dung": "núi"
+},
+{
+"the": [
+"nọ",
+"đó"
+],
+"dung": "nọ"
+}
+]
+},
+"16": {
+"cau": "Há ___ chờ ___",
+"o": [
+{
+"the": [
+"miệng",
+"tay"
+],
+"dung": "miệng"
+},
+{
+"the": [
+"sung",
+"táo"
+],
+"dung": "sung"
+}
+]
+},
+"17": {
+"cau": "Thất bại là ___ thành ___",
+"o": [
+{
+"the": [
+"bà",
+"mẹ",
+"cô"
+],
+"dung": "mẹ"
+},
+{
+"the": [
+"phố",
+"nhà",
+"công"
+],
+"dung": "công"
+}
+]
+},
+"18": {
+"cau": "Kiến tha ___ cũng đầy ___",
+"o": [
+{
+"the": [
+"nhanh",
+"lâu",
+"ngủ"
+],
+"dung": "lâu"
+},
+{
+"the": [
+"tổ",
+"bàn",
+"mưa"
+],
+"dung": "tổ"
+}
+]
+},
+"19": {
+"cau": "Tay ___ hàm ___",
+"o": [
+{
+"the": [
+"nghỉ",
+"ngủ",
+"làm"
+],
+"dung": "làm"
+},
+{
+"the": [
+"hát",
+"nhai",
+"cười"
+],
+"dung": "nhai"
+}
+]
+},
+"20": {
+"cau": "Khéo ___ thì no, khéo ___ thì ấm",
+"o": [
+{
+"the": [
+"ngủ",
+"ăn",
+"chạy"
+],
+"dung": "ăn"
+},
+{
+"the": [
+"ngồi",
+"nằm",
+"co"
+],
+"dung": "co"
+}
+]
+},
+"21": {
+"cau": "Lá ___ đùm lá ___",
+"o": [
+{
+"the": [
+"xanh",
+"lành",
+"to"
+],
+"dung": "lành"
+},
+{
+"the": [
+"khô",
+"vàng",
+"rách"
+],
+"dung": "rách"
+}
+]
+},
+"22": {
+"cau": "___ mà ___",
+"o": [
+{
+"the": [
+"nhanh",
+"chậm",
+"cao"
+],
+"dung": "chậm"
+},
+{
+"the": [
+"vui",
+"to",
+"chắc"
+],
+"dung": "chắc"
+}
+]
+},
+"23": {
+"cau": "Trăm ___ không bằng một ___",
+"o": [
+{
+"the": [
+"nghe",
+"nói",
+"hát"
+],
+"dung": "nghe"
+},
+{
+"the": [
+"ăn",
+"thấy",
+"ngủ"
+],
+"dung": "thấy"
+}
+]
+},
+"24": {
+"cau": "Đói cho ___, rách cho ___",
+"o": [
+{
+"the": [
+"sạch",
+"to",
+"vui"
+],
+"dung": "sạch"
+},
+{
+"the": [
+"nhỏ",
+"thơm",
+"đẹp"
+],
+"dung": "thơm"
+}
+]
+},
+"25": {
+"cau": "Mất ___ mới lo làm ___",
+"o": [
+{
+"the": [
+"bò",
+"gà",
+"mèo"
+],
+"dung": "bò"
+},
+{
+"the": [
+"nhà",
+"chuồng",
+"cổng"
+],
+"dung": "chuồng"
+}
+]
+},
+"26": {
+"cau": "Ngựa ___ đường ___",
+"o": [
+{
+"the": [
+"lạ",
+"quen",
+"chạy"
+],
+"dung": "quen"
+},
+{
+"the": [
+"mới",
+"dài",
+"cũ"
+],
+"dung": "cũ"
+}
+]
+},
+"27": {
+"cau": "Vẽ ___ cho ___ chạy",
+"o": [
+{
+"the": [
+"đường",
+"tranh",
+"bánh"
+],
+"dung": "đường"
+},
+{
+"the": [
+"hươu",
+"gà",
+"cún"
+],
+"dung": "hươu"
+}
+]
+},
+"28": {
+"cau": "Lạt ___ buộc ___",
+"o": [
+{
+"the": [
+"cứng",
+"mềm",
+"dài"
+],
+"dung": "mềm"
+},
+{
+"the": [
+"chặt",
+"lỏng",
+"đứt"
+],
+"dung": "chặt"
+}
+]
+},
+"29": {
+"cau": "Học ăn, học ___, học gói, học ___",
+"o": [
+{
+"the": [
+"nói",
+"hát",
+"chạy"
+],
+"dung": "nói"
+},
+{
+"the": [
+"đóng",
+"mở",
+"ngủ"
+],
+"dung": "mở"
+}
+]
+},
+"30t3": {
+"cau": "___ ___ ___",
+"o": [
+{
+"the": [
+"Trạng",
+"Tướng",
+"Thầy"
+],
+"dung": "Trạng"
+},
+{
+"the": [
+"Nguyên",
+"Quân",
+"Nhà"
+],
+"dung": "Nguyên"
+},
+{
+"the": [
+"Nhí",
+"Mới",
+"Cũ"
+],
+"dung": "Nhí"
+}
+]
+},
+"30": {
+"cau": "Có ___ thì ___",
+"o": [
+{
+"the": [
+"sức",
+"chí",
+"tiền"
+],
+"dung": "chí"
+},
+{
+"the": [
+"nên",
+"mệt",
+"ngủ"
+],
+"dung": "nên"
+}
+]
+}
+}

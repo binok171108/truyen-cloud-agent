@@ -1,0 +1,510 @@
+{
+ "chapter": "chunghia-ch04",
+ "title": "Chương 4: Đẽo Cày Giữa Đường",
+ "lines": [
+  {
+   "id": "chunghia-ch04-t1-l1",
+   "goc": "cn04.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt thứ tư rơi xuống sân quán mì của Bác Tanaka."
+  },
+  {
+   "id": "chunghia-ch04-t1-l2",
+   "goc": "cn04.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác đang đẽo một cái cày gỗ mới."
+  },
+  {
+   "id": "chunghia-ch04-t1-l3",
+   "goc": "cn04.t1.l3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Bác ơi, cán cày dài hơn đi, cho oai!"
+  },
+  {
+   "id": "chunghia-ch04-t1-l4",
+   "goc": "cn04.t1.l4",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Ừ, bác đẽo dài hơn nhé."
+  },
+  {
+   "id": "chunghia-ch04-t1-l5",
+   "goc": "cn04.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cái cày thay đổi hoài kìa!"
+  },
+  {
+   "id": "chunghia-ch04-t1-l6",
+   "goc": "cn04.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình xem kỹ nhé."
+  },
+  {
+   "id": "chunghia-ch04-t1-c1",
+   "goc": "cn04.t1.c1",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cái cày này của bác đó."
+  },
+  {
+   "id": "chunghia-ch04-t1-c2",
+   "goc": "cn04.t1.c2",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác làm cày cho cả xóm."
+  },
+  {
+   "id": "chunghia-ch04-t2-l1",
+   "goc": "cn04.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím chạy tới, nhìn cái cày rồi chê."
+  },
+  {
+   "id": "chunghia-ch04-t2-l2",
+   "goc": "cn04.t2.l2",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Dài quá! Phải ngắn lại mới đẹp!"
+  },
+  {
+   "id": "chunghia-ch04-t2-l3",
+   "goc": "cn04.t2.l3",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Ừ, bác gọt ngắn lại vậy."
+  },
+  {
+   "id": "chunghia-ch04-t2-l4",
+   "goc": "cn04.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai góp ý, bác cũng nghe theo. Cái cày méo xệch."
+  },
+  {
+   "id": "chunghia-ch04-t2-l5",
+   "goc": "cn04.t2.l5",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đẽo cày giữa đường thì không xong đâu!"
+  },
+  {
+   "id": "chunghia-ch04-t2-l6",
+   "goc": "cn04.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác ơi, mình tự nghĩ thử nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t2-c1",
+   "goc": "cn04.t2.c1",
+   "scene": "s2",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nghe góp ý rồi tự nghĩ."
+  },
+  {
+   "id": "chunghia-ch04-t2-c2",
+   "goc": "cn04.t2.c2",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ chỉ muốn cày đẹp thôi."
+  },
+  {
+   "id": "chunghia-ch04-t3-l1",
+   "goc": "cn04.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn bong bóng ý kiến bay quanh cái cày."
+  },
+  {
+   "id": "chunghia-ch04-t3-l2",
+   "goc": "cn04.t3.l2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Có ý hợp lý, có ý nghe là lạ."
+  },
+  {
+   "id": "chunghia-ch04-t3-v1-start",
+   "goc": "cn04.t3.v1.start",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chạm hai ý hợp lý nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t3-v1-wrong",
+   "goc": "cn04.t3.v1.wrong",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ý này lạ quá. Thử ý khác!"
+  },
+  {
+   "id": "chunghia-ch04-t3-v1-hint",
+   "goc": "cn04.t3.v1.hint",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cán nhẵn thì cầm êm tay."
+  },
+  {
+   "id": "chunghia-ch04-t3-v1-done",
+   "goc": "cn04.t3.v1.done",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đúng hai ý hợp lý rồi!"
+  },
+  {
+   "id": "chunghia-ch04-t3-l3",
+   "goc": "cn04.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chạm hai ý hợp lý. Hai bong bóng sáng lên."
+  },
+  {
+   "id": "chunghia-ch04-t3-l4",
+   "goc": "cn04.t3.l4",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bào nhẵn cán, gọt vừa tay. Bác hiểu rồi!"
+  },
+  {
+   "id": "chunghia-ch04-t3-l5",
+   "goc": "cn04.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái cày thẳng thớn. Hạt giống lăn ra khỏi khúc gỗ."
+  },
+  {
+   "id": "chunghia-ch04-t3-l6",
+   "goc": "cn04.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghe góp ý rồi tự nghĩ. Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch04-t3-c1",
+   "goc": "cn04.t3.c1",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đôi đũa thì không cày được!"
+  },
+  {
+   "id": "chunghia-ch04-t3-c2",
+   "goc": "cn04.t3.c2",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cái cày này vừa tay rồi."
+  },
+  {
+   "id": "chunghia-ch04-t4-l1",
+   "goc": "cn04.t4.l1",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nghe bạn nói hết rồi mới trả lời nhé."
+  },
+  {
+   "id": "chunghia-ch04-t4-l2",
+   "goc": "cn04.t4.l2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ kể về cái diều của tớ, dài lắm!"
+  },
+  {
+   "id": "chunghia-ch04-t4-l3",
+   "goc": "cn04.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ nghe cậu nói hết rồi mới trả lời."
+  },
+  {
+   "id": "chunghia-ch04-t4-l4",
+   "goc": "cn04.t4.l4",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Hay quá, cậu nghe tớ thật kỹ!"
+  },
+  {
+   "id": "chunghia-ch04-t4-l5",
+   "goc": "cn04.t4.l5",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nghe kỹ, rồi tự nghĩ. Hai việc nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t4-l6",
+   "goc": "cn04.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình cùng nghe bạn nói hết nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t4-c1",
+   "goc": "cn04.t4.c1",
+   "scene": "s4",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Nghe hết rồi hẵng trả lời."
+  },
+  {
+   "id": "chunghia-ch04-t4-c2",
+   "goc": "cn04.t4.c2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ kể tiếp nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t5-l1",
+   "goc": "cn04.t5.l1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Ghép câu nào! Kéo chữ vào ô trống."
+  },
+  {
+   "id": "chunghia-ch04-t5-v1-start",
+   "goc": "cn04.t5.v1.start",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Kéo chữ đúng vào ô trống nhé!"
+  },
+  {
+   "id": "chunghia-ch04-t5-v1-wrong",
+   "goc": "cn04.t5.v1.wrong",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Chữ này chưa đúng. Thử chữ khác!"
+  },
+  {
+   "id": "chunghia-ch04-t5-v1-hint",
+   "goc": "cn04.t5.v1.hint",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bác đẽo cày ở nơi nào?"
+  },
+  {
+   "id": "chunghia-ch04-t5-v1-done",
+   "goc": "cn04.t5.v1.done",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Giờ kéo hạt vào sách."
+  },
+  {
+   "id": "chunghia-ch04-t5-l2",
+   "goc": "cn04.t5.l2",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Đúng rồi! Để tớ viết câu lên trang."
+  },
+  {
+   "id": "chunghia-ch04-t5-l3",
+   "goc": "cn04.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Câu thành ngữ sáng lên. Hạt giống bay tới tay Cốm."
+  },
+  {
+   "id": "chunghia-ch04-t5-l4",
+   "goc": "cn04.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt hạt vào Cuốn Sách Cổ. Lá thứ bốn mọc trên Cây Thành Ngữ."
+  },
+  {
+   "id": "chunghia-ch04-t5-l5",
+   "goc": "cn04.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn hạt đã về. Còn hai mươi sáu hạt nữa."
+  },
+  {
+   "id": "chunghia-ch04-t5-l6",
+   "goc": "cn04.t5.l6",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cốm nghe rồi còn tự nghĩ nữa đó!"
+  },
+  {
+   "id": "chunghia-ch04-t5-l7",
+   "goc": "cn04.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sách bay tới ngôi làng đá chân Ngũ Hành Sơn."
+  },
+  {
+   "id": "chunghia-ch04-q1-cauHoi",
+   "goc": "cn04.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe góp ý xong, Cốm làm gì?"
+  },
+  {
+   "id": "chunghia-ch04-q1-khen",
+   "goc": "cn04.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tự nghĩ nữa."
+  },
+  {
+   "id": "chunghia-ch04-q1-goiY",
+   "goc": "cn04.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chọn ý nào hợp lý?"
+  },
+  {
+   "id": "chunghia-ch04-q1-lc1",
+   "goc": "cn04.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự nghĩ rồi chọn"
+  },
+  {
+   "id": "chunghia-ch04-q1-lc2",
+   "goc": "cn04.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Theo mọi người"
+  },
+  {
+   "id": "chunghia-ch04-q1-lc3",
+   "goc": "cn04.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi"
+  },
+  {
+   "id": "chunghia-ch04-q2-cauHoi",
+   "goc": "cn04.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chọn ý nào?"
+  },
+  {
+   "id": "chunghia-ch04-q2-khen",
+   "goc": "cn04.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "chunghia-ch04-q2-goiY",
+   "goc": "cn04.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ý nào giúp cày dễ cầm?"
+  },
+  {
+   "id": "chunghia-ch04-q2-lc1",
+   "goc": "cn04.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bào nhẵn cán"
+  },
+  {
+   "id": "chunghia-ch04-q2-lc2",
+   "goc": "cn04.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đẽo đôi đũa"
+  },
+  {
+   "id": "chunghia-ch04-q2-lc3",
+   "goc": "cn04.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm cái bút"
+  },
+  {
+   "id": "chunghia-ch04-ket",
+   "goc": "cn04.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây Thành Ngữ có thêm lá: Đẽo cày giữa đường!"
+  },
+  {
+   "id": "chunghia-ch04-t5-c1",
+   "goc": "cn04.t5.c1",
+   "scene": "s5",
+   "voice": "butlong",
+   "speaker": "Bút Lông Thần",
+   "text": "Cây đã có bốn lá."
+  },
+  {
+   "id": "chunghia-ch04-t5-c2",
+   "goc": "cn04.t5.c2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bốn hạt đã về sách."
+  },
+  {
+   "id": "chunghia-ch04-t5-c3",
+   "goc": "cn04.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn hai mươi sáu hạt nữa!"
+  }
+ ]
+}

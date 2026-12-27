@@ -106,7 +106,7 @@ class Fig:
                 for val in np.unique(w[w > 0.02]): vg.add(np.nonzero(w == val)[0].tolist(), float(val), 'REPLACE')
         body = join(objs, self.name); activate(body)
         bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.mesh.select_all(action='SELECT'); bpy.ops.uv.select_all(action='SELECT')
-        bpy.ops.uv.pack_islands(rotate=True, scale=True, margin_method='FRACTION', margin=0.004); bpy.ops.object.mode_set(mode='OBJECT')
+        bpy.ops.uv.pack_islands(rotate=True, scale=True, margin_method='FRACTION', margin=getattr(self, 'le', 0.004)); bpy.ops.object.mode_set(mode='OBJECT')
         img = self._paint(body); self.image = img; tmp = out[:-4] + '.png'; img.save(tmp)
         mat = bpy.data.materials.new(self.name + '-painted'); mat.use_nodes = True; nt = mat.node_tree; bs = nt.nodes.get('Principled BSDF'); bs.inputs['Roughness'].default_value = .8
         tn = nt.nodes.new('ShaderNodeTexImage'); tn.image = bpy.data.images.load(tmp); nt.links.new(tn.outputs['Color'], bs.inputs['Base Color']); body.data.materials.clear(); body.data.materials.append(mat)

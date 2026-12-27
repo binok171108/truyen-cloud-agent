@@ -7,7 +7,7 @@ Truyện này làm lại từ truyện 10 trong `truyen-cu/10-kho-bau-chu-nghia`
 
 ## Làm mới
 - Toàn bộ hình: mỗi chương là một thế giới 3D liền mạch, nhân vật chạy sang khu mới, trò chơi chạm, kéo, vuốt trên đồ vật trong cảnh.
-- Ba và Mẹ của Cốm vẽ lại (2026-12-27): Ba tóc cắt sát, kính gọng mảnh, áo thun vàng; Mẹ tóc dài nâu đen, áo thun đen. Tên file, khớp xương, cỡ và lời giữ nguyên.
+- Ba và Mẹ của Cốm vẽ lại (2026-12-27): Ba tóc cắt sát, kính gọng mảnh, áo thun vàng; Mẹ tóc nâu dài gợn sóng, áo thun đen. Mặt có khối thật (má, mũi, cằm) và bóng mềm như Cốm; tay ôm đúng đồ đang cầm, reo mừng không che mắt (`shared/nguoilon.js`). Tên file, khớp xương, cỡ và lời giữ nguyên.
 - Vài chương thêm một việc nhỏ ở trang 4 (gấp thuyền, dọn đồ chơi, nhặt lá úa…). Phần thêm chỉ có chữ hướng dẫn, không có câu đọc.
 - Chương 14: ba thẻ nói cộc lốc có chữ mới trên hình, vì lời cũ không ghi. Chương 29: năm thành ngữ trên thẻ lấy từ chương 1, 12, 17, 18, 21.
 

@@ -4,7 +4,7 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 
 | Tệp | Tên | Là ai | Chương | Cao trong truyện (m) | Tam giác | KB |
 |---|---|---|---|---|---|---|
-| ba.glb | Ba | ba của Cốm: tóc cắt sát, kính gọng mảnh, áo thun vàng | 5 7 12 16 23 30 | 1.28 | 6.991 | 262 |
+| ba.glb | Ba | ba của Cốm: tóc cắt sát, kính gọng mảnh, áo thun vàng | 5 7 12 16 23 30 | 1.28 | 8.137 | 274 |
 | baccu.glb | Bác Cú | giữ Cuốn Sách Cổ | 1 đến 30 | 0.98 | 7.177 | 299 |
 | bacu.glb | Bà cụ | bà cụ mài sắt | 2 | 1.16 | 8.021 | 306 |
 | bap.glb | Bắp | gấu mật ong, khăn cổ đỏ gạch | 4 9 14 16 28 | 0.98 | 5.861 | 224 |
@@ -20,7 +20,7 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 | khoai.glb | Khoai | chuột đồng má phính, mũ lá | 6 11 20 | 0.86 | 7.573 | 279 |
 | lichnho.glb | Lịch Nhỏ | quyển lịch bàn biết nói | 3 | 0.78 | 4.040 | 167 |
 | may.glb | Mây | rái cá xanh xám, khăn vàng | 4 5 7 8 13 14 17 21 22 30 | 0.86 | 6.156 | 236 |
-| me.glb | Mẹ | mẹ của Cốm: tóc dài nâu đen, áo thun đen | 5 7 12 16 19 24 30 | 1.24 | 6.888 | 248 |
+| me.glb | Mẹ | mẹ của Cốm: tóc nâu dài gợn sóng rẽ ngôi, áo thun đen | 5 7 12 16 19 24 30 | 1.24 | 10.350 | 344 |
 | mot.glb | Bé Mọt Giấy | mọt sách nhỏ | 1 15 29 30 | 0.36 | 4.197 | 174 |
 | na.glb | Na | vịt con vàng, nơ xanh biển | 10 14 15 19 21 25 30 | 0.87 | 6.217 | 244 |
 | nep.glb | Nếp | thỏ trắng làm bánh | 11 14 27 | 0.98 | 6.388 | 229 |

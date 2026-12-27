@@ -165,10 +165,10 @@ def cuoi(F, y, w, h, *a, base='head', **k):
         x, yy = P[:, 0], P[:, 1]; c = flatc(P, '#8e3346'); c = over(c, '#f08a94', soft(e2(x, yy, 0, y - h * 1.02, w * .62, h * .52), .0004)); top = y + h * .10 + (x / w) ** 2 * h * .60
         c = over(c, '#fffdf6', soft(np.maximum(top - .0002 - yy - h * CUOI[2], np.abs(x) - w * .93), .0003)); return over(c, '#7a3040', ss(shape(x, yy), -.0010, -.0002))
     F.decal('mouth', base, shape, col, lift=.0011, bone='mouth', tris=170, box=((-w * 1.5, y - h * 1.6, .02), (w * 1.5, y + h * 1.8, .24)))
-CUOI = [1., 1., .6]
+CUOI = [1., 1., .6]; HX = .12
 def ctay(F, s, at_, r, col, mat=None, w=.0040):
     """a thin band round the wrist (watch strap, bracelet): s = side, at_ = how far down the forearm (0..1), mat = colours of a watch face"""
-    sx, sy, al = F.tayp; ex, ez, hx, hz = sx + al * .20, al * .24, sx + al * .12, al * .62; el, ha = np.array((s * ex, sy - al * .48, ez)), np.array((s * hx, sy - al * .90, hz)); d = (ha - el) / np.linalg.norm(ha - el); c = el + (ha - el) * at_; b = 'armA' if s > 0 else 'armB'
+    sx, sy, al = F.tayp; ex, ez, hx, hz = sx + al * .20, al * .24, sx + al * HX, al * .62; el, ha = np.array((s * ex, sy - al * .48, ez)), np.array((s * hx, sy - al * .90, hz)); d = (ha - el) / np.linalg.norm(ha - el); c = el + (ha - el) * at_; b = 'armA' if s > 0 else 'armB'
     F.add(b, [cyl(tuple(c - d * w), tuple(c + d * w), r, r, n=18)], col, k=.0, tris=200, voxel=.0012, cull=False)
     if mat:
         o = np.array([s * .55, .62, .56]); o = o - d * (o @ d); o /= np.linalg.norm(o); q = c + o * r * .96

@@ -140,10 +140,10 @@ Xong chương thì viết `chNN/NOTES.md`: đã sửa gì so với thiết kế,
 - 27/12: "Các phần thưởng trang phục truyện mới sau này cứ lấy lần lượt từ kho này. Lưu ý truyện cũ làm lại ko làm phần thưởng do đã có rồi nhé".
 
 **Trang phục, lấy từ kho Nexxi của Boss:**
-1. Kho có 157 mẫu, mỗi món ba góc `front side back`, kèm sổ `SO-DA-DUNG.md`. Kho chưa có trên repo, xin người giao việc.
+1. Kho có 157 mẫu, mỗi món ba góc `front side back`, kèm sổ `SO-DA-DUNG.md`. Ở `REPO/tham-khao/kho-trang-phuc-nexxi/`, xem nhanh bằng `xem-nhanh-1.jpg`, `xem-nhanh-2.jpg`.
 2. Lấy số nhỏ nhất còn trống ở cột "trọn bộ". Luôn xem sổ, ngày 27/12 số đầu còn trống là 001.
 3. Nhìn hình in trên áo. Có nhân vật hay nhãn của hãng khác thì bỏ qua, ghi lý do vào sổ.
-4. Ghi ngay vào sổ mẫu nào cho chương nào.
+4. Sổ trên nhánh main của repo là sổ chính. `git pull` trước khi chọn; chọn xong ghi mã truyện, số chương vào sổ, commit và đẩy ngay, **trước khi làm ảnh**, để hai agent không lấy trùng. Đẩy bị từ chối thì kéo về, xem lại sổ, mẫu đã có người lấy thì chọn số kế tiếp.
 5. Dùng nguyên ảnh trong kho. Không vẽ lại, không thêm giày mũ, không mặc lên người Cốm.
 6. Món không hợp bài học thì đổi chương nhận, hoặc đặt tên theo nét có thật của bộ đồ (sọc đỏ trắng thành Đầm Cá Hề).
 

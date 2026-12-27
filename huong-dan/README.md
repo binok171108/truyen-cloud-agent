@@ -18,4 +18,4 @@ Dành cho agent mới, chưa biết gì về dự án. Chọn một trong hai fi
 | `cong-cu/` | lệnh tạo khung và kiểm, các file trên có ghi cách chạy |
 | `tham-khao/` | truyện và đồ đang có trong game, để không làm trùng |
 
-Chưa có ở đây: kho trang phục Nexxi cho phần thưởng truyện mới, xin người giao việc.
+Kho trang phục Nexxi cho phần thưởng truyện mới nằm ở [tham-khao/kho-trang-phuc-nexxi](../tham-khao/kho-trang-phuc-nexxi/SO-DA-DUNG.md) của repo. Truyện cũ làm lại thì không cần. Dùng mẫu nào ghi ngay vào sổ trong repo, để hai agent không lấy trùng.

@@ -1,0 +1,19 @@
+# Hướng dẫn làm truyện 3D cho Cốm's world
+Dành cho agent mới, chưa biết gì về dự án. Chọn một trong hai file việc, rồi đọc tiếp theo thứ tự ghi ở đầu file đó.
+
+| Việc | Đọc trước |
+|---|---|
+| Chuyển một truyện cũ trong `truyen-cu/` sang kiểu 3D mới | [CHUYEN-TRUYEN-CU.md](CHUYEN-TRUYEN-CU.md) |
+| Làm một truyện mới từ đầu | [LAM-TRUYEN-MOI.md](LAM-TRUYEN-MOI.md) |
+
+| File dùng chung | Nói về |
+|---|---|
+| [CHUNG.md](CHUNG.md) | ba cửa kiểm bắt buộc, lỗi đã gặp, máy, đóng gói, GitHub, chia việc |
+| [BANG-MAU.md](BANG-MAU.md), [ảnh](BANG-MAU.jpg) | màu tươi mà dịu, không đậm quá, và lệnh kiểm |
+| [TRINH-BAY.md](TRINH-BAY.md), [ảnh](TRINH-BAY.jpg) | mục lục, phụ đề, nút, khung hình giống nhau ở mọi truyện |
+| [MODEL.md](MODEL.md), [ảnh](MODEL-DUNG-LAI.jpg) | nhân vật, đồ vật dùng lại được, cái nào làm mới |
+| [LINK-XEM-THU.md](LINK-XEM-THU.md) | xong chương đầu là có link xem thử cho Boss |
+| `cong-cu/` | lệnh tạo khung và kiểm, các file trên có ghi cách chạy |
+| `tham-khao/` | truyện và đồ đang có trong game, để không làm trùng |
+
+Chưa có ở đây: kho trang phục Nexxi cho phần thưởng truyện mới, xin người giao việc.

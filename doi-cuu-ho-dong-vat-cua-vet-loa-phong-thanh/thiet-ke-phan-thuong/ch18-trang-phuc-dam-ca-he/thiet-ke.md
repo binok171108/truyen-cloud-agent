@@ -1,58 +1,39 @@
 # Vẹt Loa · Chương 18 · Đầm Cá Hề
 
-**Ý chính:** đầm xoè cam tay phồng, yếm cổ trắng to thêu hai chú cá hề nấp trong hải quỳ, gần gấu có một vạch trắng viền đen như vằn cá hề.
+**Ý chính:** đầm liền sọc đỏ trắng như vằn cá hề, cổ sen kem viền đỏ, tùng bí kem phồng tròn.
 
-## Bộ mẫu Nexxi
-**Mẫu 127:** [Đầm Xoè Nhung Cổ Kiểu Thêu Gấu Đính Nơ Bé Gái NEXXI](https://nexxi.vn/san-pham/dam-xoe-nhung-co-kieu-theu-gau-dinh-no-be-gai-nexxi/), xem ngày 26/12/2026.
+## Mẫu
+- Mẫu 009 trong kho trang phục Nexxi Boss gửi ngày 27/12/2026 (`009_dam_bi_co_sen_soc_do`), dùng nguyên ảnh, không vẽ lại.
+- Trang sản phẩm: [Đầm Bé Gái Form Bí Cổ Sen Tay Ngắn Sọc](https://nexxi.vn/san-pham/dam-be-gai-form-bi-co-sen-tay-ngan-soc-phoi-tung-kate-xinh-xan-vay-be-gai-nexxi/), xem ngày 26/12/2026.
 
-Giữ theo mẫu:
-- Đầm xoè cầu ngực cao, tùng nhún.
-- Yếm cổ trắng to bo tròn, hình thêu ở giữa.
-- Hai nơ đỏ nhỏ ở hai góc yếm.
-- Tay phồng bo viền trắng.
-
-Đổi so với mẫu:
-- Hồng đổi thành cam cá hề.
-- Hình thêu nhà và gấu thay bằng cá hề và hải quỳ tự vẽ.
-- Thêm vạch trắng viền đen gần gấu, bờm hai vây cá và bong bóng xanh.
-
-## Các phần may
-1. **Thân và tay:** cam, tay phồng ngắn, bo trắng.
-2. **Yếm:** trắng, trước dài 27 cm, sau 11 cm.
-3. **Hình thêu:** hai cá hề, hải quỳ hồng, bong bóng, rộng 17 cm.
-4. **Nơ góc:** đỏ, rộng 9 cm.
-5. **Tùng:** một mảnh nhún, vạch trắng rộng 6 cm viền đen.
-6. **Bờm:** hai vây tròn sọc trắng đen, bốn bong bóng.
-7. **Tất, giày:** tất trắng cổ thấp, giày búp bê cam.
+## Các món trong bộ
+1. **Đầm** (`anh/dam_bi_co_sen_soc_do`): thân sọc ngang đỏ trắng, cổ sen kem viền đỏ, nẹp cúc trước ngực, tay ngắn, tùng bí kem gấu phồng.
 
 ## Màu và chất liệu
+Màu đo từ ảnh góc trước, chất liệu nhìn theo ảnh và trang sản phẩm.
+
 | Phần | Màu | Chất liệu |
 |---|---|---|
-| Đầm | #F4802C | nhung mỏng |
-| Yếm, bo tay | #FFFDF8 | cotton |
-| Vằn | #FFFFFF, viền #2B2F3A | cùng vải, nhuộm |
-| Nơ | #CF2F35 | ruy băng |
-| Hải quỳ | #E56AA0, #F58CB8, #FFDBE9 | thêu |
-| Bong bóng | #7CC9EE | nhựa bóng |
+| Sọc đỏ, viền cổ | #963B3C | thun dệt sọc |
+| Nền sọc, cổ, tùng | #F0E7DB | thun, tùng kate |
 
 ## Một lớp, không có lớp trong
 - Chỉ may phần nhìn thấy, không váy lót, không áo lót.
-- Yếm trắng nằm trên thân áo; khi dựng 3D cắt bỏ phần thân áo bị yếm che.
+- Đầm liền một lớp, tùng nối vào thân ở ngang hông.
 - Mặt trong để vật liệu hai mặt, không dựng thêm lớp vải.
 
 ## Gắn với chương 18
-- Cá hề có lớp nhầy che chở nên sống được giữa xúc tu hải quỳ, hai bạn giúp nhau.
-- Không vẽ theo nhân vật cá hề của phim nào.
+- Cá hề và hải quỳ sống chung nhà, giúp nhau. Sọc đỏ trắng gợi vằn cá hề.
+- Mẫu 127 của bản cũ đổi thành 009 vì có sọc. Bản mới không còn hình thêu cá hề, yếm trắng và bờm vây cá.
 
 ## Số đo theo Cốm trong game
 - Cao 1,93 · vai 1,46 · eo 1,18 (nửa rộng 0,155) · hông 0,90 (nửa rộng 0,20) · gối 0,54.
-- Đường eo cao ở khoảng 1,18, gấu tùng ở khoảng 0,58.
-- Khác đồ đang có trong game: đầm cam duy nhất; Đầm san hô chấm bi là chấm bi, không yếm thêu.
+- Độ dài áo và váy lấy theo tỉ lệ trong ảnh, chưa đo thử trên Cốm.
 
 ## Dùng ảnh
-- Trang phục không tạo model bằng AI (Boss dặn 26/12). Ảnh dùng làm mẫu cho quy trình may rập riêng.
-- `chi-quan-ao`: hình nộm đã ẩn, chỉ còn bộ đồ, nền trong suốt, 10 góc. Đây là bộ ảnh chính.
-- `mu` (bờm vây cá) và `giay` (tất, giày): mẫu để làm mũ, giày riêng.
-- `hinh-nom`: trọn bộ mặc trên hình nộm trơn, 9 góc, để xem phom, tỉ lệ và cách phối.
-- Mọi góc chụp thẳng, không méo phối cảnh, cùng một cỡ trong mỗi thư mục. Trái và phải là bên của bé.
-- `tong-hop`: bảng xem nhanh.
+- `anh/<món>/front.jpg`, `side.jpg`, `back.jpg`: trước, bên, sau của từng món, 768 x 768, nền trắng. Đây là bộ ảnh chính cho quy trình may rập riêng.
+- Góc `side` chỉ có một bên, món thì quay trái, món thì quay phải. Mỗi món chụp vừa khung, nên không so cỡ hai món với nhau qua ảnh.
+- `tong-hop.jpg`: bảng xem nhanh cả bộ.
+- `ban-cu`: bản dựng Blender ngày 26/12, chỉ để lưu, đừng dùng.
+- Mẫu trong kho không có ảnh đồ đội đầu, tất và giày.
+- Trang phục không tạo model bằng AI (Boss dặn 26/12).

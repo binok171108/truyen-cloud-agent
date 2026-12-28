@@ -4,7 +4,7 @@
 // Space of a pose: x = away from the body, y = up, z = forward, seen from the shoulder; 1 = the arm from shoulder to wrist.
 const V = (x, y, z) => new pc.Vec3(x, y, z), D2R = Math.PI / 180, clamp = (v, a, b) => Math.min(b, Math.max(a, v)), mu = (k) => k * k * (3 - 2 * k);
 // who: be = a little girl (short arms, big head), ra = how far the resting hands stay from the body, sau = depth of the body in front of the shoulders (model metres)
-const NGUOI = { com: { be: 1, ra: .46, sau: .050 }, ba: { ra: .25, sau: .054 }, me: { ra: .25, sau: .052 }, covi: { ra: .30, sau: .052 } }, MAC = { ra: .28, sau: .05 };
+const NGUOI = { com: { be: 1, ra: .42, sau: .050, cui: .45 }, ba: { ra: .25, sau: .054 }, me: { ra: .25, sau: .052 }, covi: { ra: .30, sau: .052 } }, MAC = { ra: .28, sau: .05 };
 const m4 = new pc.Mat4(), X = V(), Y = V(), Z = V(), t1 = V(), t2 = V(), t3 = V(), qa = new pc.Quat(), qb = new pc.Quat(), qc = new pc.Quat();
 // the turn whose first axis is `d` and whose second lies nearest to `h`
 function khung(d, h, out) { X.copy(d).normalize(); Z.cross(X, h); if (Z.lengthSq() < 1e-8) Z.cross(X, t3.set(.31, .87, .39)); Z.normalize(); Y.cross(Z, X); m4.set([X.x, X.y, X.z, 0, Y.x, Y.y, Y.z, 0, Z.x, Z.y, Z.z, 0, 0, 0, 0, 1]); return out.setFromMat4(m4); }
@@ -12,7 +12,7 @@ function cung(a, b, out) { t1.copy(a).normalize(); t2.copy(b).normalize(); t3.cr
 const quay = (q0, q1, k, out) => { let d = q0.x * q1.x + q0.y * q1.y + q0.z * q1.z + q0.w * q1.w; if (d < 0) { qc.set(-q1.x, -q1.y, -q1.z, -q1.w); return out.slerp(q0, qc, k).normalize(); } return out.slerp(q0, q1, k).normalize(); };
 
 function lap(a) {      // find the joints once
-  const f = (n) => a.holder.findByName(n); if (!f('tayA') || !a.bones.spine) return null; const R = { ben: [], who: NGUOI[a.spec.id] || MAC, khoa: '', tu: 9, dai: .3, noi: 0, than: ['spine', 'head', 'legA', 'legB'].map((k) => a.bones[k]).filter(Boolean).map((b) => ({ e: b.e, ra: new pc.Quat(), cu: new pc.Quat() })) };
+  const f = (n) => a.holder.findByName(n); if (!f('tayA') || !a.bones.spine) return null; const R = { ben: [], who: NGUOI[a.spec.id] || MAC, khoa: '', tu: 9, dai: .3, noi: 0, than: ['spine', 'head', 'legA', 'legB'].filter((k) => a.bones[k]).map((k) => ({ ten: k, e: a.bones[k].e, ra: new pc.Quat(), cu: new pc.Quat() })) };
   for (const [s, b] of [[1, 'A'], [-1, 'B']]) {
     const e = ['arm', 'tay', 'kh', 'ba', 'ng', 'cu'].map((n) => f(n + b)), U = e[2].getLocalPosition().clone(), F = e[3].getLocalPosition().clone(), u = U.clone().normalize(), p = V(s * u.y, -s * u.x, 0), h = p.clone().mulScalar(s), S = e[0].getLocalPosition().clone();
     const o = { s, e, S, u, p, l1: U.length(), l2: F.length(), nam: V().cross(u, p), hand: e[4].getLocalPosition().length(), q: e.map(() => new pc.Quat()), cu: e.map(() => new pc.Quat()), dich: e.map(() => new pc.Quat()) }; o.L = o.l1 + o.l2; o.b0 = khung(u, h, new pc.Quat()).invert().clone(); o.c0 = khung(u, p, new pc.Quat()).invert().clone(); R.ben.push(o);
@@ -98,7 +98,7 @@ export function tay(all, elapsed, dt) {
     const khoa = R.tha > 0 ? 'tha' : ten + kieu;
     if (khoa !== R.khoa) { if (R.khoa) { for (const o of [...R.ben]) o.e.forEach((_, i) => o.cu[i].copy(o.q[i])); for (const b of R.than) b.cu.copy(b.ra); R.tu = 0; R.dai = R.tha > 0 ? .10 : NHANH[ten] || .34; } R.khoa = khoa; }
     R.tu += dt; const k = mu(clamp(R.tu / R.dai, 0, 1));
-    for (const b of R.than) { b.ra.copy(b.e.getLocalRotation()); if (k < 1) { quay(b.cu, b.ra, k, qa); b.ra.copy(qa); b.e.setLocalRotation(b.ra); } }
+    for (const b of R.than) { b.ra.copy(b.e.getLocalRotation()); if (R.who.cui && b.ten === 'head') { const v = b.ra.getEulerAngles(t3); if (Math.abs(v.x) < 80) { b.ra.setFromEulerAngles((v.x > 0 ? v.x * R.who.cui : v.x) - 3, v.y, v.z); b.e.setLocalRotation(b.ra); } }      /* she looks down with her eyes, not with her whole head: brows seen from above look cross */ if (k < 1) { quay(b.cu, b.ra, k, qa); b.ra.copy(qa); b.e.setLocalRotation(b.ra); } }
     const g = kieu ? cam(a, R, dt, elapsed, kieu) : R.tha > 0 && R.mo; if (kieu) { R.giu = { A: xoe(g.A), B: xoe(g.B) }; R.vat = a.heldProp.ent; }
     for (const o of R.ben) { const s = o.s, f = g && (s > 0 ? g.A : g.B); dat(o, f || the(a, R, ten, elapsed, s)); o.e.forEach((e, i) => { if (k < 1) quay(o.cu[i], o.dich[i], k, o.q[i]); else o.q[i].copy(o.dich[i]); e.setLocalRotation(o.q[i]); }); }
   }

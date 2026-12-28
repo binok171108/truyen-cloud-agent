@@ -40,7 +40,7 @@ export const CHAPTER_SCRIPT = {
       ] },
     { zone: 'a', light: 'day', title: 'Vườn gốm, rổ đan',
       camera: { target: [A + 0.45, 1.3, -1.6], yaw: 0, pitch: 3, dist: 5.4, fov: 41 }, close: { target: [A - 0.6, 0.82, -1.1], yaw: 0, pitch: 6, dist: 3.0, fov: 41 }, travelMs: 2200,
-      startActors: { ba: { x: A - 0.75, z: -1.65, yaw: 10 }, may: { x: A - 2.3, z: -1.4, yaw: 35 }, com: { x: A + 0.95, z: -1.4, yaw: -10 }, sao: { x: A + 0.2, y: 1.42, z: -1.5, yaw: 0 }, butlong: { x: A + 3.05, y: 1.25, z: -1.05, yaw: -20 } },
+      startActors: { ba: { x: A - 0.75, z: -1.65, yaw: 10 }, may: { x: A - 2.3, z: -1.4, yaw: 35 }, com: { x: A + 0.95, z: -1.4, yaw: -10 }, sao: { x: A + 0.2, y: 1.42, z: -1.5, yaw: 0 }, butlong: { x: A + 3.05, y: 1.25, z: -0.91, yaw: -20 } },
       setup: [['put', 'hat', HAT, [0, 0, -14], 0, 0], ['hold', 'may', 'sove'], ['show', 'sove'], khepQuat],
       cham: [{ goc: 't2.c1', at: 'cho_binh', d: [0, 0.40, 0.1], tu: 0 }, { goc: 't2.c2', at: 'cho_ro', d: [0, 0.28, 0.1], tu: 0 }],
       beats: [
@@ -49,11 +49,11 @@ export const CHAPTER_SCRIPT = {
         { goc: 't2.l3', focus: { target: [A - 0.35, 1.02, -1.5], yaw: -5, pitch: 5, dist: 3.1, fov: 41 }, do: [['show', 'sove/ve1'], ['pose', 'ba', 'holdShow', [A - 0.7, 1.9], true], ['delay', 1700, ['pose', 'ba', 'pointAt', [A + 0.35, 0.2], true]], ['emit', 'smoke', [A + 1.35, 2.45, -4.45], { ms: 4000, rate: 5, area: [0.05, 0.02, 0.05] }], ['face', 'com', [A + 0.1, 1.0]]] },
         { goc: 't2.l4', focus: F(A + 1.2, 0.76, -1.0, 2.25, -2, 7), do: [['pose', 'com', 'pointAt', [A + 1.35, 0.5], true], ['delay', 400, ['turn', 'ro', [0, 80, 0], 2600, [0, 0, 0]]], ['delay', 300, ['fx', VAT.ro]], ['walk', 'ba', [A + 2.1, -1.65], [A + 1.6, 0.6], 1.6]] },
         { goc: 't2.l5', focus: F(A + 1.6, 0.98, -1.4, 2.8, 2), do: [['pose', 'ba', 'clap', [A + 1.7, 1.6], true], ['delay', 1500, ['pose', 'ba', 'holdShow', [A + 1.6, 1.6], true]], ['pose', 'com', 'idle', [A + 1.3, 1.2]]] },
-        { goc: 't2.l6', focus: F(A + 0.08, 0.86, -0.95, 2.4, 0, 8), do: [['fly', 'sao', [A - 1.05, 1.4, -1.5], [A - 0.8, 2]], ['fly', 'butlong', [A + 0.14, 0.8, -0.98], [A + 0.1, 2], 2.6], ['delay', 1500, ['pose', 'butlong', 'pointAt', [A - 0.1, 0.4], true]], ['delay', 1200, ['emit', 'sparkle', { at: 'bansang', d: [-0.1, 0.1, 0] }, { ms: 2600, rate: 10, area: [0.25, 0.03, 0.2] }]], ['pose', 'com', 'idle', [A + 0.4, 1.0]]] },
+        { goc: 't2.l6', focus: F(A + 0.08, 0.86, -0.95, 2.4, 0, 8), do: [['fly', 'sao', [A - 1.05, 1.4, -1.5], [A - 0.8, 2]], ['fly', 'butlong', [A + 0.14, 0.8, -0.90], [A + 0.1, 2], 2.6], ['delay', 1500, ['pose', 'butlong', 'pointAt', [A - 0.1, 0.4], true]], ['delay', 1200, ['emit', 'sparkle', { at: 'bansang', d: [-0.1, 0.1, 0] }, { ms: 2600, rate: 10, area: [0.25, 0.03, 0.2] }]], ['pose', 'com', 'idle', [A + 0.4, 1.0]]] },
       ] },
     { zone: 'a', light: 'day', title: 'Năm hạt khôn', leave: [['hide', 'sove']],
       camera: { target: [A + 0.38, 1.14, -1.1], yaw: 0, pitch: 5, dist: 5.3, fov: 41 }, close: { target: [A + 0.35, 0.86, -1.1], yaw: 0, pitch: 6, dist: 4.6, fov: 41 }, travelMs: 2000,
-      startActors: { may: { x: A - 0.98, z: -1.4, yaw: 5 }, com: { x: A + 0.88, z: -1.4, yaw: -8 }, ba: { x: A + 2.06, z: -1.7, yaw: -10 }, sao: { x: A - 2.15, y: 1.35, z: -1.5, yaw: 20 }, butlong: { x: A + 3.05, y: 1.25, z: -1.05, yaw: -20 } },
+      startActors: { may: { x: A - 0.98, z: -1.4, yaw: 5 }, com: { x: A + 0.88, z: -1.4, yaw: -8 }, ba: { x: A + 2.06, z: -1.7, yaw: -10 }, sao: { x: A - 2.15, y: 1.35, z: -1.5, yaw: 20 }, butlong: { x: A + 3.05, y: 1.25, z: -0.91, yaw: -20 } },
       setup: [['put', 'hat', HAT, [0, 0, -14], 0, 0], ['hide', 'sove'], ['show', 'sove/ve1'], khepQuat, ['call', 'khong']],
       cham: [['t3.c1', 'cho_binh', 0.55], ['t3.c2', 'cho_ro', 0.33], ['t3.c3', 'cho_rua', 0.45], ['t3.c4', 'cho_quat', 0.5], ['t3.c5', 'cho_den', -0.1]].map(([goc, at, y]) => ({ goc, at, d: [0, y, 0.05], tu: 0, pose: 'pointAt' })),
       beats: [

@@ -1,5 +1,5 @@
 // Fills in what every chapter script shares: the friends, the locked story lines (./loi.js), line ids, action names, light theme.
-const FRIENDS = [['com', 'Cốm', 0.82], ['sao', 'Sao Ước', 0.42, { hover: true, yHover: 1.5 }], ['butlong', 'Bút Lông Thần', 0.66, { hover: true, yHover: 1.25 }], ['baccu', 'Bác Cú', 0.98]];
+const FRIENDS = [['com', 'Cốm', 0.95], ['sao', 'Sao Ước', 0.42, { hover: true, yHover: 1.5 }], ['butlong', 'Bút Lông Thần', 0.66, { hover: true, yHover: 1.25 }], ['baccu', 'Bác Cú', 0.98]];
 // the other friends and people of the book: write their id in `cast` ('ti') and the rest is filled in. [label, height in the world]
 export const BAN = { ti: ['Tí', 0.88], may: ['Mây', 0.86], bap: ['Bắp', 0.98], nhim: ['Nhím', 0.8], en: ['Én', 0.86], khoai: ['Khoai', 0.86], nep: ['Nếp', 0.98], dau: ['Đậu', 0.82], na: ['Na', 0.87], ngo: ['Ngô', 0.66], lichnho: ['Lịch Nhỏ', 0.78], mot: ['Bé Mọt Giấy', 0.36, { onTop: true }], doozie: ['Doozie', 0.86], bin: ['Robot Bin', 0.86], pixie: ['Pixie Pup', 0.68], puggie: ['Puggie Paws', 0.72], ba: ['Ba', 1.28], me: ['Mẹ', 1.24], bacu: ['Bà cụ', 1.16], tanaka: ['Bác Tanaka', 1.2], covi: ['Cô', 1.24], khach1: ['Khách', 1.3], khach2: ['Bé khách', 0.84] };
 // props that live in shared/models/props (props table: { kien1: { model: 'kien', … } } works too)
@@ -11,7 +11,7 @@ export function setup(S, LOI) {
   S.line = line; S.title ||= LOI.ten; S.palettePreset ||= 'a-day-out-meadow'; S.theme ||= { exposure: 0.95, sunColor: '#fff4dc', sunIntensity: 1.12, sunDir: [-6, 9, 7.5], clearColor: [0.46, 0.79, 0.92] };
   const guests = (S.cast || []).map((c) => { if (typeof c === 'string') c = [c]; const b = BAN[c[0]]; return c.length < 3 && b ? [c[0], b[0], b[1], { shared: true, ...(b[2] || {}), ...(c[1] || {}) }] : c; }).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `${o?.shared ? '../shared/models/cast/v2/' : './models/cast/'}${id}.glb?v=${v}`, height, ...o }));
   S.sharedProps = [...new Set([...(S.sharedProps || []), ...Object.keys(S.props || {}).map((k) => S.props[k].model || k).filter((k) => CHUNG.includes(k) && !(S.rieng || []).includes(k))])];
-  S.cast = [...FRIENDS.filter(([id]) => !(S.away || []).includes(id)).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `../shared/models/cast/v2/${id}.glb?v=3`, height, ...o })), ...guests];
+  S.cast = [...FRIENDS.filter(([id]) => !(S.away || []).includes(id)).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `../shared/models/cast/v2/${S.mau?.[id] || id}.glb?v=4`, height, ...o })), ...guests];
   S.scenes.forEach((sc, s) => {
     sc.id ||= `s${s + 1}`; sc.cham = (sc.cham || []).map((c) => ({ ...c, line: line(c.goc) }));
     sc.beats.forEach((b, i) => {

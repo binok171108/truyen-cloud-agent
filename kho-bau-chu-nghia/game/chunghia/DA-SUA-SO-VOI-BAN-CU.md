@@ -115,3 +115,8 @@ Mười một vai của truyện cũ là nhân vật của hãng khác, nên tha
 | `cn28.t1.l4` | Bắp càng kéo, Nghé càng đứng yên, mắt nhìn bãi cỏ bên kia. |
 | `cn28.t3.l6` | Lạt mềm buộc chặt đó, Bắp! |
 | `cn29.q2.goiY` | Tí nói sai chỗ nào? |
+
+## Cốm mới, mặc hanbok (28/12/2026)
+- Cốm đổi sang mẫu mặc hanbok ở cả 30 chương: `shared/models/cast/v2/com.glb`, `shared/tay.js`, cao 0,95 m (`shared/setup.js`). Lời truyện giữ nguyên, không câu nào nhắc áo quần cũ của Cốm.
+- Bút Lông Thần, Sao Ước bay tránh đầu Cốm ở chương 2, 5, 10, 16, 24, 28. Chương 10 cảnh 3: Cốm buông tay rồi cây sào mới dựng lại.
+- Ảnh bìa truyện và 30 ảnh bìa chương chụp lại.

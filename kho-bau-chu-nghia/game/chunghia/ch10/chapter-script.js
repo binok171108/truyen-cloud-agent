@@ -29,7 +29,7 @@ export const CHAPTER_SCRIPT = {
   scenes: [
     { zone: 'a', light: 'morning', title: 'Giếng làng trang trại',
       camera: { target: [A + 0.0, 0.98, -1.5], yaw: 0, pitch: 6, dist: 5.3, fov: 41 }, close: F(A - 0.4, 0.72, -1.1, 3.1),
-      startActors: { com: { x: A - 0.2, z: -1.64, yaw: -20 }, na: { x: A + 0.52, z: -1.66, yaw: -20 }, ngo: { x: A - 0.92, z: -1.62, yaw: -30 }, sao: { x: A + 0.15, y: 1.36, z: -2.0, yaw: -10 }, butlong: { x: A + 1.45, y: 1.2, z: -1.9, yaw: -20 } },
+      startActors: { com: { x: A - 0.2, z: -1.64, yaw: -20 }, na: { x: A + 0.52, z: -1.66, yaw: -20 }, ngo: { x: A - 0.92, z: -1.62, yaw: -30 }, sao: { x: A + 0.15, y: 1.5, z: -2.0, yaw: -10 }, butlong: { x: A + 1.45, y: 1.2, z: -1.9, yaw: -20 } },
       setup: [['put', 'gau', 'mienggieng', [0, 50, 0], 0, 0], QD],
       cham: [{ goc: 't1.c1', at: 'gau', d: [0.05, 0.5, 0.1], tu: 2, den: 4 }, { goc: 't1.c2', at: 'na', d: [0, 0.5, 0], tu: 3 }],
       beats: [
@@ -38,11 +38,11 @@ export const CHAPTER_SCRIPT = {
         { goc: 't1.l3', focus: F(A - 0.65, 0.34, -1.25, 2.5, 4, 11), do: [G0, ['pose', 'ngo', 'gasp', [A - 0.75, 1.2], true], ['delay', 1300, ['pose', 'ngo', 'pointAt', [A - 0.5, 0.2], true]]] },
         { goc: 't1.l4', focus: F(A + 0.2, 0.66, -1.5, 2.3, -3, 6), do: [['pose', 'na', 'wave', [A + 0.15, 1.4], true], ['delay', 1400, ['pose', 'na', 'holdShow', [A + 0.1, 1.4], true]], ['pose', 'com', 'idle', [A + 0.1, 0.8]]] },
         { goc: 't1.l5', focus: F(A - 0.25, 0.36, -1.0, 2.5, 0, 13), do: [['fly', 'sao', [A - 1.22, 0.52, -0.95], [A - 1.0, 1.2], 1.6], ['delay', 900, ['pose', 'sao', 'pointAt', [A - 0.3, 0.3], true]], ['delay', 1100, ['emit', 'sparkle', QUAI, { ms: 1800, rate: 10, area: [0.12, 0.04, 0.03] }]], ['delay', 1100, ['glow', 'gau/quai', 0.6, 500, 0]], ['delay', 2600, ['glow', 'gau/quai', 0, 600, 0.6]], ['face', 'ngo', [A - 0.5, 0.2]], ['pose', 'com', 'idle', [A - 0.3, 0.6]]] },
-        { goc: 't1.l6', focus: F(A - 0.2, 0.32, -1.2, 2.45, 0, 12), do: [['fly', 'sao', [A + 0.95, 1.2, -1.5], [A + 0.4, 1]], ['pose', 'com', 'bendPull', [A - 0.3, 0.2], true], ['delay', 1700, ['pose', 'com', 'gasp', [A - 0.2, 1.6], true]]] },
+        { goc: 't1.l6', focus: F(A - 0.2, 0.32, -1.2, 2.45, 0, 12), do: [['fly', 'sao', [A + 0.95, 1.2, -1.12], [A + 0.4, 1]], ['pose', 'com', 'bendPull', [A - 0.3, 0.2], true], ['delay', 1700, ['pose', 'com', 'gasp', [A - 0.2, 1.6], true]]] },
       ] },
     { zone: 'a', light: 'day', title: 'Cành cây và sợi dây',
       camera: { target: [A + 0.5, 0.98, -1.5], yaw: 0, pitch: 6, dist: 4.7, fov: 41 }, close: F(A + 1.2, 0.8, -1.6, 3.0), travelMs: 1800,
-      startActors: { com: { x: A - 0.2, z: -1.64, yaw: 5 }, na: { x: A + 0.52, z: -1.66, yaw: -20 }, ngo: { x: A - 0.92, z: -1.62, yaw: 20 }, sao: { x: A + 0.95, y: 1.2, z: -1.5, yaw: -10 }, butlong: { x: A + 1.75, y: 1.2, z: -1.9, yaw: -15 } },
+      startActors: { com: { x: A - 0.2, z: -1.64, yaw: 5 }, na: { x: A + 0.52, z: -1.66, yaw: -20 }, ngo: { x: A - 0.92, z: -1.62, yaw: 20 }, sao: { x: A + 0.95, y: 1.2, z: -1.12, yaw: -10 }, butlong: { x: A + 1.75, y: 1.2, z: -1.9, yaw: -15 } },
       setup: [G0, QD, ['hide', 'hat'], ['reset', 'canh'], ['reset', 'day'], ['hide', 'gaymoc'], ['show', 'canh'], ['show', 'day']],
       cham: [{ goc: 't2.c1', at: 'canh', d: [0, -0.05, 0.05], tu: 2 }, { goc: 't2.c2', at: 'day', d: [0.05, 0.1, 0.05], tu: 2 }],
       beats: [
@@ -70,7 +70,7 @@ export const CHAPTER_SCRIPT = {
             onDone: [['hide', 'canh'], ['hide', 'day'], ...LEN(1300), ['delay', 1300, ['emit', 'sparkle', [HX, 0.35, HZ], { ms: 900, rate: 12, area: [0.12, 0.1, 0.05] }]], ['pose', 'com', 'holdShow', [HX + 0.2, HZ + 0.6]], ['pose', 'ngo', 'cheer', [A - 0.3, 0.8]], ['pose', 'na', 'clap', [A + 1.2, 0.8]]] } },
         { goc: 't3.l3', focus: F(A - 0.12, 0.42, -1.0, 2.3, 0, 10), do: [['hide', 'canh'], ['hide', 'day'], ['show', 'gaymoc'], ['size', 'gaymoc', 1, 0], QD, ...LEN(0), ['pose', 'com', 'holdShow', [HX + 0.2, HZ + 0.6]], ...lac(200), ['delay', 500, ['glow', 'gaymoc', 0.4, 700, 0]], ['delay', 1900, ['glow', 'gaymoc', 0, 700, 0.4]]] },
         { goc: 't3.l4', focus: F(A - 0.2, 0.52, -1.0, 2.3, 0, 8), do: [QD, ...LEN(0), ['show', 'hat'], ['size', 'hat', 1.25, 700, 0.05], ['put', 'hat', [HX, 0.25, HZ], [0, 0, 0], 0, 0], ['delay', 60, ['put', 'hat', [HX, 0.74, HZ + 0.02], [0, 0, 0], 1500, 0.05]], ['delay', 300, ['glow', 'hat', 0.8, 900, 0]], ['delay', 1500, ['fx', [HX, 0.76, HZ]]], ['delay', 300, ['emit', 'light', [HX, 0.6, HZ], { ms: 2200, rate: 7, area: [0.12, 0.14, 0.04] }]], ['pose', 'com', 'holdShow', [HX + 0.2, HZ + 0.6]], ['pose', 'ngo', 'gasp', [HX, 0.8]]] },
-        { goc: 't3.l5', focus: F(A - 0.4, 0.46, -1.35, 2.4, 0, 8), do: [['show', 'hat'], ['size', 'hat', 1, 400], ['put', 'hat', [A - 0.02, 1.0, -1.45], [0, 0, 0], 900, 0.1], ['put', 'gau', { at: 'ngo', d: [0, -0.18, 0.28] }, [0, 90, 0], 900, 0.12], ['delay', 500, ['turn', 'gau/quai', [78, 0, 0], 420]], ['delay', 920, ['hold', 'ngo', 'gau']], ['delay', 920, ['pose', 'ngo', 'holdShow', [A - 0.7, 1.4], true]], ['delay', 200, ['put', 'gaymoc', NAMGHE, [0, 0, -90], 900, 0.25]], ['delay', 1000, ['pose', 'com', 'clap', [A + 0.1, 1.2]]]] },
+        { goc: 't3.l5', focus: F(A - 0.4, 0.46, -1.35, 2.4, 0, 8), do: [['show', 'hat'], ['size', 'hat', 1, 400], ['put', 'hat', [A - 0.02, 1.0, -1.45], [0, 0, 0], 900, 0.1], ['put', 'gau', { at: 'ngo', d: [0, -0.18, 0.28] }, [0, 90, 0], 900, 0.12], ['delay', 500, ['turn', 'gau/quai', [78, 0, 0], 420]], ['delay', 920, ['hold', 'ngo', 'gau']], ['delay', 920, ['pose', 'ngo', 'holdShow', [A - 0.7, 1.4], true]], ['pose', 'com', 'idle', [HX + 0.2, HZ + 0.9]], ['delay', 460, ['put', 'gaymoc', NAMGHE, [0, 0, -90], 900, 0.25]], ['delay', 1000, ['pose', 'com', 'clap', [A + 0.1, 1.2]]]] },
         { goc: 't3.l6', focus: F(A + 0.5, 0.66, -1.35, 3.0, 0, 6), do: [['drop', 'ngo'], ['turn', 'gau/quai', [78, 0, 0], 0], ['put', 'gau', 'mienggieng', [0, 50, 0], 900, 0.2], ['pose', 'ngo', 'cheer', [A - 0.5, 1.4]], ['put', 'gaymoc', NAMGHE, [0, 0, -90], 0, 0], ['pose', 'na', 'cheer', [A + 1.35, 1.6], true], ['delay', 1300, ['pose', 'na', 'clap', [A + 1.3, 1.6], true]], ['pose', 'com', 'holdShow', [A + 0.6, 1.6]], ['put', 'hat', { at: 'com', d: [0, -0.1, 0.26] }, [0, 0, 0], 1100, 0.1], ['delay', 1150, ['hold', 'com', 'hat']]] },
       ] },
     { zone: 'b', light: 'golden', title: 'Nghĩ ba cách',

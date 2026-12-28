@@ -10,7 +10,7 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 | bap.glb | Bắp | gấu mật ong, khăn cổ đỏ gạch | 4 9 14 16 28 | 0.98 | 5.861 | 224 |
 | bin.glb | Robot Bin | rô bốt lau giếng | 7 | 0.86 | 5.576 | 233 |
 | butlong.glb | Bút Lông Thần | bút lông biết bay, có mặt và ngòi mực | 1 đến 30 | 0.66 | 3.450 | 177 |
-| com.glb | Cốm | bé gái, nhân vật chính | 1 đến 30 | 0.82 | 12.662 | 502 |
+| com.glb | Cốm | bé gái mặc hanbok, nhân vật chính | 1 đến 30 | 0.95 | 14.125 | 614 |
 | covi.glb | Cô mất ví | không có lời | 24 | 1.24 | 8.703 | 314 |
 | dau.glb | Đậu | rùa con mai xanh ngọc | 9 14 | 0.82 | 6.052 | 242 |
 | doozie.glb | Doozie | bé gái chủ nhà Doozie | 18 26 | 0.86 | 9.665 | 395 |

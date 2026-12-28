@@ -11,9 +11,10 @@ const ke = (k) => ({ at: 'banMay', d: [-0.72 + 0.48 * k, 0.06, -0.02] }), tam = 
 const MAY = ['mayxe', 'mayday', 'mayman', 'maymong'], TAM = [0.26, -0.72, 0.72, -0.22];
 const BAM = (k) => ({ at: `maygach/p${k}`, size: 74, do: [['move', `maygach/p${k}`, [0, 0, -0.012], 110], ['glow', `maygach/p${k}`, 0.9, 120], ['emit', 'notes', { at: 'maygach', d: [0, 0.45, 0.1] }, { n: 3 }], ['delay', 170, ['move', `maygach/p${k}`, [0, 0, 0], 150, [0, 0, -0.012]]], ['delay', 420, ['glow', `maygach/p${k}`, 0, 300, 0.9]]] });
 export const CHAPTER_SCRIPT = {
-  n: 40, id: 'phatminh-ch40', v: 1, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
+  n: 40, id: 'phatminh-ch40', v: 2, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
   lesson: 'Điện thoại giúp ta gọi cho người ở xa. Còn người ngồi ngay bên cạnh thì mình cất máy đi, nhìn nhau và trò chuyện nhé!',
-  cast: [['bo', 'Bố của Cốm', 1.15], ['cooper', 'Chú Cooper', 1.15], ['engel', 'Chú Engel', 1.13], ['co', 'Cô qua đường', 1.1]],
+  cast: [['bo', 'Bố của Cốm', 1.28], ['cooper', 'Chú Cooper', 1.15], ['engel', 'Chú Engel', 1.13], ['co', 'Cô qua đường', 1.1]],
+  calls: { tayBo: ({ cast }) => tayNguoiLon(cast) },   // Bố tay dài hơn các bạn nhỏ, xem cuối file
   props: {
     dtbo: { zone: 'a', at: { at: 'banAn', d: [0.62, 0.03, -0.2] }, rot: [-80, 0, 0], model: 'maymong', scale: 0.8, hold: { offset: [0, 0.03, 0.17], euler: [-28, 180, 0] } },
     ro: { zone: 'a', at: { at: 'banAn', d: [0.98, 0, 0.13] } },
@@ -33,11 +34,12 @@ export const CHAPTER_SCRIPT = {
     { id: 's1', title: 'Bữa cơm và chiếc điện thoại', zone: 'a', light: 'golden',
       camera: { target: [A + 0.1, 1.1, -0.8], yaw: 0, pitch: 7, dist: 6.3, fov: 41 }, close: { target: [A + 0.35, 0.92, -0.8], yaw: 0, pitch: 7, dist: 4.5, fov: 41 },
       startActors: { bo: { x: A + 0.72, z: -1.62, yaw: 0 }, com: { x: A + 1.92, z: -0.5, yaw: -40 }, doozie: { x: A - 1.22, z: -0.48, yaw: 40 }, gautruc: { x: A - 2.0, z: 0.2, yaw: 50 }, sao: { x: A + 2.6, y: 1.65, z: 0.1, yaw: -30 } },
+      setup: [['call', 'tayBo']],
       beats: [
         { voice: 'ke', speaker: 'Dẫn truyện', text: 'Chiều nay, nhà Cốm dọn cơm ngoài vườn. Canh còn bốc khói, ai cũng có mặt đủ rồi, chỉ có bố cứ mải nhìn điện thoại.',
           do: [['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.6, 3]], ['emit', 'steam', 'canh', { ms: 6000, rate: 3, area: [0.08, 0.01, 0.06] }], ['delay', 1500, ['pose', 'com', 'wave', [A + 1.2, 2]]], ['delay', 2600, ['pose', 'doozie', 'inspectGlasses', [A - 0.4, 2]]]] },
         { voice: 'com', speaker: 'Cốm', text: 'Bố ơi, canh nguội mất! Mà lạ ghê, điện thoại của bố chẳng có sợi dây nào, sao cầm đi khắp vườn vẫn gọi được nhỉ?',
-          focus: { target: [A + 0.85, 0.95, -1.0], yaw: 0, pitch: 7, dist: 3.5, fov: 40 },
+          focus: { target: [A + 0.72, 0.98, -1.0], yaw: 0, pitch: 7, dist: 3.5, fov: 40 },
           do: [['hold', 'bo', 'dtbo'], ['pose', 'com', 'pointAt', [A + 1.2, 2.2], true], ['pose', 'bo', 'holdShow', [A + 0.7, 3]], ['pose', 'doozie', 'idle', [A - 0.3, 2]]] },
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Oáp... Trang bốn mươi sổ tôi ghi: điện thoại di động là điện thoại để bàn mọc ra hai cái chân, nên ta đi đâu nó cũng chạy theo!',
           do: [['walk', 'gautruc', [A - 0.25, 0.1], [A - 0.05, 3], 1.7], ['delay', 1000, ['hold', 'gautruc', 'so']], ['delay', 1100, ['pose', 'gautruc', 'holdShow', [A - 0.05, 3], true]], ['walk', 'doozie', [A - 1.15, -0.45], [A - 0.4, 2], 1.3], ['walk', 'com', [A + 1.55, -0.35], [A + 0.8, 1.8], 1.3]] },
@@ -95,7 +97,7 @@ export const CHAPTER_SCRIPT = {
     { id: 's4', title: 'Chiếc điện thoại đi ngủ', zone: 'a', light: 'dusk', travelMs: 5800,
       camera: { target: [A + 0.2, 1.1, -0.6], yaw: 0, pitch: 7, dist: 6.0, fov: 41 }, close: { target: [A + 0.35, 0.94, -0.5], yaw: 0, pitch: 7, dist: 4.5, fov: 41 },
       startActors: { bo: { x: A + 0.6, z: -1.62, yaw: 0 }, com: { x: A + 1.75, z: -0.4, yaw: -30 }, doozie: { x: A - 1.05, z: -0.3, yaw: 40 }, gautruc: { x: A + 0.3, z: 0.25, yaw: 0 }, sao: { x: A + 2.6, y: 1.65, z: 0.1, yaw: -30 } },
-      setup: [['reset', 'dtbo']],
+      setup: [['call', 'tayBo'], ['reset', 'dtbo']],
       beats: [
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Tôi tỉnh ngủ hẳn rồi! Điện thoại đâu có chân, nó nhờ sóng và những cột cao cơ mà. Bé xóa hai cái chân kỳ cục ấy giúp tôi nhé!',
           focus: { target: [A + 0.3, 0.62, 0.45], yaw: 0, pitch: 6, dist: 2.3, fov: 40, up: 0.07 }, do: [['hold', 'gautruc', 'so'], ['pose', 'gautruc', 'holdShow', [A + 0.3, 3]]],
@@ -104,7 +106,7 @@ export const CHAPTER_SCRIPT = {
           do: [['hold', 'gautruc', 'so'], ['so', 'dung'], ['pose', 'gautruc', 'holdShow', [A + 0.3, 3]], ['pose', 'doozie', 'clap', [A - 0.7, 3], true]] },
         { voice: 'bo', speaker: 'Bố của Cốm', text: 'Bố xin lỗi cả nhà nhé, bố mải xem quá! Bé ơi, tới giờ ăn cơm rồi, bố nên để chiếc điện thoại này ở đâu?',
           do: [['hide', 'so'], ['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.7, 3], true], ['walk', 'gautruc', [A - 1.0, -0.12], [A + 0.2, 2.2], 1.6], ['walk', 'doozie', [A - 1.55, -0.5], [A - 0.2, 2], 1.4], ['walk', 'com', [A + 1.95, -0.5], [A + 1.2, 1.8], 1.4]],
-          interactive: { type: 'pick', hint: '🍚 Bố nên...', options: ['Cất vào rổ, cùng trò chuyện', 'Cầm xem suốt bữa ăn'], answer: 0, wrong: '🍚 Thế thì ai nghe Cốm kể chuyện? Chọn lại nhé!', focus: { target: [A + 0.85, 0.98, -1.05], yaw: 0, pitch: 8, dist: 3.2, fov: 40 },
+          interactive: { type: 'pick', hint: '🍚 Bố nên...', options: ['Cất vào rổ, cùng trò chuyện', 'Cầm xem suốt bữa ăn'], answer: 0, wrong: '🍚 Thế thì ai nghe Cốm kể chuyện? Chọn lại nhé!', focus: { target: [A + 1.02, 0.98, -1.25], yaw: 0, pitch: 7, dist: 2.75, fov: 40 },
             doneText: '💛 Cất máy đi, nhìn nhau cười!', doneSay: 'Đúng rồi! Tới bữa ăn, cả người lớn cũng cất điện thoại đi, nhìn nhau và trò chuyện nhé.',
             onDone: [['put', 'dtbo', { at: 'banAn', d: [0.98, 0.075, 0.13] }, [-64, 0, 14], 800, 0.2], ['delay', 500, ['pose', 'bo', 'cheer', [A + 0.8, 3]]], ['delay', 700, ['emit', 'hearts', { at: 'banAn', d: [0.5, 0.5, 0.2] }, { n: 9 }]], ['pose', 'com', 'cheer', [A + 1.6, 3]], ['emit', 'steam', 'canh', { ms: 5000, rate: 4, area: [0.08, 0.01, 0.06] }]] } },
         { voice: 'ke', speaker: 'Dẫn truyện', text: 'Bé ơi, trả lời hai câu hỏi nhỏ để gấp trang sổ thật đẹp nhé!', do: [['put', 'dtbo', { at: 'banAn', d: [0.98, 0.075, 0.13] }, [-64, 0, 14], 0], ['walk', 'gautruc', [A + 0.3, 0.12], [A + 0.3, 5], 1.5, 'cheer'], ['walk', 'com', [A + 1.6, 0.0], [A + 1.4, 5], 1.4, 'cheer'], ['walk', 'doozie', [A - 0.95, 0.0], [A - 0.8, 5], 1.4, 'cheer'], ['pose', 'bo', 'clap', [A + 0.7, 3]]],
@@ -116,3 +118,46 @@ export const CHAPTER_SCRIPT = {
       ] },
   ],
 };
+
+// Tay Bố khi cầm đồ, reo, vỗ tay: lấy nguyên từ shared/nguoilon.js của truyện Kho Báu Chữ Nghĩa. Để trong chương này vì chỉ chương này có Bố và trang xem thử đã đủ 512 file.
+function tayNguoiLon(cast) {
+  if (cast.__tayNguoiLon) return; cast.__tayNguoiLon = true;
+  const HAND = [.0335, -.0950, .0660], LON = { bo: [HAND, .056] }, AWAY = new Set(['reachTouch', 'pointAt', 'bendPull']);      // where the hand is, seen from the shoulder, and how deep the body is
+  const q = new pc.Quat(), o = new pc.Quat(), pq = new pc.Quat(), Y = new pc.Quat(), r = new pc.Vec3(), d = new pc.Vec3(), c = new pc.Vec3(), up = new pc.Vec3(), rt = new pc.Vec3(), fw = new pc.Vec3(), m = new pc.Vec3();
+  const turn = (b, x, y, z) => { if (!b) return; q.setFromEulerAngles(x, y, z); o.mul2(q, b.bq); b.e.setLocalRotation(o); };
+  // size of a thing as it is held: middle (from its own origin) and half sizes, in the holder's axes
+  function sizeOf(h) {
+    if (h.lon) return h.lon; const e = h.ent, was = e.getRotation().clone(), p = e.getPosition(), box = new pc.BoundingBox(); let n = 0; q.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); e.setRotation(q);
+    for (const c0 of e.findComponents('render')) for (const mi of c0.meshInstances || []) { if (n++) box.add(mi.aabb); else box.copy(mi.aabb); }
+    h.lon = n ? { m: box.center.clone().sub(p), h: box.halfExtents.clone(), k: 0 } : { none: true }; e.setRotation(was); return h.lon;
+  }
+  // swing an arm (it has no elbow) so that the hand points at a place in the world
+  function aim(b, s, at, H) {
+    pq.copy(b.e.parent.getRotation()).invert(); d.sub2(at, b.e.getPosition()).normalize(); pq.transformVector(d, d); r.set(s * H[0], H[1], H[2]).normalize(); b.bq.transformVector(r, r);
+    c.cross(r, d); q.set(c.x, c.y, c.z, 1 + r.dot(d)).normalize(); o.mul2(q, b.bq); b.e.setLocalRotation(o);
+  }
+  function carry(a, dt) {
+    const h = a.heldProp, A = a.bones.armA, B = a.bones.armB, z = sizeOf(h); if (z.none || !A || !B) return false;
+    Y.copy(a.holder.getRotation()); Y.transformVector(pc.Vec3.RIGHT, rt); Y.transformVector(pc.Vec3.BACK, fw); up.set(0, 1, 0);      // BACK is +z: the way a figure looks
+    const pa = A.e.getPosition().clone(), pb = B.e.getPosition().clone(), half = pa.distance(pb) / 2, sc = A.e.getWorldTransform().getScale().x, [H, deep] = LON[a.spec.id], L = Math.hypot(...H) * sc, gx = Math.min(z.h.x * .92, half * 1.3), dx = half - gx, need = deep * sc + z.h.z;
+    let dy = L * .52, dz = Math.sqrt(Math.max(0, L * L - dx * dx - dy * dy)); if (dz < need) { dy = Math.sqrt(Math.max(0, L * L - dx * dx - need * need)); dz = Math.max(need, Math.sqrt(Math.max(0, L * L - dx * dx - dy * dy))); }
+    m.add2(pa, pb).mulScalar(.5); m.y -= dy; m.x += fw.x * dz; m.z += fw.z * dz;
+    const top = (pa.y + pb.y) / 2 + .012 * sc - z.h.y, mid = Math.min(m.y + z.h.y * .35, top); m.y = Math.min(m.y, mid + z.h.y * .3);      // never higher than the chin
+    z.k = Math.min(1, z.k + dt * 3.2); const k = z.k * z.k * (3 - 2 * z.k), g = m.clone(), side = (s) => new pc.Vec3(g.x + rt.x * s * gx, g.y, g.z + rt.z * s * gx);
+    aim(A, 1, side(1), H); aim(B, -1, side(-1), H);
+    Y.transformVector(z.m, d); m.y = mid; m.sub(d); c.copy(h.ent.getPosition()); h.ent.setPosition(c.x + (m.x - c.x) * k, c.y + (m.y - c.y) * k, c.z + (m.z - c.z) * k); q.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); o.mul2(h.socket.getRotation(), q); h.ent.setRotation(o); return true;
+  }
+  function grownUps(all, elapsed, dt) {
+    const now = performance.now() * .001;
+    for (const a of all) {
+      if (!LON[a.spec.id]) continue; const glad = !a._isMoving && (now < a.waveUntil || a.pose === 'cheer'), h = a.heldProp;
+      if (h) { if (h.ent && h.socket === a.sockets.FRONT && !AWAY.has(a.pose)) carry(a, dt); continue; }
+      if (a._isMoving) continue;
+      if (glad) { const w = Math.sin(elapsed * 10.5 + a.phase); turn(a.bones.armA, -14, 0, 118 + w * 9); turn(a.bones.armB, -14, 0, -118 + w * 9); }
+      else if (a.pose === 'clap') { const y = 42 - Math.abs(Math.sin(elapsed * 9)) * 24; turn(a.bones.armA, -72, -y, 0); turn(a.bones.armB, -72, y, 0); }
+      else if (a.pose === 'gasp') { turn(a.bones.armA, -34, 0, 88); turn(a.bones.armB, -34, 0, -88); }
+    }
+  }
+  const step = cast.update;   // ngay sau bước của kit
+  cast.update = (elapsed, dt) => { step(elapsed, dt); grownUps(Object.values(cast.actors).filter((a) => a.wrap.enabled && a.visible !== false), elapsed, Math.min(dt, .05)); };
+}

@@ -28,3 +28,10 @@ facts/ch40.md (Smithsonian, AARP, ETHW, Yale, WSU, Science Museum, UNICEF Việt
 ## Sửa 26/12/2026: không ai chạy xuyên nhà
 Mọi bước đi, chạy tự tìm đường vòng quanh tường, bàn ghế, cây, mặt nước và đồ đặt trên sàn (`shared/nav-walk.js`).
 Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lúc chạy và lúc dừng (`shared/crowd.js`, kiểm bằng `tools/qa/pairs.mjs`).
+
+## Sửa 28/12/2026: Bố của Cốm dùng mẫu mới
+- `models/cast/bo.glb` là mẫu Ba đã duyệt 28/12 (cùng file với `kho-bau-chu-nghia/nhan-vat/ba.glb`), cao 1,28 như truyện Kho Báu Chữ Nghĩa. Bố chỉ có mặt ở chương này, cảnh 1 và 4. Mã vai vẫn là `bo`, lời thoại không đổi.
+- Hàm `tayNguoiLon` cuối `chapter-script.js` (lấy từ `shared/nguoilon.js` của Kho Báu Chữ Nghĩa): hai tay ôm đúng chiếc điện thoại (mẫu cũ để máy lơ lửng dưới tay), reo và vỗ tay không che mắt. Chương tự bật bằng lệnh `['call', 'tayBo']`, các chương khác không đổi.
+- Ảnh chờ `textures/poster.webp`: thay phần có Bố bằng hình dựng lại ngoài trình duyệt, chưa chụp từ game.
+- Kiểm: chạy trọn chương bằng mã truyện và PlayCanvas trong Node, không có trình duyệt (844x390, 844x340, 390x844): mọi trò xong, thẻ kết hiện, 0 lỗi, không ai xuyên tường. Chưa chạy cổng v9, WebGPU, Safari hay iPhone thật.
+- Khung cảnh 4 câu 3 (Bố nói): lại gần Bố hơn, không còn nửa người Gấu Trúc ở mép trái. Khung cảnh 1 câu 2: Doozie không bị cắt ở mép.

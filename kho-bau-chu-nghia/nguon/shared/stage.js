@@ -6,10 +6,10 @@ import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
 import { bootMark } from '../engine/book-fixes.js';
 import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js';
-import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=7';
+import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=8';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js?v=7';
+import { createChoreo } from './choreo.js?v=8';
 import { createDressing } from './dress.js';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
@@ -22,7 +22,7 @@ export const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3
 const TEX_DIR = '../shared/tex/';
 async function loadWorld(app, root, script, helpers) {
   const v = script.v || 1;
-  const J = await fetch(`./world.json?v=${v}.2`).then((r) => r.json());
+  const J = await fetch(`./world.json?v=${v}.3`).then((r) => r.json());
   const texNames = J.tex || [];
   const [{ key: palettePreset, preset, LT, SH: SH0 }, asset, lightmap, ...texs] = await Promise.all([
     loadPalettePreset('../engine/palette-lock.json', script.palettePreset || 'a-day-out-meadow'),
@@ -138,7 +138,8 @@ function plantMeadow(app, root, J, G) {
     const mi = new pc.MeshInstance(gmi.mesh, gmi.material); mi.setInstancing(instBuf(app, p), false); mi.cull = true;
     mi.setCustomAabb(new pc.BoundingBox(new pc.Vec3(x0 + (i + 0.5) * W / N, 1, -4.8), new pc.Vec3(W / N / 2 + 0.4, 5, 9.6))); return mi;
   }).filter(Boolean);
-  grass.render.meshInstances = mis;
+  const boxes = mis.map((mi) => mi._customAabb); grass.render.meshInstances = mis;   // the component wipes every piece's own box here…
+  mis.forEach((mi, i) => mi.setCustomAabb(boxes[i]));                                // …so put it back, or the lawn only shows while the middle of the world is in the picture
   const KEY = { PinkCosmos: 'pink', LavenderSpike: 'lavender', CreamDaisy: 'daisy', Buttercup: 'butter', SkyBlushFlora: 'blue' };
   for (const e of root.find((o) => String(o.name).startsWith('InstancedFlower_'))) {
     const k = J.flowers[KEY[e.name.slice(16)]] || 0;

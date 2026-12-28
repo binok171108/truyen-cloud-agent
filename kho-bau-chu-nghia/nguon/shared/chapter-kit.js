@@ -288,7 +288,12 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
   const cam = () => app.root.findByName('MainCamera');
   const safe = installSubtitleSafeFrame(app);
   let travel = null, relit = null;
-  const focus = { goal: null, last: null, k: 0, ms: 1100 };
+  const focus = { goal: null, last: null, k: 0, ms: 1100, from: null, b: 1 };   // k: wide view → close-up · b: one close-up → the next
+  // the close-up as it stands right now: gliding from the previous one, never jumping (yaw takes the short way round)
+  const framing = () => {
+    const F = focus.last, A = focus.from; if (!A || focus.b >= 1 || !F) return F; const e = ease(focus.b);
+    return { target: mixA(A.target, F.target, e), yaw: A.yaw + (((F.yaw - A.yaw) % 360 + 540) % 360 - 180) * e, pitch: mixN(A.pitch, F.pitch, e), dist: mixN(A.dist, F.dist, e), fov: mixN(A.fov, F.fov, e), up: mixN(A.up ?? 0, F.up ?? 0, e) };
+  };
   const p = new pc.Vec3(), q = new pc.Quat(), goalP = new pc.Vec3(), goalT = new pc.Vec3();
   const probe = new pc.Entity('FocusProbe');
   app.root.addChild(probe);
@@ -297,7 +302,7 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     // glide from where the camera is now into the pose the shell gives the new scene, fading the light on the way
     travelTo(toKey, { ms = 3800, glide = true } = {}) {
       const c = cam();
-      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov };
+      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov, o0: c?.camera.camera.projectionOffset.y ?? 0 };
       lighting.current = toKey;
       // the pose we leave from already holds any close-up
       focus.goal = null; focus.k = 0;
@@ -308,9 +313,9 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     relight(toKey, ms = 2400) { relit = { from: lighting.current || toKey, to: toKey, ms, acc: 0 }; lighting.current = toKey; },
     // close-up for one beat: { target:[x,y,z], yaw, pitch, dist, fov } or null to go back to the scene's own framing
     focus(cfg, instant = false) {
+      if (cfg && cfg !== focus.last) { focus.from = !instant && focus.k > 0 ? framing() : null; focus.b = focus.from ? 0 : 1; focus.last = cfg; }
       focus.goal = cfg || null;
-      if (cfg) focus.last = cfg;
-      if (instant) focus.k = cfg ? 1 : 0;
+      if (instant) { focus.k = cfg ? 1 : 0; focus.b = 1; }
     },
     get focused() { return focus.goal ? focus.k : 0; },
     update(dt) {
@@ -322,8 +327,8 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
         travel.acc += dt * 1000;
         const t = Math.min(1, travel.acc / travel.ms), e = ease(t);
         lighting.mix(travel.from, travel.to, e);
-        if (travel.glide && travel.p0) {
-          const lift = Math.sin(Math.PI * e);
+        if (travel.p0) {   // staying in the same place (glide off) still draws back softly from the last close-up, only without the hop
+          const lift = travel.glide ? Math.sin(Math.PI * e) : 0;
           p.lerp(travel.p0, c.getPosition(), e);
           p.y += lift * 0.7; p.z += lift * 1.3;
           q.slerp(travel.r0, c.getRotation(), e);
@@ -337,7 +342,8 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
       focus.k = Math.max(0, Math.min(1, focus.k + (goingIn ? 1 : -1) * (dt * 1000) / focus.ms));
       safe.enabled = !goingIn;
       if (focus.k > 0 && focus.last) {
-        const F = focus.last, e = ease(focus.k);
+        focus.b = Math.min(1, focus.b + (dt * 1000) / focus.ms);
+        const F = framing(), e = ease(focus.k);
         const cv = app.graphicsDevice.canvas.getBoundingClientRect();
         const aspect = cv.width / Math.max(1, cv.height);
         const d = F.dist * (aspect < 1.35 ? 1.35 / Math.max(0.42, aspect) : 1);   // portrait: step back, same width in view
@@ -356,9 +362,10 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
   const off = new pc.Vec2();
   app.on('prerender', () => {   // runs after the safe frame's own listener (the engine has no 'postupdate' on the app)
     const c = cam();
-    if (!c || focus.k <= 0) return;
+    if (!c || (focus.k <= 0 && !travel)) return;
     const H = app.graphicsDevice.canvas.getBoundingClientRect().height || 1;
-    const up = focus.last?.up ?? 0;                                        // fraction of the screen height to lift the subject
+    if (travel) { off.set(0, mixN(travel.o0, -2 * safe.shift / H, ease(Math.min(1, travel.acc / travel.ms)))); c.camera.camera.projectionOffset = off; return; }   // the lens shift of the last close-up fades out on the way too
+    const up = framing()?.up ?? 0;                                        // fraction of the screen height to lift the subject
     off.set(0, mixN(-2 * safe.shift / H, -2 * up, ease(focus.k)));
     c.camera.camera.projectionOffset = off;
   });

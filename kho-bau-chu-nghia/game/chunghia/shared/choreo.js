@@ -12,6 +12,9 @@ export function createChoreo({ app, world, cast, script }) {
   for (const a of Object.values(cast.actors)) if ((a.spec.height || 0) > 1.0 && !a.spec.hover) for (const k of ['L', 'R']) { const s = a.sockets?.[k], b = s?.parent; if (b) { const w = b.getScale().y || 1; s.setLocalPosition((k === 'L' ? 0.015 : -0.015) / w, -(a.spec.height * 0.19) / w, 0.03 / w); } }
   const audit0 = cast.auditOverlaps; if (audit0) cast.auditOverlaps = (...q) => (audit0(...q) || []).filter((o) => !(o.kind === 'actor-obstacle' && cast.actors[o.a]?.spec.onTop));   // whoever stands on a table is meant to be there
   const timers = [], later = (ms, fn) => timers.push(setTimeout(fn, ms)), clearTimers = () => { while (timers.length) clearTimeout(timers.pop()); };
+  // a child who taps on early must not lose what was still to come: the end states of waiting `delay` commands are put in place at once
+  const STATE = new Set(['show', 'hide', 'put', 'turn', 'move', 'size', 'fade', 'glow', 'hold', 'drop', 'attach', 'hop', 'reset']); let waiting = [];
+  const flush = (apply) => { const w = waiting; waiting = []; if (apply) for (const c of w.sort((x, y) => x.at - y.at)) if (STATE.has(c.cmd[0])) run(c.cmd, true); };
   const hidden = {}, setVisible = (id, v) => { hidden[id] = !v; cast.setActorVisible(id, v); };
   const xz = (t) => { if (!t) return null; if (Array.isArray(t)) return t.length === 3 ? [t[0], t[2]] : t; const a = cast.actors[t]; if (a) return [a.curX, a.curZ]; const p = world.pos(t); return p ? [p[0], p[2]] : null; };
   const free = (key) => { const e = world.props[key]; for (const o of Object.values(cast.actors)) if (o.heldProp?.ent === e) cast.releaseProp(o.spec.id); return e; };
@@ -55,6 +58,7 @@ export function createChoreo({ app, world, cast, script }) {
     if (now || ms <= 0) step(1); else world.tween(ms, (k) => { if (e.__anim === id) step(k); });
   }
   function place(id, at, face) { const a = cast.actors[id]; if (!a || !at) return; const f = xz(face), yaw = f ? Math.atan2(f[0] - at[0], f[1] - at[1]) * 180 / Math.PI : a.curYaw; if (hidden[id]) setVisible(id, true); cast.setActorImmediate(id, { x: at[0], z: at[1], yaw, pose: 'idle', ignoreCollisions: Boolean(a.spec.onTop) }); }   // onTop: somebody tiny who stands on a table
+  const LAST = {}; let onward = false;   // the story moves on to the next line: things take their end state at once, the camera still glides
   // `now` = jump: end states only
   function run(cmd, now = false) {
     const [op, ...a] = cmd;
@@ -76,7 +80,7 @@ export function createChoreo({ app, world, cast, script }) {
       case 'reset': free(a[0]); P.reset(a[0]); break;
       case 'put': put(a[0], a[1], a[2], a[3], now, a[4]); break;
       case 'turn': case 'move': case 'size': case 'glow': case 'fade': {               // ['turn','prop/node',[rx,ry,rz],ms, from?]
-        const d = DRIVE[op](a[0], a[1], a[3], a[4]), ms = a[2] ?? 600; if (now || !ms) d(1); else world.tween(ms, (k) => d(ease(k))); break;
+        const d = DRIVE[op](a[0], a[1], a[3], a[4]), ms = a[2] ?? 600, key = `${op}:${a[0]}`, id = LAST[key] = {}; if (now || !ms) d(1); else world.tween(ms, (k) => { if (LAST[key] === id) d(ease(k)); }); break;   // the newest move of a piece wins
       }
       case 'spin': world.spin(a[0], a[1], a[2]); if (a[3] && !now) later(a[3], () => world.spin(a[0], a[1], 0)); else if (a[3]) world.spin(a[0], a[1], 0); break;
       case 'emit': if (now && !(a[2]?.loop)) break; world.fx.emit(a[0], a[1], { zone: script.scenes[curScene]?.zone, ...(a[2] || {}) }); break;
@@ -86,8 +90,8 @@ export function createChoreo({ app, world, cast, script }) {
       case 'attach': { const e = free(a[0]), n = nodeOf(a[1]); if (!e || !n) break; e.enabled = true; e.__touched = true; e.__anim = null; unfade(e); e.reparent(n); const k = n.getScale().y || 1; e.setLocalPosition(...(a[2] || [0, 0, 0])); e.setLocalEulerAngles(...(a[3] || [0, 0, 0])); e.setLocalScale(1 / k, 1 / k, 1 / k); break; }   // ['attach', prop, 'other/joint', [x,y,z] in the joint's space, rot?]: rides along until put, hop, hold or reset
       case 'hop': hop(a[0], a[1], a[2] || 3, a[3] || 1200, a[4], now, a[5]); break;       // ['hop', prop, place, hops, ms, rot?, height?]
       case 'fx': if (!now) { world.starFx(a[0]); } break;
-      case 'delay': if (now) run(a[1], true); else later(a[0], () => run(a[1])); break;
-      case 'focus': world.camera.focus(a[0], now); break;
+      case 'delay': if (now) run(a[1], true); else { const w = { at: performance.now() + a[0], cmd: a[1] }; waiting.push(w); later(a[0], () => { const i = waiting.indexOf(w); if (i >= 0) waiting.splice(i, 1); run(a[1]); }); } break;
+      case 'focus': world.camera.focus(a[0], now && !onward); break;
       case 'call': script.calls?.[a[0]]?.({ run, later, cast, world, now }, ...a.slice(1)); break;
       default: console.error('UNKNOWN_OP', op);
     }
@@ -147,9 +151,9 @@ export function createChoreo({ app, world, cast, script }) {
   script.scenes.forEach((sc, s) => sc.beats.forEach((b, i) => {
     actions[b.action] = () => {
       clearTimers(); const mine = pend && pend.beat === b ? pend : null;
-      const plen = last ? script.scenes[last.s].beats.length : 0, natural = !forced && last && ((s === last.s && i === last.i + 1) || (s === last.s + 1 && i === 0 && last.i === plen - 1)); forced = false;
+      const plen = last ? script.scenes[last.s].beats.length : 0, natural = !forced && last && ((s === last.s && i === last.i + 1) || (s === last.s + 1 && i === 0 && last.i === plen - 1)); forced = false; onward = natural; flush(natural);
       // moved on without finishing the last activity: put its result in place so the story still makes sense
-      if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); }
+      if (natural && last) { const pb = script.scenes[last.s].beats[last.i], it = pb.interactive; if (it && !it.__done) for (const c of [...(it.do || []), ...(it.onDone || [])]) if (!['walk', 'emit', 'fx'].includes(c[0])) run(c, true); } onward = false;
       last = { s, i }; pend = mine;
       if (!natural) {
         enterScene(s, true); for (let j = 0; j < i; j++) { const pb = sc.beats[j]; const it = pb.interactive, laid = ((it?.kind || it?.type) === 'drag' ? it.items.filter((m) => !m.sai) : []).flatMap((m) => [['put', m.prop, m.to, m.rot, 0], ...(m.do || [])]);   // what the child laid in its place stays there

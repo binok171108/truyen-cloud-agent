@@ -1,0 +1,486 @@
+{
+ "chapter": "cothe-ch29",
+ "title": "Chương 29: Đại Tiệc Hồi Phục",
+ "lines": [
+  {
+   "id": "cothe-ch29-t1-l1",
+   "goc": "ct29.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới Hồ sao ước. Bên bờ hồ có bàn tiệc dã ngoại, bóng bay đủ màu."
+  },
+  {
+   "id": "cothe-ch29-t1-l2",
+   "goc": "ct29.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Chào cả nhà! Hôm nay mình mở tiệc mừng Minh khoẻ lại nhé!"
+  },
+  {
+   "id": "cothe-ch29-t1-l3",
+   "goc": "ct29.t1.l3",
+   "scene": "s1",
+   "voice": "dom",
+   "speaker": "Đốm",
+   "text": "Bụi tiên ơi! Tớ rắc hoa lên bàn tiệc cho thật đẹp nè!"
+  },
+  {
+   "id": "cothe-ch29-t1-l4",
+   "goc": "ct29.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh kể chuyện hôm qua áo ướt đẫm mồ hôi. Bạn ấy cười to, cười mãi."
+  },
+  {
+   "id": "cothe-ch29-t1-l5",
+   "goc": "ct29.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tớ khoẻ re rồi! Các cậu vào chào cơ thể tớ một vòng nhé!"
+  },
+  {
+   "id": "cothe-ch29-t1-l6",
+   "goc": "ct29.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chuyến cuối đây! Én ơi, cậu đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch29-t1-l7",
+   "goc": "ct29.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai chạy tới, run run xin đi cùng. Bé Lợi Khuẩn trên vai Cốm vẫy râu rối rít."
+  },
+  {
+   "id": "cothe-ch29-t1-c1",
+   "goc": "ct29.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bóng bay nhảy múa kìa!"
+  },
+  {
+   "id": "cothe-ch29-t1-c2",
+   "goc": "ct29.t1.c2",
+   "scene": "s1",
+   "voice": "dom",
+   "speaker": "Đốm",
+   "text": "Bụi tiên lấp lánh nè!"
+  },
+  {
+   "id": "cothe-ch29-t1-c3",
+   "goc": "ct29.t1.c3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ khoẻ re rồi!"
+  },
+  {
+   "id": "cothe-ch29-t2-l1",
+   "goc": "ct29.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu Hạt Đậu bay một vòng qua cơ thể. Trạm đầu tiên là trái tim, đang đập thình thịch."
+  },
+  {
+   "id": "cothe-ch29-t2-l2",
+   "goc": "ct29.t2.l2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Trong này hơi tối… Tớ run run, nhưng tớ vẫn đi!"
+  },
+  {
+   "id": "cothe-ch29-t2-l3",
+   "goc": "ct29.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khoai ơi, đừng sợ! Tớ sáng hơn cả đèn pin nè!"
+  },
+  {
+   "id": "cothe-ch29-t2-l4",
+   "goc": "ct29.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tim bơm máu đi khắp người. Phổi đưa ôxi vào máu, rồi tim chở ôxi đi."
+  },
+  {
+   "id": "cothe-ch29-t2-l5",
+   "goc": "ct29.t2.l5",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tim với phổi là đôi bạn thân! Một bên bơm, một bên thở!"
+  },
+  {
+   "id": "cothe-ch29-t2-l6",
+   "goc": "ct29.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào trái tim! Chào lá phổi! Cảm ơn các cậu làm việc chăm chỉ!"
+  },
+  {
+   "id": "cothe-ch29-t2-c1",
+   "goc": "ct29.t2.c1",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ dũng cảm lắm đó!"
+  },
+  {
+   "id": "cothe-ch29-t2-c2",
+   "goc": "ct29.t2.c2",
+   "scene": "s2",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Tim đập vui ghê!"
+  },
+  {
+   "id": "cothe-ch29-t2-c3",
+   "goc": "ct29.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ soi đường cho cả đội!"
+  },
+  {
+   "id": "cothe-ch29-t3-l1",
+   "goc": "ct29.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu tới nhà máy ruột già. Họ hàng nhà Bé Lợi Khuẩn ùa ra, râu vẫy rối rít."
+  },
+  {
+   "id": "cothe-ch29-t3-l2",
+   "goc": "ct29.t3.l2",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Chào cả nhà! Tớ về thăm đây!"
+  },
+  {
+   "id": "cothe-ch29-t3-l3",
+   "goc": "ct29.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ruột non hút chất bổ, ruột già hút nước. Các bạn lợi khuẩn giúp bụng khoẻ."
+  },
+  {
+   "id": "cothe-ch29-t3-l4",
+   "goc": "ct29.t3.l4",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ở đây vui ghê! Tớ hết run rồi nè!"
+  },
+  {
+   "id": "cothe-ch29-t3-l5",
+   "goc": "ct29.t3.l5",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Cả nhà ơi, tớ đi phiêu lưu với Cốm tiếp nhé! Hí hí!"
+  },
+  {
+   "id": "cothe-ch29-t3-l6",
+   "goc": "ct29.t3.l6",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tạm biệt các bạn lợi khuẩn! Minh sẽ ăn thật nhiều rau!"
+  },
+  {
+   "id": "cothe-ch29-t3-c1",
+   "goc": "ct29.t3.c1",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Đó là chú của tớ!"
+  },
+  {
+   "id": "cothe-ch29-t3-c2",
+   "goc": "ct29.t3.c2",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Còn đây là em họ tớ!"
+  },
+  {
+   "id": "cothe-ch29-t3-c3",
+   "goc": "ct29.t3.c3",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Hết run rồi nè!"
+  },
+  {
+   "id": "cothe-ch29-t4-l1",
+   "goc": "ct29.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trạm cuối là trung tâm chỉ huy. Não nhấp nháy như bầu trời đầy sao."
+  },
+  {
+   "id": "cothe-ch29-t4-l2",
+   "goc": "ct29.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não chỉ huy mọi việc. Tim, phổi, ruột, xương, cơ đều nghe não báo tin."
+  },
+  {
+   "id": "cothe-ch29-t4-l3",
+   "goc": "ct29.t4.l3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cổng ra đang đóng! Phải trả lời đúng câu đố ôn bài mới mở!"
+  },
+  {
+   "id": "cothe-ch29-t4-l4",
+   "goc": "ct29.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử nhé! Răng, tim, phổi, rửa tay, giấc ngủ… tụi mình nhớ hết!"
+  },
+  {
+   "id": "cothe-ch29-t4-l5",
+   "goc": "ct29.t4.l5",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tớ cười to quá, thở ra phù phù nè!"
+  },
+  {
+   "id": "cothe-ch29-t4-l6",
+   "goc": "ct29.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cổng mở. Tàu bay xuống lá phổi, chờ hơi thở ra của Minh."
+  },
+  {
+   "id": "cothe-ch29-t4-l7",
+   "goc": "ct29.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả đội ơi, ra ngoài, chỗ rộng, mới bật đèn cam nhé!"
+  },
+  {
+   "id": "cothe-ch29-t4-c1",
+   "goc": "ct29.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hơi thở ra sắp tới rồi!"
+  },
+  {
+   "id": "cothe-ch29-t4-c2",
+   "goc": "ct29.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ cười đau cả bụng!"
+  },
+  {
+   "id": "cothe-ch29-t4-c3",
+   "goc": "ct29.t4.c3",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Câu đố dễ ợt!"
+  },
+  {
+   "id": "cothe-ch29-t5-l1",
+   "goc": "ct29.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phù! Hơi thở ra đưa tàu bay ra, đáp xuống bãi cỏ. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại."
+  },
+  {
+   "id": "cothe-ch29-t5-l2",
+   "goc": "ct29.t5.l2",
+   "scene": "s5",
+   "voice": "dom",
+   "speaker": "Đốm",
+   "text": "Bụi tiên ơi! Các cậu về rồi! Bánh vẫn còn nguyên nè!"
+  },
+  {
+   "id": "cothe-ch29-t5-l3",
+   "goc": "ct29.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cảm ơn các cậu! Tớ sẽ chăm cơ thể tớ mỗi ngày."
+  },
+  {
+   "id": "cothe-ch29-t5-l4",
+   "goc": "ct29.t5.l4",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Mọi người ơi, nâng cốc nước lọc mừng Minh nào!"
+  },
+  {
+   "id": "cothe-ch29-t5-l5",
+   "goc": "ct29.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Mọi bộ phận cùng làm việc."
+  },
+  {
+   "id": "cothe-ch29-t5-l6",
+   "goc": "ct29.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía biển Mỹ Khê."
+  },
+  {
+   "id": "cothe-ch29-q1-cauHoi",
+   "goc": "ct29.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơ thể khoẻ khi nào?"
+  },
+  {
+   "id": "cothe-ch29-q1-khen",
+   "goc": "ct29.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cả đội cùng làm việc."
+  },
+  {
+   "id": "cothe-ch29-q1-goiY",
+   "goc": "ct29.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch29-q1-lc1",
+   "goc": "ct29.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mọi bộ phận cùng làm"
+  },
+  {
+   "id": "cothe-ch29-q1-lc2",
+   "goc": "ct29.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ tim làm"
+  },
+  {
+   "id": "cothe-ch29-q1-lc3",
+   "goc": "ct29.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ não làm"
+  },
+  {
+   "id": "cothe-ch29-q2-cauHoi",
+   "goc": "ct29.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phổi đưa gì vào máu?"
+  },
+  {
+   "id": "cothe-ch29-q2-khen",
+   "goc": "ct29.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Phổi lấy ôxi cho máu."
+  },
+  {
+   "id": "cothe-ch29-q2-goiY",
+   "goc": "ct29.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tim với phổi là đôi bạn."
+  },
+  {
+   "id": "cothe-ch29-q2-lc1",
+   "goc": "ct29.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ôxi"
+  },
+  {
+   "id": "cothe-ch29-q2-lc2",
+   "goc": "ct29.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơm"
+  },
+  {
+   "id": "cothe-ch29-q2-lc3",
+   "goc": "ct29.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước ngọt"
+  },
+  {
+   "id": "cothe-ch29-ket",
+   "goc": "ct29.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Đại tiệc!"
+  },
+  {
+   "id": "cothe-ch29-t5-c1",
+   "goc": "ct29.t5.c1",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bánh còn nguyên, ăn thôi!"
+  },
+  {
+   "id": "cothe-ch29-t5-c2",
+   "goc": "ct29.t5.c2",
+   "scene": "s5",
+   "voice": "dom",
+   "speaker": "Đốm",
+   "text": "Bụi tiên ơi, vui quá!"
+  },
+  {
+   "id": "cothe-ch29-t5-c3",
+   "goc": "ct29.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cả cơ thể cùng làm việc!"
+  }
+ ]
+}

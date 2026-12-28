@@ -1,0 +1,526 @@
+{
+ "chapter": "cothe-ch01",
+ "title": "Chương 1: Lệnh Thu Nhỏ",
+ "lines": [
+  {
+   "id": "cothe-ch01-t1-l1",
+   "goc": "ct01.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Bảy, Cốm và Sao Ước sang chơi nhà Minh. Minh đang ngồi trên hiên, hai tay ôm bụng."
+  },
+  {
+   "id": "cothe-ch01-t1-l2",
+   "goc": "ct01.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trưa nay Minh ăn liền ba que kem và uống hai lon nước ngọt."
+  },
+  {
+   "id": "cothe-ch01-t1-l3",
+   "goc": "ct01.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, bụng tớ kêu ục ục. Mẹ tớ cho tớ uống nước ấm rồi, bảo tớ nằm nghỉ."
+  },
+  {
+   "id": "cothe-ch01-t1-l4",
+   "goc": "ct01.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Minh ơi, trong bụng cậu đang có chuyện gì vậy nhỉ?"
+  },
+  {
+   "id": "cothe-ch01-t1-l5",
+   "goc": "ct01.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ước gì mình nhìn được vào bên trong cơ thể!"
+  },
+  {
+   "id": "cothe-ch01-t1-l6",
+   "goc": "ct01.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, có cách đấy! Để tớ mở Hộp Ngày Mai nhé."
+  },
+  {
+   "id": "cothe-ch01-t1-c1",
+   "goc": "ct01.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lần sau tớ ăn một que kem thôi!"
+  },
+  {
+   "id": "cothe-ch01-t1-c2",
+   "goc": "ct01.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chiếc gối êm cho Minh nằm nghỉ."
+  },
+  {
+   "id": "cothe-ch01-t1-c3",
+   "goc": "ct01.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bụng ơi, đừng kêu nữa nhé!"
+  },
+  {
+   "id": "cothe-ch01-t2-l1",
+   "goc": "ct01.t2.l1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đèn Mầm Tí Hon đây!"
+  },
+  {
+   "id": "cothe-ch01-t2-l2",
+   "goc": "ct01.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chiếu đầu xanh thì mọi thứ nhỏ lại, bé bằng hạt bụi. Chiếu đầu cam thì trở lại như cũ."
+  },
+  {
+   "id": "cothe-ch01-t2-l3",
+   "goc": "ct01.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhỏ bằng hạt bụi á? Lịch Nhỏ ơi, tớ vốn đã nhỏ xíu rồi mà!"
+  },
+  {
+   "id": "cothe-ch01-t2-l4",
+   "goc": "ct01.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm bật cười. Minh cũng cười, quên cả đau bụng."
+  },
+  {
+   "id": "cothe-ch01-t2-l5",
+   "goc": "ct01.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ơi, cho tụi tớ vào xem bụng cậu nhé? Bong Bóng Êm sẽ bọc tàu, cậu không thấy đau đâu."
+  },
+  {
+   "id": "cothe-ch01-t2-l6",
+   "goc": "ct01.t2.l6",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Lịch Nhỏ! Tớ đồng ý. Các cậu xem giúp tớ nhé."
+  },
+  {
+   "id": "cothe-ch01-t2-l7",
+   "goc": "ct01.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn vào xem người bạn, mình phải hỏi bạn trước. Minh đã gật đầu."
+  },
+  {
+   "id": "cothe-ch01-t2-c1",
+   "goc": "ct01.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đầu xanh thu nhỏ, đầu cam phóng to!"
+  },
+  {
+   "id": "cothe-ch01-t2-c2",
+   "goc": "ct01.t2.c2",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ cho phép các cậu vào đó!"
+  },
+  {
+   "id": "cothe-ch01-t2-c3",
+   "goc": "ct01.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ sẽ soi đường cho cả đội!"
+  },
+  {
+   "id": "cothe-ch01-t3-l1",
+   "goc": "ct01.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ lấy ra một chiếc tàu nhỏ màu xanh, tròn như hạt đậu."
+  },
+  {
+   "id": "cothe-ch01-t3-l2",
+   "goc": "ct01.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là Tàu Hạt Đậu. Cốm ơi, cậu làm thuyền trưởng nhé!"
+  },
+  {
+   "id": "cothe-ch01-t3-l3",
+   "goc": "ct01.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ làm thuyền trưởng á? Hay quá! Mình lắp tàu thôi!"
+  },
+  {
+   "id": "cothe-ch01-t3-l4",
+   "goc": "ct01.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lắp cửa kính tròn, chân vịt và đèn pha. Sao Ước thổi Bong Bóng Êm bọc quanh tàu."
+  },
+  {
+   "id": "cothe-ch01-t3-l5",
+   "goc": "ct01.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, bong bóng lấp lánh cầu vồng kìa! Tàu đẹp quá!"
+  },
+  {
+   "id": "cothe-ch01-t3-l6",
+   "goc": "ct01.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mọi người đứng sát vào tàu nhé. Tớ chiếu đầu xanh đây!"
+  },
+  {
+   "id": "cothe-ch01-t3-l7",
+   "goc": "ct01.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vù! Ánh sáng xanh trùm lên cả đội. Cốm thấy mọi thứ quanh mình to dần, to dần."
+  },
+  {
+   "id": "cothe-ch01-t3-c1",
+   "goc": "ct01.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu của tớ có ba cửa kính tròn!"
+  },
+  {
+   "id": "cothe-ch01-t3-c2",
+   "goc": "ct01.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bong Bóng Êm mềm như bông!"
+  },
+  {
+   "id": "cothe-ch01-t3-c3",
+   "goc": "ct01.t3.c3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chỉ chiếu đèn cam ở chỗ rộng thôi!"
+  },
+  {
+   "id": "cothe-ch01-t4-l1",
+   "goc": "ct01.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả đội nhỏ lại, bé bằng hạt bụi. Ngọn cỏ sân nhà Minh cao như những cây tre."
+  },
+  {
+   "id": "cothe-ch01-t4-l2",
+   "goc": "ct01.t4.l2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, giọt sương trên lá to như quả bóng kìa!"
+  },
+  {
+   "id": "cothe-ch01-t4-l3",
+   "goc": "ct01.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một chú kiến đi ngang qua. Với cả đội lúc này, chú to như một con voi."
+  },
+  {
+   "id": "cothe-ch01-t4-l4",
+   "goc": "ct01.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào bạn kiến! Bạn đi cẩn thận nhé!"
+  },
+  {
+   "id": "cothe-ch01-t4-l5",
+   "goc": "ct01.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng lúc đó, Minh ngáp một cái thật to. Tàu Hạt Đậu bay vút vào miệng bạn ấy."
+  },
+  {
+   "id": "cothe-ch01-t4-l6",
+   "goc": "ct01.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đây là chuyện tưởng tượng. Nhưng mọi điều bên trong cơ thể là thật."
+  },
+  {
+   "id": "cothe-ch01-t4-l7",
+   "goc": "ct01.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chỉ tàu phép của tớ mới vào được. Các bạn nhỏ thật không bỏ đồ vật nhỏ vào miệng, mũi hay tai nhé!"
+  },
+  {
+   "id": "cothe-ch01-t4-c1",
+   "goc": "ct01.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kiến khoẻ ghê, khiêng được mẩu bánh to!"
+  },
+  {
+   "id": "cothe-ch01-t4-c2",
+   "goc": "ct01.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giọt sương soi thấy mặt tớ nè!"
+  },
+  {
+   "id": "cothe-ch01-t4-c3",
+   "goc": "ct01.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tàu đã sẵn sàng bay rồi!"
+  },
+  {
+   "id": "cothe-ch01-t5-l1",
+   "goc": "ct01.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong miệng Minh tối om. Sao Ước toả sáng, soi đường cho cả đội."
+  },
+  {
+   "id": "cothe-ch01-t5-l2",
+   "goc": "ct01.t5.l2",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, ở đây ấm và ướt quá! Đây là đâu vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch01-t5-l3",
+   "goc": "ct01.t5.l3",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình đang ở trong miệng Minh. Cơ thể Minh giống một thành phố lớn."
+  },
+  {
+   "id": "cothe-ch01-t5-l4",
+   "goc": "ct01.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thành phố ấy có hàng nghìn tỉ tế bào. Mỗi tế bào như một ngôi nhà nhỏ xíu."
+  },
+  {
+   "id": "cothe-ch01-t5-l5",
+   "goc": "ct01.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhiều ngôi nhà giống nhau họp lại thì thành gì hả Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch01-t5-l6",
+   "goc": "ct01.t5.l6",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thành một cơ quan, như dạ dày hay trái tim. Giống nhiều nhà họp thành một khu phố đó, Cốm!"
+  },
+  {
+   "id": "cothe-ch01-t5-l7",
+   "goc": "ct01.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Minh, đáp xuống sân."
+  },
+  {
+   "id": "cothe-ch01-t5-l8",
+   "goc": "ct01.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại, đứng giữa sân."
+  },
+  {
+   "id": "cothe-ch01-t5-l9",
+   "goc": "ct01.t5.l9",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Cơ thể mình có rất nhiều tế bào."
+  },
+  {
+   "id": "cothe-ch01-t5-l10",
+   "goc": "ct01.t5.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Én."
+  },
+  {
+   "id": "cothe-ch01-q1-cauHoi",
+   "goc": "ct01.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơ thể em được làm từ gì?"
+  },
+  {
+   "id": "cothe-ch01-q1-khen",
+   "goc": "ct01.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cơ thể có hàng nghìn tỉ tế bào."
+  },
+  {
+   "id": "cothe-ch01-q1-goiY",
+   "goc": "ct01.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ nói mỗi tế bào giống gì?"
+  },
+  {
+   "id": "cothe-ch01-q1-lc1",
+   "goc": "ct01.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rất nhiều tế bào"
+  },
+  {
+   "id": "cothe-ch01-q1-lc2",
+   "goc": "ct01.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đá nhỏ"
+  },
+  {
+   "id": "cothe-ch01-q1-lc3",
+   "goc": "ct01.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông gòn"
+  },
+  {
+   "id": "cothe-ch01-q2-cauHoi",
+   "goc": "ct01.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn xem người bạn, mình phải làm gì?"
+  },
+  {
+   "id": "cothe-ch01-q2-khen",
+   "goc": "ct01.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Mình luôn hỏi ý bạn trước."
+  },
+  {
+   "id": "cothe-ch01-q2-goiY",
+   "goc": "ct01.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ đã hỏi Minh điều gì?"
+  },
+  {
+   "id": "cothe-ch01-q2-lc1",
+   "goc": "ct01.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi bạn trước"
+  },
+  {
+   "id": "cothe-ch01-q2-lc2",
+   "goc": "ct01.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cứ làm luôn"
+  },
+  {
+   "id": "cothe-ch01-q2-lc3",
+   "goc": "ct01.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu bạn"
+  },
+  {
+   "id": "cothe-ch01-ket",
+   "goc": "ct01.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Cái miệng!"
+  },
+  {
+   "id": "cothe-ch01-t5-c1",
+   "goc": "ct01.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mỗi tế bào là một ngôi nhà nhỏ!"
+  },
+  {
+   "id": "cothe-ch01-t5-c2",
+   "goc": "ct01.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một chuyến đi dài đúng một giờ!"
+  },
+  {
+   "id": "cothe-ch01-t5-c3",
+   "goc": "ct01.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ sáng như cây đèn nhỏ!"
+  }
+ ]
+}

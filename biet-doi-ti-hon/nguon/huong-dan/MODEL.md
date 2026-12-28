@@ -1,0 +1,59 @@
+# Model: dùng lại, chỉnh, hay làm mới
+Cập nhật 28/12/2026. Viết tắt `KBCN` `VET` `BEP` `GAU` `REPO` `CC` giải thích ở đầu `CHUNG.md`.
+
+Ảnh xem nhanh: `MODEL-DUNG-LAI.jpg` cạnh file này. Xem model bất kỳ mà không cần Blender:
+```bash
+python3 -I CC/soi-glb.py /tmp/xem.jpg 5 360 300 20 0 REPO/KBCN/nhan-vat/com.glb=Cốm REPO/KBCN/nhan-vat/ti.glb=Tí
+```
+(số cột, cỡ ô cao, cỡ ô rộng, góc xoay theo độ, 0 = phóng mỗi mẫu vừa ô)
+
+## Dùng ngay
+| Nhóm | Ở đâu |
+|---|---|
+| Cốm, Sao Ước, Bác Cú, Bác Tanaka, Robot Bin | `KBCN/nhan-vat/{com,sao,baccu,tanaka,bin}.glb` |
+| Ba, Mẹ của Cốm | `KBCN/nhan-vat/{ba,me}.glb`, bản Boss duyệt 28/12, có trên `main` từ commit `823b9d1`. Tay ôm đồ, reo, vỗ tay của Ba, Mẹ cần `shared/nguoilon.js`, khung mới đã lấy sẵn. Không dùng `GAU/nguon/ch40/models/cast/bo.glb`, đó là mẫu cũ |
+| **Gia đình Dẻo**: Dẻo, Dẻo em, Bé Dẻo | mẫu gốc `truyen-cu/nhan-vat/{deo,deo-em,be-deo}.glb`, mặt ở `truyen-cu/nhan-vat/mat-deo/`. Boss dặn 28/12: "Gia đình dẻo ko nặn lại nhé". Cách đưa vào khung ở ngay dưới bảng |
+| Bạn thay cho nhân vật hãng khác | `KBCN/nhan-vat/{ti,may,bap,nhim,en,khoai,nep,dau,na,ngo,lichnho}.glb` |
+| Vai phụ | `KBCN/nhan-vat/{bacu,khach1,khach2,covi,mot}.glb` |
+| Con vật có khớp | `KBCN/nhan-vat/{gacon,khi,nghe,kien}.glb`; các loài khác ở `VET/nguon/ch*/models/props/` (ếch, ong, voi, cá heo, hươu, cú, ngỗng, gấu…) |
+| Người lớn | khoảng 130 mẫu ở `{GAU,BEP,VET}/nguon/ch*/models/cast/`. Mượn dáng, đặt tên khác. Không lấy nhà phát minh có thật làm vai khác |
+| Cây, hoa, thú nhỏ trang trí | `KBCN/nguon/shared/models/set/{garden,summer,winter}.glb`, đặt bằng `tools/autodress.mjs` |
+| Đồ vật | hơn 2.000 món ở `*/nguon/ch*/models/props/`. Xem bằng `soi-glb.py` trước khi nặn món mới |
+| Ảnh vân bề mặt | `KBCN/nguon/shared/tex/*.webp` |
+
+Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương) hoặc `chNN/models/cast|props/` (một chương). Mẫu trong repo đã nén, không nén lần nữa.
+
+**Gia đình Dẻo, giữ nguyên hình dáng, màu, nét mặt.** `CC/tao-bo-khung.py` tự làm khi truyện có vai này (06, 07, 08, 09). Khung khác thì:
+```bash
+python3 -I CC/nen-deo.py REPO /home/user/book      # ra shared/models/cast/v2/{deo,deoem,bedeo}.glb và mat-deo/*.webp
+cp CC/deo.js /home/user/book/shared/deo.js         # rồi gọi giaDinhDeo(all, elapsed, h) ngay sau grownUps(...) trong shared/crowd.js
+```
+- Đã kiểm: đủ 9 khớp đúng tên, mọi phần lưới gắn đúng khớp thân, đầu, tay, chân nên đi và làm tư thế được. `nen-deo.py` chỉ đổi cách ghi số: 465, 532, 537 KB còn 282, 322, 325 KB; hình trước và sau giống nhau, ảnh mặt giữ từng điểm ảnh.
+- **Đừng chạy `quantize.py`** cho ba mẫu này: lệnh đó bỏ ảnh trong file, mất mặt.
+- Mặt là một mảnh ảnh trong suốt, khớp `mouth`, `eyes` không kéo được. `shared/deo.js` thay ảnh khi nói, chớp mắt, reo, ngạc nhiên.
+- Tay chân giãn dài bằng lệnh kịch bản `['gian', 'deo', { tay: 1.6, chan: 1.4 }]`. Bàn tay cũng dài theo, nên giữ dưới 1,8.
+- Cao trong truyện: Dẻo 0,84 m, Bé Dẻo 0,70, Dẻo em 0,50 (Cốm 0,82).
+- `qa/glb-mesh-qa.mjs` báo `PRIM_AREA_EXCEEDED` vì dáng Dẻo tròn đều. Bỏ qua, đó là thiết kế gốc. Cổng kit không chạy lệnh này.
+- Chưa thấy trên trình duyệt: chương đầu có Dẻo phải soi mặt, chớp mắt, giãn tay ở `look.sh` và `play.mjs`.
+
+## Dùng được nhưng phải chỉnh
+- Đồ của `GAU` ch01, ch02: đẹp nhưng quá nặng, phải giảm tam giác.
+- Hàm dựng cảnh trong `ch*/src/world.py`: chép hàm (cây, dù, quầy), không chép cả khu cảnh.
+- Đồ có chữ hoặc mặt người: đọc kỹ chữ, xem có hợp truyện không.
+
+## Làm lại cho hợp kiểu mới
+- Ông Rùa, Bé Sao, Cô giáo, Kính Lúp. Mẫu ở `truyen-cu/nhan-vat/` chỉ để nhìn dáng.
+- Trừ gia đình Dẻo, mọi mẫu khác trong `truyen-cu/nhan-vat/` và `*/nguon/models/cast/` là kiểu cũ. Đừng dùng.
+- Nhân vật bay hoặc không có chân (mây, sao, bút): vẫn dùng tên khớp trên, thiếu chân được. Khai thêm `{ hover: true, yHover: 1.2 }`. Mẫu ở `KBCN/nguon/tools/blender/`: `sao` trong `cast_main.py`, `butlong` trong `cast_cn.py`.
+- Vai chưa có mẫu nào (Bé Lợi Khuẩn, Sâu Răng, Cô Tiên…): làm mới.
+
+Cách nặn: bạn thú xem `KBCN/nguon/tools/blender/cast_ban.py`, người lớn `people2.py`, con vật `VET/nguon/tools/blender/beast.py`, đồ vật `claylib.py`.
+```bash
+bpy311 tools/blender/cast_ban.py -- /tmp/ra ti,may      # xuất hai bạn mẫu ra /tmp/ra
+```
+Đạt khi: đủ 9 khớp `root spine head armA armB legA legB mouth eyes`, 5 đến 9 nghìn tam giác, 150 đến 330 KB, màu là ảnh WebP trong file, thử đủ tư thế không lộ khe, không che mắt.
+
+## Không được dùng, vẽ lại hay sửa
+Nhân vật của hãng khác: Doraemon, Nobita, Shizuka, Jaian, Suneo, Peppa, George, Gabby, Pandy, Cakey, Carlita, CatRat, Pillow Cat, Baby Box, DJ Catnip, Kitty Fairy. Lý do và cách thay ở `CHUYEN-TRUYEN-CU.md` mục 6.
+- **Doozie, Pixie Pup, Puggie Paws** đang có trong bốn truyện đã xong, nhưng Doozie và Puggie Paws là nhân vật của phim Doozie's Doghouse (DreamWorks). Pixie Pup có thể cũng vậy, chưa xác nhận. Đừng đưa vào truyện mới. Gặp trong truyện cũ thì liệt kê câu và hỏi Boss một lần.
+- Tránh thêm: gạch nhựa ở `GAU` ch21 (giống LEGO), thẻ có hình Puggie ở `KBCN` ch24, ch27.

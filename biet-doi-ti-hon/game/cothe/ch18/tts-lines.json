@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch18",
+ "title": "Chương 18: Đường Hầm Âm Thanh",
+ "lines": [
+  {
+   "id": "cothe-ch18-t1-l1",
+   "goc": "ct18.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay lên Đảo Âm Nhạc của Nhà Gió, đậu cạnh cái loa to."
+  },
+  {
+   "id": "cothe-ch18-t1-l2",
+   "goc": "ct18.t1.l2",
+   "scene": "s1",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Chào Cốm! Hội diễn Đảo Âm Nhạc bắt đầu rồi! Ca sĩ mở màn là Bắp!"
+  },
+  {
+   "id": "cothe-ch18-t1-l3",
+   "goc": "ct18.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp vặn loa to hết cỡ. Minh đứng sát ngay bên loa, vỗ tay theo nhịp."
+  },
+  {
+   "id": "cothe-ch18-t1-l4",
+   "goc": "ct18.t1.l4",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Nghe đây các cậu! Tớ là ca sĩ hay nhất! La la la la!"
+  },
+  {
+   "id": "cothe-ch18-t1-l5",
+   "goc": "ct18.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tai tớ cứ ù ù. Cậu nói gì tớ nghe không rõ!"
+  },
+  {
+   "id": "cothe-ch18-t1-l6",
+   "goc": "ct18.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem tai của Minh nhé! Sáo đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch18-t1-l7",
+   "goc": "ct18.t1.l7",
+   "scene": "s1",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Tớ mê âm thanh nhất. Đi thôi!"
+  },
+  {
+   "id": "cothe-ch18-t1-c1",
+   "goc": "ct18.t1.c1",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Loa của tớ to nhất đảo!"
+  },
+  {
+   "id": "cothe-ch18-t1-c2",
+   "goc": "ct18.t1.c2",
+   "scene": "s1",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Nhảy theo nhịp nào!"
+  },
+  {
+   "id": "cothe-ch18-t1-c3",
+   "goc": "ct18.t1.c3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tai tớ ù ù rồi…"
+  },
+  {
+   "id": "cothe-ch18-t2-l1",
+   "goc": "ct18.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu xanh. Minh há miệng ngạc nhiên, tàu vù vào, theo một ống nhỏ từ cổ họng lên tai."
+  },
+  {
+   "id": "cothe-ch18-t2-l2",
+   "goc": "ct18.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, mình đang ở trong tai. Âm thanh là rung động, chạy trong không khí vào tai."
+  },
+  {
+   "id": "cothe-ch18-t2-l3",
+   "goc": "ct18.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tấm da căng tròn kia rung bần bật như mặt trống kìa!"
+  },
+  {
+   "id": "cothe-ch18-t2-l4",
+   "goc": "ct18.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là màng nhĩ. Âm thanh gõ vào, màng nhĩ rung theo, như mặt trống được đánh."
+  },
+  {
+   "id": "cothe-ch18-t2-l5",
+   "goc": "ct18.t2.l5",
+   "scene": "s2",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Bùm, chát, bùm, chát! Màng nhĩ nhảy theo nhạc kìa, Cốm!"
+  },
+  {
+   "id": "cothe-ch18-t2-c1",
+   "goc": "ct18.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Màng nhĩ rung như mặt trống!"
+  },
+  {
+   "id": "cothe-ch18-t2-c2",
+   "goc": "ct18.t2.c2",
+   "scene": "s2",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Bùm chát!"
+  },
+  {
+   "id": "cothe-ch18-t2-c3",
+   "goc": "ct18.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu êm ru trong tai."
+  },
+  {
+   "id": "cothe-ch18-t3-l1",
+   "goc": "ct18.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Màng nhĩ rung, rồi tai gửi tin nhắn lên não, nhanh như chớp."
+  },
+  {
+   "id": "cothe-ch18-t3-l2",
+   "goc": "ct18.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não nhận tin, thế là Minh biết: Bắp đang hát! Tai giúp mình nghe đó, Cốm."
+  },
+  {
+   "id": "cothe-ch18-t3-l3",
+   "goc": "ct18.t3.l3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hay ghê! Tai nghe được cả tiếng chim hót lẫn tiếng mẹ gọi!"
+  },
+  {
+   "id": "cothe-ch18-t3-l4",
+   "goc": "ct18.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng loa ngoài kia gầm lên to hết cỡ. Màng nhĩ rung bần bật, không ngừng."
+  },
+  {
+   "id": "cothe-ch18-t3-l5",
+   "goc": "ct18.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tiếng quá to làm tai ù, nghe không rõ. Đó là tai đang kêu mệt."
+  },
+  {
+   "id": "cothe-ch18-t3-l6",
+   "goc": "ct18.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tiếng quá to, nghe quá lâu, nhiều lần, làm tai hỏng dần. Tai hỏng thì không lành lại được."
+  },
+  {
+   "id": "cothe-ch18-t3-l7",
+   "goc": "ct18.t3.l7",
+   "scene": "s3",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Ôi không! Tớ mê nhạc, nhưng tớ không muốn tai Minh bị hỏng đâu!"
+  },
+  {
+   "id": "cothe-ch18-t3-c1",
+   "goc": "ct18.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tai gửi tin lên não!"
+  },
+  {
+   "id": "cothe-ch18-t3-c2",
+   "goc": "ct18.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Màng nhĩ rung theo tiếng hát."
+  },
+  {
+   "id": "cothe-ch18-t3-c3",
+   "goc": "ct18.t3.c3",
+   "scene": "s3",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Nhạc hay phải vừa tai!"
+  },
+  {
+   "id": "cothe-ch18-t4-l1",
+   "goc": "ct18.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu lùi xa loa ra nhé! Nhờ Bắp vặn nhỏ loa lại!"
+  },
+  {
+   "id": "cothe-ch18-t4-l2",
+   "goc": "ct18.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ lùi xa rồi. Bắp đang vặn nhỏ loa đây."
+  },
+  {
+   "id": "cothe-ch18-t4-l3",
+   "goc": "ct18.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Màng nhĩ rung nhẹ dần, nhịp nhàng theo tiếng hát vừa tai."
+  },
+  {
+   "id": "cothe-ch18-t4-l4",
+   "goc": "ct18.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tiếng to thì lùi xa, vặn nhỏ. Đừng ngoáy tai nhé. Tai ù mãi hay đau tai thì báo người lớn."
+  },
+  {
+   "id": "cothe-ch18-t4-l5",
+   "goc": "ct18.t4.l5",
+   "scene": "s4",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Nhạc vừa tai mới là nhạc hay!"
+  },
+  {
+   "id": "cothe-ch18-t4-c1",
+   "goc": "ct18.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Màng nhĩ rung nhẹ nhàng rồi!"
+  },
+  {
+   "id": "cothe-ch18-t4-c2",
+   "goc": "ct18.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đứng xa loa rồi nè!"
+  },
+  {
+   "id": "cothe-ch18-t4-c3",
+   "goc": "ct18.t4.c3",
+   "scene": "s4",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Vặn nhỏ mà vẫn vui!"
+  },
+  {
+   "id": "cothe-ch18-t5-l1",
+   "goc": "ct18.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh sàn nhảy."
+  },
+  {
+   "id": "cothe-ch18-t5-l2",
+   "goc": "ct18.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh đứng xa loa một chút, tai hết ù. Bắp vặn loa nhỏ vừa, rồi hát tiếp."
+  },
+  {
+   "id": "cothe-ch18-t5-l3",
+   "goc": "ct18.t5.l3",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Hát nhỏ mà vẫn hay nhất! Đúng không, Sáo?"
+  },
+  {
+   "id": "cothe-ch18-t5-l4",
+   "goc": "ct18.t5.l4",
+   "scene": "s5",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Hay nhất luôn! Cả đảo nhảy theo Bắp nè!"
+  },
+  {
+   "id": "cothe-ch18-t5-l5",
+   "goc": "ct18.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Tiếng to thì lùi xa, vặn nhỏ."
+  },
+  {
+   "id": "cothe-ch18-t5-l6",
+   "goc": "ct18.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía lò bánh trên Đảo Khởi Đầu."
+  },
+  {
+   "id": "cothe-ch18-q1-cauHoi",
+   "goc": "ct18.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gần loa to quá thì làm gì?"
+  },
+  {
+   "id": "cothe-ch18-q1-khen",
+   "goc": "ct18.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Đôi tai cảm ơn em."
+  },
+  {
+   "id": "cothe-ch18-q1-goiY",
+   "goc": "ct18.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch18-q1-lc1",
+   "goc": "ct18.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lùi xa, vặn nhỏ"
+  },
+  {
+   "id": "cothe-ch18-q1-lc2",
+   "goc": "ct18.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lại gần hơn"
+  },
+  {
+   "id": "cothe-ch18-q1-lc3",
+   "goc": "ct18.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hét to hơn"
+  },
+  {
+   "id": "cothe-ch18-q2-cauHoi",
+   "goc": "ct18.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tai giúp mình làm gì?"
+  },
+  {
+   "id": "cothe-ch18-q2-khen",
+   "goc": "ct18.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Tai để nghe."
+  },
+  {
+   "id": "cothe-ch18-q2-goiY",
+   "goc": "ct18.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh nghe Bắp hát."
+  },
+  {
+   "id": "cothe-ch18-q2-lc1",
+   "goc": "ct18.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe âm thanh"
+  },
+  {
+   "id": "cothe-ch18-q2-lc2",
+   "goc": "ct18.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngửi mùi"
+  },
+  {
+   "id": "cothe-ch18-q2-lc3",
+   "goc": "ct18.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếm vị"
+  },
+  {
+   "id": "cothe-ch18-ket",
+   "goc": "ct18.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Đôi tai!"
+  },
+  {
+   "id": "cothe-ch18-t5-c1",
+   "goc": "ct18.t5.c1",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Vặn vừa tai thôi nhé!"
+  },
+  {
+   "id": "cothe-ch18-t5-c2",
+   "goc": "ct18.t5.c2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "La la la, nhỏ mà hay!"
+  },
+  {
+   "id": "cothe-ch18-t5-c3",
+   "goc": "ct18.t5.c3",
+   "scene": "s5",
+   "voice": "saochim",
+   "speaker": "Sáo",
+   "text": "Yo yo! Cả đảo cùng nhảy!"
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "chapter": "cothe-ch12",
+ "title": "Chương 12: Tấm Khiên Làn Da",
+ "lines": [
+  {
+   "id": "cothe-ch12-t1-l1",
+   "goc": "ct12.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay về công viên, đậu bên đường xe đạp. Minh đang đạp xe thật nhanh, không đội mũ bảo hiểm."
+  },
+  {
+   "id": "cothe-ch12-t1-l2",
+   "goc": "ct12.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kít! Bánh xe vấp hòn sỏi. Minh ngã oạch, đầu gối trầy một vệt."
+  },
+  {
+   "id": "cothe-ch12-t1-l3",
+   "goc": "ct12.t1.l3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Minh! Để tớ đỡ cậu dậy. Có đau lắm không?"
+  },
+  {
+   "id": "cothe-ch12-t1-l4",
+   "goc": "ct12.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Hu hu… đầu gối tớ rát quá, Bắp ơi."
+  },
+  {
+   "id": "cothe-ch12-t1-l5",
+   "goc": "ct12.t1.l5",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Mình rửa chỗ trầy bằng nước sạch, rồi báo bố mẹ cậu nhé."
+  },
+  {
+   "id": "cothe-ch12-t1-l6",
+   "goc": "ct12.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem làn da vá vết trầy thế nào nhé! Bắp đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch12-t1-l7",
+   "goc": "ct12.t1.l7",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Đi chứ! Tớ sẽ hát cổ vũ cho làn da của Minh!"
+  },
+  {
+   "id": "cothe-ch12-t1-c1",
+   "goc": "ct12.t1.c1",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Đạp xe nhớ đội mũ bảo hiểm!"
+  },
+  {
+   "id": "cothe-ch12-t1-c2",
+   "goc": "ct12.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lần sau tớ đạp chậm thôi."
+  },
+  {
+   "id": "cothe-ch12-t1-c3",
+   "goc": "ct12.t1.c3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ khoẻ nhất công viên!"
+  },
+  {
+   "id": "cothe-ch12-t2-l1",
+   "goc": "ct12.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu Hạt Đậu đáp xuống ngay dưới chỗ trầy ở đầu gối Minh."
+  },
+  {
+   "id": "cothe-ch12-t2-l2",
+   "goc": "ct12.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là làn da. Da là cơ quan lớn nhất cơ thể, bọc kín mình như một tấm khiên."
+  },
+  {
+   "id": "cothe-ch12-t2-l3",
+   "goc": "ct12.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Da giữ bụi bẩn và vi khuẩn ở bên ngoài, không cho vào trong người."
+  },
+  {
+   "id": "cothe-ch12-t2-l4",
+   "goc": "ct12.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhưng chỗ này tấm khiên bị hở một khe rồi!"
+  },
+  {
+   "id": "cothe-ch12-t2-l5",
+   "goc": "ct12.t2.l5",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Khe hở thì vi khuẩn chui vào mất! Phải vá ngay!"
+  },
+  {
+   "id": "cothe-ch12-t2-c1",
+   "goc": "ct12.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Da bọc kín mình như tấm khiên!"
+  },
+  {
+   "id": "cothe-ch12-t2-c2",
+   "goc": "ct12.t2.c2",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Vá ngay! Vá ngay!"
+  },
+  {
+   "id": "cothe-ch12-t2-c3",
+   "goc": "ct12.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu dưới chỗ trầy."
+  },
+  {
+   "id": "cothe-ch12-t3-l1",
+   "goc": "ct12.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ mạch máu nhỏ, những mảnh tròn màu vàng nghệ trôi tới khe hở."
+  },
+  {
+   "id": "cothe-ch12-t3-l2",
+   "goc": "ct12.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là tiểu cầu, đội thợ vá của cơ thể. Tiểu cầu dính vào nhau, bịt kín chỗ hở."
+  },
+  {
+   "id": "cothe-ch12-t3-l3",
+   "goc": "ct12.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tiểu cầu dính lại như miếng vá, giống mẹ vá áo cho tớ!"
+  },
+  {
+   "id": "cothe-ch12-t3-l4",
+   "goc": "ct12.t3.l4",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cố lên, tiểu cầu ơi! La la la, vá nhanh lên nào!"
+  },
+  {
+   "id": "cothe-ch12-t3-l5",
+   "goc": "ct12.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bắp hát hay ghê! Tiểu cầu dính kín khe hở rồi kìa!"
+  },
+  {
+   "id": "cothe-ch12-t3-c1",
+   "goc": "ct12.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tiểu cầu dính lại, bịt chỗ hở!"
+  },
+  {
+   "id": "cothe-ch12-t3-c2",
+   "goc": "ct12.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Miếng vá chắc chắn ghê!"
+  },
+  {
+   "id": "cothe-ch12-t3-c3",
+   "goc": "ct12.t3.c3",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "La la la, vá nhanh nào!"
+  },
+  {
+   "id": "cothe-ch12-t4-l1",
+   "goc": "ct12.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Miếng vá khô dần, cứng lại, thành một lớp vảy màu nâu nhạt."
+  },
+  {
+   "id": "cothe-ch12-t4-l2",
+   "goc": "ct12.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vảy là mái che tạm thời. Bên dưới vảy, da mới đang mọc lên từng chút một."
+  },
+  {
+   "id": "cothe-ch12-t4-l3",
+   "goc": "ct12.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu đừng cạy vảy nhé! Để vảy tự bong ra."
+  },
+  {
+   "id": "cothe-ch12-t4-l4",
+   "goc": "ct12.t4.l4",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Mẹ tớ rửa sạch rồi, dán băng cho tớ rồi. Tớ không cạy đâu."
+  },
+  {
+   "id": "cothe-ch12-t4-l5",
+   "goc": "ct12.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nếu chỗ trầy sưng to, đau nhiều hay chảy mủ, phải báo người lớn để đi khám nhé."
+  },
+  {
+   "id": "cothe-ch12-t4-l6",
+   "goc": "ct12.t4.l6",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tấm khiên làn da vá xong rồi! Hoan hô!"
+  },
+  {
+   "id": "cothe-ch12-t4-c1",
+   "goc": "ct12.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Da mới mọc dưới lớp vảy!"
+  },
+  {
+   "id": "cothe-ch12-t4-c2",
+   "goc": "ct12.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ không cạy vảy đâu!"
+  },
+  {
+   "id": "cothe-ch12-t4-c3",
+   "goc": "ct12.t4.c3",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tấm khiên chắc lại rồi!"
+  },
+  {
+   "id": "cothe-ch12-t5-l1",
+   "goc": "ct12.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại bên đường xe đạp."
+  },
+  {
+   "id": "cothe-ch12-t5-l2",
+   "goc": "ct12.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đầu gối tớ đỡ rát rồi. Cảm ơn Bắp đã đỡ tớ dậy nhé!"
+  },
+  {
+   "id": "cothe-ch12-t5-l3",
+   "goc": "ct12.t5.l3",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Bạn bè mà! Lần sau mình đội mũ bảo hiểm rồi hãy đạp xe."
+  },
+  {
+   "id": "cothe-ch12-t5-l4",
+   "goc": "ct12.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Trầy da thì rửa sạch, báo người lớn, không cạy vảy."
+  },
+  {
+   "id": "cothe-ch12-t5-l5",
+   "goc": "ct12.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Gió."
+  },
+  {
+   "id": "cothe-ch12-q1-cauHoi",
+   "goc": "ct12.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai vá chỗ trầy?"
+  },
+  {
+   "id": "cothe-ch12-q1-khen",
+   "goc": "ct12.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tiểu cầu là đội thợ vá."
+  },
+  {
+   "id": "cothe-ch12-q1-goiY",
+   "goc": "ct12.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mảnh tròn màu vàng nghệ."
+  },
+  {
+   "id": "cothe-ch12-q1-lc1",
+   "goc": "ct12.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tiểu cầu"
+  },
+  {
+   "id": "cothe-ch12-q1-lc2",
+   "goc": "ct12.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng hàm"
+  },
+  {
+   "id": "cothe-ch12-q1-lc3",
+   "goc": "ct12.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lông mũi"
+  },
+  {
+   "id": "cothe-ch12-q2-cauHoi",
+   "goc": "ct12.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có vảy trên vết trầy, em làm gì?"
+  },
+  {
+   "id": "cothe-ch12-q2-khen",
+   "goc": "ct12.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Không cạy vảy nhé."
+  },
+  {
+   "id": "cothe-ch12-q2-goiY",
+   "goc": "ct12.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Da mới đang mọc bên dưới."
+  },
+  {
+   "id": "cothe-ch12-q2-lc1",
+   "goc": "ct12.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để vảy tự bong"
+  },
+  {
+   "id": "cothe-ch12-q2-lc2",
+   "goc": "ct12.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cạy vảy ra"
+  },
+  {
+   "id": "cothe-ch12-q2-lc3",
+   "goc": "ct12.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chà mạnh"
+  },
+  {
+   "id": "cothe-ch12-ket",
+   "goc": "ct12.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Làn da!"
+  },
+  {
+   "id": "cothe-ch12-t5-c1",
+   "goc": "ct12.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đội mũ rồi tớ mới đạp!"
+  },
+  {
+   "id": "cothe-ch12-t5-c2",
+   "goc": "ct12.t5.c2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ hát tặng cậu một bài nhé!"
+  },
+  {
+   "id": "cothe-ch12-t5-c3",
+   "goc": "ct12.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Làn da giỏi quá!"
+  }
+ ]
+}

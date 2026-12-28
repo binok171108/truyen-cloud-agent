@@ -1,0 +1,502 @@
+{
+ "chapter": "cothe-ch02",
+ "title": "Chương 2: Cổng Thành Răng Sữa",
+ "lines": [
+  {
+   "id": "cothe-ch02-t1-l1",
+   "goc": "ct02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng hôm sau, trang Sổ Tí Hon bay tới phòng tắm nhà Én, đậu cạnh bồn rửa."
+  },
+  {
+   "id": "cothe-ch02-t1-l2",
+   "goc": "ct02.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh sang nhà Én chơi từ sớm. Bạn ấy đứng cạnh bồn rửa, tay ôm má."
+  },
+  {
+   "id": "cothe-ch02-t1-l3",
+   "goc": "ct02.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, răng tớ ê ê. Tối qua tớ ăn kẹo dẻo rồi ngủ quên, không đánh răng."
+  },
+  {
+   "id": "cothe-ch02-t1-l4",
+   "goc": "ct02.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Trên răng Minh có gì thế nhỉ? Cốm ơi, mình vào xem đi!"
+  },
+  {
+   "id": "cothe-ch02-t1-l5",
+   "goc": "ct02.t1.l5",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ơi, cho tụi tớ vào xem răng cậu nhé?"
+  },
+  {
+   "id": "cothe-ch02-t1-l6",
+   "goc": "ct02.t1.l6",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Lịch Nhỏ! Tớ há miệng thật to đây. A…"
+  },
+  {
+   "id": "cothe-ch02-t1-l7",
+   "goc": "ct02.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu xanh. Tàu Hạt Đậu bay vút vào miệng Minh."
+  },
+  {
+   "id": "cothe-ch02-t1-c1",
+   "goc": "ct02.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Kẹo dẻo ngon, nhưng tớ quên đánh răng!"
+  },
+  {
+   "id": "cothe-ch02-t1-c2",
+   "goc": "ct02.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trang sổ đậu đúng chỗ Minh!"
+  },
+  {
+   "id": "cothe-ch02-t1-c3",
+   "goc": "ct02.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Phòng tắm thơm mùi xà phòng!"
+  },
+  {
+   "id": "cothe-ch02-t2-l1",
+   "goc": "ct02.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đậu trên một chiếc răng hàm. Hàng răng trắng nối nhau như một dãy núi."
+  },
+  {
+   "id": "cothe-ch02-t2-l2",
+   "goc": "ct02.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mỗi loại răng làm một việc. Răng cửa phía trước cắt thức ăn, như cái kéo."
+  },
+  {
+   "id": "cothe-ch02-t2-l3",
+   "goc": "ct02.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Răng nanh nhọn để xé. Răng hàm to ở phía trong để nghiền, như cái cối."
+  },
+  {
+   "id": "cothe-ch02-t2-l4",
+   "goc": "ct02.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy lúc Minh nhai cơm là răng hàm làm việc, đúng không Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch02-t2-l5",
+   "goc": "ct02.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Cốm! Bên ngoài răng có lớp men trắng bóng, cứng lắm."
+  },
+  {
+   "id": "cothe-ch02-t2-l6",
+   "goc": "ct02.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Men răng bóng như gương! Lịch Nhỏ ơi, tớ soi thấy mặt tớ nè!"
+  },
+  {
+   "id": "cothe-ch02-t2-c1",
+   "goc": "ct02.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Răng cửa cắt, răng nanh xé, răng hàm nghiền!"
+  },
+  {
+   "id": "cothe-ch02-t2-c2",
+   "goc": "ct02.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu êm trên răng hàm."
+  },
+  {
+   "id": "cothe-ch02-t2-c3",
+   "goc": "ct02.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Men răng sáng loá!"
+  },
+  {
+   "id": "cothe-ch02-t3-l1",
+   "goc": "ct02.t3.l1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, mấy bạn tím kia đang ăn kẹo trên răng kìa!"
+  },
+  {
+   "id": "cothe-ch02-t3-l2",
+   "goc": "ct02.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là Sâu Răng. Chúng là vi khuẩn rất nhỏ, thích đường lắm."
+  },
+  {
+   "id": "cothe-ch02-t3-l3",
+   "goc": "ct02.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đám Sâu Răng tím mũm mĩm gặm vụn kẹo dẻo còn dính trên răng."
+  },
+  {
+   "id": "cothe-ch02-t3-l4",
+   "goc": "ct02.t3.l4",
+   "scene": "s3",
+   "voice": "sauranh",
+   "speaker": "Sâu Răng",
+   "text": "Khúc khích! Kẹo ngọt ngon quá! Ợ!"
+  },
+  {
+   "id": "cothe-ch02-t3-l5",
+   "goc": "ct02.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mỗi lần ợ, chúng nhả ra chất chua. Chất chua làm mòn lớp men bóng."
+  },
+  {
+   "id": "cothe-ch02-t3-l6",
+   "goc": "ct02.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Để lâu thì răng bị sâu, Minh sẽ đau răng mất!"
+  },
+  {
+   "id": "cothe-ch02-t3-l7",
+   "goc": "ct02.t3.l7",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm nói đúng. Mình phải gọi Minh đánh răng ngay thôi!"
+  },
+  {
+   "id": "cothe-ch02-t3-c1",
+   "goc": "ct02.t3.c1",
+   "scene": "s3",
+   "voice": "sauranh",
+   "speaker": "Sâu Răng",
+   "text": "Khúc khích! Cho tớ thêm kẹo đi!"
+  },
+  {
+   "id": "cothe-ch02-t3-c2",
+   "goc": "ct02.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bong Bóng Êm giữ tàu không chạm răng."
+  },
+  {
+   "id": "cothe-ch02-t3-c3",
+   "goc": "ct02.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ không sợ Sâu Răng đâu!"
+  },
+  {
+   "id": "cothe-ch02-t4-l1",
+   "goc": "ct02.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu đánh răng đi! Đánh cả mặt trong nữa nhé!"
+  },
+  {
+   "id": "cothe-ch02-t4-l2",
+   "goc": "ct02.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ lấy bàn chải với kem đánh răng đây."
+  },
+  {
+   "id": "cothe-ch02-t4-l3",
+   "goc": "ct02.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bàn chải khổng lồ quét tới. Bọt kem bạc hà trắng xoá như một cơn mưa bọt."
+  },
+  {
+   "id": "cothe-ch02-t4-l4",
+   "goc": "ct02.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, giữ chặt tay lái nào! Tàu rung rinh quá!"
+  },
+  {
+   "id": "cothe-ch02-t4-l5",
+   "goc": "ct02.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lái tàu né bàn chải, chỉ cho Minh chỗ còn bẩn: mặt nhai, mặt ngoài, mặt trong."
+  },
+  {
+   "id": "cothe-ch02-t4-l6",
+   "goc": "ct02.t4.l6",
+   "scene": "s4",
+   "voice": "sauranh",
+   "speaker": "Sâu Răng",
+   "text": "Ối! Bọt trơn quá! Tụi tớ trôi đi đây!"
+  },
+  {
+   "id": "cothe-ch02-t4-l7",
+   "goc": "ct02.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đám Sâu Răng trượt theo bọt, trôi ra ngoài. Răng Minh sạch bóng."
+  },
+  {
+   "id": "cothe-ch02-t4-c1",
+   "goc": "ct02.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chà nhẹ cả mặt trong nữa nha!"
+  },
+  {
+   "id": "cothe-ch02-t4-c2",
+   "goc": "ct02.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bọt bạc hà mát lạnh!"
+  },
+  {
+   "id": "cothe-ch02-t4-c3",
+   "goc": "ct02.t4.c3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đang đánh răng thật kỹ đây!"
+  },
+  {
+   "id": "cothe-ch02-t5-l1",
+   "goc": "ct02.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Răng của Minh là răng sữa. Các bạn nhỏ có hai mươi chiếc răng sữa."
+  },
+  {
+   "id": "cothe-ch02-t5-l2",
+   "goc": "ct02.t5.l2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Răng sữa sẽ rụng dần, răng vĩnh viễn mọc lên. Răng vĩnh viễn chỉ có một bộ, phải giữ cả đời."
+  },
+  {
+   "id": "cothe-ch02-t5-l3",
+   "goc": "ct02.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, vậy mình phải đánh răng thật kỹ từ bây giờ!"
+  },
+  {
+   "id": "cothe-ch02-t5-l4",
+   "goc": "ct02.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Minh."
+  },
+  {
+   "id": "cothe-ch02-t5-l5",
+   "goc": "ct02.t5.l5",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Răng tớ hết ê rồi! Từ nay sáng và tối, tớ đều đánh răng."
+  },
+  {
+   "id": "cothe-ch02-t5-l6",
+   "goc": "ct02.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Đánh răng sáng và tối, mỗi lần hai phút."
+  },
+  {
+   "id": "cothe-ch02-t5-l7",
+   "goc": "ct02.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía bếp nhà Én."
+  },
+  {
+   "id": "cothe-ch02-q1-cauHoi",
+   "goc": "ct02.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi ngày đánh răng mấy lần?"
+  },
+  {
+   "id": "cothe-ch02-q1-khen",
+   "goc": "ct02.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đánh răng sáng và tối nhé."
+  },
+  {
+   "id": "cothe-ch02-q1-goiY",
+   "goc": "ct02.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi lúc nào?"
+  },
+  {
+   "id": "cothe-ch02-q1-lc1",
+   "goc": "ct02.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng và tối"
+  },
+  {
+   "id": "cothe-ch02-q1-lc2",
+   "goc": "ct02.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một tuần một lần"
+  },
+  {
+   "id": "cothe-ch02-q1-lc3",
+   "goc": "ct02.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi đau răng"
+  },
+  {
+   "id": "cothe-ch02-q2-cauHoi",
+   "goc": "ct02.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng nào nghiền thức ăn?"
+  },
+  {
+   "id": "cothe-ch02-q2-khen",
+   "goc": "ct02.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Răng hàm nghiền như cái cối."
+  },
+  {
+   "id": "cothe-ch02-q2-goiY",
+   "goc": "ct02.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng to ở phía trong cùng."
+  },
+  {
+   "id": "cothe-ch02-q2-lc1",
+   "goc": "ct02.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng hàm"
+  },
+  {
+   "id": "cothe-ch02-q2-lc2",
+   "goc": "ct02.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng cửa"
+  },
+  {
+   "id": "cothe-ch02-q2-lc3",
+   "goc": "ct02.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng nanh"
+  },
+  {
+   "id": "cothe-ch02-ket",
+   "goc": "ct02.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Hàng răng!"
+  },
+  {
+   "id": "cothe-ch02-t5-c1",
+   "goc": "ct02.t5.c1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai phút đánh răng, không ít hơn!"
+  },
+  {
+   "id": "cothe-ch02-t5-c2",
+   "goc": "ct02.t5.c2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Răng vĩnh viễn chỉ có một bộ thôi!"
+  },
+  {
+   "id": "cothe-ch02-t5-c3",
+   "goc": "ct02.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Răng sạch thì nụ cười sáng!"
+  }
+ ]
+}

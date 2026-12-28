@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch19",
+ "title": "Chương 19: Trạm Gác Mũi",
+ "lines": [
+  {
+   "id": "cothe-ch19-t1-l1",
+   "goc": "ct19.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới lò bánh trên Đảo Khởi Đầu, đậu cạnh khay bánh mới ra lò."
+  },
+  {
+   "id": "cothe-ch19-t1-l2",
+   "goc": "ct19.t1.l2",
+   "scene": "s1",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Thơm lừng! Minh ơi, nếm bánh sừng bò tớ vừa nướng đi!"
+  },
+  {
+   "id": "cothe-ch19-t1-l3",
+   "goc": "ct19.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh bị cảm lạnh từ hôm qua. Bạn ấy hít mãi, hít mãi mà mũi vẫn nghẹt cứng."
+  },
+  {
+   "id": "cothe-ch19-t1-l4",
+   "goc": "ct19.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lúa ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch."
+  },
+  {
+   "id": "cothe-ch19-t1-l5",
+   "goc": "ct19.t1.l5",
+   "scene": "s1",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Bánh thơm lừng mà cậu không ngửi thấy sao? Tớ buồn quá đi…"
+  },
+  {
+   "id": "cothe-ch19-t1-l6",
+   "goc": "ct19.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem mũi Minh nhé! Lúa đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch19-t1-l7",
+   "goc": "ct19.t1.l7",
+   "scene": "s1",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Đi chứ! Tớ muốn biết vì sao mũi lại nghẹt!"
+  },
+  {
+   "id": "cothe-ch19-t1-c1",
+   "goc": "ct19.t1.c1",
+   "scene": "s1",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Bánh sừng bò còn ấm tay!"
+  },
+  {
+   "id": "cothe-ch19-t1-c2",
+   "goc": "ct19.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mũi tớ nghẹt cứng rồi!"
+  },
+  {
+   "id": "cothe-ch19-t1-c3",
+   "goc": "ct19.t1.c3",
+   "scene": "s1",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Thơm lừng! Thơm lừng!"
+  },
+  {
+   "id": "cothe-ch19-t2-l1",
+   "goc": "ct19.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh cố hít một hơi thật mạnh. Vút! Tàu Hạt Đậu bay theo làn gió vào mũi."
+  },
+  {
+   "id": "cothe-ch19-t2-l2",
+   "goc": "ct19.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chỉ tàu phép của tớ mới vào được. Bé thật không bỏ đồ vật nhỏ vào miệng, mũi hay tai nhé!"
+  },
+  {
+   "id": "cothe-ch19-t2-l3",
+   "goc": "ct19.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bên tàu là một rừng lông nhỏ, phủ lớp nhầy trong như thạch."
+  },
+  {
+   "id": "cothe-ch19-t2-l4",
+   "goc": "ct19.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là lông mũi và nhầy. Chúng bắt bụi lại, như tấm thảm chùi chân trước cửa nhà."
+  },
+  {
+   "id": "cothe-ch19-t2-l5",
+   "goc": "ct19.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bụi bị bắt lại rồi đi đâu, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch19-t2-l6",
+   "goc": "ct19.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bụi dính trong nhầy, Sao Ước ạ. Hắt hơi, xì mũi sẽ đẩy chúng ra ngoài."
+  },
+  {
+   "id": "cothe-ch19-t2-c1",
+   "goc": "ct19.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hạt bụi dính vào nhầy rồi!"
+  },
+  {
+   "id": "cothe-ch19-t2-c2",
+   "goc": "ct19.t2.c2",
+   "scene": "s2",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Bụi bị giữ lại hết rồi!"
+  },
+  {
+   "id": "cothe-ch19-t2-c3",
+   "goc": "ct19.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Rừng lông mềm như cỏ!"
+  },
+  {
+   "id": "cothe-ch19-t3-l1",
+   "goc": "ct19.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu bay lên cao, tới một vòm nhỏ có những sợi tơ mịn rung rung."
+  },
+  {
+   "id": "cothe-ch19-t3-l2",
+   "goc": "ct19.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là chỗ ngửi mùi. Mùi bánh bay tới đây, rồi báo lên não: thơm quá!"
+  },
+  {
+   "id": "cothe-ch19-t3-l3",
+   "goc": "ct19.t3.l3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhưng vòm này bị một lớp nhầy dày che kín rồi!"
+  },
+  {
+   "id": "cothe-ch19-t3-l4",
+   "goc": "ct19.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh bị cảm lạnh nên mũi ra nhiều nhầy và sưng lên. Mùi không vào tới được."
+  },
+  {
+   "id": "cothe-ch19-t3-l5",
+   "goc": "ct19.t3.l5",
+   "scene": "s3",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Thảo nào Minh ăn bánh thấy nhạt! Mũi nghẹt thì món gì cũng nhạt hết."
+  },
+  {
+   "id": "cothe-ch19-t3-c1",
+   "goc": "ct19.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tơ mịn chờ mùi bánh bay tới!"
+  },
+  {
+   "id": "cothe-ch19-t3-c2",
+   "goc": "ct19.t3.c2",
+   "scene": "s3",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Mũi tớ thính lắm đó!"
+  },
+  {
+   "id": "cothe-ch19-t3-c3",
+   "goc": "ct19.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhầy dày như chăn bông!"
+  },
+  {
+   "id": "cothe-ch19-t4-l1",
+   "goc": "ct19.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu nhờ mẹ giúp rửa mũi nhé! Rồi xì mũi thật nhẹ."
+  },
+  {
+   "id": "cothe-ch19-t4-l2",
+   "goc": "ct19.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Mẹ tớ đang giúp tớ rửa mũi bằng nước muối sinh lý đây."
+  },
+  {
+   "id": "cothe-ch19-t4-l3",
+   "goc": "ct19.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một dòng nước mát chảy qua, cuốn bớt lớp nhầy dày. Chỗ ngửi mùi lộ ra dần."
+  },
+  {
+   "id": "cothe-ch19-t4-l4",
+   "goc": "ct19.t4.l4",
+   "scene": "s4",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Minh ơi, xì mũi đúng là thế này: lấy khăn giấy, xì nhẹ từng bên, bỏ giấy vào thùng, rửa tay!"
+  },
+  {
+   "id": "cothe-ch19-t4-l5",
+   "goc": "ct19.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối, vòm mũi rung rinh! Sắp có một cái hắt hơi to!"
+  },
+  {
+   "id": "cothe-ch19-t4-l6",
+   "goc": "ct19.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hắt hơi đẩy bụi ra ngoài. Minh ơi, nhớ che bằng khuỷu tay nhé!"
+  },
+  {
+   "id": "cothe-ch19-t4-c1",
+   "goc": "ct19.t4.c1",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nước mát, mũi thông dần!"
+  },
+  {
+   "id": "cothe-ch19-t4-c2",
+   "goc": "ct19.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tơ mịn hết bị che rồi!"
+  },
+  {
+   "id": "cothe-ch19-t4-c3",
+   "goc": "ct19.t4.c3",
+   "scene": "s4",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Khăn giấy, xì nhẹ, thùng rác, rửa tay!"
+  },
+  {
+   "id": "cothe-ch19-t5-l1",
+   "goc": "ct19.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon vừa hết thì… Hắt xì! Tàu bay vút ra, nảy bật khỏi tay áo Minh."
+  },
+  {
+   "id": "cothe-ch19-t5-l2",
+   "goc": "ct19.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đáp xuống mặt bàn rộng. Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh lò bánh."
+  },
+  {
+   "id": "cothe-ch19-t5-l3",
+   "goc": "ct19.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ che khuỷu tay kịp rồi! Ơ… tớ ngửi thấy mùi bánh rồi, thơm lừng!"
+  },
+  {
+   "id": "cothe-ch19-t5-l4",
+   "goc": "ct19.t5.l4",
+   "scene": "s5",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Thơm lừng! Minh ngửi được bánh của tớ rồi! Cậu ăn thử chiếc còn ấm nhé!"
+  },
+  {
+   "id": "cothe-ch19-t5-l5",
+   "goc": "ct19.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Hắt hơi che khuỷu tay, rửa tay."
+  },
+  {
+   "id": "cothe-ch19-t5-l6",
+   "goc": "ct19.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Phòng Thí Nghiệm AI."
+  },
+  {
+   "id": "cothe-ch19-q1-cauHoi",
+   "goc": "ct19.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hắt hơi thì che bằng gì?"
+  },
+  {
+   "id": "cothe-ch19-q1-khen",
+   "goc": "ct19.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Che khuỷu tay, rồi rửa tay."
+  },
+  {
+   "id": "cothe-ch19-q1-goiY",
+   "goc": "ct19.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch19-q1-lc1",
+   "goc": "ct19.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khuỷu tay"
+  },
+  {
+   "id": "cothe-ch19-q1-lc2",
+   "goc": "ct19.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bàn tay trần"
+  },
+  {
+   "id": "cothe-ch19-q1-lc3",
+   "goc": "ct19.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không che"
+  },
+  {
+   "id": "cothe-ch19-q2-cauHoi",
+   "goc": "ct19.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lông mũi và nhầy làm gì?"
+  },
+  {
+   "id": "cothe-ch19-q2-khen",
+   "goc": "ct19.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Mũi là trạm gác bụi."
+  },
+  {
+   "id": "cothe-ch19-q2-goiY",
+   "goc": "ct19.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như tấm thảm chùi chân."
+  },
+  {
+   "id": "cothe-ch19-q2-lc1",
+   "goc": "ct19.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắt bụi"
+  },
+  {
+   "id": "cothe-ch19-q2-lc2",
+   "goc": "ct19.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếm vị"
+  },
+  {
+   "id": "cothe-ch19-q2-lc3",
+   "goc": "ct19.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe tiếng"
+  },
+  {
+   "id": "cothe-ch19-ket",
+   "goc": "ct19.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Trạm gác mũi!"
+  },
+  {
+   "id": "cothe-ch19-t5-c1",
+   "goc": "ct19.t5.c1",
+   "scene": "s5",
+   "voice": "lua",
+   "speaker": "Lúa",
+   "text": "Ăn bánh khi còn ấm nhé!"
+  },
+  {
+   "id": "cothe-ch19-t5-c2",
+   "goc": "ct19.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Xì mũi xong, bỏ giấy vào thùng!"
+  },
+  {
+   "id": "cothe-ch19-t5-c3",
+   "goc": "ct19.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mùi bánh bay khắp đảo!"
+  }
+ ]
+}

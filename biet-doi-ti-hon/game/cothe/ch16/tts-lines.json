@@ -1,0 +1,510 @@
+{
+ "chapter": "cothe-ch16",
+ "title": "Chương 16: Hồ Chứa Của Thận",
+ "lines": [
+  {
+   "id": "cothe-ch16-t1-l1",
+   "goc": "ct16.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới quán mì của Bác Tanaka, đậu cạnh quầy gỗ."
+  },
+  {
+   "id": "cothe-ch16-t1-l2",
+   "goc": "ct16.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ăn hết bát mì, rồi bưng bát húp sạch cả nước dùng. Sùm sụp!"
+  },
+  {
+   "id": "cothe-ch16-t1-l3",
+   "goc": "ct16.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bác Tanaka ơi, mì của bác ngon nhất! Nhưng sao cháu khát khô cổ thế ạ?"
+  },
+  {
+   "id": "cothe-ch16-t1-l4",
+   "goc": "ct16.t1.l4",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Nước dùng của bác đậm đà, có muối đấy cháu. Ăn sợi mì cho no, nước dùng nếm vừa thôi nhé."
+  },
+  {
+   "id": "cothe-ch16-t1-l5",
+   "goc": "ct16.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác Tanaka ơi, cháu muốn vào xem cơ thể Minh làm gì với muối. Bác đi cùng tụi cháu không ạ?"
+  },
+  {
+   "id": "cothe-ch16-t1-l6",
+   "goc": "ct16.t1.l6",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Ồ, đi chứ! Bác nấu nước dùng bao năm, giờ mới được xem bên trong. Đi thôi các cháu!"
+  },
+  {
+   "id": "cothe-ch16-t1-c1",
+   "goc": "ct16.t1.c1",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bát mì nóng hổi, thơm phức!"
+  },
+  {
+   "id": "cothe-ch16-t1-c2",
+   "goc": "ct16.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mì của Bác Tanaka ngon tuyệt!"
+  },
+  {
+   "id": "cothe-ch16-t1-c3",
+   "goc": "ct16.t1.c3",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác lọc nước dùng bằng rây đó!"
+  },
+  {
+   "id": "cothe-ch16-t2-l1",
+   "goc": "ct16.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu xanh. Minh há miệng kêu khát, Tàu Hạt Đậu vù vào theo, rồi bay tới sau lưng."
+  },
+  {
+   "id": "cothe-ch16-t2-l2",
+   "goc": "ct16.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước mặt cả đội là hai khối hồng nâu, cong cong, nằm hai bên sau lưng."
+  },
+  {
+   "id": "cothe-ch16-t2-l3",
+   "goc": "ct16.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, hai khối đó giống hệt Tàu Hạt Đậu của mình!"
+  },
+  {
+   "id": "cothe-ch16-t2-l4",
+   "goc": "ct16.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Sao Ước. Đó là hai quả thận, hình hạt đậu, cỡ nắm tay. Hai quả thận lọc máu cả ngày lẫn đêm."
+  },
+  {
+   "id": "cothe-ch16-t2-l5",
+   "goc": "ct16.t2.l5",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Lọc máu à? Giống cái rây bác lọc nước dùng mỗi sáng nhỉ!"
+  },
+  {
+   "id": "cothe-ch16-t2-l6",
+   "goc": "ct16.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Bác Tanaka ạ. Máu chảy qua thận, thận giữ lại thứ cần, lọc ra thứ thừa."
+  },
+  {
+   "id": "cothe-ch16-t2-c1",
+   "goc": "ct16.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hai quả thận làm việc chăm chỉ!"
+  },
+  {
+   "id": "cothe-ch16-t2-c2",
+   "goc": "ct16.t2.c2",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Rây lọc của cơ thể đây!"
+  },
+  {
+   "id": "cothe-ch16-t2-c3",
+   "goc": "ct16.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ thì hình ngôi sao nha!"
+  },
+  {
+   "id": "cothe-ch16-t3-l1",
+   "goc": "ct16.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu lượn vào trong quả thận. Ở đây có rất nhiều lưới lọc tí hon, và một hồ chứa nhỏ."
+  },
+  {
+   "id": "cothe-ch16-t3-l2",
+   "goc": "ct16.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Máu đi qua lưới lọc. Chất bổ được giữ lại, nước thừa và chất thừa chảy xuống hồ chứa."
+  },
+  {
+   "id": "cothe-ch16-t3-l3",
+   "goc": "ct16.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nước trong hồ chứa gọi là nước tiểu. Nước tiểu xuống một cái túi. Túi đầy, buồn đi vệ sinh thì đi ngay, đừng nhịn nhé."
+  },
+  {
+   "id": "cothe-ch16-t3-l4",
+   "goc": "ct16.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, hạt trắng lấp lánh rơi vào hồ nhiều quá! Hồ vàng sẫm lại rồi!"
+  },
+  {
+   "id": "cothe-ch16-t3-l5",
+   "goc": "ct16.t3.l5",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Hạt muối đấy cháu ạ! Minh húp hết nước dùng, nên muối vào nhiều."
+  },
+  {
+   "id": "cothe-ch16-t3-l6",
+   "goc": "ct16.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Muối nhiều mà nước ít, thận phải làm thêm việc. Cơ thể đòi thêm nước, nên Minh khát khô cổ."
+  },
+  {
+   "id": "cothe-ch16-t3-c1",
+   "goc": "ct16.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Muối lấp lánh như hạt cát."
+  },
+  {
+   "id": "cothe-ch16-t3-c2",
+   "goc": "ct16.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lưới lọc giữ chất bổ lại."
+  },
+  {
+   "id": "cothe-ch16-t3-c3",
+   "goc": "ct16.t3.c3",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Nước dùng ngon, nếm vừa thôi!"
+  },
+  {
+   "id": "cothe-ch16-t4-l1",
+   "goc": "ct16.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu uống một cốc nước lọc nhé! Uống từng ngụm thôi."
+  },
+  {
+   "id": "cothe-ch16-t4-l2",
+   "goc": "ct16.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ rót nước lọc ở bình trên quầy rồi. Ực, ực!"
+  },
+  {
+   "id": "cothe-ch16-t4-l3",
+   "goc": "ct16.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dòng nước mát chảy tới. Thận đưa muối thừa xuống hồ chứa, nước pha loãng, hồ nhạt màu dần."
+  },
+  {
+   "id": "cothe-ch16-t4-l4",
+   "goc": "ct16.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hồ chứa trong dần, vàng nhạt như nắng sớm."
+  },
+  {
+   "id": "cothe-ch16-t4-l5",
+   "goc": "ct16.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nước tiểu vàng nhạt là uống đủ nước. Vàng sẫm là cơ thể đang nhắc mình uống thêm."
+  },
+  {
+   "id": "cothe-ch16-t4-l6",
+   "goc": "ct16.t4.l6",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Từ nay bát mì của bác sẽ kèm một cốc nước lọc mát. Mời cả nhà nhé!"
+  },
+  {
+   "id": "cothe-ch16-t4-c1",
+   "goc": "ct16.t4.c1",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nước lọc mát quá!"
+  },
+  {
+   "id": "cothe-ch16-t4-c2",
+   "goc": "ct16.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hồ chứa vàng nhạt rồi!"
+  },
+  {
+   "id": "cothe-ch16-t4-c3",
+   "goc": "ct16.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Muối thừa xuống hồ chứa."
+  },
+  {
+   "id": "cothe-ch16-t5-l1",
+   "goc": "ct16.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa quán mì."
+  },
+  {
+   "id": "cothe-ch16-t5-l2",
+   "goc": "ct16.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bác Tanaka ơi, cháu hết khát rồi ạ! Nước lọc mát ghê!"
+  },
+  {
+   "id": "cothe-ch16-t5-l3",
+   "goc": "ct16.t5.l3",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cháu ăn sợi mì cho no, nước dùng nếm vài thìa là vừa nhé. Mai lại ghé bác!"
+  },
+  {
+   "id": "cothe-ch16-t5-l4",
+   "goc": "ct16.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Ăn nhạt vừa, uống nước lọc đều."
+  },
+  {
+   "id": "cothe-ch16-t5-l5",
+   "goc": "ct16.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía nhà sách lớn."
+  },
+  {
+   "id": "cothe-ch16-q1-cauHoi",
+   "goc": "ct16.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thận làm việc gì?"
+  },
+  {
+   "id": "cothe-ch16-q1-khen",
+   "goc": "ct16.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hai quả thận lọc máu cả ngày."
+  },
+  {
+   "id": "cothe-ch16-q1-goiY",
+   "goc": "ct16.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giống rây lọc của Bác Tanaka."
+  },
+  {
+   "id": "cothe-ch16-q1-lc1",
+   "goc": "ct16.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lọc máu"
+  },
+  {
+   "id": "cothe-ch16-q1-lc2",
+   "goc": "ct16.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhai cơm"
+  },
+  {
+   "id": "cothe-ch16-q1-lc3",
+   "goc": "ct16.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe nhạc"
+  },
+  {
+   "id": "cothe-ch16-q2-cauHoi",
+   "goc": "ct16.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn mặn thấy khát, em uống gì?"
+  },
+  {
+   "id": "cothe-ch16-q2-khen",
+   "goc": "ct16.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nước lọc giúp thận đỡ mệt."
+  },
+  {
+   "id": "cothe-ch16-q2-goiY",
+   "goc": "ct16.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốc nước trong veo, mát lạnh."
+  },
+  {
+   "id": "cothe-ch16-q2-lc1",
+   "goc": "ct16.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước lọc"
+  },
+  {
+   "id": "cothe-ch16-q2-lc2",
+   "goc": "ct16.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước ngọt có ga"
+  },
+  {
+   "id": "cothe-ch16-q2-lc3",
+   "goc": "ct16.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thêm muối"
+  },
+  {
+   "id": "cothe-ch16-q3-cauHoi",
+   "goc": "ct16.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Buồn đi vệ sinh, em làm gì?"
+  },
+  {
+   "id": "cothe-ch16-q3-khen",
+   "goc": "ct16.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Không nhịn tiểu nhé."
+  },
+  {
+   "id": "cothe-ch16-q3-goiY",
+   "goc": "ct16.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Túi đầy thì đi ngay."
+  },
+  {
+   "id": "cothe-ch16-q3-lc1",
+   "goc": "ct16.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi ngay"
+  },
+  {
+   "id": "cothe-ch16-q3-lc2",
+   "goc": "ct16.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cố nhịn"
+  },
+  {
+   "id": "cothe-ch16-q3-lc3",
+   "goc": "ct16.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chờ tới tối"
+  },
+  {
+   "id": "cothe-ch16-ket",
+   "goc": "ct16.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Thận lọc nước!"
+  },
+  {
+   "id": "cothe-ch16-t5-c1",
+   "goc": "ct16.t5.c1",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mì nóng hổi, mời các cháu!"
+  },
+  {
+   "id": "cothe-ch16-t5-c2",
+   "goc": "ct16.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ực ực, nước lọc mát!"
+  },
+  {
+   "id": "cothe-ch16-t5-c3",
+   "goc": "ct16.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thận cảm ơn cậu đó!"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "book": "cothe",
+ "title": "Cốm và Biệt Đội Tí Hon",
+ "count": 30,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "ct01",
+   "title": "Lệnh Thu Nhỏ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "ct02",
+   "title": "Cổng Thành Răng Sữa",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "ct03",
+   "title": "Dòng Sông Nước Bọt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "ct04",
+   "title": "Đường Trượt Thực Quản",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "ct05",
+   "title": "Vương Quốc Dạ Dày",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "ct06",
+   "title": "Mê Cung Ruột Non",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "ct07",
+   "title": "Nhà Máy Ruột Già",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "ct08",
+   "title": "Pháo Đài Gan",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "ct09",
+   "title": "Trạm Bơm Trái Tim",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "ct10",
+   "title": "Cao Tốc Hồng Cầu",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "ct11",
+   "title": "Đám Mây Phổi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "ct12",
+   "title": "Tấm Khiên Làn Da",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "ct13",
+   "title": "Trận Chiến Bạch Cầu",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "ct14",
+   "title": "Rừng Xương",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "ct15",
+   "title": "Phòng Tập Cơ Bắp",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "ct16",
+   "title": "Hồ Chứa Của Thận",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "ct17",
+   "title": "Rạp Chiếu Đôi Mắt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "old": "ct18",
+   "title": "Đường Hầm Âm Thanh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "old": "ct19",
+   "title": "Trạm Gác Mũi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "old": "ct20",
+   "title": "Dây Cáp Tủy Sống",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "old": "ct21",
+   "title": "Trung Tâm Chỉ Huy Não",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "old": "ct22",
+   "title": "Thư Viện Ký Ức",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "old": "ct23",
+   "title": "Phản Xạ Chớp Nhoáng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "old": "ct24",
+   "title": "Nhà Máy Giấc Ngủ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "old": "ct25",
+   "title": "Bữa Ăn Cầu Vồng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "old": "ct26",
+   "title": "Chiến Dịch Rửa Tay 6 Bước",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "old": "ct27",
+   "title": "Nhiệt Kế Cơn Sốt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "old": "ct28",
+   "title": "Giọt Mồ Hôi Mát Rượi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "old": "ct29",
+   "title": "Đại Tiệc Hồi Phục",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "old": "ct30",
+   "title": "Chào Ngày Mới Khoẻ Mạnh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  }
+ ]
+}

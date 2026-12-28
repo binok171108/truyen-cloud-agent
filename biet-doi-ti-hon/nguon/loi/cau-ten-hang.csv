@@ -1,0 +1,402 @@
+﻿ma,loai,vai,chuGoc,chuDeXuat,coGiongPhaiThuLai
+ct01.t1.l1,chinh,Dẫn truyện,"Chiều thứ Bảy, Cốm và Sao Ước sang chơi nhà Nobita. Nobita đang ngồi trên hiên, hai tay ôm bụng.",,có
+ct01.t1.l2,chinh,Dẫn truyện,Trưa nay Nobita ăn liền ba que kem và uống hai lon nước ngọt.,,có
+ct01.t1.l4,chinh,Sao Ước,"Nobita ơi, trong bụng cậu đang có chuyện gì vậy nhỉ?",,có
+ct01.t1.c2,cham,Cốm,Chiếc gối êm cho Nobita nằm nghỉ.,,có
+ct01.t2.l3,chinh,Sao Ước,"Nhỏ bằng hạt bụi á? Doraemon ơi, tớ vốn đã nhỏ xíu rồi mà!",,có
+ct01.t2.l4,chinh,Dẫn truyện,"Cả nhóm bật cười. Nobita cũng cười, quên cả đau bụng.",,có
+ct01.t2.l5,chinh,Doraemon,"Nobita ơi, cho tụi tớ vào xem bụng cậu nhé? Bong Bóng Êm sẽ bọc tàu, cậu không thấy đau đâu.",,có
+ct01.t2.l6,chinh,Nobita,"Ừ, Doraemon! Tớ đồng ý. Các cậu xem giúp tớ nhé.",,có
+ct01.t2.l7,chinh,Dẫn truyện,"Muốn vào xem người bạn, mình phải hỏi bạn trước. Nobita đã gật đầu.",,có
+ct01.t3.l1,chinh,Dẫn truyện,"Doraemon lấy ra một chiếc tàu nhỏ màu xanh, tròn như hạt đậu.",,có
+ct01.t4.l1,chinh,Dẫn truyện,"Cả đội nhỏ lại, bé bằng hạt bụi. Ngọn cỏ sân nhà Nobita cao như những cây tre.",,có
+ct01.t4.l5,chinh,Dẫn truyện,"Đúng lúc đó, Nobita ngáp một cái thật to. Tàu Hạt Đậu bay vút vào miệng bạn ấy.",,có
+ct01.t5.l1,chinh,Dẫn truyện,"Trong miệng Nobita tối om. Sao Ước toả sáng, soi đường cho cả đội.",,có
+ct01.t5.l2,chinh,Sao Ước,"Ơ, ở đây ấm và ướt quá! Đây là đâu vậy, Doraemon?",,có
+ct01.t5.l3,chinh,Doraemon,Mình đang ở trong miệng Nobita. Cơ thể Nobita giống một thành phố lớn.,,có
+ct01.t5.l5,chinh,Cốm,Nhiều ngôi nhà giống nhau họp lại thì thành gì hả Doraemon?,,có
+ct01.t5.l7,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita, đáp xuống sân.",,có
+ct01.t5.l8,chinh,Dẫn truyện,"Doraemon chiếu đầu cam. Cả đội to trở lại, đứng giữa sân.",,có
+ct01.t5.l10,chinh,Dẫn truyện,"Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Gabby.",,có
+ct01.q1.goiY,cauhoi,,Doraemon nói mỗi tế bào giống gì?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct01.q2.goiY,cauhoi,,Doraemon đã hỏi Nobita điều gì?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct02.t1.l1,chinh,Dẫn truyện,"Sáng hôm sau, trang Sổ Tí Hon bay tới phòng tắm nhà Gabby, đậu cạnh bồn rửa.",,có
+ct02.t1.l2,chinh,Dẫn truyện,"Nobita sang nhà Gabby chơi từ sớm. Bạn ấy đứng cạnh bồn rửa, tay ôm má.",,có
+ct02.t1.l4,chinh,Sao Ước,"Trên răng Nobita có gì thế nhỉ? Cốm ơi, mình vào xem đi!",,có
+ct02.t1.l5,chinh,Doraemon,"Nobita ơi, cho tụi tớ vào xem răng cậu nhé?",,có
+ct02.t1.l6,chinh,Nobita,"Ừ, Doraemon! Tớ há miệng thật to đây. A…",,có
+ct02.t1.l7,chinh,Dẫn truyện,Doraemon chiếu đầu xanh. Tàu Hạt Đậu bay vút vào miệng Nobita.,,có
+ct02.t1.c2,cham,Cốm,Trang sổ đậu đúng chỗ Nobita!,,có
+ct02.t2.l4,chinh,Cốm,"Vậy lúc Nobita nhai cơm là răng hàm làm việc, đúng không Doraemon?",,có
+ct02.t2.l6,chinh,Sao Ước,"Men răng bóng như gương! Doraemon ơi, tớ soi thấy mặt tớ nè!",,có
+ct02.t3.l6,chinh,Cốm,"Để lâu thì răng bị sâu, Nobita sẽ đau răng mất!",,có
+ct02.t3.l7,chinh,Doraemon,Cốm nói đúng. Mình phải gọi Nobita đánh răng ngay thôi!,,có
+ct02.t4.l1,chinh,Cốm,"Nobita ơi, cậu đánh răng đi! Đánh cả mặt trong nữa nhé!",,có
+ct02.t4.l5,chinh,Dẫn truyện,"Cốm lái tàu né bàn chải, chỉ cho Nobita chỗ còn bẩn: mặt nhai, mặt ngoài, mặt trong.",,có
+ct02.t4.l7,chinh,Dẫn truyện,"Đám Sâu Răng trượt theo bọt, trôi ra ngoài. Răng Nobita sạch bóng.",,có
+ct02.t5.l1,chinh,Doraemon,Răng của Nobita là răng sữa. Các bạn nhỏ có hai mươi chiếc răng sữa.,,có
+ct02.t5.l3,chinh,Cốm,"Doraemon ơi, vậy mình phải đánh răng thật kỹ từ bây giờ!",,có
+ct02.t5.l4,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita.,,có
+ct02.t5.l7,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay về phía bếp nhà Gabby.",,có
+ct03.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay vào bếp nhà Gabby, đậu cạnh tủ lạnh.",,có
+ct03.t1.l2,chinh,Dẫn truyện,"Cakey bày một khay món nếm thử: chuối, muối vừng, chanh, mướp đắng và nước dùng.",,có
+ct03.t1.l3,chinh,Dẫn truyện,"Nobita ăn vội từng miếng, nhai hai cái là nuốt ngay.",,có
+ct03.t1.l4,chinh,Nobita,"Cakey ơi, sao món nào tớ cũng thấy nhạt thế nhỉ?",,có
+ct03.t1.l5,chinh,Cakey,"Nhạt á? Nobita ơi, tớ nêm vừa lắm mà!",,có
+ct03.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem lưỡi Nobita đi! Cakey đi cùng nhé?",,có
+ct03.t2.l2,chinh,Sao Ước,"Doraemon ơi, dòng sông này ở đâu ra vậy?",,có
+ct03.t2.l6,chinh,Cốm,"À, Nobita nhai vội quá, thức ăn chưa kịp tan trong nước bọt!",,có
+ct03.t3.l3,chinh,Sao Ước,"Thế đầu lưỡi nếm vị ngọt, cuống lưỡi nếm vị đắng, đúng không Doraemon?",,có
+ct03.t3.l6,chinh,Dẫn truyện,"Cakey gật đầu thật mạnh, chiếc mũ đầu bếp rung rinh.",,có
+ct03.t4.l1,chinh,Cốm,"Nobita ơi, cậu nhai chậm một miếng táo nhé! Đếm tới mười rồi mới nuốt.",,có
+ct03.t5.l3,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Nobita.,,có
+ct03.t5.l4,chinh,Dẫn truyện,"Doraemon chiếu đầu cam. Cả đội to trở lại, đứng giữa bếp nhà Gabby.",,có
+ct03.t5.l5,chinh,Nobita,"Cakey ơi, món nào cũng ngon hết! Cảm ơn cậu nhé!",,có
+ct03.q2.goiY,cauhoi,,Nobita đếm tới mười rồi mới nuốt.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct04.t1.l2,chinh,Dẫn truyện,"Nobita vừa nhai bánh mì vừa kể chuyện cười. Bạn ấy cười to quá, rồi ho sặc sụa.",,có
+ct04.t1.l3,chinh,Shizuka,"Nobita ơi, cậu có sao không? Cậu ho mạnh ra nào!",,có
+ct04.t1.l4,chinh,Nobita,"Khụ khụ… tớ ổn rồi, Shizuka. Miếng bánh đi lạc đường!",,có
+ct04.t1.l5,chinh,Cốm,"Đi lạc đường là sao nhỉ? Doraemon ơi, mình vào xem cổ họng Nobita nhé!",,có
+ct04.t1.l6,chinh,Shizuka,Cho tớ đi cùng với! Tớ muốn ghi lại để nhắc Nobita.,,có
+ct04.t3.l1,chinh,Cốm,"Doraemon ơi, vừa rồi Nobita bị sặc là vì sao?",,có
+ct04.t3.l2,chinh,Doraemon,"Vì Nobita vừa nuốt vừa cười. Lúc cười, mình phải thở, nên nắp mở ra.",,có
+ct04.t3.l5,chinh,Doraemon,"Đúng rồi, Shizuka! Nhưng nếu ho mãi không hết hoặc khó thở, phải gọi người lớn ngay.",,có
+ct04.t4.l1,chinh,Cốm,"Nobita ơi, cậu ăn tiếp đi. Nhai xong, nuốt hết rồi hãy kể chuyện nhé!",,có
+ct04.t4.c3,cham,Shizuka,Hoan hô Nobita!,,có
+ct04.t5.l4,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu quay lên, bay ra theo hơi thở của Nobita.",,có
+ct05.t1.l2,chinh,Suneo,"Nobita ơi, xem này! Nước có ga vị mới, nhà tớ mua cả thùng!",,có
+ct05.t1.l3,chinh,Dẫn truyện,"Nobita vừa ăn trưa no căng, lại uống liền ba lon. Rồi bạn ấy chạy nhảy khắp quầy.",,có
+ct05.t1.l5,chinh,Suneo,"Tại tớ rủ cậu uống nhiều quá. Tớ xin lỗi nhé, Nobita.",,có
+ct05.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào dạ dày Nobita xem nhé! Suneo đi cùng không?",,có
+ct05.t2.l5,chinh,Suneo,"Chua thế thì dạ dày có bị đau không, Doraemon?",,có
+ct05.t2.l6,chinh,Doraemon,"Không đâu, Suneo! Vách dạ dày có một lớp nhầy che chở, như áo mưa vậy.",,có
+ct05.t3.l2,chinh,Cốm,"Doraemon ơi, bọt ga làm bụng Nobita căng lên, phải không?",,có
+ct05.t3.l3,chinh,Doraemon,"Đúng rồi, Cốm. Bọt ga muốn thoát ra, nên Nobita ợ liên tục.",,có
+ct05.t3.l5,chinh,Suneo,"Vậy là do tớ khoe nước, Nobita mới uống nhiều. Lần sau tớ sẽ rủ bạn uống nước lọc!",,có
+ct05.t3.l6,chinh,Sao Ước,"Suneo biết nhận lỗi, giỏi ghê!",,có
+ct05.t4.l1,chinh,Cốm,"Nobita ơi, cậu ngồi nghỉ một lúc nhé. Đừng chạy nhảy ngay.",,có
+ct05.t4.l3,chinh,Dẫn truyện,Cốm và Suneo cùng chọn đồ ăn uống dễ cho bụng đang mệt.,,có
+ct05.t4.l4,chinh,Suneo,"Nobita ơi, uống từng ngụm nước lọc ấm thôi! Nước có ga để hôm khác.",,có
+ct05.t4.l6,chinh,Nobita,Bụng tớ dễ chịu hơn rồi! Cảm ơn Suneo và Cốm nhé!,,có
+ct05.t5.l3,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược lên, ra theo hơi thở của Nobita.",,có
+ct05.t5.l4,chinh,Dẫn truyện,Doraemon chiếu đầu cam. Cả đội to trở lại giữa Siêu thị.,,có
+ct05.t5.l5,chinh,Nobita,"Tớ hết đau bụng rồi! Suneo ơi, mình đi mua chuối nhé!",,có
+ct06.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Nobita.",,có
+ct06.t1.l2,chinh,Dẫn truyện,"Nobita ăn hết khay cơm, rồi xoa bụng, ngáp một cái thật dài.",,có
+ct06.t1.l3,chinh,Dẻo em,"Nobita ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?",,có
+ct06.t1.l5,chinh,Cốm,"Mình vào xem đi! Doraemon ơi, cho Dẻo em đi cùng nhé!",,có
+ct06.t2.l3,chinh,Dẻo em,"Sáu mét á? Thế còn bụng Nobita, sao chứa vừa?",,có
+ct06.t3.l3,chinh,Cốm,"Vậy cơm Nobita ăn không nằm im, mà biến thành sức khoẻ cho bạn ấy!",,có
+ct06.t4.l3,chinh,Sao Ước,"Doraemon ơi, bạn ấy là vi khuẩn à? Vi khuẩn có xấu không?",,có
+ct06.t5.l2,chinh,Bé Lợi Khuẩn,Tớ biết đường trong bụng Nobita lắm! Lần sau tớ dẫn đường cho!,,có
+ct06.t5.l3,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Nobita.,,có
+ct06.t5.l4,chinh,Dẫn truyện,"Doraemon chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm.",,có
+ct06.t5.l7,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay về phía trang trại nhà Peppa.",,có
+ct07.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay tới trang trại nhà Peppa, đậu giữa ruộng rau.",,có
+ct07.t1.l2,chinh,Dẫn truyện,"George đang nhổ củ khoai lang. Nobita ngồi bệt bên bờ ruộng, mặt nhăn nhó.",,có
+ct07.t1.l5,chinh,Nobita,"Tớ không thích rau lắm, George ạ. Tớ cũng quên uống nước nữa.",,có
+ct07.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem nhé! George đi cùng tụi tớ không?",,có
+ct07.t3.l2,chinh,Cốm,"Doraemon ơi, sao đoàn tàu bị kẹt vậy?",,có
+ct07.t3.l3,chinh,Doraemon,"Vì Nobita uống ít nước, lại ăn ít rau. Toa tàu khô và cứng, nên khó đi.",,có
+ct07.t3.l4,chinh,Bé Lợi Khuẩn,Tớ cũng đói lắm! Tớ thích ăn chất xơ trong rau mà Nobita không ăn.,,có
+ct07.t3.l6,chinh,Sao Ước,George nói đúng rồi! Mình gọi Nobita thôi!,,có
+ct07.t4.l1,chinh,Cốm,"Nobita ơi, cậu uống một cốc nước to, rồi ăn rau và khoai lang với George nhé!",,có
+ct07.t5.l3,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Nobita.,,có
+ct07.t5.l4,chinh,Dẫn truyện,Doraemon chiếu đầu cam. Cả đội to trở lại giữa ruộng rau. Nobita chạy vội vào nhà vệ sinh.,,có
+ct07.t5.l5,chinh,Nobita,Nhẹ cả bụng rồi! Cảm ơn George! Mai tớ lại sang ăn khoai lang nhé!,,có
+ct07.t5.l7,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Doozie.",,có
+ct08.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay lên Đảo Thủ Công của Nhà Doozie, đậu cạnh mấy thùng tái chế.",,có
+ct08.t1.l3,chinh,Suneo,"Nobita ơi, có bạn lạ cho tớ gói kẹo màu tím này. Không có nhãn, nhưng đẹp chưa!",,có
+ct08.t1.l4,chinh,Dẫn truyện,"Nobita bóc ngay một viên bỏ vào miệng. Một lúc sau, bạn ấy nhăn mặt.",,có
+ct08.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem ngay! Box Pup đi cùng nhé, cậu phân loại giỏi mà!",,có
+ct08.t1.l7,chinh,Box Pup,"Ú òa! Tớ đi! Nobita ơi, há miệng nào!",,có
+ct08.t3.l4,chinh,Cốm,"Gan biến hạt tím thành chất ít hại hơn, rồi đưa ra ngoài, đúng không Doraemon?",,có
+ct08.t4.l1,chinh,Cốm,"Nobita ơi, cậu đừng ăn thêm kẹo lạ đó nữa nhé! Uống nước lọc rồi ngồi nghỉ đi.",,có
+ct08.t4.l2,chinh,Nobita,"Ừ, Cốm! Tớ trả gói kẹo cho Suneo rồi. Tớ uống nước đây.",,có
+ct08.t4.l3,chinh,Dẫn truyện,Không còn hạt tím mới chạy tới. Cốm và Box Pup giúp màn lọc xếp nốt các hạt còn lại.,,có
+ct08.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên Đảo Thủ Công.",,có
+ct09.t1.l2,chinh,Carlita,"Nobita ơi, chạy thi một vòng với tớ không? Một, hai, ba, chạy!",,có
+ct09.t1.l3,chinh,Dẫn truyện,"Hai bạn chạy hết một vòng. Nobita về đích, thở hổn hển, tay đặt lên ngực.",,có
+ct09.t1.l5,chinh,Carlita,Tim tớ cũng đập nhanh mà! Mình vào xem tim Nobita đi!,,có
+ct09.t1.l6,chinh,Cốm,"Doraemon ơi, cho Carlita đi cùng nhé! Nobita ngồi nghỉ, há miệng nào.",,có
+ct09.t2.l2,chinh,Doraemon,Đây là trái tim. Tim của Nobita chỉ to bằng nắm tay của bạn ấy.,,có
+ct09.t2.l3,chinh,Carlita,"Nhỏ thế mà đập khoẻ thế! Tim làm việc gì vậy, Doraemon?",,có
+ct09.t2.l6,chinh,Doraemon,"Đúng rồi! Cả lúc Nobita ngủ, tim vẫn đập đều đều.",,có
+ct09.t3.l3,chinh,Cốm,"Cửa chỉ mở một chiều, để máu không chảy ngược lại, đúng không Doraemon?",,có
+ct09.t4.l2,chinh,Cốm,"Vậy tim Nobita đập nhanh là vì bạn ấy vừa chạy, không phải bị hỏng!",,có
+ct09.t4.l3,chinh,Cốm,"Nobita ơi, cậu cứ ngồi nghỉ, hít thở chậm thôi. Tim cậu khoẻ lắm!",,có
+ct09.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại bên vạch xuất phát.",,có
+ct09.t5.l3,chinh,Nobita,"Hay quá! Vậy mai tớ lại chạy với Carlita, nhưng chạy chậm hơn chút.",,có
+ct09.t5.l4,chinh,Carlita,"Được! Mình chạy vừa sức, mệt thì nghỉ nhé, Nobita!",,có
+ct10.t1.l2,chinh,Dẫn truyện,"Dẻo leo bậc đá thoăn thoắt, người co giãn như sợi dây chun. Nobita leo được mấy bậc đã phải ngồi xuống.",,có
+ct10.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem máu của Nobita nhé! Dẻo đi cùng không?",,có
+ct10.t3.l1,chinh,Cốm,"Doraemon ơi, hồng cầu chở hàng gì vậy?",,có
+ct10.t3.l5,chinh,Doraemon,"Đúng vậy, Sao Ước. Ít hồng cầu, ít ôxi, nên Nobita leo vài bậc đã mệt.",,có
+ct10.t3.l6,chinh,Dẻo,Thế làm sao có thêm hồng cầu hả Doraemon?,,có
+ct10.t4.l2,chinh,Cốm,"Nobita ơi, tối nay cậu ăn cả thịt, trứng và rau muống nhé! Bim bim để hôm khác.",,có
+ct10.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên bậc đá.",,có
+ct10.t5.l2,chinh,Dẻo,"Nobita ơi, hôm nay mình leo chậm thôi, mỗi lần mười bậc rồi nghỉ!",,có
+ct11.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay vào rừng Sơn Trà, đậu bên lối đi. Pandy và Nobita đang đi dạo.",,có
+ct11.t1.l4,chinh,Pandy,Mình đi xa đám khói đi! Tớ có khẩu trang cho Nobita này.,,có
+ct11.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem phổi Nobita nhé! Pandy đi cùng không?",,có
+ct11.t1.c3,cham,Sao Ước,"Tớ soi sáng, Pandy đừng sợ!",,có
+ct11.t2.l1,chinh,Dẫn truyện,"Tàu bay theo làn gió Nobita hít vào, qua mũi, xuống một ống dài có nhiều vòng gợn.",,có
+ct11.t2.l4,chinh,Sao Ước,Pandy giỏi lắm! Tớ sáng thêm chút nữa nhé!,,có
+ct11.t2.c3,cham,Sao Ước,Tớ là ngọn đèn của Pandy!,,có
+ct11.t3.l1,chinh,Cốm,"Doraemon ơi, túi khí làm việc gì vậy?",,có
+ct11.t4.l3,chinh,Cốm,"Nobita ơi, cậu đeo khẩu trang Pandy đưa và đi xa đám khói nhé! Rồi hít thở chậm bằng mũi.",,có
+ct11.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở, Doraemon chiếu đầu cam. Cả đội to trở lại trong rừng.",,có
+ct11.t5.l6,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay về Đảo Doraemon, tới đường xe đạp ở công viên.",,có
+ct11.q2.goiY,cauhoi,,Pandy đưa gì cho Nobita?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct12.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay về công viên, đậu bên đường xe đạp. Nobita đang đạp xe thật nhanh, không đội mũ bảo hiểm.",,có
+ct12.t1.l2,chinh,Dẫn truyện,"Kít! Bánh xe vấp hòn sỏi. Nobita ngã oạch, đầu gối trầy một vệt.",,có
+ct12.t1.l3,chinh,Jaian,Nobita! Để tớ đỡ cậu dậy. Có đau lắm không?,,có
+ct12.t1.l4,chinh,Nobita,"Hu hu… đầu gối tớ rát quá, Jaian ơi.",,có
+ct12.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem làn da vá vết trầy thế nào nhé! Jaian đi cùng tụi tớ không?",,có
+ct12.t1.l7,chinh,Jaian,Đi chứ! Tớ sẽ hát cổ vũ cho làn da của Nobita!,,có
+ct12.t2.l1,chinh,Dẫn truyện,Tàu Hạt Đậu đáp xuống ngay dưới chỗ trầy ở đầu gối Nobita.,,có
+ct12.t3.l5,chinh,Sao Ước,Jaian hát hay ghê! Tiểu cầu dính kín khe hở rồi kìa!,,có
+ct12.t4.l3,chinh,Cốm,"Nobita ơi, cậu đừng cạy vảy nhé! Để vảy tự bong ra.",,có
+ct12.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại bên đường xe đạp.",,có
+ct12.t5.l2,chinh,Nobita,Đầu gối tớ đỡ rát rồi. Cảm ơn Jaian đã đỡ tớ dậy nhé!,,có
+ct12.t5.l5,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Doozie.",,có
+ct13.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay lên Đảo Trò Chơi của Nhà Doozie, đậu cạnh tủ máy game.",,có
+ct13.t1.l2,chinh,Game Pup,Ting ting! Chào Cốm! Nobita vừa phá kỉ lục của tớ đó!,,có
+ct13.t1.l3,chinh,Dẫn truyện,"Nobita chơi xong, tay còn bám bụi cần điều khiển. Bạn ấy đưa tay gãi chỗ trầy ở đầu gối.",,có
+ct13.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem nhé! Game Pup đi cùng tụi tớ không? Bé Lợi Khuẩn cũng đi!",,có
+ct13.t3.l5,chinh,Cốm,"Doraemon ơi, bạch cầu có bắt nhầm Bé Lợi Khuẩn không?",,có
+ct13.t4.l1,chinh,Cốm,"Nobita ơi, cậu rửa tay bằng xà phòng đi! Đừng gãi chỗ trầy nữa nhé.",,có
+ct13.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại cạnh tủ máy game.",,có
+ct13.t5.l2,chinh,Nobita,"Chỗ trầy hết ngứa rồi! Cảm ơn bạch cầu, cảm ơn Game Pup!",,có
+ct13.t5.l5,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay về đồng hoa trên Đảo Doraemon.",,có
+ct14.t1.l2,chinh,Gabby,"Nobita ơi, ra nhảy dây với tụi tớ đi! Nắng sớm dễ chịu lắm!",,có
+ct14.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem xương của Nobita nhé! Gabby đi cùng không?",,có
+ct14.t1.c2,cham,Nobita,Tớ muốn cao như Jaian!,,có
+ct14.t2.l5,chinh,Sao Ước,"Xương còn làm gì nữa không, Doraemon?",,có
+ct14.t3.l3,chinh,Cốm,"Vậy lúc ngã, xương sọ che não, xương sườn che tim và phổi, đúng không Doraemon?",,có
+ct14.t4.l1,chinh,Gabby,"Doraemon ơi, làm sao để xương Nobita chắc khoẻ?",,có
+ct14.t4.l4,chinh,Cốm,"Nobita ơi, cậu uống sữa hoặc ăn sữa chua mỗi ngày nhé! Rồi ra nắng sớm nhảy dây với Gabby.",,có
+ct14.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại giữa đồng hoa.",,có
+ct14.t5.l2,chinh,Dẫn truyện,"Nobita cầm dây, nhảy cùng Gabby dưới nắng sớm. Một, hai, ba, bốn…",,có
+ct15.t1.l2,chinh,Dẫn truyện,"Cả tuần Nobita chỉ ngồi xem tivi. Hôm nay bạn ấy cầm gậy vung thật mạnh, không khởi động gì cả.",,có
+ct15.t1.l4,chinh,Bé Dẻo,"Nobita ơi, phải khởi động trước chứ! Tớ múa xong vẫn dẻo dai nè!",,có
+ct15.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem cơ bắp tay của Nobita nhé! Bé Dẻo đi cùng không?",,có
+ct15.t2.l4,chinh,Sao Ước,"Cơ bắp làm sao cho tay cử động được, Doraemon?",,có
+ct15.t3.l1,chinh,Cốm,"Doraemon ơi, lúc Nobita gập tay lên thì cơ nào làm việc?",,có
+ct15.t3.l5,chinh,Sao Ước,"Hôm nay cơ tay của Nobita mệt lả rồi, vì phải làm việc mạnh đột ngột quá.",,có
+ct15.t4.l2,chinh,Cốm,"Nobita ơi, cậu nghỉ tay một lúc, uống nước nhé. Rồi khởi động cùng Bé Dẻo!",,có
+ct15.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trên sân bóng.",,có
+ct15.t5.l2,chinh,Dẫn truyện,"Bé Dẻo dạy Nobita xoay vai, nghiêng người, kiễng chân. Nobita làm theo, cười tít mắt.",,có
+ct15.q2.goiY,cauhoi,,Bé Dẻo dạy Nobita.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct16.t1.l2,chinh,Dẫn truyện,"Nobita ăn hết bát mì, rồi bưng bát húp sạch cả nước dùng. Sùm sụp!",,có
+ct16.t1.l5,chinh,Cốm,"Bác Tanaka ơi, cháu muốn vào xem cơ thể Nobita làm gì với muối. Bác đi cùng tụi cháu không ạ?",,có
+ct16.t2.l1,chinh,Dẫn truyện,"Doraemon chiếu đầu xanh. Nobita há miệng kêu khát, Tàu Hạt Đậu vù vào theo, rồi bay tới sau lưng.",,có
+ct16.t3.l5,chinh,Bác Tanaka,"Hạt muối đấy cháu ạ! Nobita húp hết nước dùng, nên muối vào nhiều.",,có
+ct16.t3.l6,chinh,Doraemon,"Muối nhiều mà nước ít, thận phải làm thêm việc. Cơ thể đòi thêm nước, nên Nobita khát khô cổ.",,có
+ct16.t4.l1,chinh,Cốm,"Nobita ơi, cậu uống một cốc nước lọc nhé! Uống từng ngụm thôi.",,có
+ct16.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại giữa quán mì.",,có
+ct17.t1.l2,chinh,Dẫn truyện,"Nobita ngồi ở góc khuất tối, dí sát mắt vào máy tính bảng đọc truyện. Lâu lắm rồi bạn ấy chưa ngẩng lên.",,có
+ct17.t1.l3,chinh,Shizuka,"Nobita ơi, góc này tối lắm. Cậu để máy sát mắt quá rồi!",,có
+ct17.t1.l4,chinh,Nobita,"Shizuka ơi, mắt tớ mỏi quá. Chữ cứ nhoè nhoè, chớp mãi không rõ.",,có
+ct17.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem đôi mắt của Nobita nhé! Shizuka đi cùng tụi tớ không?",,có
+ct17.t2.l1,chinh,Dẫn truyện,"Doraemon chiếu đầu xanh. Nobita ngáp một cái thật dài, tàu vù vào miệng, rồi bay lên tới đôi mắt.",,có
+ct17.t2.l4,chinh,Sao Ước,"Ánh sáng vào mắt để làm gì vậy, Doraemon?",,có
+ct17.t3.l1,chinh,Dẫn truyện,"Phía sau mắt hiện lên trang truyện Nobita đang đọc, như màn chiếu phim. Nhưng hình nhoè nhoè!",,có
+ct17.t3.l3,chinh,Doraemon,"Sao Ước ơi, mắt Nobita mỏi rồi. Nhìn sát màn hình lâu quá, mắt phải làm việc vất vả.",,có
+ct17.t3.l5,chinh,Shizuka,"Giống tay mình xách túi nặng lâu quá thì mỏi, phải không Doraemon?",,có
+ct17.t3.l6,chinh,Doraemon,"Đúng rồi, Shizuka. Ở chỗ tối, mắt còn phải cố gắng nhiều hơn nữa.",,có
+ct17.t4.l1,chinh,Cốm,"Nobita ơi, cậu rời mắt khỏi máy, nhìn ra cửa sổ thật xa nhé!",,có
+ct17.t4.l4,chinh,Doraemon,"Nobita ơi, cứ xem màn hình hai mươi phút, cậu nhìn ra thật xa hai mươi giây nhé.",,có
+ct17.t4.l5,chinh,Shizuka,"Nobita ơi, cậu ngồi chỗ đủ sáng và để máy xa mắt hơn nữa nhé!",,có
+ct17.t4.l6,chinh,Sao Ước,Màn chiếu sáng rõ rồi! Mắt Nobita hết nhoè rồi!,,có
+ct17.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại giữa lối đi nhà sách.",,có
+ct17.t5.l2,chinh,Dẫn truyện,"Nobita mang máy tính bảng ra bàn đọc cạnh cửa sổ, chỗ sáng sủa nhất.",,có
+ct17.t5.l3,chinh,Nobita,"Shizuka ơi, mắt tớ đỡ mỏi rồi! Từ giờ tớ đọc chỗ sáng, để máy xa mắt.",,có
+ct17.t5.l4,chinh,Shizuka,"Nobita ơi, tớ sẽ nhắc cậu nghỉ mắt, nhìn xa ra cửa sổ nhé!",,có
+ct17.t5.l6,chinh,Dẫn truyện,"Trang sổ sáng lên, rồi bay về phía Đảo Âm Nhạc của Nhà Doozie.",,có
+ct17.q1.goiY,cauhoi,,Nobita nhìn ra cửa sổ.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct18.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay lên Đảo Âm Nhạc của Nhà Doozie, đậu cạnh cái loa to.",,có
+ct18.t1.l2,chinh,Swaggy Waggy,Yo yo! Chào Cốm! Hội diễn Đảo Âm Nhạc bắt đầu rồi! Ca sĩ mở màn là Jaian!,,có
+ct18.t1.l3,chinh,Dẫn truyện,"Jaian vặn loa to hết cỡ. Nobita đứng sát ngay bên loa, vỗ tay theo nhịp.",,có
+ct18.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem tai của Nobita nhé! Swaggy đi cùng tụi tớ không?",,có
+ct18.t2.l1,chinh,Dẫn truyện,"Doraemon chiếu đầu xanh. Nobita há miệng ngạc nhiên, tàu vù vào, theo một ống nhỏ từ cổ họng lên tai.",,có
+ct18.t3.l2,chinh,Doraemon,"Não nhận tin, thế là Nobita biết: Jaian đang hát! Tai giúp mình nghe đó, Cốm.",,có
+ct18.t3.l7,chinh,Swaggy Waggy,"Ôi không! Tớ mê nhạc, nhưng tớ không muốn tai Nobita bị hỏng đâu!",,có
+ct18.t4.l1,chinh,Cốm,"Nobita ơi, cậu lùi xa loa ra nhé! Nhờ Jaian vặn nhỏ loa lại!",,có
+ct18.t4.l2,chinh,Nobita,"Ừ, Cốm! Tớ lùi xa rồi. Jaian đang vặn nhỏ loa đây.",,có
+ct18.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại cạnh sàn nhảy.",,có
+ct18.t5.l2,chinh,Dẫn truyện,"Nobita đứng xa loa một chút, tai hết ù. Jaian vặn loa nhỏ vừa, rồi hát tiếp.",,có
+ct18.t5.l3,chinh,Jaian,"Hát nhỏ mà vẫn hay nhất! Đúng không, Swaggy?",,có
+ct18.t5.l4,chinh,Swaggy Waggy,Yo yo! Hay nhất luôn! Cả đảo nhảy theo Jaian nè!,,có
+ct18.q2.goiY,cauhoi,,Nobita nghe Jaian hát.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct19.t1.l2,chinh,Crouton Breadington,"Thơm lừng! Nobita ơi, nếm bánh sừng bò tớ vừa nướng đi!",,có
+ct19.t1.l3,chinh,Dẫn truyện,"Nobita bị cảm lạnh từ hôm qua. Bạn ấy hít mãi, hít mãi mà mũi vẫn nghẹt cứng.",,có
+ct19.t1.l4,chinh,Nobita,"Crouton ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch.",,có
+ct19.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem mũi Nobita nhé! Crouton đi cùng tụi tớ không?",,có
+ct19.t2.l1,chinh,Dẫn truyện,Nobita cố hít một hơi thật mạnh. Vút! Tàu Hạt Đậu bay theo làn gió vào mũi.,,có
+ct19.t2.l5,chinh,Sao Ước,"Bụi bị bắt lại rồi đi đâu, Doraemon?",,có
+ct19.t3.l4,chinh,Doraemon,Nobita bị cảm lạnh nên mũi ra nhiều nhầy và sưng lên. Mùi không vào tới được.,,có
+ct19.t3.l5,chinh,Crouton Breadington,Thảo nào Nobita ăn bánh thấy nhạt! Mũi nghẹt thì món gì cũng nhạt hết.,,có
+ct19.t4.l1,chinh,Cốm,"Nobita ơi, cậu nhờ mẹ giúp rửa mũi nhé! Rồi xì mũi thật nhẹ.",,có
+ct19.t4.l4,chinh,Crouton Breadington,"Nobita ơi, xì mũi đúng là thế này: lấy khăn giấy, xì nhẹ từng bên, bỏ giấy vào thùng, rửa tay!",,có
+ct19.t4.l6,chinh,Doraemon,"Hắt hơi đẩy bụi ra ngoài. Nobita ơi, nhớ che bằng khuỷu tay nhé!",,có
+ct19.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon vừa hết thì… Hắt xì! Tàu bay vút ra, nảy bật khỏi tay áo Nobita.",,có
+ct19.t5.l2,chinh,Dẫn truyện,Tàu đáp xuống mặt bàn rộng. Doraemon chiếu đầu cam. Cả đội to trở lại cạnh lò bánh.,,có
+ct19.t5.l4,chinh,Crouton Breadington,Thơm lừng! Nobita ngửi được bánh của tớ rồi! Cậu ăn thử chiếc còn ấm nhé!,,có
+ct20.t1.l3,chinh,Dẫn truyện,"Nobita ngồi xếp bằng, lưng cong như con tôm, chơi máy tính bảng đã lâu lắm rồi.",,có
+ct20.t1.l5,chinh,Cốm,"Người cũng có dây cáp đó, Robot Bin! Doraemon ơi, mình vào xem dây cáp của Nobita nhé!",,có
+ct20.t2.l1,chinh,Dẫn truyện,"Nobita ngáp một cái. Tàu Hạt Đậu bay vào miệng, rồi lượn tới một đường hầm dài sau lưng.",,có
+ct20.t2.l5,chinh,Robot Bin,Bíp bíp! Giống hệt dây cáp của tớ! Nhưng dây của Nobita mềm hơn nhiều!,,có
+ct20.t2.l6,chinh,Sao Ước,"Vì sao dây cáp phải nằm trong ống xương vậy, Doraemon?",,có
+ct20.t4.l1,chinh,Sao Ước,"Ơ, dây xuống chân Nobita sáng yếu quá! Tin nhắn đi chậm rì!",,có
+ct20.t4.l2,chinh,Doraemon,"Nobita ngồi đè lên chân lâu quá, nên tin nhắn khó đi qua. Vì thế chân tê như kiến bò.",,có
+ct20.t4.l3,chinh,Cốm,"Nobita ơi, cậu duỗi chân ra, đứng dậy đi lại một chút nhé!",,có
+ct20.t4.l6,chinh,Robot Bin,Bíp bíp! Tin nhắn tới nơi rồi! Ngón chân Nobita ngọ nguậy kìa!,,có
+ct20.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam. Cả đội to trở lại trong Phòng Thí Nghiệm AI.",,có
+ct20.t5.l3,chinh,Robot Bin,"Bíp bíp! Lát đạp xe về, Nobita đội mũ bảo hiểm này nhé!",,có
+ct20.t5.l4,chinh,Doraemon,"Nobita ơi, ngồi thẳng giúp giữ gìn xương sống. Đội mũ bảo hiểm giúp giữ an toàn cho não.",,có
+ct20.q2.goiY,cauhoi,,Nobita làm gì qua bộ đàm?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct21.t1.l2,chinh,Dẫn truyện,"Nobita xoay hộp câu đố mãi mà không mở được. Bạn ấy gãi đầu, thở dài.",,có
+ct21.t1.l3,chinh,Nobita,"Shizuka ơi, tớ chịu thôi! Đầu tớ chẳng nghĩ ra được gì cả.",,có
+ct21.t1.l4,chinh,Shizuka,"Nobita ơi, đừng nản! Mình thử từng bước, tớ ghi lại giúp cậu nhé.",,có
+ct21.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem bộ não của Nobita làm việc nhé! Shizuka đi cùng tụi tớ không?",,có
+ct21.t2.l1,chinh,Dẫn truyện,"Nobita thở dài, há miệng. Tàu Hạt Đậu bay vào, lượn lên cao, tới một vòm rộng lấp lánh.",,có
+ct21.t3.l3,chinh,Doraemon,"Nobita muốn xoay hộp, não liền nhắn tin xuống tay. Thế là tay xoay.",,có
+ct21.t3.l4,chinh,Cốm,"Doraemon ơi, vậy lúc giải câu đố, não làm gì?",,có
+ct21.t4.l1,chinh,Sao Ước,"Ơ, các đốm sáng nhấp nháy lung tung! Nobita đang rối quá!",,có
+ct21.t4.l2,chinh,Shizuka,"Nobita ơi, cậu hít thở chậm, rồi thử lại từng bước nhé. Tớ đọc to từng bước cho cậu.",,có
+ct21.t4.l3,chinh,Nobita,"Ừ, Shizuka! Tớ thở chậm rồi. Tớ nghe cậu đây.",,có
+ct21.t4.l4,chinh,Dẫn truyện,"Nobita nhìn kỹ hình trên hộp, nghe Shizuka đọc từng bước. Các đốm sáng bớt rối, nhấp nháy nhịp nhàng.",,có
+ct21.t4.l6,chinh,Nobita,"Cạch! Hộp mở rồi! Tớ giải được rồi, Shizuka ơi!",,có
+ct21.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Doraemon chiếu đầu cam, cả đội to trở lại trên đồi.",,có
+ct21.t5.l4,chinh,Doraemon,"Nobita ơi, gặp bài khó thì thở chậm, thử từng bước. Não thích được thử điều mới lắm.",,có
+ct21.q2.goiY,cauhoi,,Shizuka nhắc Nobita.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct22.t1.l2,chinh,Dẫn truyện,"Sáng nay lớp Nobita kiểm tra bảng cửu chương. Nobita ôm chồng vở, ngáp một cái thật dài.",,có
+ct22.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem não Nobita cất bài ở đâu nhé! Dẻo em đi cùng tụi tớ không?",,có
+ct22.t2.l1,chinh,Dẫn truyện,"Nobita lại ngáp thật to. Tàu Hạt Đậu bay vào, lượn lên não, nơi các đốm sáng nhấp nháy như sao.",,có
+ct22.t2.l2,chinh,Sao Ước,"Doraemon ơi, kìa có một tủ sách sáng ấm giữa trời sao!",,có
+ct22.t2.l4,chinh,Doraemon,Điều gì Nobita nhớ thật lâu đều được xếp gọn lên kệ ở đây.,,có
+ct22.t3.l3,chinh,Doraemon,"Tối qua Nobita học dồn, rồi ngủ quá ít. Não chưa kịp cất gì lên kệ cả.",,có
+ct22.t3.l4,chinh,Sao Ước,Thảo nào sáng nay Nobita quên sạch! Giấy để trên bàn dễ bay mất lắm.,,có
+ct22.t4.l1,chinh,Sao Ước,"Ối, Nobita lại ngáp! Giấy trên bàn bay lả tả mất rồi!",,có
+ct22.t4.l3,chinh,Cốm,"Nobita ơi, cậu thử nhớ xem: tim làm việc gì, phổi làm việc gì?",,có
+ct22.t4.l5,chinh,Dẫn truyện,"Mỗi lần Nobita nhớ ra, hai tấm thẻ lật lên, ghép thành một cặp sáng lấp lánh.",,có
+ct22.t4.l6,chinh,Dẻo em,"Nobita ơi, thấy chưa! Mỗi ngày học một chút, ngủ đủ giấc, là nhớ lâu thế đấy!",,có
+ct22.t5.l2,chinh,Dẫn truyện,Doraemon chiếu đầu cam. Cả đội to trở lại cạnh kệ thấp.,,có
+ct23.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay tới Đảo Nghỉ Ngơi nhà Doozie, đậu cạnh bàn trà thấp.",,có
+ct23.t1.l2,chinh,Puggie Paws,"Hì hì… Nobita ơi, tớ nhờ người lớn rót trà ấm rồi. Ngồi nghỉ với tớ nhé!",,có
+ct23.t1.l3,chinh,Dẫn truyện,"Cốc trà nóng đặt sát mép bàn. Nobita với tay lấy bánh, ngón tay chạm vào cốc.",,có
+ct23.t1.l4,chinh,Dẫn truyện,"Vụt! Nobita rụt tay lại ngay, nhanh hơn cả lúc kịp nghĩ.",,có
+ct23.t1.l5,chinh,Nobita,"Ối, nóng! Puggie ơi, sao tay tớ tự rụt lại nhanh thế nhỉ?",,có
+ct23.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem tin “Nóng!” chạy đường nào nhé! Puggie đi cùng tụi tớ không?",,có
+ct23.t2.l1,chinh,Dẫn truyện,"Nobita hít một hơi thật sâu. Tàu Hạt Đậu bay vào mũi, lượn xuống tới Dây Cáp Tủy Sống.",,có
+ct23.t2.l5,chinh,Puggie Paws,Hì hì… nhanh hơn cả lúc Nobita kịp nghĩ hả Doraemon?,,có
+ct23.t2.l6,chinh,Doraemon,"Đúng rồi, Puggie. Việc cơ thể tự làm thật nhanh như thế gọi là phản xạ.",,có
+ct23.t3.l4,chinh,Sao Ước,"Thế hôm trước Nobita hắt hơi cũng là phản xạ hả, Doraemon?",,có
+ct23.t4.l1,chinh,Sao Ước,Ối! Nobita lại với tay lấy bánh. Ấm trà nóng đang ở sát mép bàn!,,có
+ct23.t4.l2,chinh,Cốm,"Nobita ơi, cậu đẩy ấm trà vào giữa bàn nhé! Đồ nóng phải để xa mép bàn.",,có
+ct23.t4.l5,chinh,Puggie Paws,"Hì hì… Nobita ơi, lần sau muốn rót nước nóng, mình nhờ người lớn nhé!",,có
+ct23.t4.l6,chinh,Doraemon,"Nobita ơi, lỡ bị bỏng thì báo người lớn ngay, rồi xả nước mát lên chỗ đó nhé.",,có
+ct23.t5.l2,chinh,Dẫn truyện,Doraemon chiếu đầu cam. Cả đội to trở lại cạnh bàn trà.,,có
+ct23.t5.l3,chinh,Puggie Paws,"Nobita ơi, từ nay tớ đặt cốc nóng vào giữa bàn. Hì hì… mình ngồi nghỉ thôi!",,có
+ct23.q2.goiY,cauhoi,,Nobita đẩy ấm trà vào đâu?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct24.t1.l2,chinh,Dẫn truyện,"Tối nay Nobita ngủ lại trên đảo. Bạn ấy trùm chăn, lén chơi máy tính bảng tới khuya.",,có
+ct24.t1.l3,chinh,Dream Pup,"Suỵt… Nobita ơi, khuya lắm rồi. Cậu tắt máy đi ngủ nhé?",,có
+ct24.t1.l4,chinh,Nobita,"Dream Pup ơi, mắt tớ vẫn tỉnh queo. Tớ chẳng buồn ngủ chút nào!",,có
+ct24.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem nhà máy giấc ngủ trong não Nobita nhé! Dream Pup đi cùng tụi tớ không?",,có
+ct24.t2.l1,chinh,Dẫn truyện,"Nobita ngáp một cái thật khẽ. Tàu Hạt Đậu bay vào, lượn lên tới não.",,có
+ct24.t3.l1,chinh,Dẫn truyện,"Từ ngoài, ánh sáng xanh của máy tính bảng chiếu vào mắt Nobita. Sao ngủ giật mình, trốn mất.",,có
+ct24.t3.l3,chinh,Cốm,"Doraemon ơi, ngủ muộn một chút thì có sao đâu?",,có
+ct24.t3.l5,chinh,Doraemon,Bạn nhỏ cỡ tuổi Nobita cần ngủ khoảng chín đến mười hai tiếng mỗi ngày.,,có
+ct24.t3.l6,chinh,Dream Pup,"Suỵt… ngủ đủ thì sáng mai Nobita mới khoẻ, mới vui!",,có
+ct24.t4.l2,chinh,Cốm,"Nobita ơi, cậu tắt máy tính bảng, tắt cả đèn to nhé! Chỉ để đèn ngủ thôi.",,có
+ct24.t4.l5,chinh,Dream Pup,"Suỵt… Nobita ơi, nhắm mắt, thở chậm thôi nhé. Sao ngủ tới rồi.",,có
+ct24.t4.l6,chinh,Nobita,Ừ… Dream Pup ơi… tớ buồn ngủ quá rồi…,,có
+ct24.t5.l2,chinh,Dẫn truyện,Doraemon chiếu đầu cam thật khẽ. Cả đội to trở lại bên giường êm.,,có
+ct24.t5.l3,chinh,Nobita,"Chúc cả nhà ngủ ngon nhé… Mai tớ dậy sớm chơi với cậu, Dream Pup…",,có
+ct25.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay tới Đảo Ngon Miệng nhà Doozie, đậu trên xe đồ ăn.",,có
+ct25.t1.l3,chinh,Dẫn truyện,Nobita chỉ lấy cơm với xúc xích. Bạn ấy khẽ gạt đĩa rau sang một bên.,,có
+ct25.t1.l5,chinh,Cốm,"Doraemon ơi, mình vào xem món ăn đi đâu trong người Nobita nhé! Cream Pup đi cùng tụi tớ không?",,có
+ct25.t2.l1,chinh,Dẫn truyện,"Nobita há miệng ăn một miếng cơm. Tàu Hạt Đậu bay vào, theo đường ăn xuống tới ruột non.",,có
+ct25.t2.l5,chinh,Sao Ước,Còn chất béo thì sao hả Doraemon? Chất béo có xấu không?,,có
+ct25.t3.l1,chinh,Dẫn truyện,"Doraemon lấy ra một chiếc đĩa bốn ô thật to, giống đĩa của Nobita. Ba ô có món, riêng một ô trống trơn.",,có
+ct25.t3.l2,chinh,Cream Pup,"Ơ, ô này trống trơn kìa! Thiếu món gì vậy Doraemon?",,có
+ct25.t3.l3,chinh,Doraemon,"Ô vitamin và khoáng đó, Cream Pup. Rau và trái cây mang chúng tới, như những thợ sửa nhỏ.",,có
+ct25.t4.l1,chinh,Cốm,"Nobita ơi, xúc xích vẫn ngon mà. Cậu thêm rau và trái cây vào đĩa nhé!",,có
+ct25.t4.l3,chinh,Cream Pup,"Ngon quá đi! Nobita ơi, tớ tặng cậu thêm đĩa dưa hấu tráng miệng nữa nè!",,có
+ct25.t4.l5,chinh,Doraemon,"Đĩa đủ bốn nhóm, nhiều màu rau quả, là đĩa cầu vồng đó, Nobita!",,có
+ct25.t5.l1,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Nobita.,,có
+ct25.t5.l2,chinh,Dẫn truyện,"Tàu đáp xuống bãi cỏ rộng. Doraemon chiếu đầu cam, cả đội to trở lại cạnh xe đồ ăn.",,có
+ct26.t1.l1,chinh,Dẫn truyện,"Trang Sổ Tí Hon bay tới Đảo Bong Bóng nhà Doozie, đậu trên mép bồn tắm bọt.",,có
+ct26.t1.l2,chinh,Sequin,"Lấp lánh quá! Cốm ơi, Nobita ơi, ra xem bong bóng của tớ đi!",,có
+ct26.t1.l3,chinh,Dẫn truyện,"Nobita vừa đào đất trồng cây xong. Bạn ấy chạy tới, định bốc ngay một chiếc bánh quy.",,có
+ct26.t1.l4,chinh,Nobita,"Sequin ơi, tớ phủi hết đất rồi, tay sạch rồi mà!",,có
+ct26.t1.l5,chinh,Sequin,"Khoan đã, Nobita! Tay trông sạch chưa chắc đã sạch đâu.",,có
+ct26.t1.l6,chinh,Cốm,"Doraemon ơi, mình thu nhỏ xuống đầu ngón tay Nobita xem nhé! Sequin đi cùng tụi tớ không?",,có
+ct26.t2.l1,chinh,Dẫn truyện,"Nobita xòe tay ra. Tàu Hạt Đậu vẫn bọc Bong Bóng Êm, đáp xuống đầu ngón tay trỏ.",,có
+ct26.t2.l2,chinh,Sao Ước,"Ôi, toàn đồi với rãnh cong cong! Đây là đâu hả Doraemon?",,có
+ct26.t3.l1,chinh,Dẫn truyện,Bỗng một dòng nước chảy ào qua. Nobita đang dội tay dưới vòi nước cạnh bồn.,,có
+ct26.t4.l1,chinh,Cốm,"Nobita ơi, cậu rửa tay bằng xà phòng nhé! Sequin đọc từng bước cho cậu.",,có
+ct26.t4.l3,chinh,Sequin,"Nobita ơi, lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay. Chà mãi, chà mãi!",,có
+ct26.t4.l6,chinh,Doraemon,Đầu ngón tay sạch bong rồi! Giờ Nobita ăn bánh được rồi đấy.,,có
+ct26.t5.l2,chinh,Dẫn truyện,"Tàu đáp xuống mép bồn tắm rộng. Doraemon chiếu đầu cam, cả đội to trở lại.",,có
+ct26.t5.l4,chinh,Sequin,"Lấp lánh quá! Nobita ơi, lần sau cậu nhớ rửa đủ sáu bước nhé!",,có
+ct26.q1.goiY,cauhoi,,Bọt xà phòng của Sequin.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct26.q2.goiY,cauhoi,,Nobita định bốc bánh.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct27.t1.l2,chinh,Dẫn truyện,"Nobita đang chơi ở nhà búp bê thì bỗng thấy mệt, người nóng ran.",,có
+ct27.t1.l3,chinh,Nobita,"Gabby ơi, tớ mỏi người quá, đầu cũng nặng nữa. Tớ chẳng muốn chơi gì cả.",,có
+ct27.t1.l4,chinh,Gabby,"Nobita ơi, trán cậu nóng quá! Mình báo người lớn ngay nhé!",,có
+ct27.t1.l5,chinh,Dẫn truyện,Mẹ Cốm đi làm chưa về. Ba Cốm đo nhiệt độ: Nobita sốt khoảng 38 độ. Ba gọi báo Mẹ Nobita ngay.,,có
+ct27.t1.l6,chinh,Cốm,"Doraemon ơi, mình vào xem cơ thể Nobita đang làm gì nhé!",,có
+ct27.t1.l7,chinh,Gabby,"Ừ, Cốm! Tớ ở lại rót nước cho Nobita nhé.",,có
+ct27.t1.c1,cham,Gabby,Ba Cốm đo cho Nobita rồi!,,có
+ct27.t2.l1,chinh,Dẫn truyện,"Nobita ngáp một cái thật dài. Tàu Hạt Đậu bay vào, theo dòng máu ấm chảy đi.",,có
+ct27.t2.l2,chinh,Sao Ước,"Ối, ấm quá! Doraemon ơi, có phải cơ thể Nobita bị hỏng rồi không?",,có
+ct27.t3.l1,chinh,Cốm,"Mẹ ơi, con là Cốm đây ạ! Nobita bị sốt, con nhắc bạn ấy thế nào ạ?",,có
+ct27.t3.l2,chinh,Mẹ Cốm,"Cốm ơi, mẹ nghe rồi. Nobita báo người lớn ngay là giỏi lắm.",,có
+ct27.t3.l3,chinh,Mẹ Cốm,"Các con nhắc Nobita uống nhiều nước, nằm nghỉ, mặc áo mỏng thoáng mát nhé.",,có
+ct27.t3.l5,chinh,Mẹ Cốm,"Nếu Nobita khó thở hay mệt lả, phải đi khám bác sĩ ngay. Các con nhớ nhé!",,có
+ct27.t4.l2,chinh,Cốm,"Nobita ơi, cậu uống nước, nằm nghỉ, đắp khăn ấm nhé! Đừng trùm chăn dày nha!",,có
+ct27.t4.l5,chinh,Doraemon,Nghỉ ngơi và uống nước giúp bạch cầu khoẻ. Cơ thể Nobita đang thắng rồi!,,có
+ct27.t5.l1,chinh,Dẫn truyện,Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Nobita.,,có
+ct27.t5.l2,chinh,Dẫn truyện,"Tàu đáp xuống mặt tủ đầu giường rộng. Doraemon chiếu đầu cam, cả đội to trở lại.",,có
+ct27.t5.l4,chinh,Gabby,"Nobita ơi, mẹ cậu tới đón rồi kìa! Về nhà nghỉ cho thật khoẻ nhé!",,có
+ct27.q1.goiY,cauhoi,,Gabby rủ Nobita làm gì?,,"chỉ khi game đọc câu hỏi, câu kết"
+ct28.t1.l2,chinh,Dẫn truyện,"Nobita và Doozie vừa chơi đuổi bắt quanh tháp. Áo Nobita ướt đẫm, mặt đỏ bừng.",,có
+ct28.t1.l5,chinh,Cốm,"Doraemon ơi, mình thu nhỏ xuống da tay Nobita xem nhé! Doozie đi cùng tụi tớ không?",,có
+ct28.t2.l1,chinh,Dẫn truyện,"Đèn xanh chiếu, cả đội thu nhỏ, đáp xuống da cánh tay Nobita. Tàu vẫn bọc Bong Bóng Êm.",,có
+ct28.t2.l4,chinh,Doozie,Vì sao người mình lại ra mồ hôi hả Doraemon?,,có
+ct28.t3.l5,chinh,Doraemon,"Đúng rồi, Doozie. Cún lè lưỡi, thở hà hà, hơi nước bay ra từ lưỡi giúp cún mát.",,có
+ct28.t4.l3,chinh,Cốm,"Nobita ơi, cậu vào bóng cây nghỉ, uống nước, lấy khăn lau mồ hôi nhé!",,có
+ct28.t5.l1,chinh,Dẫn truyện,"Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu rời cánh tay Nobita, Doraemon chiếu đầu cam. Cả đội to trở lại.",,có
+ct28.t5.l2,chinh,Dẫn truyện,"Chiều hôm đó, cả nhóm về hiên nhà Nobita. Nobita vừa tắm xong, mặc bộ quần áo sạch thơm.",,có
+ct28.t5.l3,chinh,Nobita,"Doozie ơi, áo ướt mồ hôi để lâu là có mùi. Tắm xong, thay đồ, tớ thơm tho rồi!",,có
+ct28.t5.l4,chinh,Doozie,"Nobita ơi, mai mình chơi tiếp, nhớ mang bình nước nhé!",,có
+ct28.q2.goiY,cauhoi,,Nobita ngồi dưới bóng cây.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct28.q3.goiY,cauhoi,,Nobita về hiên nhà.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct29.t1.l2,chinh,Gabby,Chào cả nhà! Hôm nay mình mở tiệc mừng Nobita khoẻ lại nhé!,,có
+ct29.t1.l4,chinh,Dẫn truyện,"Nobita kể chuyện hôm qua áo ướt đẫm mồ hôi. Bạn ấy cười to, cười mãi.",,có
+ct29.t1.l6,chinh,Cốm,"Chuyến cuối đây! Gabby ơi, cậu đi cùng tụi tớ không?",,có
+ct29.t1.l7,chinh,Dẫn truyện,"Pandy chạy tới, run run xin đi cùng. Bé Lợi Khuẩn trên vai Cốm vẫy râu rối rít.",,có
+ct29.t2.l3,chinh,Sao Ước,"Pandy ơi, đừng sợ! Tớ sáng hơn cả đèn pin nè!",,có
+ct29.t3.l6,chinh,Gabby,Tạm biệt các bạn lợi khuẩn! Nobita sẽ ăn thật nhiều rau!,,có
+ct29.t4.l6,chinh,Dẫn truyện,"Cổng mở. Tàu bay xuống lá phổi, chờ hơi thở ra của Nobita.",,có
+ct29.t5.l1,chinh,Dẫn truyện,"Phù! Hơi thở ra đưa tàu bay ra, đáp xuống bãi cỏ. Doraemon chiếu đầu cam, cả đội to trở lại.",,có
+ct29.t5.l4,chinh,Gabby,"Mọi người ơi, nâng cốc nước lọc mừng Nobita nào!",,có
+ct30.t1.l4,chinh,Shizuka,"Nobita ơi, cậu ngủ sớm nên mới dậy sớm được đấy!",,có
+ct30.t1.l6,chinh,Cốm,Tụi mình đã đi khắp cơ thể Nobita rồi. Giờ đến lượt Nobita tự chăm nhé!,,có
+ct30.t2.l1,chinh,Dẫn truyện,"Jaian và Suneo chạy tới. Nobita mở một tờ giấy to, viết thật nắn nót.",,có
+ct30.t2.l5,chinh,Suneo,"Nobita ơi, tớ từng uống nhiều nước có ga lắm. Giờ tớ đổi sang nước lọc rồi!",,có
+ct30.t3.l1,chinh,Dẫn truyện,"Mặt trời lên cao. Cả nhóm xếp hàng trên cát, Jaian đứng đầu hô thật to.",,có
+ct30.t3.l4,chinh,Cốm,"Đúng rồi, Nobita! Chạy nhảy giúp tim và cơ khoẻ lên đó!",,có
+ct30.t3.l5,chinh,Suneo,"Phù, mệt quá! Jaian ơi, tớ nghỉ một chút, uống nước lọc đã.",,có
+ct30.t4.l1,chinh,Nobita,"Doraemon ơi, tớ muốn xếp lịch cho cả ngày. Cậu giúp tớ nhé!",,có
+ct30.t4.l2,chinh,Doraemon,"Được thôi, Nobita! Sáng đánh răng, ăn sáng. Chiều chạy nhảy. Tối rửa tay, tắm rồi ngủ sớm.",,có
+ct30.t4.l4,chinh,Dẫn truyện,Doraemon cất Đèn Pin Tí Hon vào túi thần kỳ. Chuyến phiêu lưu tí hon đã xong.,,có
+ct30.t5.l2,chinh,Nobita,"Cảm ơn Cốm, Doraemon, Sao Ước! Nhờ các cậu, tớ hiểu cơ thể mình hơn.",,có
+ct30.t5.l4,chinh,Jaian,"Nobita ơi, mai mình lại dậy sớm ngắm bình minh nhé! Tớ hát nhỏ thôi!",,có
+ct30.q1.goiY,cauhoi,,Nobita dậy sớm ngắm bình minh.,,"chỉ khi game đọc câu hỏi, câu kết"
+ct01.t1.noi,tentrang,,Bụng Nobita kêu ục ục,,"không, chỉ hiện chữ"
+ct02.t1.noi,tentrang,,Răng Nobita ê ê,,"không, chỉ hiện chữ"
+ct27.t1.noi,tentrang,,Nobita nóng ran người,,"không, chỉ hiện chữ"
+ct29.t1.noi,tentrang,,Tiệc mừng Nobita khoẻ,,"không, chỉ hiện chữ"

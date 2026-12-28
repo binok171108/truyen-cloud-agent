@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch17",
+ "title": "Chương 17: Rạp Chiếu Đôi Mắt",
+ "lines": [
+  {
+   "id": "cothe-ch17-t1-l1",
+   "goc": "ct17.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới nhà sách lớn, đậu trên kệ truyện tranh."
+  },
+  {
+   "id": "cothe-ch17-t1-l2",
+   "goc": "ct17.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ngồi ở góc khuất tối, dí sát mắt vào máy tính bảng đọc truyện. Lâu lắm rồi bạn ấy chưa ngẩng lên."
+  },
+  {
+   "id": "cothe-ch17-t1-l3",
+   "goc": "ct17.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, góc này tối lắm. Cậu để máy sát mắt quá rồi!"
+  },
+  {
+   "id": "cothe-ch17-t1-l4",
+   "goc": "ct17.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mây ơi, mắt tớ mỏi quá. Chữ cứ nhoè nhoè, chớp mãi không rõ."
+  },
+  {
+   "id": "cothe-ch17-t1-l5",
+   "goc": "ct17.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem đôi mắt của Minh nhé! Mây đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch17-t1-l6",
+   "goc": "ct17.t1.l6",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đi chứ! Tớ mang sổ theo, xem gì tớ ghi lại hết."
+  },
+  {
+   "id": "cothe-ch17-t1-c1",
+   "goc": "ct17.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Truyện hay quá, tớ quên giờ!"
+  },
+  {
+   "id": "cothe-ch17-t1-c2",
+   "goc": "ct17.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đọc sách nhớ ngồi chỗ sáng!"
+  },
+  {
+   "id": "cothe-ch17-t1-c3",
+   "goc": "ct17.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhà sách nhiều truyện ghê!"
+  },
+  {
+   "id": "cothe-ch17-t2-l1",
+   "goc": "ct17.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu xanh. Minh ngáp một cái thật dài, tàu vù vào miệng, rồi bay lên tới đôi mắt."
+  },
+  {
+   "id": "cothe-ch17-t2-l2",
+   "goc": "ct17.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đậu trong một căn phòng tròn, trong veo như quả bóng thạch. Phía trước có một ô cửa tròn màu đen."
+  },
+  {
+   "id": "cothe-ch17-t2-l3",
+   "goc": "ct17.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, đây là bên trong mắt. Ánh sáng đi vào mắt qua ô cửa tròn đó."
+  },
+  {
+   "id": "cothe-ch17-t2-l4",
+   "goc": "ct17.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ánh sáng vào mắt để làm gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch17-t2-l5",
+   "goc": "ct17.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có ánh sáng, mắt mới nhìn thấy. Trong phòng tối om, mắt chẳng thấy gì cả."
+  },
+  {
+   "id": "cothe-ch17-t2-l6",
+   "goc": "ct17.t2.l6",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mắt cần ánh sáng để nhìn. Tớ ghi vào sổ rồi nhé, Cốm!"
+  },
+  {
+   "id": "cothe-ch17-t2-c1",
+   "goc": "ct17.t2.c1",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ánh sáng vào qua ô cửa tròn!"
+  },
+  {
+   "id": "cothe-ch17-t2-c2",
+   "goc": "ct17.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mắt cần ánh sáng, tớ ghi rồi!"
+  },
+  {
+   "id": "cothe-ch17-t2-c3",
+   "goc": "ct17.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Rạp chiếu tròn đẹp quá!"
+  },
+  {
+   "id": "cothe-ch17-t3-l1",
+   "goc": "ct17.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phía sau mắt hiện lên trang truyện Minh đang đọc, như màn chiếu phim. Nhưng hình nhoè nhoè!"
+  },
+  {
+   "id": "cothe-ch17-t3-l2",
+   "goc": "ct17.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ kìa, chú mèo trong truyện mờ tịt, chẳng thấy râu đâu!"
+  },
+  {
+   "id": "cothe-ch17-t3-l3",
+   "goc": "ct17.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao Ước ơi, mắt Minh mỏi rồi. Nhìn sát màn hình lâu quá, mắt phải làm việc vất vả."
+  },
+  {
+   "id": "cothe-ch17-t3-l4",
+   "goc": "ct17.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mắt mỏi thì hình nhoè, mắt cay, phải chớp liên tục."
+  },
+  {
+   "id": "cothe-ch17-t3-l5",
+   "goc": "ct17.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Giống tay mình xách túi nặng lâu quá thì mỏi, phải không Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch17-t3-l6",
+   "goc": "ct17.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Mây. Ở chỗ tối, mắt còn phải cố gắng nhiều hơn nữa."
+  },
+  {
+   "id": "cothe-ch17-t3-c1",
+   "goc": "ct17.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hình nhoè vì mắt mỏi rồi."
+  },
+  {
+   "id": "cothe-ch17-t3-c2",
+   "goc": "ct17.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mắt mỏi thì phải nghỉ thôi!"
+  },
+  {
+   "id": "cothe-ch17-t3-c3",
+   "goc": "ct17.t3.c3",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ vẽ hình nhoè vào sổ!"
+  },
+  {
+   "id": "cothe-ch17-t4-l1",
+   "goc": "ct17.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu rời mắt khỏi máy, nhìn ra cửa sổ thật xa nhé!"
+  },
+  {
+   "id": "cothe-ch17-t4-l2",
+   "goc": "ct17.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ nhìn ra cửa sổ đếm mây nè. Mây trắng như kẹo bông!"
+  },
+  {
+   "id": "cothe-ch17-t4-l3",
+   "goc": "ct17.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhìn ra xa, mắt được nghỉ. Hình trên màn chiếu rõ dần."
+  },
+  {
+   "id": "cothe-ch17-t4-l4",
+   "goc": "ct17.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ơi, cứ xem màn hình hai mươi phút, cậu nhìn ra thật xa hai mươi giây nhé."
+  },
+  {
+   "id": "cothe-ch17-t4-l5",
+   "goc": "ct17.t4.l5",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, cậu ngồi chỗ đủ sáng và để máy xa mắt hơn nữa nhé!"
+  },
+  {
+   "id": "cothe-ch17-t4-l6",
+   "goc": "ct17.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Màn chiếu sáng rõ rồi! Mắt Minh hết nhoè rồi!"
+  },
+  {
+   "id": "cothe-ch17-t4-c1",
+   "goc": "ct17.t4.c1",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mây trắng như kẹo bông!"
+  },
+  {
+   "id": "cothe-ch17-t4-c2",
+   "goc": "ct17.t4.c2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhìn xa, mắt được nghỉ."
+  },
+  {
+   "id": "cothe-ch17-t4-c3",
+   "goc": "ct17.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hình rõ nét rồi!"
+  },
+  {
+   "id": "cothe-ch17-t5-l1",
+   "goc": "ct17.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa lối đi nhà sách."
+  },
+  {
+   "id": "cothe-ch17-t5-l2",
+   "goc": "ct17.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh mang máy tính bảng ra bàn đọc cạnh cửa sổ, chỗ sáng sủa nhất."
+  },
+  {
+   "id": "cothe-ch17-t5-l3",
+   "goc": "ct17.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mây ơi, mắt tớ đỡ mỏi rồi! Từ giờ tớ đọc chỗ sáng, để máy xa mắt."
+  },
+  {
+   "id": "cothe-ch17-t5-l4",
+   "goc": "ct17.t5.l4",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, tớ sẽ nhắc cậu nghỉ mắt, nhìn xa ra cửa sổ nhé!"
+  },
+  {
+   "id": "cothe-ch17-t5-l5",
+   "goc": "ct17.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Đọc đủ sáng, để xa, nghỉ mắt."
+  },
+  {
+   "id": "cothe-ch17-t5-l6",
+   "goc": "ct17.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Âm Nhạc của Nhà Gió."
+  },
+  {
+   "id": "cothe-ch17-q1-cauHoi",
+   "goc": "ct17.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dùng màn hình hai mươi phút, em làm gì?"
+  },
+  {
+   "id": "cothe-ch17-q1-khen",
+   "goc": "ct17.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nhìn xa cho mắt nghỉ."
+  },
+  {
+   "id": "cothe-ch17-q1-goiY",
+   "goc": "ct17.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh nhìn ra cửa sổ."
+  },
+  {
+   "id": "cothe-ch17-q1-lc1",
+   "goc": "ct17.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhìn xa hai mươi giây"
+  },
+  {
+   "id": "cothe-ch17-q1-lc2",
+   "goc": "ct17.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dí sát hơn"
+  },
+  {
+   "id": "cothe-ch17-q1-lc3",
+   "goc": "ct17.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tắt đèn"
+  },
+  {
+   "id": "cothe-ch17-q2-cauHoi",
+   "goc": "ct17.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mắt cần gì để nhìn thấy?"
+  },
+  {
+   "id": "cothe-ch17-q2-khen",
+   "goc": "ct17.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Có ánh sáng mới nhìn thấy."
+  },
+  {
+   "id": "cothe-ch17-q2-goiY",
+   "goc": "ct17.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ánh sáng vào qua ô cửa tròn."
+  },
+  {
+   "id": "cothe-ch17-q2-lc1",
+   "goc": "ct17.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ánh sáng"
+  },
+  {
+   "id": "cothe-ch17-q2-lc2",
+   "goc": "ct17.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bóng tối"
+  },
+  {
+   "id": "cothe-ch17-q2-lc3",
+   "goc": "ct17.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tiếng nhạc"
+  },
+  {
+   "id": "cothe-ch17-ket",
+   "goc": "ct17.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Đôi mắt!"
+  },
+  {
+   "id": "cothe-ch17-t5-c1",
+   "goc": "ct17.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đọc chỗ sáng, mắt vui!"
+  },
+  {
+   "id": "cothe-ch17-t5-c2",
+   "goc": "ct17.t5.c2",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi đủ cả rồi!"
+  },
+  {
+   "id": "cothe-ch17-t5-c3",
+   "goc": "ct17.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhìn xa xa, mây bay bay!"
+  }
+ ]
+}

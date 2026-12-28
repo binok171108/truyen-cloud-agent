@@ -1,0 +1,454 @@
+{
+"ct01": {
+"so": 1,
+"ten": "Lệnh Thu Nhỏ",
+"noi": [
+"Bụng Nobita kêu ục ục",
+"Đèn Pin Tí Hon",
+"Lắp Tàu Hạt Đậu",
+"Rừng cỏ khổng lồ",
+"Thành phố tế bào"
+],
+"dung": [
+0,
+0
+]
+},
+"ct02": {
+"so": 2,
+"ten": "Cổng Thành Răng Sữa",
+"noi": [
+"Răng Nobita ê ê",
+"Dãy núi răng trắng",
+"Đám Sâu Răng tím",
+"Cơn mưa bọt",
+"Răng sữa và răng mới"
+],
+"dung": [
+0,
+0
+]
+},
+"ct03": {
+"so": 3,
+"ten": "Dòng Sông Nước Bọt",
+"noi": [
+"Món ăn không có vị",
+"Dòng sông nước bọt",
+"Năm vị trên lưỡi",
+"Nhai chậm, nếm kỹ",
+"Mũi cũng giúp nếm"
+],
+"dung": [
+0,
+0
+]
+},
+"ct04": {
+"so": 4,
+"ten": "Đường Trượt Thực Quản",
+"noi": [
+"Sặc bánh mì",
+"Ngã ba cổ họng",
+"Vì sao bị sặc",
+"Gác cửa nắp lá",
+"Đường trượt mềm"
+],
+"dung": [
+0,
+0
+]
+},
+"ct05": {
+"so": 5,
+"ten": "Vương Quốc Dạ Dày",
+"noi": [
+"Ba lon nước có ga",
+"Cái túi biết co bóp",
+"Bọt ga đầy bụng",
+"Khay đồ dễ cho bụng",
+"Ăn vừa đủ no"
+],
+"dung": [
+0,
+0
+]
+},
+"ct06": {
+"so": 6,
+"ten": "Mê Cung Ruột Non",
+"noi": [
+"Cơm đi đâu rồi?",
+"Đường hầm rất dài",
+"Lông nhung hút chất bổ",
+"Gặp Bé Lợi Khuẩn",
+"Bạn mới lên tàu"
+],
+"dung": [
+0,
+0
+]
+},
+"ct07": {
+"so": 7,
+"ten": "Nhà Máy Ruột Già",
+"noi": [
+"Bụng nặng trĩu",
+"Nhà máy ruột già",
+"Đoàn tàu bị kẹt",
+"Chổi chất xơ",
+"Nhẹ cả bụng"
+],
+"dung": [
+0,
+0
+]
+},
+"ct08": {
+"so": 8,
+"ten": "Pháo Đài Gan",
+"noi": [
+"Gói kẹo không nhãn",
+"Pháo đài bên phải",
+"Hạt vàng, hạt tím",
+"Túi mật xanh lá",
+"Hỏi người lớn trước"
+],
+"dung": [
+0,
+0
+]
+},
+"ct09": {
+"so": 9,
+"ten": "Trạm Bơm Trái Tim",
+"noi": [
+"Tim đập thình thịch",
+"Trạm bơm cỡ nắm tay",
+"Bốn căn phòng, bốn cánh cửa",
+"Nhanh rồi chậm",
+"Tim khoẻ nhờ vận động"
+],
+"dung": [
+0,
+0
+]
+},
+"ct10": {
+"so": 10,
+"ten": "Cao Tốc Hồng Cầu",
+"noi": [
+"Leo bậc đá",
+"Đường cao tốc màu hồng",
+"Chở bóng ôxi",
+"Món ăn có sắt",
+"Leo từng bậc một"
+],
+"dung": [
+0,
+0
+]
+},
+"ct11": {
+"so": 11,
+"ten": "Đám Mây Phổi",
+"noi": [
+"Đám khói trên đường",
+"Cây phế quản",
+"Đổi khí trong túi nhỏ",
+"Bụi mịn bám vào",
+"Hít thở gió rừng"
+],
+"dung": [
+0,
+0
+]
+},
+"ct12": {
+"so": 12,
+"ten": "Tấm Khiên Làn Da",
+"noi": [
+"Ngã xe đạp",
+"Bức tường làn da",
+"Đội vá tiểu cầu",
+"Lớp vảy nâu",
+"Đội mũ rồi hãy đạp"
+],
+"dung": [
+0,
+0
+]
+},
+"ct13": {
+"so": 13,
+"ten": "Trận Chiến Bạch Cầu",
+"noi": [
+"Gãi bằng tay bẩn",
+"Kẻ lạ lọt vào",
+"Đội bảo vệ áo trắng",
+"Cả đội cổ vũ",
+"Tay sạch, chơi tiếp"
+],
+"dung": [
+0,
+0
+]
+},
+"ct14": {
+"so": 14,
+"ten": "Rừng Xương",
+"noi": [
+"Muốn cao thật nhanh",
+"Rừng cột trắng",
+"Mũ cứng, lồng chắn",
+"Xương cần gì để lớn",
+"Nhảy dây dưới nắng"
+],
+"dung": [
+0,
+0
+]
+},
+"ct15": {
+"so": 15,
+"ten": "Phòng Tập Cơ Bắp",
+"noi": [
+"Cánh tay mỏi nhừ",
+"Những sợi dây chun",
+"Co lại, thả lỏng",
+"Khởi động cùng Bé Dẻo",
+"Dẻo dai mỗi ngày"
+],
+"dung": [
+0,
+0
+]
+},
+"ct16": {
+"so": 16,
+"ten": "Hồ Chứa Của Thận",
+"noi": [
+"Húp sạch nước dùng",
+"Hai hạt đậu sau lưng",
+"Hồ chứa và hạt muối",
+"Uống nước lọc mát",
+"Mì ngon, nước lọc mát"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"ct17": {
+"so": 17,
+"ten": "Rạp Chiếu Đôi Mắt",
+"noi": [
+"Đọc trong góc tối",
+"Rạp chiếu tròn trong veo",
+"Hình nhoè vì mắt mỏi",
+"Nhìn xa, đếm mây",
+"Đọc đủ sáng, nghỉ mắt"
+],
+"dung": [
+0,
+0
+]
+},
+"ct18": {
+"so": 18,
+"ten": "Đường Hầm Âm Thanh",
+"noi": [
+"Loa to hết cỡ",
+"Mặt trống trong tai",
+"Tin nhắn lên não",
+"Vặn nhỏ, lùi xa",
+"Hát nhỏ vẫn hay"
+],
+"dung": [
+0,
+0
+]
+},
+"ct19": {
+"so": 19,
+"ten": "Trạm Gác Mũi",
+"noi": [
+"Mũi nghẹt mất rồi",
+"Rừng lông mũi",
+"Chỗ ngửi mùi bị che",
+"Rửa mũi cùng mẹ",
+"Hắt xì! Thơm lừng!"
+],
+"dung": [
+0,
+0
+]
+},
+"ct20": {
+"so": 20,
+"ten": "Dây Cáp Tủy Sống",
+"noi": [
+"Chân tê như kiến bò",
+"Dây cáp chính",
+"Tin nhắn chạy vút",
+"Dẫn tin xuống ngón chân",
+"Ngồi thẳng, đội mũ"
+],
+"dung": [
+0,
+0
+]
+},
+"ct21": {
+"so": 21,
+"ten": "Trung Tâm Chỉ Huy Não",
+"noi": [
+"Câu đố khó quá",
+"Bầu trời trong đầu",
+"Não chỉ huy mọi việc",
+"Thử từng bước một",
+"Não chỉ huy giỏi"
+],
+"dung": [
+0,
+0
+]
+},
+"ct22": {
+"so": 22,
+"ten": "Thư Viện Ký Ức",
+"noi": [
+"Học dồn, quên sạch",
+"Tủ sách giữa trời sao",
+"Bàn tạm chất đầy giấy",
+"Ghép cặp thẻ nhớ",
+"Ôn mỗi ngày một ít"
+],
+"dung": [
+0,
+0
+]
+},
+"ct23": {
+"so": 23,
+"ten": "Phản Xạ Chớp Nhoáng",
+"noi": [
+"Ối, cốc nóng quá!",
+"Tin Nóng chạy thật nhanh",
+"Phản xạ bảo vệ mình",
+"Đồ nóng xa mép bàn",
+"Nhanh hơn cả nghĩ"
+],
+"dung": [
+0,
+0
+]
+},
+"ct24": {
+"so": 24,
+"ten": "Nhà Máy Giấc Ngủ",
+"noi": [
+"Trùm chăn chơi khuya",
+"Nhà máy sao ngủ",
+"Sao ngủ trốn ánh xanh",
+"Tắt hết ánh sáng xanh",
+"Ngủ ngon là lớn nhanh"
+],
+"dung": [
+0,
+0
+]
+},
+"ct25": {
+"so": 25,
+"ten": "Bữa Ăn Cầu Vồng",
+"noi": [
+"Chỉ cơm với xúc xích",
+"Bốn nhóm chất",
+"Ô đĩa trống trơn",
+"Đĩa cầu vồng",
+"Mỗi bữa đủ chất"
+],
+"dung": [
+0,
+0
+]
+},
+"ct26": {
+"so": 26,
+"ten": "Chiến Dịch Rửa Tay 6 Bước",
+"noi": [
+"Định bốc bánh ăn ngay",
+"Rãnh vân tay",
+"Nước và xà phòng",
+"Chà mãi, chà mãi!",
+"Tay thơm phức"
+],
+"dung": [
+0,
+0
+]
+},
+"ct27": {
+"so": 27,
+"ten": "Nhiệt Kế Cơn Sốt",
+"noi": [
+"Nobita nóng ran người",
+"Virus cúm lẻn vào",
+"Mẹ Cốm dặn dò",
+"Bạch cầu thắng rồi!",
+"Nghỉ ngơi cho khoẻ"
+],
+"dung": [
+0,
+0
+]
+},
+"ct28": {
+"so": 28,
+"ten": "Giọt Mồ Hôi Mát Rượi",
+"noi": [
+"Nóng ran giữa trưa",
+"Lỗ chân lông tí xíu",
+"Mồ hôi bay đi",
+"Uống nước, nghỉ bóng mát",
+"Tắm xong, thơm tho"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"ct29": {
+"so": 29,
+"ten": "Đại Tiệc Hồi Phục",
+"noi": [
+"Tiệc mừng Nobita khoẻ",
+"Chào trạm bơm",
+"Chào họ hàng Lợi Khuẩn",
+"Cổng ra ôn bài",
+"Mọi bộ phận cùng làm"
+],
+"dung": [
+0,
+0
+]
+},
+"ct30": {
+"so": 30,
+"ten": "Chào Ngày Mới Khoẻ Mạnh",
+"noi": [
+"Bình minh trên biển",
+"Năm thói quen vàng",
+"Tập thể dục trên cát",
+"Lịch một ngày khoẻ",
+"Ngôi nhà quý nhất"
+],
+"dung": [
+0,
+0
+]
+}
+}

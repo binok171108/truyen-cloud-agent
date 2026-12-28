@@ -1,0 +1,494 @@
+{
+ "chapter": "cothe-ch06",
+ "title": "Chương 6: Mê Cung Ruột Non",
+ "lines": [
+  {
+   "id": "cothe-ch06-t1-l1",
+   "goc": "ct06.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Minh."
+  },
+  {
+   "id": "cothe-ch06-t1-l2",
+   "goc": "ct06.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ăn hết khay cơm, rồi xoa bụng, ngáp một cái thật dài."
+  },
+  {
+   "id": "cothe-ch06-t1-l3",
+   "goc": "ct06.t1.l3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Minh ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?"
+  },
+  {
+   "id": "cothe-ch06-t1-l4",
+   "goc": "ct06.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ cũng không biết nữa, Dẻo em ạ. Chắc là… vào bụng rồi nằm im ở đó?"
+  },
+  {
+   "id": "cothe-ch06-t1-l5",
+   "goc": "ct06.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình vào xem đi! Lịch Nhỏ ơi, cho Dẻo em đi cùng nhé!"
+  },
+  {
+   "id": "cothe-ch06-t1-l6",
+   "goc": "ct06.t1.l6",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hay quá! Tớ được đi tàu tí hon!"
+  },
+  {
+   "id": "cothe-ch06-t1-l7",
+   "goc": "ct06.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi. Tớ ngáp thêm cái nữa đây. Oáp…"
+  },
+  {
+   "id": "cothe-ch06-t1-c1",
+   "goc": "ct06.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cơm, rau, thịt, canh, tớ ăn hết rồi!"
+  },
+  {
+   "id": "cothe-ch06-t1-c2",
+   "goc": "ct06.t1.c2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn món tráng miệng?"
+  },
+  {
+   "id": "cothe-ch06-t1-c3",
+   "goc": "ct06.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sân trường rộng quá!"
+  },
+  {
+   "id": "cothe-ch06-t2-l1",
+   "goc": "ct06.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đi qua dạ dày, chui vào một đường hầm mềm, cong qua cong lại. Đó là ruột non."
+  },
+  {
+   "id": "cothe-ch06-t2-l2",
+   "goc": "ct06.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ruột non rất dài. Ở người lớn, nó dài khoảng sáu mét, cuộn gọn trong bụng."
+  },
+  {
+   "id": "cothe-ch06-t2-l3",
+   "goc": "ct06.t2.l3",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Sáu mét á? Thế còn bụng Minh, sao chứa vừa?"
+  },
+  {
+   "id": "cothe-ch06-t2-l4",
+   "goc": "ct06.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vì nó cuộn lại, như sợi dây thừng cuộn tròn trong hộp đó, Dẻo em."
+  },
+  {
+   "id": "cothe-ch06-t2-l5",
+   "goc": "ct06.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, nhìn vách ruột kìa! Toàn ngón tay mềm vẫy vẫy!"
+  },
+  {
+   "id": "cothe-ch06-t2-l6",
+   "goc": "ct06.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là lông nhung. Có rất nhiều lông nhung, như một rừng cây nhỏ."
+  },
+  {
+   "id": "cothe-ch06-t2-c1",
+   "goc": "ct06.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lông nhung vẫy vẫy như rừng cây!"
+  },
+  {
+   "id": "cothe-ch06-t2-c2",
+   "goc": "ct06.t2.c2",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn đường hầm này dài bao nhiêu?"
+  },
+  {
+   "id": "cothe-ch06-t2-c3",
+   "goc": "ct06.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu lượn qua từng khúc cong."
+  },
+  {
+   "id": "cothe-ch06-t3-l1",
+   "goc": "ct06.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thức ăn đã nhuyễn trôi qua rừng lông nhung. Trong đó lấp lánh những hạt nhỏ đủ màu."
+  },
+  {
+   "id": "cothe-ch06-t3-l2",
+   "goc": "ct06.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là chất bổ. Lông nhung hút chất bổ vào máu, đưa đi nuôi khắp cơ thể."
+  },
+  {
+   "id": "cothe-ch06-t3-l3",
+   "goc": "ct06.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy cơm Minh ăn không nằm im, mà biến thành sức khoẻ cho bạn ấy!"
+  },
+  {
+   "id": "cothe-ch06-t3-l4",
+   "goc": "ct06.t3.l4",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn hạt vàng, hạt nâu, hạt cam, hạt xanh là gì?"
+  },
+  {
+   "id": "cothe-ch06-t3-l5",
+   "goc": "ct06.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vàng cho sức chạy nhảy, nâu giúp lớn, cam giữ ấm, xanh giúp khoẻ. Ăn nhiều món thì có đủ màu."
+  },
+  {
+   "id": "cothe-ch06-t3-l6",
+   "goc": "ct06.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ màu như cầu vồng luôn! Tớ thích hạt xanh nhất!"
+  },
+  {
+   "id": "cothe-ch06-t3-c1",
+   "goc": "ct06.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bốn màu chất bổ nuôi cơ thể!"
+  },
+  {
+   "id": "cothe-ch06-t3-c2",
+   "goc": "ct06.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lông nhung hút chất bổ thật giỏi!"
+  },
+  {
+   "id": "cothe-ch06-t3-c3",
+   "goc": "ct06.t3.c3",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ muốn có đủ bốn màu!"
+  },
+  {
+   "id": "cothe-ch06-t4-l1",
+   "goc": "ct06.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng có một bạn nhỏ màu kem hồng bơi tới, hai râu vẫy vẫy."
+  },
+  {
+   "id": "cothe-ch06-t4-l2",
+   "goc": "ct06.t4.l2",
+   "scene": "s4",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Chào các cậu! Tớ là Bé Lợi Khuẩn, tớ sống ở đây nè."
+  },
+  {
+   "id": "cothe-ch06-t4-l3",
+   "goc": "ct06.t4.l3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lịch Nhỏ ơi, bạn ấy là vi khuẩn à? Vi khuẩn có xấu không?"
+  },
+  {
+   "id": "cothe-ch06-t4-l4",
+   "goc": "ct06.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có vi khuẩn xấu, cũng có vi khuẩn tốt. Bé Lợi Khuẩn là vi khuẩn tốt, giúp ruột làm việc."
+  },
+  {
+   "id": "cothe-ch06-t4-l5",
+   "goc": "ct06.t4.l5",
+   "scene": "s4",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Tớ thích rau xanh, trái cây và sữa chua lắm! Ăn no là tớ làm việc chăm chỉ!"
+  },
+  {
+   "id": "cothe-ch06-t4-l6",
+   "goc": "ct06.t4.l6",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn cậu có muốn làm bạn với tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch06-t4-l7",
+   "goc": "ct06.t4.l7",
+   "scene": "s4",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Có chứ! Hí hí! Cho tớ đi tàu cùng nhé!"
+  },
+  {
+   "id": "cothe-ch06-t4-c1",
+   "goc": "ct06.t4.c1",
+   "scene": "s4",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Tớ là vi khuẩn tốt!"
+  },
+  {
+   "id": "cothe-ch06-t4-c2",
+   "goc": "ct06.t4.c2",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bạn mới của tớ đây!"
+  },
+  {
+   "id": "cothe-ch06-t4-c3",
+   "goc": "ct06.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bé Lợi Khuẩn sống giữa rừng lông nhung."
+  },
+  {
+   "id": "cothe-ch06-t5-l1",
+   "goc": "ct06.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Lợi Khuẩn nhảy lên tàu, chui vào trong Bong Bóng Êm cùng cả đội."
+  },
+  {
+   "id": "cothe-ch06-t5-l2",
+   "goc": "ct06.t5.l2",
+   "scene": "s5",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Tớ biết đường trong bụng Minh lắm! Lần sau tớ dẫn đường cho!"
+  },
+  {
+   "id": "cothe-ch06-t5-l3",
+   "goc": "ct06.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Minh."
+  },
+  {
+   "id": "cothe-ch06-t5-l4",
+   "goc": "ct06.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm."
+  },
+  {
+   "id": "cothe-ch06-t5-l5",
+   "goc": "ct06.t5.l5",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Giờ tớ biết cơm đi đâu rồi! Thế còn ngày mai mình đi đâu?"
+  },
+  {
+   "id": "cothe-ch06-t5-l6",
+   "goc": "ct06.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Ruột non hút chất bổ nuôi cơ thể."
+  },
+  {
+   "id": "cothe-ch06-t5-l7",
+   "goc": "ct06.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía trang trại nhà Na."
+  },
+  {
+   "id": "cothe-ch06-q1-cauHoi",
+   "goc": "ct06.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lông nhung làm gì?"
+  },
+  {
+   "id": "cothe-ch06-q1-khen",
+   "goc": "ct06.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Lông nhung hút chất bổ vào máu."
+  },
+  {
+   "id": "cothe-ch06-q1-goiY",
+   "goc": "ct06.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như rừng ngón tay trong ruột non."
+  },
+  {
+   "id": "cothe-ch06-q1-lc1",
+   "goc": "ct06.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hút chất bổ"
+  },
+  {
+   "id": "cothe-ch06-q1-lc2",
+   "goc": "ct06.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhai thức ăn"
+  },
+  {
+   "id": "cothe-ch06-q1-lc3",
+   "goc": "ct06.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe âm thanh"
+  },
+  {
+   "id": "cothe-ch06-q2-cauHoi",
+   "goc": "ct06.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Lợi Khuẩn thích ăn gì?"
+  },
+  {
+   "id": "cothe-ch06-q2-khen",
+   "goc": "ct06.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Rau và trái cây nuôi vi khuẩn tốt."
+  },
+  {
+   "id": "cothe-ch06-q2-goiY",
+   "goc": "ct06.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn ấy còn thích sữa chua."
+  },
+  {
+   "id": "cothe-ch06-q2-lc1",
+   "goc": "ct06.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rau, trái cây"
+  },
+  {
+   "id": "cothe-ch06-q2-lc2",
+   "goc": "ct06.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo dẻo"
+  },
+  {
+   "id": "cothe-ch06-q2-lc3",
+   "goc": "ct06.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước có ga"
+  },
+  {
+   "id": "cothe-ch06-ket",
+   "goc": "ct06.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Ruột non!"
+  },
+  {
+   "id": "cothe-ch06-t5-c1",
+   "goc": "ct06.t5.c1",
+   "scene": "s5",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Tớ đi theo Cốm đây!"
+  },
+  {
+   "id": "cothe-ch06-t5-c2",
+   "goc": "ct06.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hết giờ rồi, về thôi!"
+  },
+  {
+   "id": "cothe-ch06-t5-c3",
+   "goc": "ct06.t5.c3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mai mình đi tiếp nhé!"
+  }
+ ]
+}

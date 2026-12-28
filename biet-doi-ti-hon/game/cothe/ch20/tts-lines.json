@@ -1,0 +1,462 @@
+{
+ "chapter": "cothe-ch20",
+ "title": "Chương 20: Dây Cáp Tủy Sống",
+ "lines": [
+  {
+   "id": "cothe-ch20-t1-l1",
+   "goc": "ct20.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang Sổ Tí Hon bay tới Phòng Thí Nghiệm AI trên Đảo Khởi Đầu, đậu trên bàn của Robot Bin."
+  },
+  {
+   "id": "cothe-ch20-t1-l2",
+   "goc": "ct20.t1.l2",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Cốm xem này! Bó dây cáp này nối đầu tớ với tay, với chân đó."
+  },
+  {
+   "id": "cothe-ch20-t1-l3",
+   "goc": "ct20.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ngồi xếp bằng, lưng cong như con tôm, chơi máy tính bảng đã lâu lắm rồi."
+  },
+  {
+   "id": "cothe-ch20-t1-l4",
+   "goc": "ct20.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, chân tớ tê rần như kiến bò! Ngón chân chẳng chịu ngọ nguậy nữa."
+  },
+  {
+   "id": "cothe-ch20-t1-l5",
+   "goc": "ct20.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Người cũng có dây cáp đó, Robot Bin! Lịch Nhỏ ơi, mình vào xem dây cáp của Minh nhé!"
+  },
+  {
+   "id": "cothe-ch20-t1-l6",
+   "goc": "ct20.t1.l6",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Người cũng có dây cáp à? Cho tớ đi cùng với!"
+  },
+  {
+   "id": "cothe-ch20-t1-c1",
+   "goc": "ct20.t1.c1",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Dây xanh, dây cam, dây vàng!"
+  },
+  {
+   "id": "cothe-ch20-t1-c2",
+   "goc": "ct20.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chân tớ rần rần quá!"
+  },
+  {
+   "id": "cothe-ch20-t1-c3",
+   "goc": "ct20.t1.c3",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Chào Cốm!"
+  },
+  {
+   "id": "cothe-ch20-t2-l1",
+   "goc": "ct20.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ngáp một cái. Tàu Hạt Đậu bay vào miệng, rồi lượn tới một đường hầm dài sau lưng."
+  },
+  {
+   "id": "cothe-ch20-t2-l2",
+   "goc": "ct20.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là ống xương sống. Các đốt xương xếp chồng lên nhau như một chuỗi hạt."
+  },
+  {
+   "id": "cothe-ch20-t2-l3",
+   "goc": "ct20.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa đường hầm có một sợi cáp to, mềm, sáng lấp lánh, chạy từ trên đầu xuống."
+  },
+  {
+   "id": "cothe-ch20-t2-l4",
+   "goc": "ct20.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là tủy sống, dây cáp chính nối não với cả cơ thể."
+  },
+  {
+   "id": "cothe-ch20-t2-l5",
+   "goc": "ct20.t2.l5",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Giống hệt dây cáp của tớ! Nhưng dây của Minh mềm hơn nhiều!"
+  },
+  {
+   "id": "cothe-ch20-t2-l6",
+   "goc": "ct20.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vì sao dây cáp phải nằm trong ống xương vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch20-t2-c1",
+   "goc": "ct20.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tủy sống là dây cáp chính!"
+  },
+  {
+   "id": "cothe-ch20-t2-c2",
+   "goc": "ct20.t2.c2",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Dây này mềm ghê!"
+  },
+  {
+   "id": "cothe-ch20-t2-c3",
+   "goc": "ct20.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đốt xương như chuỗi hạt!"
+  },
+  {
+   "id": "cothe-ch20-t3-l1",
+   "goc": "ct20.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vì xương cứng như chiếc ống bọc, giữ cho dây cáp mềm luôn an toàn đấy, Sao Ước."
+  },
+  {
+   "id": "cothe-ch20-t3-l2",
+   "goc": "ct20.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ tủy sống tỏa ra rất nhiều dây nhỏ, chạy tới từng ngón tay, ngón chân."
+  },
+  {
+   "id": "cothe-ch20-t3-l3",
+   "goc": "ct20.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là dây thần kinh. Não gửi tin nhắn xuống tủy sống, rồi theo dây nhỏ tới đúng chỗ."
+  },
+  {
+   "id": "cothe-ch20-t3-l4",
+   "goc": "ct20.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vút! Một tia sáng chạy dọc dây cáp, nhanh như chớp."
+  },
+  {
+   "id": "cothe-ch20-t3-l5",
+   "goc": "ct20.t3.l5",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Tin nhắn chạy nhanh quá! Tớ chưa kịp đếm!"
+  },
+  {
+   "id": "cothe-ch20-t3-c1",
+   "goc": "ct20.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tin nhắn chạy nhanh như chớp!"
+  },
+  {
+   "id": "cothe-ch20-t3-c2",
+   "goc": "ct20.t3.c2",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Tớ đếm lại nào!"
+  },
+  {
+   "id": "cothe-ch20-t3-c3",
+   "goc": "ct20.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dây nào cũng sáng lấp lánh!"
+  },
+  {
+   "id": "cothe-ch20-t4-l1",
+   "goc": "ct20.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, dây xuống chân Minh sáng yếu quá! Tin nhắn đi chậm rì!"
+  },
+  {
+   "id": "cothe-ch20-t4-l2",
+   "goc": "ct20.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ngồi đè lên chân lâu quá, nên tin nhắn khó đi qua. Vì thế chân tê như kiến bò."
+  },
+  {
+   "id": "cothe-ch20-t4-l3",
+   "goc": "ct20.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu duỗi chân ra, đứng dậy đi lại một chút nhé!"
+  },
+  {
+   "id": "cothe-ch20-t4-l4",
+   "goc": "ct20.t4.l4",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ duỗi chân, đứng dậy rồi. Rần rần… nhưng đỡ dần rồi!"
+  },
+  {
+   "id": "cothe-ch20-t4-l5",
+   "goc": "ct20.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vút! Tia sáng chạy từ não xuống tủy sống, rẽ vào dây chân, tới tận ngón chân."
+  },
+  {
+   "id": "cothe-ch20-t4-l6",
+   "goc": "ct20.t4.l6",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Tin nhắn tới nơi rồi! Ngón chân Minh ngọ nguậy kìa!"
+  },
+  {
+   "id": "cothe-ch20-t4-c1",
+   "goc": "ct20.t4.c1",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Rẽ xuống dây chân nào!"
+  },
+  {
+   "id": "cothe-ch20-t4-c2",
+   "goc": "ct20.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đi lại quanh phòng đây!"
+  },
+  {
+   "id": "cothe-ch20-t4-c3",
+   "goc": "ct20.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tia sáng về đích rồi!"
+  },
+  {
+   "id": "cothe-ch20-t5-l1",
+   "goc": "ct20.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại trong Phòng Thí Nghiệm AI."
+  },
+  {
+   "id": "cothe-ch20-t5-l2",
+   "goc": "ct20.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chân tớ hết tê rồi! Từ nay tớ ngồi thẳng lưng, chơi một lúc lại đứng dậy."
+  },
+  {
+   "id": "cothe-ch20-t5-l3",
+   "goc": "ct20.t5.l3",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Lát đạp xe về, Minh đội mũ bảo hiểm này nhé!"
+  },
+  {
+   "id": "cothe-ch20-t5-l4",
+   "goc": "ct20.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ơi, ngồi thẳng giúp giữ gìn xương sống. Đội mũ bảo hiểm giúp giữ an toàn cho não."
+  },
+  {
+   "id": "cothe-ch20-t5-l5",
+   "goc": "ct20.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Não nhắn tin qua tủy sống. Ngồi thẳng lưng."
+  },
+  {
+   "id": "cothe-ch20-t5-l6",
+   "goc": "ct20.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đồi Máy Sao."
+  },
+  {
+   "id": "cothe-ch20-q1-cauHoi",
+   "goc": "ct20.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dây cáp chính trong lưng là gì?"
+  },
+  {
+   "id": "cothe-ch20-q1-khen",
+   "goc": "ct20.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tủy sống nối não với cơ thể."
+  },
+  {
+   "id": "cothe-ch20-q1-goiY",
+   "goc": "ct20.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy trong ống xương sống."
+  },
+  {
+   "id": "cothe-ch20-q1-lc1",
+   "goc": "ct20.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tủy sống"
+  },
+  {
+   "id": "cothe-ch20-q1-lc2",
+   "goc": "ct20.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruột non"
+  },
+  {
+   "id": "cothe-ch20-q1-lc3",
+   "goc": "ct20.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mạch máu"
+  },
+  {
+   "id": "cothe-ch20-q2-cauHoi",
+   "goc": "ct20.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi lâu bị tê chân, em làm gì?"
+  },
+  {
+   "id": "cothe-ch20-q2-khen",
+   "goc": "ct20.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Vận động là tin nhắn chạy lại."
+  },
+  {
+   "id": "cothe-ch20-q2-goiY",
+   "goc": "ct20.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh làm gì qua bộ đàm?"
+  },
+  {
+   "id": "cothe-ch20-q2-lc1",
+   "goc": "ct20.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Duỗi chân, đi lại"
+  },
+  {
+   "id": "cothe-ch20-q2-lc2",
+   "goc": "ct20.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi đè thêm"
+  },
+  {
+   "id": "cothe-ch20-q2-lc3",
+   "goc": "ct20.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ luôn"
+  },
+  {
+   "id": "cothe-ch20-ket",
+   "goc": "ct20.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Dây cáp tủy sống!"
+  },
+  {
+   "id": "cothe-ch20-t5-c1",
+   "goc": "ct20.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mũ vừa khít đầu tớ!"
+  },
+  {
+   "id": "cothe-ch20-t5-c2",
+   "goc": "ct20.t5.c2",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp bíp! Lưng thẳng tắp!"
+  },
+  {
+   "id": "cothe-ch20-t5-c3",
+   "goc": "ct20.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng ngồi thẳng nè!"
+  }
+ ]
+}

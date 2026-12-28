@@ -5,11 +5,11 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay về công viên, đậu bên đường xe đạp. Minh đang đạp xe thật nhanh, không đội mũ bảo hiểm."],
+  "t1.l1": ["ke", "Dẫn truyện", "Minh đạp xe trong công viên mà quên mũ bảo hiểm. Ngay phía trước là một hòn sỏi bé bằng hạt đậu."],
   "t1.l2": ["ke", "Dẫn truyện", "Kít! Bánh xe vấp hòn sỏi. Minh ngã oạch, đầu gối trầy một vệt."],
   "t1.l3": ["bap", "Bắp", "Minh! Để tớ đỡ cậu dậy. Có đau lắm không?"],
   "t1.l4": ["minh", "Minh", "Hu hu… đầu gối tớ rát quá, Bắp ơi."],
-  "t1.l5": ["bap", "Bắp", "Mình rửa chỗ trầy bằng nước sạch, rồi báo bố mẹ cậu nhé."],
+  "t1.l5": ["bap", "Bắp", "Mình nhờ người lớn rửa vết trầy bằng nước sạch nhé. Cậu có bị đau ở đâu nữa không?"],
   "t1.l6": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem làn da vá vết trầy thế nào nhé! Bắp đi cùng tụi tớ không?"],
   "t1.l7": ["bap", "Bắp", "Đi chứ! Tớ sẽ hát cổ vũ cho làn da của Minh!"],
   "t1.c1": ["bap", "Bắp", "Đạp xe nhớ đội mũ bảo hiểm!"],
@@ -23,7 +23,7 @@ export const LOI = {
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Da bọc kín mình như tấm khiên!"],
   "t2.c2": ["bap", "Bắp", "Vá ngay! Vá ngay!"],
   "t2.c3": ["com", "Cốm", "Tàu đậu dưới chỗ trầy."],
-  "t3.l1": ["ke", "Dẫn truyện", "Từ mạch máu nhỏ, những mảnh tròn màu vàng nghệ trôi tới khe hở."],
+  "t3.l1": ["ke", "Dẫn truyện", "Ưu tiên xe cứu hộ! Mấy chấm vàng trong trò chơi là các bạn thợ vá. Đố bé biết tên ai nào?"],
   "t3.l2": ["lichnho", "Lịch Nhỏ", "Đó là tiểu cầu, đội thợ vá của cơ thể. Tiểu cầu dính vào nhau, bịt kín chỗ hở."],
   "t3.l3": ["com", "Cốm", "Tiểu cầu dính lại như miếng vá, giống mẹ vá áo cho tớ!"],
   "t3.l4": ["bap", "Bắp", "Cố lên, tiểu cầu ơi! La la la, vá nhanh lên nào!"],
@@ -43,7 +43,7 @@ export const LOI = {
   "t5.l1": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại bên đường xe đạp."],
   "t5.l2": ["minh", "Minh", "Đầu gối tớ đỡ rát rồi. Cảm ơn Bắp đã đỡ tớ dậy nhé!"],
   "t5.l3": ["bap", "Bắp", "Bạn bè mà! Lần sau mình đội mũ bảo hiểm rồi hãy đạp xe."],
-  "t5.l4": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Trầy da thì rửa sạch, báo người lớn, không cạy vảy."],
+  "t5.l4": ["com", "Cốm", "Tiểu cầu vá da giỏi thật. Nhưng lần sau nhớ đội mũ, đi chậm, cho đội thợ được nghỉ nhé!"],
   "t5.l5": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Gió."],
   "t5.c1": ["minh", "Minh", "Đội mũ rồi tớ mới đạp!"],
   "t5.c2": ["bap", "Bắp", "Tớ hát tặng cậu một bài nhé!"],
@@ -60,6 +60,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Để vảy tự bong"],
   "q2.lc2": ["ke", "Dẫn truyện", "Cạy vảy ra"],
   "q2.lc3": ["ke", "Dẫn truyện", "Chà mạnh"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Làn da!"]
+  "ket": ["ke", "Dẫn truyện", "Làn da!"]
  }
 };

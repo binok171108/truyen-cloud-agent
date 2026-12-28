@@ -29,8 +29,16 @@ if (what.includes('tro')) for (const b of beats) {
   }
   if (b.k === 'tap' || b.k === 'pick') {   // the wrong or trial ones first, then the right ones
     await go(b.i, b.j); await said(); await snap(`${out}/cham-${b.i + 1}${b.j + 1}-0.jpg`); const pads = p.locator('.kb-pad'), sai = await p.evaluate(([i, j]) => window.__story.script.scenes[i].beats[j].interactive.items.map((x) => (x.sai ? 1 : 0)), [b.i, b.j]).catch(() => []), N = await pads.count();
+    if (b.k==='pick') {
+      const answer = await p.evaluate(([i,j])=>window.__story.script.scenes[i].beats[j].interactive.answer,[b.i,b.j])
+      await p.locator('.kb-opt').nth(answer).click()
+      await p.waitForTimeout(900)
+      console.log(await done(b)?'OK pick':'NOT_DONE pick',b.i+1,b.j+1)
+      continue
+    }
+    const taps=await p.evaluate(([i,j])=>window.__story.script.scenes[i].beats[j].interactive.targets.reduce((v,t)=>v+(t.times||1),0),[b.i,b.j])
     const ord = [...Array(N).keys()].sort((a, c) => (sai[c] || 0) - (sai[a] || 0)); const R0 = []; for (const k of ord) R0[k] = await pads.nth(k).boundingBox({ timeout: 2500 }).catch(() => null);   // boxes first: a pad that is done leaves the list
-    for (const k of [...ord, ...ord.filter((k) => !sai[k]), ...ord.filter((k) => !sai[k])]) { if (await done(b)) break; const r = (await pads.count()) === N ? await pads.nth(k).boundingBox({ timeout: 2500 }).catch(() => null) : R0[k]; if (!r) continue; await p.mouse.click(...mid(r)); await p.waitForTimeout(1300); console.log('tap', k, 'done', await done(b), await said()); }
+    for (const k of [...ord, ...Array.from({length:Math.max(2,taps-1)},()=>ord.filter((k)=>!sai[k])).flat()]) { if (await done(b)) break; const r = (await pads.count()) === N ? await pads.nth(k).boundingBox({ timeout: 2500 }).catch(() => null) : R0[k]; if (!r) continue; await p.mouse.click(...mid(r)); await p.waitForTimeout(1300); console.log('tap', k, 'done', await done(b), await said()); }
     if (!(await done(b))) console.log('NOT_DONE tap', b.i + 1, b.j + 1); await snap(`${out}/cham-${b.i + 1}${b.j + 1}-1.jpg`);
   }
 }

@@ -6,7 +6,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới quán mì của Bác Tanaka, đậu cạnh quầy gỗ."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở quán mì, Minh quyết tìm bằng được sợi mì cuối cùng. Nó lặn giỏi lắm!"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh ăn hết bát mì, rồi bưng bát húp sạch cả nước dùng. Sùm sụp!"],
   "t1.l3": ["minh", "Minh", "Bác Tanaka ơi, mì của bác ngon nhất! Nhưng sao cháu khát khô cổ thế ạ?"],
   "t1.l4": ["tanaka", "Bác Tanaka", "Nước dùng của bác đậm đà, có muối đấy cháu. Ăn sợi mì cho no, nước dùng nếm vừa thôi nhé."],
@@ -16,7 +16,7 @@ export const LOI = {
   "t1.c2": ["minh", "Minh", "Mì của Bác Tanaka ngon tuyệt!"],
   "t1.c3": ["tanaka", "Bác Tanaka", "Bác lọc nước dùng bằng rây đó!"],
   "t2.l1": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu xanh. Minh há miệng kêu khát, Tàu Hạt Đậu vù vào theo, rồi bay tới sau lưng."],
-  "t2.l2": ["ke", "Dẫn truyện", "Trước mặt cả đội là hai khối hồng nâu, cong cong, nằm hai bên sau lưng."],
+  "t2.l2": ["ke", "Dẫn truyện", "Có hai bạn cong cong, mỗi bạn ở một bên cột sống. Nhìn giống hai hạt gì nào?"],
   "t2.l3": ["sao", "Sao Ước", "Ơ, hai khối đó giống hệt Tàu Hạt Đậu của mình!"],
   "t2.l4": ["lichnho", "Lịch Nhỏ", "Đúng thế, Sao Ước. Đó là hai quả thận, hình hạt đậu, cỡ nắm tay. Hai quả thận lọc máu cả ngày lẫn đêm."],
   "t2.l5": ["tanaka", "Bác Tanaka", "Lọc máu à? Giống cái rây bác lọc nước dùng mỗi sáng nhỉ!"],
@@ -40,12 +40,12 @@ export const LOI = {
   "t4.l5": ["lichnho", "Lịch Nhỏ", "Nước tiểu vàng nhạt là uống đủ nước. Vàng sẫm là cơ thể đang nhắc mình uống thêm."],
   "t4.l6": ["tanaka", "Bác Tanaka", "Từ nay bát mì của bác sẽ kèm một cốc nước lọc mát. Mời cả nhà nhé!"],
   "t4.c1": ["minh", "Minh", "Nước lọc mát quá!"],
-  "t4.c2": ["sao", "Sao Ước", "Hồ chứa vàng nhạt rồi!"],
+  "t4.c2": ["sao", "Sao Ước", "Thận lọc máu suốt ngày đêm!"],
   "t4.c3": ["lichnho", "Lịch Nhỏ", "Muối thừa xuống hồ chứa."],
   "t5.l1": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa quán mì."],
   "t5.l2": ["minh", "Minh", "Bác Tanaka ơi, cháu hết khát rồi ạ! Nước lọc mát ghê!"],
   "t5.l3": ["tanaka", "Bác Tanaka", "Cháu ăn sợi mì cho no, nước dùng nếm vài thìa là vừa nhé. Mai lại ghé bác!"],
-  "t5.l4": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Ăn nhạt vừa, uống nước lọc đều."],
+  "t5.l4": ["com", "Cốm", "Tìm mì bằng đũa thôi nhé! Ăn vừa muối, uống nước lọc đều để giúp hai quả thận."],
   "t5.l5": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía nhà sách lớn."],
   "t5.c1": ["tanaka", "Bác Tanaka", "Mì nóng hổi, mời các cháu!"],
   "t5.c2": ["minh", "Minh", "Ực ực, nước lọc mát!"],
@@ -68,6 +68,6 @@ export const LOI = {
   "q3.lc1": ["ke", "Dẫn truyện", "Đi ngay"],
   "q3.lc2": ["ke", "Dẫn truyện", "Cố nhịn"],
   "q3.lc3": ["ke", "Dẫn truyện", "Chờ tới tối"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Thận lọc nước!"]
+  "ket": ["ke", "Dẫn truyện", "Thận lọc nước!"]
  }
 };

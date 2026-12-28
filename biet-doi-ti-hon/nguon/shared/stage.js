@@ -1,3 +1,4 @@
+import {atlas} from "./atlas.js"
 // Kho Báu Chữ Nghĩa — shared, data-driven stage for every chapter (Story Kit v9 shell, engine files untouched).
 // A chapter only supplies data: chapter-script.js (cast, props, scenes) + models/world.glb + world.json (made by tools/blender/worldlib.py).
 // See GUIDE.md for the full command list.
@@ -129,7 +130,7 @@ function plantMeadow(app, root, J, G) {
   const n = Math.round(W * 470 * J.density), N = Math.max(1, Math.round(W / 13)), parts = Array.from({ length: N }, () => []);
   for (let i = 0; i < n; i++) {
     const b = R(), x = x0 + R() * W, z = b < 0.74 ? -7 + R() * 10.8 : b < 0.88 ? -14 + R() * 7.2 : 1.5 + R() * 2.8, k = G.mask(x, z);
-    if (k < 0.14 || (k < 0.6 && R() > k)) continue;
+    if ((x > -6 && J.name !== "ch01") || k < 0.14 || (k < 0.6 && R() > k)) continue;
     const wave = 0.86 + 0.2 * Math.sin(x * 0.7 + z * 0.4) + 0.12 * Math.sin(x * 1.7 - z * 1.1);
     parts[Math.min(N - 1, Math.floor((x - x0) / W * N))].push([x, G.h(x, z), z, (R() - 0.5) * 10, 52 + (R() - 0.5) * 72, (R() - 0.5) * 10, 0.85 + R() * 0.45, (0.68 + R() * 0.56) * wave * (0.28 + 0.72 * k), 0.95 + R() * 0.25]);
   }
@@ -148,7 +149,7 @@ function plantMeadow(app, root, J, G) {
       const cx = x0 + R() * W, cz = R() < 0.5 ? -5.6 + R() * 5 : 1.2 + R() * 1.5, r = 0.7 + R() * 1.1, m = Math.round(21 * Math.min(2.4, k) * (0.7 + R() * 0.6));
       for (let i = 0; i < m; i++) {
         const a = R() * 6.283, q = Math.sqrt(R()) * r, x = cx + Math.cos(a) * q * 1.4, z = cz + Math.sin(a) * q * 0.8;
-        if (G.mask(x, z) < 0.55) continue;
+        if ((x > -6 && J.name !== "ch01") || G.mask(x, z) < 0.55) continue;
         const s = 0.75 + R() * 0.5; L.push([x, G.h(x, z), z, (R() - 0.5) * 14, R() * 360, (R() - 0.5) * 14, s, s * (0.85 + R() * 0.35), s]);
       }
     }
@@ -255,6 +256,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
   const defs = { ...(script.props || {}) };
   const firstZone = script.scenes[0].zone, first = Object.entries(defs).filter(([, d]) => d.zone === firstZone || d.first).map(([k, d]) => model(d.model || k));
   const W = await loadWorld(app, root, script, helpers);
+  atlas(app,root,script.n);
   await Promise.all(first);
   const { SH, LT, J } = W, P = createProps(app, root, SH, LT), { props } = P;
   const pos = (r) => {   // a place: [x,y,z] | 'mark' | 'prop' | 'prop/node' | 'actor' | { at: place, d: [dx,dy,dz] }

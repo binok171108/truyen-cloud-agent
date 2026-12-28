@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới Phòng Thí Nghiệm AI trên Đảo Khởi Đầu, đậu trên bàn của Robot Bin."
+   "text": "Robot Bin nhận một tin khẩn từ chân Minh. Nội dung chỉ vỏn vẹn hai chữ “Tê quá!”"
   },
   {
    "id": "cothe-ch20-t1-l2",
@@ -56,7 +56,7 @@
    "scene": "s1",
    "voice": "bin",
    "speaker": "Robot Bin",
-   "text": "Dây xanh, dây cam, dây vàng!"
+   "text": "Bíp! Cáp của Bin báo tin rồi!"
   },
   {
    "id": "cothe-ch20-t1-c2",
@@ -96,7 +96,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Giữa đường hầm có một sợi cáp to, mềm, sáng lấp lánh, chạy từ trên đầu xuống."
+   "text": "Giữa các đốt xương có đường màu vàng. Nhìn giống dây cáp của tớ quá!"
   },
   {
    "id": "cothe-ch20-t2-l4",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Não nhắn tin qua tủy sống. Ngồi thẳng lưng."
+   "text": "Tin đã tới não! Đổi tư thế, ngồi thoải mái và nhớ đứng lên đi lại nhé."
   },
   {
    "id": "cothe-ch20-t5-l6",
@@ -432,7 +432,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Dây cáp tủy sống!"
+   "text": "Dây cáp tủy sống!"
   },
   {
    "id": "cothe-ch20-t5-c1",

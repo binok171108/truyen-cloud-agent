@@ -100,14 +100,14 @@ export const CHAPTER_SCRIPT = {
    "hidden": true
   },
   "side3": {
-   "model": "bong",
+   "model": "chatBo",
    "zone": "b",
    "at": [
     0.61,
     0.41,
     -0.28
    ],
-   "scale": 0.79,
+   "scale": 1.16,
    "hidden": true
   },
   "object4": {
@@ -205,7 +205,7 @@ export const CHAPTER_SCRIPT = {
   "tau",
   "ruot",
   "thanNguoi",
-  "bong",
+  "chatBo",
   "loikhuan",
   "mam",
   "sohon",
@@ -311,7 +311,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "holdShow",
+       "gasp",
        [
         -12,
         2
@@ -444,12 +444,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -11.0318,
-       0.83,
-       -0.56
+       -10.887599999999999,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -460,7 +460,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "minh",
-       "gasp",
+       "cheer",
        [
         -12,
         2
@@ -481,7 +481,18 @@ export const CHAPTER_SCRIPT = {
        ],
        0.85
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -13.1178,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": -6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t1.l5",
@@ -525,12 +536,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -11.0318,
-       0.83,
-       -0.56
+       -10.887599999999999,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -572,7 +583,18 @@ export const CHAPTER_SCRIPT = {
        1950,
        0.68
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -13.1178,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": -6,
+      "pitch": 5,
+      "fov": 41
+     }
     }
    ]
   },
@@ -859,12 +881,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       0.9682,
-       0.83,
-       -0.56
+       1.1124,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -1041,6 +1063,22 @@ export const CHAPTER_SCRIPT = {
     [
      "show",
      "ship3"
+    ],
+    [
+     "show",
+     "side3"
+    ],
+    [
+     "put",
+     "side3",
+     [
+      -0.67,
+      0.99,
+      -0.29
+     ],
+     null,
+     0,
+     0
     ]
    ],
    "cham": [
@@ -1079,7 +1117,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "reachTouch",
+       "cheer",
        [
         0,
         2
@@ -1156,17 +1194,6 @@ export const CHAPTER_SCRIPT = {
         6,
         0
        ]
-      ],
-      [
-       "show",
-       "side3"
-      ],
-      [
-       "glow",
-       "side3",
-       0.37,
-       550,
-       0
       ]
      ],
      "focus": {
@@ -1215,18 +1242,6 @@ export const CHAPTER_SCRIPT = {
        0.37,
        550,
        0
-      ],
-      [
-       "put",
-       "side3",
-       [
-        0.42,
-        1.03,
-        -0.22
-       ],
-       null,
-       1100,
-       0.24
       ]
      ],
      "focus": {
@@ -1295,8 +1310,8 @@ export const CHAPTER_SCRIPT = {
       "targets": [
        {
         "at": [
-         -0.3192,
-         1.0088,
+         -0.35279999999999995,
+         1.1062400000000001,
          -0.34
         ],
         "size": 51,
@@ -1306,8 +1321,8 @@ export const CHAPTER_SCRIPT = {
           "emit",
           "sparkle",
           [
-           -0.3192,
-           1.0088,
+           -0.35279999999999995,
+           1.1062400000000001,
            -0.34
           ],
           {
@@ -1330,8 +1345,8 @@ export const CHAPTER_SCRIPT = {
        },
        {
         "at": [
-         0.3192,
-         0.7568,
+         0.35447999999999996,
+         0.78536,
          -0.34
         ],
         "size": 51,
@@ -1341,8 +1356,8 @@ export const CHAPTER_SCRIPT = {
           "emit",
           "sparkle",
           [
-           0.3192,
-           0.7568,
+           0.35447999999999996,
+           0.78536,
            -0.34
           ],
           {
@@ -1365,8 +1380,8 @@ export const CHAPTER_SCRIPT = {
        },
        {
         "at": [
-         -0.3192,
-         0.51488,
+         -0.3024,
+         0.4208,
          -0.34
         ],
         "size": 51,
@@ -1376,8 +1391,8 @@ export const CHAPTER_SCRIPT = {
           "emit",
           "sparkle",
           [
-           -0.3192,
-           0.51488,
+           -0.3024,
+           0.4208,
            -0.34
           ],
           {
@@ -1427,20 +1442,19 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        0.85
-      ],
-      [
-       "put",
-       "side3",
-       [
-        -0.52,
-        0.39,
-        -0.35
-       ],
-       null,
-       880,
-       0.21
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       1.1124,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": 6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t3.l5",
@@ -1732,12 +1746,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12,
-       0.81,
-       -0.58
+       10.8822,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -1888,12 +1902,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12,
-       0.81,
-       -0.58
+       10.8822,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -1914,12 +1928,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12.9682,
-       0.83,
-       -0.56
+       13.112400000000001,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -1937,7 +1951,18 @@ export const CHAPTER_SCRIPT = {
        ],
        true
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       10.8822,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": -6,
+      "pitch": 5,
+      "fov": 41
+     }
     }
    ],
    "leave": [
@@ -2001,15 +2026,10 @@ export const CHAPTER_SCRIPT = {
      "z": -0.47,
      "yaw": -20.6
     },
-    "minh": {
+    "loikhuan": {
      "x": 9.93,
      "z": -0.64,
      "yaw": 20.7
-    },
-    "loikhuan": {
-     "x": 14.97,
-     "z": -0.47,
-     "yaw": -29.700000000000003
     }
    },
    "setup": [
@@ -2352,7 +2372,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "reachTouch",
+       "cheer",
        [
         -12,
         2
@@ -2418,7 +2438,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "idle",
+       "cheer",
        [
         -12,
         2

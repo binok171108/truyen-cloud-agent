@@ -5,15 +5,15 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Đồi Máy Sao trên Đảo Khởi Đầu, đậu cạnh một hộp câu đố."],
+  "t1.l1": ["ke", "Dẫn truyện", "Chiếc hộp câu đố trên Đảo Khởi Đầu nhất định không mở. Minh thử cả mật khẩu “Làm ơn đi mà!”"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh xoay hộp câu đố mãi mà không mở được. Bạn ấy gãi đầu, thở dài."],
-  "t1.l3": ["minh", "Minh", "Mây ơi, tớ chịu thôi! Đầu tớ chẳng nghĩ ra được gì cả."],
+  "t1.l3": ["minh", "Minh", "Mây ơi, hình như cái hộp này không hiểu tiếng người!"],
   "t1.l4": ["may", "Mây", "Minh ơi, đừng nản! Mình thử từng bước, tớ ghi lại giúp cậu nhé."],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem bộ não của Minh làm việc nhé! Mây đi cùng tụi tớ không?"],
   "t1.l6": ["may", "Mây", "Đi chứ! Tớ mang sổ theo để ghi chép."],
   "t1.c1": ["minh", "Minh", "Mặt này xoay sang đâu nhỉ?"],
   "t1.c2": ["may", "Mây", "Tớ ghi từng bước nhé!"],
-  "t1.c3": ["sao", "Sao Ước", "Máy Sao quay tít kìa!"],
+  "t1.c3": ["sao", "Sao Ước", "Tớ thử đoán mật khẩu nhé!"],
   "t2.l1": ["ke", "Dẫn truyện", "Minh thở dài, há miệng. Tàu Hạt Đậu bay vào, lượn lên cao, tới một vòm rộng lấp lánh."],
   "t2.l2": ["sao", "Sao Ước", "Ôi, đẹp quá! Có phải mình lạc lên bầu trời đầy sao không?"],
   "t2.l3": ["lichnho", "Lịch Nhỏ", "Không đâu, Sao Ước. Đây là não, trung tâm chỉ huy của cơ thể."],
@@ -44,7 +44,7 @@ export const LOI = {
   "t5.l2": ["minh", "Minh", "Hoá ra đầu tớ không chịu thua đâu! Nó chỉ cần thử từng bước thôi."],
   "t5.l3": ["may", "Mây", "Tớ ghi hết các bước rồi. Mai mình giải hộp khó hơn nhé!"],
   "t5.l4": ["lichnho", "Lịch Nhỏ", "Minh ơi, gặp bài khó thì thở chậm, thử từng bước. Não thích được thử điều mới lắm."],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Não chỉ huy mọi việc mình làm."],
+  "t5.l5": ["com", "Cốm", "Mật khẩu hay nhất là thử từng bước. Cảm ơn bộ não đã nghĩ cách cùng tụi mình!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía nhà sách nhỏ."],
   "t5.c1": ["minh", "Minh", "Hộp mở rồi, có ngôi sao!"],
   "t5.c2": ["may", "Mây", "Mai mình giải tiếp nhé!"],
@@ -61,6 +61,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Thở chậm, thử từng bước"],
   "q2.lc2": ["ke", "Dẫn truyện", "Bỏ cuộc luôn"],
   "q2.lc3": ["ke", "Dẫn truyện", "Khóc thật to"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Trung tâm chỉ huy!"]
+  "ket": ["ke", "Dẫn truyện", "Trung tâm chỉ huy!"]
  }
 };

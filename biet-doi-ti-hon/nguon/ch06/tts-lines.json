@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Minh."
+   "text": "Ở sân trường, Dẻo em vừa chứng kiến một vụ mất tích. Cả phần cơm của Minh biến đâu rồi?"
   },
   {
    "id": "cothe-ch06-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "deoem",
    "speaker": "Dẻo em",
-   "text": "Minh ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?"
+   "text": "Minh ơi, cơm đâu rồi? Tớ mới quay đi có một tí mà!"
   },
   {
    "id": "cothe-ch06-t1-l4",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Tớ cũng không biết nữa, Dẻo em ạ. Chắc là… vào bụng rồi nằm im ở đó?"
+   "text": "Tớ biết nó vào miệng. Nhưng sau đó đi đường nào thì… chịu!"
   },
   {
    "id": "cothe-ch06-t1-l5",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Thức ăn đã nhuyễn trôi qua rừng lông nhung. Trong đó lấp lánh những hạt nhỏ đủ màu."
+   "text": "A, bốn hạt màu! Mỗi màu thay cho một nhóm chất dinh dưỡng trong thức ăn."
   },
   {
    "id": "cothe-ch06-t3-l2",
@@ -192,7 +192,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Vàng cho sức chạy nhảy, nâu giúp lớn, cam giữ ấm, xanh giúp khoẻ. Ăn nhiều món thì có đủ màu."
+   "text": "Mình dùng vàng cho chất bột đường, nâu cho chất đạm, cam cho chất béo, xanh cho vitamin và khoáng."
   },
   {
    "id": "cothe-ch06-t3-l6",
@@ -336,7 +336,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm."
+   "text": "Lịch Nhỏ bật đầu cam. Cả đội về sân trường. Bé Lợi Khuẩn cũng đi cùng!"
   },
   {
    "id": "cothe-ch06-t5-l5",
@@ -352,7 +352,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Ruột non hút chất bổ nuôi cơ thể."
+   "text": "Phá án xong! Ruột non hấp thu chất bổ. Còn người làm cơm biến mất chính là… Minh!"
   },
   {
    "id": "cothe-ch06-t5-l7",
@@ -464,7 +464,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Ruột non!"
+   "text": "Ruột non!"
   },
   {
    "id": "cothe-ch06-t5-c1",

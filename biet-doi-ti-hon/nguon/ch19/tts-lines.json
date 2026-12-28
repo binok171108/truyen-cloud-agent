@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới lò bánh trên Đảo Khởi Đầu, đậu cạnh khay bánh mới ra lò."
+   "text": "Lò bánh của Lúa thơm đến nỗi ai đi ngang cũng quay đầu. Riêng một cái mũi làm ngơ."
   },
   {
    "id": "cothe-ch19-t1-l2",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Lúa ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch."
+   "text": "Bánh sừng bò hả? Mũi tớ xin nghỉ ốm, chẳng báo cho tớ biết gì cả!"
   },
   {
    "id": "cothe-ch19-t1-l5",
@@ -328,7 +328,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Hắt hơi che khuỷu tay, rửa tay."
+   "text": "Mũi bận hắt hơi thì nhờ khuỷu tay che giúp. Xong rồi nhớ rửa tay!"
   },
   {
    "id": "cothe-ch19-t5-l6",
@@ -440,7 +440,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Trạm gác mũi!"
+   "text": "Trạm gác mũi!"
   },
   {
    "id": "cothe-ch19-t5-c1",

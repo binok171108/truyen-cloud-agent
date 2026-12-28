@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Đảo Bong Bóng nhà Gió, đậu trên mép bồn tắm bọt."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở Đảo Bong Bóng, có người định mời cả đám vi khuẩn ăn bánh quy. Ai mà hào phóng thế?"],
   "t1.l2": ["bot", "Bọt", "Lấp lánh quá! Cốm ơi, Minh ơi, ra xem bong bóng của tớ đi!"],
   "t1.l3": ["ke", "Dẫn truyện", "Minh vừa đào đất trồng cây xong. Bạn ấy chạy tới, định bốc ngay một chiếc bánh quy."],
   "t1.l4": ["minh", "Minh", "Bọt ơi, tớ phủi hết đất rồi, tay sạch rồi mà!"],
@@ -46,7 +46,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Tàu đáp xuống mép bồn tắm rộng. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại."],
   "t5.l3": ["minh", "Minh", "Cốm ơi, tay tớ thơm phức rồi! Giờ tớ ăn bánh quy nhé!"],
   "t5.l4": ["bot", "Bọt", "Lấp lánh quá! Minh ơi, lần sau cậu nhớ rửa đủ sáu bước nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Rửa tay xà phòng sáu bước."],
+  "t5.l5": ["com", "Cốm", "Sáu bước rửa tay với xà phòng. Xin lỗi vi khuẩn nhé, bánh quy hết chỗ ngồi rồi!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Phòng ba mẹ Cốm."],
   "t5.c1": ["minh", "Minh", "Giờ ăn bánh được rồi!"],
   "t5.c2": ["bot", "Bọt", "Lấp lánh quá!"],
@@ -63,6 +63,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Trước khi ăn"],
   "q2.lc2": ["ke", "Dẫn truyện", "Chỉ khi tắm"],
   "q2.lc3": ["ke", "Dẫn truyện", "Không bao giờ"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Đầu ngón tay!"]
+  "ket": ["ke", "Dẫn truyện", "Đầu ngón tay!"]
  }
 };

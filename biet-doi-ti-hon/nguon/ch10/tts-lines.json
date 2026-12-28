@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay xa tít tới Đà Nẵng, đậu trên bậc đá Ngũ Hành Sơn."
+   "text": "Trên đường lên Ngũ Hành Sơn, đôi chân Minh đặt gấp một chuyến giao hàng. Hàng gì nhỉ?"
   },
   {
    "id": "cothe-ch10-t1-l2",
@@ -64,7 +64,7 @@
    "scene": "s1",
    "voice": "deo",
    "speaker": "Dẻo",
-   "text": "Bậc đá cao, leo vui lắm!"
+   "text": "Ba lô có thể tự leo núi không nhỉ?"
   },
   {
    "id": "cothe-ch10-t1-c2",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Hồng cầu chở ôxi, như những quả bóng xanh nhỏ. Ôxi lấy từ không khí mình hít vào phổi."
+   "text": "Hồng cầu lấy ôxi ở phổi. Mình dùng quả bóng xanh để chơi trò giao ôxi nhé!"
   },
   {
    "id": "cothe-ch10-t3-l3",
@@ -176,7 +176,7 @@
    "scene": "s3",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Nhưng hồng cầu này chỉ chở được ít bóng thôi. Hồng cầu cũng thưa quá!"
+   "text": "Nếu có quá ít hồng cầu thì sao? Xe chở ôxi có giao đủ hàng không?"
   },
   {
    "id": "cothe-ch10-t3-l5",
@@ -184,7 +184,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Đúng vậy, Sao Ước. Ít hồng cầu, ít ôxi, nên Minh leo vài bậc đã mệt."
+   "text": "Khi thiếu máu, mình dễ mệt. Nhưng chỉ nhìn Minh leo dốc thì chưa biết bạn có thiếu máu đâu!"
   },
   {
    "id": "cothe-ch10-t3-l6",
@@ -256,7 +256,7 @@
    "scene": "s4",
    "voice": "deo",
    "speaker": "Dẻo",
-   "text": "Tớ ăn trứng mỗi sáng nên tớ leo không mệt! Hì hì!"
+   "text": "Tớ thích trứng lắm! Còn leo dốc thì mình cứ từ từ, mệt là nghỉ nhé!"
   },
   {
    "id": "cothe-ch10-t4-l6",
@@ -264,7 +264,7 @@
    "scene": "s4",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Ăn ngon, ngủ đủ, hồng cầu sẽ đông vui trở lại!"
+   "text": "Nếu cứ thấy mệt, Minh nhớ kể với bố mẹ để đi khám nhé!"
   },
   {
    "id": "cothe-ch10-t4-c1",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Ăn đủ thịt, trứng, rau để có máu khoẻ."
+   "text": "Đơn ôxi đã giao tận… ngón chân! Cảm ơn các bác tài hồng cầu."
   },
   {
    "id": "cothe-ch10-t5-l5",
@@ -432,7 +432,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Mạch máu!"
+   "text": "Mạch máu!"
   },
   {
    "id": "cothe-ch10-t5-c1",

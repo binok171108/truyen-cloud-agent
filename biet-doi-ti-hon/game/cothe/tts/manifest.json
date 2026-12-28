@@ -393,7 +393,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Chiều thứ Bảy, Cốm và Sao Ước sang chơi nhà Minh. Minh đang ngồi trên hiên, hai tay ôm bụng."
+     "text": "Ục! Cốm gõ cửa nhà Minh. Chưa ai ra mở, cái bụng của Minh đã trả lời."
     },
     {
      "id": "cothe-ch01-t1-l2",
@@ -401,7 +401,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trưa nay Minh ăn liền ba que kem và uống hai lon nước ngọt."
+     "text": "Ba que kem, hai lon nước ngọt. Minh ăn uống một lèo. Bây giờ cái bụng lên tiếng phản đối!"
     },
     {
      "id": "cothe-ch01-t1-l3",
@@ -409,7 +409,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cốm ơi, bụng tớ kêu ục ục. Mẹ tớ cho tớ uống nước ấm rồi, bảo tớ nằm nghỉ."
+     "text": "Mẹ bảo tớ nghỉ một lát. Nhưng bụng tớ cứ đòi nói chuyện với cậu!"
     },
     {
      "id": "cothe-ch01-t1-l4",
@@ -417,7 +417,7 @@
      "scene": "s1",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Minh ơi, trong bụng cậu đang có chuyện gì vậy nhỉ?"
+     "text": "A lô, bụng Minh đấy à? Nếu nghe rõ, xin ục một tiếng!"
     },
     {
      "id": "cothe-ch01-t1-l5",
@@ -425,7 +425,7 @@
      "scene": "s1",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Ước gì mình nhìn được vào bên trong cơ thể!"
+     "text": "Suỵt… Các cậu nghe gì không? Giá mình vào trong xem ai gõ cửa nhỉ!"
     },
     {
      "id": "cothe-ch01-t1-l6",
@@ -433,7 +433,7 @@
      "scene": "s1",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Cốm ơi, có cách đấy! Để tớ mở Hộp Ngày Mai nhé."
+     "text": "Tớ có cách đấy. Hộp Ngày Mai ơi, cho mượn món bé nhất nào!"
     },
     {
      "id": "cothe-ch01-t1-c1",
@@ -465,7 +465,7 @@
      "scene": "s2",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Đèn Mầm Tí Hon đây!"
+     "text": "Ta đa! Đèn Mầm Tí Hon! Nhớ nhìn màu đèn nhé."
     },
     {
      "id": "cothe-ch01-t2-l2",
@@ -473,7 +473,7 @@
      "scene": "s2",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Chiếu đầu xanh thì mọi thứ nhỏ lại, bé bằng hạt bụi. Chiếu đầu cam thì trở lại như cũ."
+     "text": "Đầu xanh thu nhỏ, đầu cam phóng to. Đố cậu, lúc về mình bật đầu nào?"
     },
     {
      "id": "cothe-ch01-t2-l3",
@@ -481,7 +481,7 @@
      "scene": "s2",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Nhỏ bằng hạt bụi á? Lịch Nhỏ ơi, tớ vốn đã nhỏ xíu rồi mà!"
+     "text": "Đợi đã! Nếu tớ bé bằng bụi, ai hứa sẽ không quét nhà?"
     },
     {
      "id": "cothe-ch01-t2-l4",
@@ -489,7 +489,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Cả nhóm bật cười. Minh cũng cười, quên cả đau bụng."
+     "text": "Minh phì cười. Bụng bạn cũng cười theo. Ục!"
     },
     {
      "id": "cothe-ch01-t2-l5",
@@ -545,7 +545,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Lịch Nhỏ lấy ra một chiếc tàu nhỏ màu xanh, tròn như hạt đậu."
+     "text": "Từ trong hộp lăn ra một hạt đậu. Lạ ghê, hạt đậu này có cửa sổ!"
     },
     {
      "id": "cothe-ch01-t3-l2",
@@ -553,7 +553,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Đây là Tàu Hạt Đậu. Cốm ơi, cậu làm thuyền trưởng nhé!"
+     "text": "Tàu Hạt Đậu xin đón thuyền trưởng Cốm!"
     },
     {
      "id": "cothe-ch01-t3-l3",
@@ -561,7 +561,7 @@
      "scene": "s3",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ làm thuyền trưởng á? Hay quá! Mình lắp tàu thôi!"
+     "text": "Thuyền trưởng xin báo cáo… tàu còn thiếu đồ! Giúp tớ lắp nốt nhé!"
     },
     {
      "id": "cothe-ch01-t3-l4",
@@ -577,7 +577,7 @@
      "scene": "s3",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Cốm ơi, bong bóng lấp lánh cầu vồng kìa! Tàu đẹp quá!"
+     "text": "Chân vịt đã lắp xong. Thế… con vịt có đòi chân lại không?"
     },
     {
      "id": "cothe-ch01-t3-l6",
@@ -625,7 +625,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Cả đội nhỏ lại, bé bằng hạt bụi. Ngọn cỏ sân nhà Minh cao như những cây tre."
+     "text": "Vừa nãy Cốm còn giẫm lên cỏ. Giờ phải ngửa cổ mãi mới thấy ngọn!"
     },
     {
      "id": "cothe-ch01-t4-l2",
@@ -633,7 +633,7 @@
      "scene": "s4",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Cốm ơi, giọt sương trên lá to như quả bóng kìa!"
+     "text": "Oa, quả bóng trong veo! À nhầm, giọt sương đấy. Cậu tìm thấy chưa?"
     },
     {
      "id": "cothe-ch01-t4-l3",
@@ -641,7 +641,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Một chú kiến đi ngang qua. Với cả đội lúc này, chú to như một con voi."
+     "text": "Rầm… rầm… Ai có sáu chân mà bước như voi thế nhỉ?"
     },
     {
      "id": "cothe-ch01-t4-l4",
@@ -649,7 +649,7 @@
      "scene": "s4",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Chào bạn kiến! Bạn đi cẩn thận nhé!"
+     "text": "Chào bác kiến! Bác nhấc chân nhẹ thôi, bên dưới có một thuyền trưởng với ạ!"
     },
     {
      "id": "cothe-ch01-t4-l5",
@@ -705,7 +705,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trong miệng Minh tối om. Sao Ước toả sáng, soi đường cho cả đội."
+     "text": "Tối om. Đèn tàu đâu rồi? May quá, có một ngôi sao biết tự bật đèn!"
     },
     {
      "id": "cothe-ch01-t5-l2",
@@ -713,7 +713,7 @@
      "scene": "s5",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Ơ, ở đây ấm và ướt quá! Đây là đâu vậy, Lịch Nhỏ?"
+     "text": "Tớ sáng rồi đây! Ơ, có ai vừa liếm cửa kính tàu không thế?"
     },
     {
      "id": "cothe-ch01-t5-l3",
@@ -721,7 +721,7 @@
      "scene": "s5",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Mình đang ở trong miệng Minh. Cơ thể Minh giống một thành phố lớn."
+     "text": "Mình đang trong miệng Minh đấy. Nhìn kìa, cả một thành phố tí hon!"
     },
     {
      "id": "cothe-ch01-t5-l4",
@@ -729,7 +729,7 @@
      "scene": "s5",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Thành phố ấy có hàng nghìn tỉ tế bào. Mỗi tế bào như một ngôi nhà nhỏ xíu."
+     "text": "Mỗi căn nhà sáng lên tượng trưng cho một tế bào. Cậu thắp đèn giúp tớ nhé!"
     },
     {
      "id": "cothe-ch01-t5-l5",
@@ -737,7 +737,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Nhiều ngôi nhà giống nhau họp lại thì thành gì hả Lịch Nhỏ?"
+     "text": "Nhiều bạn tế bào chung sức thì làm được gì nhỉ?"
     },
     {
      "id": "cothe-ch01-t5-l6",
@@ -745,7 +745,7 @@
      "scene": "s5",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Thành một cơ quan, như dạ dày hay trái tim. Giống nhiều nhà họp thành một khu phố đó, Cốm!"
+     "text": "Có nhóm giúp tim đập, có nhóm giúp dạ dày co bóp. Bụng kêu khi hơi và dịch di chuyển đấy!"
     },
     {
      "id": "cothe-ch01-t5-l7",
@@ -769,7 +769,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Cơ thể mình có rất nhiều tế bào."
+     "text": "Vậy là chẳng có ai gõ cửa cả. Bụng Minh đang làm việc! Tớ ghi vào sổ nhé."
     },
     {
      "id": "cothe-ch01-t5-l10",
@@ -777,7 +777,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Én."
+     "text": "Ục! Lần này là bụng Cốm. Đến giờ ăn rồi! Trang sổ bay vút sang nhà Én."
     },
     {
      "id": "cothe-ch01-q1-cauHoi",
@@ -881,7 +881,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Cái miệng!"
+     "text": "Cái miệng!"
     },
     {
      "id": "cothe-ch01-t5-c1",
@@ -919,7 +919,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Sáng hôm sau, trang Sổ Tí Hon bay tới phòng tắm nhà Én, đậu cạnh bồn rửa."
+     "text": "Sáng sớm, trong phòng tắm nhà Én vang lên tiếng “ê ê ê” dài ơi là dài."
     },
     {
      "id": "cothe-ch02-t1-l2",
@@ -927,7 +927,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh sang nhà Én chơi từ sớm. Bạn ấy đứng cạnh bồn rửa, tay ôm má."
+     "text": "Ai đang tập hát thế? Hóa ra là Minh, một tay ôm má."
     },
     {
      "id": "cothe-ch02-t1-l3",
@@ -935,7 +935,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cốm ơi, răng tớ ê ê. Tối qua tớ ăn kẹo dẻo rồi ngủ quên, không đánh răng."
+     "text": "Tớ có biết hát đâu! Răng tớ ê từ sáng. Tối qua ăn kẹo xong tớ ngủ quên mất."
     },
     {
      "id": "cothe-ch02-t1-l4",
@@ -943,7 +943,7 @@
      "scene": "s1",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Trên răng Minh có gì thế nhỉ? Cốm ơi, mình vào xem đi!"
+     "text": "Nghi lắm. Có ai mở tiệc trên răng cậu đêm qua không nhỉ?"
     },
     {
      "id": "cothe-ch02-t1-l5",
@@ -983,7 +983,7 @@
      "scene": "s1",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Trang sổ đậu đúng chỗ Minh!"
+     "text": "Ê ê… Răng ơi, tớ nghe rồi!"
     },
     {
      "id": "cothe-ch02-t1-c3",
@@ -1071,7 +1071,7 @@
      "scene": "s3",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Ơ, mấy bạn tím kia đang ăn kẹo trên răng kìa!"
+     "text": "Bắt quả tang! Bạn tím ơi, tiệc tan rồi mà cậu vẫn ăn à?"
     },
     {
      "id": "cothe-ch02-t3-l2",
@@ -1087,7 +1087,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Đám Sâu Răng tím mũm mĩm gặm vụn kẹo dẻo còn dính trên răng."
+     "text": "Sâu Răng ôm lấy vụn kẹo. Bữa tiệc bé tí mà tiếng ợ thì…"
     },
     {
      "id": "cothe-ch02-t3-l4",
@@ -1095,7 +1095,7 @@
      "scene": "s3",
      "voice": "sauranh",
      "speaker": "Sâu Răng",
-     "text": "Khúc khích! Kẹo ngọt ngon quá! Ợ!"
+     "text": "ỢỢỢ! Xin lỗi nhé. Ai cho tớ gọi thêm món tráng miệng nào?"
     },
     {
      "id": "cothe-ch02-t3-l5",
@@ -1103,7 +1103,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Mỗi lần ợ, chúng nhả ra chất chua. Chất chua làm mòn lớp men bóng."
+     "text": "Vi khuẩn dùng đường rồi tạo ra axit. Mình ví như tiếng ợ chua đấy. Axit làm mòn men răng."
     },
     {
      "id": "cothe-ch02-t3-l6",
@@ -1231,7 +1231,7 @@
      "scene": "s5",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Răng của Minh là răng sữa. Các bạn nhỏ có hai mươi chiếc răng sữa."
+     "text": "Khi mọc đủ, các bé có hai mươi chiếc răng sữa. Đến tuổi thay răng sẽ có cả răng cũ lẫn răng mới."
     },
     {
      "id": "cothe-ch02-t5-l2",
@@ -1263,7 +1263,7 @@
      "scene": "s5",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Răng tớ hết ê rồi! Từ nay sáng và tối, tớ đều đánh răng."
+     "text": "Tớ sẽ nhờ mẹ đưa đi khám răng. Từ giờ tớ nhớ chải răng cả sáng lẫn tối!"
     },
     {
      "id": "cothe-ch02-t5-l6",
@@ -1271,7 +1271,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Đánh răng sáng và tối, mỗi lần hai phút."
+     "text": "Mỗi lần hai phút nhé. Tiệc tàn rồi, xin mời bàn chải vào dọn bàn!"
     },
     {
      "id": "cothe-ch02-t5-l7",
@@ -1383,7 +1383,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Hàng răng!"
+     "text": "Hàng răng!"
     },
     {
      "id": "cothe-ch02-t5-c1",
@@ -1421,7 +1421,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay vào bếp nhà Én, đậu cạnh tủ lạnh."
+     "text": "Nếp mở quán trong bếp nhà Én. Quán có năm đĩa mà chỉ có đúng một vị khách."
     },
     {
      "id": "cothe-ch03-t1-l2",
@@ -1429,7 +1429,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Nếp bày một khay món nếm thử: chuối, muối vừng, chanh, mướp đắng và nước dùng."
+     "text": "Hàng trên có chuối, muối vừng, chanh. Hàng dưới là mướp đắng và nước dùng."
     },
     {
      "id": "cothe-ch03-t1-l3",
@@ -1437,7 +1437,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh ăn vội từng miếng, nhai hai cái là nuốt ngay."
+     "text": "Vị khách tên Minh. Vừa chớp mắt một cái, cậu đã nếm xong cả năm món!"
     },
     {
      "id": "cothe-ch03-t1-l4",
@@ -1445,7 +1445,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Nếp ơi, sao món nào tớ cũng thấy nhạt thế nhỉ?"
+     "text": "Nếp ơi, sao tớ chỉ kịp nếm được mỗi vị… vội?"
     },
     {
      "id": "cothe-ch03-t1-l5",
@@ -1453,7 +1453,7 @@
      "scene": "s1",
      "voice": "nep",
      "speaker": "Nếp",
-     "text": "Nhạt á? Minh ơi, tớ nêm vừa lắm mà!"
+     "text": "Quán tớ đâu có nấu món “vội”! Hay là lưỡi cậu chưa kịp chào món ăn?"
     },
     {
      "id": "cothe-ch03-t1-l6",
@@ -1485,7 +1485,7 @@
      "scene": "s1",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Trang sổ đậu cạnh tủ lạnh!"
+     "text": "Chanh ơi, đừng làm tớ nhăn mặt nhé!"
     },
     {
      "id": "cothe-ch03-t1-c3",
@@ -1501,7 +1501,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Tàu Hạt Đậu đáp xuống mặt lưỡi hồng. Một dòng nước trong chảy róc rách quanh tàu."
+     "text": "Tàu đáp xuống lưỡi Minh. Một giọt trong veo to bằng cả tàu! Bé đoán đây là giọt gì?"
     },
     {
      "id": "cothe-ch03-t2-l2",
@@ -1509,7 +1509,7 @@
      "scene": "s2",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Lịch Nhỏ ơi, dòng sông này ở đâu ra vậy?"
+     "text": "Ơ, ai mang nước vào đây thế? Minh có uống nước đâu!"
     },
     {
      "id": "cothe-ch03-t2-l3",
@@ -1533,7 +1533,7 @@
      "scene": "s2",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Đó là nụ vị giác. Nước bọt hoà tan thức ăn, nụ vị giác mới nếm được vị."
+     "text": "Đó là gai lưỡi. Nhiều gai có nụ vị giác. Nước bọt hòa tan các chất trong món ăn để ta cảm nhận vị."
     },
     {
      "id": "cothe-ch03-t2-l6",
@@ -1573,7 +1573,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Lưỡi nếm được năm vị: ngọt, mặn, chua, đắng và vị ngọt thịt."
+     "text": "Thử chỉ từng đĩa nhé! Chuối chín ngọt, muối vừng mặn, chanh chua. Còn hai đĩa dưới thì sao?"
     },
     {
      "id": "cothe-ch03-t3-l2",
@@ -1581,7 +1581,7 @@
      "scene": "s3",
      "voice": "nep",
      "speaker": "Nếp",
-     "text": "Vị ngọt thịt là vị của nước dùng ninh xương, tớ hay nấu lắm!"
+     "text": "Mướp đắng thì đắng. Nước dùng có vị ngọt thịt, còn gọi là umami. Đếm cùng tớ nào!"
     },
     {
      "id": "cothe-ch03-t3-l3",
@@ -1589,7 +1589,7 @@
      "scene": "s3",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Thế đầu lưỡi nếm vị ngọt, cuống lưỡi nếm vị đắng, đúng không Lịch Nhỏ?"
+     "text": "Nếu chỉ đầu lưỡi nếm được vị ngọt, tớ giấu mướp đắng ở đó được không?"
     },
     {
      "id": "cothe-ch03-t3-l4",
@@ -1597,7 +1597,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Không đâu, Sao Ước! Chỗ nào trên lưỡi cũng nếm được đủ năm vị."
+     "text": "Bị phát hiện ngay! Nhiều vùng trên lưỡi đều cảm nhận được cả năm vị."
     },
     {
      "id": "cothe-ch03-t3-l5",
@@ -1605,7 +1605,7 @@
      "scene": "s3",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Vậy mình chỉ cần nhai chậm, để món ăn đi khắp lưỡi!"
+     "text": "Vậy đừng giấu món nào cả. Cho lưỡi thời gian nếm là được!"
     },
     {
      "id": "cothe-ch03-t3-l6",
@@ -1613,7 +1613,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Nếp gật đầu thật mạnh, chiếc mũ đầu bếp rung rinh."
+     "text": "Nếp bật cười. Đầu bếp đang nghĩ ra một món mới để thử tài Minh."
     },
     {
      "id": "cothe-ch03-t3-c1",
@@ -1645,7 +1645,7 @@
      "scene": "s4",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Minh ơi, cậu nhai chậm một miếng táo nhé! Đếm tới mười rồi mới nuốt."
+     "text": "Minh ơi, thử nhai chậm một miếng táo. Khi nào nhai kỹ rồi hãy nuốt nhé!"
     },
     {
      "id": "cothe-ch03-t4-l2",
@@ -1653,7 +1653,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Ừ, Cốm! Một, hai, ba… tớ nhai thật chậm đây."
+     "text": "Rôm rốp… Lần này tớ chờ xem lưỡi chào món táo thế nào!"
     },
     {
      "id": "cothe-ch03-t4-l3",
@@ -1701,7 +1701,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Tớ đang đếm tới mười nè!"
+     "text": "Lần này tớ nhai thật kỹ!"
     },
     {
      "id": "cothe-ch03-t4-c3",
@@ -1749,7 +1749,7 @@
      "scene": "s5",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Nếp ơi, món nào cũng ngon hết! Cảm ơn cậu nhé!"
+     "text": "Chào táo ngọt! Chào cả vị chua! Nếp ơi, cho tớ đặt bàn lần nữa. Lần này tớ ở lâu đấy!"
     },
     {
      "id": "cothe-ch03-t5-l6",
@@ -1837,7 +1837,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh đếm tới mười rồi mới nuốt."
+     "text": "Cứ từ từ để lưỡi kịp nếm nhé."
     },
     {
      "id": "cothe-ch03-q2-lc1",
@@ -1869,7 +1869,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Cái lưỡi!"
+     "text": "Cái lưỡi!"
     },
     {
      "id": "cothe-ch03-t5-c1",
@@ -1893,7 +1893,7 @@
      "scene": "s5",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Cái mũi cũng biết nếm, hay ghê!"
+     "text": "Mũi ngửi mùi, lưỡi nếm vị. Đúng là một đội!"
     }
    ]
   },
@@ -1907,7 +1907,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay ra công viên, đậu trên thảm cỏ. Các bạn đang ăn dã ngoại ở đó."
+     "text": "Ở công viên, Minh đố Mây bánh mì sợ con gì nhất. Mây chưa kịp đoán thì…"
     },
     {
      "id": "cothe-ch04-t1-l2",
@@ -1963,7 +1963,7 @@
      "scene": "s1",
      "voice": "may",
      "speaker": "Mây",
-     "text": "Bánh mì, táo và nước lọc nè!"
+     "text": "Đừng vừa nhai vừa đố nhé!"
     },
     {
      "id": "cothe-ch04-t1-c2",
@@ -1987,7 +1987,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Tàu Hạt Đậu trôi qua lưỡi, tới một ngã ba. Trước mặt có hai cái cửa hang."
+     "text": "Đến cổ họng, tàu gặp ngã ba. Đố bé, nắp xanh sẽ che lối nào khi mình nuốt?"
     },
     {
      "id": "cothe-ch04-t2-l2",
@@ -2235,7 +2235,7 @@
      "scene": "s5",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Tớ ăn hết bánh rồi, không sặc lần nào! Giờ tớ kể chuyện cười nhé!"
+     "text": "Tớ ăn xong mới kể chuyện. Cậu đoán ra bánh mì sợ gì chưa?"
     },
     {
      "id": "cothe-ch04-t5-l6",
@@ -2243,7 +2243,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Nuốt xong rồi mới nói cười."
+     "text": "Bánh mì sợ nhất là… bị sặc! Nhai kỹ, nuốt xong rồi mình hãy kể tiếp chuyện cười."
     },
     {
      "id": "cothe-ch04-t5-l7",
@@ -2355,7 +2355,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Thực quản!"
+     "text": "Thực quản!"
     },
     {
      "id": "cothe-ch04-t5-c1",
@@ -2393,7 +2393,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay vào Siêu thị, đậu trên quầy nước."
+     "text": "Quầy nước siêu thị có tiếng “xì…”. Một lon nước đang thì thầm với Nhím chăng?"
     },
     {
      "id": "cothe-ch05-t1-l2",
@@ -2545,7 +2545,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Dạ dày đầy ắp thức ăn và nước. Những bọt ga to tròn nổi lềnh bềnh khắp nơi."
+     "text": "Bọt ga chen chúc đòi ra ngoài. Cả đám tranh nhau chui qua một cửa. Đố bé sẽ nghe tiếng gì?"
     },
     {
      "id": "cothe-ch05-t3-l2",
@@ -2729,7 +2729,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: No thì dừng, nghỉ rồi mới chạy."
+     "text": "Hôm nay lon nước kêu xì, Minh kêu ợ. Mai cho nước lọc lên sân khấu nhé!"
     },
     {
      "id": "cothe-ch05-t5-l7",
@@ -2841,7 +2841,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Dạ dày!"
+     "text": "Dạ dày!"
     },
     {
      "id": "cothe-ch05-t5-c1",
@@ -2879,7 +2879,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Minh."
+     "text": "Ở sân trường, Dẻo em vừa chứng kiến một vụ mất tích. Cả phần cơm của Minh biến đâu rồi?"
     },
     {
      "id": "cothe-ch06-t1-l2",
@@ -2895,7 +2895,7 @@
      "scene": "s1",
      "voice": "deoem",
      "speaker": "Dẻo em",
-     "text": "Minh ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?"
+     "text": "Minh ơi, cơm đâu rồi? Tớ mới quay đi có một tí mà!"
     },
     {
      "id": "cothe-ch06-t1-l4",
@@ -2903,7 +2903,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Tớ cũng không biết nữa, Dẻo em ạ. Chắc là… vào bụng rồi nằm im ở đó?"
+     "text": "Tớ biết nó vào miệng. Nhưng sau đó đi đường nào thì… chịu!"
     },
     {
      "id": "cothe-ch06-t1-l5",
@@ -3031,7 +3031,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Thức ăn đã nhuyễn trôi qua rừng lông nhung. Trong đó lấp lánh những hạt nhỏ đủ màu."
+     "text": "A, bốn hạt màu! Mỗi màu thay cho một nhóm chất dinh dưỡng trong thức ăn."
     },
     {
      "id": "cothe-ch06-t3-l2",
@@ -3063,7 +3063,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Vàng cho sức chạy nhảy, nâu giúp lớn, cam giữ ấm, xanh giúp khoẻ. Ăn nhiều món thì có đủ màu."
+     "text": "Mình dùng vàng cho chất bột đường, nâu cho chất đạm, cam cho chất béo, xanh cho vitamin và khoáng."
     },
     {
      "id": "cothe-ch06-t3-l6",
@@ -3207,7 +3207,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm."
+     "text": "Lịch Nhỏ bật đầu cam. Cả đội về sân trường. Bé Lợi Khuẩn cũng đi cùng!"
     },
     {
      "id": "cothe-ch06-t5-l5",
@@ -3223,7 +3223,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Ruột non hút chất bổ nuôi cơ thể."
+     "text": "Phá án xong! Ruột non hấp thu chất bổ. Còn người làm cơm biến mất chính là… Minh!"
     },
     {
      "id": "cothe-ch06-t5-l7",
@@ -3335,7 +3335,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Ruột non!"
+     "text": "Ruột non!"
     },
     {
      "id": "cothe-ch06-t5-c1",
@@ -3373,7 +3373,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới trang trại nhà Na, đậu giữa ruộng rau."
+     "text": "Ở trang trại, Ngô có một bí quyết giúp chuyến tàu trong bụng bớt kẹt đường."
     },
     {
      "id": "cothe-ch07-t1-l2",
@@ -3477,7 +3477,7 @@
      "scene": "s2",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Những cục nâu kia nối nhau như một đoàn tàu kìa!"
+     "text": "Thế phần còn lại sẽ đi đâu nhỉ? Có đón tàu về nhà không?"
     },
     {
      "id": "cothe-ch07-t2-l5",
@@ -3493,7 +3493,7 @@
      "scene": "s2",
      "voice": "ngo",
      "speaker": "Ngô",
-     "text": "Tàu! Tàu nâu!"
+     "text": "Vé đi tàu đâu nhỉ?"
     },
     {
      "id": "cothe-ch07-t2-c2",
@@ -3517,7 +3517,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Đoàn tàu nâu đi chậm dần, rồi đứng im. Các toa khô cứng, chen chúc nhau."
+     "text": "Xem mấy toa nâu trong mô hình kìa. Đoàn tàu chở phân khô cứ đứng lì, nhất định không lăn bánh!"
     },
     {
      "id": "cothe-ch07-t3-l2",
@@ -3605,7 +3605,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Nước chảy về như một dòng suối. Theo sau là những sợi xanh mềm, xếp thành chiếc chổi."
+     "text": "Một mầm rau nhỏ hiện lên. Cốm tưởng tượng chất xơ trong rau như chiếc chổi mềm."
     },
     {
      "id": "cothe-ch07-t4-l4",
@@ -3621,7 +3621,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Chổi chất xơ quét nhẹ. Đoàn tàu nâu lăn bánh trở lại, chạy đều đều."
+     "text": "Khi ăn đủ chất xơ và uống đủ nước đều đặn, việc đi vệ sinh có thể dễ hơn."
     },
     {
      "id": "cothe-ch07-t4-l6",
@@ -3709,7 +3709,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Uống đủ nước, ăn rau mỗi ngày."
+     "text": "Mời rau lên tàu, cho nước đi cùng! Nhớ đi vệ sinh khi buồn nhé."
     },
     {
      "id": "cothe-ch07-t5-l7",
@@ -3821,7 +3821,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Ruột già!"
+     "text": "Ruột già!"
     },
     {
      "id": "cothe-ch07-t5-c1",
@@ -3859,7 +3859,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay lên Đảo Thủ Công của Nhà Gió, đậu cạnh mấy thùng tái chế."
+     "text": "Đảo Thủ Công mở cuộc thi phân loại. Có một thứ cả đội sẽ nhất quyết không bỏ vào… bụng."
     },
     {
      "id": "cothe-ch08-t1-l2",
@@ -3883,7 +3883,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh bóc ngay một viên bỏ vào miệng. Một lúc sau, bạn ấy nhăn mặt."
+     "text": "Minh suýt cho kẹo vào miệng. Nhím kịp ngăn lại. Cả hai mang gói kẹo đi hỏi người lớn."
     },
     {
      "id": "cothe-ch08-t1-l5",
@@ -3891,7 +3891,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Kẹo này đắng đắng, lạ lạ. Bụng tớ hơi cồn cào rồi."
+     "text": "Nếu lỡ ăn phải thứ lạ, bộ phận nào trong người giúp xử lý nhỉ?"
     },
     {
      "id": "cothe-ch08-t1-l6",
@@ -3899,7 +3899,7 @@
      "scene": "s1",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Lịch Nhỏ ơi, mình vào xem ngay! Giấy đi cùng nhé, cậu phân loại giỏi mà!"
+     "text": "Lịch Nhỏ ơi, cho tớ xem gan làm việc nhé! Giấy đi cùng không?"
     },
     {
      "id": "cothe-ch08-t1-l7",
@@ -3963,7 +3963,7 @@
      "scene": "s2",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Mọi thứ ruột hút vào đều chạy qua gan trước. Gan có màn lọc, giữ lại chất có hại."
+     "text": "Máu từ ruột đưa nhiều chất đến gan. Gan xử lý và dự trữ chất dinh dưỡng, giúp xử lý cả một số chất có hại."
     },
     {
      "id": "cothe-ch08-t2-l5",
@@ -4003,7 +4003,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Một dòng hạt trôi tới cửa pháo đài. Có hạt vàng tròn trịa, có hạt tím lởm chởm."
+     "text": "Một hạt vàng tròn và một hạt tím có gai. Giấy ơi, phân loại thử xem!"
     },
     {
      "id": "cothe-ch08-t3-l2",
@@ -4011,7 +4011,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Hạt vàng là chất bổ, được đi tiếp. Hạt tím là chất có hại từ viên kẹo lạ."
+     "text": "Hạt vàng tượng trưng cho chất bổ. Hạt tím tượng trưng cho chất có hại mà gan cần xử lý."
     },
     {
      "id": "cothe-ch08-t3-l3",
@@ -4019,7 +4019,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Màn lọc mở cửa cho hạt vàng, rồi giữ hạt tím lại."
+     "text": "Trong trò chơi này, hạt vàng được đi tiếp, còn hạt tím cần xử lý riêng."
     },
     {
      "id": "cothe-ch08-t3-l4",
@@ -4075,7 +4075,7 @@
      "scene": "s4",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Minh ơi, cậu đừng ăn thêm kẹo lạ đó nữa nhé! Uống nước lọc rồi ngồi nghỉ đi."
+     "text": "Minh ơi, gan làm nhiều việc lắm, nhưng không thể xử lý hết mọi chất độc đâu nhé!"
     },
     {
      "id": "cothe-ch08-t4-l2",
@@ -4083,7 +4083,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Ừ, Cốm! Tớ trả gói kẹo cho Nhím rồi. Tớ uống nước đây."
+     "text": "Ừ, may mà tụi mình đã hỏi người lớn trước!"
     },
     {
      "id": "cothe-ch08-t4-l3",
@@ -4131,7 +4131,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Tớ không ăn kẹo lạ nữa đâu!"
+     "text": "Kẹo lạ thì phải hỏi người lớn!"
     },
     {
      "id": "cothe-ch08-t4-c3",
@@ -4155,7 +4155,7 @@
      "scene": "s5",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Bụng tớ hết cồn cào rồi. Cảm ơn gan của tớ, cảm ơn cả đội!"
+     "text": "May mà tớ chưa ăn. Lỡ ăn đồ lạ, mình phải báo người lớn ngay nhé!"
     },
     {
      "id": "cothe-ch08-t5-l3",
@@ -4179,7 +4179,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Đồ ăn lạ, hỏi người lớn trước."
+     "text": "Kẹo lạ phải hỏi người lớn. Cái bụng đâu phải thùng để thử đồ!"
     },
     {
      "id": "cothe-ch08-t5-l6",
@@ -4291,7 +4291,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Lá gan!"
+     "text": "Lá gan!"
     },
     {
      "id": "cothe-ch08-t5-c1",
@@ -4329,7 +4329,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Khu tốc độ, đậu trên lá cờ vạch xuất phát."
+     "text": "Ở vạch xuất phát, có một vận động viên đã chạy trước cả tiếng còi. Đố bé là ai?"
     },
     {
      "id": "cothe-ch09-t1-l2",
@@ -4481,7 +4481,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Trong tim có bốn ngăn, như bốn căn phòng. Giữa các phòng có cửa van."
+     "text": "Hai ngăn trên, hai ngăn dưới. Đố bé trái tim có tất cả mấy ngăn?"
     },
     {
      "id": "cothe-ch09-t3-l2",
@@ -4489,7 +4489,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Cửa van mở ra cho máu chảy vào, rồi đóng lại. Cạch, cạch!"
+     "text": "Nhìn hai ngăn trên và hai ngăn dưới nhé. Máu đi qua van giữa ngăn trên và ngăn dưới. Cạch!"
     },
     {
      "id": "cothe-ch09-t3-l3",
@@ -4649,7 +4649,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Chạy nhảy giúp tim khoẻ."
+     "text": "Ra là tim! Kể cả lúc Minh về đích nằm nghỉ, cậu ấy vẫn thình thịch làm việc."
     },
     {
      "id": "cothe-ch09-t5-l6",
@@ -4761,7 +4761,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Trái tim!"
+     "text": "Trái tim!"
     },
     {
      "id": "cothe-ch09-t5-c1",
@@ -4799,7 +4799,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay xa tít tới Đà Nẵng, đậu trên bậc đá Ngũ Hành Sơn."
+     "text": "Trên đường lên Ngũ Hành Sơn, đôi chân Minh đặt gấp một chuyến giao hàng. Hàng gì nhỉ?"
     },
     {
      "id": "cothe-ch10-t1-l2",
@@ -4855,7 +4855,7 @@
      "scene": "s1",
      "voice": "deo",
      "speaker": "Dẻo",
-     "text": "Bậc đá cao, leo vui lắm!"
+     "text": "Ba lô có thể tự leo núi không nhỉ?"
     },
     {
      "id": "cothe-ch10-t1-c2",
@@ -4951,7 +4951,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Hồng cầu chở ôxi, như những quả bóng xanh nhỏ. Ôxi lấy từ không khí mình hít vào phổi."
+     "text": "Hồng cầu lấy ôxi ở phổi. Mình dùng quả bóng xanh để chơi trò giao ôxi nhé!"
     },
     {
      "id": "cothe-ch10-t3-l3",
@@ -4967,7 +4967,7 @@
      "scene": "s3",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Nhưng hồng cầu này chỉ chở được ít bóng thôi. Hồng cầu cũng thưa quá!"
+     "text": "Nếu có quá ít hồng cầu thì sao? Xe chở ôxi có giao đủ hàng không?"
     },
     {
      "id": "cothe-ch10-t3-l5",
@@ -4975,7 +4975,7 @@
      "scene": "s3",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Đúng vậy, Sao Ước. Ít hồng cầu, ít ôxi, nên Minh leo vài bậc đã mệt."
+     "text": "Khi thiếu máu, mình dễ mệt. Nhưng chỉ nhìn Minh leo dốc thì chưa biết bạn có thiếu máu đâu!"
     },
     {
      "id": "cothe-ch10-t3-l6",
@@ -5047,7 +5047,7 @@
      "scene": "s4",
      "voice": "deo",
      "speaker": "Dẻo",
-     "text": "Tớ ăn trứng mỗi sáng nên tớ leo không mệt! Hì hì!"
+     "text": "Tớ thích trứng lắm! Còn leo dốc thì mình cứ từ từ, mệt là nghỉ nhé!"
     },
     {
      "id": "cothe-ch10-t4-l6",
@@ -5055,7 +5055,7 @@
      "scene": "s4",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Ăn ngon, ngủ đủ, hồng cầu sẽ đông vui trở lại!"
+     "text": "Nếu cứ thấy mệt, Minh nhớ kể với bố mẹ để đi khám nhé!"
     },
     {
      "id": "cothe-ch10-t4-c1",
@@ -5111,7 +5111,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Ăn đủ thịt, trứng, rau để có máu khoẻ."
+     "text": "Đơn ôxi đã giao tận… ngón chân! Cảm ơn các bác tài hồng cầu."
     },
     {
      "id": "cothe-ch10-t5-l5",
@@ -5223,7 +5223,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Mạch máu!"
+     "text": "Mạch máu!"
     },
     {
      "id": "cothe-ch10-t5-c1",
@@ -5261,7 +5261,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay vào rừng Sơn Trà, đậu bên lối đi. Khoai và Minh đang đi dạo."
+     "text": "Trong rừng Sơn Trà, Minh thử hít một hơi thật dài. Nhưng mới hít được nửa chừng thì…"
     },
     {
      "id": "cothe-ch11-t1-l2",
@@ -5277,7 +5277,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Khụ khụ! Cốm ơi, ngực tớ nghèn nghẹt, thở khó quá!"
+     "text": "Khụ khụ! Mình ra chỗ thoáng ngay nhé, Khoai!"
     },
     {
      "id": "cothe-ch11-t1-l4",
@@ -5373,7 +5373,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Cuối mỗi cành là những chùm bóng nhỏ màu hồng, phồng lên rồi xẹp xuống."
+     "text": "Cuối những nhánh nhỏ là các túi khí li ti. Đây, tớ phóng to một chùm cho các cậu xem!"
     },
     {
      "id": "cothe-ch11-t2-l6",
@@ -5581,7 +5581,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Tránh khói bụi, hít thở không khí sạch."
+     "text": "Hít khí sạch, tránh xa khói. Phổi ơi, mình thử lại nhé. Hít vào… thở ra…"
     },
     {
      "id": "cothe-ch11-t5-l6",
@@ -5693,7 +5693,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Lá phổi!"
+     "text": "Lá phổi!"
     },
     {
      "id": "cothe-ch11-t5-c1",
@@ -5731,7 +5731,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay về công viên, đậu bên đường xe đạp. Minh đang đạp xe thật nhanh, không đội mũ bảo hiểm."
+     "text": "Minh đạp xe trong công viên mà quên mũ bảo hiểm. Ngay phía trước là một hòn sỏi bé bằng hạt đậu."
     },
     {
      "id": "cothe-ch12-t1-l2",
@@ -5763,7 +5763,7 @@
      "scene": "s1",
      "voice": "bap",
      "speaker": "Bắp",
-     "text": "Mình rửa chỗ trầy bằng nước sạch, rồi báo bố mẹ cậu nhé."
+     "text": "Mình nhờ người lớn rửa vết trầy bằng nước sạch nhé. Cậu có bị đau ở đâu nữa không?"
     },
     {
      "id": "cothe-ch12-t1-l6",
@@ -5875,7 +5875,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Từ mạch máu nhỏ, những mảnh tròn màu vàng nghệ trôi tới khe hở."
+     "text": "Ưu tiên xe cứu hộ! Mấy chấm vàng trong trò chơi là các bạn thợ vá. Đố bé biết tên ai nào?"
     },
     {
      "id": "cothe-ch12-t3-l2",
@@ -6035,7 +6035,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Trầy da thì rửa sạch, báo người lớn, không cạy vảy."
+     "text": "Tiểu cầu vá da giỏi thật. Nhưng lần sau nhớ đội mũ, đi chậm, cho đội thợ được nghỉ nhé!"
     },
     {
      "id": "cothe-ch12-t5-l5",
@@ -6147,7 +6147,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Làn da!"
+     "text": "Làn da!"
     },
     {
      "id": "cothe-ch12-t5-c1",
@@ -6185,7 +6185,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay lên Đảo Trò Chơi của Nhà Gió, đậu cạnh tủ máy game."
+     "text": "Ting! Đảo Trò Chơi vừa có người phá kỷ lục. Một vị khách tí hon cũng định lẻn qua cửa."
     },
     {
      "id": "cothe-ch13-t1-l2",
@@ -6209,7 +6209,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cốm ơi, chỗ trầy hôm qua hơi đỏ, hơi ấm, lại ngứa ngứa nữa."
+     "text": "Tớ báo người lớn rồi. Chỗ trầy hơi đỏ và ấm, tớ phải làm gì bây giờ?"
     },
     {
      "id": "cothe-ch13-t1-l5",
@@ -6289,7 +6289,7 @@
      "scene": "s2",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Không cháy đâu, Sao Ước. Hơi đỏ, hơi ấm là đội bảo vệ đang làm việc ở đây."
+     "text": "Đó có thể là phản ứng bảo vệ. Nếu đỏ lan, đau hơn hoặc sốt, cần báo người lớn ngay để đi khám."
     },
     {
      "id": "cothe-ch13-t2-c1",
@@ -6489,7 +6489,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Tay sạch, không gãi chỗ trầy."
+     "text": "Bạch cầu gác cửa, mình giúp một tay nhé. À, rửa sạch cả hai tay, đừng gãi chỗ trầy!"
     },
     {
      "id": "cothe-ch13-t5-l5",
@@ -6601,7 +6601,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Đội bảo vệ!"
+     "text": "Đội bảo vệ!"
     },
     {
      "id": "cothe-ch13-t5-c1",
@@ -6639,7 +6639,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới đồng hoa, đậu trên một bông cúc. Nắng sớm vàng ươm."
+     "text": "Trên đồng hoa, Én rủ Minh thi nhảy. Minh hỏi có môn nào thi nằm dài không."
     },
     {
      "id": "cothe-ch14-t1-l2",
@@ -6711,7 +6711,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Tàu Hạt Đậu tới một khu rừng toàn những cột trắng ngà, cứng cáp. Đây là xương."
+     "text": "Một chiếc xương trắng ngà hiện ra. Bé sờ thử khuỷu tay mình xem, có thấy cứng cứng không?"
     },
     {
      "id": "cothe-ch14-t2-l2",
@@ -6767,7 +6767,7 @@
      "scene": "s2",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tàu đậu giữa rừng xương trắng."
+     "text": "Xương ơi, cậu cứng thật đấy!"
     },
     {
      "id": "cothe-ch14-t3-l1",
@@ -6943,7 +6943,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Sữa, nắng sớm và vận động giúp xương chắc."
+     "text": "Xương thích vận động. Huy chương nằm dài xin để dành cho… giờ ngủ!"
     },
     {
      "id": "cothe-ch14-t5-l6",
@@ -7055,7 +7055,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Bộ xương!"
+     "text": "Bộ xương!"
     },
     {
      "id": "cothe-ch14-t5-c1",
@@ -7093,7 +7093,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới sân bóng chày, đậu trên hàng rào. Bé Dẻo đang múa xoay tròn trên bãi cỏ."
+     "text": "Giữa sân bóng, Bé Dẻo xoay một vòng. Minh định xoay theo, nhưng cánh tay lại xin nghỉ phép."
     },
     {
      "id": "cothe-ch15-t1-l2",
@@ -7109,7 +7109,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Ui da! Cánh tay tớ mỏi nhừ, giơ lên không nổi nữa!"
+     "text": "Tớ xin giơ tay phát biểu… Ồ, tay tớ mỏi quá, cứ muốn cụp xuống!"
     },
     {
      "id": "cothe-ch15-t1-l4",
@@ -7397,7 +7397,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Khởi động trước, tập đều mỗi ngày."
+     "text": "Đơn xin nghỉ của tay được duyệt! Mai mình khởi động rồi tập từ từ nhé."
     },
     {
      "id": "cothe-ch15-t5-l6",
@@ -7509,7 +7509,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Cơ bắp!"
+     "text": "Cơ bắp!"
     },
     {
      "id": "cothe-ch15-t5-c1",
@@ -7547,7 +7547,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới quán mì của Bác Tanaka, đậu cạnh quầy gỗ."
+     "text": "Ở quán mì, Minh quyết tìm bằng được sợi mì cuối cùng. Nó lặn giỏi lắm!"
     },
     {
      "id": "cothe-ch16-t1-l2",
@@ -7627,7 +7627,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trước mặt cả đội là hai khối hồng nâu, cong cong, nằm hai bên sau lưng."
+     "text": "Có hai bạn cong cong, mỗi bạn ở một bên cột sống. Nhìn giống hai hạt gì nào?"
     },
     {
      "id": "cothe-ch16-t2-l3",
@@ -7819,7 +7819,7 @@
      "scene": "s4",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Hồ chứa vàng nhạt rồi!"
+     "text": "Thận lọc máu suốt ngày đêm!"
     },
     {
      "id": "cothe-ch16-t4-c3",
@@ -7859,7 +7859,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Ăn nhạt vừa, uống nước lọc đều."
+     "text": "Tìm mì bằng đũa thôi nhé! Ăn vừa muối, uống nước lọc đều để giúp hai quả thận."
     },
     {
      "id": "cothe-ch16-t5-l5",
@@ -8019,7 +8019,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Thận lọc nước!"
+     "text": "Thận lọc nước!"
     },
     {
      "id": "cothe-ch16-t5-c1",
@@ -8057,7 +8057,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới nhà sách lớn, đậu trên kệ truyện tranh."
+     "text": "Ở nhà sách, Minh đọc “con thỏ” thành “con… thở”. Sao hôm nay chữ lại biết chạy nhỉ?"
     },
     {
      "id": "cothe-ch17-t1-l2",
@@ -8081,7 +8081,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Mây ơi, mắt tớ mỏi quá. Chữ cứ nhoè nhoè, chớp mãi không rõ."
+     "text": "Mắt tớ mỏi quá! Thỏ ơi, đứng im một tí cho tớ đọc với!"
     },
     {
      "id": "cothe-ch17-t1-l5",
@@ -8377,7 +8377,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Đọc đủ sáng, để xa, nghỉ mắt."
+     "text": "Đủ sáng, đừng dí sát, nhớ nghỉ mắt. A, bắt được chữ “thỏ” rồi!"
     },
     {
      "id": "cothe-ch17-t5-l6",
@@ -8489,7 +8489,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Đôi mắt!"
+     "text": "Đôi mắt!"
     },
     {
      "id": "cothe-ch17-t5-c1",
@@ -8527,7 +8527,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay lên Đảo Âm Nhạc của Nhà Gió, đậu cạnh cái loa to."
+     "text": "Hội diễn sắp bắt đầu. Bắp hứa hát nhỏ đến mức… cả đảo đều nghe thấy."
     },
     {
      "id": "cothe-ch18-t1-l2",
@@ -8551,7 +8551,7 @@
      "scene": "s1",
      "voice": "bap",
      "speaker": "Bắp",
-     "text": "Nghe đây các cậu! Tớ là ca sĩ hay nhất! La la la la!"
+     "text": "Xin hát tặng các bạn bài “Thì thầm”. LA LA LA… Ủa, sao ai cũng bịt tai thế?"
     },
     {
      "id": "cothe-ch18-t1-l5",
@@ -8607,7 +8607,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Lịch Nhỏ chiếu đầu xanh. Minh há miệng ngạc nhiên, tàu vù vào, theo một ống nhỏ từ cổ họng lên tai."
+     "text": "Đèn xanh lóe lên. Tàu phép lượn một vòng rồi dừng ngoài tai Minh. Mình theo đường âm thanh nhé!"
     },
     {
      "id": "cothe-ch18-t2-l2",
@@ -8847,7 +8847,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Tiếng to thì lùi xa, vặn nhỏ."
+     "text": "Vặn nhỏ loa, đứng xa một chút. Bắp hát cho tụi mình nghe thôi, đâu cần gọi cá dưới biển!"
     },
     {
      "id": "cothe-ch18-t5-l6",
@@ -8959,7 +8959,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Đôi tai!"
+     "text": "Đôi tai!"
     },
     {
      "id": "cothe-ch18-t5-c1",
@@ -8997,7 +8997,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới lò bánh trên Đảo Khởi Đầu, đậu cạnh khay bánh mới ra lò."
+     "text": "Lò bánh của Lúa thơm đến nỗi ai đi ngang cũng quay đầu. Riêng một cái mũi làm ngơ."
     },
     {
      "id": "cothe-ch19-t1-l2",
@@ -9021,7 +9021,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Lúa ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch."
+     "text": "Bánh sừng bò hả? Mũi tớ xin nghỉ ốm, chẳng báo cho tớ biết gì cả!"
     },
     {
      "id": "cothe-ch19-t1-l5",
@@ -9317,7 +9317,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Hắt hơi che khuỷu tay, rửa tay."
+     "text": "Mũi bận hắt hơi thì nhờ khuỷu tay che giúp. Xong rồi nhớ rửa tay!"
     },
     {
      "id": "cothe-ch19-t5-l6",
@@ -9429,7 +9429,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Trạm gác mũi!"
+     "text": "Trạm gác mũi!"
     },
     {
      "id": "cothe-ch19-t5-c1",
@@ -9467,7 +9467,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Phòng Thí Nghiệm AI trên Đảo Khởi Đầu, đậu trên bàn của Robot Bin."
+     "text": "Robot Bin nhận một tin khẩn từ chân Minh. Nội dung chỉ vỏn vẹn hai chữ “Tê quá!”"
     },
     {
      "id": "cothe-ch20-t1-l2",
@@ -9515,7 +9515,7 @@
      "scene": "s1",
      "voice": "bin",
      "speaker": "Robot Bin",
-     "text": "Dây xanh, dây cam, dây vàng!"
+     "text": "Bíp! Cáp của Bin báo tin rồi!"
     },
     {
      "id": "cothe-ch20-t1-c2",
@@ -9555,7 +9555,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Giữa đường hầm có một sợi cáp to, mềm, sáng lấp lánh, chạy từ trên đầu xuống."
+     "text": "Giữa các đốt xương có đường màu vàng. Nhìn giống dây cáp của tớ quá!"
     },
     {
      "id": "cothe-ch20-t2-l4",
@@ -9779,7 +9779,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Não nhắn tin qua tủy sống. Ngồi thẳng lưng."
+     "text": "Tin đã tới não! Đổi tư thế, ngồi thoải mái và nhớ đứng lên đi lại nhé."
     },
     {
      "id": "cothe-ch20-t5-l6",
@@ -9891,7 +9891,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Dây cáp tủy sống!"
+     "text": "Dây cáp tủy sống!"
     },
     {
      "id": "cothe-ch20-t5-c1",
@@ -9929,7 +9929,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Đồi Máy Sao trên Đảo Khởi Đầu, đậu cạnh một hộp câu đố."
+     "text": "Chiếc hộp câu đố trên Đảo Khởi Đầu nhất định không mở. Minh thử cả mật khẩu “Làm ơn đi mà!”"
     },
     {
      "id": "cothe-ch21-t1-l2",
@@ -9945,7 +9945,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Mây ơi, tớ chịu thôi! Đầu tớ chẳng nghĩ ra được gì cả."
+     "text": "Mây ơi, hình như cái hộp này không hiểu tiếng người!"
     },
     {
      "id": "cothe-ch21-t1-l4",
@@ -9993,7 +9993,7 @@
      "scene": "s1",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Máy Sao quay tít kìa!"
+     "text": "Tớ thử đoán mật khẩu nhé!"
     },
     {
      "id": "cothe-ch21-t2-l1",
@@ -10241,7 +10241,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Não chỉ huy mọi việc mình làm."
+     "text": "Mật khẩu hay nhất là thử từng bước. Cảm ơn bộ não đã nghĩ cách cùng tụi mình!"
     },
     {
      "id": "cothe-ch21-t5-l6",
@@ -10353,7 +10353,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Trung tâm chỉ huy!"
+     "text": "Trung tâm chỉ huy!"
     },
     {
      "id": "cothe-ch21-t5-c1",
@@ -10391,7 +10391,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới nhà sách nhỏ, đậu trên chiếc bàn đọc cạnh kệ thấp."
+     "text": "Ở nhà sách, Minh ngáp to đến nỗi Dẻo em suýt ngáp theo. Bé có lỡ ngáp không?"
     },
     {
      "id": "cothe-ch22-t1-l2",
@@ -10439,7 +10439,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Chồng vở cao hơn cả tớ!"
+     "text": "Tớ thử học từng thẻ một nhé!"
     },
     {
      "id": "cothe-ch22-t1-c2",
@@ -10711,7 +10711,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Học mỗi ngày, ngủ đủ giấc."
+     "text": "Chia bài ra học mỗi ngày, ngủ cho đủ. Đừng để phép nhân cũng phải ngáp theo!"
     },
     {
      "id": "cothe-ch22-t5-l6",
@@ -10823,7 +10823,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Thư viện ký ức!"
+     "text": "Thư viện ký ức!"
     },
     {
      "id": "cothe-ch22-t5-c1",
@@ -10861,7 +10861,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Đảo Nghỉ Ngơi nhà Gió, đậu cạnh bàn trà thấp."
+     "text": "Trên Đảo Nghỉ Ngơi, tay Minh sắp thắng một cuộc đua mà chính Minh cũng chẳng biết mình tham gia."
     },
     {
      "id": "cothe-ch23-t1-l2",
@@ -10869,7 +10869,7 @@
      "scene": "s1",
      "voice": "tra",
      "speaker": "Trà",
-     "text": "Hì hì… Minh ơi, tớ nhờ người lớn rót trà ấm rồi. Ngồi nghỉ với tớ nhé!"
+     "text": "Minh ơi, ngồi nghỉ với tớ nhé! Cẩn thận, trà vừa rót còn nóng đấy."
     },
     {
      "id": "cothe-ch23-t1-l3",
@@ -11093,7 +11093,7 @@
      "scene": "s4",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Minh ơi, cậu đẩy ấm trà vào giữa bàn nhé! Đồ nóng phải để xa mép bàn."
+     "text": "Minh ơi, lùi lại nhé! Nhờ người lớn chuyển ấm và cốc vào giữa bàn đi."
     },
     {
      "id": "cothe-ch23-t4-l3",
@@ -11101,7 +11101,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Ừ, Cốm! Tớ đẩy ấm vào giữa rồi. Cốc nóng cũng vào trong luôn."
+     "text": "Tớ gọi người lớn rồi. Bây giờ cả ấm và cốc đều ở xa mép bàn."
     },
     {
      "id": "cothe-ch23-t4-l4",
@@ -11109,7 +11109,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Cả đội canh từng tia trên cáp: tia “Nóng!” thì tủy sống rụt tay ngay, tia “Mát” thì để yên."
+     "text": "Cả đội thở phào. Có phản xạ nhanh vẫn phải cẩn thận với đồ nóng."
     },
     {
      "id": "cothe-ch23-t4-l5",
@@ -11125,7 +11125,7 @@
      "scene": "s4",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Minh ơi, lỡ bị bỏng thì báo người lớn ngay, rồi xả nước mát lên chỗ đó nhé."
+     "text": "Nếu bị bỏng, báo người lớn ngay. Dùng nước sạch mát chảy nhẹ lên chỗ bỏng trong 20 phút. Đừng chườm đá nhé!"
     },
     {
      "id": "cothe-ch23-t4-c1",
@@ -11133,7 +11133,7 @@
      "scene": "s4",
      "voice": "sao",
      "speaker": "Sao Ước",
-     "text": "Tia xanh Mát, để yên!"
+     "text": "Bỏng tay thì gọi người lớn ngay!"
     },
     {
      "id": "cothe-ch23-t4-c2",
@@ -11181,7 +11181,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Phản xạ bảo vệ mình rất nhanh."
+     "text": "Tay rụt lại trước khi kịp kêu “ối”. Phản xạ nhanh thật, nhưng đừng thử chạm đồ nóng nhé!"
     },
     {
      "id": "cothe-ch23-t5-l5",
@@ -11293,7 +11293,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Phản xạ chớp nhoáng!"
+     "text": "Phản xạ chớp nhoáng!"
     },
     {
      "id": "cothe-ch23-t5-c1",
@@ -11331,7 +11331,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Đảo Giấc Mơ Ngọt Ngào, đậu trên chiếc giường êm."
+     "text": "Đêm nay Minh xin chơi thêm đúng một phút. Khổ nỗi, phút này có rất nhiều em sinh đôi."
     },
     {
      "id": "cothe-ch24-t1-l2",
@@ -11339,7 +11339,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Tối nay Minh ngủ lại trên đảo. Bạn ấy trùm chăn, lén chơi máy tính bảng tới khuya."
+     "text": "Minh chơi máy tính bảng đến khuya. Hết một phút, bạn lại xin thêm… một phút nữa."
     },
     {
      "id": "cothe-ch24-t1-l3",
@@ -11635,7 +11635,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Tắt màn hình, đi ngủ sớm."
+     "text": "Một phút cuối cùng đã chịu đi ngủ rồi! Tắt màn hình, đến lượt mình thôi."
     },
     {
      "id": "cothe-ch24-t5-l5",
@@ -11755,7 +11755,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Nhà máy giấc ngủ!"
+     "text": "Nhà máy giấc ngủ!"
     },
     {
      "id": "cothe-ch24-t5-c1",
@@ -11793,7 +11793,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Đảo Ngon Miệng nhà Gió, đậu trên xe đồ ăn."
+     "text": "Xe đồ ăn của Kem có một ô trống. Một vị khách thà để nó trống còn hơn mời rau vào."
     },
     {
      "id": "cothe-ch25-t1-l2",
@@ -11809,7 +11809,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh chỉ lấy cơm với xúc xích. Bạn ấy khẽ gạt đĩa rau sang một bên."
+     "text": "Đĩa Minh có cơm, xúc xích và lạc. Ô trên cùng vẫn trống."
     },
     {
      "id": "cothe-ch25-t1-l4",
@@ -11817,7 +11817,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cốm ơi, tớ chỉ thích cơm với xúc xích thôi. Rau để sau đi!"
+     "text": "Tớ đã lấy cơm, xúc xích với lạc rồi. Rau… để lần sau được không?"
     },
     {
      "id": "cothe-ch25-t1-l5",
@@ -11841,7 +11841,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cơm với xúc xích thôi!"
+     "text": "Cơm, xúc xích, lạc. Thiếu món gì nhỉ?"
     },
     {
      "id": "cothe-ch25-t1-c2",
@@ -11865,7 +11865,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Minh há miệng ăn một miếng cơm. Tàu Hạt Đậu bay vào, theo đường ăn xuống tới ruột non."
+     "text": "Tàu theo đường thức ăn đến ruột non. Lịch Nhỏ mở mô hình đĩa cơm của Minh cho cả nhóm xem."
     },
     {
      "id": "cothe-ch25-t2-l2",
@@ -11873,7 +11873,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Ở đây, những hạt chất bổ nhỏ xíu đang thấm dần vào máu."
+     "text": "Ở đây, cơ thể hấp thu nhiều chất dinh dưỡng. Bé nhìn đĩa xem, ô nào đang để trống?"
     },
     {
      "id": "cothe-ch25-t2-l3",
@@ -11937,7 +11937,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Lịch Nhỏ lấy ra một chiếc đĩa bốn ô thật to, giống đĩa của Minh. Ba ô có món, riêng một ô trống trơn."
+     "text": "Cùng đếm nhé! Bốn ô, ba ô có món. Ô trống nằm trên, dưới hay bên cạnh?"
     },
     {
      "id": "cothe-ch25-t3-l2",
@@ -12001,7 +12001,7 @@
      "scene": "s4",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Minh ơi, xúc xích vẫn ngon mà. Cậu thêm rau và trái cây vào đĩa nhé!"
+     "text": "Minh ơi, ô trên cùng còn trống. Cậu chọn món nào cho ô ấy?"
     },
     {
      "id": "cothe-ch25-t4-l2",
@@ -12009,7 +12009,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Ừ, Cốm! Tớ lấy thêm trứng, cà rốt, rau cải với một quả chuối."
+     "text": "Tớ mời rau xanh với cà chua đỏ. Hai bạn ngồi chung ô trên cùng nhé!"
     },
     {
      "id": "cothe-ch25-t4-l3",
@@ -12017,7 +12017,7 @@
      "scene": "s4",
      "voice": "kem",
      "speaker": "Kem",
-     "text": "Ngon quá đi! Minh ơi, tớ tặng cậu thêm đĩa dưa hấu tráng miệng nữa nè!"
+     "text": "Chỗ ấy vừa khít luôn! Hết bữa mình ăn thêm trái cây nhé."
     },
     {
      "id": "cothe-ch25-t4-l4",
@@ -12025,7 +12025,7 @@
      "scene": "s4",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Những hạt vitamin xanh, cam, đỏ, vàng bay vào ô trống. Cả bốn ô sáng rực lên."
+     "text": "Minh đếm lại. Một, hai, ba, bốn. Lần này chẳng còn ô nào trống!"
     },
     {
      "id": "cothe-ch25-t4-l5",
@@ -12041,7 +12041,7 @@
      "scene": "s4",
      "voice": "lichnho",
      "speaker": "Lịch Nhỏ",
-     "text": "Đủ bốn ô rồi!"
+     "text": "Mời rau vào ô trên cùng nhé!"
     },
     {
      "id": "cothe-ch25-t4-c2",
@@ -12049,7 +12049,7 @@
      "scene": "s4",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cà rốt ngọt ghê!"
+     "text": "Rau xanh giòn rụm!"
     },
     {
      "id": "cothe-ch25-t4-c3",
@@ -12057,7 +12057,7 @@
      "scene": "s4",
      "voice": "kem",
      "speaker": "Kem",
-     "text": "Thêm dưa hấu nữa!"
+     "text": "Tớ thích cà chua đỏ!"
     },
     {
      "id": "cothe-ch25-t5-l1",
@@ -12097,7 +12097,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Mỗi bữa đủ bốn nhóm chất."
+     "text": "Ô trống tìm được bạn rồi! Đủ bốn nhóm chất, chẳng cần để dành chỗ cho… không khí."
     },
     {
      "id": "cothe-ch25-t5-l6",
@@ -12209,7 +12209,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Kho năng lượng!"
+     "text": "Kho năng lượng!"
     },
     {
      "id": "cothe-ch25-t5-c1",
@@ -12247,7 +12247,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Đảo Bong Bóng nhà Gió, đậu trên mép bồn tắm bọt."
+     "text": "Ở Đảo Bong Bóng, có người định mời cả đám vi khuẩn ăn bánh quy. Ai mà hào phóng thế?"
     },
     {
      "id": "cothe-ch26-t1-l2",
@@ -12575,7 +12575,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Rửa tay xà phòng sáu bước."
+     "text": "Sáu bước rửa tay với xà phòng. Xin lỗi vi khuẩn nhé, bánh quy hết chỗ ngồi rồi!"
     },
     {
      "id": "cothe-ch26-t5-l6",
@@ -12687,7 +12687,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Đầu ngón tay!"
+     "text": "Đầu ngón tay!"
     },
     {
      "id": "cothe-ch26-t5-c1",
@@ -12725,7 +12725,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Phòng ba mẹ Cốm, đậu trên đầu giường."
+     "text": "Hôm nay Minh chẳng buồn chơi. Đến trò bạn thích nhất là chọc Én cười cũng phải hoãn."
     },
     {
      "id": "cothe-ch27-t1-l2",
@@ -12829,7 +12829,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Những virus cúm tròn xanh, gai mềm, mặt cau có, trôi lũ lượt theo dòng máu."
+     "text": "Trong mô hình, virus có những chiếc gai nhỏ. Chúng tìm cách xâm nhập tế bào."
     },
     {
      "id": "cothe-ch27-t2-l5",
@@ -13045,7 +13045,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Sốt thì báo người lớn, nghỉ ngơi."
+     "text": "Khi sốt, báo người lớn và nghỉ ngơi. Chuyện cười tớ cất hộ, khỏe rồi mình kể!"
     },
     {
      "id": "cothe-ch27-t5-l6",
@@ -13157,7 +13157,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Trận chiến cơn sốt!"
+     "text": "Trận chiến cơn sốt!"
     },
     {
      "id": "cothe-ch27-t5-c1",
@@ -13195,7 +13195,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới chân Tháp thông báo, đậu trên bậc đá. Trời trưa nắng chang chang."
+     "text": "Dưới chân tháp, Minh bỗng gặp một cơn mưa lạ. Trời nắng mà mưa chỉ rơi trên trán!"
     },
     {
      "id": "cothe-ch28-t1-l2",
@@ -13211,7 +13211,7 @@
      "scene": "s1",
      "voice": "minh",
      "speaker": "Minh",
-     "text": "Cốm ơi, tớ nóng quá! Người tớ chảy nước ròng ròng. Tớ bị làm sao vậy?"
+     "text": "Gió ơi, trên trán tớ có vòi nước à? Sao cứ nhỏ giọt thế này?"
     },
     {
      "id": "cothe-ch28-t1-l4",
@@ -13507,7 +13507,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Ra mồ hôi thì uống nước, tắm, thay đồ."
+     "text": "Mưa trên trán là mồ hôi giúp làm mát. Nghỉ chỗ mát, uống nước, tắm và thay đồ sạch nhé!"
     },
     {
      "id": "cothe-ch28-t5-l6",
@@ -13667,7 +13667,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Giọt mồ hôi!"
+     "text": "Giọt mồ hôi!"
     },
     {
      "id": "cothe-ch28-t5-c1",
@@ -13705,7 +13705,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon bay tới Hồ sao ước. Bên bờ hồ có bàn tiệc dã ngoại, bóng bay đủ màu."
+     "text": "Hồ Sao Ước mở tiệc. Những vị khách chăm chỉ nhất lại trốn hết trong người Minh."
     },
     {
      "id": "cothe-ch29-t1-l2",
@@ -13761,7 +13761,7 @@
      "scene": "s1",
      "voice": "en",
      "speaker": "Én",
-     "text": "Bóng bay nhảy múa kìa!"
+     "text": "Bữa tiệc có món gì thế nhỉ?"
     },
     {
      "id": "cothe-ch29-t1-c2",
@@ -14041,7 +14041,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi vào Sổ Tí Hon nhé: Mọi bộ phận cùng làm việc."
+     "text": "Tim bơm, ruột hấp thu, não chỉ huy. Thì ra Minh đi đâu cũng mang theo cả biệt đội!"
     },
     {
      "id": "cothe-ch29-t5-l6",
@@ -14153,7 +14153,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Đại tiệc!"
+     "text": "Đại tiệc!"
     },
     {
      "id": "cothe-ch29-t5-c1",
@@ -14191,7 +14191,7 @@
      "scene": "s1",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang Sổ Tí Hon cuối cùng bay tới biển Mỹ Khê, đậu trên cát. Trời còn tím nhạt."
+     "text": "Biển Mỹ Khê vừa hé sáng. Lần đầu tiên, Minh thức dậy trước cả tiếng “ục” quen thuộc."
     },
     {
      "id": "cothe-ch30-t1-l2",
@@ -14263,7 +14263,7 @@
      "scene": "s2",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bắp và Nhím chạy tới. Minh mở một tờ giấy to, viết thật nắn nót."
+     "text": "Bắp và Nhím đến nghe Minh kể. Bé thử giơ một ngón tay cho mỗi thói quen nhé!"
     },
     {
      "id": "cothe-ch30-t2-l2",
@@ -14335,7 +14335,7 @@
      "scene": "s3",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Mặt trời lên cao. Cả nhóm xếp hàng trên cát, Bắp đứng đầu hô thật to."
+     "text": "Trên bãi cát, Bắp rủ cả nhóm tập thể dục. Còn tim Minh đã sẵn sàng gõ nhịp."
     },
     {
      "id": "cothe-ch30-t3-l2",
@@ -14495,7 +14495,7 @@
      "scene": "s5",
      "voice": "com",
      "speaker": "Cốm",
-     "text": "Tớ ghi câu cuối vào Sổ Tí Hon nhé: Chăm cơ thể bằng thói quen vàng."
+     "text": "Nếu mai bụng cậu gõ cửa, nhớ mở nhé. Tụi mình cùng ăn sáng rồi ra biển đi bộ!"
     },
     {
      "id": "cothe-ch30-t5-l4",
@@ -14519,7 +14519,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Trang cuối sáng lên, nằm yên trong Sổ Tí Hon. Ngày mới bắt đầu!"
+     "text": "Ục! Lần này cả đội cùng đáp “Biết rồi, ăn sáng thôi!” Trang cuối khép lại trong tiếng cười."
     },
     {
      "id": "cothe-ch30-q1-cauHoi",
@@ -14623,7 +14623,7 @@
      "scene": "s5",
      "voice": "ke",
      "speaker": "Dẫn truyện",
-     "text": "Bản đồ có thêm: Ngày mới khoẻ mạnh!"
+     "text": "Ngày mới khoẻ mạnh!"
     },
     {
      "id": "cothe-ch30-t5-c1",

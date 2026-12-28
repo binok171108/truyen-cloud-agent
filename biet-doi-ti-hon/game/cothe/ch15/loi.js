@@ -5,9 +5,9 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới sân bóng chày, đậu trên hàng rào. Bé Dẻo đang múa xoay tròn trên bãi cỏ."],
+  "t1.l1": ["ke", "Dẫn truyện", "Giữa sân bóng, Bé Dẻo xoay một vòng. Minh định xoay theo, nhưng cánh tay lại xin nghỉ phép."],
   "t1.l2": ["ke", "Dẫn truyện", "Cả tuần Minh chỉ ngồi xem tivi. Hôm nay bạn ấy cầm gậy vung thật mạnh, không khởi động gì cả."],
-  "t1.l3": ["minh", "Minh", "Ui da! Cánh tay tớ mỏi nhừ, giơ lên không nổi nữa!"],
+  "t1.l3": ["minh", "Minh", "Tớ xin giơ tay phát biểu… Ồ, tay tớ mỏi quá, cứ muốn cụp xuống!"],
   "t1.l4": ["bedeo", "Bé Dẻo", "Minh ơi, phải khởi động trước chứ! Tớ múa xong vẫn dẻo dai nè!"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem cơ bắp tay của Minh nhé! Bé Dẻo đi cùng không?"],
   "t1.l6": ["bedeo", "Bé Dẻo", "Đi chứ! Tớ muốn biết vì sao tớ dẻo dai thế!"],
@@ -43,7 +43,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Bé Dẻo dạy Minh xoay vai, nghiêng người, kiễng chân. Minh làm theo, cười tít mắt."],
   "t5.l3": ["minh", "Minh", "Tay tớ đỡ mỏi rồi! Mai tớ khởi động trước rồi mới đánh bóng."],
   "t5.l4": ["bedeo", "Bé Dẻo", "Cậu sẽ dẻo dai như tớ cho xem! Mai mình tập tiếp nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Khởi động trước, tập đều mỗi ngày."],
+  "t5.l5": ["com", "Cốm", "Đơn xin nghỉ của tay được duyệt! Mai mình khởi động rồi tập từ từ nhé."],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía quán mì của Bác Tanaka."],
   "t5.c1": ["minh", "Minh", "Khởi động xong mới vung gậy!"],
   "t5.c2": ["bedeo", "Bé Dẻo", "Dẻo dai, dẻo dai!"],
@@ -60,6 +60,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Khởi động"],
   "q2.lc2": ["ke", "Dẫn truyện", "Ngủ trưa"],
   "q2.lc3": ["ke", "Dẫn truyện", "Ăn thật no"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Cơ bắp!"]
+  "ket": ["ke", "Dẫn truyện", "Cơ bắp!"]
  }
 };

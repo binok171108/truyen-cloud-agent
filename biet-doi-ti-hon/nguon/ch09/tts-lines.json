@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới Khu tốc độ, đậu trên lá cờ vạch xuất phát."
+   "text": "Ở vạch xuất phát, có một vận động viên đã chạy trước cả tiếng còi. Đố bé là ai?"
   },
   {
    "id": "cothe-ch09-t1-l2",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Trong tim có bốn ngăn, như bốn căn phòng. Giữa các phòng có cửa van."
+   "text": "Hai ngăn trên, hai ngăn dưới. Đố bé trái tim có tất cả mấy ngăn?"
   },
   {
    "id": "cothe-ch09-t3-l2",
@@ -168,7 +168,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Cửa van mở ra cho máu chảy vào, rồi đóng lại. Cạch, cạch!"
+   "text": "Nhìn hai ngăn trên và hai ngăn dưới nhé. Máu đi qua van giữa ngăn trên và ngăn dưới. Cạch!"
   },
   {
    "id": "cothe-ch09-t3-l3",
@@ -328,7 +328,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Chạy nhảy giúp tim khoẻ."
+   "text": "Ra là tim! Kể cả lúc Minh về đích nằm nghỉ, cậu ấy vẫn thình thịch làm việc."
   },
   {
    "id": "cothe-ch09-t5-l6",
@@ -440,7 +440,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Trái tim!"
+   "text": "Trái tim!"
   },
   {
    "id": "cothe-ch09-t5-c1",

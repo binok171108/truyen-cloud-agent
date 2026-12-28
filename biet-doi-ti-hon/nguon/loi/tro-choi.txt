@@ -21,7 +21,7 @@
 📚 the nao the pair|Ghép thẻ ngôi sao vào đúng chỗ.|Nhớ lại nhiều lần giúp mình nhớ lâu.|Làm cách nào để nhớ bài lâu hơn?|Ôn từng ngày|Học dồn một tối
 🍵 tuy tuy coc tap|Chạm theo đường đi của tin “Nóng!” trên tủy sống.|Tay rụt lại rất nhanh nhờ phản xạ.|Nhờ người lớn đặt cốc nóng ở đâu?|Xa mép bàn|Sát mép bàn
 🌙 saoNgu saoNgu saoNgu tap|Chạm sao ngủ cho bạn ấy sáng lên.|Đêm yên tĩnh, mình sẵn sàng ngủ.|Gần giờ ngủ, mình nên làm gì?|Tắt màn hình|Chơi thêm một ván
-🥗 dia dia dia tap|Chạm vào bốn phần của đĩa thức ăn.|Mỗi nhóm chất đều có ích.|Đĩa cơm thiếu rau quả, thêm gì đây?|Rau và dưa hấu|Thêm cơm
+🥗 dia dia dia tap|Chạm vào bốn phần của đĩa thức ăn.|Mỗi nhóm chất đều có ích.|Đĩa cơm thiếu rau quả, thêm gì đây?|Rau và cà chua|Thêm cơm
 🧼 viKhuan xaPhong xaPhong swipe|Chà sáu lượt trên xà phòng để tạo bọt!|Khi rửa thật, nhớ chà ít nhất 30 giây nhé.|Chỗ nào cũng cần chà khi rửa tay?|Kẽ ngón tay|Chỉ lòng bàn tay
 🌡️ virus nhiet bachcau tap|Chạm để tìm virus cúm trên mô hình.|Khi bị sốt, báo ngay cho người lớn nhé.|Bạn bị sốt cần gì?|Nghỉ và uống nước|Chạy thật nhiều
 ☀️ nuoc nuoc nuoc evaporate|Kéo thanh trượt cho giọt mồ hôi bay hơi.|Mồ hôi bay hơi giúp da mát hơn.|Trưa nóng, nghỉ ở đâu thì mát?|Dưới bóng cây|Giữa sân nắng

@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới trang trại nhà Na, đậu giữa ruộng rau."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở trang trại, Ngô có một bí quyết giúp chuyến tàu trong bụng bớt kẹt đường."],
   "t1.l2": ["ke", "Dẫn truyện", "Ngô đang nhổ củ khoai lang. Minh ngồi bệt bên bờ ruộng, mặt nhăn nhó."],
   "t1.l3": ["minh", "Minh", "Cốm ơi, hai hôm rồi tớ chưa đi vệ sinh được. Bụng tớ nặng trĩu."],
   "t1.l4": ["ngo", "Ngô", "Rau! Ngon lắm! Ăn đi!"],
@@ -18,12 +18,12 @@ export const LOI = {
   "t2.l1": ["ke", "Dẫn truyện", "Bé Lợi Khuẩn dẫn tàu đi hết ruột non, vào một đường ống to hơn. Đó là ruột già."],
   "t2.l2": ["loikhuan", "Bé Lợi Khuẩn", "Hí hí! Đây là nhà máy ruột già. Họ hàng nhà tớ sống ở đây đông lắm!"],
   "t2.l3": ["lichnho", "Lịch Nhỏ", "Ruột già hút bớt nước từ phần thức ăn còn thừa. Phần còn lại thành chất thải, ra ngoài khi đi vệ sinh."],
-  "t2.l4": ["sao", "Sao Ước", "Những cục nâu kia nối nhau như một đoàn tàu kìa!"],
+  "t2.l4": ["sao", "Sao Ước", "Thế phần còn lại sẽ đi đâu nhỉ? Có đón tàu về nhà không?"],
   "t2.l5": ["ngo", "Ngô", "Tàu! Tàu đi chậm!"],
-  "t2.c1": ["ngo", "Ngô", "Tàu! Tàu nâu!"],
+  "t2.c1": ["ngo", "Ngô", "Vé đi tàu đâu nhỉ?"],
   "t2.c2": ["loikhuan", "Bé Lợi Khuẩn", "Nhà máy này của họ hàng tớ!"],
   "t2.c3": ["com", "Cốm", "Ruột già to hơn ruột non."],
-  "t3.l1": ["ke", "Dẫn truyện", "Đoàn tàu nâu đi chậm dần, rồi đứng im. Các toa khô cứng, chen chúc nhau."],
+  "t3.l1": ["ke", "Dẫn truyện", "Xem mấy toa nâu trong mô hình kìa. Đoàn tàu chở phân khô cứ đứng lì, nhất định không lăn bánh!"],
   "t3.l2": ["com", "Cốm", "Lịch Nhỏ ơi, sao đoàn tàu bị kẹt vậy?"],
   "t3.l3": ["lichnho", "Lịch Nhỏ", "Vì Minh uống ít nước, lại ăn ít rau. Toa tàu khô và cứng, nên khó đi."],
   "t3.l4": ["loikhuan", "Bé Lợi Khuẩn", "Tớ cũng đói lắm! Tớ thích ăn chất xơ trong rau mà Minh không ăn."],
@@ -34,9 +34,9 @@ export const LOI = {
   "t3.c3": ["ngo", "Ngô", "Rau! Rau!"],
   "t4.l1": ["com", "Cốm", "Minh ơi, cậu uống một cốc nước to, rồi ăn rau và khoai lang với Ngô nhé!"],
   "t4.l2": ["minh", "Minh", "Ừ, Cốm! Tớ uống nước đây. Ơ, khoai lang luộc ngọt ghê!"],
-  "t4.l3": ["ke", "Dẫn truyện", "Nước chảy về như một dòng suối. Theo sau là những sợi xanh mềm, xếp thành chiếc chổi."],
+  "t4.l3": ["ke", "Dẫn truyện", "Một mầm rau nhỏ hiện lên. Cốm tưởng tượng chất xơ trong rau như chiếc chổi mềm."],
   "t4.l4": ["lichnho", "Lịch Nhỏ", "Đó là chất xơ trong rau và khoai. Chất xơ với nước làm toa tàu mềm ra, đi dễ hơn."],
-  "t4.l5": ["ke", "Dẫn truyện", "Chổi chất xơ quét nhẹ. Đoàn tàu nâu lăn bánh trở lại, chạy đều đều."],
+  "t4.l5": ["ke", "Dẫn truyện", "Khi ăn đủ chất xơ và uống đủ nước đều đặn, việc đi vệ sinh có thể dễ hơn."],
   "t4.l6": ["loikhuan", "Bé Lợi Khuẩn", "Hí hí! No rồi! Giờ tớ làm việc chăm chỉ đây!"],
   "t4.l7": ["ngo", "Ngô", "Tàu chạy rồi! Hoan hô!"],
   "t4.c1": ["lichnho", "Lịch Nhỏ", "Chổi chất xơ quét nhẹ nhàng!"],
@@ -47,7 +47,7 @@ export const LOI = {
   "t5.l3": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Minh."],
   "t5.l4": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa ruộng rau. Minh chạy vội vào nhà vệ sinh."],
   "t5.l5": ["minh", "Minh", "Nhẹ cả bụng rồi! Cảm ơn Ngô! Mai tớ lại sang ăn khoai lang nhé!"],
-  "t5.l6": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Uống đủ nước, ăn rau mỗi ngày."],
+  "t5.l6": ["com", "Cốm", "Mời rau lên tàu, cho nước đi cùng! Nhớ đi vệ sinh khi buồn nhé."],
   "t5.l7": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Gió."],
   "t5.c1": ["loikhuan", "Bé Lợi Khuẩn", "Họ hàng tớ cảm ơn cậu đó!"],
   "t5.c2": ["com", "Cốm", "Hết giờ rồi!"],
@@ -64,6 +64,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Uống nước, ăn rau"],
   "q2.lc2": ["ke", "Dẫn truyện", "Nhịn đi vệ sinh"],
   "q2.lc3": ["ke", "Dẫn truyện", "Ăn nhiều kẹo"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Ruột già!"]
+  "ket": ["ke", "Dẫn truyện", "Ruột già!"]
  }
 };

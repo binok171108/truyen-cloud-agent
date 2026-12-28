@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới Đảo Giấc Mơ Ngọt Ngào, đậu trên chiếc giường êm."
+   "text": "Đêm nay Minh xin chơi thêm đúng một phút. Khổ nỗi, phút này có rất nhiều em sinh đôi."
   },
   {
    "id": "cothe-ch24-t1-l2",
@@ -16,7 +16,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Tối nay Minh ngủ lại trên đảo. Bạn ấy trùm chăn, lén chơi máy tính bảng tới khuya."
+   "text": "Minh chơi máy tính bảng đến khuya. Hết một phút, bạn lại xin thêm… một phút nữa."
   },
   {
    "id": "cothe-ch24-t1-l3",
@@ -312,7 +312,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Tắt màn hình, đi ngủ sớm."
+   "text": "Một phút cuối cùng đã chịu đi ngủ rồi! Tắt màn hình, đến lượt mình thôi."
   },
   {
    "id": "cothe-ch24-t5-l5",
@@ -432,7 +432,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Nhà máy giấc ngủ!"
+   "text": "Nhà máy giấc ngủ!"
   },
   {
    "id": "cothe-ch24-t5-c1",

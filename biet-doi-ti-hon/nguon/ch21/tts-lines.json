@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới Đồi Máy Sao trên Đảo Khởi Đầu, đậu cạnh một hộp câu đố."
+   "text": "Chiếc hộp câu đố trên Đảo Khởi Đầu nhất định không mở. Minh thử cả mật khẩu “Làm ơn đi mà!”"
   },
   {
    "id": "cothe-ch21-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Mây ơi, tớ chịu thôi! Đầu tớ chẳng nghĩ ra được gì cả."
+   "text": "Mây ơi, hình như cái hộp này không hiểu tiếng người!"
   },
   {
    "id": "cothe-ch21-t1-l4",
@@ -72,7 +72,7 @@
    "scene": "s1",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Máy Sao quay tít kìa!"
+   "text": "Tớ thử đoán mật khẩu nhé!"
   },
   {
    "id": "cothe-ch21-t2-l1",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Não chỉ huy mọi việc mình làm."
+   "text": "Mật khẩu hay nhất là thử từng bước. Cảm ơn bộ não đã nghĩ cách cùng tụi mình!"
   },
   {
    "id": "cothe-ch21-t5-l6",
@@ -432,7 +432,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Trung tâm chỉ huy!"
+   "text": "Trung tâm chỉ huy!"
   },
   {
    "id": "cothe-ch21-t5-c1",

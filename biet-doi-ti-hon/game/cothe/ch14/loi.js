@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới đồng hoa, đậu trên một bông cúc. Nắng sớm vàng ươm."],
+  "t1.l1": ["ke", "Dẫn truyện", "Trên đồng hoa, Én rủ Minh thi nhảy. Minh hỏi có môn nào thi nằm dài không."],
   "t1.l2": ["en", "Én", "Minh ơi, ra nhảy dây với tụi tớ đi! Nắng sớm dễ chịu lắm!"],
   "t1.l3": ["minh", "Minh", "Tớ chỉ thích nằm xem phim thôi. Mà sao tớ mãi không cao lên nhỉ?"],
   "t1.l4": ["minh", "Minh", "Tớ cũng chẳng thích uống sữa nữa."],
@@ -14,14 +14,14 @@ export const LOI = {
   "t1.c1": ["en", "Én", "Nắng sớm ấm áp ghê!"],
   "t1.c2": ["minh", "Minh", "Tớ muốn cao như Bắp!"],
   "t1.c3": ["en", "Én", "Nhảy dây một, hai, ba!"],
-  "t2.l1": ["ke", "Dẫn truyện", "Tàu Hạt Đậu tới một khu rừng toàn những cột trắng ngà, cứng cáp. Đây là xương."],
+  "t2.l1": ["ke", "Dẫn truyện", "Một chiếc xương trắng ngà hiện ra. Bé sờ thử khuỷu tay mình xem, có thấy cứng cứng không?"],
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Xương là bộ khung của cơ thể, như khung của ngôi nhà. Nhờ có xương, mình đứng thẳng được."],
   "t2.l3": ["lichnho", "Lịch Nhỏ", "Cơ thể mình có hơn hai trăm chiếc xương, to nhỏ đủ cỡ."],
   "t2.l4": ["en", "Én", "Nhiều xương thế! Chiếc nào cũng cứng cáp ghê!"],
   "t2.l5": ["sao", "Sao Ước", "Xương còn làm gì nữa không, Lịch Nhỏ?"],
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Bộ khung giúp mình đứng thẳng!"],
   "t2.c2": ["en", "Én", "Xương của tớ nhiều ghê!"],
-  "t2.c3": ["com", "Cốm", "Tàu đậu giữa rừng xương trắng."],
+  "t2.c3": ["com", "Cốm", "Xương ơi, cậu cứng thật đấy!"],
   "t3.l1": ["lichnho", "Lịch Nhỏ", "Xương còn che chở. Xương sọ là chiếc mũ cứng bảo vệ não."],
   "t3.l2": ["lichnho", "Lịch Nhỏ", "Xương sườn là chiếc lồng chắn, bảo vệ tim và phổi."],
   "t3.l3": ["com", "Cốm", "Vậy lúc ngã, xương sọ che não, xương sườn che tim và phổi, đúng không Lịch Nhỏ?"],
@@ -43,7 +43,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Minh cầm dây, nhảy cùng Én dưới nắng sớm. Một, hai, ba, bốn…"],
   "t5.l3": ["minh", "Minh", "Vui quá! Từ mai sáng nào tớ cũng ra đây nhảy dây!"],
   "t5.l4": ["en", "Én", "Tớ chờ cậu nhé! Mang theo hộp sữa chua nữa!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Sữa, nắng sớm và vận động giúp xương chắc."],
+  "t5.l5": ["com", "Cốm", "Xương thích vận động. Huy chương nằm dài xin để dành cho… giờ ngủ!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía sân bóng chày."],
   "t5.c1": ["en", "Én", "Nắng sớm giúp xương khoẻ!"],
   "t5.c2": ["minh", "Minh", "Một, hai, ba, nhảy!"],
@@ -60,6 +60,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Sữa, nắng, vận động"],
   "q2.lc2": ["ke", "Dẫn truyện", "Kẹo và bim bim"],
   "q2.lc3": ["ke", "Dẫn truyện", "Nằm cả ngày"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Bộ xương!"]
+  "ket": ["ke", "Dẫn truyện", "Bộ xương!"]
  }
 };

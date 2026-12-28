@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới sân bóng chày, đậu trên hàng rào. Bé Dẻo đang múa xoay tròn trên bãi cỏ."
+   "text": "Giữa sân bóng, Bé Dẻo xoay một vòng. Minh định xoay theo, nhưng cánh tay lại xin nghỉ phép."
   },
   {
    "id": "cothe-ch15-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Ui da! Cánh tay tớ mỏi nhừ, giơ lên không nổi nữa!"
+   "text": "Tớ xin giơ tay phát biểu… Ồ, tay tớ mỏi quá, cứ muốn cụp xuống!"
   },
   {
    "id": "cothe-ch15-t1-l4",
@@ -312,7 +312,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Khởi động trước, tập đều mỗi ngày."
+   "text": "Đơn xin nghỉ của tay được duyệt! Mai mình khởi động rồi tập từ từ nhé."
   },
   {
    "id": "cothe-ch15-t5-l6",
@@ -424,7 +424,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Cơ bắp!"
+   "text": "Cơ bắp!"
   },
   {
    "id": "cothe-ch15-t5-c1",

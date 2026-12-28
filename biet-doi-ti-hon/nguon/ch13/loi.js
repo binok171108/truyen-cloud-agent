@@ -5,10 +5,10 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay lên Đảo Trò Chơi của Nhà Gió, đậu cạnh tủ máy game."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ting! Đảo Trò Chơi vừa có người phá kỷ lục. Một vị khách tí hon cũng định lẻn qua cửa."],
   "t1.l2": ["nut", "Nút", "Ting ting! Chào Cốm! Minh vừa phá kỉ lục của tớ đó!"],
   "t1.l3": ["ke", "Dẫn truyện", "Minh chơi xong, tay còn bám bụi cần điều khiển. Bạn ấy đưa tay gãi chỗ trầy ở đầu gối."],
-  "t1.l4": ["minh", "Minh", "Cốm ơi, chỗ trầy hôm qua hơi đỏ, hơi ấm, lại ngứa ngứa nữa."],
+  "t1.l4": ["minh", "Minh", "Tớ báo người lớn rồi. Chỗ trầy hơi đỏ và ấm, tớ phải làm gì bây giờ?"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem nhé! Nút đi cùng tụi tớ không? Bé Lợi Khuẩn cũng đi!"],
   "t1.l6": ["nut", "Nút", "Ting ting! Có trận đấu thật à? Tớ đi ngay!"],
   "t1.c1": ["nut", "Nút", "Máy game của tớ kêu tít tít!"],
@@ -18,7 +18,7 @@ export const LOI = {
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Đó là vi khuẩn lạ, đi theo bụi bẩn từ ngón tay. Chúng muốn ở lại đây làm ổ."],
   "t2.l3": ["loikhuan", "Bé Lợi Khuẩn", "Hí… mấy bạn đó không phải họ hàng tớ đâu! Tớ là vi khuẩn tốt mà!"],
   "t2.l4": ["sao", "Sao Ước", "Chỗ này đỏ hồng và ấm lên kìa! Có phải đang cháy không?"],
-  "t2.l5": ["lichnho", "Lịch Nhỏ", "Không cháy đâu, Sao Ước. Hơi đỏ, hơi ấm là đội bảo vệ đang làm việc ở đây."],
+  "t2.l5": ["lichnho", "Lịch Nhỏ", "Đó có thể là phản ứng bảo vệ. Nếu đỏ lan, đau hơn hoặc sốt, cần báo người lớn ngay để đi khám."],
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Vi khuẩn lạ đi theo bụi bẩn."],
   "t2.c2": ["loikhuan", "Bé Lợi Khuẩn", "Tớ là vi khuẩn tốt nha!"],
   "t2.c3": ["sao", "Sao Ước", "Hơi ấm là đội bảo vệ đang làm việc!"],
@@ -43,7 +43,7 @@ export const LOI = {
   "t5.l1": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh tủ máy game."],
   "t5.l2": ["minh", "Minh", "Chỗ trầy hết ngứa rồi! Cảm ơn bạch cầu, cảm ơn Nút!"],
   "t5.l3": ["nut", "Nút", "Ting ting! Rửa tay xong rồi mình chơi ván nữa nhé!"],
-  "t5.l4": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Tay sạch, không gãi chỗ trầy."],
+  "t5.l4": ["com", "Cốm", "Bạch cầu gác cửa, mình giúp một tay nhé. À, rửa sạch cả hai tay, đừng gãi chỗ trầy!"],
   "t5.l5": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về đồng hoa trên Đảo Đồng Hồ."],
   "t5.c1": ["nut", "Nút", "Ván mới bắt đầu nào!"],
   "t5.c2": ["minh", "Minh", "Rửa tay rồi mới chơi!"],
@@ -60,6 +60,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Tay sạch, không gãi"],
   "q2.lc2": ["ke", "Dẫn truyện", "Gãi thật mạnh"],
   "q2.lc3": ["ke", "Dẫn truyện", "Bôi bùn lên"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Đội bảo vệ!"]
+  "ket": ["ke", "Dẫn truyện", "Đội bảo vệ!"]
  }
 };

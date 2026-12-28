@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Khu tốc độ, đậu trên lá cờ vạch xuất phát."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở vạch xuất phát, có một vận động viên đã chạy trước cả tiếng còi. Đố bé là ai?"],
   "t1.l2": ["dau", "Đậu", "Minh ơi, chạy thi một vòng với tớ không? Một, hai, ba, chạy!"],
   "t1.l3": ["ke", "Dẫn truyện", "Hai bạn chạy hết một vòng. Minh về đích, thở hổn hển, tay đặt lên ngực."],
   "t1.l4": ["minh", "Minh", "Cốm ơi, tim tớ đập thình thịch, nhanh quá! Có phải tim tớ hỏng rồi không?"],
@@ -24,8 +24,8 @@ export const LOI = {
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Thình, thịch! Tim bơm máu đi khắp nơi!"],
   "t2.c2": ["dau", "Đậu", "Tim nhỏ mà khoẻ ghê!"],
   "t2.c3": ["sao", "Sao Ước", "Tớ nhảy theo nhịp tim nè!"],
-  "t3.l1": ["lichnho", "Lịch Nhỏ", "Trong tim có bốn ngăn, như bốn căn phòng. Giữa các phòng có cửa van."],
-  "t3.l2": ["ke", "Dẫn truyện", "Cửa van mở ra cho máu chảy vào, rồi đóng lại. Cạch, cạch!"],
+  "t3.l1": ["lichnho", "Lịch Nhỏ", "Hai ngăn trên, hai ngăn dưới. Đố bé trái tim có tất cả mấy ngăn?"],
+  "t3.l2": ["ke", "Dẫn truyện", "Nhìn hai ngăn trên và hai ngăn dưới nhé. Máu đi qua van giữa ngăn trên và ngăn dưới. Cạch!"],
   "t3.l3": ["com", "Cốm", "Cửa chỉ mở một chiều, để máu không chảy ngược lại, đúng không Lịch Nhỏ?"],
   "t3.l4": ["lichnho", "Lịch Nhỏ", "Đúng rồi, Cốm! Tiếng thình thịch chính là tiếng cửa van đóng lại đó."],
   "t3.l5": ["dau", "Đậu", "Như cửa xoay ở vạch đích, chỉ cho đi một chiều thôi!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["lichnho", "Lịch Nhỏ", "Chạy nhảy mỗi ngày giúp tim khoẻ hơn. Tim cũng giống cơ bắp, càng tập càng khoẻ."],
   "t5.l3": ["minh", "Minh", "Hay quá! Vậy mai tớ lại chạy với Đậu, nhưng chạy chậm hơn chút."],
   "t5.l4": ["dau", "Đậu", "Được! Mình chạy vừa sức, mệt thì nghỉ nhé, Minh!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Chạy nhảy giúp tim khoẻ."],
+  "t5.l5": ["com", "Cốm", "Ra là tim! Kể cả lúc Minh về đích nằm nghỉ, cậu ấy vẫn thình thịch làm việc."],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay xa tít về phía Đà Nẵng."],
   "t5.c1": ["dau", "Đậu", "Mai mình chạy tiếp nhé!"],
   "t5.c2": ["minh", "Minh", "Tim ơi, cố lên!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Để đưa máu kịp"],
   "q2.lc2": ["ke", "Dẫn truyện", "Vì tim bị hỏng"],
   "q2.lc3": ["ke", "Dẫn truyện", "Vì tim buồn ngủ"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Trái tim!"]
+  "ket": ["ke", "Dẫn truyện", "Trái tim!"]
  }
 };

@@ -5,18 +5,18 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Phòng Thí Nghiệm AI trên Đảo Khởi Đầu, đậu trên bàn của Robot Bin."],
+  "t1.l1": ["ke", "Dẫn truyện", "Robot Bin nhận một tin khẩn từ chân Minh. Nội dung chỉ vỏn vẹn hai chữ “Tê quá!”"],
   "t1.l2": ["bin", "Robot Bin", "Bíp bíp! Cốm xem này! Bó dây cáp này nối đầu tớ với tay, với chân đó."],
   "t1.l3": ["ke", "Dẫn truyện", "Minh ngồi xếp bằng, lưng cong như con tôm, chơi máy tính bảng đã lâu lắm rồi."],
   "t1.l4": ["minh", "Minh", "Cốm ơi, chân tớ tê rần như kiến bò! Ngón chân chẳng chịu ngọ nguậy nữa."],
   "t1.l5": ["com", "Cốm", "Người cũng có dây cáp đó, Robot Bin! Lịch Nhỏ ơi, mình vào xem dây cáp của Minh nhé!"],
   "t1.l6": ["bin", "Robot Bin", "Bíp bíp! Người cũng có dây cáp à? Cho tớ đi cùng với!"],
-  "t1.c1": ["bin", "Robot Bin", "Dây xanh, dây cam, dây vàng!"],
+  "t1.c1": ["bin", "Robot Bin", "Bíp! Cáp của Bin báo tin rồi!"],
   "t1.c2": ["minh", "Minh", "Chân tớ rần rần quá!"],
   "t1.c3": ["bin", "Robot Bin", "Bíp bíp! Chào Cốm!"],
   "t2.l1": ["ke", "Dẫn truyện", "Minh ngáp một cái. Tàu Hạt Đậu bay vào miệng, rồi lượn tới một đường hầm dài sau lưng."],
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Đây là ống xương sống. Các đốt xương xếp chồng lên nhau như một chuỗi hạt."],
-  "t2.l3": ["ke", "Dẫn truyện", "Giữa đường hầm có một sợi cáp to, mềm, sáng lấp lánh, chạy từ trên đầu xuống."],
+  "t2.l3": ["ke", "Dẫn truyện", "Giữa các đốt xương có đường màu vàng. Nhìn giống dây cáp của tớ quá!"],
   "t2.l4": ["lichnho", "Lịch Nhỏ", "Đó là tủy sống, dây cáp chính nối não với cả cơ thể."],
   "t2.l5": ["bin", "Robot Bin", "Bíp bíp! Giống hệt dây cáp của tớ! Nhưng dây của Minh mềm hơn nhiều!"],
   "t2.l6": ["sao", "Sao Ước", "Vì sao dây cáp phải nằm trong ống xương vậy, Lịch Nhỏ?"],
@@ -44,7 +44,7 @@ export const LOI = {
   "t5.l2": ["minh", "Minh", "Chân tớ hết tê rồi! Từ nay tớ ngồi thẳng lưng, chơi một lúc lại đứng dậy."],
   "t5.l3": ["bin", "Robot Bin", "Bíp bíp! Lát đạp xe về, Minh đội mũ bảo hiểm này nhé!"],
   "t5.l4": ["lichnho", "Lịch Nhỏ", "Minh ơi, ngồi thẳng giúp giữ gìn xương sống. Đội mũ bảo hiểm giúp giữ an toàn cho não."],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Não nhắn tin qua tủy sống. Ngồi thẳng lưng."],
+  "t5.l5": ["com", "Cốm", "Tin đã tới não! Đổi tư thế, ngồi thoải mái và nhớ đứng lên đi lại nhé."],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Đồi Máy Sao."],
   "t5.c1": ["minh", "Minh", "Mũ vừa khít đầu tớ!"],
   "t5.c2": ["bin", "Robot Bin", "Bíp bíp! Lưng thẳng tắp!"],
@@ -61,6 +61,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Duỗi chân, đi lại"],
   "q2.lc2": ["ke", "Dẫn truyện", "Ngồi đè thêm"],
   "q2.lc3": ["ke", "Dẫn truyện", "Ngủ luôn"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Dây cáp tủy sống!"]
+  "ket": ["ke", "Dẫn truyện", "Dây cáp tủy sống!"]
  }
 };

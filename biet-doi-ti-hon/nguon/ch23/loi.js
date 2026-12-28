@@ -5,8 +5,8 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Đảo Nghỉ Ngơi nhà Gió, đậu cạnh bàn trà thấp."],
-  "t1.l2": ["tra", "Trà", "Hì hì… Minh ơi, tớ nhờ người lớn rót trà ấm rồi. Ngồi nghỉ với tớ nhé!"],
+  "t1.l1": ["ke", "Dẫn truyện", "Trên Đảo Nghỉ Ngơi, tay Minh sắp thắng một cuộc đua mà chính Minh cũng chẳng biết mình tham gia."],
+  "t1.l2": ["tra", "Trà", "Minh ơi, ngồi nghỉ với tớ nhé! Cẩn thận, trà vừa rót còn nóng đấy."],
   "t1.l3": ["ke", "Dẫn truyện", "Cốc trà nóng đặt sát mép bàn. Minh với tay lấy bánh, ngón tay chạm vào cốc."],
   "t1.l4": ["ke", "Dẫn truyện", "Vụt! Minh rụt tay lại ngay, nhanh hơn cả lúc kịp nghĩ."],
   "t1.l5": ["minh", "Minh", "Ối, nóng! Trà ơi, sao tay tớ tự rụt lại nhanh thế nhỉ?"],
@@ -34,18 +34,18 @@ export const LOI = {
   "t3.c2": ["tra", "Trà", "Gâu! Sủa báo trước nè!"],
   "t3.c3": ["sao", "Sao Ước", "Chớp mắt cũng là phản xạ!"],
   "t4.l1": ["sao", "Sao Ước", "Ối! Minh lại với tay lấy bánh. Ấm trà nóng đang ở sát mép bàn!"],
-  "t4.l2": ["com", "Cốm", "Minh ơi, cậu đẩy ấm trà vào giữa bàn nhé! Đồ nóng phải để xa mép bàn."],
-  "t4.l3": ["minh", "Minh", "Ừ, Cốm! Tớ đẩy ấm vào giữa rồi. Cốc nóng cũng vào trong luôn."],
-  "t4.l4": ["ke", "Dẫn truyện", "Cả đội canh từng tia trên cáp: tia “Nóng!” thì tủy sống rụt tay ngay, tia “Mát” thì để yên."],
+  "t4.l2": ["com", "Cốm", "Minh ơi, lùi lại nhé! Nhờ người lớn chuyển ấm và cốc vào giữa bàn đi."],
+  "t4.l3": ["minh", "Minh", "Tớ gọi người lớn rồi. Bây giờ cả ấm và cốc đều ở xa mép bàn."],
+  "t4.l4": ["ke", "Dẫn truyện", "Cả đội thở phào. Có phản xạ nhanh vẫn phải cẩn thận với đồ nóng."],
   "t4.l5": ["tra", "Trà", "Hì hì… Minh ơi, lần sau muốn rót nước nóng, mình nhờ người lớn nhé!"],
-  "t4.l6": ["lichnho", "Lịch Nhỏ", "Minh ơi, lỡ bị bỏng thì báo người lớn ngay, rồi xả nước mát lên chỗ đó nhé."],
-  "t4.c1": ["sao", "Sao Ước", "Tia xanh Mát, để yên!"],
+  "t4.l6": ["lichnho", "Lịch Nhỏ", "Nếu bị bỏng, báo người lớn ngay. Dùng nước sạch mát chảy nhẹ lên chỗ bỏng trong 20 phút. Đừng chườm đá nhé!"],
+  "t4.c1": ["sao", "Sao Ước", "Bỏng tay thì gọi người lớn ngay!"],
   "t4.c2": ["minh", "Minh", "Đồ nóng vào giữa bàn rồi!"],
   "t4.c3": ["tra", "Trà", "Nhờ người lớn rót nhé!"],
   "t5.l1": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống tấm thảm rộng."],
   "t5.l2": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh bàn trà."],
   "t5.l3": ["tra", "Trà", "Minh ơi, từ nay tớ đặt cốc nóng vào giữa bàn. Hì hì… mình ngồi nghỉ thôi!"],
-  "t5.l4": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Phản xạ bảo vệ mình rất nhanh."],
+  "t5.l4": ["com", "Cốm", "Tay rụt lại trước khi kịp kêu “ối”. Phản xạ nhanh thật, nhưng đừng thử chạm đồ nóng nhé!"],
   "t5.l5": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Đảo Giấc Mơ Ngọt Ngào."],
   "t5.c1": ["tra", "Trà", "Cốc nóng ở giữa bàn rồi!"],
   "t5.c2": ["minh", "Minh", "Tớ thổi nguội rồi mới uống!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Giữa bàn"],
   "q2.lc2": ["ke", "Dẫn truyện", "Sát mép bàn"],
   "q2.lc3": ["ke", "Dẫn truyện", "Dưới sàn"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Phản xạ chớp nhoáng!"]
+  "ket": ["ke", "Dẫn truyện", "Phản xạ chớp nhoáng!"]
  }
 };

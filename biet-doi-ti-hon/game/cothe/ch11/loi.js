@@ -5,9 +5,9 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay vào rừng Sơn Trà, đậu bên lối đi. Khoai và Minh đang đi dạo."],
+  "t1.l1": ["ke", "Dẫn truyện", "Trong rừng Sơn Trà, Minh thử hít một hơi thật dài. Nhưng mới hít được nửa chừng thì…"],
   "t1.l2": ["ke", "Dẫn truyện", "Bỗng một đám khói bụi xám bay tới từ đống lá ai đốt bên đường."],
-  "t1.l3": ["minh", "Minh", "Khụ khụ! Cốm ơi, ngực tớ nghèn nghẹt, thở khó quá!"],
+  "t1.l3": ["minh", "Minh", "Khụ khụ! Mình ra chỗ thoáng ngay nhé, Khoai!"],
   "t1.l4": ["khoai", "Khoai", "Mình đi xa đám khói đi! Tớ có khẩu trang cho Minh này."],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem phổi Minh nhé! Khoai đi cùng không?"],
   "t1.l6": ["khoai", "Khoai", "Trong đó… có tối không? Thôi được, có Sao Ước soi đường thì tớ đi!"],
@@ -19,7 +19,7 @@ export const LOI = {
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Đây là khí quản, ống dẫn khí xuống phổi. Rồi nó chia ra nhiều nhánh, như cành cây."],
   "t2.l3": ["khoai", "Khoai", "Hơi tối… nhưng có Sao Ước sáng bên cạnh, tớ không sợ nữa!"],
   "t2.l4": ["sao", "Sao Ước", "Khoai giỏi lắm! Tớ sáng thêm chút nữa nhé!"],
-  "t2.l5": ["ke", "Dẫn truyện", "Cuối mỗi cành là những chùm bóng nhỏ màu hồng, phồng lên rồi xẹp xuống."],
+  "t2.l5": ["ke", "Dẫn truyện", "Cuối những nhánh nhỏ là các túi khí li ti. Đây, tớ phóng to một chùm cho các cậu xem!"],
   "t2.l6": ["lichnho", "Lịch Nhỏ", "Đó là túi khí, như chùm nho. Phổi có hàng trăm triệu túi khí như thế."],
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Túi khí phồng lên, xẹp xuống!"],
   "t2.c2": ["khoai", "Khoai", "Tớ hết run rồi nè!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["lichnho", "Lịch Nhỏ", "Thấy khói bụi thì tránh xa. Chỗ nhiều bụi thì đeo khẩu trang. Ở rừng cây, mình hít thở thật sâu."],
   "t5.l3": ["minh", "Minh", "Gió rừng Sơn Trà mát ghê! Ngực tớ nhẹ tênh rồi."],
   "t5.l4": ["khoai", "Khoai", "Tớ cũng hết sợ tối rồi. Lần sau tớ lại đi cùng!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Tránh khói bụi, hít thở không khí sạch."],
+  "t5.l5": ["com", "Cốm", "Hít khí sạch, tránh xa khói. Phổi ơi, mình thử lại nhé. Hít vào… thở ra…"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về Đảo Đồng Hồ, tới đường xe đạp ở công viên."],
   "t5.c1": ["minh", "Minh", "Khẩu trang giúp tớ nhiều lắm!"],
   "t5.c2": ["khoai", "Khoai", "Tớ dũng cảm rồi nhé!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Tránh xa, đeo khẩu trang"],
   "q2.lc2": ["ke", "Dẫn truyện", "Hít thật sâu"],
   "q2.lc3": ["ke", "Dẫn truyện", "Chạy vào khói"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Lá phổi!"]
+  "ket": ["ke", "Dẫn truyện", "Lá phổi!"]
  }
 };

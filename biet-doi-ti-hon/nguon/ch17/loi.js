@@ -5,10 +5,10 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới nhà sách lớn, đậu trên kệ truyện tranh."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở nhà sách, Minh đọc “con thỏ” thành “con… thở”. Sao hôm nay chữ lại biết chạy nhỉ?"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh ngồi ở góc khuất tối, dí sát mắt vào máy tính bảng đọc truyện. Lâu lắm rồi bạn ấy chưa ngẩng lên."],
   "t1.l3": ["may", "Mây", "Minh ơi, góc này tối lắm. Cậu để máy sát mắt quá rồi!"],
-  "t1.l4": ["minh", "Minh", "Mây ơi, mắt tớ mỏi quá. Chữ cứ nhoè nhoè, chớp mãi không rõ."],
+  "t1.l4": ["minh", "Minh", "Mắt tớ mỏi quá! Thỏ ơi, đứng im một tí cho tớ đọc với!"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem đôi mắt của Minh nhé! Mây đi cùng tụi tớ không?"],
   "t1.l6": ["may", "Mây", "Đi chứ! Tớ mang sổ theo, xem gì tớ ghi lại hết."],
   "t1.c1": ["minh", "Minh", "Truyện hay quá, tớ quên giờ!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Minh mang máy tính bảng ra bàn đọc cạnh cửa sổ, chỗ sáng sủa nhất."],
   "t5.l3": ["minh", "Minh", "Mây ơi, mắt tớ đỡ mỏi rồi! Từ giờ tớ đọc chỗ sáng, để máy xa mắt."],
   "t5.l4": ["may", "Mây", "Minh ơi, tớ sẽ nhắc cậu nghỉ mắt, nhìn xa ra cửa sổ nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Đọc đủ sáng, để xa, nghỉ mắt."],
+  "t5.l5": ["com", "Cốm", "Đủ sáng, đừng dí sát, nhớ nghỉ mắt. A, bắt được chữ “thỏ” rồi!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Đảo Âm Nhạc của Nhà Gió."],
   "t5.c1": ["minh", "Minh", "Đọc chỗ sáng, mắt vui!"],
   "t5.c2": ["may", "Mây", "Tớ ghi đủ cả rồi!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Ánh sáng"],
   "q2.lc2": ["ke", "Dẫn truyện", "Bóng tối"],
   "q2.lc3": ["ke", "Dẫn truyện", "Tiếng nhạc"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Đôi mắt!"]
+  "ket": ["ke", "Dẫn truyện", "Đôi mắt!"]
  }
 };

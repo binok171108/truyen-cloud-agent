@@ -5,13 +5,13 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới nhà sách nhỏ, đậu trên chiếc bàn đọc cạnh kệ thấp."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở nhà sách, Minh ngáp to đến nỗi Dẻo em suýt ngáp theo. Bé có lỡ ngáp không?"],
   "t1.l2": ["ke", "Dẫn truyện", "Sáng nay lớp Minh kiểm tra bảng cửu chương. Minh ôm chồng vở, ngáp một cái thật dài."],
   "t1.l3": ["minh", "Minh", "Dẻo em ơi, tối qua tớ học dồn tới khuya. Thế mà sáng nay tớ quên sạch!"],
   "t1.l4": ["deoem", "Dẻo em", "Thế còn tớ, ngày nào tớ cũng ôn một chút, tối đi ngủ sớm. Tớ nhớ lâu lắm!"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem não Minh cất bài ở đâu nhé! Dẻo em đi cùng tụi tớ không?"],
   "t1.l6": ["deoem", "Dẻo em", "Đi chứ! Thế còn bài cửu chương tối qua, tớ muốn tìm xem nó nằm đâu!"],
-  "t1.c1": ["minh", "Minh", "Chồng vở cao hơn cả tớ!"],
+  "t1.c1": ["minh", "Minh", "Tớ thử học từng thẻ một nhé!"],
   "t1.c2": ["deoem", "Dẻo em", "Tớ ôn mỗi ngày một chút!"],
   "t1.c3": ["sao", "Sao Ước", "Nhà sách nhỏ ấm ghê!"],
   "t2.l1": ["ke", "Dẫn truyện", "Minh lại ngáp thật to. Tàu Hạt Đậu bay vào, lượn lên não, nơi các đốm sáng nhấp nháy như sao."],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh kệ thấp."],
   "t5.l3": ["minh", "Minh", "Dẻo em ơi, từ nay ngày nào tớ cũng ôn một chút với cậu nhé. Tối nay tớ ngủ sớm!"],
   "t5.l4": ["deoem", "Dẻo em", "Thế còn bây giờ? Mình đọc lại bảng cửu chương một lượt, thật chậm nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Học mỗi ngày, ngủ đủ giấc."],
+  "t5.l5": ["com", "Cốm", "Chia bài ra học mỗi ngày, ngủ cho đủ. Đừng để phép nhân cũng phải ngáp theo!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Đảo Nghỉ Ngơi."],
   "t5.c1": ["minh", "Minh", "Mỗi ngày ôn một trang!"],
   "t5.c2": ["deoem", "Dẻo em", "Tối nay ngủ sớm nhé!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Mỗi ngày một ít"],
   "q2.lc2": ["ke", "Dẫn truyện", "Dồn một đêm"],
   "q2.lc3": ["ke", "Dẫn truyện", "Không học"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Thư viện ký ức!"]
+  "ket": ["ke", "Dẫn truyện", "Thư viện ký ức!"]
  }
 };

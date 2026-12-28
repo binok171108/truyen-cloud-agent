@@ -5,17 +5,17 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay ra công viên, đậu trên thảm cỏ. Các bạn đang ăn dã ngoại ở đó."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở công viên, Minh đố Mây bánh mì sợ con gì nhất. Mây chưa kịp đoán thì…"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh vừa nhai bánh mì vừa kể chuyện cười. Bạn ấy cười to quá, rồi ho sặc sụa."],
   "t1.l3": ["may", "Mây", "Minh ơi, cậu có sao không? Cậu ho mạnh ra nào!"],
   "t1.l4": ["minh", "Minh", "Khụ khụ… tớ ổn rồi, Mây. Miếng bánh đi lạc đường!"],
   "t1.l5": ["com", "Cốm", "Đi lạc đường là sao nhỉ? Lịch Nhỏ ơi, mình vào xem cổ họng Minh nhé!"],
   "t1.l6": ["may", "Mây", "Cho tớ đi cùng với! Tớ muốn ghi lại để nhắc Minh."],
   "t1.l7": ["minh", "Minh", "Ừ, các cậu vào đi. Tớ há miệng đây!"],
-  "t1.c1": ["may", "Mây", "Bánh mì, táo và nước lọc nè!"],
+  "t1.c1": ["may", "Mây", "Đừng vừa nhai vừa đố nhé!"],
   "t1.c2": ["minh", "Minh", "Lần sau tớ nuốt xong mới cười!"],
   "t1.c3": ["sao", "Sao Ước", "Ăn dã ngoại vui quá!"],
-  "t2.l1": ["ke", "Dẫn truyện", "Tàu Hạt Đậu trôi qua lưỡi, tới một ngã ba. Trước mặt có hai cái cửa hang."],
+  "t2.l1": ["ke", "Dẫn truyện", "Đến cổ họng, tàu gặp ngã ba. Đố bé, nắp xanh sẽ che lối nào khi mình nuốt?"],
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Cửa phía trước là ống thở, dẫn xuống phổi. Cửa phía sau là thực quản, dẫn xuống dạ dày."],
   "t2.l3": ["sao", "Sao Ước", "Hai cửa sát nhau thế này, lỡ miếng ăn đi nhầm thì sao?"],
   "t2.l4": ["lichnho", "Lịch Nhỏ", "Đã có người gác cửa rồi! Đó là nắp thanh quản, như một chiếc nắp lá."],
@@ -46,8 +46,8 @@ export const LOI = {
   "t5.l2": ["lichnho", "Lịch Nhỏ", "Thành thực quản bóp lại từng đoạn, đẩy miếng ăn xuống dạ dày. Giống mình bóp tuýp kem đánh răng vậy."],
   "t5.l3": ["com", "Cốm", "Thực quản đẩy giỏi ghê! Miếng bánh không cần rơi mà vẫn đi xuống."],
   "t5.l4": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu quay lên, bay ra theo hơi thở của Minh."],
-  "t5.l5": ["minh", "Minh", "Tớ ăn hết bánh rồi, không sặc lần nào! Giờ tớ kể chuyện cười nhé!"],
-  "t5.l6": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Nuốt xong rồi mới nói cười."],
+  "t5.l5": ["minh", "Minh", "Tớ ăn xong mới kể chuyện. Cậu đoán ra bánh mì sợ gì chưa?"],
+  "t5.l6": ["com", "Cốm", "Bánh mì sợ nhất là… bị sặc! Nhai kỹ, nuốt xong rồi mình hãy kể tiếp chuyện cười."],
   "t5.l7": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Siêu thị."],
   "t5.c1": ["lichnho", "Lịch Nhỏ", "Bóp từng đoạn, như tuýp kem!"],
   "t5.c2": ["com", "Cốm", "Hết giờ rồi, mình ra thôi!"],
@@ -64,6 +64,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Nuốt xong mới nói"],
   "q2.lc2": ["ke", "Dẫn truyện", "Vừa nhai vừa cười"],
   "q2.lc3": ["ke", "Dẫn truyện", "Chạy nhảy"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Thực quản!"]
+  "ket": ["ke", "Dẫn truyện", "Thực quản!"]
  }
 };

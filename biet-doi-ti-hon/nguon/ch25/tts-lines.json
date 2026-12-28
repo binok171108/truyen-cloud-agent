@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới Đảo Ngon Miệng nhà Gió, đậu trên xe đồ ăn."
+   "text": "Xe đồ ăn của Kem có một ô trống. Một vị khách thà để nó trống còn hơn mời rau vào."
   },
   {
    "id": "cothe-ch25-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Minh chỉ lấy cơm với xúc xích. Bạn ấy khẽ gạt đĩa rau sang một bên."
+   "text": "Đĩa Minh có cơm, xúc xích và lạc. Ô trên cùng vẫn trống."
   },
   {
    "id": "cothe-ch25-t1-l4",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cốm ơi, tớ chỉ thích cơm với xúc xích thôi. Rau để sau đi!"
+   "text": "Tớ đã lấy cơm, xúc xích với lạc rồi. Rau… để lần sau được không?"
   },
   {
    "id": "cothe-ch25-t1-l5",
@@ -56,7 +56,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cơm với xúc xích thôi!"
+   "text": "Cơm, xúc xích, lạc. Thiếu món gì nhỉ?"
   },
   {
    "id": "cothe-ch25-t1-c2",
@@ -80,7 +80,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Minh há miệng ăn một miếng cơm. Tàu Hạt Đậu bay vào, theo đường ăn xuống tới ruột non."
+   "text": "Tàu theo đường thức ăn đến ruột non. Lịch Nhỏ mở mô hình đĩa cơm của Minh cho cả nhóm xem."
   },
   {
    "id": "cothe-ch25-t2-l2",
@@ -88,7 +88,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Ở đây, những hạt chất bổ nhỏ xíu đang thấm dần vào máu."
+   "text": "Ở đây, cơ thể hấp thu nhiều chất dinh dưỡng. Bé nhìn đĩa xem, ô nào đang để trống?"
   },
   {
    "id": "cothe-ch25-t2-l3",
@@ -152,7 +152,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Lịch Nhỏ lấy ra một chiếc đĩa bốn ô thật to, giống đĩa của Minh. Ba ô có món, riêng một ô trống trơn."
+   "text": "Cùng đếm nhé! Bốn ô, ba ô có món. Ô trống nằm trên, dưới hay bên cạnh?"
   },
   {
    "id": "cothe-ch25-t3-l2",
@@ -216,7 +216,7 @@
    "scene": "s4",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Minh ơi, xúc xích vẫn ngon mà. Cậu thêm rau và trái cây vào đĩa nhé!"
+   "text": "Minh ơi, ô trên cùng còn trống. Cậu chọn món nào cho ô ấy?"
   },
   {
    "id": "cothe-ch25-t4-l2",
@@ -224,7 +224,7 @@
    "scene": "s4",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Ừ, Cốm! Tớ lấy thêm trứng, cà rốt, rau cải với một quả chuối."
+   "text": "Tớ mời rau xanh với cà chua đỏ. Hai bạn ngồi chung ô trên cùng nhé!"
   },
   {
    "id": "cothe-ch25-t4-l3",
@@ -232,7 +232,7 @@
    "scene": "s4",
    "voice": "kem",
    "speaker": "Kem",
-   "text": "Ngon quá đi! Minh ơi, tớ tặng cậu thêm đĩa dưa hấu tráng miệng nữa nè!"
+   "text": "Chỗ ấy vừa khít luôn! Hết bữa mình ăn thêm trái cây nhé."
   },
   {
    "id": "cothe-ch25-t4-l4",
@@ -240,7 +240,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Những hạt vitamin xanh, cam, đỏ, vàng bay vào ô trống. Cả bốn ô sáng rực lên."
+   "text": "Minh đếm lại. Một, hai, ba, bốn. Lần này chẳng còn ô nào trống!"
   },
   {
    "id": "cothe-ch25-t4-l5",
@@ -256,7 +256,7 @@
    "scene": "s4",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Đủ bốn ô rồi!"
+   "text": "Mời rau vào ô trên cùng nhé!"
   },
   {
    "id": "cothe-ch25-t4-c2",
@@ -264,7 +264,7 @@
    "scene": "s4",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cà rốt ngọt ghê!"
+   "text": "Rau xanh giòn rụm!"
   },
   {
    "id": "cothe-ch25-t4-c3",
@@ -272,7 +272,7 @@
    "scene": "s4",
    "voice": "kem",
    "speaker": "Kem",
-   "text": "Thêm dưa hấu nữa!"
+   "text": "Tớ thích cà chua đỏ!"
   },
   {
    "id": "cothe-ch25-t5-l1",
@@ -312,7 +312,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Mỗi bữa đủ bốn nhóm chất."
+   "text": "Ô trống tìm được bạn rồi! Đủ bốn nhóm chất, chẳng cần để dành chỗ cho… không khí."
   },
   {
    "id": "cothe-ch25-t5-l6",
@@ -424,7 +424,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Kho năng lượng!"
+   "text": "Kho năng lượng!"
   },
   {
    "id": "cothe-ch25-t5-c1",

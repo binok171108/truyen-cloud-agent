@@ -11,14 +11,14 @@ export const CHAPTER_SCRIPT = {
  ],
  "props": {
   "object1": {
-   "model": "dia",
+   "model": "namVi",
    "zone": "a",
    "at": [
     -12,
     0.74,
     -0.61
    ],
-   "scale": 1.18,
+   "scale": 1.56,
    "hidden": true
   },
   "page1": {
@@ -66,7 +66,7 @@ export const CHAPTER_SCRIPT = {
    "hidden": true
   },
   "object3": {
-   "model": "luoi",
+   "model": "namVi",
    "zone": "b",
    "at": [
     0,
@@ -85,17 +85,6 @@ export const CHAPTER_SCRIPT = {
     -1.4
    ],
    "scale": 0.57,
-   "hidden": true
-  },
-  "side3": {
-   "model": "bong",
-   "zone": "b",
-   "at": [
-    0.61,
-    0.41,
-    -0.28
-   ],
-   "scale": 0.79,
    "hidden": true
   },
   "object4": {
@@ -188,12 +177,11 @@ export const CHAPTER_SCRIPT = {
   }
  },
  "sharedProps": [
-  "dia",
+  "namVi",
   "trangbay",
   "tau",
   "nuoc",
   "luoi",
-  "bong",
   "tao",
   "sohon",
   "catgio"
@@ -362,21 +350,6 @@ export const CHAPTER_SCRIPT = {
        true
       ],
       [
-       "turn",
-       "object1",
-       [
-        0,
-        -15,
-        0
-       ],
-       880,
-       [
-        0,
-        6,
-        0
-       ]
-      ],
-      [
        "hide",
        "page1"
       ]
@@ -399,34 +372,12 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "idle",
+       "cheer",
        [
         -12,
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object1",
-       [
-        0,
-        0,
-        0
-       ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object1",
-       0.37,
-       550,
-       0
       ]
      ],
      "focus": {
@@ -468,7 +419,18 @@ export const CHAPTER_SCRIPT = {
        ],
        0.85
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -10.887599999999999,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": 6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t1.l5",
@@ -486,12 +448,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -12,
-       0.81,
-       -0.58
+       -13.1178,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -559,7 +521,18 @@ export const CHAPTER_SCRIPT = {
        1950,
        0.68
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -10.887599999999999,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": 6,
+      "pitch": 5,
+      "fov": 41
+     }
     }
    ]
   },
@@ -672,7 +645,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "pointAt",
+       "gasp",
        [
         0,
         2
@@ -734,21 +707,6 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object2",
-       [
-        0,
-        -15,
-        0
-       ],
-       880,
-       [
-        0,
-        6,
-        0
-       ]
       ]
      ],
      "focus": {
@@ -775,28 +733,6 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object2",
-       [
-        0,
-        0,
-        0
-       ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object2",
-       0.37,
-       550,
-       0
       ]
      ],
      "focus": {
@@ -809,6 +745,96 @@ export const CHAPTER_SCRIPT = {
       "yaw": -4,
       "pitch": 5,
       "fov": 41
+     },
+     "interactive": {
+      "hint": "Chạm vào giọt nước bọt để làm mềm thức ăn.",
+      "doneText": "Miếng ăn mềm thì dễ nuốt hơn.",
+      "focus": {
+       "target": [
+        0,
+        0.78,
+        -0.63
+       ],
+       "dist": 2.76,
+       "yaw": 0,
+       "pitch": 5,
+       "fov": 41
+      },
+      "onDone": [
+       [
+        "glow",
+        "object2",
+        0.37,
+        550,
+        0
+       ],
+       [
+        "emit",
+        "sparkle",
+        [
+         0,
+         0.74,
+         -0.61
+        ],
+        {
+         "n": 16,
+         "area": [
+          0.37,
+          0.29,
+          0.13
+         ]
+        }
+       ],
+       [
+        "pose",
+        "com",
+        "cheer",
+        [
+         0,
+         2
+        ],
+        true
+       ]
+      ],
+      "type": "tap",
+      "seq": false,
+      "targets": [
+       {
+        "at": [
+         0,
+         0.74,
+         -0.34
+        ],
+        "size": 88,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           0,
+           0.74,
+           -0.34
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ],
+         [
+          "glow",
+          "object2",
+          0.37,
+          550,
+          0
+         ]
+        ]
+       }
+      ]
      }
     },
     {
@@ -838,7 +864,18 @@ export const CHAPTER_SCRIPT = {
        ],
        0.85
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       1.1124,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": 6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t2.l5",
@@ -1017,7 +1054,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "idle",
+       "gasp",
        [
         0,
         2
@@ -1079,44 +1116,189 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object3",
-       [
-        0,
-        -15,
-        0
-       ],
-       880,
-       [
-        0,
-        6,
-        0
-       ]
-      ],
-      [
-       "show",
-       "side3"
-      ],
-      [
-       "glow",
-       "side3",
-       0.37,
-       550,
-       0
       ]
      ],
      "focus": {
       "target": [
-       0,
-       0.81,
-       -0.58
+       1.1124,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
+     },
+     "interactive": {
+      "type": "tap",
+      "seq": true,
+      "hint": "Chạm từng đĩa. Ngọt, mặn, chua, đắng, rồi vị ngọt thịt!",
+      "doneText": "Đủ năm vị rồi!",
+      "focus": {
+       "target": [
+        0,
+        0.79,
+        -0.61
+       ],
+       "dist": 2.8,
+       "yaw": 0,
+       "pitch": 5,
+       "fov": 41
+      },
+      "targets": [
+       {
+        "at": [
+         -0.5207999999999999,
+         0.96176,
+         -0.52
+        ],
+        "size": 49,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           -0.5207999999999999,
+           0.96176,
+           -0.52
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         0,
+         0.96176,
+         -0.52
+        ],
+        "size": 49,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           0,
+           0.96176,
+           -0.52
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         0.5207999999999999,
+         0.96176,
+         -0.52
+        ],
+        "size": 49,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           0.5207999999999999,
+           0.96176,
+           -0.52
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         -0.27048,
+         0.50984,
+         -0.52
+        ],
+        "size": 49,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           -0.27048,
+           0.50984,
+           -0.52
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         0.27048,
+         0.50984,
+         -0.52
+        ],
+        "size": 49,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           0.27048,
+           0.50984,
+           -0.52
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "onDone": [
+       [
+        "pose",
+        "com",
+        "cheer",
+        [
+         0,
+         2
+        ],
+        true
+       ]
+      ]
      }
     },
     {
@@ -1131,40 +1313,6 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object3",
-       [
-        0,
-        0,
-        0
-       ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object3",
-       0.37,
-       550,
-       0
-      ],
-      [
-       "put",
-       "side3",
-       [
-        0.42,
-        1.03,
-        -0.22
-       ],
-       null,
-       1100,
-       0.24
       ]
      ],
      "focus": {
@@ -1177,96 +1325,6 @@ export const CHAPTER_SCRIPT = {
       "yaw": -4,
       "pitch": 5,
       "fov": 41
-     },
-     "interactive": {
-      "hint": "Chạm vào giọt nước bọt để làm mềm thức ăn.",
-      "doneText": "Miếng ăn mềm thì dễ nuốt hơn.",
-      "focus": {
-       "target": [
-        0,
-        0.78,
-        -0.63
-       ],
-       "dist": 2.76,
-       "yaw": 0,
-       "pitch": 5,
-       "fov": 41
-      },
-      "onDone": [
-       [
-        "glow",
-        "object3",
-        0.37,
-        550,
-        0
-       ],
-       [
-        "emit",
-        "sparkle",
-        [
-         0,
-         0.74,
-         -0.61
-        ],
-        {
-         "n": 16,
-         "area": [
-          0.37,
-          0.29,
-          0.13
-         ]
-        }
-       ],
-       [
-        "pose",
-        "com",
-        "cheer",
-        [
-         0,
-         2
-        ],
-        true
-       ]
-      ],
-      "type": "tap",
-      "seq": false,
-      "targets": [
-       {
-        "at": [
-         0,
-         0.74,
-         -0.34
-        ],
-        "size": 88,
-        "times": 1,
-        "each": [
-         [
-          "emit",
-          "sparkle",
-          [
-           0,
-           0.74,
-           -0.34
-          ],
-          {
-           "n": 16,
-           "area": [
-            0.37,
-            0.29,
-            0.13
-           ]
-          }
-         ],
-         [
-          "glow",
-          "object3",
-          0.37,
-          550,
-          0
-         ]
-        ]
-       }
-      ]
      }
     },
     {
@@ -1295,18 +1353,6 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        0.85
-      ],
-      [
-       "put",
-       "side3",
-       [
-        -0.52,
-        0.39,
-        -0.35
-       ],
-       null,
-       880,
-       0.21
       ]
      ]
     },
@@ -1456,10 +1502,6 @@ export const CHAPTER_SCRIPT = {
      "ship3"
     ],
     [
-     "hide",
-     "side3"
-    ],
-    [
      "show",
      "object4"
     ],
@@ -1568,21 +1610,6 @@ export const CHAPTER_SCRIPT = {
        true
       ],
       [
-       "turn",
-       "object4",
-       [
-        0,
-        -15,
-        0
-       ],
-       880,
-       [
-        0,
-        6,
-        0
-       ]
-      ],
-      [
        "show",
        "side4"
       ],
@@ -1596,12 +1623,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12,
-       0.81,
-       -0.58
+       13.112400000000001,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -1618,28 +1645,6 @@ export const CHAPTER_SCRIPT = {
         2
        ],
        true
-      ],
-      [
-       "turn",
-       "object4",
-       [
-        0,
-        0,
-        0
-       ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object4",
-       0.37,
-       550,
-       0
       ],
       [
        "put",
@@ -1752,12 +1757,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12,
-       0.81,
-       -0.58
+       13.112400000000001,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -1778,12 +1783,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       11.0271,
-       0.83,
-       -0.56
+       10.8822,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -1793,10 +1798,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "object3"
-    ],
-    [
-     "hide",
-     "side3"
     ]
    ]
   },
@@ -1879,10 +1880,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "ship3"
-    ],
-    [
-     "hide",
-     "side3"
     ],
     [
      "hide",

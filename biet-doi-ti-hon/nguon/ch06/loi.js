@@ -5,10 +5,10 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới sân trường. Dẻo em sang chơi, đang ngồi ăn trưa cùng Minh."],
+  "t1.l1": ["ke", "Dẫn truyện", "Ở sân trường, Dẻo em vừa chứng kiến một vụ mất tích. Cả phần cơm của Minh biến đâu rồi?"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh ăn hết khay cơm, rồi xoa bụng, ngáp một cái thật dài."],
-  "t1.l3": ["deoem", "Dẻo em", "Minh ơi, cơm cậu vừa ăn đi đâu rồi? Thế còn rau, thế còn thịt nữa?"],
-  "t1.l4": ["minh", "Minh", "Tớ cũng không biết nữa, Dẻo em ạ. Chắc là… vào bụng rồi nằm im ở đó?"],
+  "t1.l3": ["deoem", "Dẻo em", "Minh ơi, cơm đâu rồi? Tớ mới quay đi có một tí mà!"],
+  "t1.l4": ["minh", "Minh", "Tớ biết nó vào miệng. Nhưng sau đó đi đường nào thì… chịu!"],
   "t1.l5": ["com", "Cốm", "Mình vào xem đi! Lịch Nhỏ ơi, cho Dẻo em đi cùng nhé!"],
   "t1.l6": ["deoem", "Dẻo em", "Hay quá! Tớ được đi tàu tí hon!"],
   "t1.l7": ["minh", "Minh", "Ừ, các cậu vào đi. Tớ ngáp thêm cái nữa đây. Oáp…"],
@@ -24,11 +24,11 @@ export const LOI = {
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Lông nhung vẫy vẫy như rừng cây!"],
   "t2.c2": ["deoem", "Dẻo em", "Thế còn đường hầm này dài bao nhiêu?"],
   "t2.c3": ["com", "Cốm", "Tàu lượn qua từng khúc cong."],
-  "t3.l1": ["ke", "Dẫn truyện", "Thức ăn đã nhuyễn trôi qua rừng lông nhung. Trong đó lấp lánh những hạt nhỏ đủ màu."],
+  "t3.l1": ["ke", "Dẫn truyện", "A, bốn hạt màu! Mỗi màu thay cho một nhóm chất dinh dưỡng trong thức ăn."],
   "t3.l2": ["lichnho", "Lịch Nhỏ", "Đó là chất bổ. Lông nhung hút chất bổ vào máu, đưa đi nuôi khắp cơ thể."],
   "t3.l3": ["com", "Cốm", "Vậy cơm Minh ăn không nằm im, mà biến thành sức khoẻ cho bạn ấy!"],
   "t3.l4": ["deoem", "Dẻo em", "Thế còn hạt vàng, hạt nâu, hạt cam, hạt xanh là gì?"],
-  "t3.l5": ["lichnho", "Lịch Nhỏ", "Vàng cho sức chạy nhảy, nâu giúp lớn, cam giữ ấm, xanh giúp khoẻ. Ăn nhiều món thì có đủ màu."],
+  "t3.l5": ["lichnho", "Lịch Nhỏ", "Mình dùng vàng cho chất bột đường, nâu cho chất đạm, cam cho chất béo, xanh cho vitamin và khoáng."],
   "t3.l6": ["sao", "Sao Ước", "Đủ màu như cầu vồng luôn! Tớ thích hạt xanh nhất!"],
   "t3.c1": ["lichnho", "Lịch Nhỏ", "Bốn màu chất bổ nuôi cơ thể!"],
   "t3.c2": ["com", "Cốm", "Lông nhung hút chất bổ thật giỏi!"],
@@ -46,9 +46,9 @@ export const LOI = {
   "t5.l1": ["ke", "Dẫn truyện", "Bé Lợi Khuẩn nhảy lên tàu, chui vào trong Bong Bóng Êm cùng cả đội."],
   "t5.l2": ["loikhuan", "Bé Lợi Khuẩn", "Tớ biết đường trong bụng Minh lắm! Lần sau tớ dẫn đường cho!"],
   "t5.l3": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược ra theo hơi thở của Minh."],
-  "t5.l4": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa sân trường. Bé Lợi Khuẩn vẫn bé xíu, ngồi trên vai Cốm."],
+  "t5.l4": ["ke", "Dẫn truyện", "Lịch Nhỏ bật đầu cam. Cả đội về sân trường. Bé Lợi Khuẩn cũng đi cùng!"],
   "t5.l5": ["deoem", "Dẻo em", "Giờ tớ biết cơm đi đâu rồi! Thế còn ngày mai mình đi đâu?"],
-  "t5.l6": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Ruột non hút chất bổ nuôi cơ thể."],
+  "t5.l6": ["com", "Cốm", "Phá án xong! Ruột non hấp thu chất bổ. Còn người làm cơm biến mất chính là… Minh!"],
   "t5.l7": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía trang trại nhà Na."],
   "t5.c1": ["loikhuan", "Bé Lợi Khuẩn", "Hí hí! Tớ đi theo Cốm đây!"],
   "t5.c2": ["com", "Cốm", "Hết giờ rồi, về thôi!"],
@@ -65,6 +65,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Rau, trái cây"],
   "q2.lc2": ["ke", "Dẫn truyện", "Kẹo dẻo"],
   "q2.lc3": ["ke", "Dẫn truyện", "Nước có ga"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Ruột non!"]
+  "ket": ["ke", "Dẫn truyện", "Ruột non!"]
  }
 };

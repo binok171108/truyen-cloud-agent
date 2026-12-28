@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay vào Siêu thị, đậu trên quầy nước."],
+  "t1.l1": ["ke", "Dẫn truyện", "Quầy nước siêu thị có tiếng “xì…”. Một lon nước đang thì thầm với Nhím chăng?"],
   "t1.l2": ["nhim", "Nhím", "Minh ơi, xem này! Nước có ga vị mới, nhà tớ mua cả thùng!"],
   "t1.l3": ["ke", "Dẫn truyện", "Minh vừa ăn trưa no căng, lại uống liền ba lon. Rồi bạn ấy chạy nhảy khắp quầy."],
   "t1.l4": ["minh", "Minh", "Ợ! Ôi, bụng tớ căng như quả bóng, khó chịu quá!"],
@@ -24,7 +24,7 @@ export const LOI = {
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Co bóp, co bóp, trộn đều thức ăn!"],
   "t2.c2": ["nhim", "Nhím", "Dạ dày có áo mưa, hay ghê!"],
   "t2.c3": ["com", "Cốm", "Bong bóng giữ tàu thật êm."],
-  "t3.l1": ["ke", "Dẫn truyện", "Dạ dày đầy ắp thức ăn và nước. Những bọt ga to tròn nổi lềnh bềnh khắp nơi."],
+  "t3.l1": ["ke", "Dẫn truyện", "Bọt ga chen chúc đòi ra ngoài. Cả đám tranh nhau chui qua một cửa. Đố bé sẽ nghe tiếng gì?"],
   "t3.l2": ["com", "Cốm", "Lịch Nhỏ ơi, bọt ga làm bụng Minh căng lên, phải không?"],
   "t3.l3": ["lichnho", "Lịch Nhỏ", "Đúng rồi, Cốm. Bọt ga muốn thoát ra, nên Minh ợ liên tục."],
   "t3.l4": ["lichnho", "Lịch Nhỏ", "Ăn no rồi còn chạy nhảy mạnh, dạ dày bị lắc nhiều, nên càng khó chịu."],
@@ -47,7 +47,7 @@ export const LOI = {
   "t5.l3": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ngược lên, ra theo hơi thở của Minh."],
   "t5.l4": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa Siêu thị."],
   "t5.l5": ["minh", "Minh", "Tớ hết đau bụng rồi! Nhím ơi, mình đi mua chuối nhé!"],
-  "t5.l6": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: No thì dừng, nghỉ rồi mới chạy."],
+  "t5.l6": ["com", "Cốm", "Hôm nay lon nước kêu xì, Minh kêu ợ. Mai cho nước lọc lên sân khấu nhé!"],
   "t5.l7": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay vụt về phía trường học."],
   "t5.c1": ["lichnho", "Lịch Nhỏ", "Dạ dày làm việc nhẹ nhàng rồi!"],
   "t5.c2": ["com", "Cốm", "Hết một giờ rồi!"],
@@ -64,6 +64,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Có lớp nhầy"],
   "q2.lc2": ["ke", "Dẫn truyện", "Có lông mềm"],
   "q2.lc3": ["ke", "Dẫn truyện", "Có răng"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Dạ dày!"]
+  "ket": ["ke", "Dẫn truyện", "Dạ dày!"]
  }
 };

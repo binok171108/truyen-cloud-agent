@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon cuối cùng bay tới biển Mỹ Khê, đậu trên cát. Trời còn tím nhạt."],
+  "t1.l1": ["ke", "Dẫn truyện", "Biển Mỹ Khê vừa hé sáng. Lần đầu tiên, Minh thức dậy trước cả tiếng “ục” quen thuộc."],
   "t1.l2": ["ke", "Dẫn truyện", "Biển Đà Nẵng nhìn về hướng đông. Mặt trời đỏ cam từ từ nhô lên khỏi mặt nước."],
   "t1.l3": ["minh", "Minh", "Cốm ơi, đẹp quá! Trước đây giờ này tớ còn ngủ say."],
   "t1.l4": ["may", "Mây", "Minh ơi, cậu ngủ sớm nên mới dậy sớm được đấy!"],
@@ -14,7 +14,7 @@ export const LOI = {
   "t1.c1": ["sao", "Sao Ước", "Chào ông mặt trời!"],
   "t1.c2": ["minh", "Minh", "Dậy sớm sướng ghê!"],
   "t1.c3": ["may", "Mây", "Biển sáng lấp lánh kìa!"],
-  "t2.l1": ["ke", "Dẫn truyện", "Bắp và Nhím chạy tới. Minh mở một tờ giấy to, viết thật nắn nót."],
+  "t2.l1": ["ke", "Dẫn truyện", "Bắp và Nhím đến nghe Minh kể. Bé thử giơ một ngón tay cho mỗi thói quen nhé!"],
   "t2.l2": ["minh", "Minh", "Các cậu ơi, đây là năm thói quen vàng của tớ!"],
   "t2.l3": ["minh", "Minh", "Đánh răng sáng tối. Ăn đủ các nhóm chất, uống nước lọc."],
   "t2.l4": ["minh", "Minh", "Vận động mỗi ngày. Rửa tay bằng xà phòng. Ngủ sớm cho đủ giấc."],
@@ -23,7 +23,7 @@ export const LOI = {
   "t2.c1": ["minh", "Minh", "Thói quen vàng của tớ đó!"],
   "t2.c2": ["nhim", "Nhím", "Nước lọc mát lắm!"],
   "t2.c3": ["bap", "Bắp", "Tập với tớ nào!"],
-  "t3.l1": ["ke", "Dẫn truyện", "Mặt trời lên cao. Cả nhóm xếp hàng trên cát, Bắp đứng đầu hô thật to."],
+  "t3.l1": ["ke", "Dẫn truyện", "Trên bãi cát, Bắp rủ cả nhóm tập thể dục. Còn tim Minh đã sẵn sàng gõ nhịp."],
   "t3.l2": ["bap", "Bắp", "Vươn vai thật cao! Nhảy tại chỗ! Các cậu theo tớ nào!"],
   "t3.l3": ["minh", "Minh", "Cốm ơi, tim tớ đập nhanh hơn rồi! Tay chân tớ ấm hết cả!"],
   "t3.l4": ["com", "Cốm", "Đúng rồi, Minh! Chạy nhảy giúp tim và cơ khoẻ lên đó!"],
@@ -43,10 +43,10 @@ export const LOI = {
   "t4.c3": ["minh", "Minh", "Lịch của tớ đẹp chưa?"],
   "t5.l1": ["lichnho", "Lịch Nhỏ", "Cốm ơi, tớ tặng cậu một chiếc đèn mầm y hệt. Cậu giữ để chơi nhé!"],
   "t5.l2": ["minh", "Minh", "Cảm ơn Cốm, Lịch Nhỏ, Sao Ước! Nhờ các cậu, tớ hiểu cơ thể mình hơn."],
-  "t5.l3": ["com", "Cốm", "Tớ ghi câu cuối vào Sổ Tí Hon nhé: Chăm cơ thể bằng thói quen vàng."],
+  "t5.l3": ["com", "Cốm", "Nếu mai bụng cậu gõ cửa, nhớ mở nhé. Tụi mình cùng ăn sáng rồi ra biển đi bộ!"],
   "t5.l4": ["bap", "Bắp", "Minh ơi, mai mình lại dậy sớm ngắm bình minh nhé! Tớ hát nhỏ thôi!"],
   "t5.l5": ["sao", "Sao Ước", "Cơ thể mình là ngôi nhà quý nhất. Mình chăm nó mỗi ngày nhé!"],
-  "t5.l6": ["ke", "Dẫn truyện", "Trang cuối sáng lên, nằm yên trong Sổ Tí Hon. Ngày mới bắt đầu!"],
+  "t5.l6": ["ke", "Dẫn truyện", "Ục! Lần này cả đội cùng đáp “Biết rồi, ăn sáng thôi!” Trang cuối khép lại trong tiếng cười."],
   "t5.c1": ["com", "Cốm", "Sổ Tí Hon đầy ắp rồi!"],
   "t5.c2": ["bap", "Bắp", "Tớ hát nhỏ mà vẫn hay!"],
   "t5.c3": ["sao", "Sao Ước", "Chăm cơ thể mỗi ngày nhé!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Đánh răng"],
   "q2.lc2": ["ke", "Dẫn truyện", "Ăn kẹo"],
   "q2.lc3": ["ke", "Dẫn truyện", "Xem tivi"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Ngày mới khoẻ mạnh!"]
+  "ket": ["ke", "Dẫn truyện", "Ngày mới khoẻ mạnh!"]
  }
 };

@@ -5,8 +5,8 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Đảo Giấc Mơ Ngọt Ngào, đậu trên chiếc giường êm."],
-  "t1.l2": ["ke", "Dẫn truyện", "Tối nay Minh ngủ lại trên đảo. Bạn ấy trùm chăn, lén chơi máy tính bảng tới khuya."],
+  "t1.l1": ["ke", "Dẫn truyện", "Đêm nay Minh xin chơi thêm đúng một phút. Khổ nỗi, phút này có rất nhiều em sinh đôi."],
+  "t1.l2": ["ke", "Dẫn truyện", "Minh chơi máy tính bảng đến khuya. Hết một phút, bạn lại xin thêm… một phút nữa."],
   "t1.l3": ["bong", "Bông", "Suỵt… Minh ơi, khuya lắm rồi. Cậu tắt máy đi ngủ nhé?"],
   "t1.l4": ["minh", "Minh", "Bông ơi, mắt tớ vẫn tỉnh queo. Tớ chẳng buồn ngủ chút nào!"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem nhà máy giấc ngủ trong não Minh nhé! Bông đi cùng tụi tớ không?"],
@@ -43,7 +43,7 @@ export const LOI = {
   "t5.l1": ["ke", "Dẫn truyện", "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống chiếc gối rộng."],
   "t5.l2": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu cam thật khẽ. Cả đội to trở lại bên giường êm."],
   "t5.l3": ["minh", "Minh", "Chúc cả nhà ngủ ngon nhé… Mai tớ dậy sớm chơi với cậu, Bông…"],
-  "t5.l4": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Tắt màn hình, đi ngủ sớm."],
+  "t5.l4": ["com", "Cốm", "Một phút cuối cùng đã chịu đi ngủ rồi! Tắt màn hình, đến lượt mình thôi."],
   "t5.l5": ["bong", "Bông", "Suỵt… Các cậu ơi! Ngủ ngon là lớn nhanh!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Đảo Ngon Miệng."],
   "t5.c1": ["minh", "Minh", "Máy cất đi, ngủ thôi…"],
@@ -61,6 +61,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Lớn và sửa mệt"],
   "q2.lc2": ["ke", "Dẫn truyện", "Chạy nhảy"],
   "q2.lc3": ["ke", "Dẫn truyện", "Ăn bánh"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Nhà máy giấc ngủ!"]
+  "ket": ["ke", "Dẫn truyện", "Nhà máy giấc ngủ!"]
  }
 };

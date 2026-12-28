@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay lên Đảo Trò Chơi của Nhà Gió, đậu cạnh tủ máy game."
+   "text": "Ting! Đảo Trò Chơi vừa có người phá kỷ lục. Một vị khách tí hon cũng định lẻn qua cửa."
   },
   {
    "id": "cothe-ch13-t1-l2",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cốm ơi, chỗ trầy hôm qua hơi đỏ, hơi ấm, lại ngứa ngứa nữa."
+   "text": "Tớ báo người lớn rồi. Chỗ trầy hơi đỏ và ấm, tớ phải làm gì bây giờ?"
   },
   {
    "id": "cothe-ch13-t1-l5",
@@ -112,7 +112,7 @@
    "scene": "s2",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Không cháy đâu, Sao Ước. Hơi đỏ, hơi ấm là đội bảo vệ đang làm việc ở đây."
+   "text": "Đó có thể là phản ứng bảo vệ. Nếu đỏ lan, đau hơn hoặc sốt, cần báo người lớn ngay để đi khám."
   },
   {
    "id": "cothe-ch13-t2-c1",
@@ -312,7 +312,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Tay sạch, không gãi chỗ trầy."
+   "text": "Bạch cầu gác cửa, mình giúp một tay nhé. À, rửa sạch cả hai tay, đừng gãi chỗ trầy!"
   },
   {
    "id": "cothe-ch13-t5-l5",
@@ -424,7 +424,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Đội bảo vệ!"
+   "text": "Đội bảo vệ!"
   },
   {
    "id": "cothe-ch13-t5-c1",

@@ -282,7 +282,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "reachTouch",
+       "cheer",
        [
         -12,
         2
@@ -367,12 +367,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -12,
-       0.81,
-       -0.58
+       -10.887599999999999,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -431,7 +431,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "minh",
-       "holdShow",
+       "gasp",
        [
         -12,
         2
@@ -452,7 +452,18 @@ export const CHAPTER_SCRIPT = {
        ],
        0.85
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -13.1178,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": -6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t1.l5",
@@ -520,12 +531,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -11.0318,
-       0.83,
-       -0.56
+       -10.887599999999999,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -775,14 +786,104 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -0.9728999999999999,
-       0.83,
-       -0.56
+       -1.1178,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
+     },
+     "interactive": {
+      "hint": "Tìm vi khuẩn lạ vừa lọt qua da.",
+      "doneText": "Bạch cầu sẽ giúp bảo vệ cơ thể.",
+      "focus": {
+       "target": [
+        0,
+        0.78,
+        -0.63
+       ],
+       "dist": 2.76,
+       "yaw": 0,
+       "pitch": 5,
+       "fov": 41
+      },
+      "onDone": [
+       [
+        "glow",
+        "object2",
+        0.37,
+        550,
+        0
+       ],
+       [
+        "emit",
+        "sparkle",
+        [
+         0,
+         0.74,
+         -0.61
+        ],
+        {
+         "n": 16,
+         "area": [
+          0.37,
+          0.29,
+          0.13
+         ]
+        }
+       ],
+       [
+        "pose",
+        "com",
+        "cheer",
+        [
+         0,
+         2
+        ],
+        true
+       ]
+      ],
+      "type": "tap",
+      "seq": false,
+      "targets": [
+       {
+        "at": [
+         0,
+         0.74,
+         -0.34
+        ],
+        "size": 88,
+        "times": 1,
+        "each": [
+         [
+          "emit",
+          "sparkle",
+          [
+           0,
+           0.74,
+           -0.34
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ],
+         [
+          "glow",
+          "object2",
+          0.37,
+          550,
+          0
+         ]
+        ]
+       }
+      ]
      }
     },
     {
@@ -1130,96 +1231,6 @@ export const CHAPTER_SCRIPT = {
       "yaw": -4,
       "pitch": 5,
       "fov": 41
-     },
-     "interactive": {
-      "hint": "Tìm vi khuẩn lạ vừa lọt qua da.",
-      "doneText": "Bạch cầu sẽ giúp bảo vệ cơ thể.",
-      "focus": {
-       "target": [
-        0,
-        0.78,
-        -0.63
-       ],
-       "dist": 2.76,
-       "yaw": 0,
-       "pitch": 5,
-       "fov": 41
-      },
-      "onDone": [
-       [
-        "glow",
-        "object3",
-        0.37,
-        550,
-        0
-       ],
-       [
-        "emit",
-        "sparkle",
-        [
-         0,
-         0.74,
-         -0.61
-        ],
-        {
-         "n": 16,
-         "area": [
-          0.37,
-          0.29,
-          0.13
-         ]
-        }
-       ],
-       [
-        "pose",
-        "com",
-        "cheer",
-        [
-         0,
-         2
-        ],
-        true
-       ]
-      ],
-      "type": "tap",
-      "seq": false,
-      "targets": [
-       {
-        "at": [
-         0,
-         0.74,
-         -0.34
-        ],
-        "size": 88,
-        "times": 1,
-        "each": [
-         [
-          "emit",
-          "sparkle",
-          [
-           0,
-           0.74,
-           -0.34
-          ],
-          {
-           "n": 16,
-           "area": [
-            0.37,
-            0.29,
-            0.13
-           ]
-          }
-         ],
-         [
-          "glow",
-          "object3",
-          0.37,
-          550,
-          0
-         ]
-        ]
-       }
-      ]
      }
     },
     {
@@ -1261,7 +1272,18 @@ export const CHAPTER_SCRIPT = {
        880,
        0.21
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       1.1124,
+       0.84,
+       -0.54
+      ],
+      "dist": 3.69,
+      "yaw": 6,
+      "pitch": 5,
+      "fov": 41
+     }
     },
     {
      "goc": "t3.l5",
@@ -1549,12 +1571,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12,
-       0.81,
-       -0.58
+       10.8822,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -1731,12 +1753,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12.9682,
-       0.83,
-       -0.56
+       13.112400000000001,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -1984,12 +2006,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -12,
-       0.81,
-       -0.58
+       -13.1178,
+       0.84,
+       -0.54
       ],
-      "dist": 3.31,
-      "yaw": 4,
+      "dist": 3.69,
+      "yaw": -6,
       "pitch": 5,
       "fov": 41
      }
@@ -2032,12 +2054,12 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -11.0318,
-       0.83,
-       -0.56
+       -10.887599999999999,
+       0.84,
+       -0.54
       ],
-      "dist": 3.81,
-      "yaw": -4,
+      "dist": 3.69,
+      "yaw": 6,
       "pitch": 5,
       "fov": 41
      }
@@ -2048,7 +2070,7 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "idle",
+       "cheer",
        [
         -12,
         2

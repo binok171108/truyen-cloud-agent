@@ -5,10 +5,10 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới lò bánh trên Đảo Khởi Đầu, đậu cạnh khay bánh mới ra lò."],
+  "t1.l1": ["ke", "Dẫn truyện", "Lò bánh của Lúa thơm đến nỗi ai đi ngang cũng quay đầu. Riêng một cái mũi làm ngơ."],
   "t1.l2": ["lua", "Lúa", "Thơm lừng! Minh ơi, nếm bánh sừng bò tớ vừa nướng đi!"],
   "t1.l3": ["ke", "Dẫn truyện", "Minh bị cảm lạnh từ hôm qua. Bạn ấy hít mãi, hít mãi mà mũi vẫn nghẹt cứng."],
-  "t1.l4": ["minh", "Minh", "Lúa ơi, tớ chẳng ngửi thấy mùi gì cả. Bánh ăn cũng nhạt thếch."],
+  "t1.l4": ["minh", "Minh", "Bánh sừng bò hả? Mũi tớ xin nghỉ ốm, chẳng báo cho tớ biết gì cả!"],
   "t1.l5": ["lua", "Lúa", "Bánh thơm lừng mà cậu không ngửi thấy sao? Tớ buồn quá đi…"],
   "t1.l6": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem mũi Minh nhé! Lúa đi cùng tụi tớ không?"],
   "t1.l7": ["lua", "Lúa", "Đi chứ! Tớ muốn biết vì sao mũi lại nghẹt!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Tàu đáp xuống mặt bàn rộng. Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh lò bánh."],
   "t5.l3": ["minh", "Minh", "Tớ che khuỷu tay kịp rồi! Ơ… tớ ngửi thấy mùi bánh rồi, thơm lừng!"],
   "t5.l4": ["lua", "Lúa", "Thơm lừng! Minh ngửi được bánh của tớ rồi! Cậu ăn thử chiếc còn ấm nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Hắt hơi che khuỷu tay, rửa tay."],
+  "t5.l5": ["com", "Cốm", "Mũi bận hắt hơi thì nhờ khuỷu tay che giúp. Xong rồi nhớ rửa tay!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Phòng Thí Nghiệm AI."],
   "t5.c1": ["lua", "Lúa", "Ăn bánh khi còn ấm nhé!"],
   "t5.c2": ["minh", "Minh", "Xì mũi xong, bỏ giấy vào thùng!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Bắt bụi"],
   "q2.lc2": ["ke", "Dẫn truyện", "Nếm vị"],
   "q2.lc3": ["ke", "Dẫn truyện", "Nghe tiếng"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Trạm gác mũi!"]
+  "ket": ["ke", "Dẫn truyện", "Trạm gác mũi!"]
  }
 };

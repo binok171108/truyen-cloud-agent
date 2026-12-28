@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới nhà sách lớn, đậu trên kệ truyện tranh."
+   "text": "Ở nhà sách, Minh đọc “con thỏ” thành “con… thở”. Sao hôm nay chữ lại biết chạy nhỉ?"
   },
   {
    "id": "cothe-ch17-t1-l2",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Mây ơi, mắt tớ mỏi quá. Chữ cứ nhoè nhoè, chớp mãi không rõ."
+   "text": "Mắt tớ mỏi quá! Thỏ ơi, đứng im một tí cho tớ đọc với!"
   },
   {
    "id": "cothe-ch17-t1-l5",
@@ -328,7 +328,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Đọc đủ sáng, để xa, nghỉ mắt."
+   "text": "Đủ sáng, đừng dí sát, nhớ nghỉ mắt. A, bắt được chữ “thỏ” rồi!"
   },
   {
    "id": "cothe-ch17-t5-l6",
@@ -440,7 +440,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Đôi mắt!"
+   "text": "Đôi mắt!"
   },
   {
    "id": "cothe-ch17-t5-c1",

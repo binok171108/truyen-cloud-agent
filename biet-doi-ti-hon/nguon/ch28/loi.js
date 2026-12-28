@@ -6,9 +6,9 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới chân Tháp thông báo, đậu trên bậc đá. Trời trưa nắng chang chang."],
+  "t1.l1": ["ke", "Dẫn truyện", "Dưới chân tháp, Minh bỗng gặp một cơn mưa lạ. Trời nắng mà mưa chỉ rơi trên trán!"],
   "t1.l2": ["ke", "Dẫn truyện", "Minh và Gió vừa chơi đuổi bắt quanh tháp. Áo Minh ướt đẫm, mặt đỏ bừng."],
-  "t1.l3": ["minh", "Minh", "Cốm ơi, tớ nóng quá! Người tớ chảy nước ròng ròng. Tớ bị làm sao vậy?"],
+  "t1.l3": ["minh", "Minh", "Gió ơi, trên trán tớ có vòi nước à? Sao cứ nhỏ giọt thế này?"],
   "t1.l4": ["gio", "Gió", "Tớ cũng nóng! Các bạn cún nhà tớ nóng thì lè lưỡi thở hà hà là đỡ ngay!"],
   "t1.l5": ["com", "Cốm", "Lịch Nhỏ ơi, mình thu nhỏ xuống da tay Minh xem nhé! Gió đi cùng tụi tớ không?"],
   "t1.l6": ["gio", "Gió", "Đi chứ! Tớ muốn biết cơ thể mình làm mát kiểu gì!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Chiều hôm đó, cả nhóm về hiên nhà Minh. Minh vừa tắm xong, mặc bộ quần áo sạch thơm."],
   "t5.l3": ["minh", "Minh", "Gió ơi, áo ướt mồ hôi để lâu là có mùi. Tắm xong, thay đồ, tớ thơm tho rồi!"],
   "t5.l4": ["gio", "Gió", "Minh ơi, mai mình chơi tiếp, nhớ mang bình nước nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Ra mồ hôi thì uống nước, tắm, thay đồ."],
+  "t5.l5": ["com", "Cốm", "Mưa trên trán là mồ hôi giúp làm mát. Nghỉ chỗ mát, uống nước, tắm và thay đồ sạch nhé!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Hồ sao ước."],
   "t5.c1": ["minh", "Minh", "Đồ sạch thơm tho!"],
   "t5.c2": ["gio", "Gió", "Nhớ mang bình nước nhé!"],
@@ -68,6 +68,6 @@ export const LOI = {
   "q3.lc1": ["ke", "Dẫn truyện", "Tắm, thay đồ sạch"],
   "q3.lc2": ["ke", "Dẫn truyện", "Mặc áo ướt mãi"],
   "q3.lc3": ["ke", "Dẫn truyện", "Đi ngủ luôn"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Giọt mồ hôi!"]
+  "ket": ["ke", "Dẫn truyện", "Giọt mồ hôi!"]
  }
 };

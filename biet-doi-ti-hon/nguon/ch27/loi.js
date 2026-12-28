@@ -5,7 +5,7 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Phòng ba mẹ Cốm, đậu trên đầu giường."],
+  "t1.l1": ["ke", "Dẫn truyện", "Hôm nay Minh chẳng buồn chơi. Đến trò bạn thích nhất là chọc Én cười cũng phải hoãn."],
   "t1.l2": ["ke", "Dẫn truyện", "Minh đang chơi ở xưởng của Én thì bỗng thấy mệt, người nóng ran."],
   "t1.l3": ["minh", "Minh", "Én ơi, tớ mỏi người quá, đầu cũng nặng nữa. Tớ chẳng muốn chơi gì cả."],
   "t1.l4": ["en", "Én", "Minh ơi, trán cậu nóng quá! Mình báo người lớn ngay nhé!"],
@@ -18,7 +18,7 @@ export const LOI = {
   "t2.l1": ["ke", "Dẫn truyện", "Minh ngáp một cái thật dài. Tàu Hạt Đậu bay vào, theo dòng máu ấm chảy đi."],
   "t2.l2": ["sao", "Sao Ước", "Ối, ấm quá! Lịch Nhỏ ơi, có phải cơ thể Minh bị hỏng rồi không?"],
   "t2.l3": ["lichnho", "Lịch Nhỏ", "Không hỏng đâu, Sao Ước. Nhìn kìa, virus cúm đang lẻn vào đây."],
-  "t2.l4": ["ke", "Dẫn truyện", "Những virus cúm tròn xanh, gai mềm, mặt cau có, trôi lũ lượt theo dòng máu."],
+  "t2.l4": ["ke", "Dẫn truyện", "Trong mô hình, virus có những chiếc gai nhỏ. Chúng tìm cách xâm nhập tế bào."],
   "t2.l5": ["lichnho", "Lịch Nhỏ", "Cơ thể nóng lên để giúp chống mầm bệnh. Sốt là cơ thể đang chiến đấu đấy!"],
   "t2.l6": ["com", "Cốm", "Cố lên, các bạn bạch cầu ơi! Tụi tớ cổ vũ các cậu!"],
   "t2.c1": ["lichnho", "Lịch Nhỏ", "Virus cúm gai mềm đấy!"],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Tàu đáp xuống mặt tủ đầu giường rộng. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại."],
   "t5.l3": ["minh", "Minh", "Cốm ơi, tớ đắp khăn ấm, uống nước rồi. Tớ thấy dễ chịu hơn nhiều."],
   "t5.l4": ["en", "Én", "Minh ơi, mẹ cậu tới đón rồi kìa! Về nhà nghỉ cho thật khoẻ nhé!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Sốt thì báo người lớn, nghỉ ngơi."],
+  "t5.l5": ["com", "Cốm", "Khi sốt, báo người lớn và nghỉ ngơi. Chuyện cười tớ cất hộ, khỏe rồi mình kể!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía Tháp thông báo."],
   "t5.c1": ["minh", "Minh", "Khăn ấm dễ chịu ghê!"],
   "t5.c2": ["en", "Én", "Khoẻ rồi lại chơi nhé!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Người lớn, bác sĩ"],
   "q2.lc2": ["ke", "Dẫn truyện", "Bạn cùng lớp"],
   "q2.lc3": ["ke", "Dẫn truyện", "Bé tự lấy"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Trận chiến cơn sốt!"]
+  "ket": ["ke", "Dẫn truyện", "Trận chiến cơn sốt!"]
  }
 };

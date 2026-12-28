@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay lên Đảo Thủ Công của Nhà Gió, đậu cạnh mấy thùng tái chế."
+   "text": "Đảo Thủ Công mở cuộc thi phân loại. Có một thứ cả đội sẽ nhất quyết không bỏ vào… bụng."
   },
   {
    "id": "cothe-ch08-t1-l2",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Minh bóc ngay một viên bỏ vào miệng. Một lúc sau, bạn ấy nhăn mặt."
+   "text": "Minh suýt cho kẹo vào miệng. Nhím kịp ngăn lại. Cả hai mang gói kẹo đi hỏi người lớn."
   },
   {
    "id": "cothe-ch08-t1-l5",
@@ -40,7 +40,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Kẹo này đắng đắng, lạ lạ. Bụng tớ hơi cồn cào rồi."
+   "text": "Nếu lỡ ăn phải thứ lạ, bộ phận nào trong người giúp xử lý nhỉ?"
   },
   {
    "id": "cothe-ch08-t1-l6",
@@ -48,7 +48,7 @@
    "scene": "s1",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Lịch Nhỏ ơi, mình vào xem ngay! Giấy đi cùng nhé, cậu phân loại giỏi mà!"
+   "text": "Lịch Nhỏ ơi, cho tớ xem gan làm việc nhé! Giấy đi cùng không?"
   },
   {
    "id": "cothe-ch08-t1-l7",
@@ -112,7 +112,7 @@
    "scene": "s2",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Mọi thứ ruột hút vào đều chạy qua gan trước. Gan có màn lọc, giữ lại chất có hại."
+   "text": "Máu từ ruột đưa nhiều chất đến gan. Gan xử lý và dự trữ chất dinh dưỡng, giúp xử lý cả một số chất có hại."
   },
   {
    "id": "cothe-ch08-t2-l5",
@@ -152,7 +152,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Một dòng hạt trôi tới cửa pháo đài. Có hạt vàng tròn trịa, có hạt tím lởm chởm."
+   "text": "Một hạt vàng tròn và một hạt tím có gai. Giấy ơi, phân loại thử xem!"
   },
   {
    "id": "cothe-ch08-t3-l2",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Hạt vàng là chất bổ, được đi tiếp. Hạt tím là chất có hại từ viên kẹo lạ."
+   "text": "Hạt vàng tượng trưng cho chất bổ. Hạt tím tượng trưng cho chất có hại mà gan cần xử lý."
   },
   {
    "id": "cothe-ch08-t3-l3",
@@ -168,7 +168,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Màn lọc mở cửa cho hạt vàng, rồi giữ hạt tím lại."
+   "text": "Trong trò chơi này, hạt vàng được đi tiếp, còn hạt tím cần xử lý riêng."
   },
   {
    "id": "cothe-ch08-t3-l4",
@@ -224,7 +224,7 @@
    "scene": "s4",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Minh ơi, cậu đừng ăn thêm kẹo lạ đó nữa nhé! Uống nước lọc rồi ngồi nghỉ đi."
+   "text": "Minh ơi, gan làm nhiều việc lắm, nhưng không thể xử lý hết mọi chất độc đâu nhé!"
   },
   {
    "id": "cothe-ch08-t4-l2",
@@ -232,7 +232,7 @@
    "scene": "s4",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Ừ, Cốm! Tớ trả gói kẹo cho Nhím rồi. Tớ uống nước đây."
+   "text": "Ừ, may mà tụi mình đã hỏi người lớn trước!"
   },
   {
    "id": "cothe-ch08-t4-l3",
@@ -280,7 +280,7 @@
    "scene": "s4",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Tớ không ăn kẹo lạ nữa đâu!"
+   "text": "Kẹo lạ thì phải hỏi người lớn!"
   },
   {
    "id": "cothe-ch08-t4-c3",
@@ -304,7 +304,7 @@
    "scene": "s5",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Bụng tớ hết cồn cào rồi. Cảm ơn gan của tớ, cảm ơn cả đội!"
+   "text": "May mà tớ chưa ăn. Lỡ ăn đồ lạ, mình phải báo người lớn ngay nhé!"
   },
   {
    "id": "cothe-ch08-t5-l3",
@@ -328,7 +328,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Đồ ăn lạ, hỏi người lớn trước."
+   "text": "Kẹo lạ phải hỏi người lớn. Cái bụng đâu phải thùng để thử đồ!"
   },
   {
    "id": "cothe-ch08-t5-l6",
@@ -440,7 +440,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Lá gan!"
+   "text": "Lá gan!"
   },
   {
    "id": "cothe-ch08-t5-c1",

@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay vào rừng Sơn Trà, đậu bên lối đi. Khoai và Minh đang đi dạo."
+   "text": "Trong rừng Sơn Trà, Minh thử hít một hơi thật dài. Nhưng mới hít được nửa chừng thì…"
   },
   {
    "id": "cothe-ch11-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Khụ khụ! Cốm ơi, ngực tớ nghèn nghẹt, thở khó quá!"
+   "text": "Khụ khụ! Mình ra chỗ thoáng ngay nhé, Khoai!"
   },
   {
    "id": "cothe-ch11-t1-l4",
@@ -120,7 +120,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Cuối mỗi cành là những chùm bóng nhỏ màu hồng, phồng lên rồi xẹp xuống."
+   "text": "Cuối những nhánh nhỏ là các túi khí li ti. Đây, tớ phóng to một chùm cho các cậu xem!"
   },
   {
    "id": "cothe-ch11-t2-l6",
@@ -328,7 +328,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Tránh khói bụi, hít thở không khí sạch."
+   "text": "Hít khí sạch, tránh xa khói. Phổi ơi, mình thử lại nhé. Hít vào… thở ra…"
   },
   {
    "id": "cothe-ch11-t5-l6",
@@ -440,7 +440,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Lá phổi!"
+   "text": "Lá phổi!"
   },
   {
    "id": "cothe-ch11-t5-c1",

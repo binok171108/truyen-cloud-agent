@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới chân Tháp thông báo, đậu trên bậc đá. Trời trưa nắng chang chang."
+   "text": "Dưới chân tháp, Minh bỗng gặp một cơn mưa lạ. Trời nắng mà mưa chỉ rơi trên trán!"
   },
   {
    "id": "cothe-ch28-t1-l2",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cốm ơi, tớ nóng quá! Người tớ chảy nước ròng ròng. Tớ bị làm sao vậy?"
+   "text": "Gió ơi, trên trán tớ có vòi nước à? Sao cứ nhỏ giọt thế này?"
   },
   {
    "id": "cothe-ch28-t1-l4",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Ra mồ hôi thì uống nước, tắm, thay đồ."
+   "text": "Mưa trên trán là mồ hôi giúp làm mát. Nghỉ chỗ mát, uống nước, tắm và thay đồ sạch nhé!"
   },
   {
    "id": "cothe-ch28-t5-l6",
@@ -480,7 +480,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Giọt mồ hôi!"
+   "text": "Giọt mồ hôi!"
   },
   {
    "id": "cothe-ch28-t5-c1",

@@ -1,7 +1,7 @@
 // node tools/loi.mjs [NN …]  — writes chNN/loi.js: every string of the chapter, copied from the locked list (loi/khoa-loi.json) with the
-// renamed friends applied (loi/doi-ten.json). Chapter scripts never type a story line: they point at one by its code ('t1.l1', 't3.v1', 'ket').
+// renamed friends applied (loi/loi-moi.json). Chapter scripts never type a story line: they point at one by its code ('t1.l1', 't3.v1', 'ket').
 import fs from 'node:fs';
-const khoa = JSON.parse(fs.readFileSync('loi/khoa-loi.json')), doi = JSON.parse(fs.readFileSync('loi/doi-ten.json')), cu = JSON.parse(fs.readFileSync('loi/muc-luc-cu.json')), vai = JSON.parse(fs.readFileSync('loi/doi-vai.json'));
+const khoa = JSON.parse(fs.readFileSync('loi/khoa-loi.json')), doi = JSON.parse(fs.readFileSync('loi/loi-moi.json')), cu = JSON.parse(fs.readFileSync('loi/muc-luc-cu.json')), vai = JSON.parse(fs.readFileSync('loi/doi-vai.json'));
 const args = process.argv.slice(2), L = args.length ? args : fs.readdirSync('.').filter((d) => /^ch\d\d$/.test(d)).map((d) => d.slice(2));
 for (const n of L) {
   const c = `ct${n}`, m = cu[c]; if (!m) throw new Error('no chapter ' + n); const chu = {};

@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay ra công viên, đậu trên thảm cỏ. Các bạn đang ăn dã ngoại ở đó."
+   "text": "Ở công viên, Minh đố Mây bánh mì sợ con gì nhất. Mây chưa kịp đoán thì…"
   },
   {
    "id": "cothe-ch04-t1-l2",
@@ -64,7 +64,7 @@
    "scene": "s1",
    "voice": "may",
    "speaker": "Mây",
-   "text": "Bánh mì, táo và nước lọc nè!"
+   "text": "Đừng vừa nhai vừa đố nhé!"
   },
   {
    "id": "cothe-ch04-t1-c2",
@@ -88,7 +88,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Tàu Hạt Đậu trôi qua lưỡi, tới một ngã ba. Trước mặt có hai cái cửa hang."
+   "text": "Đến cổ họng, tàu gặp ngã ba. Đố bé, nắp xanh sẽ che lối nào khi mình nuốt?"
   },
   {
    "id": "cothe-ch04-t2-l2",
@@ -336,7 +336,7 @@
    "scene": "s5",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Tớ ăn hết bánh rồi, không sặc lần nào! Giờ tớ kể chuyện cười nhé!"
+   "text": "Tớ ăn xong mới kể chuyện. Cậu đoán ra bánh mì sợ gì chưa?"
   },
   {
    "id": "cothe-ch04-t5-l6",
@@ -344,7 +344,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Nuốt xong rồi mới nói cười."
+   "text": "Bánh mì sợ nhất là… bị sặc! Nhai kỹ, nuốt xong rồi mình hãy kể tiếp chuyện cười."
   },
   {
    "id": "cothe-ch04-t5-l7",
@@ -456,7 +456,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Thực quản!"
+   "text": "Thực quản!"
   },
   {
    "id": "cothe-ch04-t5-c1",

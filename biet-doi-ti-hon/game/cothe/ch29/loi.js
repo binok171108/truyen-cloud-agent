@@ -5,14 +5,14 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay tới Hồ sao ước. Bên bờ hồ có bàn tiệc dã ngoại, bóng bay đủ màu."],
+  "t1.l1": ["ke", "Dẫn truyện", "Hồ Sao Ước mở tiệc. Những vị khách chăm chỉ nhất lại trốn hết trong người Minh."],
   "t1.l2": ["en", "Én", "Chào cả nhà! Hôm nay mình mở tiệc mừng Minh khoẻ lại nhé!"],
   "t1.l3": ["dom", "Đốm", "Bụi tiên ơi! Tớ rắc hoa lên bàn tiệc cho thật đẹp nè!"],
   "t1.l4": ["ke", "Dẫn truyện", "Minh kể chuyện hôm qua áo ướt đẫm mồ hôi. Bạn ấy cười to, cười mãi."],
   "t1.l5": ["minh", "Minh", "Cốm ơi, tớ khoẻ re rồi! Các cậu vào chào cơ thể tớ một vòng nhé!"],
   "t1.l6": ["com", "Cốm", "Chuyến cuối đây! Én ơi, cậu đi cùng tụi tớ không?"],
   "t1.l7": ["ke", "Dẫn truyện", "Khoai chạy tới, run run xin đi cùng. Bé Lợi Khuẩn trên vai Cốm vẫy râu rối rít."],
-  "t1.c1": ["en", "Én", "Bóng bay nhảy múa kìa!"],
+  "t1.c1": ["en", "Én", "Bữa tiệc có món gì thế nhỉ?"],
   "t1.c2": ["dom", "Đốm", "Bụi tiên lấp lánh nè!"],
   "t1.c3": ["minh", "Minh", "Tớ khoẻ re rồi!"],
   "t2.l1": ["ke", "Dẫn truyện", "Tàu Hạt Đậu bay một vòng qua cơ thể. Trạm đầu tiên là trái tim, đang đập thình thịch."],
@@ -47,7 +47,7 @@ export const LOI = {
   "t5.l2": ["dom", "Đốm", "Bụi tiên ơi! Các cậu về rồi! Bánh vẫn còn nguyên nè!"],
   "t5.l3": ["minh", "Minh", "Cảm ơn các cậu! Tớ sẽ chăm cơ thể tớ mỗi ngày."],
   "t5.l4": ["en", "Én", "Mọi người ơi, nâng cốc nước lọc mừng Minh nào!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Mọi bộ phận cùng làm việc."],
+  "t5.l5": ["com", "Cốm", "Tim bơm, ruột hấp thu, não chỉ huy. Thì ra Minh đi đâu cũng mang theo cả biệt đội!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía biển Mỹ Khê."],
   "t5.c1": ["en", "Én", "Bánh còn nguyên, ăn thôi!"],
   "t5.c2": ["dom", "Đốm", "Bụi tiên ơi, vui quá!"],
@@ -64,6 +64,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Ôxi"],
   "q2.lc2": ["ke", "Dẫn truyện", "Cơm"],
   "q2.lc3": ["ke", "Dẫn truyện", "Nước ngọt"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Đại tiệc!"]
+  "ket": ["ke", "Dẫn truyện", "Đại tiệc!"]
  }
 };

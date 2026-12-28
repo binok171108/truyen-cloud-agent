@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Sáng hôm sau, trang Sổ Tí Hon bay tới phòng tắm nhà Én, đậu cạnh bồn rửa."
+   "text": "Sáng sớm, trong phòng tắm nhà Én vang lên tiếng “ê ê ê” dài ơi là dài."
   },
   {
    "id": "cothe-ch02-t1-l2",
@@ -16,7 +16,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Minh sang nhà Én chơi từ sớm. Bạn ấy đứng cạnh bồn rửa, tay ôm má."
+   "text": "Ai đang tập hát thế? Hóa ra là Minh, một tay ôm má."
   },
   {
    "id": "cothe-ch02-t1-l3",
@@ -24,7 +24,7 @@
    "scene": "s1",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Cốm ơi, răng tớ ê ê. Tối qua tớ ăn kẹo dẻo rồi ngủ quên, không đánh răng."
+   "text": "Tớ có biết hát đâu! Răng tớ ê từ sáng. Tối qua ăn kẹo xong tớ ngủ quên mất."
   },
   {
    "id": "cothe-ch02-t1-l4",
@@ -32,7 +32,7 @@
    "scene": "s1",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Trên răng Minh có gì thế nhỉ? Cốm ơi, mình vào xem đi!"
+   "text": "Nghi lắm. Có ai mở tiệc trên răng cậu đêm qua không nhỉ?"
   },
   {
    "id": "cothe-ch02-t1-l5",
@@ -72,7 +72,7 @@
    "scene": "s1",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Trang sổ đậu đúng chỗ Minh!"
+   "text": "Ê ê… Răng ơi, tớ nghe rồi!"
   },
   {
    "id": "cothe-ch02-t1-c3",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Ơ, mấy bạn tím kia đang ăn kẹo trên răng kìa!"
+   "text": "Bắt quả tang! Bạn tím ơi, tiệc tan rồi mà cậu vẫn ăn à?"
   },
   {
    "id": "cothe-ch02-t3-l2",
@@ -176,7 +176,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Đám Sâu Răng tím mũm mĩm gặm vụn kẹo dẻo còn dính trên răng."
+   "text": "Sâu Răng ôm lấy vụn kẹo. Bữa tiệc bé tí mà tiếng ợ thì…"
   },
   {
    "id": "cothe-ch02-t3-l4",
@@ -184,7 +184,7 @@
    "scene": "s3",
    "voice": "sauranh",
    "speaker": "Sâu Răng",
-   "text": "Khúc khích! Kẹo ngọt ngon quá! Ợ!"
+   "text": "ỢỢỢ! Xin lỗi nhé. Ai cho tớ gọi thêm món tráng miệng nào?"
   },
   {
    "id": "cothe-ch02-t3-l5",
@@ -192,7 +192,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Mỗi lần ợ, chúng nhả ra chất chua. Chất chua làm mòn lớp men bóng."
+   "text": "Vi khuẩn dùng đường rồi tạo ra axit. Mình ví như tiếng ợ chua đấy. Axit làm mòn men răng."
   },
   {
    "id": "cothe-ch02-t3-l6",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Răng của Minh là răng sữa. Các bạn nhỏ có hai mươi chiếc răng sữa."
+   "text": "Khi mọc đủ, các bé có hai mươi chiếc răng sữa. Đến tuổi thay răng sẽ có cả răng cũ lẫn răng mới."
   },
   {
    "id": "cothe-ch02-t5-l2",
@@ -352,7 +352,7 @@
    "scene": "s5",
    "voice": "minh",
    "speaker": "Minh",
-   "text": "Răng tớ hết ê rồi! Từ nay sáng và tối, tớ đều đánh răng."
+   "text": "Tớ sẽ nhờ mẹ đưa đi khám răng. Từ giờ tớ nhớ chải răng cả sáng lẫn tối!"
   },
   {
    "id": "cothe-ch02-t5-l6",
@@ -360,7 +360,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Đánh răng sáng và tối, mỗi lần hai phút."
+   "text": "Mỗi lần hai phút nhé. Tiệc tàn rồi, xin mời bàn chải vào dọn bàn!"
   },
   {
    "id": "cothe-ch02-t5-l7",
@@ -472,7 +472,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Hàng răng!"
+   "text": "Hàng răng!"
   },
   {
    "id": "cothe-ch02-t5-c1",

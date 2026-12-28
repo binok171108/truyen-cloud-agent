@@ -8,7 +8,7 @@
    "scene": "s1",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Trang Sổ Tí Hon bay tới trang trại nhà Na, đậu giữa ruộng rau."
+   "text": "Ở trang trại, Ngô có một bí quyết giúp chuyến tàu trong bụng bớt kẹt đường."
   },
   {
    "id": "cothe-ch07-t1-l2",
@@ -112,7 +112,7 @@
    "scene": "s2",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Những cục nâu kia nối nhau như một đoàn tàu kìa!"
+   "text": "Thế phần còn lại sẽ đi đâu nhỉ? Có đón tàu về nhà không?"
   },
   {
    "id": "cothe-ch07-t2-l5",
@@ -128,7 +128,7 @@
    "scene": "s2",
    "voice": "ngo",
    "speaker": "Ngô",
-   "text": "Tàu! Tàu nâu!"
+   "text": "Vé đi tàu đâu nhỉ?"
   },
   {
    "id": "cothe-ch07-t2-c2",
@@ -152,7 +152,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Đoàn tàu nâu đi chậm dần, rồi đứng im. Các toa khô cứng, chen chúc nhau."
+   "text": "Xem mấy toa nâu trong mô hình kìa. Đoàn tàu chở phân khô cứ đứng lì, nhất định không lăn bánh!"
   },
   {
    "id": "cothe-ch07-t3-l2",
@@ -240,7 +240,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Nước chảy về như một dòng suối. Theo sau là những sợi xanh mềm, xếp thành chiếc chổi."
+   "text": "Một mầm rau nhỏ hiện lên. Cốm tưởng tượng chất xơ trong rau như chiếc chổi mềm."
   },
   {
    "id": "cothe-ch07-t4-l4",
@@ -256,7 +256,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Chổi chất xơ quét nhẹ. Đoàn tàu nâu lăn bánh trở lại, chạy đều đều."
+   "text": "Khi ăn đủ chất xơ và uống đủ nước đều đặn, việc đi vệ sinh có thể dễ hơn."
   },
   {
    "id": "cothe-ch07-t4-l6",
@@ -344,7 +344,7 @@
    "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Tớ ghi vào Sổ Tí Hon nhé: Uống đủ nước, ăn rau mỗi ngày."
+   "text": "Mời rau lên tàu, cho nước đi cùng! Nhớ đi vệ sinh khi buồn nhé."
   },
   {
    "id": "cothe-ch07-t5-l7",
@@ -456,7 +456,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Bản đồ có thêm: Ruột già!"
+   "text": "Ruột già!"
   },
   {
    "id": "cothe-ch07-t5-c1",

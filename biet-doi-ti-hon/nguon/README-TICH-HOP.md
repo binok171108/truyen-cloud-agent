@@ -24,7 +24,7 @@ window.addEventListener('message', (e) => {
 Nếu truyện nằm ở tên miền khác, đổi phép so `origin` thành tên miền đó.
 
 ## 3. Nối giọng đã có trong game
-Lời, vai và thứ tự câu giữ đúng từng ký tự như truyện cũ, trừ các câu có tên nhân vật đã đổi (xem `DA-SUA-SO-VOI-BAN-CU.md`).
+Giữ mã câu và vai để đối chiếu. Bản này viết lại lời kể, cần khớp cả văn bản trước khi dùng bản thu cũ. Xem `tts/tts-lines.csv` và `DA-SUA-SO-VOI-BAN-CU.md`.
 
 Mỗi câu mang mã gốc `goc` theo vị trí trong truyện cũ: `ct03.t1.l2` là chương 3, trang 1, câu 2; `.c1` là lời khi chạm; `.v1.start`, `.wrong`, `.hint`, `.done` là lời của trò chơi; `q1`, `q2`, `ket` là câu hỏi và câu kết. Bảng đủ các câu ở `tts/tts-lines.csv` (cột `goc`, vai, chữ).
 

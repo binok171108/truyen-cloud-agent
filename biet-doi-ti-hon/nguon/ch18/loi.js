@@ -5,17 +5,17 @@ export const LOI = {
   0
  ],
  "chu": {
-  "t1.l1": ["ke", "Dẫn truyện", "Trang Sổ Tí Hon bay lên Đảo Âm Nhạc của Nhà Gió, đậu cạnh cái loa to."],
+  "t1.l1": ["ke", "Dẫn truyện", "Hội diễn sắp bắt đầu. Bắp hứa hát nhỏ đến mức… cả đảo đều nghe thấy."],
   "t1.l2": ["saochim", "Sáo", "Yo yo! Chào Cốm! Hội diễn Đảo Âm Nhạc bắt đầu rồi! Ca sĩ mở màn là Bắp!"],
   "t1.l3": ["ke", "Dẫn truyện", "Bắp vặn loa to hết cỡ. Minh đứng sát ngay bên loa, vỗ tay theo nhịp."],
-  "t1.l4": ["bap", "Bắp", "Nghe đây các cậu! Tớ là ca sĩ hay nhất! La la la la!"],
+  "t1.l4": ["bap", "Bắp", "Xin hát tặng các bạn bài “Thì thầm”. LA LA LA… Ủa, sao ai cũng bịt tai thế?"],
   "t1.l5": ["minh", "Minh", "Cốm ơi, tai tớ cứ ù ù. Cậu nói gì tớ nghe không rõ!"],
   "t1.l6": ["com", "Cốm", "Lịch Nhỏ ơi, mình vào xem tai của Minh nhé! Sáo đi cùng tụi tớ không?"],
   "t1.l7": ["saochim", "Sáo", "Yo yo! Tớ mê âm thanh nhất. Đi thôi!"],
   "t1.c1": ["bap", "Bắp", "Loa của tớ to nhất đảo!"],
   "t1.c2": ["saochim", "Sáo", "Yo yo! Nhảy theo nhịp nào!"],
   "t1.c3": ["minh", "Minh", "Tai tớ ù ù rồi…"],
-  "t2.l1": ["ke", "Dẫn truyện", "Lịch Nhỏ chiếu đầu xanh. Minh há miệng ngạc nhiên, tàu vù vào, theo một ống nhỏ từ cổ họng lên tai."],
+  "t2.l1": ["ke", "Dẫn truyện", "Đèn xanh lóe lên. Tàu phép lượn một vòng rồi dừng ngoài tai Minh. Mình theo đường âm thanh nhé!"],
   "t2.l2": ["lichnho", "Lịch Nhỏ", "Cốm ơi, mình đang ở trong tai. Âm thanh là rung động, chạy trong không khí vào tai."],
   "t2.l3": ["sao", "Sao Ước", "Tấm da căng tròn kia rung bần bật như mặt trống kìa!"],
   "t2.l4": ["lichnho", "Lịch Nhỏ", "Đó là màng nhĩ. Âm thanh gõ vào, màng nhĩ rung theo, như mặt trống được đánh."],
@@ -45,7 +45,7 @@ export const LOI = {
   "t5.l2": ["ke", "Dẫn truyện", "Minh đứng xa loa một chút, tai hết ù. Bắp vặn loa nhỏ vừa, rồi hát tiếp."],
   "t5.l3": ["bap", "Bắp", "Hát nhỏ mà vẫn hay nhất! Đúng không, Sáo?"],
   "t5.l4": ["saochim", "Sáo", "Yo yo! Hay nhất luôn! Cả đảo nhảy theo Bắp nè!"],
-  "t5.l5": ["com", "Cốm", "Tớ ghi vào Sổ Tí Hon nhé: Tiếng to thì lùi xa, vặn nhỏ."],
+  "t5.l5": ["com", "Cốm", "Vặn nhỏ loa, đứng xa một chút. Bắp hát cho tụi mình nghe thôi, đâu cần gọi cá dưới biển!"],
   "t5.l6": ["ke", "Dẫn truyện", "Trang sổ sáng lên, rồi bay về phía lò bánh trên Đảo Khởi Đầu."],
   "t5.c1": ["bap", "Bắp", "Vặn vừa tai thôi nhé!"],
   "t5.c2": ["bap", "Bắp", "La la la, nhỏ mà hay!"],
@@ -62,6 +62,6 @@ export const LOI = {
   "q2.lc1": ["ke", "Dẫn truyện", "Nghe âm thanh"],
   "q2.lc2": ["ke", "Dẫn truyện", "Ngửi mùi"],
   "q2.lc3": ["ke", "Dẫn truyện", "Nếm vị"],
-  "ket": ["ke", "Dẫn truyện", "Bản đồ có thêm: Đôi tai!"]
+  "ket": ["ke", "Dẫn truyện", "Đôi tai!"]
  }
 };

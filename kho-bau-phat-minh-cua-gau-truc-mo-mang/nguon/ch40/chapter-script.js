@@ -39,7 +39,7 @@ export const CHAPTER_SCRIPT = {
         { voice: 'ke', speaker: 'Dẫn truyện', text: 'Chiều nay, nhà Cốm dọn cơm ngoài vườn. Canh còn bốc khói, ai cũng có mặt đủ rồi, chỉ có bố cứ mải nhìn điện thoại.',
           do: [['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.6, 3]], ['emit', 'steam', 'canh', { ms: 6000, rate: 3, area: [0.08, 0.01, 0.06] }], ['delay', 1500, ['pose', 'com', 'wave', [A + 1.2, 2]]], ['delay', 2600, ['pose', 'doozie', 'inspectGlasses', [A - 0.4, 2]]]] },
         { voice: 'com', speaker: 'Cốm', text: 'Bố ơi, canh nguội mất! Mà lạ ghê, điện thoại của bố chẳng có sợi dây nào, sao cầm đi khắp vườn vẫn gọi được nhỉ?',
-          focus: { target: [A + 0.72, 0.98, -1.0], yaw: 0, pitch: 7, dist: 3.5, fov: 40 },
+          focus: { target: [A + 0.74, 0.98, -1.0], yaw: 0, pitch: 7, dist: 3.5, fov: 40 },
           do: [['hold', 'bo', 'dtbo'], ['pose', 'com', 'pointAt', [A + 1.2, 2.2], true], ['pose', 'bo', 'holdShow', [A + 0.7, 3]], ['pose', 'doozie', 'idle', [A - 0.3, 2]]] },
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Oáp... Trang bốn mươi sổ tôi ghi: điện thoại di động là điện thoại để bàn mọc ra hai cái chân, nên ta đi đâu nó cũng chạy theo!',
           do: [['walk', 'gautruc', [A - 0.25, 0.1], [A - 0.05, 3], 1.7], ['delay', 1000, ['hold', 'gautruc', 'so']], ['delay', 1100, ['pose', 'gautruc', 'holdShow', [A - 0.05, 3], true]], ['walk', 'doozie', [A - 1.15, -0.45], [A - 0.4, 2], 1.3], ['walk', 'com', [A + 1.55, -0.35], [A + 0.8, 1.8], 1.3]] },

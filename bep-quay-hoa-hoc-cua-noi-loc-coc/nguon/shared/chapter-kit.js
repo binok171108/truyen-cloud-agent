@@ -302,7 +302,7 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     // glide from where the camera is now into the pose the shell gives the new scene, fading the light on the way
     travelTo(toKey, { ms = 3800, glide = true } = {}) {
       const c = cam();
-      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov };
+      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov, o0: c?.camera.camera.projectionOffset.y ?? 0 };
       lighting.current = toKey;
       // the pose we leave from already holds any close-up
       focus.goal = null; focus.k = 0;
@@ -327,8 +327,8 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
         travel.acc += dt * 1000;
         const t = Math.min(1, travel.acc / travel.ms), e = ease(t);
         lighting.mix(travel.from, travel.to, e);
-        if (travel.glide && travel.p0) {
-          const lift = Math.sin(Math.PI * e);
+        if (travel.p0) {
+          const lift = travel.glide ? Math.sin(Math.PI * e) : 0;   // a new scene in the same place: glide too, only without the lift
           p.lerp(travel.p0, c.getPosition(), e);
           p.y += lift * 0.7; p.z += lift * 1.3;
           q.slerp(travel.r0, c.getRotation(), e);
@@ -362,8 +362,9 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
   const off = new pc.Vec2();
   app.on('prerender', () => {   // after every update; engine/book-fixes.js leaves the offset alone while a close-up is on
     const c = cam();
-    if (!c || focus.k <= 0) return;
+    if (!c || (focus.k <= 0 && !travel)) return;
     const H = app.graphicsDevice.canvas.getBoundingClientRect().height || 1;
+    if (travel) { off.set(0, mixN(travel.o0, -2 * safe.shift / H, ease(Math.min(1, travel.acc / travel.ms)))); c.camera.camera.projectionOffset = off; return; }   // the picture's own shift glides along, no nudge at the start of a scene
     const up = framing()?.up ?? 0;                                        // fraction of the screen height to lift the subject
     off.set(0, mixN(-2 * safe.shift / H, -2 * up, ease(focus.k)));
     c.camera.camera.projectionOffset = off;

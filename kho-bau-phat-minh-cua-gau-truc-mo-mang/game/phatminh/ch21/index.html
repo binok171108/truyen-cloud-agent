@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Kho Báu Phát Minh · Chương 21: Viên gạch nhựa bám nhau thật chắc</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%93%92%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=8" />
+  <link rel="modulepreload" href="../shared/stage.js?v=9" />
   <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 21 · Viên gạch nhựa bám nhau thật chắc</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1929"><div class="loader-badge">🧱</div><div class="loader-text">Đang mở chương 21: Viên gạch nhựa bám nhau thật chắc</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="2067"><div class="loader-badge">🧱</div><div class="loader-text">Đang mở chương 21: Viên gạch nhựa bám nhau thật chắc</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -25,13 +25,13 @@
       <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=8"></script>
+  <script src="../shared/gpu-guard.js?v=9"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/gautruc.glb=shared/models/cast/v2/gautruc.glb,../shared/models/cast/v2/sao.glb=shared/models/cast/v2/sao.glb,../shared/models/props/bachkhoa.glb=shared/models/props/bachkhoa.glb,../shared/models/props/cuctay.glb=shared/models/props/cuctay.glb,../shared/models/props/so.glb=shared/models/props/so.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/axel.glb=ch21/models/cast/axel.glb,./models/cast/godtfred.glb=ch21/models/cast/godtfred.glb,./models/cast/ole.glb=ch21/models/cast/ole.glb,./models/world.glb=ch21/models/world.glb ./late-props.bin|./models/props/banhxe1.glb=ch21/models/props/banhxe1.glb,./models/props/banhxe2.glb=ch21/models/props/banhxe1.glb,./models/props/gA.glb=ch21/models/props/gA.glb,./models/props/gB.glb=ch21/models/props/gB.glb,./models/props/gC.glb=ch21/models/props/gC.glb,./models/props/gD.glb=ch21/models/props/gD.glb,./models/props/gachcu.glb=ch21/models/props/gachcu.glb,./models/props/gachduoi.glb=ch21/models/props/gachduoi.glb,./models/props/gachto.glb=ch21/models/props/gachto.glb,./models/props/hop.glb=ch21/models/props/hop.glb,./models/props/mayep.glb=ch21/models/props/mayep.glb,./models/props/nha.glb=ch21/models/props/nha.glb,./models/props/ongA.glb=ch21/models/props/ongA.glb,./models/props/ongB.glb=ch21/models/props/ongA.glb,./models/props/r1.glb=ch21/models/props/r1.glb,./models/props/r2.glb=ch21/models/props/r2.glb,./models/props/r3.glb=ch21/models/props/r3.glb,./models/props/r4.glb=ch21/models/props/r4.glb,./models/props/thapchac.glb=ch21/models/props/thapchac.glb,./models/props/thaplech.glb=ch21/models/props/thaplech.glb,./models/props/vitgo.glb=ch21/models/props/vitgo.glb"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=8';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=9';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.8';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.9';
     import { setup } from '../shared/setup.js';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

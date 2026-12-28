@@ -92,6 +92,8 @@ Prims `ell(c,rx,ry,rz,rot) ball(c,r) cap(p0,p1,r0,r1) tube(pts,r) ring(c,R,r,axi
 - Checks: `node tools/qa/quay.mjs NN` must say `nhay 0` · `node tools/qa/co.mjs NN [OUT]` a small picture of every line, triangles before and after · `node tools/qa/zoom.mjs NN OUT s1b2,s3b4 [play]` sharp stills of a few lines.
 
 ## Arms with elbows (28 Dec)
-- Only Ba of Cốm in chapter 40 (`ch40/models/cast/bo.glb`, 19 joints) has them; `shared/tay.js` lays them, switched on by that chapter's `['call', 'tayBo']`. Figures without those joints are left alone.
+- Cốm (`shared/models/cast/v2/com.glb`, 19 joints, 0.95 high) and her Ba in chapter 40 have them. `shared/tay.js` lays the hands for every figure with those joints, called from `shared/crowd.js`; figures without them are left alone.
+- A prop in `hold` with the FRONT socket (the default) goes into her hands: small things on two palms, wide things between them, one palm while she waves or points. Do not use the L or R socket for Cốm. Two flags keep a prop where the script puts it: `mang: true` for something worn (the helmet) and `yen: [x, y, z]` for something ridden, with the right-hand grip measured from the floor under her (the little bicycle, chapter 36).
+- Keep things she holds up under about 25 cm tall, or they cover her mouth. Butterflies (`shared/dress.js`) rise over anyone they would cross.
 - Checks: `node tools/qa/tay-soat.mjs 40` (through things, into people, before eyes, jerks) must print only the last line · `node tools/qa/tay-anh.mjs 40 OUT` then `python3 tools/qa/tay-anh.py sheet.jpg OUT/40` close cuts of every line.
 - The preview page is at its limit of 512 files: `tools/mkpub.mjs` leaves out chapter 40's `world-stage.js` (it only passes on `shared/stage.js`) to make room for `tay.js`.

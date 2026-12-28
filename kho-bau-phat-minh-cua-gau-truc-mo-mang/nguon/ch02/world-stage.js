@@ -5,7 +5,7 @@
 import {
   installGpuWatchdog, loadContainer, loadWorld, filterMeadow, createPropBox, createLighting, createCamera,
   createStarFx, createPageBook, createChoreography, setStorybookTime,
-} from './chapter-kit.js?v=16';
+} from './chapter-kit.js?v=17';
 import { placeSet, softDot, discs, flatMat } from '../engine/phatminh-dressing.js?v=1';
 import { SOFT } from './soft.js?v=1';
 import { startPerfMonitor } from '../engine/world-helpers-v9.js';

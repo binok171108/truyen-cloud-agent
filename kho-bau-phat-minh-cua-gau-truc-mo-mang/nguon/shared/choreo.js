@@ -2,7 +2,7 @@
 import { ease } from './stage.js';
 import { attachInteractive } from './interact.js?v=5';
 import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js?v=2';
+import { installNavWalk } from './nav-walk.js?v=3';
 import { createStepGate } from '../engine/phatminh-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {
@@ -16,7 +16,7 @@ export function createChoreo({ app, world, cast, script }) {
   function hold(id, key, over) {
     const a = cast.actors[id], e = world.props[key], h = { ...(holds[key] || {}), ...(over || {}) }; if (!a || !e) { console.error('HOLD?', id, key); return; }
     e.enabled = true; unfade(e); if (a.heldProp?.ent === e) return; free(key); if (a.heldProp) cast.releaseProp(id);
-    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]);
+    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]); if (a.heldProp) { a.heldProp.mang = h.mang; a.heldProp.yen = h.yen; }      // mang = worn (a helmet), yen = ridden, with where the right-hand grip is: tay.js leaves both where the script puts them
   }
   const nodeOf = (ref) => { const n = P.node(ref); if (!n) console.error('NO_NODE', ref); return n; };
   const rest = (n) => (n.__rest ||= { p: n.getLocalPosition().clone(), r: n.getLocalRotation().clone(), s: n.getLocalScale().clone() });

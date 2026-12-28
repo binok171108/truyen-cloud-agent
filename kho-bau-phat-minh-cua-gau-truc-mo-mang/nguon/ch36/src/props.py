@@ -81,15 +81,15 @@ def disc(R, c0, c1):   # đĩa gỗ ghép: vòng ngoài, hai nan, may-ơ
 R0 = .215
 P('banhhoi')(lambda: [lo('vanh', [(p, c) for p, c in disc(R0*.86, '#d8a878', '#b07a58') if 1], pivot=None) if 0 else lo('vanh', [(hoop((0,R0,0), R0*.72, .016, n=30, m=8), '#d8a878'), ([box((0,R0,0), R0*.68,.022,.012,.005), box((0,R0,0), .022,R0*.68,.012,.005)], '#b07a58'), (cyl((0,R0,-.035), (0,R0,.035), .034), '#f2c45c')], pivot=(0,R0,0)), lo('lop', [(hoop((0,R0,0), R0-.040, .040, n=34, m=10), lambda P, n: mix(lit('#f0e4cc')(P, n), '#d8a070', ss(np.sin(np.arctan2(P[:,1]-R0, P[:,0])*22), .80, .95)*.7))], pivot=(0,R0,0))])
 P('banhcu')(lambda: [lo('vanh', [(hoop((0,R0,0), R0-.014, .014, n=34, m=8), '#5a5478'), (hoop((0,R0,0), R0*.84, .016, n=30, m=8), '#d8a878'), ([rod((0,R0,0), (R0*.8*math.cos(a), R0+R0*.8*math.sin(a), 0), .013, m=6) for a in np.linspace(0, 2*math.pi, 9)[:-1]], '#c89468'), (cyl((0,R0,-.035), (0,R0,.035), .034), '#8e5f4c')], pivot=(0,R0,0))])
-# ── mũ của Cốm: hai vòm tròn che hai búi tóc, quai cài dưới cằm. Gốc ở giữa vành mũ
+# ── mũ của Cốm: vòm tròn ôm mái tóc và bông hoa cài, quai cài dưới cằm. Gốc ở giữa vành mũ
 def helmet():
-    y0 = -.62; c = lambda P, n: np.where((np.abs(np.sin(P[:,0]*16)) > .93)[:,None], lit('#fff4e0')(P, n), lit('#4aa6c4')(P, n))
-    dome = lathe(curve([(.238,.0), (.254,.030), (.246,.085), (.206,.150), (.118,.196), (0,.212)], 4), (0,0,-.006), (-7,0,0), kz=.95)
-    return [sculpt('vom', [(dome, c), ([ell((s*.176,.128,.045), .090,.084,.088) for s in (-1,1)], '#ffd76a'), (ring((0,.006,-.006), .240,.014, n=28), '#fff4e0')], .0095, tris_max=2600), lo('quai', [([rod(a, b, .009, m=6) for s in (-1,1) for a, b in zip([(s*.232,.01,.045), (s*.224,-.10,.085), (s*.155,-.205,.115), (0,-.242,.128)][:-1], [(s*.232,.01,.045), (s*.224,-.10,.085), (s*.155,-.205,.115), (0,-.242,.128)][1:])], '#e8705c'), (box((0,-.240,.136), .026,.016,.012,.005), '#fff4e0')], .5)]
+    c = lambda P, n: np.where((np.abs(np.sin(P[:,0]*25)) > .93)[:,None], lit('#fff4e0')(P, n), lit('#4aa6c4')(P, n))
+    dome = lathe(curve([(.160,.0), (.172,.022), (.170,.072), (.150,.130), (.092,.174), (0,.190)], 4), (0,0,.004), (-5,0,0), kz=1.0); q = [(.156,.008,.030), (.160,-.075,.036), (.122,-.134,.062), (0,-.166,.090)]
+    return [sculpt('vom', [(dome, c), ([ell((s*.074,.158,.030), .026,.020,.052) for s in (-1,1)]+[ell((0,.183,.004), .026,.018,.060)], '#ffd76a'), (ring((0,.005,.004), .163,.011, n=28), '#fff4e0')], .0075, tris_max=2600), lo('quai', [([rod((s*a[0],a[1],a[2]), (s*b[0],b[1],b[2]), .0062, m=6) for s in (-1,1) for a, b in zip(q[:-1], q[1:])], '#e8705c'), (box((0,-.165,.095), .019,.011,.009,.004), '#fff4e0')], .5)]
 P('mu')(helmet)
 @P('xenhomu')
 def f():   # xe nhỏ và mũ đi liền nhau, cho lúc Cốm vừa đội mũ vừa đi xe (người ngồi ở x = -0,095)
-    bk = balance(); hs = helmet(); M = Matrix.Translation(Vector(B((-.095,.665,0)))) @ Matrix.Rotation(math.radians(90), 4, 'Z')
+    bk = balance(); hs = helmet(); M = Matrix.Translation(Vector(B((-.095,.795,0)))) @ Matrix.Rotation(math.radians(90), 4, 'Z')
     for o in hs: o.data.transform(M); o.data.update()
     return bk+hs
 P.run()

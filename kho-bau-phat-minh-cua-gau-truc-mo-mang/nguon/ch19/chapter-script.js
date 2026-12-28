@@ -4,7 +4,7 @@ const A = -12.5, B = 0, C = 13;
 const nb = (t) => (globalThis.innerWidth > 640 ? t.replace(/ /g, '\u00a0') : t);
 const bien = (n, dx) => [['move', `anhpho/${n}`, [dx, 0, 0], 700], ['fade', `anhpho/${n}`, 0, 700, 1], ['emit', 'dust', { at: `anhpho/${n}`, d: [0, 0.03, 0.06] }, { n: 5, area: [0.04, 0.03, 0.01] }]];
 export const CHAPTER_SCRIPT = {
-  n: 19, id: 'phatminh-ch19', v: 1, icon: '📷', title: 'Bức ảnh phải đợi mấy ngày nắng',
+  n: 19, id: 'phatminh-ch19', v: 2, icon: '📷', title: 'Bức ảnh phải đợi mấy ngày nắng',
   lesson: 'Một tấm ảnh giữ lại kỷ niệm thật đẹp. Trước khi chụp bạn nào, bé nhớ hỏi: Tớ chụp cậu nhé?',
   cast: [['niepce', 'Ông Niépce', 1.14], ['daguerre', 'Ông Daguerre', 1.16]],
   props: {

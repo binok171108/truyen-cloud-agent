@@ -9,12 +9,12 @@ const goc = (n, s) => { const o = (dx, dy) => ({ at: `hamrang/ban${n}`, d: [s * 
   ['delay', 420, ['emit', 'bubbles', { at: `hamrang/ban${n}`, d: [0, 0, 0.05] }, { n: 10, area: [0.05, 0.03, 0.01] }]], ['delay', 520, ['size', `hamrang/ban${n}`, 0.01, 420]], ['delay', 960, ['emit', 'sparkle', { at: `hamrang/ban${n}`, d: [0, 0, 0.06] }, { n: 5 }]]]; };
 const SANG = { glow: 0.95 };   // cửa sổ, đèn luôn ấm: tránh ô kính tối sầm khi trời đổi màu
 export const CHAPTER_SCRIPT = {
-  n: 12, id: 'phatminh-ch12', v: 2, icon: '🪥', title: 'Bàn chải thời xưa là một cành cây',
+  n: 12, id: 'phatminh-ch12', v: 3, icon: '🪥', title: 'Bàn chải thời xưa là một cành cây',
   lesson: 'Đánh răng đủ hai lần mỗi ngày: buổi sáng, và buổi tối trước khi đi ngủ. Nhớ chải đủ bốn góc: trên, dưới, trái, phải nhé!',
   moods: { morning: SANG, day: SANG, dusk: SANG },
   cast: [['chinin', 'Cô Nin', 1.14], ['bebo', 'Bé Bô', 0.92], ['cohang', 'Cô bán hàng', 1.14]],
   props: {
-    bchong: { zone: 'a', at: { at: 'bonRua', d: [-0.35, 0.12, 0.08] }, hidden: true, scale: 1.1, hold: { socket: 'L', offset: [0, 0.03, 0.03] } },
+    bchong: { zone: 'a', at: { at: 'bonRua', d: [-0.35, 0.12, 0.08] }, hidden: true, scale: 0.56, hold: { socket: 'FRONT', offset: [0, 0.03, 0.03] } },
     bcxanh: { zone: 'a', at: { at: 'bonRua', d: [-0.3, 0.12, 0.08] }, hidden: true, scale: 1.1, hold: { socket: 'L', offset: [0, 0.03, 0.03] } },
     cocban: { zone: 'a', at: { at: 'bonRua', d: [-0.34, 0, 0.14] } },
     bcvang: { zone: 'a', at: { at: 'cocban', d: [0.01, 0.125, 0] }, rot: [0, 0, -13], hold: { socket: 'L', offset: [0, 0.03, 0.03] } },

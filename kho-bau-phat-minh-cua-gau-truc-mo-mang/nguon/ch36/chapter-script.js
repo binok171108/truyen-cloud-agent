@@ -2,20 +2,20 @@
 // Ba khu trên một lối đi: a công viên tập xe (x -13) · b Mannheim, trạm xe ngựa và xưởng gỗ (x 0) · c phố thợ Coventry (x 13)
 const A = -13, B = 0, C = 13;
 const nb = (t) => (globalThis.innerWidth > 640 ? t.replace(/ /g, '\u00a0') : t);
-const XE1 = { offset: [0, -0.279, 0.095], euler: [0, -90, 0] };                    // xe nhỏ của Cốm
+const XE1 = { offset: [0, -0.5787, 0.095], euler: [0, -90, 0], yen: [0.135, 0.4, 0.187] };                    // xe nhỏ của Cốm
 const LAN = [B - 1.75, B - 1.15, B - 0.55, B + 0.05, B + 0.65, B + 1.25, B + 1.85];  // sáu nhịp chân của ông Drais
 const NHIP = (k) => ({ at: { at: 'drais', d: [k % 2 ? 0.16 : -0.16, -0.78, 0.12] }, size: 74, do: [['walk', 'drais', [LAN[k + 1], 0.12], [LAN[k + 1] + 1.4, 1.5], 1.25], ['emit', 'dust', { at: 'drais', d: [-0.2, -0.86, 0.1] }, { n: 7, area: [0.08, 0.02, 0.05] }], ['spin', 'xechay/banhsau', 'z', -260, 480], ['spin', 'xechay/banhtruoc', 'z', -260, 480]] });
 const BOM = [['move', 'bom/tayquay', [0, -0.12, 0], 130], ['delay', 135, ['move', 'bom/tayquay', [0, 0, 0], 130, [0, -0.12, 0]]], ['emit', 'bubbles', { at: 'bom', d: [0.15, 0.2, 0.03] }, { n: 1, area: [0.01, 0.01, 0.01] }]];
 const LAN1 = [['move', 'banhcu', [0.95, 0, 0], 1700], ['turn', 'banhcu/vanh', [0, 0, -195], 1700], ['delay', 1720, ['turn', 'banhcu', [-82, 0, 0], 480]], ['delay', 2100, ['emit', 'dust', [C + 3.65, 0.06, -0.2], { n: 8 }]],
   ['move', 'banhhoi', [2.6, 0, 0], 2900], ['turn', 'banhhoi/vanh', [0, 0, -530], 2900], ['turn', 'banhhoi/lop', [0, 0, -530], 2900]];
 export const CHAPTER_SCRIPT = {
-  n: 36, id: 'phatminh-ch36', v: 1, icon: '🚲', title: 'Hai bánh xe và đôi bàn đạp',
+  n: 36, id: 'phatminh-ch36', v: 2, icon: '🚲', title: 'Hai bánh xe và đôi bàn đạp',
   lesson: 'Một chiếc xe đạp là công của rất nhiều người, mỗi người góp một phần. Trước khi đạp xe, bé nhớ đội mũ ngay ngắn và cài dây nhé!',
   cast: [['drais', 'Ông Drais', 1.28], ['starley', 'Chú Starley', 1.15], ['rose', 'Cô Rose', 1.19]],
   props: {
     xenho: { zone: 'a', at: [A - 0.6, 0.0, 0.1], rot: [0, -25, 0], hold: XE1 },
     xenhomu: { zone: 'a', at: [A - 0.6, 0.0, 0.1], hidden: true, hold: XE1 },
-    mu: { zone: 'a', at: [A + 0.55, 0.9, -1.02], rot: [0, 12, 0], hold: { offset: [0, 0.386, 0] } },
+    mu: { zone: 'a', at: [A + 0.55, 0.9, -1.02], rot: [0, 12, 0], hold: { offset: [0, 0.2163, 0], mang: true } },
     xechay: { zone: 'b', at: [B - 1.75, 0.0, 0.1], hold: { offset: [0, -0.443, 0.08], euler: [0, -90, 0] } },
     rover: { zone: 'c', at: { at: 'banXe', d: [0.22, 0.004, 0] }, off: ['bandap', 'xich'] },
     bandap: { zone: 'c', at: { at: 'banXe', d: [-0.82, 0.1, 0.12] }, rot: [-18, 24, 0] },

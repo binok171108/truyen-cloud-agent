@@ -8,11 +8,11 @@ const quay = (m, to, ms, from) => ['tay', 'truc', 'thiec', 'vet'].map((k) => ['t
 const quayD = (m, to) => ['tay', 'truc', 'thiec', 'vet'].map((k) => ['turn', `${m}/${k}`, [to, 0, 0], [0, 0, 0]]);
 const noi = (id, face) => [['pose', id, 'cheer', face, true], ['emit', 'notes', { at: id, d: [0, 0.05, 0.25] }, { n: 5 }], ...quay('mayhat2', -360, 1300), ['delay', 750, ['show', 'loa2']], ['delay', 750, ['size', 'loa2', 1, 260, 0.2]], ['delay', 800, ['emit', 'notes', { at: 'mayhat2', d: [0, 0.42, 0.3] }, { n: 5 }]], ['delay', 1500, ['pose', id, 'clap', face]]];
 export const CHAPTER_SCRIPT = {
-  n: 20, id: 'phatminh-ch20', v: 1, icon: '📯', title: 'Chiếc máy biết nói lại',
+  n: 20, id: 'phatminh-ch20', v: 2, icon: '📯', title: 'Chiếc máy biết nói lại',
   lesson: 'Máy thu tiếng mình thế nào thì phát lại thế ấy. Bé nhớ nói lời ấm áp, lễ phép để ai nghe cũng vui nhé!',
   cast: [['edison', 'Chú Edison', 1.16], ['kruesi', 'Chú Kruesi', 1.18], ['nhabao', 'Cô nhà báo', 1.16]],
   props: {
-    maythu: { zone: 'a', at: [A + 0.35, 0.8, -1.2], hidden: true, scale: 1.05, hold: { offset: [0, 0.05, 0.2] } },
+    maythu: { zone: 'a', at: [A + 0.35, 0.8, -1.2], hidden: true, scale: 0.8, hold: { offset: [0, 0.05, 0.2] } },
     mayhat: { zone: 'b', at: { at: 'banMay', d: [0.05, 0, 0] }, scale: 1.25, off: ['thiec', 'vet'] },
     tothiec: { zone: 'b', at: { at: 'banMay', d: [-0.78, 0, 0.18] }, rot: [0, 8, 0], scale: 1.12 },
     banve: { zone: 'b', at: { at: 'banMay', d: [0.98, 0, -0.08] }, rot: [0, -14, 0], scale: 1.05 },

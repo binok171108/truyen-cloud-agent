@@ -2,13 +2,13 @@
 // Ba khu trên một lối đi: a bếp vườn khoai hôm nay (x -12) · b bếp nhà hàng bên hồ Saratoga (x 0) · c hiên bàn ăn ven hồ (x 12)
 const A = -12, B = 0, C = 12;
 export const CHAPTER_SCRIPT = {
-  n: 4, id: 'phatminh-ch04', v: 2, icon: '🥔', title: 'Lát khoai mỏng giòn rụm',
+  n: 4, id: 'phatminh-ch04', v: 3, icon: '🥔', title: 'Lát khoai mỏng giòn rụm',
   lesson: 'Chuyện hay mà chưa chắc thật thì mình nói là "người ta kể rằng" nhé. Còn món chiên thì ăn vừa phải thôi, nhớ ăn thêm món luộc, món hấp!',
   cast: [['crum', 'Chú Crum', 1.18], ['kate', 'Cô Kate', 1.1], ['khach', 'Ông khách', 1.18]],
   props: {
     rokhoai: { zone: 'a', at: { at: 'banVuon', d: [-0.52, 0, 0.0] }, scale: 1.05, hold: { socket: 'FRONT', offset: [0, -0.06, 0.2] } },
     diachip: { zone: 'a', at: { at: 'banVuon', d: [0.02, 0, 0.08] }, scale: 1.0 },
-    latmong: { zone: 'a', at: { at: 'banVuon', d: [0.02, 0.09, 0.14] }, hidden: true, scale: 1.25, hold: { socket: 'R', offset: [0, 0.0, 0.04], euler: [0, 0, 0] } },
+    latmong: { zone: 'a', at: { at: 'banVuon', d: [0.02, 0.09, 0.14] }, hidden: true, scale: 1.25, hold: { socket: 'FRONT', offset: [0, 0.0, 0.04], euler: [0, 0, 0] } },
     khoailuoc: { zone: 'a', at: { at: 'banVuon', d: [0.5, 0, 0.05] }, hidden: true },
     diaday: { zone: 'b', at: { at: 'banBep', d: [0.68, 0, 0.1] }, hidden: true, hold: { socket: 'FRONT', offset: [0, -0.03, 0.2] } },
     thot: { zone: 'b', at: { at: 'banBep', d: [-0.05, 0, 0.1] }, rot: [0, -24, 0], scale: 1.05 },

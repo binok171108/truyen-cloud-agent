@@ -70,5 +70,14 @@ Bạn dặn: chi tiết nào chưa chuẩn thì tự sửa. Đây là danh sách
 - **Chương 15:** Ở cảnh 3, hai chú Wright đứng thưa ra và bước ra lần lượt khi đổi người lái.
 - **Chương 41:** Sang cảnh 3, cô Betty ra khỏi sau bàn trước để ông Ando có lối đi.
 
+## Sửa 28/12/2026: Cốm mới mặc hanbok
+Cả 41 chương dùng mẫu Cốm mới: tóc ngắn cài hoa, áo hồng, váy tím nhạt, hài vàng, tay có khớp khuỷu và cổ tay, chớp mắt, miệng nói. Lời thoại giữ nguyên, không câu nào tả áo quần cũ của Cốm.
+- **Cầm đồ:** Lát khoai (chương 4), bút chì (chương 6), bàn chải (chương 12) nằm trong hai tay Cốm. Máy thu (chương 20), hộp sữa (chương 23) và bàn chải nhỏ lại một chút để không che miệng.
+- **Chương 19:** Hình Cốm trong tấm ảnh chụp chung vẽ lại theo mẫu mới.
+- **Chương 36:** Mũ bảo hiểm làm lại vừa mái tóc và bông hoa cài; tay Cốm nắm đúng tay lái xe.
+- **Bướm:** bay qua trên đầu các bạn, không bay ngang mặt nữa.
+- **Giày:** chương 2 nói về đôi giày dây và đôi giày quai dán, cả hai là đồ đặt trên ghế; hài Cốm đang đi vẫn màu vàng. Áo có khóa kéo ở chương 22 là áo treo trên giá.
+- Ảnh bìa và ảnh chờ của các chương chụp lại.
+
 ## Cần bạn để ý trước khi thu tiếng
 Chương 30 đọc số cứu hỏa 114. Chương 37 đọc 113, 114, 115 và 111. Có kế hoạch gộp số khẩn cấp về 113 từ năm 2027, nên kiểm lại ngay trước khi thu. Chỗ sửa: hằng `CUU_HOA` trong `ch30/chapter-script.js`, hằng `SO` và `CAU_SO` trong `ch37/chapter-script.js`.

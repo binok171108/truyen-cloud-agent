@@ -52,12 +52,13 @@ def f():   # iron head-rest stand
 def face(tag, x, y, r, skin, hair, body, kind, z=.012, eye='#3a2a3e', mouth='#d8586c', cheek=None):
     """one little portrait made of flat clay layers, every colour its own crisp node"""
     o = []; S_ = lambda nm, pr, c, v=.0034, t=700: o.append(sculpt(f'{tag}_{nm}', [(pr, c)], v, tris_max=t, clay_amp=.0003, ao=.15, jitter=.01))
-    ears = [ball((x+s*r*.86,y+r*.98,z), r*(.36 if kind != 'com' else .42)) for s in (-1,1)]
+    ears = [ball((x+s*r*.86,y+r*.98,z), r*.36) for s in (-1,1)] if kind != 'com' else [ell((x+s*r*.98,y-r*.38,z), r*.34,r*.62,.013) for s in (-1,1)]      # Cốm: tóc ngắn ôm má
     S_('than', [extr([(x-r*.95,y-r*2.3), (x+r*.95,y-r*2.3), (x+r*.5,y-r*.8), (x-r*.5,y-r*.8)], .012, (0,0,z-.004))], body)
     S_('toc', [ell((x,y+r*.12,z-.002), r*1.2,r*1.1,.013)] + ears, hair)
     S_('mat', [ell((x,y-r*.12,z+.012), r*.92,r*.8,.011)], skin)
     if kind == 'gau': S_('quang', [ell((x+s*r*.36,y-r*.04,z+.0205), r*.25,r*.29,.0055,(0,0,s*18)) for s in (-1,1)], '#5a4e60'); S_('mu', [ell((x+r*.1,y+r*.86,z+.01), r*.85,r*.24,.02,(0,0,-8))], '#e0703c' if cheek else '#7c7284')
     else: S_('mai', [ell((x+q*r*.42,y+r*.5,z+.019), r*.4,r*.24,.007,(0,0,-q*24)) for q in (-1,1)], hair)
+    if kind == 'com' and cheek: S_('hoa', [ell((x+r*.42+r*.2*math.cos(a),y+r*1.08+r*.2*math.sin(a),z+.022), r*.17,r*.17,.005) for a in np.linspace(0, 2*math.pi, 6)[:-1]], '#f48aa4', .0026, 400); S_('nhuy', [ell((x+r*.42,y+r*1.08,z+.027), r*.11,r*.11,.004)], '#ffd45c', .0026, 160); S_('co', [cap((x+s*r*.34,y-r*.86,z+.010), (x-s*r*.06,y-r*1.34,z+.010), r*.075) for s in (-1,1)], '#fffaf4', .0026, 300)
     S_('mieng', tube([(x-r*.2,y-r*.42,z+.024), (x,y-r*.52,z+.0245), (x+r*.2,y-r*.42,z+.024)], .0032), mouth, .0024, 300)
     S_('ma', [ell((x+s*r*.36,y-r*.06,z+.0255), r*.105,r*.15,.003) for s in (-1,1)], eye if kind != 'gau' else '#fffaf4', .0024, 300)
     if cheek: S_('hong', [ell((x+s*r*.58,y-r*.32,z+.0215), r*.15,r*.1,.003) for s in (-1,1)], cheek, .0026, 260)

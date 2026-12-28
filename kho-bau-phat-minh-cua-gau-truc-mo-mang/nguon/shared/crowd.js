@@ -2,6 +2,7 @@
 // (never towards a wall or a table). Everything stays one unbroken run: directions and paces only, no jumps. Sits round cast.update, so all chapters have it
 import { clearance } from './nav.js?v=2';
 import { resolveCollisions } from '../engine/nav-avoid.js';
+import { tay } from './tay.js?v=2';   // elbows, wrists and fingers of Cốm and her father
 const R = .62, AHEAD = 1.1, ANG = [0, .22, -.22, .45, -.45, .75, -.75, 1.1, -1.1, 1.5, -1.5, 2.1, -2.1], PACE = [1, .72, .42, .12];   // R = room two bodies need, middle to middle
 export function installCrowd({ cast, nav, obstacles, things }) {
   const step0 = cast.update, was = {}, on = (a) => a.waypoints?.length > 0, seen = (a) => a.wrap.enabled && a.visible !== false && !a.spec.hover;
@@ -51,7 +52,7 @@ export function installCrowd({ cast, nav, obstacles, things }) {
       if (a.crowdWait > .35) makeWay(a, all);
       if (v) { const e = a.waypoints[0], L0 = Math.hypot(v[0], v[1]) || 1e-3, f = Math.min(1, Math.max(.5, Math.hypot(e[0] - a.curX, e[1] - a.curZ) * 7) / L0), L = L0 * f, tmp = [a.curX + v[0] / L0 * .8, a.curZ + v[1] / L0 * .8]; turned.push([a, a.walkSpeed, tmp, a.waypoints]); a.waypoints.unshift(tmp); a.walkSpeed = L; a.lastDist = Infinity; }
     }
-    const from = all.map((a) => [a.curX, a.curZ]); step0(elapsed, dt);
+    const from = all.map((a) => [a.curX, a.curZ]); step0(elapsed, dt); tay(all, elapsed, h);
     for (const [a, s, tmp, w] of turned) { if (w[0] === tmp) w.shift(); if (a.waypoints === w) a.walkSpeed = s; a.stuckTime = 0; a.lastDist = Infinity; }
     // still too close: slide apart gently, never into a wall; whoever stands stays where they are
     for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) { const a = all[i], b = all[j], ma = on(a), mb = on(b); if (!ma && !mb) continue; const dx = b.curX - a.curX, dz = b.curZ - a.curZ, D = Math.hypot(dx, dz), top = Math.min(.56, roomOf(a), roomOf(b)); if (D >= top) continue;

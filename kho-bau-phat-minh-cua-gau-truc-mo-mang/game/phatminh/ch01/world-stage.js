@@ -6,8 +6,8 @@
 // Interactive / moving props are separate Blender-sculpted GLBs (models/props), real size, placed in the set.
 // Palette: kit preset a-day-out-meadow + storybook-shader.js on every mesh. Night and dawn are the same
 // garden re-lit by the shell's single static sun (no extra lights).
-import { installGpuWatchdog } from '../shared/gpu-watch.js?v=8';
-import { installNavWalk } from '../shared/nav-walk.js?v=2';
+import { installGpuWatchdog } from '../shared/gpu-watch.js?v=9';
+import { installNavWalk } from '../shared/nav-walk.js?v=3';
 import { SOFT } from './soft.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';

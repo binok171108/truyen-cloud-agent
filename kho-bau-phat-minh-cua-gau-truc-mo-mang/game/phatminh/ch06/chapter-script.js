@@ -2,12 +2,12 @@
 // Ba khu trên một lối đi: a góc vẽ dưới cây phong hôm nay (x -12) · b đồi cừu Borrowdale (x 0) · c xưởng của Conté ở Paris (x 12)
 const A = -12, B = 0, C = 12;
 export const CHAPTER_SCRIPT = {
-  n: 6, id: 'phatminh-ch06', v: 2, icon: '✏️', title: 'Bút chì không làm bằng chì!',
+  n: 6, id: 'phatminh-ch06', v: 3, icon: '✏️', title: 'Bút chì không làm bằng chì!',
   lesson: 'Ruột bút chì là than chì trộn đất sét nung. Vẽ xong nhớ gom vỏ bút vào thùng rác, và đừng ngậm đầu bút nhé!',
   cast: [['chancuu', 'Bác chăn cừu', 1.12], ['conte', 'Chú Conté', 1.16], ['cun', 'Cún chăn cừu', 0.58]],
   props: {
     giave: { zone: 'a', at: [A + 0.02, 0.012, -0.72], rot: [0, 12, 0], off: ['la'] },
-    butchi: { zone: 'a', at: { at: 'banVe', d: [-0.35, 0.03, 0.12] }, rot: [0, 14, 0], scale: 1.1, hold: { socket: 'R', offset: [0, 0.03, 0.05], euler: [0, 0, 70] } },
+    butchi: { zone: 'a', at: { at: 'banVe', d: [-0.35, 0.03, 0.12] }, rot: [0, 14, 0], scale: 1.1, hold: { socket: 'FRONT', offset: [0, 0.02, 0.2], euler: [0, 0, 62] } },
     butlo: { zone: 'a', at: { at: 'banVe', d: [0.45, 0, -0.05] } },
     sotrac: { zone: 'a', at: 'sotrac' },
     vobut1: { zone: 'a', at: { at: 'banVe', d: [-0.12, 0, 0.14] }, scale: 1.75, hidden: true },

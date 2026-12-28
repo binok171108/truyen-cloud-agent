@@ -6,7 +6,7 @@ const DINH = { d3: [-0.075, 0], d4: [-0.075, -0.075], d5: [-0.075, -0.15], d6: [
 const dong = (n) => { const [x, y] = DINH[n], k = 1.15; return [['put', 'bua', { at: 'banchu', d: [x * k, y * k - 0.115, 0.2] }, [0, 90, 0], 130, 0], ['delay', 150, ['put', 'bua', { at: 'banchu', d: [x * k, y * k - 0.115, 0.105] }, [0, 90, 0], 90, 0]], ['delay', 230, ['show', `banchu/${n}`]], ['delay', 240, ['emit', 'sparkle', { at: 'banchu', d: [x * k, y * k, 0.06] }, { n: 5 }]], ['delay', 330, ['put', 'bua', { at: 'banchu', d: [0.36, -0.1, 0.1] }, [0, 90, 0], 200, 0]]]; };
 const noi = (n) => [['show', `bangchu/${n}`], ['size', `bangchu/${n}`, 1, 320, 0.1], ['emit', 'sparkle', { at: `bangchu/${n}`, d: [0, 0, 0.06] }, { n: 6 }]];
 export const CHAPTER_SCRIPT = {
-  n: 9, id: 'phatminh-ch09', v: 2, icon: '📖', title: 'Chữ nổi: đọc bằng đầu ngón tay',
+  n: 9, id: 'phatminh-ch09', v: 3, icon: '📖', title: 'Chữ nổi: đọc bằng đầu ngón tay',
   lesson: 'Mỗi người có một cách riêng để đọc, để chơi, để học. Hãy hỏi bạn cần gì, lắng nghe và cùng chia sẻ với nhau nhé!',
   cast: [['louisbe', 'Louis', 0.86], ['bolouis', 'Bố của Louis', 1.16], ['louis', 'Louis Braille', 1.0], ['pignier', 'Thầy hiệu trưởng', 1.16], ['may', 'Mây', 0.92]],
   props: {
@@ -38,7 +38,7 @@ export const CHAPTER_SCRIPT = {
           do: [['walk', 'gautruc', [A - 0.55, 0.25], [A - 0.3, 3], 2.4], ['delay', 1900, ['hold', 'gautruc', 'so']], ['delay', 2000, ['pose', 'gautruc', 'holdShow', [A - 0.3, 3], true]], ['face', 'com', [A + 0.1, 1.2]], ['face', 'doozie', [A + 0.5, 1.4]]] },
         { voice: 'com', speaker: 'Cốm', text: 'Để Cốm thử xem nào. Phẳng lì thật! Thế những bạn không nhìn thấy thì đọc sách bằng cách nào nhỉ?',
           focus: { target: [A + 0.35, 0.8, -0.5], yaw: 1, pitch: 6, dist: 4.2, fov: 41 },
-          do: [['hold', 'gautruc', 'so'], ['walk', 'com', [A + 0.22, -1.6], 'sachphang', 1.6, 'reachTouch'], ['delay', 2400, ['pose', 'com', 'gasp', [A + 0.3, 3], true]]] },
+          do: [['hold', 'gautruc', 'so'], ['walk', 'com', [A + 0.22, -1.67], 'sachphang', 1.6, 'reachTouch'], ['delay', 2400, ['pose', 'com', 'gasp', [A + 0.3, 3], true]]] },
         { voice: 'doozie', speaker: 'Doozie', text: 'Phải có thứ gì nổi lên thì ngón tay mới nhận ra được chứ! Sách bách khoa kể về một cậu bé đã nghĩ ra cách ấy khi mới mười lăm tuổi.',
           focus: { target: [A + 0.45, 0.8, -0.5], yaw: 1, pitch: 6, dist: 4.3, fov: 41 },
           do: [['hold', 'gautruc', 'so'], ['hold', 'doozie', 'bachkhoa'], ['pose', 'doozie', 'holdShow', [A + 1.6, 3], true], ['face', 'com', [A + 1.0, 1.2]]] },

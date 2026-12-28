@@ -11,10 +11,9 @@ const ke = (k) => ({ at: 'banMay', d: [-0.72 + 0.48 * k, 0.06, -0.02] }), tam = 
 const MAY = ['mayxe', 'mayday', 'mayman', 'maymong'], TAM = [0.26, -0.72, 0.72, -0.22];
 const BAM = (k) => ({ at: `maygach/p${k}`, size: 74, do: [['move', `maygach/p${k}`, [0, 0, -0.012], 110], ['glow', `maygach/p${k}`, 0.9, 120], ['emit', 'notes', { at: 'maygach', d: [0, 0.45, 0.1] }, { n: 3 }], ['delay', 170, ['move', `maygach/p${k}`, [0, 0, 0], 150, [0, 0, -0.012]]], ['delay', 420, ['glow', `maygach/p${k}`, 0, 300, 0.9]]] });
 export const CHAPTER_SCRIPT = {
-  n: 40, id: 'phatminh-ch40', v: 3, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
+  n: 40, id: 'phatminh-ch40', v: 4, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
   lesson: 'Điện thoại giúp ta gọi cho người ở xa. Còn người ngồi ngay bên cạnh thì mình cất máy đi, nhìn nhau và trò chuyện nhé!',
   cast: [['bo', 'Bố của Cốm', 1.28], ['cooper', 'Chú Cooper', 1.15], ['engel', 'Chú Engel', 1.13], ['co', 'Cô qua đường', 1.1]],
-  calls: { tayBo: ({ cast }) => tayBo(cast) },   // tay Bố có khớp, xem cuối file
   props: {
     dtbo: { zone: 'a', at: { at: 'banAn', d: [0.62, 0.03, -0.2] }, rot: [-80, 0, 0], model: 'maymong', scale: 0.8, hold: { offset: [0, 0.03, 0.17], euler: [-28, 180, 0] } },
     ro: { zone: 'a', at: { at: 'banAn', d: [0.98, 0, 0.13] } },
@@ -34,7 +33,6 @@ export const CHAPTER_SCRIPT = {
     { id: 's1', title: 'Bữa cơm và chiếc điện thoại', zone: 'a', light: 'golden',
       camera: { target: [A + 0.1, 1.1, -0.8], yaw: 0, pitch: 7, dist: 6.3, fov: 41 }, close: { target: [A + 0.35, 0.92, -0.8], yaw: 0, pitch: 7, dist: 4.5, fov: 41 },
       startActors: { bo: { x: A + 0.72, z: -1.62, yaw: 0 }, com: { x: A + 1.92, z: -0.5, yaw: -40 }, doozie: { x: A - 1.22, z: -0.48, yaw: 40 }, gautruc: { x: A - 2.0, z: 0.2, yaw: 50 }, sao: { x: A + 2.6, y: 1.65, z: 0.1, yaw: -30 } },
-      setup: [['call', 'tayBo']],
       beats: [
         { voice: 'ke', speaker: 'Dẫn truyện', text: 'Chiều nay, nhà Cốm dọn cơm ngoài vườn. Canh còn bốc khói, ai cũng có mặt đủ rồi, chỉ có bố cứ mải nhìn điện thoại.',
           do: [['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.6, 3]], ['emit', 'steam', 'canh', { ms: 6000, rate: 3, area: [0.08, 0.01, 0.06] }], ['delay', 1500, ['pose', 'com', 'wave', [A + 1.2, 2]]], ['delay', 2600, ['pose', 'doozie', 'inspectGlasses', [A - 0.4, 2]]]] },
@@ -97,7 +95,7 @@ export const CHAPTER_SCRIPT = {
     { id: 's4', title: 'Chiếc điện thoại đi ngủ', zone: 'a', light: 'dusk', travelMs: 5800,
       camera: { target: [A + 0.2, 1.1, -0.6], yaw: 0, pitch: 7, dist: 6.0, fov: 41 }, close: { target: [A + 0.35, 0.94, -0.5], yaw: 0, pitch: 7, dist: 4.5, fov: 41 },
       startActors: { bo: { x: A + 0.6, z: -1.62, yaw: 0 }, com: { x: A + 1.75, z: -0.4, yaw: -30 }, doozie: { x: A - 1.05, z: -0.3, yaw: 40 }, gautruc: { x: A + 0.3, z: 0.25, yaw: 0 }, sao: { x: A + 2.6, y: 1.65, z: 0.1, yaw: -30 } },
-      setup: [['call', 'tayBo'], ['reset', 'dtbo']],
+      setup: [['reset', 'dtbo']],
       beats: [
         { voice: 'gautruc', speaker: 'Gấu Trúc Mơ Màng', text: 'Tôi tỉnh ngủ hẳn rồi! Điện thoại đâu có chân, nó nhờ sóng và những cột cao cơ mà. Bé xóa hai cái chân kỳ cục ấy giúp tôi nhé!',
           focus: { target: [A + 0.3, 0.62, 0.45], yaw: 0, pitch: 6, dist: 2.3, fov: 40, up: 0.07 }, do: [['hold', 'gautruc', 'so'], ['pose', 'gautruc', 'holdShow', [A + 0.3, 3]]],
@@ -118,10 +116,3 @@ export const CHAPTER_SCRIPT = {
       ] },
   ],
 };
-
-// Tay Bố có khuỷu, cổ tay, ngón (mẫu 19 khớp): tư thế và cách cầm đồ nằm ở shared/tay.js, cùng file với truyện Kho Báu Chữ Nghĩa. Chỉ chương này gọi, và file đó bỏ qua mọi bạn không có khớp khuỷu.
-const TAY = globalThis.pc ? import('../shared/tay.js?v=1') : null;
-function tayBo(cast) {
-  if (cast.__tayBo) return; cast.__tayBo = true;
-  TAY.then(({ tay }) => { const step = cast.update; cast.update = (elapsed, dt) => { step(elapsed, dt); tay(Object.values(cast.actors).filter((a) => a.wrap.enabled && a.visible !== false && !a.spec.hover), elapsed, Math.min(dt, .05)); }; });   // ngay sau bước của kit
-}

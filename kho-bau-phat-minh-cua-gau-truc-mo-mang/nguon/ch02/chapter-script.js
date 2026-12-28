@@ -26,7 +26,7 @@ export const CHAPTER_SCRIPT = {
     clearColor: [0.46, 0.79, 0.92],
   },
   cast: [
-    { id: 'com', label: 'Cốm', type: 'glb', url: './models/cast/com.glb?v=3', height: 0.82 },
+    { id: 'com', label: 'Cốm', type: 'glb', url: './models/cast/com.glb?v=4', height: 0.95 },
     { id: 'doozie', label: 'Doozie', type: 'glb', url: './models/cast/doozie.glb?v=3', height: 0.86 },
     { id: 'gautruc', label: 'Gấu Trúc Mơ Màng', type: 'glb', url: './models/cast/gautruc.glb?v=3', height: 0.92 },
     { id: 'demestral', label: 'Ông de Mestral', type: 'glb', url: './models/cast/demestral.glb?v=3', height: 1.12 },

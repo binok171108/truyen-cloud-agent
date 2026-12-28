@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Kho Báu Phát Minh · Chương 35: Đoàn tàu phun khói xình xịch</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%93%92%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=8" />
+  <link rel="modulepreload" href="../shared/stage.js?v=9" />
   <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 35 · Đoàn tàu phun khói xình xịch</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1840"><div class="loader-badge">🚂</div><div class="loader-text">Đang mở chương 35: Đoàn tàu phun khói xình xịch</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1979"><div class="loader-badge">🚂</div><div class="loader-text">Đang mở chương 35: Đoàn tàu phun khói xình xịch</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -25,13 +25,13 @@
       <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
     </footer>
   </div>
-  <script src="../shared/gpu-guard.js?v=8"></script>
+  <script src="../shared/gpu-guard.js?v=9"></script>
   <script src="../vendor/playcanvas.min.js?v=v9"></script>
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/gautruc.glb=shared/models/cast/v2/gautruc.glb,../shared/models/cast/v2/sao.glb=shared/models/cast/v2/sao.glb,../shared/models/props/bachkhoa.glb=shared/models/props/bachkhoa.glb,../shared/models/props/cuctay.glb=shared/models/props/cuctay.glb,../shared/models/props/so.glb=shared/models/props/so.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/george.glb=ch35/models/cast/george.glb,./models/cast/robert.glb=ch35/models/cast/robert.glb,./models/cast/truongtau.glb=ch35/models/cast/truongtau.glb,./models/world.glb=ch35/models/world.glb ./late-props.bin|./models/props/caotoc.glb=ch35/models/props/caotoc.glb,./models/props/dauhoi.glb=ch35/models/props/dauhoi.glb,./models/props/demtu.glb=ch35/models/props/demtu.glb,./models/props/metro.glb=ch35/models/props/metro.glb,./models/props/mohinh.glb=ch35/models/props/mohinh.glb,./models/props/rocket.glb=ch35/models/props/rocket.glb,./models/props/taudau.glb=ch35/models/props/taudau.glb,./models/props/taudien.glb=ch35/models/props/taudien.glb,./models/props/than.glb=ch35/models/props/than.glb,./models/props/thungthan.glb=ch35/models/props/thungthan.glb"></script>
   <script type="module">
-    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=8';
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=9';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.8';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.9';
     import { setup } from '../shared/setup.js';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

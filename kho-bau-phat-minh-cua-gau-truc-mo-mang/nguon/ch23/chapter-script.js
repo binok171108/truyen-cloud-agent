@@ -9,11 +9,11 @@ const nam = (ms) => [1, 2, 3].map((k) => ['put', `tu${k}`, { at: 'banHop', d: [r
 const S = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 const TAM = { nhua: [-0.36, 0.198, 0.0], nhom: [-0.25, 0.198, 0.026], giay: [-0.14, 0.198, 0.05] }, dung = (n) => ({ at: 'banMay', d: TAM[n] });
 export const CHAPTER_SCRIPT = {
-  n: 23, id: 'phatminh-ch23', v: 1, icon: '🥛', title: 'Hộp sữa giữ tươi thật lâu',
+  n: 23, id: 'phatminh-ch23', v: 2, icon: '🥛', title: 'Hộp sữa giữ tươi thật lâu',
   lesson: 'Sữa tiệt trùng chưa mở để ngoài được. Mở nắp rồi thì cất tủ lạnh và uống sớm. Uống xong, gấp dẹp vỏ hộp bỏ vào thùng tái chế nhé!',
   cast: [['erik', 'Chú Erik', 1.15], ['cosua', 'Cô thợ sữa', 1.14]],
   props: {
-    hopsua: { zone: 'a', at: { at: 'banPicnic', d: [0.35, 0.012, 0.1] }, scale: 1.25, hold: { offset: [0, -0.06, 0.2] } },
+    hopsua: { zone: 'a', at: { at: 'banPicnic', d: [0.35, 0.012, 0.1] }, scale: 1.02, hold: { offset: [0, -0.06, 0.2] } },
     lycA: { model: 'lycsua', zone: 'a', at: { at: 'banPicnic', d: [0.24, 0.012, -0.12] }, scale: 1.15, glass: ['glass'] },
     lycB: { model: 'lycsua', zone: 'a', at: { at: 'banPicnic', d: [0.42, 0.012, -0.2] }, scale: 1.15, glass: ['glass'] },
     vohop: { zone: 'a', at: { at: 'banPicnic', d: [-0.05, 0.012, 0.16] }, scale: 1.35, hidden: true },

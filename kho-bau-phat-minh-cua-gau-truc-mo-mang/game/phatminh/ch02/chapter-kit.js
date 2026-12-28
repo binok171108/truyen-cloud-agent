@@ -8,7 +8,7 @@
 //   createPageBook   the notebook page and its erase step (re-exported from engine/phatminh-steps.js)
 //   createStarFx     little star sparkle
 //   createChoreography  runs the script's `do` commands, scene journeys, jumps (previous button / QA) and buttons
-import { installNavWalk } from '../shared/nav-walk.js?v=2';
+import { installNavWalk } from '../shared/nav-walk.js?v=3';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
@@ -46,7 +46,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from '../shared/gpu-watch.js?v=8';
+export { installGpuWatchdog } from '../shared/gpu-watch.js?v=9';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }

@@ -6,12 +6,12 @@ import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
 import { bootMark } from '../engine/phatminh-fixes.js';
 import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js';
-import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=8';
+import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=9';
 import { createPageBook } from '../engine/phatminh-steps.js?v=2';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js?v=7';
-import { createDressing } from './dress.js';
+import { createChoreo } from './choreo.js?v=9';
+import { createDressing } from './dress.js?v=2';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
 const mixN = (a, b, e) => a + (b - a) * e;

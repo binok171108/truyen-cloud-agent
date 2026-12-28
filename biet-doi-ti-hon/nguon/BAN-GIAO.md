@@ -23,3 +23,10 @@ Kiểm tra tự động trên Chromium gồm diễn tiến cảnh và đường 
 `loi/loi-moi.json` lưu toàn bộ thay đổi so với bảng gốc. Chạy `node tools/loi.mjs`, `node tools/voyage.mjs` và `node tools/tts.mjs` theo thứ tự trước khi đóng gói lại. Đối chiếu riêng lần sửa này với bản chơi trước tại `loi/bien-tau.csv`.
 
 Dựng lại học cụ với `blender -b -t 2 --python-exit-code 1 -P tools/blender/anatomy.py` từ thư mục nguồn. Để dựng riêng năm đĩa, thêm `-- namVi`. Dùng Blender 4.3 có NumPy và SciPy. Chương 3 dùng năm đĩa, chương 25 chuyển từ diaThieu sang dia ở cảnh 4. Phông vẽ theo từng khu vực do `shared/atlas.js` tạo.
+
+## Chuyến đi qua ba điểm dừng
+
+- `tools/blender/expedition.py` tạo các GLB mới bằng metaball trong Blender. Chạy từ nguồn bằng `blender -b -t 2 --python-exit-code 1 -P tools/blender/expedition.py`.
+- `tools/voyage.mjs` định vị các đoàn nhân vật, thay đổi đạo cụ qua từng lượt, điều khiển tương tác, đường đi và góc máy. Chương 1 giữ kịch bản riêng.
+- `shared/atlas.js` vẽ cảnh xa và nền di chuyển. `shared/stage.js` điều khiển chuyển động dòng máu, nhung mao, túi khí và các phương tiện. `shared/choreo.js` thực hiện lệnh lên thuyền.
+- `node tools/qa/travel.mjs 02 03 10` để xem các cảnh mẫu trong Chromium. Ảnh có trong `/tmp/travel`. `tools/qa/thu.mjs` thử thao tác thật nếu truyền tham số `02 844x390 tro`. Ở máy cloud có thể cần `node --import ./tools/qa/pwpatch.mjs` trước tên tệp thử.

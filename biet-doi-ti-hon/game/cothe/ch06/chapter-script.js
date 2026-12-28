@@ -2,7 +2,7 @@
 export const CHAPTER_SCRIPT = {
  "n": 6,
  "id": "cothe-ch06",
- "v": 2,
+ "v": 3,
  "icon": "🍚",
  "cast": [
   "lichnho",
@@ -11,268 +11,1088 @@ export const CHAPTER_SCRIPT = {
   "loikhuan"
  ],
  "props": {
-  "object1": {
+  "set0": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -5.88,
+    0.26,
+    -3.296040427683623
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -14
+   ],
+   "hidden": false
+  },
+  "set1": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -5.28,
+    0.43,
+    -4.136040427683623
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set2": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -4.4399999999999995,
+    0.26,
+    -2.7711491761405935
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -7
+   ],
+   "hidden": false
+  },
+  "set3": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -3.8399999999999994,
+    0.43,
+    -3.6111491761405934
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set4": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -3,
+    0.26,
+    -2.392304639475795
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    0
+   ],
+   "hidden": false
+  },
+  "set5": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -2.4,
+    0.43,
+    -3.232304639475795
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set6": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -1.56,
+    0.26,
+    -2.5078147375677498
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    7
+   ],
+   "hidden": false
+  },
+  "set7": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -0.9600000000000001,
+    0.43,
+    -3.3478147375677496
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set8": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -0.1200000000000001,
+    0.26,
+    -3.011480018932824
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    14
+   ],
+   "hidden": false
+  },
+  "set9": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    0.47999999999999987,
+    0.43,
+    -3.8514800189328238
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set10": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -5.05,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    -16,
+    -25
+   ],
+   "hidden": false
+  },
+  "set11": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -6.05,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    -16
+   ],
+   "hidden": false
+  },
+  "set12": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    -0.9500000000000002,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    16,
+    25
+   ],
+   "hidden": false
+  },
+  "set13": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    0.04999999999999982,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    16
+   ],
+   "hidden": false
+  },
+  "set14": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    0.9199999999999999,
+    0.26,
+    -3.296040427683623
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -14
+   ],
+   "hidden": false
+  },
+  "set15": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    1.52,
+    0.43,
+    -4.136040427683623
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set16": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    2.36,
+    0.26,
+    -2.7711491761405935
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -7
+   ],
+   "hidden": false
+  },
+  "set17": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    2.96,
+    0.43,
+    -3.6111491761405934
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set18": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    3.8,
+    0.26,
+    -2.392304639475795
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    0
+   ],
+   "hidden": false
+  },
+  "set19": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    4.3999999999999995,
+    0.43,
+    -3.232304639475795
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set20": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    5.24,
+    0.26,
+    -2.5078147375677498
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    7
+   ],
+   "hidden": false
+  },
+  "set21": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    5.84,
+    0.43,
+    -3.3478147375677496
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set22": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    6.68,
+    0.26,
+    -3.011480018932824
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    14
+   ],
+   "hidden": false
+  },
+  "set23": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    7.279999999999999,
+    0.43,
+    -3.8514800189328238
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set24": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    1.58,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    -16,
+    -25
+   ],
+   "hidden": false
+  },
+  "set25": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    0.75,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    -16
+   ],
+   "hidden": false
+  },
+  "set26": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    6.02,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    16,
+    25
+   ],
+   "hidden": false
+  },
+  "set27": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    6.85,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    16
+   ],
+   "hidden": false
+  },
+  "set28": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    8.52,
+    0.26,
+    -3.296040427683623
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -14
+   ],
+   "hidden": false
+  },
+  "set29": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    9.12,
+    0.43,
+    -4.136040427683623
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set30": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    9.96,
+    0.26,
+    -2.7711491761405935
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    -7
+   ],
+   "hidden": false
+  },
+  "set31": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    10.56,
+    0.43,
+    -3.6111491761405934
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set32": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    11.4,
+    0.26,
+    -2.392304639475795
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    0
+   ],
+   "hidden": false
+  },
+  "set33": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    12,
+    0.43,
+    -3.232304639475795
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set34": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    12.84,
+    0.26,
+    -2.5078147375677498
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    7
+   ],
+   "hidden": false
+  },
+  "set35": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    13.44,
+    0.43,
+    -3.3478147375677496
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set36": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    14.280000000000001,
+    0.26,
+    -3.011480018932824
+   ],
+   "scale": 2.68,
+   "rot": [
+    0,
+    14,
+    14
+   ],
+   "hidden": false
+  },
+  "set37": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    14.88,
+    0.43,
+    -3.8514800189328238
+   ],
+   "scale": 3.21,
+   "rot": [
+    0,
+    -16,
+    18
+   ],
+   "hidden": false
+  },
+  "set38": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    9.010000000000002,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    -16,
+    -25
+   ],
+   "hidden": false
+  },
+  "set39": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    8.350000000000001,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    -16
+   ],
+   "hidden": false
+  },
+  "set40": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    13.79,
+    -0.16,
+    2.27
+   ],
+   "scale": 1.21,
+   "rot": [
+    0,
+    16,
+    25
+   ],
+   "hidden": false
+  },
+  "set41": {
+   "model": "cilia",
+   "zone": "c",
+   "at": [
+    14.45,
+    -0.13,
+    2.52
+   ],
+   "scale": 1.67,
+   "rot": [
+    0,
+    0,
+    16
+   ],
+   "hidden": false
+  },
+  "event1": {
    "model": "comTrang",
    "zone": "a",
    "at": [
-    -12,
-    0.74,
-    -0.61
+    -11.95,
+    0.4,
+    -0.58
    ],
-   "scale": 1.18,
+   "scale": 0.69,
+   "rot": [
+    0,
+    -12,
+    0
+   ],
    "hidden": true
   },
-  "page1": {
-   "model": "trangbay",
+  "support1": {
+   "model": "raft",
    "zone": "a",
    "at": [
-    -12.38,
-    1.48,
-    -0.84
+    -11.96,
+    0.11,
+    -0.63
    ],
-   "scale": 1.2,
+   "scale": 1.51,
+   "rot": [
+    0,
+    0,
+    0
+   ],
    "hidden": true
   },
   "ship1": {
    "model": "tau",
    "zone": "a",
    "at": [
-    -12.38,
-    1.62,
-    -1.4
+    -13.56,
+    1.39,
+    -1.15
    ],
-   "scale": 0.57,
-   "hidden": true
-  },
-  "object2": {
-   "model": "ruot",
-   "zone": "b",
-   "at": [
+   "scale": 1.08,
+   "rot": [
     0,
-    0.74,
-    -0.61
+    0,
+    0
    ],
-   "scale": 1.68,
    "hidden": true
   },
   "ship2": {
    "model": "tau",
    "zone": "b",
    "at": [
-    -0.38,
-    1.62,
-    -1.4
+    -5.5,
+    1.56,
+    -1.28
    ],
-   "scale": 0.57,
-   "hidden": true
-  },
-  "map": {
-   "model": "thanNguoi",
-   "zone": "b",
-   "at": [
+   "scale": 0.91,
+   "rot": [
     0,
-    0.74,
-    -0.94
-   ],
-   "scale": 1.27,
-   "hidden": true
-  },
-  "object3": {
-   "model": "ruot",
-   "zone": "b",
-   "at": [
     0,
-    0.74,
-    -0.61
+    0
    ],
-   "scale": 1.68,
    "hidden": true
   },
-  "ship3": {
-   "model": "tau",
+  "rideCom2": {
+   "model": "pod",
    "zone": "b",
    "at": [
-    -0.38,
-    1.62,
-    -1.4
+    -3.6,
+    0.12,
+    -0.2
    ],
-   "scale": 0.57,
+   "scale": 1.38,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": true,
+   "passenger": "com"
+  },
+  "event2": {
+   "model": "comTrang",
+   "zone": "b",
+   "at": [
+    -2.44,
+    0.38,
+    -0.72
+   ],
+   "scale": 0.86,
+   "rot": [
+    0,
+    0,
+    0
+   ],
    "hidden": true
   },
-  "side3": {
+  "rideCom3": {
+   "model": "pod",
+   "zone": "b",
+   "at": [
+    3.1999999999999997,
+    0.12,
+    -0.2
+   ],
+   "scale": 1.38,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": true,
+   "passenger": "com"
+  },
+  "event3": {
    "model": "chatBo",
    "zone": "b",
    "at": [
-    0.61,
-    0.41,
-    -0.28
+    4.45,
+    0.7,
+    -0.95
    ],
-   "scale": 1.16,
+   "scale": 1.3,
+   "rot": [
+    0,
+    0,
+    0
+   ],
    "hidden": true
   },
-  "object4": {
-   "model": "loikhuan",
+  "reed0": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    3.76,
+    0.19,
+    -1.28
+   ],
+   "scale": 1.15,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": true
+  },
+  "reed1": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    4.45,
+    0.19,
+    -1.28
+   ],
+   "scale": 1.15,
+   "rot": [
+    0,
+    38,
+    0
+   ],
+   "hidden": true
+  },
+  "reed2": {
+   "model": "cilia",
+   "zone": "b",
+   "at": [
+    5.109999999999999,
+    0.19,
+    -1.28
+   ],
+   "scale": 1.15,
+   "rot": [
+    0,
+    76,
+    0
+   ],
+   "hidden": true
+  },
+  "rideCom4": {
+   "model": "pod",
    "zone": "c",
    "at": [
-    12,
-    0.74,
-    -0.61
+    10.8,
+    0.12,
+    -0.2
    ],
-   "scale": 1.68,
-   "hidden": true
-  },
-  "ship4": {
-   "model": "tau",
-   "zone": "c",
-   "at": [
-    11.62,
-    1.62,
-    -1.4
+   "scale": 1.38,
+   "rot": [
+    0,
+    0,
+    0
    ],
-   "scale": 0.57,
-   "hidden": true
+   "hidden": true,
+   "passenger": "com"
   },
-  "side4": {
+  "event4": {
    "model": "mam",
    "zone": "c",
    "at": [
-    12.61,
-    0.41,
-    -0.28
+    11.96,
+    0.38,
+    -0.72
    ],
-   "scale": 0.79,
+   "scale": 0.93,
+   "rot": [
+    0,
+    0,
+    0
+   ],
    "hidden": true
   },
-  "object5": {
+  "event5": {
    "model": "sohon",
    "zone": "a",
    "at": [
-    -12,
-    0.48,
-    -0.62
+    -11.95,
+    0.4,
+    -0.58
    ],
-   "scale": 1.35,
+   "scale": 0.59,
+   "rot": [
+    0,
+    -12,
+    0
+   ],
    "hidden": true
   },
-  "page5": {
-   "model": "trangbay",
+  "support5": {
+   "model": "raft",
    "zone": "a",
    "at": [
-    -12.38,
-    1.48,
-    -0.84
+    -11.96,
+    0.11,
+    -0.63
    ],
-   "scale": 1.2,
+   "scale": 1.51,
+   "rot": [
+    0,
+    0,
+    0
+   ],
    "hidden": true
   },
   "ship5": {
    "model": "tau",
-   "zone": "c",
+   "zone": "a",
    "at": [
-    11.3,
-    1.51,
-    -1.18
+    -9.73,
+    1.8,
+    -1.08
    ],
-   "scale": 0.57,
-   "hidden": true
-  },
-  "hour": {
-   "model": "catgio",
-   "zone": "c",
-   "at": [
-    12,
-    0.61,
-    -0.65
+   "scale": 0.77,
+   "rot": [
+    0,
+    0,
+    0
    ],
-   "scale": 1.6,
-   "hidden": true
-  },
-  "sample": {
-   "model": "loikhuan",
-   "zone": "c",
-   "at": [
-    12,
-    0.69,
-    -0.65
-   ],
-   "scale": 1.42,
    "hidden": true
   }
  },
- "sharedProps": [
-  "comTrang",
-  "trangbay",
-  "tau",
-  "ruot",
-  "thanNguoi",
-  "chatBo",
-  "loikhuan",
-  "mam",
-  "sohon",
-  "catgio"
- ],
  "dress": [],
  "scenes": [
   {
    "zone": "a",
    "title": "Cơm đi đâu rồi?",
    "light": "morning",
-   "travelMs": 4810,
+   "travelMs": 3460,
    "camera": {
     "target": [
-     -12,
-     0.91,
-     -0.6
+     -11.99,
+     0.81,
+     -0.53
     ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
+    "dist": 4.37,
+    "yaw": -7,
+    "pitch": 9,
     "fov": 41
    },
    "close": {
     "target": [
-     -12,
-     0.91,
-     -0.6
+     -11.99,
+     0.81,
+     -0.53
     ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
+    "dist": 4.37,
+    "yaw": -7,
+    "pitch": 9,
     "fov": 41
    },
    "auto": false,
    "startActors": {
     "com": {
-     "x": -13.120000000000001,
-     "z": -0.21,
-     "yaw": 22
+     "x": -12.94,
+     "z": 0.09,
+     "yaw": 44,
+     "y": 0
     },
     "lichnho": {
-     "x": -10.879999999999999,
-     "z": -0.32,
-     "yaw": -22
+     "x": -13.82,
+     "z": -0.52,
+     "yaw": 49,
+     "y": 0
     },
     "sao": {
-     "x": -11.12,
-     "y": 1.27,
-     "z": -0.72,
-     "yaw": -15
-    },
-    "deoem": {
-     "x": -9.94,
-     "z": -0.47,
-     "yaw": -20.6
+     "x": -12.46,
+     "z": -0.58,
+     "yaw": 19,
+     "y": 1.35
     },
     "minh": {
-     "x": -14.07,
-     "z": -0.64,
-     "yaw": 20.7
+     "x": -10.96,
+     "z": -0.08,
+     "yaw": -45,
+     "y": 0
+    },
+    "deoem": {
+     "x": -10.09,
+     "z": -0.78,
+     "yaw": -45,
+     "y": 0
     }
    },
    "setup": [
     [
+     "hide",
+     "event1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
+    ],
+    [
+     "hide",
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
+    ],
+    [
      "show",
-     "object1"
+     "event1"
+    ],
+    [
+     "show",
+     "support1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hold",
+     "minh",
+     "event1",
+     {
+      "offset": [
+       0,
+       0.025,
+       0.263
+      ]
+     }
     ]
    ],
    "cham": [
@@ -281,7 +1101,7 @@ export const CHAPTER_SCRIPT = {
      "at": "minh",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -290,7 +1110,7 @@ export const CHAPTER_SCRIPT = {
      "at": "deoem",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -309,55 +1129,12 @@ export const CHAPTER_SCRIPT = {
      "goc": "t1.l1",
      "do": [
       [
-       "pose",
+       "face",
        "com",
-       "gasp",
        [
-        -12,
-        2
-       ],
-       true
-      ],
-      [
-       "emit",
-       "sparkle",
-       [
-        -12,
-        0.74,
-        -0.61
-       ],
-       {
-        "n": 16,
-        "area": [
-         0.37,
-         0.29,
-         0.13
-        ]
-       }
-      ],
-      [
-       "put",
-       "page1",
-       [
-        -14.2,
-        1.9,
-        -1
-       ],
-       null,
-       0,
-       0
-      ],
-      [
-       "put",
-       "page1",
-       [
-        -12.27,
-        1.45,
-        -0.68
-       ],
-       null,
-       1430,
-       0.32
+        -11,
+        -0.04
+       ]
       ]
      ]
     },
@@ -365,44 +1142,22 @@ export const CHAPTER_SCRIPT = {
      "goc": "t1.l2",
      "do": [
       [
-       "pose",
-       "lichnho",
-       "wave",
-       [
-        -12,
-        2
-       ],
-       true
-      ],
-      [
-       "turn",
-       "object1",
-       [
-        0,
-        -15,
-        0
-       ],
-       880,
-       [
-        0,
-        6,
-        0
-       ]
-      ],
-      [
-       "hide",
-       "page1"
+       "glow",
+       "event1",
+       0.37,
+       550,
+       0
       ]
      ],
      "focus": {
       "target": [
-       -12,
-       0.81,
-       -0.58
+       -11.92,
+       0.71,
+       -0.53
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.45,
+      "yaw": 10,
+      "pitch": 10,
       "fov": 41
      }
     },
@@ -414,43 +1169,35 @@ export const CHAPTER_SCRIPT = {
        "deoem",
        "gasp",
        [
-        -12,
-        2
+        -12.64,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object1",
+       "walk",
+       "com",
        [
-        0,
-        0,
-        0
+        -12.56,
+        0.21
        ],
-       580,
        [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object1",
-       0.37,
-       550,
-       0
+        -11,
+        1.8
+       ],
+       1.38,
+       "pointAt"
       ]
      ],
      "focus": {
       "target": [
-       -10.887599999999999,
-       0.84,
-       -0.54
+       -10.7203,
+       0.72,
+       -0.88
       ],
-      "dist": 3.69,
-      "yaw": 6,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -460,39 +1207,14 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "minh",
-       "cheer",
+       "wave",
        [
-        -12,
-        2
+        -12.64,
+        0.86
        ],
        true
-      ],
-      [
-       "fly",
-       "sao",
-       [
-        -12.72,
-        1.31,
-        -0.63
-       ],
-       [
-        -12,
-        2
-       ],
-       0.85
       ]
-     ],
-     "focus": {
-      "target": [
-       -13.1178,
-       0.84,
-       -0.54
-      ],
-      "dist": 3.69,
-      "yaw": -6,
-      "pitch": 5,
-      "fov": 41
-     }
+     ]
     },
     {
      "goc": "t1.l5",
@@ -500,23 +1222,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "cheer",
+       "wave",
        [
-        -12,
-        2
+        -11.01,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       -12,
-       0.81,
-       -0.58
+       -12.6298,
+       0.72,
+       -0.010000000000000009
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": -9,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -526,23 +1248,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "deoem",
-       "cheer",
+       "wave",
        [
-        -12,
-        2
+        -12.64,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       -10.887599999999999,
-       0.84,
-       -0.54
+       -10.7203,
+       0.72,
+       -0.88
       ],
-      "dist": 3.69,
-      "yaw": 6,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -552,119 +1274,237 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "minh",
-       "wave",
+       "pointAt",
        [
-        -12,
-        2
+        -12.64,
+        0.86
        ],
        true
       ],
       [
-       "put",
-       "ship1",
-       [
-        -12.25,
-        1.2,
-        -0.74
-       ],
-       null,
-       0,
-       0
+       "show",
+       "ship1"
       ],
       [
        "put",
        "ship1",
        [
-        -8.42,
-        1.76,
-        -1.04
+        -8.25,
+        1.06,
+        -0.77
        ],
        null,
-       1950,
-       0.68
-      ]
-     ],
-     "focus": {
-      "target": [
-       -13.1178,
-       0.84,
-       -0.54
+       2380,
+       0.39
       ],
-      "dist": 3.69,
-      "yaw": -6,
-      "pitch": 5,
-      "fov": 41
-     }
+      [
+       "fly",
+       "sao",
+       [
+        -9.86,
+        1.31,
+        -0.46
+       ],
+       [
+        -9,
+        1
+       ],
+       2
+      ]
+     ]
     }
-   ]
-  },
-  {
-   "zone": "b",
-   "title": "Đường hầm rất dài",
-   "light": "day",
-   "travelMs": 4810,
-   "camera": {
-    "target": [
-     0,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "close": {
-    "target": [
-     0,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "auto": false,
-   "startActors": {
-    "com": {
-     "x": -1.12,
-     "z": -0.21,
-     "yaw": 22
-    },
-    "lichnho": {
-     "x": 1.12,
-     "z": -0.32,
-     "yaw": -22
-    },
-    "sao": {
-     "x": 0.88,
-     "y": 1.27,
-     "z": -0.72,
-     "yaw": -15
-    },
-    "deoem": {
-     "x": 2.06,
-     "z": -0.47,
-     "yaw": -20.6
-    }
-   },
-   "setup": [
+   ],
+   "leave": [
     [
      "hide",
-     "object1"
+     "event1"
     ],
     [
      "hide",
-     "page1"
+     "support1"
     ],
     [
      "hide",
      "ship1"
     ],
     [
-     "show",
-     "object2"
+     "hide",
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
+    ]
+   ]
+  },
+  {
+   "zone": "b",
+   "title": "Đường hầm rất dài",
+   "light": "day",
+   "travelMs": 3460,
+   "camera": {
+    "target": [
+     -2.98,
+     0.86,
+     -0.53
+    ],
+    "dist": 4.32,
+    "yaw": 8,
+    "pitch": 9,
+    "fov": 41
+   },
+   "close": {
+    "target": [
+     -2.98,
+     0.86,
+     -0.53
+    ],
+    "dist": 4.32,
+    "yaw": 8,
+    "pitch": 9,
+    "fov": 41
+   },
+   "auto": false,
+   "startActors": {
+    "com": {
+     "x": -4.12,
+     "z": -0.12,
+     "yaw": 48,
+     "y": 0
+    },
+    "lichnho": {
+     "x": -4.98,
+     "z": -0.72,
+     "yaw": 56,
+     "y": 0
+    },
+    "sao": {
+     "x": -2.86,
+     "z": -0.76,
+     "yaw": -24,
+     "y": 1.22
+    },
+    "deoem": {
+     "x": -1.34,
+     "z": 0.02,
+     "yaw": -55,
+     "y": 0
+    },
+    "loikhuan": {
+     "x": -0.45999999999999996,
+     "z": -0.64,
+     "yaw": -55,
+     "y": 0
+    }
+   },
+   "setup": [
+    [
+     "hide",
+     "event1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
+    ],
+    [
+     "hide",
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
     ],
     [
      "show",
@@ -672,25 +1512,16 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "show",
-     "map"
+     "rideCom2"
     ],
     [
-     "size",
-     "object2",
-     0.22023809523809523,
-     0
+     "board",
+     "com",
+     "rideCom2"
     ],
     [
-     "put",
-     "object2",
-     [
-      0,
-      0.6699999999999999,
-      -0.68
-     ],
-     null,
-     0,
-     0
+     "show",
+     "event2"
     ]
    ],
    "cham": [
@@ -699,7 +1530,7 @@ export const CHAPTER_SCRIPT = {
      "at": "lichnho",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -708,7 +1539,7 @@ export const CHAPTER_SCRIPT = {
      "at": "deoem",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -717,7 +1548,7 @@ export const CHAPTER_SCRIPT = {
      "at": "com",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     }
@@ -727,39 +1558,24 @@ export const CHAPTER_SCRIPT = {
      "goc": "t2.l1",
      "do": [
       [
-       "pose",
-       "com",
-       "wave",
-       [
-        0,
-        2
-       ],
-       true
-      ],
-      [
-       "emit",
-       "sparkle",
-       [
-        0,
-        0.74,
-        -0.61
-       ],
-       {
-        "n": 16,
-        "area": [
-         0.37,
-         0.29,
-         0.13
-        ]
-       }
-      ],
-      [
        "put",
        "ship2",
        [
-        -1.52,
-        1.49,
-        -1.6
+        -4.76,
+        1.57,
+        -1.54
+       ],
+       null,
+       1450,
+       0.34
+      ],
+      [
+       "put",
+       "event2",
+       [
+        -1.51,
+        0.55,
+        -1.12
        ],
        null,
        0,
@@ -767,15 +1583,15 @@ export const CHAPTER_SCRIPT = {
       ],
       [
        "put",
-       "ship2",
+       "event2",
        [
-        -0.38,
-        1.62,
-        -1.4
+        -2.44,
+        0.38,
+        -0.72
        ],
        null,
-       1280,
-       0.26
+       1380,
+       0.47
       ]
      ]
     },
@@ -785,61 +1601,51 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "reachTouch",
+       "holdShow",
        [
-        0,
-        2
+        -3.64,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object2",
+       "walk",
+       "com",
        [
-        0,
-        -15,
-        0
+        -3.83,
+        0.04
        ],
-       880,
        [
-        0,
-        6,
-        0
-       ]
-      ],
-      [
-       "hide",
-       "map"
-      ],
-      [
-       "put",
-       "object2",
-       [
-        0,
-        0.74,
-        -0.61
+        -2.07,
+        1.8
        ],
-       null,
-       430,
-       0
+       1.38,
+       "pointAt"
       ],
       [
-       "size",
-       "object2",
-       1,
-       520,
-       0.22023809523809523
+       "fly",
+       "sao",
+       [
+        -2.39,
+        1.31,
+        -0.76
+       ],
+       [
+        -2.3,
+        2
+       ],
+       1.12
       ]
      ],
      "focus": {
       "target": [
-       0,
-       0.81,
-       -0.58
+       -2.79,
+       0.79,
+       -0.53
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.68,
+      "yaw": 6,
+      "pitch": 21,
       "fov": 41
      }
     },
@@ -851,43 +1657,59 @@ export const CHAPTER_SCRIPT = {
        "deoem",
        "gasp",
        [
-        0,
-        2
+        -3.64,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object2",
+       "put",
+       "ship2",
        [
-        0,
-        0,
-        0
+        -0.20999999999999996,
+        1.63,
+        -1.44
        ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
+       null,
+       1940,
+       0.19
       ],
       [
-       "glow",
-       "object2",
-       0.37,
-       550,
+       "fly",
+       "sao",
+       [
+        -2.08,
+        1.09,
+        -0.67
+       ],
+       [
+        -3,
+        2
+       ],
+       1.34
+      ],
+      [
+       "put",
+       "event2",
+       [
+        -1.96,
+        0.21,
+        -0.79
+       ],
+       null,
+       1210,
        0
       ]
      ],
      "focus": {
       "target": [
-       1.1124,
-       0.84,
-       -0.54
+       -1.8878,
+       0.72,
+       -0.08
       ],
-      "dist": 3.69,
-      "yaw": 6,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -897,10 +1719,10 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "idle",
+       "holdShow",
        [
-        0,
-        2
+        -3.64,
+        0.86
        ],
        true
       ],
@@ -908,15 +1730,49 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        -0.72,
-        1.31,
-        -0.63
+        -1.16,
+        1.56,
+        -0.72
        ],
        [
-        0,
+        -3.3,
         2
        ],
-       0.85
+       1.6
+      ],
+      [
+       "walk",
+       "lichnho",
+       [
+        -4.29,
+        -0.41
+       ],
+       [
+        -2.14,
+        1.8
+       ],
+       1.38,
+       "pointAt"
+      ],
+      [
+       "face",
+       "com",
+       [
+        -2.38,
+        -0.64
+       ]
+      ],
+      [
+       "put",
+       "event2",
+       [
+        -1.98,
+        0.66,
+        -0.87
+       ],
+       null,
+       1160,
+       0.32
       ]
      ]
     },
@@ -926,23 +1782,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "sao",
-       "cheer",
+       "wave",
        [
-        0,
-        2
+        -3.64,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       0,
-       0.81,
-       -0.58
+       -2.9062,
+       1,
+       -0.86
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -952,23 +1808,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "wave",
+       "holdShow",
        [
-        0,
-        2
+        -3.64,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       0.5264,
-       0.83,
-       -0.56
+       -4.326600000000001,
+       0.72,
+       -0.82
       ],
-      "dist": 3.81,
-      "yaw": -4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     }
@@ -976,69 +1832,11 @@ export const CHAPTER_SCRIPT = {
    "leave": [
     [
      "hide",
-     "object1"
-    ]
-   ]
-  },
-  {
-   "zone": "b",
-   "title": "Lông nhung hút chất bổ",
-   "light": "day",
-   "travelMs": 4810,
-   "camera": {
-    "target": [
-     0,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "close": {
-    "target": [
-     0,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "auto": false,
-   "startActors": {
-    "com": {
-     "x": -1.12,
-     "z": -0.21,
-     "yaw": 22
-    },
-    "lichnho": {
-     "x": 1.12,
-     "z": -0.32,
-     "yaw": -22
-    },
-    "sao": {
-     "x": 0.88,
-     "y": 1.27,
-     "z": -0.72,
-     "yaw": -15
-    },
-    "deoem": {
-     "x": 2.06,
-     "z": -0.47,
-     "yaw": -20.6
-    }
-   },
-   "setup": [
-    [
-     "hide",
-     "object1"
+     "event1"
     ],
     [
      "hide",
-     "page1"
+     "support1"
     ],
     [
      "hide",
@@ -1046,7 +1844,130 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "object2"
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
+    ]
+   ]
+  },
+  {
+   "zone": "b",
+   "title": "Lông nhung hút chất bổ",
+   "light": "day",
+   "travelMs": 3460,
+   "camera": {
+    "target": [
+     3.82,
+     0.86,
+     -0.53
+    ],
+    "dist": 3.88,
+    "yaw": -13,
+    "pitch": 10,
+    "fov": 41
+   },
+   "close": {
+    "target": [
+     3.82,
+     0.86,
+     -0.53
+    ],
+    "dist": 3.88,
+    "yaw": -13,
+    "pitch": 10,
+    "fov": 41
+   },
+   "auto": false,
+   "startActors": {
+    "com": {
+     "x": 3.09,
+     "z": 0.25,
+     "yaw": 48,
+     "y": 0
+    },
+    "lichnho": {
+     "x": 2.09,
+     "z": -0.49,
+     "yaw": 56,
+     "y": 0
+    },
+    "sao": {
+     "x": 3.33,
+     "z": -0.76,
+     "yaw": -24,
+     "y": 1.22
+    },
+    "deoem": {
+     "x": 5.46,
+     "z": 0.02,
+     "yaw": -55,
+     "y": 0
+    },
+    "loikhuan": {
+     "x": 6.34,
+     "z": -0.64,
+     "yaw": -55,
+     "y": 0
+    }
+   },
+   "setup": [
+    [
+     "hide",
+     "event1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
     ],
     [
      "hide",
@@ -1054,31 +1975,76 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "map"
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
     ],
     [
      "show",
-     "object3"
+     "rideCom3"
+    ],
+    [
+     "board",
+     "com",
+     "rideCom3"
     ],
     [
      "show",
-     "ship3"
+     "event3"
     ],
     [
      "show",
-     "side3"
+     "reed0"
     ],
     [
-     "put",
-     "side3",
-     [
-      -0.67,
-      0.99,
-      -0.29
-     ],
-     null,
-     0,
-     0
+     "show",
+     "reed1"
+    ],
+    [
+     "show",
+     "reed2"
     ]
    ],
    "cham": [
@@ -1087,7 +2053,7 @@ export const CHAPTER_SCRIPT = {
      "at": "lichnho",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -1096,7 +2062,7 @@ export const CHAPTER_SCRIPT = {
      "at": "com",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -1105,7 +2071,7 @@ export const CHAPTER_SCRIPT = {
      "at": "deoem",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     }
@@ -1113,59 +2079,7 @@ export const CHAPTER_SCRIPT = {
    "beats": [
     {
      "goc": "t3.l1",
-     "do": [
-      [
-       "pose",
-       "com",
-       "cheer",
-       [
-        0,
-        2
-       ],
-       true
-      ],
-      [
-       "emit",
-       "sparkle",
-       [
-        0,
-        0.74,
-        -0.61
-       ],
-       {
-        "n": 16,
-        "area": [
-         0.37,
-         0.29,
-         0.13
-        ]
-       }
-      ],
-      [
-       "put",
-       "ship3",
-       [
-        -1.52,
-        1.49,
-        -1.6
-       ],
-       null,
-       0,
-       0
-      ],
-      [
-       "put",
-       "ship3",
-       [
-        -0.38,
-        1.62,
-        -1.4
-       ],
-       null,
-       1280,
-       0.26
-      ]
-     ]
+     "do": []
     },
     {
      "goc": "t3.l2",
@@ -1173,38 +2087,65 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "pointAt",
+       "wave",
        [
-        0,
-        2
+        3.1599999999999997,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object3",
+       "walk",
+       "com",
        [
-        0,
-        -15,
-        0
+        3.3699999999999997,
+        0.41
        ],
-       880,
        [
-        0,
-        6,
-        0
-       ]
+        4.7299999999999995,
+        1.8
+       ],
+       1.38,
+       "pointAt"
+      ],
+      [
+       "fly",
+       "sao",
+       [
+        3.67,
+        1.31,
+        -0.76
+       ],
+       [
+        4.5,
+        2
+       ],
+       1.12
+      ],
+      [
+       "walk",
+       "deoem",
+       [
+        5.17,
+        0.21
+       ],
+       [
+        3.4699999999999998,
+        1.8
+       ],
+       1.38,
+       "pointAt"
       ]
      ],
      "focus": {
       "target": [
-       0,
-       0.81,
-       -0.58
+       4.1499999999999995,
+       0.67,
+       -0.53
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.25,
+      "yaw": 19,
+      "pitch": 15,
       "fov": 41
      }
     },
@@ -1214,205 +2155,201 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "cheer",
+       "wave",
        [
-        0,
-        2
+        4.79,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object3",
+       "fly",
+       "sao",
        [
-        0,
-        0,
-        0
+        4.72,
+        1.09,
+        -0.67
        ],
-       580,
        [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object3",
-       0.37,
-       550,
-       0
+        3.8,
+        2
+       ],
+       1.34
       ]
      ],
      "focus": {
       "target": [
-       -0.5264,
-       0.83,
-       -0.56
+       3.3243,
+       0.72,
+       0.15
       ],
-      "dist": 3.81,
-      "yaw": -4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": -9,
+      "pitch": 8,
       "fov": 41
      },
      "interactive": {
-      "hint": "Chạm theo ba khúc quanh của ruột non.",
-      "doneText": "Ruột non cuộn gọn trong bụng.",
-      "focus": {
-       "target": [
-        0,
-        0.78,
-        -0.63
-       ],
-       "dist": 2.76,
-       "yaw": 0,
-       "pitch": 5,
-       "fov": 41
-      },
+      "type": "tap",
+      "hint": "Theo lối ngoằn ngoèo, đưa chất bổ tới rừng nhung mao.",
+      "doneText": "Đã đến trạm hấp thu!",
+      "targets": [
+       {
+        "at": [
+         3.76,
+         0.29,
+         -0.69
+        ],
+        "size": 61,
+        "each": [
+         [
+          "put",
+          "event3",
+          [
+           3.76,
+           0.29,
+           -0.66
+          ],
+          null,
+          470,
+          0.26
+         ],
+         [
+          "glow",
+          "reed0",
+          0.37,
+          550,
+          0
+         ],
+         [
+          "emit",
+          "sparkle",
+          [
+           3.76,
+           0.29,
+           -0.63
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         4.45,
+         0.7,
+         -0.69
+        ],
+        "size": 61,
+        "each": [
+         [
+          "put",
+          "event3",
+          [
+           4.45,
+           0.7,
+           -0.66
+          ],
+          null,
+          470,
+          0.26
+         ],
+         [
+          "glow",
+          "reed1",
+          0.37,
+          550,
+          0
+         ],
+         [
+          "emit",
+          "sparkle",
+          [
+           4.45,
+           0.7,
+           -0.63
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "at": [
+         5.109999999999999,
+         0.32,
+         -0.69
+        ],
+        "size": 61,
+        "each": [
+         [
+          "put",
+          "event3",
+          [
+           5.109999999999999,
+           0.32,
+           -0.66
+          ],
+          null,
+          470,
+          0.26
+         ],
+         [
+          "glow",
+          "reed2",
+          0.37,
+          550,
+          0
+         ],
+         [
+          "emit",
+          "sparkle",
+          [
+           5.109999999999999,
+           0.32,
+           -0.63
+          ],
+          {
+           "n": 16,
+           "area": [
+            0.37,
+            0.29,
+            0.13
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      "seq": true,
       "onDone": [
        [
-        "glow",
-        "object3",
-        0.37,
-        550,
-        0
-       ],
-       [
-        "emit",
-        "sparkle",
-        [
-         0,
-         0.74,
-         -0.61
-        ],
-        {
-         "n": 16,
-         "area": [
-          0.37,
-          0.29,
-          0.13
-         ]
-        }
+        "size",
+        "event3",
+        0.18,
+        1500
        ],
        [
         "pose",
         "com",
         "cheer",
         [
-         0,
+         3.8,
          2
         ],
         true
        ]
-      ],
-      "type": "tap",
-      "seq": true,
-      "targets": [
-       {
-        "at": [
-         -0.35279999999999995,
-         1.1062400000000001,
-         -0.34
-        ],
-        "size": 51,
-        "times": 1,
-        "each": [
-         [
-          "emit",
-          "sparkle",
-          [
-           -0.35279999999999995,
-           1.1062400000000001,
-           -0.34
-          ],
-          {
-           "n": 16,
-           "area": [
-            0.37,
-            0.29,
-            0.13
-           ]
-          }
-         ],
-         [
-          "glow",
-          "object3",
-          0.37,
-          550,
-          0
-         ]
-        ]
-       },
-       {
-        "at": [
-         0.35447999999999996,
-         0.78536,
-         -0.34
-        ],
-        "size": 51,
-        "times": 1,
-        "each": [
-         [
-          "emit",
-          "sparkle",
-          [
-           0.35447999999999996,
-           0.78536,
-           -0.34
-          ],
-          {
-           "n": 16,
-           "area": [
-            0.37,
-            0.29,
-            0.13
-           ]
-          }
-         ],
-         [
-          "glow",
-          "object3",
-          0.37,
-          550,
-          0
-         ]
-        ]
-       },
-       {
-        "at": [
-         -0.3024,
-         0.4208,
-         -0.34
-        ],
-        "size": 51,
-        "times": 1,
-        "each": [
-         [
-          "emit",
-          "sparkle",
-          [
-           -0.3024,
-           0.4208,
-           -0.34
-          ],
-          {
-           "n": 16,
-           "area": [
-            0.37,
-            0.29,
-            0.13
-           ]
-          }
-         ],
-         [
-          "glow",
-          "object3",
-          0.37,
-          550,
-          0
-         ]
-        ]
-       }
       ]
      }
     },
@@ -1424,8 +2361,8 @@ export const CHAPTER_SCRIPT = {
        "deoem",
        "gasp",
        [
-        0,
-        2
+        3.1599999999999997,
+        0.86
        ],
        true
       ],
@@ -1433,28 +2370,58 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        -0.72,
-        1.31,
-        -0.63
+        5.64,
+        1.56,
+        -0.72
        ],
        [
-        0,
+        3.5,
         2
        ],
-       0.85
-      ]
-     ],
-     "focus": {
-      "target": [
-       1.1124,
-       0.84,
-       -0.54
+       1.6
       ],
-      "dist": 3.69,
-      "yaw": 6,
-      "pitch": 5,
-      "fov": 41
-     }
+      [
+       "walk",
+       "lichnho",
+       [
+        2.51,
+        -0.41
+       ],
+       [
+        4.66,
+        1.8
+       ],
+       1.38,
+       "pointAt"
+      ],
+      [
+       "face",
+       "com",
+       [
+        4.42,
+        -0.64
+       ]
+      ],
+      [
+       "size",
+       "event3",
+       1,
+       300,
+       0.18
+      ],
+      [
+       "put",
+       "event3",
+       [
+        4.45,
+        0.78,
+        -0.87
+       ],
+       null,
+       500,
+       0
+      ]
+     ]
     },
     {
      "goc": "t3.l5",
@@ -1462,23 +2429,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "lichnho",
-       "wave",
+       "pointAt",
        [
-        0,
-        2
+        3.1599999999999997,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       0,
-       0.81,
-       -0.58
+       2.6543,
+       0.72,
+       -0.59
       ],
-      "dist": 3.31,
-      "yaw": 4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -1488,23 +2455,23 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "sao",
-       "cheer",
+       "wave",
        [
-        0,
-        2
+        3.1599999999999997,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       0.41359999999999997,
-       0.83,
-       -0.56
+       3.4851,
+       1,
+       -0.86
       ],
-      "dist": 3.81,
-      "yaw": -4,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     }
@@ -1512,74 +2479,11 @@ export const CHAPTER_SCRIPT = {
    "leave": [
     [
      "hide",
-     "object2"
-    ]
-   ]
-  },
-  {
-   "zone": "c",
-   "title": "Gặp Bé Lợi Khuẩn",
-   "light": "day",
-   "travelMs": 4810,
-   "camera": {
-    "target": [
-     12,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "close": {
-    "target": [
-     12,
-     0.91,
-     -0.6
-    ],
-    "dist": 4.31,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "auto": false,
-   "startActors": {
-    "com": {
-     "x": 10.879999999999999,
-     "z": -0.21,
-     "yaw": 22
-    },
-    "lichnho": {
-     "x": 13.120000000000001,
-     "z": -0.32,
-     "yaw": -22
-    },
-    "sao": {
-     "x": 12.88,
-     "y": 1.27,
-     "z": -0.72,
-     "yaw": -15
-    },
-    "deoem": {
-     "x": 14.06,
-     "z": -0.47,
-     "yaw": -20.6
-    },
-    "loikhuan": {
-     "x": 9.93,
-     "z": -0.64,
-     "yaw": 20.7
-    }
-   },
-   "setup": [
-    [
-     "hide",
-     "object1"
+     "event1"
     ],
     [
      "hide",
-     "page1"
+     "support1"
     ],
     [
      "hide",
@@ -1587,7 +2491,130 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "object2"
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
+    ]
+   ]
+  },
+  {
+   "zone": "c",
+   "title": "Gặp Bé Lợi Khuẩn",
+   "light": "day",
+   "travelMs": 3460,
+   "camera": {
+    "target": [
+     11.42,
+     0.86,
+     -0.53
+    ],
+    "dist": 4.83,
+    "yaw": 9,
+    "pitch": 6,
+    "fov": 41
+   },
+   "close": {
+    "target": [
+     11.42,
+     0.86,
+     -0.53
+    ],
+    "dist": 4.83,
+    "yaw": 9,
+    "pitch": 6,
+    "fov": 41
+   },
+   "auto": false,
+   "startActors": {
+    "com": {
+     "x": 10.02,
+     "z": -0.28,
+     "yaw": 48,
+     "y": 0
+    },
+    "lichnho": {
+     "x": 9.17,
+     "z": 0.14,
+     "yaw": 56,
+     "y": 0
+    },
+    "sao": {
+     "x": 12.540000000000001,
+     "z": -0.76,
+     "yaw": -24,
+     "y": 1.22
+    },
+    "deoem": {
+     "x": 13.06,
+     "z": 0.02,
+     "yaw": -55,
+     "y": 0
+    },
+    "loikhuan": {
+     "x": 13.940000000000001,
+     "z": -0.64,
+     "yaw": -55,
+     "y": 0
+    }
+   },
+   "setup": [
+    [
+     "hide",
+     "event1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
     ],
     [
      "hide",
@@ -1595,27 +2622,64 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "map"
+     "rideCom2"
     ],
     [
      "hide",
-     "object3"
+     "event2"
     ],
     [
      "hide",
-     "ship3"
+     "rideCom3"
     ],
     [
      "hide",
-     "side3"
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
     ],
     [
      "show",
-     "object4"
+     "rideCom4"
+    ],
+    [
+     "board",
+     "com",
+     "rideCom4"
     ],
     [
      "show",
-     "ship4"
+     "event4"
     ]
    ],
    "cham": [
@@ -1624,7 +2688,7 @@ export const CHAPTER_SCRIPT = {
      "at": "loikhuan",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -1633,7 +2697,7 @@ export const CHAPTER_SCRIPT = {
      "at": "deoem",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -1642,7 +2706,7 @@ export const CHAPTER_SCRIPT = {
      "at": "lichnho",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     }
@@ -1652,39 +2716,12 @@ export const CHAPTER_SCRIPT = {
      "goc": "t4.l1",
      "do": [
       [
-       "pose",
-       "com",
-       "pointAt",
-       [
-        12,
-        2
-       ],
-       true
-      ],
-      [
-       "emit",
-       "sparkle",
-       [
-        12,
-        0.74,
-        -0.61
-       ],
-       {
-        "n": 16,
-        "area": [
-         0.37,
-         0.29,
-         0.13
-        ]
-       }
-      ],
-      [
        "put",
-       "ship4",
+       "event4",
        [
-        10.48,
-        1.49,
-        -1.6
+        12.89,
+        0.55,
+        -1.12
        ],
        null,
        0,
@@ -1692,15 +2729,15 @@ export const CHAPTER_SCRIPT = {
       ],
       [
        "put",
-       "ship4",
+       "event4",
        [
-        11.62,
-        1.62,
-        -1.4
+        11.96,
+        0.38,
+        -0.72
        ],
        null,
-       1280,
-       0.26
+       1380,
+       0.47
       ]
      ]
     },
@@ -1710,49 +2747,51 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "loikhuan",
-       "cheer",
+       "wave",
        [
-        12,
-        2
+        10.76,
+        0.86
        ],
        true
       ],
       [
-       "turn",
-       "object4",
+       "walk",
+       "com",
        [
-        0,
-        -15,
-        0
+        10.790000000000001,
+        0.04
        ],
-       880,
        [
-        0,
-        6,
-        0
-       ]
+        12.33,
+        1.8
+       ],
+       1.38,
+       "pointAt"
       ],
       [
-       "show",
-       "side4"
-      ],
-      [
-       "glow",
-       "side4",
-       0.37,
-       550,
-       0
+       "fly",
+       "sao",
+       [
+        12.01,
+        1.31,
+        -0.76
+       ],
+       [
+        12.1,
+        2
+       ],
+       1.12
       ]
      ],
      "focus": {
       "target": [
-       10.8822,
-       0.84,
-       -0.54
+       11.75,
+       0.75,
+       -0.53
       ],
-      "dist": 3.69,
-      "yaw": -6,
-      "pitch": 5,
+      "dist": 3.61,
+      "yaw": -9,
+      "pitch": 13,
       "fov": 41
      }
     },
@@ -1764,68 +2803,8 @@ export const CHAPTER_SCRIPT = {
        "sao",
        "gasp",
        [
-        12,
-        2
-       ],
-       true
-      ],
-      [
-       "turn",
-       "object4",
-       [
-        0,
-        0,
-        0
-       ],
-       580,
-       [
-        0,
-        -15,
-        0
-       ]
-      ],
-      [
-       "glow",
-       "object4",
-       0.37,
-       550,
-       0
-      ],
-      [
-       "put",
-       "side4",
-       [
-        12.42,
-        1.03,
-        -0.22
-       ],
-       null,
-       1100,
-       0.24
-      ]
-     ],
-     "focus": {
-      "target": [
-       12.4136,
-       0.83,
-       -0.56
-      ],
-      "dist": 3.81,
-      "yaw": -4,
-      "pitch": 5,
-      "fov": 41
-     }
-    },
-    {
-     "goc": "t4.l4",
-     "do": [
-      [
-       "pose",
-       "lichnho",
-       "wave",
-       [
-        12,
-        2
+        10.76,
+        0.86
        ],
        true
       ],
@@ -1833,29 +2812,38 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        11.28,
-        1.31,
-        -0.63
+        12.32,
+        1.09,
+        -0.67
        ],
        [
-        12,
+        11.4,
         2
        ],
-       0.85
+       1.34
       ],
       [
-       "put",
-       "side4",
+       "pose",
+       "loikhuan",
+       "wave",
        [
-        11.48,
-        0.39,
-        -0.35
+        11.4,
+        1
        ],
-       null,
-       880,
-       0.21
+       true
       ]
      ],
+     "focus": {
+      "target": [
+       12.1638,
+       1,
+       -0.86
+      ],
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
+      "fov": 41
+     },
      "interactive": {
       "type": "pick",
       "hint": "Bé Lợi Khuẩn thích món nào?",
@@ -1867,18 +2855,11 @@ export const CHAPTER_SCRIPT = {
       "doneText": "Rau xanh!",
       "onDone": [
        [
-        "glow",
-        "object4",
-        0.37,
-        550,
-        0
-       ],
-       [
         "pose",
         "com",
         "cheer",
         [
-         12,
+         11.4,
          2
         ],
         true
@@ -1887,28 +2868,91 @@ export const CHAPTER_SCRIPT = {
      }
     },
     {
+     "goc": "t4.l4",
+     "do": [
+      [
+       "pose",
+       "lichnho",
+       "holdShow",
+       [
+        10.76,
+        0.86
+       ],
+       true
+      ],
+      [
+       "fly",
+       "sao",
+       [
+        13.24,
+        1.56,
+        -0.72
+       ],
+       [
+        11.1,
+        2
+       ],
+       1.6
+      ],
+      [
+       "walk",
+       "lichnho",
+       [
+        10.11,
+        -0.41
+       ],
+       [
+        12.26,
+        1.8
+       ],
+       1.38,
+       "pointAt"
+      ],
+      [
+       "face",
+       "com",
+       [
+        12.02,
+        -0.64
+       ]
+      ],
+      [
+       "put",
+       "event4",
+       [
+        12.42,
+        0.66,
+        -0.87
+       ],
+       null,
+       1160,
+       0.32
+      ]
+     ]
+    },
+    {
      "goc": "t4.l5",
      "do": [
       [
        "pose",
        "loikhuan",
-       "cheer",
+       "wave",
        [
-        12,
-        2
+        10.76,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       10.8822,
-       0.84,
-       -0.54
+       13.1018,
+       0.72,
+       -0.74
       ],
-      "dist": 3.69,
-      "yaw": -6,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -1920,21 +2964,21 @@ export const CHAPTER_SCRIPT = {
        "deoem",
        "gasp",
        [
-        12,
-        2
+        10.76,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       13.112400000000001,
-       0.84,
-       -0.54
+       12.5122,
+       0.72,
+       -0.08
       ],
-      "dist": 3.69,
-      "yaw": 6,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -1944,102 +2988,38 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "loikhuan",
-       "cheer",
+       "wave",
        [
-        12,
-        2
+        10.76,
+        0.86
        ],
        true
-      ]
-     ],
-     "focus": {
-      "target": [
-       10.8822,
-       0.84,
-       -0.54
       ],
-      "dist": 3.69,
-      "yaw": -6,
-      "pitch": 5,
-      "fov": 41
-     }
+      [
+       "walk",
+       "com",
+       [
+        11.74,
+        0.43
+       ],
+       [
+        13.23,
+        1.8
+       ],
+       1.38,
+       "pointAt"
+      ]
+     ]
     }
    ],
    "leave": [
     [
      "hide",
-     "object3"
+     "event1"
     ],
     [
      "hide",
-     "side3"
-    ]
-   ]
-  },
-  {
-   "zone": "c",
-   "title": "Bạn mới lên tàu",
-   "light": "golden",
-   "travelMs": 4900,
-   "camera": {
-    "target": [
-     12,
-     0.89,
-     -0.64
-    ],
-    "dist": 4.32,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "close": {
-    "target": [
-     12,
-     0.89,
-     -0.64
-    ],
-    "dist": 4.32,
-    "yaw": 0,
-    "pitch": 5,
-    "fov": 41
-   },
-   "auto": false,
-   "startActors": {
-    "com": {
-     "x": 10.879999999999999,
-     "z": -0.21,
-     "yaw": 22
-    },
-    "lichnho": {
-     "x": 13.120000000000001,
-     "z": -0.32,
-     "yaw": -22
-    },
-    "sao": {
-     "x": 12.88,
-     "y": 1.27,
-     "z": -0.72,
-     "yaw": -15
-    },
-    "deoem": {
-     "x": 14.06,
-     "z": -0.47,
-     "yaw": -20.6
-    },
-    "loikhuan": {
-     "x": 9.93,
-     "z": -0.64,
-     "yaw": 20.7
-    }
-   },
-   "setup": [
-    [
-     "hide",
-     "object1"
-    ],
-    [
-     "hide",
-     "page1"
+     "support1"
     ],
     [
      "hide",
@@ -2047,7 +3027,136 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "object2"
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
+    ]
+   ]
+  },
+  {
+   "zone": "a",
+   "title": "Bạn mới lên tàu",
+   "light": "golden",
+   "travelMs": 5100,
+   "camera": {
+    "target": [
+     -11.99,
+     0.81,
+     -0.53
+    ],
+    "dist": 4.37,
+    "yaw": -7,
+    "pitch": 9,
+    "fov": 41
+   },
+   "close": {
+    "target": [
+     -11.99,
+     0.81,
+     -0.53
+    ],
+    "dist": 4.37,
+    "yaw": -7,
+    "pitch": 9,
+    "fov": 41
+   },
+   "auto": false,
+   "startActors": {
+    "com": {
+     "x": -12.94,
+     "z": 0.09,
+     "yaw": 44,
+     "y": 0
+    },
+    "lichnho": {
+     "x": -13.82,
+     "z": -0.52,
+     "yaw": 49,
+     "y": 0
+    },
+    "sao": {
+     "x": -12.46,
+     "z": -0.58,
+     "yaw": 19,
+     "y": 1.35
+    },
+    "minh": {
+     "x": -10.96,
+     "z": -0.08,
+     "yaw": -45,
+     "y": 0
+    },
+    "loikhuan": {
+     "x": -10.09,
+     "z": -0.78,
+     "yaw": -45,
+     "y": 0
+    },
+    "deoem": {
+     "x": -9.28,
+     "z": -0.08,
+     "yaw": -45,
+     "y": 0
+    }
+   },
+   "setup": [
+    [
+     "hide",
+     "event1"
+    ],
+    [
+     "hide",
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
     ],
     [
      "hide",
@@ -2055,39 +3164,75 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "map"
+     "rideCom2"
     ],
     [
      "hide",
-     "object3"
+     "event2"
     ],
     [
      "hide",
-     "ship3"
+     "rideCom3"
     ],
     [
      "hide",
-     "side3"
+     "event3"
     ],
     [
      "hide",
-     "object4"
+     "reed0"
     ],
     [
      "hide",
-     "ship4"
+     "reed1"
     ],
     [
      "hide",
-     "side4"
+     "reed2"
     ],
     [
-     "show",
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
      "ship5"
     ],
     [
      "show",
-     "sample"
+     "event5"
+    ],
+    [
+     "show",
+     "support5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hold",
+     "com",
+     "event5",
+     {
+      "offset": [
+       0,
+       0.025,
+       0.263
+      ]
+     }
     ]
    ],
    "cham": [
@@ -2096,7 +3241,7 @@ export const CHAPTER_SCRIPT = {
      "at": "loikhuan",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -2105,7 +3250,7 @@ export const CHAPTER_SCRIPT = {
      "at": "com",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     },
@@ -2114,7 +3259,7 @@ export const CHAPTER_SCRIPT = {
      "at": "deoem",
      "d": [
       0,
-      0.5,
+      0.55,
       0
      ]
     }
@@ -2124,287 +3269,64 @@ export const CHAPTER_SCRIPT = {
      "goc": "t5.l1",
      "do": [
       [
-       "pose",
-       "com",
-       "gasp",
-       [
-        12,
-        2
-       ],
-       true
-      ],
-      [
-       "glow",
-       "sample",
-       0.37,
-       550,
-       0
+       "show",
+       "ship5"
       ],
       [
        "put",
        "ship5",
        [
-        11.5,
-        1.57,
-        -1.14
+        -13.52,
+        0.31,
+        -1.07
        ],
        null,
-       0,
-       0
+       1770,
+       0.17
       ]
-     ],
-     "focus": {
-      "target": [
-       12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.35,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
-     }
+     ]
     },
     {
      "goc": "t5.l2",
      "do": [
       [
        "pose",
-       "com",
-       "pointAt",
+       "loikhuan",
+       "wave",
        [
-        12,
-        2
+        -12.64,
+        0.86
        ],
        true
       ],
       [
-       "glow",
-       "sample",
-       0.37,
-       550,
-       0
+       "face",
+       "com",
+       [
+        -11,
+        0
+       ]
       ]
      ],
      "focus": {
       "target": [
-       12,
-       0.94,
-       -0.64
+       -11.92,
+       0.71,
+       -0.53
       ],
-      "dist": 4.35,
-      "yaw": 0,
-      "pitch": 5,
+      "dist": 3.45,
+      "yaw": 10,
+      "pitch": 10,
       "fov": 41
      }
     },
     {
      "goc": "t5.l3",
-     "do": [
-      [
-       "pose",
-       "com",
-       "pointAt",
-       [
-        12,
-        2
-       ],
-       true
-      ],
-      [
-       "glow",
-       "sample",
-       0.37,
-       550,
-       0
-      ],
-      [
-       "hide",
-       "sample"
-      ],
-      [
-       "show",
-       "hour"
-      ],
-      [
-       "turn",
-       "hour",
-       [
-        0,
-        0,
-        180
-       ],
-       590
-      ],
-      [
-       "call",
-       "exit",
-       2
-      ]
-     ],
-     "focus": {
-      "target": [
-       12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.35,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
-     }
+     "do": []
     },
     {
      "goc": "t5.l4",
-     "do": [
-      [
-       "appear",
-       "com",
-       [
-        -13.120000000000001,
-        0,
-        -0.21
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "appear",
-       "lichnho",
-       [
-        -10.879999999999999,
-        0,
-        -0.32
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "appear",
-       "sao",
-       [
-        -11.12,
-        1.27,
-        -0.72
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "appear",
-       "deoem",
-       [
-        -9.94,
-        0,
-        -0.47
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "appear",
-       "minh",
-       [
-        -14.07,
-        0,
-        -0.64
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "appear",
-       "loikhuan",
-       [
-        -9.03,
-        0,
-        -0.47
-       ],
-       [
-        -12,
-        3
-       ]
-      ],
-      [
-       "hide",
-       "hour"
-      ],
-      [
-       "hide",
-       "ship5"
-      ],
-      [
-       "show",
-       "object5"
-      ],
-      [
-       "light",
-       "golden",
-       550
-      ],
-      [
-       "emit",
-       "sparkle",
-       [
-        -12,
-        0.92,
-        -0.67
-       ],
-       {
-        "n": 16,
-        "area": [
-         0.37,
-         0.29,
-         0.13
-        ]
-       }
-      ],
-      [
-       "pose",
-       "lichnho",
-       "cheer",
-       [
-        -12,
-        2
-       ],
-       true
-      ],
-      [
-       "fly",
-       "sao",
-       [
-        -12.72,
-        1.31,
-        -0.63
-       ],
-       [
-        -12,
-        2
-       ],
-       0.85
-      ]
-     ],
-     "focus": {
-      "target": [
-       -12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
-     }
+     "do": []
     },
     {
      "goc": "t5.l5",
@@ -2414,21 +3336,21 @@ export const CHAPTER_SCRIPT = {
        "deoem",
        "gasp",
        [
-        -12,
-        2
+        -12.64,
+        0.86
        ],
        true
       ]
      ],
      "focus": {
       "target": [
-       -12,
-       0.94,
-       -0.64
+       -10.1776,
+       0.72,
+       -0.18
       ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": 7,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -2438,23 +3360,47 @@ export const CHAPTER_SCRIPT = {
       [
        "pose",
        "com",
-       "cheer",
+       "wave",
        [
-        -12,
-        2
+        -11.01,
+        0.86
        ],
        true
+      ],
+      [
+       "glow",
+       "event5",
+       0.37,
+       550,
+       0
+      ],
+      [
+       "emit",
+       "sparkle",
+       [
+        -11.96,
+        0.65,
+        -0.63
+       ],
+       {
+        "n": 16,
+        "area": [
+         0.37,
+         0.29,
+         0.13
+        ]
+       }
       ]
      ],
      "focus": {
       "target": [
-       -12,
-       0.94,
-       -0.64
+       -12.6298,
+       0.72,
+       -0.010000000000000009
       ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
+      "dist": 3.17,
+      "yaw": -9,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -2462,68 +3408,29 @@ export const CHAPTER_SCRIPT = {
      "goc": "t5.l7",
      "do": [
       [
-       "pose",
-       "com",
-       "holdShow",
+       "emit",
+       "star",
        [
-        -12,
-        2
+        -11.9,
+        1.14,
+        -0.63
        ],
-       true
-      ],
-      [
-       "put",
-       "page5",
-       [
-        -12,
-        0.95,
-        -0.61
-       ],
-       null,
-       0,
-       0
-      ],
-      [
-       "put",
-       "page5",
-       [
-        -9.4,
-        1.96,
-        -1.18
-       ],
-       null,
-       2160,
-       0.43
+       {
+        "n": 22,
+        "area": [
+         1.3,
+         0.36,
+         0.2
+        ]
+       }
       ]
-     ],
-     "focus": {
-      "target": [
-       -12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
-     }
+     ]
     },
     {
-     "text": "Mấy câu hỏi nhỏ nào!",
+     "text": "Đến lượt bé phá án!",
      "do": [],
      "interactive": {
       "type": "quiz"
-     },
-     "focus": {
-      "target": [
-       -12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
      }
     },
     {
@@ -2553,50 +3460,93 @@ export const CHAPTER_SCRIPT = {
        "emit",
        "confetti",
        [
-        -12,
+        -11.88,
         1.66,
-        -0.74
+        -0.63
        ],
        {
         "n": 27
        }
       ]
-     ],
-     "focus": {
-      "target": [
-       -12,
-       0.94,
-       -0.64
-      ],
-      "dist": 4.45,
-      "yaw": 0,
-      "pitch": 5,
-      "fov": 41
-     }
+     ]
     }
    ],
    "leave": [
     [
      "hide",
-     "object4"
+     "event1"
     ],
     [
      "hide",
-     "side4"
+     "support1"
+    ],
+    [
+     "hide",
+     "ship1"
+    ],
+    [
+     "hide",
+     "ship2"
+    ],
+    [
+     "hide",
+     "rideCom2"
+    ],
+    [
+     "hide",
+     "event2"
+    ],
+    [
+     "hide",
+     "rideCom3"
+    ],
+    [
+     "hide",
+     "event3"
+    ],
+    [
+     "hide",
+     "reed0"
+    ],
+    [
+     "hide",
+     "reed1"
+    ],
+    [
+     "hide",
+     "reed2"
+    ],
+    [
+     "hide",
+     "rideCom4"
+    ],
+    [
+     "hide",
+     "event4"
+    ],
+    [
+     "hide",
+     "event5"
+    ],
+    [
+     "hide",
+     "support5"
+    ],
+    [
+     "hide",
+     "ship5"
     ]
    ]
   }
+ ],
+ "sharedProps": [
+  "cilia",
+  "comTrang",
+  "raft",
+  "tau",
+  "pod",
+  "chatBo",
+  "mam",
+  "sohon"
  ]
 }
-
-CHAPTER_SCRIPT.calls={exit({world,now,run},beat){
- if(now)return
- const ms=4950
- run(['put','ship5',[-12,.49,-.8],null,ms,.58])
- world.camera.relight('golden@a',ms)
- world.tween(ms,t=>{
-  if(window.__story.getSceneIdx()!==4||window.__story.getBeatIdx()!==beat)return
-  const p=world.props.ship5.getPosition()
-  world.camera.focus({target:[p.x,1.03+Math.sin(t*Math.PI)*.48,-.7],yaw:0,pitch:5,dist:4.45+1.42*Math.sin(t*Math.PI),fov:41},true)
- })
-}}

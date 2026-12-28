@@ -84,6 +84,7 @@ export function createChoreo({ app, world, cast, script }) {
       case 'stop': world.fx.stop(a[0]); break;
       case 'light': { const k = `${a[0]}@${script.scenes[curScene].zone}`; if (now) world.lighting.apply(k); else world.camera.relight(k, a[1] ?? 2400); break; }
       case 'appear': setVisible(a[0], true); cast.setActorImmediate(a[0], { x: a[1][0], y: a[1][1], z: a[1][2], yaw: xz(a[2]) ? Math.atan2(xz(a[2])[0] - a[1][0], xz(a[2])[1] - a[1][2]) * 180 / Math.PI : 0, pose: 'idle' }); if (!now) world.starFx(a[1]); break;   // somebody pops up in a burst of stars: ['appear', id, [x,y,z], face?]
+      case 'board': {const e=free(a[1]), seat=cast.actors[a[0]].wrap; e.reparent(seat);e.setLocalPosition(0,-.095,.025);e.enabled=true; break;}
       case 'attach': { const e = free(a[0]), n = nodeOf(a[1]); if (!e || !n) break; e.enabled = true; e.__touched = true; e.__anim = null; unfade(e); e.reparent(n); const k = n.getScale().y || 1; e.setLocalPosition(...(a[2] || [0, 0, 0])); e.setLocalEulerAngles(...(a[3] || [0, 0, 0])); e.setLocalScale(1 / k, 1 / k, 1 / k); break; }   // ['attach', prop, 'other/joint', [x,y,z] in the joint's space, rot?]: rides along until put, hop, hold or reset
       case 'hop': hop(a[0], a[1], a[2] || 3, a[3] || 1200, a[4], now, a[5]); break;       // ['hop', prop, place, hops, ms, rot?, height?]
       case 'fx': if (!now) { world.starFx(a[0]); } break;

@@ -1,18 +1,4 @@
 const openers=[null,null,'banChai','dia','banh','lon','comTrang','mam','keo','tim','baLo','phoi','mu','may','xuong','bong','mi','may','loa','sungBo','may','hop','the','coc','may','dia','quy','nhiet','nuoc','dia','lich'];
-const locator={5:[.06,0,.32],6:[0,-.07,.37],7:[0,-.066,.44],8:[-.04,.035,.34],9:[.018,.148,.28],11:[0,.152,.43],16:[0,-.01,.48],20:[0,.105,.56],21:[0,.475,.36]};
- const extras={
-  2:['keo','banChai'],3:[null,'tao'],4:['banh','banh'],5:['bot','nuoc'],6:['chatBo','mam'],
-  7:['tauNau','mam'],8:['loc','loc'],9:[null,'dongHo'],10:[null,'mam'],11:['tuiKhi','bot'],
-  12:[null,'mu'],13:['viKhuan','loikhuan'],14:['nao','mam'],15:[null,'bong'],16:['nuoc','nuoc'],
-  17:['may','dongHo'],18:['bong','loa'],19:['bot','nuoc'],20:['bong','bong'],21:['hop','hop'],
-  22:['the','tim'],23:['mat','quy'],24:['may','dongHo'],25:[null,null],26:['bot','bot'],
-  27:['nuoc','virus'],28:[null,'nuoc'],29:['loikhuan','saoNgu'],30:['dongHo','banChai']
- };
-const coords={
- 4:[[-.075,.08]],6:[[-.21,.218],[.211,.027],[-.18,-.19]],8:[[-.08,-.145]],14:[[-.217,-.146],[.208,.149]],
- 16:[[-.216,.09],[.216,.09]],20:[[0,.233],[0,0],[0,-.233]],21:[[-.14,0],[.14,0]],23:[[0,-.24],[0,0],[0,.24]],
- 25:[[0,-.16],[-.17,0],[.16,0],[0,.16]],30:[[0,-.05]]
-};
 import fs from 'node:fs'
 const read=p=>JSON.parse(fs.readFileSync('loi/'+p+'.json'))
 const index=read('muc-luc-cu'),titles=read('doi-tieu-de'),roles=Object.fromEntries(Object.values(read('doi-vai')))
@@ -30,152 +16,332 @@ for(let n=2;n<=30;n++){
  const guests=[...new Set([1,2,3,4,5].flatMap(speakers))]
  if(n===27)guests.push('ba')
  const cast=['lichnho',...guests.map(v=>newIds.includes(v)?[v,roles[v],.73,{shared:true}]:v)]
- const props={},scenes=[]
- const prop=(id,model,zone,at,scale=1)=>{props[id]={model,zone,at,scale,hidden:true}}
- const zs=n==30?'aabcc':n===28?'abbbc':n===4?'abbba':'abbca'
- const models=n===3?['namVi','nuoc','namVi','luoi','sohon']:n===25?['diaThieu','diaThieu','diaThieu','dia','sohon']:[openers[n],a,b,c,n==30?'denmam':'sohon']
- for(let t=1;t<=5;t++){
-  const zone=zs[t-1],x={a:-12,b:0,c:12}[zone],focus='object'+t
-  const actors={com:{x:x-1.12,z:-.21,yaw:22},lichnho:{x:x+1.12,z:-.32,yaw:-22},sao:{x:x+.88,y:1.27,z:-.72,yaw:-15}}
-  const visitors=guests.filter(g=>n===27&&g==='ba'&&t===1||n===13&&g==='nut'&&t===2||speakers(t).includes(g)||g==='minh'&&(zone==='a'||n===30)||g!=='minh'&&speakers(2).includes(g)&&t===3)
-  visitors.forEach((g,i)=>{let d=[2.06,-2.07,2.97,-2.97][i];actors[g]={x:x+d,z:-.47-.17*(i%2),yaw:-d*10}})
-  const dist=visitors.length>2?5.04:4.31, camera=cam(x,.91,dist,-.6)
-  const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n==24?'dusk':t===5?'golden':t==1?'morning':'day',travelMs:t===5&&zone==='a'?6400:4810,camera,close:camera,auto:false,startActors:actors,setup:[],cham:[],beats:[]}
-  if(t>1)sc.leave=[hide('object'+(t-1)),hide('side'+(t-1))].filter(c=>props[c[1]])
-  scenes.push(sc)
-  for(const id in props)sc.setup.push(hide(id))
-  const mid=[x,.74,-.61]
-  prop(focus,models[t-1],zone,t===5?[x,.48,-.62]:mid,t===5?1.35:t===1?(n===3?1.56:1.18):1.68)
-  sc.setup.push(show(focus))
-  const hits=new Set()
-  for(const k of keys.filter(k=>k.startsWith('t'+t+'.c'))){
-   const id=L.chu[k][0],who=actors[id]&&!hits.has(id)?id:[focus,'com','lichnho','sao',...visitors].find(g=>!hits.has(g))
-   hits.add(who);sc.cham.push({goc:k,at:who,d:[0,who===focus?.13:who==='sao'?.24:.5,0]})
+ const props={},scenes=[],S={n,id:'cothe-'+dir,v:3,icon,cast,props,dress:[],scenes}
+ const add=(key,model,zone,at,scale=1,rot=[0,0,0],hidden=true)=>{props[key]={model,zone,at,scale,rot,hidden};return key}
+ const set=(model,x,y,z,k,rot=[0,0,0])=>add('set'+Object.keys(props).length,model,x<6?'b':'c',[x,y,z],k,rot,false)
+ const theme=({
+  2:'molar molar molar',3:'cilia nuoc cilia',4:'archway tendril archway',5:'bot coral bot',6:'cilia cilia cilia',7:'tauNau cilia tendril',8:'archway crystal coral',9:'archway hongcau archway',10:'hongcau hongcau hongcau',
+  11:'cloudbank tuiKhi coral',12:'cilia archway tieuCau',13:'crystal viKhuan coral',14:'xuong archway xuong',15:'archway crystal archway',16:'nuoc coral tendril',17:'crystal saoNgu cloudbank',18:'coral archway crystal',19:'tendril cilia tendril',20:'crystal archway flame',21:'crystal coral flame',22:'the flame archway',23:'flame crystal archway',24:'cloudbank saoNgu cloudbank',25:'mam tao tendril',26:'bot nuoc bot',27:'virus coral bachcau',28:'tendril nuoc cloudbank',29:'hongcau cilia crystal',30:'tendril cloudbank tendril'
+ })[n].split(' ')
+ // The neighbours of each clearing are visible ahead and behind during the journey.
+ const centres=[-12,-3,3.8,11.4,-12]
+ for(const [j,x] of centres.slice(1,4).entries()){
+  const m=theme[j]
+  for(let h=-2;h<=2;h++){
+   let q=x+h*1.44,y=.26+.24*Math.sin(h*2+n),z=-2.93+.56*Math.cos(h+n)
+   if(m==='molar'){set(m,q,.45+.15*Math.cos(h),z,2.41,[0,h*9,h*4]);if(h%2===0)set(m,q+.56,2.77,z-.49,2.14,[0,0,180-h*5])}
+   else if(m==='cilia'){set(m,q,.26,z,2.68,[0,14,h*7]);set(m,q+.6,.43,z-.84,3.21,[0,-16,18])}
+   else if(m==='archway'){if(Math.abs(h)===2)set(m,q,.89,z,3.98,[0,h*12,0]);else if(!h)set(m,q+.4,.72,-3.43,3.14)}
+   else if(m==='hongcau'||m==='virus'||m==='bachcau'||m==='saoNgu'||m==='bot'||m==='nuoc'||m==='tuiKhi'){
+    set(m,q,.97+.77*Math.sin(h*3.7+n),z,1.3+.47*Math.cos(h),[h*24,h*11,22*h])
+   }else if(m==='xuong')set(m,q,1.37,z,4.86,[0,0,55+h*9])
+   else if(m==='cloudbank')set(m,q,1.65+.46*Math.sin(n+h),z,2.54,[0,0,4*h])
+   else if(m==='the')set(m,q,.4,z,1.9,[0,37,h*13])
+   else set(m,q,.19+.27*Math.abs(h),z,1.57+.81*Math.abs(h),[0,18*h,-h*9])
   }
+  const front=({2:'molar',3:'cilia',6:'cilia',7:'tendril',8:'crystal',9:'hongcau',10:'hongcau',11:'cloudbank',12:'cilia',14:'xuong',17:'crystal',19:'tendril',21:'crystal',22:'the',24:'cloudbank',25:'mam',26:'bot',30:'tendril'})[n]||'coral'
+  for(let h of [-1,1]){
+   set(front,x+h*(2.05+.17*j),-.16,2.27,1.21,[0,h*16,25*h])
+   set(front,x+h*3.05,-.13,2.52,1.67,[0,0,16*h])
+  }
+ }
+ // A guest stays on the same side of the trail throughout the crossing.
+ const local=guests.filter(id=>id!=='minh'&&id!=='ba'&&[2,3,4].some(t=>speakers(t).includes(id)))
+ const walk=(id,x,z,tx)=>['walk',id,[x,z],[tx,1.8],1.38,'pointAt']
+ const phase=(id,to,ms=580)=>['turn',id,[0,0,to],ms]
+ const jump=(id,to,h=.26)=>['hop',id,to,2,1080,null,h]
+ const pulse=id=>[['size',id,1.16,210,1],['delay',212,['size',id,1,320,1.16]]]
+ for(let t=1;t<=5;t++){
+  const j=t-2,x=centres[t-1],inside=t>1&&t<5,zone=inside?(t===4?'c':'b'):'a',way=[1,-1,1][j]||1
+  const at=(u,y,z=-.63)=>[x+u,y,z]
+  const shot=(u,y,d,yaw=0,pitch=7,z=-.53)=>cam(x+u,y,d,z,yaw,pitch)
+  const actors={},actor=(id,dx,z,yaw,y=0)=>actors[id]={x:x+dx,z,yaw,y}
+  if(inside){
+   actor('com',[-1.12,-.71,-1.38][j],[-.12,.25,-.28][j],48)
+   actor('lichnho',[-1.98,-1.71,-2.23][j],[-.72,-.49,.14][j],56)
+   actor('sao',[.14,-.47,1.14][j],-.76,-24,1.22)
+   local.forEach((id,i)=>actor(id,[1.66,2.54,3.38,4.12][i],i%2?-.64:.02,-55))
+  }else{
+   actor('com',-.94,.09,44);actor('lichnho',-1.82,-.52,49);actor('sao',-.46,-.58,19,1.35)
+   const crowd=[...new Set(['minh',...speakers(t),...(n===27&&t===1?['ba']:[])])].filter(a=>guests.includes(a))
+   crowd.forEach((id,i)=>actor(id,[1.04,1.91,2.72,-2.7,3.45][i],i%2?-.78:-.08,-45))
+  }
+  const camera=inside?shot(.02,.86,[4.32,3.88,4.83][j],[8,-13,9][j],[9,10,6][j]):shot(.01,.81,4.37,-7,9)
+  const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n===24?'dusk':t===5?'golden':t===1?'morning':'day',travelMs:t===5?5100:3460,camera,close:camera,auto:false,startActors:actors,setup:[],cham:[],beats:[]}
+  scenes.push(sc)
+  const key='event'+t
+  const make=(k,m,pt,size=1,rot=[0,0,0],visible=true)=>{add(k,m,zone,pt,size,rot);if(visible)sc.setup.push(show(k));return k}
+  const ship='ship'+t
   const beats=sc.beats
   for(const [i,goc] of lines(t).entries()){
-   const [v,,s]=L.chu[goc],who=actors[v]?v:i%2?'lichnho':'com'
-   const cmds=[pose(who,s.includes('?')?'gasp':s.includes('!')?'cheer':['pointAt','idle','holdShow','wave','reachTouch'][(t+i+n)%5],x)]
-   const beat={goc,do:cmds}
-   if(i%3===1)beat.focus=cam(x,.81,3.31,-.58,4)
-   if(i%3===2)beat.focus=cam(x+(actors[who].x-x)*.47,.83,3.81,-.56,-4)
-   if(actors[v]&&Math.abs(actors[v].x-x)>1.9)beat.focus=cam(x+(actors[v].x-x)*.54,.84,3.69,-.54,actors[v].x>x?6:-6)
-   if(i===0)cmds.push(spark(mid))
-   if(i===1&&n!==3)cmds.push(['turn',focus,[0,-15,0],880,[0,6,0]])
-   if(i===2&&n!==3)cmds.push(['turn',focus,[0,0,0],580,[0,-15,0]],glow(focus))
-   if(i%4===3)cmds.push(['fly','sao',[x-.72,1.31,-.63],[x,2],.85])
-   if(i===1&&['tim','phoi','co','daday','tai'].includes(models[t-1])){
-    for(let j=0;j<3;j++)cmds.push(['delay',j*890,['size',focus,1.13,360,1]],['delay',j*890+380,['size',focus,1,380,1.13]])
+   const [speaker,,text]=L.chu[goc],who=actors[speaker]?speaker:null
+   const cmds=[]
+   const beat={goc,do:cmds};beats.push(beat)
+   if(who){
+    const q=actors[who]
+    cmds.push(['pose',who,text.includes('?')?'gasp':text.includes('!')?'wave':i%2?'holdShow':'pointAt',[who==='com'?x+.99:x-.64,.86],true])
+    if(i>1&&i%3!==0)beat.focus=shot((q.x-x)*.67,who==='sao'?1:.72,3.17,who==='com'?-9:7,8,q.z-.1)
    }
-   if(t===3&&n===30&&i===1)cmds.push(...['com','minh','bap','nhim'].filter(id=>actors[id]).map(id=>pose(id,'cheer',x)))
-   beats.push(beat)
+   if(i===1)beat.focus=inside?shot(...[
+    [[.13,.85,4.52,-14,11],[.54,.61,2.98,17,10],[.65,.82,4.13,-19,19]],
+    [[-.27,.74,3.87,15,14],[.43,.77,3.82,-21,12],[.24,.91,4.33,22,13]],
+    [[.21,.79,3.68,6,21],[.35,.67,3.25,19,15],[.35,.75,3.61,-9,13]],
+    [[.15,.72,3.87,-9,8],[.31,.78,4.08,13,23],[.34,.63,3.34,21,7]]
+   ][n%4][j]):shot(.08,.71,3.45,10,10)
   }
-  if(n===27&&t===1)beats[4].do.push(pose('ba','reachTouch',x),glow(focus))
-  if(t==1||t==5){
-   const page='page'+t;prop(page,'trangbay',zone,[x-.38,1.48,-.84],1.2)
-   if(t===1){beats[0].do.push(put(page,[x-2.2,1.9,-1]),put(page,[x-.27,1.45,-.68],1430,.32));beats[1].do.push(hide(page))}
-   else if(n!==30)beats.at(-1).do.push(put(page,[x,.95,-.61]),put(page,[x+2.6,1.96,-1.18],2160,.43))
-   if(n===5&&t===1)for(const i of [-1,1]){const id='can'+(i+1);prop(id,'lon',zone,[x+.39*i,.72,-.63],1.1);sc.setup.push(show(id))}
-  }
-  if(n!==30){
-   const pos=[x-.38,1.62,-1.4],id='ship'+t
-   prop(id,'tau',zone,pos,.57)
-   if(t===1)beats.at(-1).do.push(put(id,[x-.25,1.2,-.74]),put(id,[x+3.58,1.76,-1.04],1950,.68))
-   else {sc.setup.push(show(id));beats[0].do.push(put(id,[x-1.52,1.49,-1.6]),put(id,pos,1280,.26))}
-   if(t===5)beats[1].do.push(hide(id))
-  }
-  if(t===2&&n===11){
-   prop('sacs','tuiKhi',zone,[x+.67,.85,-.35],1.24)
-   beats[4].do.push(show('sacs'),glow('sacs'))
-   sc.leave=sc.leave||[]
-  }
-  if(t===2&&locator[n]){
-   const [dx,dy,r]=locator[n];prop('map',[16,20].includes(n)?'lung':'thanNguoi',zone,[x,.74,-.94],1.27)
-   sc.setup.push(show('map'),['size',focus,r/1.68,0],put(focus,[x+dx,.74+dy,-.68]))
-   beats[1].do.push(hide('map'),put(focus,mid,430),['size',focus,1,520,r/1.68])
-  }
-  if(t===3||t===4){
-   const model=extras[n][t-3]
-   if(model){const side='side'+t;prop(side,model,zone,[x+.61,.41,-.28],.79)
-    if(t===3&&[6,7,8].includes(n)){
-     sc.setup.push(show(side),put(side,[x-.67,.99,-.29]))
-     props[side].scale=1.16
+  const act=(i,...cmds)=>beats[Math.min(i,beats.length-1)].do.push(...cmds)
+  const aim=(i,...a)=>beats[Math.min(i,beats.length-1)].focus=shot(...a)
+  const task=(i,k)=>{const b=beats[Math.min(i,beats.length-1)];b.interactive=k;return k}
+  const pick=()=>task(n===25?0:Math.min(2,beats.length-1),{type:'pick',hint:question,options:n%2?[wrong,right]:[right,wrong],answer:n%2,doneText:right+'!',onDone:[pose('com','cheer',x)]})
+  const tap=(i,hint,doneText,targets,onDone=[],seq=false)=>task(i,{type:'tap',hint,doneText,targets,seq,onDone:[...onDone,pose('com','cheer',x)]})
+  if(!inside){
+   const model=t===5?'sohon':({3:'namVi',9:'dongHo',11:'mam',15:'bong',25:'diaThieu',29:'tao'})[n]||openers[n]
+   const flat=['diaThieu','namVi','dia'].includes(model)
+   make(key,model,at(.05,flat?.54:.4,-.58),t===5?.82:flat?1.53:.96,flat?[-32,0,0]:[0,-12,0])
+   make('support'+t,'raft',at(.04,.11,-.63),flat?2.45:1.51)
+   if(!flat){
+    props[key].scale=t===5?.59:.69
+    sc.setup.push(hide('support'+t),['hold',t===5?'com':n===2?'lichnho':'minh',key,{offset:[0,.025,.263]}])
+   }
+   if(n===5&&t===1)for(let s of [-1,1])make('can'+s,'lon',at(s*.29,.39,-.59),.84)
+   if(t===1){
+    act(0,['face','com',[x+1,-.04]])
+    act(1,glow(key));act(2,walk('com',x-.56,.21,x+1))
+    const last=beats.length-1
+    make(ship,'tau',at(-1.56,1.39,-1.15),1.08,[0,0,0],false)
+    act(last,show(ship),put(ship,at(3.75,1.06,-.77),2380,.39),['fly','sao',at(2.14,1.31,-.46),[x+3,1],2])
+   }else{
+    make(ship,'tau',at(2.27,1.8,-1.08),.77,[0,0,0],false)
+    act(0,show(ship),put(ship,at(-1.52,.31,-1.07),1770,.17))
+    act(1,['face','com',[x+1,0]])
+    act(beats.length-2,glow(key),spark(at(.04,.65)))
+    act(beats.length-1,['emit','star',at(.1,1.14),{n:22,area:[1.3,.36,.2]}])
+    beats.push({text:'Đến lượt bé phá án!',do:[],interactive:{type:'quiz'}},{goc:'ket',do:[pose('com','cheer',x),pose('lichnho','wave',x),['emit','confetti',at(.12,1.66),{n:27}]]})
+   }
+  }else{
+   const pt=at(.56,.38,-.72)
+   const landing=[-1.76,-1.91,-1.73][j]
+   if(t===2&&n!==30||t===4&&n===2){
+    make(ship,'tau',at(-2.5,1.56,-1.28),.91)
+    act(0,put(ship,at(landing,1.57,-1.54),1450,.34))
+    act(2,put(ship,at(2.79,1.63,-1.44),1940,.19))
+   }
+   act(1,walk('com',x-(j===0?.83:j===1?.43:.61),j===1?.41:.04,x+.93),['fly','sao',at(j===1?-.13:.61,1.31,-.76),[x+.7,2],1.12])
+   act(2,['fly','sao',at(.92,1.09,-.67),[x,2],1.34])
+   if(t===3&&local.length&&n!==2)act(1,walk(local[0],x+1.37,.21,x-.33))
+   if(t===4&&n!==2)act(beats.length-1,walk('com',x+.34,.43,x+1.83))
+   if([6,11,21,24,29].includes(n))act(3,['fly','sao',at(1.84,1.56,-.72),[x-.3,2],1.6])
+   if(beats.length>=4)act(3,walk('lichnho',x-1.29,-.41,x+.86),['face','com',[x+.62,-.64]])
+   if(t===4)pick()
+   const focus=(m,size=1.35,point=pt,rot)=>make(key,m,point,size,rot)
+   const hero=()=>act(1,spark(pt))
+   const path=(m,size,base=pt)=>{
+    focus(m,size,base);act(0,put(key,at(1.49,.55,-1.12)),put(key,base,1380,.47))
+    act(3,put(key,at(1.02,.66,-.87),1160,.32))
+   }
+   if([3,5,6,7,9,10,11,16,24,26,28,29].includes(n)&&!(n===3&&t===3)){
+    const ride=make('rideCom'+t,[9,10,29].includes(n)?'hongcau':n===24||n===11?'cloudbank':n===7||n===16?'raft':'pod',at(-.6,.12,-.2),1.38)
+    props[ride].passenger='com';sc.setup.push(['board','com',ride])
+   }
+   if(n===2){
+    const candy=at(.5,.46,-.55)
+    for(const s of [-1,1])make('spire'+t+s,'molar',at(.48+s*.77,.39,-1.46),2.2,[0,-s*14,s*7])
+    focus('keo',t===3?.43:.8,candy)
+    if(t===2){
+     aim(1,.24,.86,4.24,-16,9)
+     act(0,put(key,at(-.16,1.8,-1)),put(key,candy,1230,.32))
+     act(2,jump(key,at(1.13,.15,-.44)))
+     act(4,jump(key,at(2.37,.21,-.48)),walk('com',x+.59,.22,x+2))
+     aim(4,1.11,.62,3.1,-15,12)
+    }else if(t===3){
+     act(0,jump(key,at(1.12,.24,-.48)))
+     act(1,['face','sauranh',[x+.19,1.46]],['hold','sauranh',key,{offset:[0,-.018,.134]}])
+     aim(1,.61,.54,3.07,-8,11,-.09)
+     act(3,['drop','sauranh'],['pose','sauranh','cheer',[x,1],true],spark(at(1.6,.42,0)),jump(key,candy,.46))
+     aim(3,1.14,.49,2.52,-10,7)
+     act(5,jump(key,at(2.3,.16,-.47)))
     }else{
-    beats[1].do.push(show(side),glow(side))
-    beats[2].do.push(put(side,[x+.42,1.03,-.22],1100,.24))
-    beats[3].do.push(put(side,[x-.52,.39,-.35],880,.21))
+     const brush=make('brush','banChai',at(.83,2.48,-.24),2.24,[0,0,25],false)
+     act(1,show(brush),['put',brush,at(.88,.83,-.22),[0,0,-39],1210,.15])
+     aim(1,.71,.75,3.59,-17,14);act(2,['emit','sparkle',candy,{n:26}])
+     task(4,{type:'swipe',at:key,size:184,strokes:5,hint:'Chải vụn kẹo ra khỏi khe răng!',doneText:'Vèo! Kẹo tuột ra rồi!',drive:[['size',key,.1,1]],each:[spark(candy),phase(brush,36,160),['delay',165,['turn',brush,[0,0,-34],170,[0,0,36]]]],onDone:[hide(key),put(brush,at(2.8,2.91,-.52),1130),['leave','sauranh',[x+3.15,.4],2.4],spark(candy)]})
+     aim(4,.43,.7,3.41,0,10)
     }
+   }else if(n===3||n===25){
+    if(t===3||n===25&&t===4){
+     const five=n===3
+     make('tray'+t,'raft',at(.63,.09,-.84),2.22)
+     focus(five?'namVi':'diaThieu',1.76,at(.63,.55,-.83),[-47,0,0])
+     aim(1,.39,.53,3.94,-8,30,-.35)
+     if(five){
+      const points=[[-.31,.132],[0,.132],[.31,.132],[-.161,-.137],[.161,-.137]]
+      tap(1,'Mời quán ăn lên món! Chạm từng đĩa theo đốm sáng.','Nếm đủ năm vị rồi!',points.map(([u,v])=>{let p=at(.63+u*1.76,.61+v*1.2,-.78-v*1.29);return {at:p,size:48,each:[spark(p)]}}),[],true)
+     }else if(t===4){
+      make('full','dia',at(.63,.55,-.83),1.76,[-47,0,0],false)
+      act(1,hide(key),show('full'),spark(at(.5,.92)))
+      aim(4,.48,.64,3.28,0,36)
+      tap(4,'Mời bốn nhóm bạn vào tiệc!','Không còn ghế trống!',[[0,-.16],[-.17,0],[.16,0],[0,.16]].map(([u,v])=>{let p=at(.63+u*1.76,.61+v*1.2,-.78-v*1.29);return {at:p,size:47,each:[spark(p)]}}))
+     }
+    }else if(n===3&&t===2){
+     focus('nuoc',1.03,at(.61,.48,-.59));make('crumb','banh',at(.54,.2,-.51),.65)
+     tap(2,'Chạm cho giọt nước bọt rơi lên bánh.','Miếng bánh mềm rồi!',[{at:key,size:82}],[put(key,at(.54,.15,-.51),580),['size',key,.03,820],['size','crumb',[1.3,.51,1],840],spark(pt)])
+    }else path(n===3?'tao':'mam',1.18)
+   }else if(n===4){
+    make('gate'+t,'archway',at(.64,.65,-1.61),2.62)
+    focus('banh',.83,at(.53,.92,-.71))
+    const lid=make('flap'+t,'mam',at(.36,.37,-.71),1.46,[0,0,42])
+    if(t===2)tap(3,'Khép cửa đường thở để bánh đi đúng đường!','Qua cửa rồi!',[{at:lid,size:104}],[phase(lid,-79),put(key,at(1.12,.05,-1.55),1200,.14),hide(lid)])
+    if(t===3){act(1,put(key,at(.42,.35,-.64),603));act(2,put(key,at(-1.8,2.73,-.72),825,.78),spark(pt))}
+    if(t===4)act(3,phase(lid,-80),put(key,at(1.94,.17,-.93),1740,.18))
+   }else if(n===5){
+    if(t===2){path('bot',1.48);for(let i=0;i<4;i++){const id=make('burp'+i,'bot',at(.16+i*.34,.18,-.9),.63);act(i,put(id,at(i*.42,2.4,-1),1800,.33))}}
+    if(t===3){
+     focus('banh',1.22,at(.68,.36,-.82))
+     for(let s of [-1,1])make('lip'+s,'cilia',at(.68+s*.86,.33,-1.23),1.83,[0,0,90*s])
+     task(2,{type:'slider',hint:'Ép hai vách lại để nhào miếng bánh.',doneText:'Bánh đã nhuyễn!',drive:[['move','lip1',[-.46,0,0]],['move','lip-1',[.46,0,0]],['size',key,[.32,.49,1]]],onDone:[spark(pt),put(key,at(2.34,.13,-.84),1350)]})
+    }
+    if(t===4)path('nuoc',1.11)
+   }else if(n===6){
+    if(t===2){path('comTrang',.86);act(2,put(key,at(1.04,.21,-.79),1210))}
+    if(t===3){
+     focus('chatBo',1.3,at(.65,.7,-.95))
+     const points=[[-.04,.29],[.65,.7],[1.31,.32]]
+     const posts=points.map(([u,v],i)=>make('reed'+i,'cilia',at(u,.19,-1.28),1.15,[0,i*38,0]))
+     tap(2,'Theo lối ngoằn ngoèo, đưa chất bổ tới rừng nhung mao.','Đã đến trạm hấp thu!',points.map(([u,v],i)=>({at:at(u,v,-.69),size:61,each:[put(key,at(u,v,-.66),470,.26),glow(posts[i]),spark(at(u,v))]})),[['size',key,.18,1500]],true)
+     act(3,['size',key,1,300,.18],put(key,at(.65,.78,-.87),500))
+    }
+    if(t===4){path('mam',.93);act(2,['pose','loikhuan','wave',[x,1],true])}
+   }else if(n===7){
+    if(t===2||t===3){
+     focus('tauNau',1.65,at(.74,.16,-.62))
+     if(t===2){
+      const drop=make('drop','nuoc',at(.73,1.04,-.76),.89)
+      tap(2,'Giúp ruột già hút bớt nước trên chuyến tàu nâu.','Đã thu lại giọt nước!',[{at:drop,size:89}],[put(drop,at(.74,.09,-1.57),750),['size',drop,.05,880],spark(pt)])
+     }else act(0,put(key,at(.02,.12,-.61)),put(key,at(.87,.13,-.61),620))
+    }else{focus('tauNau',1.74,at(.91,.16,-.73));make('leaf','mam',at(.06,.29,-.42),.96);act(4,put('leaf',at(.59,.22,-.53),620),put(key,at(3.08,.16,-.73),1804,.13))}
+   }else if(n===8){
+    if(t===2)path('loc',1.23)
+    if(t===3){focus('loc',1.59);make('filter','archway',at(.47,.57,-1.24),2.29);act(2,put(key,at(.55,.4,-1.42),1610))}
+    if(t===4){focus('bile',1.16,at(.64,.37,-.66));tap(3,'Tìm túi mật xanh dưới chân thành!','Mật giúp tiêu hoá chất béo.',[{at:key,size:88}],[glow(key),spark(pt)])}
+   }else if([9,10,29].includes(n)&&!(n===29&&t!==2)&&!(n===10&&t===4)){
+    const cell=at(.64,.24,-.84)
+    focus('hongcau',1.77,cell,[-72,0,0])
+    if(t===2&&n!==10){
+     for(let i=0;i<3;i++)make('ride'+i,'hongcau',at(-1.2-i*.59,.38,-1.16),.84,[-62,0,0],false)
+     tap(2,'Gõ ba nhịp tim, đưa ba xe máu qua cửa van!','Thông đường rồi!',[0,1,2].map(i=>({at:key,size:100,each:[...pulse(key),show('ride'+i),put('ride'+i,at(3,.63,-1.44),1540,.59),spark(cell)]})),[],true)
+    }else if(t===3&&n===10){
+     aim(2,.14,.69,3.89,4,19);make('oxygen','oxy',at(.23,1.03,-.56),1.23)
+     task(2,{type:'drag',hint:'Xếp ôxi lên xe hồng cầu!',doneText:'Giao ngay cho đôi chân!',items:[{prop:'oxygen',to:at(.64,.42,-.8),snap:51,size:65,goalSize:77}],onDone:[spark(cell),put('oxygen',at(2.97,.7,-1.1),1710,.17),put(key,at(2.97,.51,-1.22),1710,.17)]})
+    }else if(n===9&&t===3){
+     for(let i=0;i<4;i++)make('door'+i,'archway',at(-1.81+i*1.47,.62,-1.95),2.45)
+     act(1,put(key,at(1.19,.31,-1.7),890),phase('door2',-12))
+    }else act(1,put(key,at(2.68,.53,-1.41),2200,.38))
+   }else if(n===10){path('mam',1.02)}
+   else if(n===11){
+    if(t===2){focus('tuiKhi',1.57,at(.74,.86,-1.1));make('twig','coral',at(.78,.31,-1.34),2.32);task(4,{type:'slider',hint:'Hít vào, cho chùm túi khí căng lên!','doneText':'Gió về rồi!',drive:[['size',key,1.63,.72]],onDone:[spark(pt)]})}
+    if(t===3){focus('hongcau',1.51,at(.55,.34,-.86),[-64,0,0]);make('air','oxy',at(.09,1.27,-.41),1.2);act(1,put('air',at(.55,.47,-.79),940));act(2,put('air',at(3,.69,-1),1660),put(key,at(3,.56,-1.07),1660))}
+    if(t===4){path('bot',.86);act(4,put(key,at(3.61,2.46,-1.1),1465))}
+   }else if(n===12){
+    if(t===4)path('mu',1.05)
+    else{
+     focus('da',2.71,at(.74,.38,-1.2))
+     if(t===3){
+      make('patch','tieuCau',at(-.08,.63,-.51),1.55)
+      task(2,{type:'drag',hint:'Vá chỗ hở trên bờ da để chặn vết rỉ!',doneText:'Đội thợ vá đã lấp kín khe!',items:[{prop:'patch',to:at(.74,.71,-.83),snap:49,size:81,goalSize:67}],onDone:[glow('patch'),spark(at(.74,.71))]})
+     }
+    }
+   }else if(n===13||n===27){
+    focus(n===27?'virus':'viKhuan',.87,at(.66,.39,-.64))
+    if(t===2){
+     act(0,jump(key,pt));tap(3,n===13?'Chặn kẻ lẻn vào vết trầy!':'Chỉ chỗ virus cho đội tuần tra!','Đã phát hiện!',[{at:key,size:82}],[jump(key,at(2.12,.24,-.95)),spark(pt)])
+    }else{
+     const guard=make('guard'+t,'bachcau',at(2.69,.49,-1.55),1.54)
+     act(t===3?2:3,put(guard,pt,957,.41),['delay',870,hide(key)],['delay',972,spark(pt)])
+    }
+   }else if(n===14){
+    if(t===2){focus('xuong',3.23,at(.57,.42,-1.02),[0,0,-34]);tap(2,'Chạm hai đầu cây cầu xương để tìm lối qua!','Cầu vững lắm!',[[-.26,.45],[1.4,.45]].map(([u,v])=>({at:at(u,v,-.72),size:77,each:[spark(at(u,v))]})),[glow(key)])}
+    if(t===3){focus('mu',1.53,at(.61,.51,-.75));act(1,phase(key,27));act(3,phase(key,0))}
+    if(t===4)path('mam',.96)
+   }else if(n===15){
+    focus('bong',1.14,at(.54,.33,-.84))
+    if(t===3){
+     make('tug','co',at(.63,.2,-1.27),3.1)
+     task(1,{type:'slider',hint:'Kéo cho cơ co lại để nâng quả bóng!',doneText:'Bóng lên rồi!',drive:[['size','tug',[.61,1.65,1]],['move',key,[0,1.03,0]]],onDone:[spark(at(.54,1.36))]})
+    }else act(2,jump(key,at(1.22,.21,-.86),.56))
+   }else if(n===16){
+    if(t===2){
+     focus('nuoc',.84,at(.61,.91,-.82))
+     const ports=[-.26,1.28].map((u,i)=>make('sluice'+i,'archway',at(u,.45,-1.21),1.82))
+     tap(3,'Mở hai cửa lọc để đón giọt nước!','Cả hai bên cùng làm việc!',ports.map((id,i)=>({at:id,size:80,each:[glow(id),put(key,at(i?1.28:-.26,.31,-.76),620,.51)]})),[],true)
+    }else path(t===3?'giot':'nuoc',1.03)
+   }else if(n===17){
+    if(t===2){
+     focus('pupil',2.97,at(.75,.77,-1.56));make('ray','flame',at(.72,.76,-.81),1.2)
+     tap(2,'Dẫn tia sáng qua cửa đồng tử!','Trang truyện hiện ra rồi!',[{at:'ray',size:88}],[put('ray',at(.62,.76,-2.43),960),spark(at(.67,.82)),['light','day',900]])
+    }else if(t===3){focus('the',1.1);act(2,phase(key,28));act(3,phase(key,-27))}
+    else path('cloudbank',.86)
+   }else if(n===18){
+    if(t===2){
+     focus('drum',1.9,at(.79,.78,-.97));make('mount','archway',at(.8,.64,-1.43),2.68)
+     tap(2,'Gõ thật khẽ ba tiếng lên mặt trống.','Rung động đã tới nơi!',[{at:key,times:3,size:114,each:[...pulse(key),spark(pt)]}])
+    }else{focus('loa',1.47);act(1,...pulse(key));if(t===4)act(2,['size',key,.56,1000])}
+   }else if(n===19||n===26){
+    if(t===2)path(n===19?'sungBo':'viKhuan',1.01)
+    if(t===3)path(n===19?'bot':'xaPhong',1.24)
+    if(t===4){
+     focus(n===19?'bot':'viKhuan',1.38)
+     make('clean',n===19?'nuoc':'xaPhong',at(.01,.62,-.38),1.06)
+     task(3,{type:'swipe',at:key,strokes:n===19?3:6,size:173,hint:n===19?'Gạt lớp nhầy để mùi bánh bay qua!':'Chà sáu lượt, cuốn vi khuẩn đi!',doneText:n===19?'Thơm quá!':'Sạch bong rồi!',drive:[['size',key,.25,1]],each:[spark(pt),phase('clean',25,190)],onDone:[put(key,at(3.7,.23,-1.32),1160),put('clean',at(1.26,.16,-.71),1070)]})
+    }
+   }else if([20,21,23].includes(n)){
+    if(t===2){
+     const dots=n===21?[[-.16,.56],[1.1,.76]]:[[-.16,1.02],[.51,.63],[1.12,.33]]
+     const points=dots.map(([u,v],i)=>make('relay'+i,'flame',at(u,v,-.97),.91))
+     focus('puff',.83,at(-.48,1.31,-.86))
+     tap(2,n===21?'Thắp hai đốm sáng để nối đường cho ý tưởng.':'Chuyền tin qua các đèn từ cao xuống thấp!',n===23?'Rụt tay kịp rồi!':'Tín hiệu đến đích!',points.map((id,i)=>({at:id,size:68,each:[glow(id),put(key,at(dots[i][0],dots[i][1]+.23,-.77),420,.15)]})),[],true)
+    }else if(t===3||n===20){
+     path(n===23?'mat':n===21?'hop':'puff',.97)
+     if(n===20)act(3,put(key,at(3.08,.61,-.7),930,.45))
+    }else path(n===23?'coc':'hop',1.2)
+   }else if(n===22){
+    make('desk'+t,'raft',at(.57,.15,-.76),2.57)
+    focus('the',1.09,at(.62,.63,-.92))
+    if(t===3){
+     make('memo','saoNgu',at(-.19,.63,-.26),.51)
+     task(2,{type:'drag',hint:'Giúp Minh cất ngôi sao vào thẻ nhớ.',doneText:'Tìm thấy ngăn của sao rồi!',items:[{prop:'memo',to:at(.62,.63,-.79),snap:53,size:68,goalSize:80}],onDone:[spark(pt),glow(key)]})
+    }else act(2,phase(key,31))
+   }else if(n===24){
+    focus('saoNgu',1.1,at(.65,.79,-.72))
+    make('pillow'+t,'cloudbank',at(.61,.4,-.81),2.16)
+    if(t===2)tap(2,'Chạm nhẹ, đắp chăn mây cho sao!','Sao lim dim rồi…',[{at:key,size:82}],[put(key,at(.62,.61,-.72),1430),phase(key,26,1400)])
+    if(t===3){act(0,['light','day',880]);act(2,jump(key,at(1,.74,-.7)))}
+    if(t===4)act(3,['light','dusk',1020],put(key,at(.63,.56,-.72),1300))
+   }else if(n===28){
+    focus('nuoc',1.21,at(.69,.54,-.73))
+    if(t===3)task(2,{type:'slider',hint:'Đưa giọt mồ hôi bay lên theo gió.',doneText:'Mát hơn rồi!',drive:[['move',key,[.31,1,0]],['size',key,.04]],onDone:[hide(key),spark(at(.9,1.47))]})
+    else act(1,jump(key,at(.79,.27,-.67)))
+   }else if(n===29){
+    if(t===3){
+     for(let i=0;i<3;i++){const id=make('cousin'+i,'loikhuan',at(2.6+i*.41,.16,-.99),.72);act(i,jump(id,at(.01+i*.52,.21,-.71)))}
+    }else path('puff',1.38)
+   }else if(n===30){
+    if(t===2){focus('lich',1.12);tap(1,'Đánh dấu ngày đầu tiên giữ lời hứa!',doneText,[{at:key,size:78}],[glow(key),spark(pt)])}
+    if(t===3){focus('bong',1.04);act(1,jump(key,at(1.4,.19,-.6),.84),pose('com','cheer',x));act(3,jump(key,at(.11,.2,-.48),.61))}
+    if(t===4){focus('sohon',1.06);act(2,glow(key),spark(pt))}
    }
   }
-  if(n===3&&t===3){
-   const plates=[[-.31,.132],[0,.132],[.31,.132],[-.161,-.137],[.161,-.137]]
-   beats[1].interactive={type:'tap',seq:true,hint:'Chạm từng đĩa. Ngọt, mặn, chua, đắng, rồi vị ngọt thịt!',doneText:'Đủ năm vị rồi!',focus:cam(x,.79,2.8,-.61),targets:plates.map(([u,v])=>{const at=[x+u*1.68,.74+v*1.68,-.52];return {at,size:49,times:1,each:[spark(at)]}}),onDone:[pose('com','cheer',x)]}
+  const hits=new Set()
+  for(const goc of keys.filter(k=>k.startsWith('t'+t+'.c'))){
+   const id=L.chu[goc][0],who=[id,'com','lichnho','sao',...Object.keys(actors)].find(g=>actors[g]&&!hits.has(g))
+   if(!who)throw Error(n+' '+goc)
+   hits.add(who);sc.cham.push({goc,at:who,d:[0,who==='sao'?.24:.55,0]})
   }
-  if(n===25&&t===4){
-   prop('empty','diaThieu',zone,mid,1.68)
-   sc.setup.push(hide(focus),show('empty'))
-   beats[1].do.push(hide('empty'),show(focus),spark([x,1.02,-.45]))
-   beats[0].do.push(hide(focus),show('empty'))
-  }
-  if(t===games){
-   const i=t===4?Math.min(4,beats.length-1):2,beat=beats[i]
-   const it=beat.interactive={hint,doneText,focus:cam(x,.78,2.76,-.63),onDone:[glow(focus),spark(mid),pose('com','cheer',x)]}
-   if(['squeeze','expand','evaporate'].includes(mode))Object.assign(it,{type:'slider',drive:[['size',focus,mode==='expand'?1.25:mode==='evaporate'?.15:[.72,1.19,1]]]})
-   else if(['drag','patch','pair'].includes(mode)){
-    prop('piece',{drag:'oxy',patch:'tieuCau',pair:'the'}[mode],zone,[x-.7,.42,-.15],n===12?1.58:n===10?1.26:.63)
-    beat.do.push(show('piece'));Object.assign(it,{type:'drag',items:[{prop:'piece',to:[x,n===12?.968:.76,-.31],snap:50,size:75,goalSize:65}]})
-   }else if(mode==='swipe')Object.assign(it,{type:'swipe',at:focus,strokes:n===19?3:6,size:174,each:[spark(mid),...(n===2?[['turn','side4',[0,0,22],190,[0,0,-24]]]:[])]})
-   else Object.assign(it,{type:'tap',seq:[6,16,20,23].includes(n),targets:(coords[n]||[[0,0]]).map(([u,v])=>({at:[x+u*1.68,.74+v*1.68,-.34],size:coords[n]?.length>1?51:88,times:mode==='pulse'?3:1,each:[spark([x+u*1.68,.74+v*1.68,-.34]),glow(focus)]}))})
-  }
-  if(t===4){
-   const beat=beats[n===25?0:games===4?1:Math.min(3,beats.length-1)],answer=n%2
-   beat.interactive={type:'pick',hint:question,options:answer?[wrong,right]:[right,wrong],answer,doneText:right+'!',onDone:[glow(focus),pose('com','cheer',x)]}
-  }
-  if(t===5)beats.push({text:'Mấy câu hỏi nhỏ nào!',do:[],interactive:{type:'quiz'}},{goc:'ket',do:[pose('com','cheer',x),pose('lichnho','wave',x),['emit','confetti',[x,1.66,-.74],{n:27}]]})
  }
- // Last page in the mouth or digestive tract: the hourglass cues the flight home.
- if(n<=7){
-  const scene=scenes[4],go=scene.beats.findIndex(b=>/Đồng Hồ Cát/i.test(L.chu[b.goc]?.[2]||'')),landing=[]
-  if(go<1)throw Error(nn)
-  scene.zone='c';scene.travelMs=4900
-  for(const [id,v] of Object.entries(scene.startActors)){
-   landing.push(['appear',id,[v.x,v.y||0,v.z],[-12,3]])
-   v.x+=24
-  }
-  if([5,6].includes(n))scene.startActors=structuredClone(scenes[3].startActors)
-  scene.camera=cam(12);scene.close=cam(12)
-  prop('hour','catgio','c',[12,.61,-.65],1.6)
-  prop('sample',n===4?'hong':c,'c',[12,.69,-.65],1.42)
-  props.ship5.zone='c';props.ship5.at=[11.3,1.51,-1.18]
-  scene.setup=scene.setup.filter(k=>k[1]!=='object5');scene.setup.push(show('sample'))
-  for(const h of scene.cham)if(h.at==='object5')h.at='lichnho'
-  for(const [i,beat] of scene.beats.entries()){
-   if(i<=go){
-    beat.focus=cam(12,.94,4.35)
-    beat.do=[pose('com',i?'pointAt':'gasp',12),glow('sample')]
-    if(!i)beat.do.push(put('ship5',[11.5,1.57,-1.14]))
-    if(i===go)beat.do.push(hide('sample'),show('hour'),['turn','hour',[0,0,180],590],['call','exit',go])
-   }else beat.focus=cam(-12,.94,4.45)
-  }
-  scene.beats[go+1].do.unshift(...landing,hide('hour'),hide('ship5'),show('object5'),['light','golden',550],spark([-12,.92,-.67]))
+ const dynamic=Object.keys(props).filter(id=>props[id].hidden)
+ for(const sc of scenes){
+  sc.setup.unshift(...dynamic.map(hide))
+  sc.leave=dynamic.map(hide)
  }
- if(n===30){
-  prop('gift','sohon','c',[12,.53,-.5],1.41)
-  scenes[4].beats[2].do.push(hide('object5'),show('gift'),glow('gift'))
-  scenes[4].beats.at(-1).do.push(['emit','star',[12,1.62,-.25],{n:42,area:[3,.5,.1]}])
- }
- const sharedProps=[...new Set(Object.values(props).map(p=>p.model))]
- fs.writeFileSync(dir+'/chapter-script.js','// '+L.ten+'\nexport const CHAPTER_SCRIPT = '+JSON.stringify({n,id:'cothe-'+dir,v:2,icon,cast,props,sharedProps,dress:[],scenes},null,1)+'\n'+(n<=7?`
-CHAPTER_SCRIPT.calls={exit({world,now,run},beat){
- if(now)return
- const ms=4950
- run(['put','ship5',[-12,.49,-.8],null,ms,.58])
- world.camera.relight('golden@a',ms)
- world.tween(ms,t=>{
-  if(window.__story.getSceneIdx()!==4||window.__story.getBeatIdx()!==beat)return
-  const p=world.props.ship5.getPosition()
-  world.camera.focus({target:[p.x,1.03+Math.sin(t*Math.PI)*.48,-.7],yaw:0,pitch:5,dist:4.45+1.42*Math.sin(t*Math.PI),fov:41},true)
- })
-}}
-` : ''))
+ S.sharedProps=[...new Set(Object.values(props).map(p=>p.model))]
+ fs.writeFileSync(dir+'/chapter-script.js','// '+L.ten+'\nexport const CHAPTER_SCRIPT = '+JSON.stringify(S,null,1)+'\n')
 }

@@ -51,6 +51,7 @@ async function loadWorld(app, root, script, helpers) {
     let node = rc.entity;
     while (node.parent && node.parent !== ent && !/^(Z_|Terrain_World)/.test(node.name)) node = node.parent;
     const name = node.name;
+    if(script.n!==1 && (/^Z_[bc]__/.test(name)||name.startsWith('Z_all__wood')))rc.enabled=false;
     const [zn, prof, tx, lm] = name.startsWith('Z_') ? name.slice(2).split('__') : ['all', 'terrain', 'none', 'no'];
     const glow = prof === 'glow', far = prof === 'distant';
     rc.castShadows = !glow && !far && prof !== 'terrain' && prof !== 'roofo' && tx !== 'dirt';
@@ -256,7 +257,24 @@ export async function buildWorldStage(app, script, helpers = {}) {
   const defs = { ...(script.props || {}) };
   const firstZone = script.scenes[0].zone, first = Object.entries(defs).filter(([, d]) => d.zone === firstZone || d.first).map(([k, d]) => model(d.model || k));
   const W = await loadWorld(app, root, script, helpers);
-  atlas(app,root,script.n);
+  const outdoors=root.children.slice()
+  const landscape=atlas(app,root,script.n)
+  const voyage=root.children.slice(outdoors.length)
+  const hasRoom=voyage.length>3
+  const rides=Object.entries(defs).filter(([,d])=>d.passenger)
+  if(script.n!==1)app.on('prerender',()=>{
+    const cast=window.__story?.cast
+    if(!cast)return
+    for(const [key,d] of rides){
+     const deck=props[key],a=cast.actors[d.passenger]
+     if(!deck.enabled||!a?.wrap.enabled)continue
+     const p=a.wrap.getLocalPosition()
+     if(deck.parent!==a.wrap)deck.reparent(a.wrap)
+     deck.setLocalPosition(0,-.095,.025)
+     deck.setEulerAngles(d.model==='hongcau'?-87:0,d.model==='pod'?-20:0,0)
+     a.wrap.setLocalPosition(p.x,a.curY+.225,p.z)
+    }
+  })
   await Promise.all(first);
   const { SH, LT, J } = W, P = createProps(app, root, SH, LT), { props } = P;
   const pos = (r) => {   // a place: [x,y,z] | 'mark' | 'prop' | 'prop/node' | 'actor' | { at: place, d: [dx,dy,dz] }
@@ -268,6 +286,24 @@ export async function buildWorldStage(app, script, helpers = {}) {
   for (const [k, d] of Object.entries(defs)) {
     const p = pos(d.at); if (!p) console.error('PROP_NO_PLACE', k, d.at);
     P.add(k, model(d.model || k), { pos: p || [0, 0, 0], rot: d.rot, zone: d.zone }, { scale: d.scale || 1, hidden: d.hidden, off: d.off, glass: d.glass });
+  }
+  // Move the background current independently of the interactive objects.
+  const drifting=Object.entries(defs).filter(([id,d])=>id.startsWith('set')&&d.at[2]<-1.9)
+  function currents(time){
+    for(const [id,d] of drifting){
+      const e=props[id],[x,y,z]=d.at,u=time+x*3.23
+      if(d.model==='hongcau'){
+        const dx=((x+time*1.25+6)%24+24)%24-6
+        e.setLocalPosition(dx,y+.22*Math.sin(u*2),z)
+        e.setLocalEulerAngles(32*Math.cos(u),time*34+x*30,d.rot[2])
+      }else if(['nuoc','bot','virus','saoNgu','cloudbank'].includes(d.model)){
+        e.setLocalPosition(x+.21*Math.cos(u*.66),y+.13*Math.sin(u*1.43),z)
+        e.setLocalEulerAngles(d.rot[0],d.rot[1],d.rot[2]+7*Math.cos(u*1.25))
+      }else if(['coral','cilia','tendril','tuiKhi'].includes(d.model)){
+        e.setLocalEulerAngles(d.rot[0],d.rot[1],d.rot[2]+5*Math.sin(time*1.79+x))
+        if(d.model==='tuiKhi'){const k=1+.14*Math.sin(time*2.23);e.setLocalScale(k,k,k)}
+      }
+    }
   }
   const sky = createSky(app, root, J), light = createLight(app, root, W, sky, script.moods || {});
   const camera = createCamera(app, light, { farClip: 420 }), stars = createStarFx(app, root), fx = createEmitters(app, root, { pos, script });
@@ -288,7 +324,13 @@ export async function buildWorldStage(app, script, helpers = {}) {
       for (const w of W.waters) w.update(el);
       for (const t of [...tweens]) { t.t += dt * 1000; const k = Math.min(1, t.t / t.ms); t.fn(k); if (k >= 1) { tweens.delete(t); t.done?.(); } }
       for (const s of spins.values()) { s.cur += (s.dps - s.cur) * Math.min(1, dt * 3); s.e?.rotateLocal(s.axis === 'x' ? s.cur * dt : 0, s.axis === 'y' ? s.cur * dt : 0, s.axis === 'z' ? s.cur * dt : 0); }
-      dressing.update(el); world.onUpdate?.(el, dt); world.chamTick?.(dt);
+      if(script.n!==1){
+       const cam=app.root.findByName('MainCamera')
+       const interior=cam&&cam.getPosition().x>-7.37
+       for(const node of voyage.slice(0,2))node.enabled=Boolean(interior)
+       for(const node of outdoors)if(node.name.startsWith("InstancedFlower_")&&hasRoom)node.enabled=false;else if(node.name==='InstancedGrassCarpet'||node===W.ent||node.name==='TreeBillboardCanopies')node.enabled=!interior&&!hasRoom
+      }
+      currents(el);landscape(el);dressing.update(el); world.onUpdate?.(el, dt); world.chamTick?.(dt);
     },
   };
   const dressing = createDressing(app, root, { script, J, SH, LT, load: (u) => loadContainer(app, u).then(fix), heightFn: (x, z) => world.heightFn(x, z), obstacles: J.obstacles });

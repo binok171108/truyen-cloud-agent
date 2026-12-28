@@ -88,7 +88,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Tàu đậu trên một chiếc răng hàm. Hàng răng trắng nối nhau như một dãy núi."
+   "text": "Tàu lách qua hai vách răng trắng muốt. Bỗng một vụn kẹo nảy tưng, suýt trúng mũi Cốm!"
   },
   {
    "id": "cothe-ch02-t2-l2",
@@ -96,7 +96,7 @@
    "scene": "s2",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Mỗi loại răng làm một việc. Răng cửa phía trước cắt thức ăn, như cái kéo."
+   "text": "Nó trốn qua hàng răng cửa rồi! Mấy bạn ấy cắt thức ăn như kéo, nên vụn kẹo bé tí mới lọt qua."
   },
   {
    "id": "cothe-ch02-t2-l3",
@@ -104,7 +104,7 @@
    "scene": "s2",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Răng nanh nhọn để xé. Răng hàm to ở phía trong để nghiền, như cái cối."
+   "text": "Vèo, qua cả răng nanh chuyên xé thức ăn! Chặn ở răng hàm đi, chỗ đó hay nghiền vụn đồ ăn."
   },
   {
    "id": "cothe-ch02-t2-l4",
@@ -112,7 +112,7 @@
    "scene": "s2",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Vậy lúc Minh nhai cơm là răng hàm làm việc, đúng không Lịch Nhỏ?"
+   "text": "Khoan, tớ thấy nó chạy! Nhưng kẹo làm gì có chân?"
   },
   {
    "id": "cothe-ch02-t2-l5",
@@ -120,7 +120,7 @@
    "scene": "s2",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Đúng rồi, Cốm! Bên ngoài răng có lớp men trắng bóng, cứng lắm."
+   "text": "Bám theo thôi! Cẩn thận trượt, bên ngoài răng có lớp men cứng và nhẵn."
   },
   {
    "id": "cothe-ch02-t2-l6",
@@ -128,7 +128,7 @@
    "scene": "s2",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Men răng bóng như gương! Lịch Nhỏ ơi, tớ soi thấy mặt tớ nè!"
+   "text": "Bắt được cái đuôi tím rồi! À… khoan, hình như đó là cả cái mông!"
   },
   {
    "id": "cothe-ch02-t2-c1",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Bắt quả tang! Bạn tím ơi, tiệc tan rồi mà cậu vẫn ăn à?"
+   "text": "Đứng lại, cục kẹo mọc chân! Ơ, sao lại có cả mắt thế kia?"
   },
   {
    "id": "cothe-ch02-t3-l2",
@@ -168,7 +168,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Đó là Sâu Răng. Chúng là vi khuẩn rất nhỏ, thích đường lắm."
+   "text": "Kẻ ôm kẹo là Sâu Răng. Bạn vi khuẩn này mê đường đến nỗi quên cả đường về!"
   },
   {
    "id": "cothe-ch02-t3-l3",
@@ -176,7 +176,7 @@
    "scene": "s3",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Sâu Răng ôm lấy vụn kẹo. Bữa tiệc bé tí mà tiếng ợ thì…"
+   "text": "Sâu Răng giấu kẹo trước bụng. Nhưng cứ nhích một bước là hai đầu kẹo lại thò ra."
   },
   {
    "id": "cothe-ch02-t3-l4",
@@ -184,7 +184,7 @@
    "scene": "s3",
    "voice": "sauranh",
    "speaker": "Sâu Răng",
-   "text": "ỢỢỢ! Xin lỗi nhé. Ai cho tớ gọi thêm món tráng miệng nào?"
+   "text": "Tớ đâu có cầm kẹo! Đây là… gối ôm! Ợ! Ôi, gối của tớ!"
   },
   {
    "id": "cothe-ch02-t3-l5",
@@ -208,7 +208,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Cốm nói đúng. Mình phải gọi Minh đánh răng ngay thôi!"
+   "text": "Kẹo mắc vào khe răng rồi! Nhờ Minh đưa bàn chải tới, còn mình tìm chỗ bám!"
   },
   {
    "id": "cothe-ch02-t3-c1",
@@ -272,7 +272,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Cốm lái tàu né bàn chải, chỉ cho Minh chỗ còn bẩn: mặt nhai, mặt ngoài, mặt trong."
+   "text": "Cốm nhìn thấy vụn kẹo giữa hai vách trắng. Bé giúp Minh chải nhẹ chỗ ấy nhé!"
   },
   {
    "id": "cothe-ch02-t4-l6",
@@ -280,7 +280,7 @@
    "scene": "s4",
    "voice": "sauranh",
    "speaker": "Sâu Răng",
-   "text": "Ối! Bọt trơn quá! Tụi tớ trôi đi đây!"
+   "text": "Úi, trượt rồi! Ai tắt cái cầu trượt bạc hà này đi!"
   },
   {
    "id": "cothe-ch02-t4-l7",
@@ -344,7 +344,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Minh."
+   "text": "Cả đội vừa hạ cánh thì Minh há miệng. Lần này bạn không hát “ê ê” nữa."
   },
   {
    "id": "cothe-ch02-t5-l5",

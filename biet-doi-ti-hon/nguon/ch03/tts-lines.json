@@ -88,7 +88,7 @@
    "scene": "s2",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Tàu đáp xuống lưỡi Minh. Một giọt trong veo to bằng cả tàu! Bé đoán đây là giọt gì?"
+   "text": "Tõm! Cốm nhảy lên thuyền con. Một giọt nước trong veo sắp rơi trúng miếng bánh khô."
   },
   {
    "id": "cothe-ch03-t2-l2",
@@ -96,7 +96,7 @@
    "scene": "s2",
    "voice": "sao",
    "speaker": "Sao Ước",
-   "text": "Ơ, ai mang nước vào đây thế? Minh có uống nước đâu!"
+   "text": "Ơ kìa, ai mở vòi nước? Minh còn chưa uống ngụm nào mà!"
   },
   {
    "id": "cothe-ch03-t2-l3",
@@ -128,7 +128,7 @@
    "scene": "s2",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "À, Minh nhai vội quá, thức ăn chưa kịp tan trong nước bọt!"
+   "text": "Ra thế! Minh nuốt vội đến mức bạn nước bọt còn chưa kịp bắt tay món ăn."
   },
   {
    "id": "cothe-ch03-t2-c1",
@@ -160,7 +160,7 @@
    "scene": "s3",
    "voice": "lichnho",
    "speaker": "Lịch Nhỏ",
-   "text": "Thử chỉ từng đĩa nhé! Chuối chín ngọt, muối vừng mặn, chanh chua. Còn hai đĩa dưới thì sao?"
+   "text": "Quán Nếp mở chi nhánh trên bè rồi! Ba đĩa trên là chuối ngọt, muối vừng mặn, chanh chua."
   },
   {
    "id": "cothe-ch03-t3-l2",
@@ -168,7 +168,7 @@
    "scene": "s3",
    "voice": "nep",
    "speaker": "Nếp",
-   "text": "Mướp đắng thì đắng. Nước dùng có vị ngọt thịt, còn gọi là umami. Đếm cùng tớ nào!"
+   "text": "Hai đĩa dưới là mướp đắng và nước dùng có vị ngọt thịt. Bé gọi đủ năm món giúp tớ nhé!"
   },
   {
    "id": "cothe-ch03-t3-l3",
@@ -232,7 +232,7 @@
    "scene": "s4",
    "voice": "com",
    "speaker": "Cốm",
-   "text": "Minh ơi, thử nhai chậm một miếng táo. Khi nào nhai kỹ rồi hãy nuốt nhé!"
+   "text": "Minh ơi, quán có món bí mật. Đố cậu một miếng táo có thể chào lưỡi mấy lần!"
   },
   {
    "id": "cothe-ch03-t4-l2",
@@ -248,7 +248,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Miếng táo nát dần, hoà vào dòng nước bọt, chảy khắp mặt lưỡi."
+   "text": "Táo vỡ giòn tan. Lần này Minh nhai thong thả để nước bọt kịp hòa vào từng miếng."
   },
   {
    "id": "cothe-ch03-t4-l4",
@@ -256,7 +256,7 @@
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Các nụ vị giác sáng lên lấp lánh, từng cụm một."
+   "text": "Một vị vừa chào xong, một vị khác đã ló đầu ra!"
   },
   {
    "id": "cothe-ch03-t4-l5",
@@ -320,7 +320,7 @@
    "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra theo hơi thở của Minh."
+   "text": "Quán trên bè đóng cửa. Nếp ngoái nhìn, đếm lại đủ năm đĩa rồi mới chịu lên tàu."
   },
   {
    "id": "cothe-ch03-t5-l4",

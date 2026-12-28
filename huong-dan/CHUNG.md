@@ -42,7 +42,11 @@ Cột cuối là file đã sửa. Khung ở mục 3 đã lấy sẵn các bản 
 ### Hình và nhân vật
 | Triệu chứng | Vì sao | Cách tránh | File đã sửa |
 |---|---|---|---|
-| Khung cận cảnh lệch lên trên | Gọi `postupdate`, sự kiện này không bao giờ chạy | Dùng `prerender`. Bản ở `GAU` vẫn còn lỗi, đừng chép | `KBCN/nguon/shared/chapter-kit.js` |
+| Khung cận cảnh lệch lên trên | Gọi `postupdate`, sự kiện này không bao giờ chạy | Dùng `prerender` | `KBCN/nguon/shared/chapter-kit.js` |
+| Hai khu ngoài trọc cỏ, chỉ còn hoa | Gán `meshInstances` cho cỏ thì mất hộp bao vừa đặt, cỏ chỉ hiện khi giữa thế giới nằm trong khung hình | Đặt lại hộp bao sau khi gán. `node tools/qa/co.mjs NN` rồi mở hình ở `/tmp/co` xem đủ ba khu | `shared/stage.js` (`plantMeadow`) |
+| Cỏ mọc xuyên gạch, bậc, sàn, dưới nước | Ô cỏ chưa trừ nền cứng | `python3 tools/qa/comat.py NN`, thêm `fix` trước số chương để dọn; `build.sh NN world` đã tự dọn. Cỏ nằm trong đá, tường: `python3 tools/qa/covat.py NN` | `tools/qa/comat.py`, `covat.py` |
+| Cả chương không có cỏ | Mặt hồ đặt cao, từ -0,08 trở lên, làm xoá cỏ cả bãi phẳng | `worldlib.py` trong khung hiện nay chỉ xoá cỏ quanh hồ. Khung lấy từ trước 2026-12-28 thì chép lại file này rồi dựng lại `world` | `tools/blender/worldlib.py` |
+| Máy quay nhảy giữa hai câu cận cảnh liền nhau, hoặc khi đổi cảnh ngay tại chỗ | `focus()` đổi đích ngay khi đang ở cận cảnh; `travelTo` chỉ lướt khi sang khu khác | Phải lướt. `node tools/qa/quay.mjs NN` ra `nhay 0` và `khung nhay 0`. Lướt có xuyên tường, cây không: xem `xuyen.py` ở mục 6 | `shared/chapter-kit.js`, `shared/choreo.js` |
 | Mặt phẳng, tròn như cái đĩa | Mắt mũi vẽ lên mặt phẳng | Nặn khối trán, má, mũi, cằm. Xem cả góc nghiêng 45 độ, không chỉ chính diện | mẫu tốt: `KBCN/nhan-vat/com.glb` |
 | Tay che mắt khi reo | Tay quá dài so với đầu | Thử tư thế `cheer`, `wave` ngay khi nặn xong | `tools/blender/cast_ban.py` |
 | Người biến mất hoặc mờ sau khi qua cửa | Độ mờ không trả về 1 | Chờ hết đoạn mờ rồi mới soi | `shared/chapter-kit.js` |
@@ -118,14 +122,17 @@ tools/qa/look.sh NN                           # mọi câu vào một tấm /tmp
 tools/build.sh NN world                       # bản nướng bóng, bắt buộc
 tools/kiem.sh NN                              # nhanh: lời, trình bày, đường đi, chơi thử, chồng nhau
 nohup tools/kiem.sh NN du > /tmp/NN_du.txt 2>&1 &   # đủ, đọc file khi xong
+mkdir -p /tmp/duong; DUONG=/tmp/duong node tools/qa/quay.mjs NN   # máy quay: phải ra nhay 0, khung nhay 0
+python3 tools/qa/xuyen.py NN                  # chạy sau quay.mjs: lướt không xuyên nhà, cây, phải ra xuyen 0
+node tools/qa/co.mjs NN                       # cỏ đủ ba khu, không xuyên đồ, hình ở /tmp/co
 node tools/qa/drive.mjs NN                    # hình lúc phần xoay, trượt dừng giữa chừng, ở /tmp/drive
 tools/qa/gate.sh NN                           # cổng kit v9
 ```
-`build.sh NN world` tự chạy `solidmap` để khai vật chắn. Sửa `world.json` bằng tay thì chạy lại `python3 tools/qa/solidmap.py -- fix NN`. Chạy riêng một lệnh `node tools/qa/…` thì cần:
+`build.sh NN world` tự chạy `solidmap` để khai vật chắn và `comat.py fix` để dọn cỏ. Sửa `world.json` bằng tay thì chạy lại `python3 tools/qa/solidmap.py -- fix NN`. Chạy riêng một lệnh `node tools/qa/…` thì cần:
 ```bash
 export LD_LIBRARY_PATH=/tmp NODE_PATH=/opt/node-tools/node_modules
 ```
-Đạt khi: ba cửa qua; không `NOT_DONE`, `PAD_OUT`, `SKIPPED_BY_TAP`, `STUCK`, `ERR`; bảng màu mọi cảnh `ok`; dòng `MÀU cả chương` là `ok`; trình bày `0 lỗi`; world và lệnh vẽ trong mức; và bạn đã nhìn tấm ghép, không thấy gì lơ lửng, cắt cụt, xám, trống, bị che.
+Đạt khi: ba cửa qua; `quay.mjs` ra `nhay 0`, `khung nhay 0`; `xuyen.py` ra `xuyen 0`; cỏ hiện đủ ba khu; không `NOT_DONE`, `PAD_OUT`, `SKIPPED_BY_TAP`, `STUCK`, `ERR`; bảng màu mọi cảnh `ok`; dòng `MÀU cả chương` là `ok`; trình bày `0 lỗi`; world và lệnh vẽ trong mức; và bạn đã nhìn tấm ghép, không thấy gì lơ lửng, cắt cụt, xám, trống, bị che.
 
 Báo lỗi được bỏ qua: V9-3, V9-5, V9-7 trên máy cloud (mục 10), và V9-6 ở màn dọc khi máy chậm, miễn là `thu.mjs NN 390x844 tro` qua.
 

@@ -6,12 +6,12 @@
 // Interactive / moving props are separate Blender-sculpted GLBs (models/props), real size, placed in the set.
 // Palette: kit preset a-day-out-meadow + storybook-shader.js on every mesh. Night and dawn are the same
 // garden re-lit by the shell's single static sun (no extra lights).
-import { installGpuWatchdog } from '../shared/gpu-watch.js?v=7';
+import { installGpuWatchdog } from '../shared/gpu-watch.js?v=8';
 import { installNavWalk } from '../shared/nav-walk.js?v=2';
 import { SOFT } from './soft.js?v=1';
 import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
 import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
-import { installSubtitleSafeFrame, bootMark } from '../engine/phatminh-fixes.js?v=2';
+import { installSubtitleSafeFrame, bootMark } from '../engine/phatminh-fixes.js?v=3';
 import { createPageBook, createStepGate, openEraseStep } from '../engine/phatminh-steps.js?v=2';
 import { placeSet, softDot, discs, flatMat } from '../engine/phatminh-dressing.js?v=1';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
@@ -727,7 +727,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
   world.setState('nhietke', 'am');
   applyLight('library');
   world.porchReady = porchReady;
-  world.safeFrame = installSubtitleSafeFrame(app);
+  world.safeFrame = installSubtitleSafeFrame(app, { maxSpeed: 260 });
   bootMark('world-built');
   markBuilt();
   return world;

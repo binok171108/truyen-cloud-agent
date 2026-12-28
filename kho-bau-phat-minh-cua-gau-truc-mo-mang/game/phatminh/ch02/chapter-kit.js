@@ -46,7 +46,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from '../shared/gpu-watch.js?v=7';
+export { installGpuWatchdog } from '../shared/gpu-watch.js?v=8';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }
@@ -299,7 +299,7 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     // glide from where the camera is now into the pose the shell gives the new scene, fading the light on the way
     travelTo(toKey, { ms = 3800, glide = true } = {}) {
       const c = cam();
-      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov };
+      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov, o0: c?.camera.camera.projectionOffset.y ?? 0 };
       lighting.current = toKey;
       // the pose we leave from already holds any close-up
       focus.goal = null; focus.k = 0;
@@ -363,8 +363,9 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
   const off = new pc.Vec2();
   app.on('prerender', () => {      // after the shared subtitle fix, which listens to the same event
     const c = cam();
-    if (!c || focus.k <= 0) return;
+    if (!c || (focus.k <= 0 && !travel)) return;
     const H = app.graphicsDevice.canvas.getBoundingClientRect().height || 1;
+    if (travel) { off.set(0, mixN(travel.o0, -2 * safe.shift / H, ease(Math.min(1, travel.acc / travel.ms)))); c.camera.camera.projectionOffset = off; return; }   // the picture's own shift glides along, no nudge at the start of a scene
     const up = focus.up;                                        // fraction of the screen height to lift the subject
     off.set(0, mixN(-2 * safe.shift / H, -2 * up, ease(focus.k)));
     c.camera.camera.projectionOffset = off;

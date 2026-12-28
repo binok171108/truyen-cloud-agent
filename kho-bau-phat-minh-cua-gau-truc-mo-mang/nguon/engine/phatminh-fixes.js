@@ -43,6 +43,7 @@ export function installSubtitleSafeFrame(app, opts = {}) {
     margin = 16,          // px of clear space between the lowest foot and the dock's top edge
     topLimit = 44,        // px kept free at the top (chapter badge / stats pill) for heads
     maxShiftFrac = 0.24,  // never slide the picture more than this fraction of the screen height
+    maxSpeed = 1e6,       // px per second the picture may slide
     dockSelector = '.subtitle-dock',
     extraBottomSelectors = [],   // other bottom overlays to keep characters above (optional)
   } = opts;
@@ -99,7 +100,7 @@ export function installSubtitleSafeFrame(app, opts = {}) {
     let target = Math.max(0, Math.min(need, H * maxShiftFrac));
     if (Number.isFinite(headRoom)) target = Math.max(0, Math.min(target, headRoom));
     const k = Math.min(1, (target > shift ? 7 : 2.5) * (dt || 0.016));
-    shift += (target - shift) * k;
+    shift += Math.max(-maxSpeed * dt, Math.min(maxSpeed * dt, (target - shift) * k));
     if (Math.abs(target - shift) < 0.25) shift = target;
     state.shift = shift; state.need = need; state.dockTop = dockTop;
     // projection offset is in NDC: moving the picture up by `shift` px = -2*shift/H

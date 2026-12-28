@@ -6,7 +6,7 @@ import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
 import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
 import { bootMark } from '../engine/phatminh-fixes.js';
 import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js';
-import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=7';
+import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=8';
 import { createPageBook } from '../engine/phatminh-steps.js?v=2';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';

@@ -43,7 +43,11 @@ Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương
 **Tay có khớp (Cốm, Ba, Mẹ, `covi`).** Kịch bản viết như cũ: `pose`, `walk`, `hold` ở `FRONT`. Mã tự gập khuỷu, xoay cổ tay, đặt đồ vào lòng bàn tay, chuyển dáng mượt.
 - Đặt món đang cầm xuống: cho bạn đó quay về chỗ đặt trước, rồi mới buông, để món đồ không quệt tay hay tóc: `['pose', 'com', 'holdShow', [chỗ đặt]], ['delay', 480, ['drop', 'com']], ['delay', 480, ['put', …]], ['delay', 900, ['pose', 'com', 'reachTouch', …]]` (mẫu: KBCN chương 21, cảnh 4). `tay.js` tự mở tay ra rồi mới hạ.
 - Người ngồi bàn: ghi `taban: <độ cao mặt bàn>` cho người đó trong `startActors`, tay nghỉ sẽ đặt lên bàn (mẫu: chương 12, cảnh 4 của KBCN).
-- Truyện đã làm trước 28/12 (Phát Minh, Bếp Quậy, Vẹt) muốn dùng: chép 4 GLB (Cốm lấy ở `huong-dan/nhan-vat/com-hanbok/`) vào `shared/models/cast/v2/`, chép `shared/tay.js`, `shared/nguoilon.js`; trong `shared/crowd.js` gọi `grownUps(all, elapsed, h)` ngay sau `step0(elapsed, dt)`; rồi chạy các phép kiểm dưới đây cho mọi chương. Không chép GLB mà quên `tay.js`: tay sẽ thẳng đơ.
+- Đồ cầm thì để `hold` ở chỗ mặc định (`FRONT`), đừng dùng `L`, `R` cho Cốm: hai chỗ đó không nằm trong lòng bàn tay mới. Món cao quá 25 cm sẽ che miệng, thu nhỏ lại.
+- Đồ đeo trên người (mũ, ba lô) ghi thêm `mang: true` trong `hold`; xe cưỡi ghi `yen: [x, y, z]`, là chỗ tay phải nắm tay lái, đo từ nền dưới chân. Mã để món đồ đúng chỗ kịch bản đặt, tay tự nắm tay lái. Cần dòng gắn cờ trong `shared/choreo.js`. Mẫu: Phát Minh chương 36.
+- Kính gắn vào đầu Cốm: đầu nhỏ hơn mẫu cũ khoảng một nửa. Mẫu: Bếp Quậy chương 8.
+- Bướm trong `shared/dress.js` của Phát Minh tự nhấc lên khi sắp bay ngang mặt ai; truyện mới lấy bản này.
+- Truyện làm trước 28/12 muốn dùng Cốm mới: chép 4 GLB vào `shared/models/cast/v2/`, `tay.js` vào `shared/`; trong `shared/crowd.js` gọi `tay(all, elapsed, h)` ngay sau `step0(elapsed, dt)`; chiều cao Cốm 0,95; nâng số `?v=`. Rồi chạy các phép kiểm dưới đây cho mọi chương. Quên `tay.js` thì tay sẽ thẳng đơ.
 - Người lớn mới: `tools/blender/taykhop.py` (`xuong`, `canhtay`), rồi thêm một dòng vào bảng `NGUOI` trong `tay.js`.
 - Kiểm: `node tools/qa/tay-soat.mjs NN` (tay xuyên đồ, chạm người khác, che mắt, giật), `node tools/qa/tay.mjs OUT "idle,cheer>clap" 0,45,90` (hình từng tư thế và lúc chuyển), `node tools/qa/tay-anh.mjs NN OUT` (cắt cận từng người ở mọi câu).
 

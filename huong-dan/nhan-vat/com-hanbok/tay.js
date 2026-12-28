@@ -4,7 +4,7 @@
 // Space of a pose: x = away from the body, y = up, z = forward, seen from the shoulder; 1 = the arm from shoulder to wrist.
 const V = (x, y, z) => new pc.Vec3(x, y, z), D2R = Math.PI / 180, clamp = (v, a, b) => Math.min(b, Math.max(a, v)), mu = (k) => k * k * (3 - 2 * k);
 // who: be = a little girl (short arms, big head), ra = how far the resting hands stay from the body, sau = depth of the body in front of the shoulders (model metres)
-const NGUOI = { com: { be: 1, ra: .42, sau: .050, cui: .45 }, ba: { ra: .25, sau: .054 }, me: { ra: .25, sau: .052 }, covi: { ra: .30, sau: .052 } }, MAC = { ra: .28, sau: .05 };
+const NGUOI = { com: { be: 1, ra: .42, sau: .050, cui: .45 }, ba: { ra: .25, sau: .054 }, bo: { ra: .25, sau: .054 }, me: { ra: .25, sau: .052 }, covi: { ra: .30, sau: .052 } }, MAC = { ra: .28, sau: .05 };
 const m4 = new pc.Mat4(), X = V(), Y = V(), Z = V(), t1 = V(), t2 = V(), t3 = V(), qa = new pc.Quat(), qb = new pc.Quat(), qc = new pc.Quat();
 // the turn whose first axis is `d` and whose second lies nearest to `h`
 function khung(d, h, out) { X.copy(d).normalize(); Z.cross(X, h); if (Z.lengthSq() < 1e-8) Z.cross(X, t3.set(.31, .87, .39)); Z.normalize(); Y.cross(Z, X); m4.set([X.x, X.y, X.z, 0, Y.x, Y.y, Y.z, 0, Z.x, Z.y, Z.z, 0, 0, 0, 0, 1]); return out.setFromMat4(m4); }
@@ -64,24 +64,29 @@ function co(h) {      // middle (from its own origin) and half sizes of a thing 
 }
 const MOT = new Set(['pointAt', 'reachTouch', 'wave']), inv = new pc.Mat4(), W = V(), Hq = new pc.Quat();
 function loai(a, R) {      // how it is held: mot = on the left palm, chum = in two cupped palms, hai = between the hands
-  const h = a.heldProp; if (!h?.ent || h.socket !== a.sockets.FRONT) return ''; const z = co(h); if (z.trong) return ''; const k = R.ben[0].hand * a.bones.spine.e.getWorldTransform().getScale().x, nho = z.h.x < k * 1.9 && z.h.z < k * 2.6; return nho && !a._isMoving && MOT.has(a.pose) ? 'mot' : nho ? 'chum' : 'hai';
+  const h = a.heldProp; if (!h?.ent || h.socket !== a.sockets.FRONT || h.mang) return ''; if (h.yen) return 'yen'; const z = co(h); if (z.trong) return ''; const k = R.ben[0].hand * a.bones.spine.e.getWorldTransform().getScale().x, nho = z.h.x < k * 1.9 && z.h.z < k * 2.6; return nho && !a._isMoving && MOT.has(a.pose) ? 'mot' : nho ? 'chum' : 'hai';
 }
 function cam(a, R, dt, el, kieu) {      // puts the thing in place and says where the hands go
-  const h = a.heldProp, z = co(h), sp = a.bones.spine.e, sc = sp.getWorldTransform().getScale().x, [A, B] = R.ben, L = R.L * sc, w = R.who, k = A.hand * sc, hx = z.h.x, hy = z.h.y, hz = z.h.z, moving = a._isMoving;
+  const h = a.heldProp, z = kieu === 'yen' ? { h: V(), m: V() } : co(h), sp = a.bones.spine.e, sc = sp.getWorldTransform().getScale().x, [A, B] = R.ben, L = R.L * sc, w = R.who, k = A.hand * sc, hx = z.h.x, hy = z.h.y, hz = z.h.z, moving = a._isMoving;
   Hq.copy(a.holder.getRotation()).invert(); const S = sp.getWorldTransform().transformPoint(W.set(0, A.S.y, A.S.z)), sx = A.S.x * sc, mot = kieu === 'mot';
   // where the middle of the thing should be, seen from between the shoulders
   let x = 0, y, zz; const day = w.sau * sc;
+  const G = a.holder.getRotation();
+  if (kieu === 'yen') { t1.copy(a.holder.getPosition()).sub(S); Hq.transformVector(t1, t1); h.cho = t1.clone(); }      // a bicycle rides along by itself, only the hands go to its grips
+  else {
   if (kieu === 'hai') { const gx = Math.min(hx * .94, sx * 1.35), lui = k * .8; zz = Math.max(day + hz, L * (w.be ? .66 : .62)); y = -L * .50; const nang = Math.min(0, -hy + L * .02); y = Math.min(y + hy * .45, nang < y ? nang : y + hy * .45);      // the hands hold it a little below its middle, and its top stays under the chin
     const tay = y - hy * .35, rx = gx + .0055 * k / .0202 - sx, rz = zz - lui, r = Math.hypot(rx, tay, rz), M = L * .97; if (r > M) { const q = Math.sqrt(Math.max(0, M * M - rx * rx - tay * tay)); zz = Math.max(day + hz * .8, q + lui); } h.gx = gx; h.duoi = hx > sx * 1.5; }
   else { zz = Math.max(day + hz * .5 + k * .6, L * (w.be ? .84 : .70)); y = -L * (w.be ? .42 : .46) + hy; if (mot) { x = sx * .75; } }
   if (a.pose === 'cheer' || a.waveUntil > performance.now() * .001) y += L * .12 + Math.sin(el * 6) * L * .03; if (moving) y += Math.sin(el * 19 + a.phase) * L * .02;
   const c = h.cho; if (!c) { t1.copy(h.ent.getPosition()); t2.copy(z.m); a.holder.getRotation().transformVector(t2, t2); t1.add(t2).sub(S); Hq.transformVector(t1, t1); h.cho = t1.clone(); } const e = 1 - Math.exp(-dt * 8); h.cho.x += (x - h.cho.x) * e; h.cho.y += (y - h.cho.y) * e; h.cho.z += (zz - h.cho.z) * e;
   h.ngh = (h.ngh || 0) + ((a.pose.startsWith('water') && !moving ? 24 : 0) - (h.ngh || 0)) * e;      // whoever pours tips the can forward
-  const G = a.holder.getRotation(), Gn = G.clone().mul(qa.setFromEulerAngles(h.ngh, 0, 0)); t1.copy(h.cho); G.transformVector(t1, t1); t2.copy(z.m); Gn.transformVector(t2, t2); h.ent.setPosition(S.x + t1.x - t2.x, S.y + t1.y - t2.y, S.z + t1.z - t2.z); qa.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); qb.mul2(Gn, qa); h.ent.setRotation(qb);
+  const Gn = G.clone().mul(qa.setFromEulerAngles(h.ngh, 0, 0)); t1.copy(h.cho); G.transformVector(t1, t1); t2.copy(z.m); Gn.transformVector(t2, t2); h.ent.setPosition(S.x + t1.x - t2.x, S.y + t1.y - t2.y, S.z + t1.z - t2.z); qa.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); qb.mul2(Gn, qa); h.ent.setRotation(qb);
+  }
   inv.copy(sp.getWorldTransform()).invert(); iv.copy(sp.getRotation()).invert(); const qh = iv.clone().mul(G), dir = (p, s) => { t1.set(p[0] * s, p[1], p[2]); qh.transformVector(t1, t1); return [t1.x * s, t1.y, t1.z]; };
   // wrist so that the middle of the palm lies on the point p (holder's axes), fingers along D, palm facing N
   const nam = (o, p, D, N, K, ng, cu) => { const s = o.s, d = V(D[0] * s, D[1], D[2]).normalize(), n = V(N[0] * s, N[1], N[2]); n.sub(t2.copy(d).mulScalar(n.dot(d))).normalize(); t1.set(h.cho.x + p[0] * s, h.cho.y + p[1], h.cho.z + p[2]); t1.sub(t2.copy(d).mulScalar(k * .62)).sub(t2.copy(n).mulScalar(k * .30)); G.transformVector(t1, t1); t1.add(S); inv.transformPoint(t1, t1); t1.sub(o.S); return { T: [t1.x * s / o.L, t1.y / o.L, t1.z / o.L], K, D: dir(D, s), N: dir(N, s), ng, cu }; };
   if (kieu === 'hai') { const g = h.duoi ? [[-.25, .15, 1], [-.55, .85, 0]] : [[-.22, .12, 1], [-1, .22, 0]], f = (o) => nam(o, h.duoi ? [h.gx, -hy, 0] : [h.gx, -hy * .35, 0], g[0], g[1], [.62, -.75, -.25], 18, 24); return { A: f(A), B: f(B) }; }
+  if (kieu === 'yen') { const f = (o) => nam(o, [h.yen[0], h.yen[1] + .010, h.yen[2]], [-.10, -.25, 1], [0, -1, -.25], [.75, -.60, -.30], 26, 34); return { A: f(A), B: f(B) }; }
   const D = w.be ? [-.50, .10, .85] : [-.48, .12, .88], f = (o) => nam(o, [k * .34, -hy, -k * .10], D, [-.32, 1, 0], [.6, -.75, -.3], 16, 24);
   return mot ? { A: nam(A, [0, -hy, 0], [-.30, .10, 1], [-.12, 1, 0], [.5, -.75, -.4], 16, 24), B: null } : { A: f(A), B: f(B) };
 }

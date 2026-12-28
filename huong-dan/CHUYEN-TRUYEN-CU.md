@@ -94,7 +94,7 @@ Lấy theo bảng ở `MODEL.md`. Ai chưa có mẫu mới thì nặn trước k
 - Bạn có mặt gần như mọi chương để trong `FRIENDS`, vd `['ba', 'Ba', 1.28]`. Chương vắng mặt bạn ấy thì ghi `away: ['ba']` trong kịch bản, nếu không là tải thừa (cửa 1). `khung-chuong.mjs` tự ghi dòng này cho bạn không có lời.
 - Người còn lại để trong `BAN`, vd `co: ['Cô giáo', 1.24]`. Chiều cao là mét trong truyện, Cốm mới 0,95 (`MODEL.md`, mục Cốm mới).
 - Đồ có mặt cả truyện (sổ, bản đồ, cây lớn dần) nặn một lần, để ở `shared/models/props/`, ghi tên vào `CHUNG` ở `shared/setup.js`.
-- Đồ đội, đeo: `hold` chỉ có ba chỗ `FRONT L R`, chưa có trên đầu. Cần mũ, khăn thì nặn thêm một mẫu nhân vật đã đội sẵn.
+- Đồ đội, đeo: ghi `mang: true` trong `hold` và đặt `offset` lên đầu (mẫu: mũ bảo hiểm, Phát Minh chương 36). Đội suốt cả chương thì nặn mẫu nhân vật đã đội sẵn vẫn gọn hơn.
 - Cùng mã nhưng khác người: `co` là Cô giáo ở các truyện khác, nhưng ở truyện 10 bị đổi thành Bà cụ. `cu` và `baccu`, `rua` và `ongrua`, `bin` và `robotbin` cũng dễ lẫn. Luôn đối chiếu `loi/vai.csv`.
 - Đạt khi: chụp cạnh Cốm thấy cùng một bộ, mặt có chiều sâu ở góc nghiêng, thử hết tư thế không lộ khe.
 

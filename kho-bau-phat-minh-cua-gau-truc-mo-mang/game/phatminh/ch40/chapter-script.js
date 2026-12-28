@@ -11,10 +11,10 @@ const ke = (k) => ({ at: 'banMay', d: [-0.72 + 0.48 * k, 0.06, -0.02] }), tam = 
 const MAY = ['mayxe', 'mayday', 'mayman', 'maymong'], TAM = [0.26, -0.72, 0.72, -0.22];
 const BAM = (k) => ({ at: `maygach/p${k}`, size: 74, do: [['move', `maygach/p${k}`, [0, 0, -0.012], 110], ['glow', `maygach/p${k}`, 0.9, 120], ['emit', 'notes', { at: 'maygach', d: [0, 0.45, 0.1] }, { n: 3 }], ['delay', 170, ['move', `maygach/p${k}`, [0, 0, 0], 150, [0, 0, -0.012]]], ['delay', 420, ['glow', `maygach/p${k}`, 0, 300, 0.9]]] });
 export const CHAPTER_SCRIPT = {
-  n: 40, id: 'phatminh-ch40', v: 2, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
+  n: 40, id: 'phatminh-ch40', v: 3, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
   lesson: 'Điện thoại giúp ta gọi cho người ở xa. Còn người ngồi ngay bên cạnh thì mình cất máy đi, nhìn nhau và trò chuyện nhé!',
   cast: [['bo', 'Bố của Cốm', 1.28], ['cooper', 'Chú Cooper', 1.15], ['engel', 'Chú Engel', 1.13], ['co', 'Cô qua đường', 1.1]],
-  calls: { tayBo: ({ cast }) => tayNguoiLon(cast) },   // Bố tay dài hơn các bạn nhỏ, xem cuối file
+  calls: { tayBo: ({ cast }) => tayBo(cast) },   // tay Bố có khớp, xem cuối file
   props: {
     dtbo: { zone: 'a', at: { at: 'banAn', d: [0.62, 0.03, -0.2] }, rot: [-80, 0, 0], model: 'maymong', scale: 0.8, hold: { offset: [0, 0.03, 0.17], euler: [-28, 180, 0] } },
     ro: { zone: 'a', at: { at: 'banAn', d: [0.98, 0, 0.13] } },
@@ -105,7 +105,7 @@ export const CHAPTER_SCRIPT = {
         { voice: 'doozie', speaker: 'Doozie', text: 'Chuẩn luôn! Trang bốn mươi giờ ghi: điện thoại gửi sóng tới cột gần nhất, các cột chuyền cuộc gọi cho nhau, nên vừa đi vừa nói được.',
           do: [['hold', 'gautruc', 'so'], ['so', 'dung'], ['pose', 'gautruc', 'holdShow', [A + 0.3, 3]], ['pose', 'doozie', 'clap', [A - 0.7, 3], true]] },
         { voice: 'bo', speaker: 'Bố của Cốm', text: 'Bố xin lỗi cả nhà nhé, bố mải xem quá! Bé ơi, tới giờ ăn cơm rồi, bố nên để chiếc điện thoại này ở đâu?',
-          do: [['hide', 'so'], ['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.7, 3], true], ['walk', 'gautruc', [A - 1.0, -0.12], [A + 0.2, 2.2], 1.6], ['walk', 'doozie', [A - 1.55, -0.5], [A - 0.2, 2], 1.4], ['walk', 'com', [A + 1.95, -0.5], [A + 1.2, 1.8], 1.4]],
+          do: [['hide', 'so'], ['hold', 'bo', 'dtbo'], ['pose', 'bo', 'holdShow', [A + 0.7, 3], true], ['walk', 'gautruc', [A - 1.0, -0.12], [A + 0.2, 2.2], 1.6], ['walk', 'doozie', [A - 1.55, -0.5], [A - 0.2, 2], 1.4], ['walk', 'com', [A + 1.34, -1.66], [A + 1.0, 1.6], 2.0]],
           interactive: { type: 'pick', hint: '🍚 Bố nên...', options: ['Cất vào rổ, cùng trò chuyện', 'Cầm xem suốt bữa ăn'], answer: 0, wrong: '🍚 Thế thì ai nghe Cốm kể chuyện? Chọn lại nhé!', focus: { target: [A + 1.02, 0.98, -1.25], yaw: 0, pitch: 7, dist: 2.75, fov: 40 },
             doneText: '💛 Cất máy đi, nhìn nhau cười!', doneSay: 'Đúng rồi! Tới bữa ăn, cả người lớn cũng cất điện thoại đi, nhìn nhau và trò chuyện nhé.',
             onDone: [['put', 'dtbo', { at: 'banAn', d: [0.98, 0.075, 0.13] }, [-64, 0, 14], 800, 0.2], ['delay', 500, ['pose', 'bo', 'cheer', [A + 0.8, 3]]], ['delay', 700, ['emit', 'hearts', { at: 'banAn', d: [0.5, 0.5, 0.2] }, { n: 9 }]], ['pose', 'com', 'cheer', [A + 1.6, 3]], ['emit', 'steam', 'canh', { ms: 5000, rate: 4, area: [0.08, 0.01, 0.06] }]] } },
@@ -119,45 +119,9 @@ export const CHAPTER_SCRIPT = {
   ],
 };
 
-// Tay Bố khi cầm đồ, reo, vỗ tay: lấy nguyên từ shared/nguoilon.js của truyện Kho Báu Chữ Nghĩa. Để trong chương này vì chỉ chương này có Bố và trang xem thử đã đủ 512 file.
-function tayNguoiLon(cast) {
-  if (cast.__tayNguoiLon) return; cast.__tayNguoiLon = true;
-  const HAND = [.0335, -.0950, .0660], LON = { bo: [HAND, .056] }, AWAY = new Set(['reachTouch', 'pointAt', 'bendPull']);      // where the hand is, seen from the shoulder, and how deep the body is
-  const q = new pc.Quat(), o = new pc.Quat(), pq = new pc.Quat(), Y = new pc.Quat(), r = new pc.Vec3(), d = new pc.Vec3(), c = new pc.Vec3(), up = new pc.Vec3(), rt = new pc.Vec3(), fw = new pc.Vec3(), m = new pc.Vec3();
-  const turn = (b, x, y, z) => { if (!b) return; q.setFromEulerAngles(x, y, z); o.mul2(q, b.bq); b.e.setLocalRotation(o); };
-  // size of a thing as it is held: middle (from its own origin) and half sizes, in the holder's axes
-  function sizeOf(h) {
-    if (h.lon) return h.lon; const e = h.ent, was = e.getRotation().clone(), p = e.getPosition(), box = new pc.BoundingBox(); let n = 0; q.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); e.setRotation(q);
-    for (const c0 of e.findComponents('render')) for (const mi of c0.meshInstances || []) { if (n++) box.add(mi.aabb); else box.copy(mi.aabb); }
-    h.lon = n ? { m: box.center.clone().sub(p), h: box.halfExtents.clone(), k: 0 } : { none: true }; e.setRotation(was); return h.lon;
-  }
-  // swing an arm (it has no elbow) so that the hand points at a place in the world
-  function aim(b, s, at, H) {
-    pq.copy(b.e.parent.getRotation()).invert(); d.sub2(at, b.e.getPosition()).normalize(); pq.transformVector(d, d); r.set(s * H[0], H[1], H[2]).normalize(); b.bq.transformVector(r, r);
-    c.cross(r, d); q.set(c.x, c.y, c.z, 1 + r.dot(d)).normalize(); o.mul2(q, b.bq); b.e.setLocalRotation(o);
-  }
-  function carry(a, dt) {
-    const h = a.heldProp, A = a.bones.armA, B = a.bones.armB, z = sizeOf(h); if (z.none || !A || !B) return false;
-    Y.copy(a.holder.getRotation()); Y.transformVector(pc.Vec3.RIGHT, rt); Y.transformVector(pc.Vec3.BACK, fw); up.set(0, 1, 0);      // BACK is +z: the way a figure looks
-    const pa = A.e.getPosition().clone(), pb = B.e.getPosition().clone(), half = pa.distance(pb) / 2, sc = A.e.getWorldTransform().getScale().x, [H, deep] = LON[a.spec.id], L = Math.hypot(...H) * sc, gx = Math.min(z.h.x * .92, half * 1.3), dx = half - gx, need = deep * sc + z.h.z;
-    let dy = L * .52, dz = Math.sqrt(Math.max(0, L * L - dx * dx - dy * dy)); if (dz < need) { dy = Math.sqrt(Math.max(0, L * L - dx * dx - need * need)); dz = Math.max(need, Math.sqrt(Math.max(0, L * L - dx * dx - dy * dy))); }
-    m.add2(pa, pb).mulScalar(.5); m.y -= dy; m.x += fw.x * dz; m.z += fw.z * dz;
-    const top = (pa.y + pb.y) / 2 + .012 * sc - z.h.y, mid = Math.min(m.y + z.h.y * .35, top); m.y = Math.min(m.y, mid + z.h.y * .3);      // never higher than the chin
-    z.k = Math.min(1, z.k + dt * 3.2); const k = z.k * z.k * (3 - 2 * z.k), g = m.clone(), side = (s) => new pc.Vec3(g.x + rt.x * s * gx, g.y, g.z + rt.z * s * gx);
-    aim(A, 1, side(1), H); aim(B, -1, side(-1), H);
-    Y.transformVector(z.m, d); m.y = mid; m.sub(d); c.copy(h.ent.getPosition()); h.ent.setPosition(c.x + (m.x - c.x) * k, c.y + (m.y - c.y) * k, c.z + (m.z - c.z) * k); q.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]); o.mul2(h.socket.getRotation(), q); h.ent.setRotation(o); return true;
-  }
-  function grownUps(all, elapsed, dt) {
-    const now = performance.now() * .001;
-    for (const a of all) {
-      if (!LON[a.spec.id]) continue; const glad = !a._isMoving && (now < a.waveUntil || a.pose === 'cheer'), h = a.heldProp;
-      if (h) { if (h.ent && h.socket === a.sockets.FRONT && !AWAY.has(a.pose)) carry(a, dt); continue; }
-      if (a._isMoving) continue;
-      if (glad) { const w = Math.sin(elapsed * 10.5 + a.phase); turn(a.bones.armA, -14, 0, 118 + w * 9); turn(a.bones.armB, -14, 0, -118 + w * 9); }
-      else if (a.pose === 'clap') { const y = 42 - Math.abs(Math.sin(elapsed * 9)) * 24; turn(a.bones.armA, -72, -y, 0); turn(a.bones.armB, -72, y, 0); }
-      else if (a.pose === 'gasp') { turn(a.bones.armA, -34, 0, 88); turn(a.bones.armB, -34, 0, -88); }
-    }
-  }
-  const step = cast.update;   // ngay sau bước của kit
-  cast.update = (elapsed, dt) => { step(elapsed, dt); grownUps(Object.values(cast.actors).filter((a) => a.wrap.enabled && a.visible !== false), elapsed, Math.min(dt, .05)); };
+// Tay Bố có khuỷu, cổ tay, ngón (mẫu 19 khớp): tư thế và cách cầm đồ nằm ở shared/tay.js, cùng file với truyện Kho Báu Chữ Nghĩa. Chỉ chương này gọi, và file đó bỏ qua mọi bạn không có khớp khuỷu.
+const TAY = globalThis.pc ? import('../shared/tay.js?v=1') : null;
+function tayBo(cast) {
+  if (cast.__tayBo) return; cast.__tayBo = true;
+  TAY.then(({ tay }) => { const step = cast.update; cast.update = (elapsed, dt) => { step(elapsed, dt); tay(Object.values(cast.actors).filter((a) => a.wrap.enabled && a.visible !== false && !a.spec.hover), elapsed, Math.min(dt, .05)); }; });   // ngay sau bước của kit
 }

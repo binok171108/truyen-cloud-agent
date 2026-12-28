@@ -90,3 +90,8 @@ Prims `ell(c,rx,ry,rz,rot) ball(c,r) cap(p0,p1,r0,r1) tube(pts,r) ring(c,R,r,axi
 - The lawn is cut in pieces along the world; each keeps its own box (`plantMeadow` in `shared/stage.js`), so it shows wherever the camera looks. After building a world run `python3 tools/qa/comat.py fix NN` (grass under paving, steps, floors) and `python3 tools/qa/uot.py fix NN` (grass standing in the water at the shore); both clean the mask in world.json.
 - From one close-up to the next the camera glides, it never cuts (`framing` in `shared/chapter-kit.js`). `up` in a `focus` lifts the subject by that share of the screen height and now really works.
 - Checks: `node tools/qa/quay.mjs NN` must say `nhay 0` · `node tools/qa/co.mjs NN [OUT]` a small picture of every line, triangles before and after · `node tools/qa/zoom.mjs NN OUT s1b2,s3b4 [play]` sharp stills of a few lines.
+
+## Arms with elbows (28 Dec)
+- Only Ba of Cốm in chapter 40 (`ch40/models/cast/bo.glb`, 19 joints) has them; `shared/tay.js` lays them, switched on by that chapter's `['call', 'tayBo']`. Figures without those joints are left alone.
+- Checks: `node tools/qa/tay-soat.mjs 40` (through things, into people, before eyes, jerks) must print only the last line · `node tools/qa/tay-anh.mjs 40 OUT` then `python3 tools/qa/tay-anh.py sheet.jpg OUT/40` close cuts of every line.
+- The preview page is at its limit of 512 files: `tools/mkpub.mjs` leaves out chapter 40's `world-stage.js` (it only passes on `shared/stage.js`) to make room for `tay.js`.

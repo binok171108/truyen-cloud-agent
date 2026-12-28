@@ -31,7 +31,9 @@ Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lú
 
 ## Sửa 28/12/2026: Bố của Cốm dùng mẫu mới
 - `models/cast/bo.glb` là mẫu Ba đã duyệt 28/12 (cùng file với `kho-bau-chu-nghia/nhan-vat/ba.glb`), cao 1,28 như truyện Kho Báu Chữ Nghĩa. Bố chỉ có mặt ở chương này, cảnh 1 và 4. Mã vai vẫn là `bo`, lời thoại không đổi.
-- Hàm `tayNguoiLon` cuối `chapter-script.js` (lấy từ `shared/nguoilon.js` của Kho Báu Chữ Nghĩa): hai tay ôm đúng chiếc điện thoại (mẫu cũ để máy lơ lửng dưới tay), reo và vỗ tay không che mắt. Chương tự bật bằng lệnh `['call', 'tayBo']`, các chương khác không đổi.
-- Ảnh chờ `textures/poster.webp`: thay phần có Bố bằng hình dựng lại ngoài trình duyệt, chưa chụp từ game.
-- Kiểm: chạy trọn chương bằng mã truyện và PlayCanvas trong Node, không có trình duyệt (844x390, 844x340, 390x844): mọi trò xong, thẻ kết hiện, 0 lỗi, không ai xuyên tường. Chưa chạy cổng v9, WebGPU, Safari hay iPhone thật.
+- Lần hai cùng ngày: tay có khuỷu, cổ tay, ngón (mẫu 19 khớp, `kho-bau-chu-nghia/book/shared/models/cast/v2/ba.glb`) đi cùng `shared/tay.js` (cùng file với Kho Báu Chữ Nghĩa, thêm vai `bo`). Điện thoại nằm trong hai lòng bàn tay, vẫy một tay thì tay kia vẫn giữ máy. Chương tự bật bằng lệnh `['call', 'tayBo']`; file đó bỏ qua mọi bạn không có khớp khuỷu, và không chương nào khác nạp nó. Hàm tạm `tayNguoiLon` đã bỏ.
+- Cốm giữ mẫu cũ, chờ mặt mới. Khi đổi Cốm: gọi `tay` trong `shared/crowd.js` ngay sau `step0(...)` cho mọi chương và bỏ `tayBo` ở đây (gọi hai nơi là thừa).
+- Ảnh chờ `textures/poster.webp`: chụp lại từ truyện (`tools/qa/poster.mjs`), đúng cỏ và tay mới.
+- Cảnh 4 câu 3: Cốm đứng cạnh Bố sau bàn, không còn bị phụ đề che nửa mặt.
+- Kiểm trên Chromium (WebGL phần mềm): chơi chạm trọn chương, không lỗi, thẻ kết hiện; `pairs` nhanh và thường 0 lồng nhau, 0 xuyên; `walks` 58 lối đi không chạm gì; `quay` 0 nhảy; `tay-soat` không xuyên đồ, không chạm ai, không che mắt, không giật; màn ngang và dọc đã soi. Chưa thử WebGPU của Safari hay iPhone thật.
 - Khung cảnh 4 câu 3 (Bố nói): lại gần Bố hơn, không còn nửa người Gấu Trúc ở mép trái. Khung cảnh 1 câu 2: Doozie không bị cắt ở mép.

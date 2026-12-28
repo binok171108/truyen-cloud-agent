@@ -9,6 +9,8 @@ const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e
 const ready = idx.chapters.filter((c) => c.ready); let files = ['index.html', 'book-index.json', 'tts/available.json', ...(GAME ? ['tts/manifest.json', 'tts/tts-lines.csv', 'tts/cap-nhat-tieng.mjs', 'README-TICH-HOP.md', 'DA-SUA-SO-VOI-THIET-KE.md'].filter((f) => fs.existsSync(f)) : []), ...walk('shared'), ...walk('engine'), ...(GAME ? walk('vendor') : [])];
 for (const c of ready) files.push(...walk(c.dir).filter((f) => !/\/(src|qa[^/]*|docs|_raw|tools|audio)\//.test(f) && !/\.(md|png|jpg|py|zip|log|blend)$/.test(f) && (GAME || !/tts-lines/.test(f))));
 if (!GAME) files = files.filter((f) => f !== 'engine/prop-textures.js');   // nothing loads it, and the page host takes 512 files at most
+// one more file spared for shared/tay.js: chapter 40's world-stage.js only passes on ../shared/stage.js, so its preview page asks for that one itself
+const PASS = {}; if (!GAME) for (const d of ['ch40']) { const m = fs.readFileSync(`${d}/world-stage.js`, 'utf8').match(/^(?:\/\/.*\n)*export \{ buildWorldStage, createChapterActions \} from '(\.\.\/shared\/stage\.js[^']*)';\s*$/); if (!m) throw new Error(`${d}/world-stage.js does more than pass on`); PASS[d] = m[1]; files = files.filter((f) => f !== `${d}/world-stage.js`); }
 files = files.filter((f) => (/\.(html|js|css|json|glb|webp|woff2)$/.test(f) || (GAME && /^(tts\/tts-lines\.csv|tts\/cap-nhat-tieng\.mjs|[A-Z-]+\.md)$/.test(f))) && !/shared\/fonts\/.*800/.test(f));
 const B64 = (f) => fs.readFileSync(f).toString('base64'), kb = (l) => Math.round(l.reduce((a, f) => a + fs.statSync(f).size, 0) / 1024);
 // a chapter's copy of a shared figure or prop points at the shared one, so it is stored and loaded once
@@ -35,6 +37,7 @@ for (const f of files) {
       s = s.replace(/ *<link rel="preload" as="fetch"[^>]*\.glb[^>]*>\n?/g, '').replace(/<script src="\.\.\/vendor\/playcanvas\.min\.js[^"]*"><\/script>/, (m) => `${GAME ? m : '<script src="https://cdn.jsdelivr.net/npm/playcanvas@2.23.3/build/playcanvas.min.js"></script>'}\n  <script src="../shared/pack.js?${v}" data-packs="${P}"></script>`);
       s = s.replace('data-expect-kb="0"', `data-expect-kb="${kb(eager.map((p) => `${O}/${p}${EXT}`))}"`); if (!s.includes('data-packs')) throw new Error(f + ': no place for the packs');
     }
+    { const d = f.split('/')[0]; if (PASS[d]) { const t = s.replace(/'\.\/world-stage\.js[^']*'/, `'${PASS[d]}'`); if (t === s) throw new Error(f + ': no world-stage import'); s = t; } }
     W(f, s);
   } else W(f, fs.readFileSync(f));
 }

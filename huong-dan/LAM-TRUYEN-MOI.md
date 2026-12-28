@@ -54,11 +54,11 @@ Tên và id nhân vật mới cũng không được trùng: tra `KBCN/nhan-vat/N
 - An toàn: lửa, dao, điện, thuốc, nước sâu do người lớn làm, và lời nói rõ điều đó. Không chạm, không cho thú hoang ăn. Không cảnh sợ, không máu me.
 
 ## 5. Nhân vật
-- Cốm luôn có. Thêm một nhân vật mới mở đầu mỗi chương bằng một lời đoán sai vui, tự nhận ra mình sai, không ai chế giễu. Các truyện trước: Gấu Trúc Mơ Màng, Nồi Lốc Cốc, Vẹt Loa Phóng Thanh. Đừng dùng lại họ làm vai chính.
+- Cốm luôn có, dùng Cốm mới mặc hanbok (`MODEL.md`, mục đầu). Thêm một nhân vật mới mở đầu mỗi chương bằng một lời đoán sai vui, tự nhận ra mình sai, không ai chế giễu. Các truyện trước: Gấu Trúc Mơ Màng, Nồi Lốc Cốc, Vẹt Loa Phóng Thanh. Đừng dùng lại họ làm vai chính.
 - Thêm một bạn cẩn thận hay hỏi lại "đã nhìn kỹ chưa?".
 - Mỗi chương một người lớn giỏi nghề, tên riêng, không trùng giữa các chương.
 - Mượn được: các bạn ở `KBCN/nhan-vat/` và người lớn ở ba truyện (`MODEL.md`).
-- **Kiểu dáng:** đất nặn mềm, đầu to, mặt có chiều sâu, cùng bộ khớp với `KBCN/nhan-vat/com.glb`. Đặt cạnh Cốm và Vẹt phải thấy cùng một bộ.
+- **Kiểu dáng:** đất nặn mềm, đầu to, mặt có chiều sâu, cùng bộ khớp với Cốm mới (`MODEL.md`). Đặt cạnh Cốm và Vẹt phải thấy cùng một bộ.
 - **Không giống nhân vật của hãng nào.** Tự kiểm: nêu tên ba nhân vật nổi tiếng cùng loài, nếu dáng, màu, trang phục nhắc tới ai thì đổi.
 - **Không dùng Doozie và các bạn cún của nhà Doozie** trong truyện mới. Ba truyện đã xong có Doozie theo lời Boss, sau đó mới thấy là nhân vật của hãng khác, đang chờ Boss quyết.
 

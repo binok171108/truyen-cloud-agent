@@ -1,16 +1,33 @@
 # Model: dùng lại, chỉnh, hay làm mới
 Cập nhật 28/12/2026. Viết tắt `KBCN` `VET` `BEP` `GAU` `REPO` `CC` giải thích ở đầu `CHUNG.md`.
 
-Ảnh xem nhanh: `MODEL-DUNG-LAI.jpg` cạnh file này. Xem model bất kỳ mà không cần Blender:
+Ảnh xem nhanh: `MODEL-DUNG-LAI.jpg` cạnh file này (Cốm trong ảnh là mẫu cũ, Cốm mới ở `COM-MOI.jpg`). Xem model bất kỳ mà không cần Blender:
 ```bash
-python3 -I CC/soi-glb.py /tmp/xem.jpg 5 360 300 20 0 REPO/KBCN/nhan-vat/com.glb=Cốm REPO/KBCN/nhan-vat/ti.glb=Tí
+python3 -I CC/soi-glb.py /tmp/xem.jpg 5 360 300 20 0 REPO/huong-dan/nhan-vat/com-hanbok/com.glb=Cốm REPO/KBCN/nhan-vat/ti.glb=Tí
 ```
 (số cột, cỡ ô cao, cỡ ô rộng, góc xoay theo độ, 0 = phóng mỗi mẫu vừa ô)
+
+## Cốm mới, mặc hanbok (Boss chọn 28/12/2026)
+**Mọi truyện, cũ làm lại hay mới, đều dùng Cốm này.** Ảnh: `COM-MOI.jpg` cạnh file này. Truyện agent nào làm thì agent đó tự thay.
+- **File:** `REPO/huong-dan/nhan-vat/com-hanbok/com.glb`, đi cùng `tay.js` trong đó. Đây là bản chuẩn: thấy `com.glb` ở nơi khác trong repo khác bản này thì đó là Cốm cũ, đừng lấy.
+- **Dáng:** tóc bob nâu có mái, băng đô hoa hồng, áo hồng tay kẻ, váy tím dài, giày vàng. Lời Boss: "Giữ bộ này". Không nặn lại, không vẽ lại mặt, không đổi bộ đồ, không dùng `asset-chung/com-game.glb` cho truyện. Màu đã chỉnh theo Ba, Mẹ, đừng tô lại.
+- **Số đo:** 614 KB, 14.125 tam giác, ảnh màu 1536, 19 khớp cùng tên với Ba, Mẹ, chớp mắt và nói được. Nặng hơn mức 150 đến 330 KB của bạn khác, chấp nhận riêng cho Cốm. Đã nén, đừng chạy `quantize.py`.
+- **Cao trong truyện 0,95** (tính cả bông hoa), thay cho 0,82 của Cốm cũ.
+
+Thay vào một truyện:
+1. Chép `com.glb` vào `shared/models/cast/v2/`, `tay.js` vào `shared/`. Hai file này đi cùng nhau, thiếu `tay.js` mới thì ống tay đâm vào váy. Khung tạo bằng `CC/tao-bo-khung.py`, `CC/tao-truyen-moi.py` đã có sẵn Cốm này, bỏ qua bước 1. Sửa chiều cao Cốm thành 0,95 trong `shared/setup.js`, tăng số `?v=` của model ở cả `shared/setup.js` lẫn `tools/mkindex.mjs` rồi chạy lại `mkindex.mjs`. Truyện chưa có tay khớp: làm theo mục "Tay có khớp" bên dưới trước.
+2. Váy dài: xem lại chỗ Cốm ngồi, leo, cúi, cầm đồ trước bụng, để váy và tay áo không xuyên bàn ghế. Bông hoa cao hơn đầu, chừa chỗ ở khung cận.
+3. Cảnh cần đồ riêng theo cốt truyện (lặn, tuyết, đồ hóa trang) thì giữ đồ theo truyện, ghi vào danh sách cho Boss xem.
+4. Tìm lời có nhắc áo, váy, tóc cũ của Cốm. Truyện khóa lời thì liệt kê, không tự đổi.
+5. Chạy `pairs`, `walks`, `runs`, `tay-soat`, `play` cho mọi chương, soi hình từng câu, chụp lại ảnh bìa chương và bìa truyện.
+
+Đã chạy trọn một chương (chương 5 Kho Báu Chữ Nghĩa) trên máy cloud không lỗi. Chưa thử trên iPhone thật (28/12).
 
 ## Dùng ngay
 | Nhóm | Ở đâu |
 |---|---|
-| Cốm, Sao Ước, Bác Cú, Bác Tanaka, Robot Bin | `KBCN/nhan-vat/{com,sao,baccu,tanaka,bin}.glb` |
+| **Cốm** | `REPO/huong-dan/nhan-vat/com-hanbok/com.glb` và `tay.js`, xem mục ngay trên |
+| Sao Ước, Bác Cú, Bác Tanaka, Robot Bin | `KBCN/nhan-vat/{sao,baccu,tanaka,bin}.glb` |
 | Ba, Mẹ của Cốm | `KBCN/nhan-vat/{ba,me}.glb`, bản Boss duyệt 28/12, có trên `main` từ commit `823b9d1`. Từ 28/12 tay của **Cốm, Ba, Mẹ, `covi`** có khuỷu, cổ tay, ngón (19 khớp): bốn mẫu này phải đi cùng `shared/tay.js` và `shared/nguoilon.js`, khung mới đã lấy sẵn. Xem mục "Tay có khớp" bên dưới. Không dùng `GAU/nguon/ch40/models/cast/bo.glb`, đó là mẫu cũ |
 | **Gia đình Dẻo**: Dẻo, Dẻo em, Bé Dẻo | mẫu gốc `truyen-cu/nhan-vat/{deo,deo-em,be-deo}.glb`, mặt ở `truyen-cu/nhan-vat/mat-deo/`. Boss dặn 28/12: "Gia đình dẻo ko nặn lại nhé". Cách đưa vào khung ở ngay dưới bảng |
 | Bạn thay cho nhân vật hãng khác | `KBCN/nhan-vat/{ti,may,bap,nhim,en,khoai,nep,dau,na,ngo,lichnho}.glb` |
@@ -26,7 +43,7 @@ Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương
 **Tay có khớp (Cốm, Ba, Mẹ, `covi`).** Kịch bản viết như cũ: `pose`, `walk`, `hold` ở `FRONT`. Mã tự gập khuỷu, xoay cổ tay, đặt đồ vào lòng bàn tay, chuyển dáng mượt.
 - Đặt món đang cầm xuống: cho bạn đó quay về chỗ đặt trước, rồi mới buông, để món đồ không quệt tay hay tóc: `['pose', 'com', 'holdShow', [chỗ đặt]], ['delay', 480, ['drop', 'com']], ['delay', 480, ['put', …]], ['delay', 900, ['pose', 'com', 'reachTouch', …]]` (mẫu: KBCN chương 21, cảnh 4). `tay.js` tự mở tay ra rồi mới hạ.
 - Người ngồi bàn: ghi `taban: <độ cao mặt bàn>` cho người đó trong `startActors`, tay nghỉ sẽ đặt lên bàn (mẫu: chương 12, cảnh 4 của KBCN).
-- Truyện đã làm trước 28/12 (Phát Minh, Bếp Quậy, Vẹt) muốn dùng: chép 4 GLB vào `shared/models/cast/v2/`, chép `shared/tay.js`, `shared/nguoilon.js`; trong `shared/crowd.js` gọi `grownUps(all, elapsed, h)` ngay sau `step0(elapsed, dt)`; rồi chạy các phép kiểm dưới đây cho mọi chương. Không chép GLB mà quên `tay.js`: tay sẽ thẳng đơ.
+- Truyện đã làm trước 28/12 (Phát Minh, Bếp Quậy, Vẹt) muốn dùng: chép 4 GLB (Cốm lấy ở `huong-dan/nhan-vat/com-hanbok/`) vào `shared/models/cast/v2/`, chép `shared/tay.js`, `shared/nguoilon.js`; trong `shared/crowd.js` gọi `grownUps(all, elapsed, h)` ngay sau `step0(elapsed, dt)`; rồi chạy các phép kiểm dưới đây cho mọi chương. Không chép GLB mà quên `tay.js`: tay sẽ thẳng đơ.
 - Người lớn mới: `tools/blender/taykhop.py` (`xuong`, `canhtay`), rồi thêm một dòng vào bảng `NGUOI` trong `tay.js`.
 - Kiểm: `node tools/qa/tay-soat.mjs NN` (tay xuyên đồ, chạm người khác, che mắt, giật), `node tools/qa/tay.mjs OUT "idle,cheer>clap" 0,45,90` (hình từng tư thế và lúc chuyển), `node tools/qa/tay-anh.mjs NN OUT` (cắt cận từng người ở mọi câu).
 
@@ -39,7 +56,7 @@ cp CC/deo.js /home/user/book/shared/deo.js         # rồi gọi giaDinhDeo(all,
 - **Đừng chạy `quantize.py`** cho ba mẫu này: lệnh đó bỏ ảnh trong file, mất mặt.
 - Mặt là một mảnh ảnh trong suốt, khớp `mouth`, `eyes` không kéo được. `shared/deo.js` thay ảnh khi nói, chớp mắt, reo, ngạc nhiên.
 - Tay chân giãn dài bằng lệnh kịch bản `['gian', 'deo', { tay: 1.6, chan: 1.4 }]`. Bàn tay cũng dài theo, nên giữ dưới 1,8.
-- Cao trong truyện: Dẻo 0,84 m, Bé Dẻo 0,70, Dẻo em 0,50 (Cốm 0,82).
+- Cao trong truyện: Dẻo 0,84 m, Bé Dẻo 0,70, Dẻo em 0,50 (Cốm 0,95, tính cả bông hoa).
 - `qa/glb-mesh-qa.mjs` báo `PRIM_AREA_EXCEEDED` vì dáng Dẻo tròn đều. Bỏ qua, đó là thiết kế gốc. Cổng kit không chạy lệnh này.
 - Chưa thấy trên trình duyệt: chương đầu có Dẻo phải soi mặt, chớp mắt, giãn tay ở `look.sh` và `play.mjs`.
 

@@ -47,7 +47,7 @@ Cột cuối là file đã sửa. Khung ở mục 3 đã lấy sẵn các bản 
 | Cỏ mọc xuyên gạch, bậc, sàn, dưới nước | Ô cỏ chưa trừ nền cứng | `python3 tools/qa/comat.py NN`, thêm `fix` trước số chương để dọn; `build.sh NN world` đã tự dọn. Cỏ nằm trong đá, tường: `python3 tools/qa/covat.py NN` | `tools/qa/comat.py`, `covat.py` |
 | Cả chương không có cỏ | Mặt hồ đặt cao, từ -0,08 trở lên, làm xoá cỏ cả bãi phẳng | `worldlib.py` trong khung hiện nay chỉ xoá cỏ quanh hồ. Khung lấy từ trước 2026-12-28 thì chép lại file này rồi dựng lại `world` | `tools/blender/worldlib.py` |
 | Máy quay nhảy giữa hai câu cận cảnh liền nhau, hoặc khi đổi cảnh ngay tại chỗ | `focus()` đổi đích ngay khi đang ở cận cảnh; `travelTo` chỉ lướt khi sang khu khác | Phải lướt. `node tools/qa/quay.mjs NN` ra `nhay 0` và `khung nhay 0`. Lướt có xuyên tường, cây không: xem `xuyen.py` ở mục 6 | `shared/chapter-kit.js`, `shared/choreo.js` |
-| Mặt phẳng, tròn như cái đĩa | Mắt mũi vẽ lên mặt phẳng | Nặn khối trán, má, mũi, cằm. Xem cả góc nghiêng 45 độ, không chỉ chính diện | mẫu tốt: `KBCN/nhan-vat/com.glb` |
+| Mặt phẳng, tròn như cái đĩa | Mắt mũi vẽ lên mặt phẳng | Nặn khối trán, má, mũi, cằm. Xem cả góc nghiêng 45 độ, không chỉ chính diện | mẫu tốt: `REPO/huong-dan/nhan-vat/com-hanbok/com.glb` |
 | Tay người như que cứng, đồ cầm dính vào mẩu tay | Cả cánh tay một khớp vai, ngắn, không khuỷu | Dùng mẫu có khớp tay và `shared/tay.js`; mục "Tay có khớp" trong `MODEL.md` | `shared/tay.js`, `tools/blender/taykhop.py` |
 | Tay che mắt khi reo | Tay quá dài so với đầu | Thử tư thế `cheer`, `wave` ngay khi nặn xong | `tools/blender/cast_ban.py` |
 | Người biến mất hoặc mờ sau khi qua cửa | Độ mờ không trả về 1 | Chờ hết đoạn mờ rồi mới soi | `shared/chapter-kit.js` |

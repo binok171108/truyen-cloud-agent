@@ -6,6 +6,8 @@ Dành cho agent mới, chưa biết gì về dự án. Chọn một trong hai fi
 | Chuyển một truyện cũ trong `truyen-cu/` sang kiểu 3D mới | [CHUYEN-TRUYEN-CU.md](CHUYEN-TRUYEN-CU.md) |
 | Làm một truyện mới từ đầu | [LAM-TRUYEN-MOI.md](LAM-TRUYEN-MOI.md) |
 
+**Mới 28/12:** Cốm đổi sang mẫu mặc hanbok, dùng cho mọi truyện. File và cách thay ở đầu [MODEL.md](MODEL.md), [ảnh](COM-MOI.jpg).
+
 | File dùng chung | Nói về |
 |---|---|
 | [CHUNG.md](CHUNG.md) | ba cửa kiểm bắt buộc, lỗi đã gặp, máy, đóng gói, GitHub, chia việc |

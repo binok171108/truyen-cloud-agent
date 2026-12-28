@@ -11,7 +11,12 @@ for d in ('shared','engine','tools','qa','hooks','template','vendor','.claude'):
 for f in ('index.html','package.json','GUIDE.md','AGENT.md','LOOK.md','README_AGENT.md','README-TICH-HOP.md'): shutil.copy(f'{N}/{f}',R)
 for f in ('vet','cunkl'): os.remove(f'{R}/shared/models/cast/v2/{f}.glb')
 for f in ('sao',): shutil.copy(f'{K}/shared/models/cast/v2/{f}.glb',f'{R}/shared/models/cast/v2/')
-for f in ('tools/mkpub.mjs','shared/pack.js','tools/cai-may.sh','tools/qa/thu.mjs','tools/qa/webgpu.mjs','tools/qa/webgpu-shim.js','tools/qa/nho.mjs','tools/qa/sokhop.mjs','tools/qa/walks.mjs','tools/qa/runs.mjs','tools/qa/solidmap.py','tools/kiem.sh','tools/qa/look.sh','tools/qa/gate.sh','tools/blender/worldlib.py','tools/blender/lite.py','tools/blender/cast_ban.py','tools/blender/cast_nguoi.py','tools/blender/ba_me3.py','tools/blender/figlib.py','shared/crowd.js','shared/nguoilon.js','shared/nav-walk.js','tools/qa/quay.mjs','tools/qa/covat.py','tools/qa/giua.mjs'): shutil.copy(f'{K}/{f}',f'{R}/{f}')      # bản mới hơn
+for f in ('tools/mkpub.mjs','shared/pack.js','tools/cai-may.sh','tools/qa/thu.mjs','tools/qa/webgpu.mjs','tools/qa/webgpu-shim.js','tools/qa/nho.mjs','tools/qa/sokhop.mjs','tools/qa/walks.mjs','tools/qa/runs.mjs','tools/qa/solidmap.py','tools/kiem.sh','tools/qa/look.sh','tools/qa/gate.sh','tools/blender/worldlib.py','tools/blender/lite.py','tools/blender/cast_ban.py','tools/blender/cast_nguoi.py','tools/blender/ba_me3.py','tools/blender/figlib.py','shared/crowd.js','shared/nguoilon.js','tools/qa/tay.mjs','tools/qa/tay-soat.mjs','tools/qa/tay-anh.mjs','shared/nav-walk.js','tools/qa/quay.mjs','tools/qa/covat.py','tools/qa/giua.mjs'): shutil.copy(f'{K}/{f}',f'{R}/{f}')      # bản mới hơn
+here=os.path.dirname(os.path.abspath(__file__))
+for f,d in (('com.glb','shared/models/cast/v2'),('tay.js','shared')): shutil.copy(f'{here}/../nhan-vat/com-hanbok/{f}',f'{R}/{d}/{f}')      # Cốm mặc hanbok, bản chuẩn, dù nguồn mượn còn Cốm cũ
+v=int(re.search(r'com\.glb\?v=(\d+)',open(R+'/tools/mkindex.mjs').read()).group(1))
+for f in ('shared/setup.js','tools/mkindex.mjs'): s=open(f'{R}/{f}').read(); open(f'{R}/{f}','w').write(s.replace(f'.glb?v={v}',f'.glb?v={v+1}'))
+v+=1
 os.makedirs(R+'/tts'); shutil.copy(K+'/tts/cap-nhat-tieng.mjs',R+'/tts'); os.makedirs(R+'/facts')
 os.remove(R+'/tools/sync.sh'); os.remove(R+'/tools/goi.py')
 khoa=set(json.load(open(R+'/qa/engine-hashes.json'))['files']); a,b=len(ma)+1,len(ma)+5; dem=0
@@ -22,7 +27,7 @@ for p in glob.glob(R+'/**/*',recursive=True):
     for x in ('slice(10, 14)','slice(9, 13)'): t=t.replace(x,f'slice({a}, {b})')
     t=t.replace('Đội Cứu Hộ Động Vật Của Vẹt Loa Phóng Thanh',title).replace('dongvatla',ma).replace('chunghia',ma).replace('DA-SUA-SO-VOI-BAN-CU','DA-SUA-SO-VOI-THIET-KE')
     if t!=s: open(p,'w',encoding='utf-8').write(t); dem+=1
-s=open(R+'/shared/setup.js').read(); s,k=re.subn(r"const FRIENDS = .*\n","export const FRIENDS = [['com', 'Cốm', 0.82]];   // thêm bạn cố định của truyện: ['id', 'Tên', chiều cao trong truyện (m), { hover: true, yHover: 1.2 } nếu bạn ấy bay], model ở shared/models/cast/v2/id.glb\n",s); assert k==1; open(R+'/shared/setup.js','w').write(s)
+s=open(R+'/shared/setup.js').read(); s,k=re.subn(r"const FRIENDS = .*\n","export const FRIENDS = [['com', 'Cốm', 0.95]];   // thêm bạn cố định của truyện: ['id', 'Tên', chiều cao trong truyện (m), { hover: true, yHover: 1.2 } nếu bạn ấy bay], model ở shared/models/cast/v2/id.glb\n",s); assert k==1; open(R+'/shared/setup.js','w').write(s)
 def va(f,*cap):
     s=open(f'{R}/{f}',encoding='utf-8').read()
     for x,y in cap:
@@ -40,7 +45,7 @@ if 'travel.o0' not in open(R+'/shared/chapter-kit.js',encoding='utf-8').read():
 va('tools/qa/playall.sh',('N=$1; export NODE_PATH','N=$1; export LD_LIBRARY_PATH=/tmp; export NODE_PATH'))
 va('tools/kiem.sh',("run choi node tools/qa/play.mjs $N;","for r in 1-2 3-3 4-4; do run choi$r node tools/qa/play.mjs $N /tmp/play/ch$N 844x390 $r; done;"),("run cham node tools/qa/thu.mjs $N 844x390 cham; ",""),("timeout 170","timeout 420"))
 s=open(R+'/tools/kiem.sh').read(); s=re.sub(r'node tools/tts\.mjs \$N > .*\n','echo "LỜI: $(node tools/tts.mjs 2>&1 | tail -1 | cut -c1-200)"\n',s,count=1); open(R+'/tools/kiem.sh','w').write(s)
-va('tools/mkindex.mjs',("'../shared/models/cast/v2/com.glb?v=2', '../shared/models/cast/v2/doozie.glb?v=2', '../shared/models/cast/v2/vet.glb?v=2', '../shared/models/cast/v2/cunkl.glb?v=2'","...FRIENDS.map(([id]) => `../shared/models/cast/v2/${id}.glb?v=2`)"),("import fs from 'node:fs';","import fs from 'node:fs'; import { FRIENDS } from '../shared/setup.js';"))
+va('tools/mkindex.mjs',(', '.join(f"'../shared/models/cast/v2/{i}.glb?v={v}'" for i in ('com','doozie','vet','cunkl')),"...FRIENDS.map(([id]) => `../shared/models/cast/v2/${id}.glb?v=%d`)"%v),("import fs from 'node:fs';","import fs from 'node:fs'; import { FRIENDS } from '../shared/setup.js';"))
 for x in ('shared/models/cast/v2/doozie.glb','tools/blender/cast_vet.py'): os.path.exists(f'{R}/{x}') and os.remove(f'{R}/{x}')
 dau=f'''> **Khung mượn từ truyện Đội Cứu Hộ Động Vật, dùng cho "{title}".** Phần chuẩn hình, lệnh và bài học giữ nguyên giá trị.
 > `ch01` và các `chNN` nhắc trong bài là chương của truyện kia: `{repo}/doi-cuu-ho-dong-vat-cua-vet-loa-phong-thanh/nguon/chNN`. `/home/user/bep` là `{repo}/bep-quay-hoa-hoc-cua-noi-loc-coc/nguon`. `docs/look` không có, xem ảnh bìa `chNN/textures/poster.webp`.

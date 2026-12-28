@@ -26,13 +26,17 @@ def va(f,*cap):
         if s.count(x)!=1: sys.exit(f'{f}: chỗ cần vá không khớp ({s.count(x)} lần): {x[:60]}')
         s=s.replace(x,y)
     open(f'{R}/{f}','w',encoding='utf-8').write(s)
+for f,d in (('com.glb','shared/models/cast/v2'),('tay.js','shared')): shutil.copy(f'{here}/../nhan-vat/com-hanbok/{f}',f'{R}/{d}/{f}')      # Cốm mặc hanbok, bản chuẩn, dù nguồn mượn còn Cốm cũ
+v=int(re.search(r'com\.glb\?v=(\d+)',open(R+'/tools/mkindex.mjs').read()).group(1))
+for f in ('shared/setup.js','tools/mkindex.mjs'): s=open(f'{R}/{f}').read(); open(f'{R}/{f}','w').write(s.replace(f'.glb?v={v}',f'.glb?v={v+1}'))
+v+=1
 # Bút Lông Thần, Bác Cú là bạn cố định của riêng truyện 10. Bạn cố định của truyện mới thêm vào FRIENDS (shared/setup.js) và hai dòng tải sẵn (tools/mkindex.mjs).
 va('shared/setup.js',("const FRIENDS = ","export const FRIENDS = "))
 va('tools/qa/walks.mjs',("new Set(['sao', ...(S.cast || []).filter((c) => c[3]?.hover).map((c) => c[0])])",'new Set([...BAY, ...(S.cast || []).filter((c) => c[3]?.hover).map((c) => c[0])])'),("import fs from 'node:fs'; import { createNav","import fs from 'node:fs'; import { FRIENDS, BAN } from '../../shared/setup.js'; import { createNav"),("let bad = 0, all = 0","const BAY = [...FRIENDS.filter((f) => f[3]?.hover).map((f) => f[0]), ...Object.keys(BAN).filter((k) => BAN[k][2]?.hover)]; let bad = 0, all = 0"))
 s=open(R+'/shared/setup.js').read(); f=re.search(r"export const FRIENDS = .*\n",s).group(0)
-va('shared/setup.js',(f,"export const FRIENDS = [['com', 'Cốm', 0.82], ['sao', 'Sao Ước', 0.42, { hover: true, yHover: 1.5 }]];\n"),
+va('shared/setup.js',(f,"export const FRIENDS = [['com', 'Cốm', 0.95], ['sao', 'Sao Ước', 0.42, { hover: true, yHover: 1.5 }]];\n"),
    ("order = [[1, 0, 2], [2, 1, 0], [0, 2, 1], [1, 2, 0]][(S.n * 3 + k * 5) % 4]","so = Object.keys(LOI.chu).filter((m) => m.startsWith(`${q}.lc`)).length, order = so === 3 ? [[1, 0, 2], [2, 1, 0], [0, 2, 1], [1, 2, 0]][(S.n * 3 + k * 5) % 4] : Array.from({ length: so }, (_, i) => (i + S.n + k) % so)"))
-va('tools/mkindex.mjs',(", '../shared/models/cast/v2/com.glb?v=3', '../shared/models/cast/v2/sao.glb?v=3', '../shared/models/cast/v2/baccu.glb?v=3', '../shared/models/cast/v2/butlong.glb?v=3']",", ...FRIENDS.filter(([id]) => !(S.away || []).includes(id)).map(([id]) => `../shared/models/cast/v2/${id}.glb?v=3`)]"),("import fs from 'node:fs';","import fs from 'node:fs'; import { FRIENDS } from '../shared/setup.js';"))
+va('tools/mkindex.mjs',(''.join(f", '../shared/models/cast/v2/{i}.glb?v={v}'" for i in ('com','sao','baccu','butlong'))+']',", ...FRIENDS.filter(([id]) => !(S.away || []).includes(id)).map(([id]) => `../shared/models/cast/v2/${id}.glb?v=%d`)]"%v),("import fs from 'node:fs';","import fs from 'node:fs'; import { FRIENDS } from '../shared/setup.js';"))
 # model của hãng khác và bạn riêng của truyện 10 không theo sang
 for x in ('shared/cover.webp','tools/qa/bia.mjs','tools/qa/ech01.mjs',*(f'shared/models/cast/v2/{i}.glb' for i in ('doozie','pixie','puggie','butlong'))): os.path.exists(f'{R}/{x}') and os.remove(f'{R}/{x}')
 for f in ('GUIDE.md','LOOK.md','README-TICH-HOP.md'):
@@ -55,7 +59,7 @@ if co:
     va('shared/choreo.js',("      case 'hold': hold(","      case 'gian': { const c = cast.actors[a[0]]; if (c) { c.gian = a[1] || null; if (now) c.__gian = { tay: 1, chan: 1, ...(a[1] || {}) }; } break; }      // ['gian', 'deo', { tay: 1.6, chan: 1.4 }]\n      case 'hold': hold("))
     luon=[k for k in co if co[k]==n and k!='deo2']; ban=[k for k in co if k not in luon]
     if luon: va('shared/setup.js',("{ hover: true, yHover: 1.5 }]];\n","{ hover: true, yHover: 1.5 }]"+''.join(f", ['{k}', '{DEO[k][0]}', {DEO[k][1]}]" for k in luon)+"];\n"))
-    if ban: va('shared/setup.js',("export const BAN = { ","export const BAN = { "+''.join(f"{k}: ['{DEO[k][0]}', {DEO[k][1]}"+(", { url: '../shared/models/cast/v2/deo.glb?v=3' }" if k=='deo2' else '')+"], " for k in ban)))
+    if ban: va('shared/setup.js',("export const BAN = { ","export const BAN = { "+''.join(f"{k}: ['{DEO[k][0]}', {DEO[k][1]}"+(", { url: '../shared/models/cast/v2/deo.glb?v=%d' }"%v if k=='deo2' else '')+"], " for k in ban)))
 for i in range(1,n+1): os.makedirs(f'{R}/ch{i:02d}',exist_ok=True)
 subprocess.run(['node','tools/loi.mjs'],cwd=R,check=True,stdout=subprocess.DEVNULL); subprocess.run(['node','tools/mkbook.mjs','1'],cwd=R,check=True,stdout=subprocess.DEVNULL)
 open(R+'/loi/KE-HOACH.md','w').write(f'# Kế hoạch: {title}\n\n| Ch | Khu A | Khu B | Khu C | Việc chính | Lời buộc cảnh |\n|---|---|---|---|---|---|\n'+''.join(f'| {i} | | | | | |\n' for i in range(1,n+1)))

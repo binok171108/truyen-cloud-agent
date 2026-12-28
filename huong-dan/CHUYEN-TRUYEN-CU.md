@@ -92,7 +92,7 @@ Làm mục 6. **Dừng ở đây hỏi Boss một lần** nếu truyện có câ
 ### Bước 6. Nhân vật
 Lấy theo bảng ở `MODEL.md`. Ai chưa có mẫu mới thì nặn trước khi giao chương. Gia đình Dẻo (truyện 06, 07, 08, 09) dùng mẫu gốc, khung đã chép và khai tên sẵn: đừng nặn, đừng tô lại. Chép vào `shared/models/cast/v2/<id>.glb`, khai tên và chiều cao trong `BAN` hoặc `FRIENDS` ở `shared/setup.js`.
 - Bạn có mặt gần như mọi chương để trong `FRIENDS`, vd `['ba', 'Ba', 1.28]`. Chương vắng mặt bạn ấy thì ghi `away: ['ba']` trong kịch bản, nếu không là tải thừa (cửa 1). `khung-chuong.mjs` tự ghi dòng này cho bạn không có lời.
-- Người còn lại để trong `BAN`, vd `co: ['Cô giáo', 1.24]`. Chiều cao là mét trong truyện, Cốm 0,82.
+- Người còn lại để trong `BAN`, vd `co: ['Cô giáo', 1.24]`. Chiều cao là mét trong truyện, Cốm mới 0,95 (`MODEL.md`, mục Cốm mới).
 - Đồ có mặt cả truyện (sổ, bản đồ, cây lớn dần) nặn một lần, để ở `shared/models/props/`, ghi tên vào `CHUNG` ở `shared/setup.js`.
 - Đồ đội, đeo: `hold` chỉ có ba chỗ `FRONT L R`, chưa có trên đầu. Cần mũ, khăn thì nặn thêm một mẫu nhân vật đã đội sẵn.
 - Cùng mã nhưng khác người: `co` là Cô giáo ở các truyện khác, nhưng ở truyện 10 bị đổi thành Bà cụ. `cu` và `baccu`, `rua` và `ongrua`, `bin` và `robotbin` cũng dễ lẫn. Luôn đối chiếu `loi/vai.csv`.

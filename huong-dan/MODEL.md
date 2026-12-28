@@ -24,6 +24,7 @@ python3 -I CC/soi-glb.py /tmp/xem.jpg 5 360 300 20 0 REPO/KBCN/nhan-vat/com.glb=
 Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương) hoặc `chNN/models/cast|props/` (một chương). Mẫu trong repo đã nén, không nén lần nữa.
 
 **Tay có khớp (Cốm, Ba, Mẹ, `covi`).** Kịch bản viết như cũ: `pose`, `walk`, `hold` ở `FRONT`. Mã tự gập khuỷu, xoay cổ tay, đặt đồ vào lòng bàn tay, chuyển dáng mượt.
+- Đặt món đang cầm xuống: cho bạn đó quay về chỗ đặt trước, rồi mới buông, để món đồ không quệt tay hay tóc: `['pose', 'com', 'holdShow', [chỗ đặt]], ['delay', 480, ['drop', 'com']], ['delay', 480, ['put', …]], ['delay', 900, ['pose', 'com', 'reachTouch', …]]` (mẫu: KBCN chương 21, cảnh 4). `tay.js` tự mở tay ra rồi mới hạ.
 - Người ngồi bàn: ghi `taban: <độ cao mặt bàn>` cho người đó trong `startActors`, tay nghỉ sẽ đặt lên bàn (mẫu: chương 12, cảnh 4 của KBCN).
 - Truyện đã làm trước 28/12 (Phát Minh, Bếp Quậy, Vẹt) muốn dùng: chép 4 GLB vào `shared/models/cast/v2/`, chép `shared/tay.js`, `shared/nguoilon.js`; trong `shared/crowd.js` gọi `grownUps(all, elapsed, h)` ngay sau `step0(elapsed, dt)`; rồi chạy các phép kiểm dưới đây cho mọi chương. Không chép GLB mà quên `tay.js`: tay sẽ thẳng đơ.
 - Người lớn mới: `tools/blender/taykhop.py` (`xuong`, `canhtay`), rồi thêm một dòng vào bảng `NGUOI` trong `tay.js`.

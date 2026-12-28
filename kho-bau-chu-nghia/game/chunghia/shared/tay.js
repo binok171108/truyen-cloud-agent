@@ -86,17 +86,20 @@ function cam(a, R, dt, el, kieu) {      // puts the thing in place and says wher
   return mot ? { A: nam(A, [0, -hy, 0], [-.30, .10, 1], [-.12, 1, 0], [.5, -.75, -.4], 16, 24), B: null } : { A: f(A), B: f(B) };
 }
 
+const THA = .36, xoe = (g) => g && { ...g, T: [g.T[0] + .46, g.T[1] - .16, g.T[2] - .06], ng: 4, cu: 6 };
 const NHANH = { di: .20, gasp: .22, clap: .26, cheer: .30 };
 export function tay(all, elapsed, dt) {
   const now = performance.now() * .001;
   for (const a of all) {
     const R = a.__tay === undefined ? (a.__tay = lap(a)) : a.__tay; if (!R) continue;
     const ten = a._isMoving ? 'di' : now < a.waveUntil || a.pose === 'cheer' ? 'cheer' : a.pose; R.noi += ((a.speaking && !a._isMoving ? 1 : 0) - R.noi) * (1 - Math.exp(-dt * 5));
-    const kieu = loai(a, R), khoa = ten + kieu;
-    if (khoa !== R.khoa) { if (R.khoa) { for (const o of [...R.ben]) o.e.forEach((_, i) => o.cu[i].copy(o.q[i])); for (const b of R.than) b.cu.copy(b.ra); R.tu = 0; R.dai = NHANH[ten] || .34; } R.khoa = khoa; }
+    const kieu = loai(a, R); if (kieu) R.tha = 0; else if (R.giu) { R.tha = a._isMoving || ten === 'cheer' || !R.vat.enabled ? 0 : THA; if (!R.tha) R.giu = null; }      // just let go: the hands first open under the thing and wait until it has left them, then come down
+    if (R.tha > 0 && (a._isMoving || (R.tha -= dt) <= 0)) { R.tha = 0; R.mo = null; } if (R.giu && !kieu) { R.mo = R.giu; R.giu = null; }
+    const khoa = R.tha > 0 ? 'tha' : ten + kieu;
+    if (khoa !== R.khoa) { if (R.khoa) { for (const o of [...R.ben]) o.e.forEach((_, i) => o.cu[i].copy(o.q[i])); for (const b of R.than) b.cu.copy(b.ra); R.tu = 0; R.dai = R.tha > 0 ? .10 : NHANH[ten] || .34; } R.khoa = khoa; }
     R.tu += dt; const k = mu(clamp(R.tu / R.dai, 0, 1));
     for (const b of R.than) { b.ra.copy(b.e.getLocalRotation()); if (k < 1) { quay(b.cu, b.ra, k, qa); b.ra.copy(qa); b.e.setLocalRotation(b.ra); } }
-    const g = kieu && cam(a, R, dt, elapsed, kieu);
+    const g = kieu ? cam(a, R, dt, elapsed, kieu) : R.tha > 0 && R.mo; if (kieu) { R.giu = { A: xoe(g.A), B: xoe(g.B) }; R.vat = a.heldProp.ent; }
     for (const o of R.ben) { const s = o.s, f = g && (s > 0 ? g.A : g.B); dat(o, f || the(a, R, ten, elapsed, s)); o.e.forEach((e, i) => { if (k < 1) quay(o.cu[i], o.dich[i], k, o.q[i]); else o.q[i].copy(o.dich[i]); e.setLocalRotation(o.q[i]); }); }
   }
 }

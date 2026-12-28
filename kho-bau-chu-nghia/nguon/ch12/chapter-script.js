@@ -66,7 +66,7 @@ export const CHAPTER_SCRIPT = {
       ] },
     { zone: 'b', light: 'golden', title: 'Mời cả nhà ăn cơm',
       camera: { target: [B, 1.1, -1.7], yaw: 0, pitch: 6, dist: 5.0, fov: 41 }, close: f(B, 0.86, -1.8, 3.2), travelMs: 5400,
-      startActors: { me: { x: B - 0.42, z: -2.6, yaw: 0 }, ba: { x: B + 0.42, z: -2.6, yaw: 0 }, com: { x: B - 1.12, z: -1.82, yaw: 48 }, en: { x: B + 1.12, z: -1.82, yaw: -48 }, sao: { x: B - 1.7, y: 1.06, z: -1.15, yaw: 20 }, butlong: { x: B + 1.76, y: 1.08, z: -1.5, yaw: -20 } },
+      startActors: { me: { x: B - 0.42, z: -2.6, yaw: 0, taban: 0.42 }, ba: { x: B + 0.42, z: -2.6, yaw: 0, taban: 0.42 }, com: { x: B - 1.12, z: -1.82, yaw: 48 }, en: { x: B + 1.12, z: -1.82, yaw: -48 }, sao: { x: B - 1.7, y: 1.06, z: -1.15, yaw: 20 }, butlong: { x: B + 1.76, y: 1.08, z: -1.5, yaw: -20 } },
       setup: [['hide', 'hat'], ['drop', 'ba'], ['hide', 'xoaito']],
       cham: [{ goc: 't4.c1', at: 'butlong', d: [0, 0.42, 0], tu: 4 }, { goc: 't4.c2', at: 'mam', d: [0, 0.26, 0.05], tu: 0, den: 3 }],
       beats: [

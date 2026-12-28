@@ -48,6 +48,7 @@ Cột cuối là file đã sửa. Khung ở mục 3 đã lấy sẵn các bản 
 | Cả chương không có cỏ | Mặt hồ đặt cao, từ -0,08 trở lên, làm xoá cỏ cả bãi phẳng | `worldlib.py` trong khung hiện nay chỉ xoá cỏ quanh hồ. Khung lấy từ trước 2026-12-28 thì chép lại file này rồi dựng lại `world` | `tools/blender/worldlib.py` |
 | Máy quay nhảy giữa hai câu cận cảnh liền nhau, hoặc khi đổi cảnh ngay tại chỗ | `focus()` đổi đích ngay khi đang ở cận cảnh; `travelTo` chỉ lướt khi sang khu khác | Phải lướt. `node tools/qa/quay.mjs NN` ra `nhay 0` và `khung nhay 0`. Lướt có xuyên tường, cây không: xem `xuyen.py` ở mục 6 | `shared/chapter-kit.js`, `shared/choreo.js` |
 | Mặt phẳng, tròn như cái đĩa | Mắt mũi vẽ lên mặt phẳng | Nặn khối trán, má, mũi, cằm. Xem cả góc nghiêng 45 độ, không chỉ chính diện | mẫu tốt: `KBCN/nhan-vat/com.glb` |
+| Tay người như que cứng, đồ cầm dính vào mẩu tay | Cả cánh tay một khớp vai, ngắn, không khuỷu | Dùng mẫu có khớp tay và `shared/tay.js`; mục "Tay có khớp" trong `MODEL.md` | `shared/tay.js`, `tools/blender/taykhop.py` |
 | Tay che mắt khi reo | Tay quá dài so với đầu | Thử tư thế `cheer`, `wave` ngay khi nặn xong | `tools/blender/cast_ban.py` |
 | Người biến mất hoặc mờ sau khi qua cửa | Độ mờ không trả về 1 | Chờ hết đoạn mờ rồi mới soi | `shared/chapter-kit.js` |
 | Phụ đề che chân, biển hiệu bị cắt nửa | Khung hình cố định | Người nói quay ba phần tư ra máy, không ai che. Biển hiệu thấy trọn hoặc không thấy | `engine/book-fixes.js` |

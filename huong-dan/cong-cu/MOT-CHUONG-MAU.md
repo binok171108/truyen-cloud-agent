@@ -51,7 +51,7 @@ node tools/qa/drive.mjs NN                  # làm từng trò, lưu hình sau k
 ## 7. Bẫy đã gặp
 Đọc mục 6 của `REPO/kho-bau-chu-nghia/nguon/MOT-CHUONG.md` (bỏ các dòng nói về trang 5) và bảng lỗi trong `huong-dan/CHUNG.md`.
 - **Gia đình Dẻo** (`deo`, `deoem`, `bedeo`) là mẫu gốc, không nặn lại, không tô lại. Mặt tự đổi khi nói, chớp mắt, reo (`cheer`), ngạc nhiên (`gasp`). Tay chân giãn dài: `['gian','deo',{tay:1.6,chan:1.4}]`, trả lại: `['gian','deo']`.
-- **Ba, Mẹ, Cô** ôm đồ bằng hai tay (`hold` ở `FRONT`), reo, vỗ tay đã có tư thế riêng trong `shared/nguoilon.js`.
+- **Cốm, Ba, Mẹ, Cô** có khuỷu, cổ tay, ngón: `pose`, `walk`, `hold` ở `FRONT` viết như cũ, `shared/tay.js` lo phần còn lại. Ngồi bàn thì ghi `taban: <độ cao mặt bàn>` trong `startActors`. Kiểm thêm `node tools/qa/tay-soat.mjs NN`: không có dòng THROUGH, INTO, EYES kéo dài.
 - `ch*/src/_raw`, `*.raw.glb` là file tạm, không đưa lên repo.
 
 ## 8. Báo cáo (tối đa 8 dòng)

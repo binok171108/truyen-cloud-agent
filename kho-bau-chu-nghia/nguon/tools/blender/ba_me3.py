@@ -5,6 +5,7 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cast_nguoi as CN
 from cast_nguoi import *
 from cast_nguoi import _mesh_nhanh
+from taykhop import xuong, canhtay, vong
 
 HP, NK, SY, LX = .185, .352, .322, .033
 def smax(a, b, k): return -smin(-a, -b, k)
@@ -71,29 +72,19 @@ def cuoi2(F, y, w, h, lip, lt=.0013, up=.0042, teeth=.74):
         t = np.maximum(np.maximum(d + .0003, top(u) - v - h * teeth * np.maximum(.25, 1 - np.abs(u) ** 2.4)), 0 * v - 1); c = over(c, '#fffdf7', soft(t, .0003)); q = np.abs(((x / (w * .27)) + .5) % 1 - .5) * w * .27
         c = over(c, '#d9cbcf', soft(q - .00016, .00022) * soft(t, .0003) * .55); return over(c, mix(lip, '#5a2430', np.array([.55]))[0], soft(np.maximum(np.abs(v - top(u)) - .0003, np.abs(x) - w * 1.02), .0003) * .8)
     F.decal('mouth', 'head', lambda x, v: inn(x, v) - lt, col, lift=.0008, bone='mouth', tris=320, voxel=.0007, box=((-w * 1.5, y - h * 1.8, .01), (w * 1.5, y + h * 1.4, .12)))
-def tay(F, sx, skin, r0=.0168, r1=.0118, al=.104, k=1., vai=None, ex=.60):
-    for s, b in ((1, 'armA'), (-1, 'armB')):
-        sh, el, ha = np.array((s * sx, SY, 0)), np.array((s * (sx + al * .20), SY - al * .48, al * .24)), np.array((s * (sx + al * .32), SY - al * .90, al * .62)); w = ha + np.array([0, -.0050, .0030]); q = lambda *a: tuple(w + np.array([s * a[0], a[1], a[2]]) * k)
-        P_ = [(cap(tuple(sh + (el - sh) * .80), tuple(el), r0 * .94, r0 * .92), .010), (cap(tuple(el), tuple(el + (ha - el) * .45), r0 * .94, r0 * .86), .010), (cap(tuple(el + (ha - el) * .45), tuple(ha), r0 * .86, r1), .010), (ell(q(0, -.002, .003), .0128 * k, .0140 * k, .0125 * k, (30, 0, 0)), .008)]
-        for i, x in enumerate((.0088, .0030, -.0030, -.0086)): P_ += [(cap(q(x, -.0085, .0085), q(x * .92, -.0165 + abs(x - .001) * .22, .0150), .0044 * k, .0038 * k), .0018)]
-        P_ += [(cap(q(-.0095, .0010, .0070), q(-.0145, -.0010, .0165), .0048 * k, .0042 * k), .005)]
-        s0, e0 = np.array((s * sx * .84, SY - .0085, 0)), el; u = (e0 - s0) / np.linalg.norm(e0 - s0); L = np.linalg.norm(e0 - s0) * (ex + .14)
-        sk = (lambda P, n, s0=s0, u=u, L=L: over(F.skinf(P, n), vai, soft((P - s0) @ u - L + .0030, .0005))) if vai else F.skinf      # what the sleeve hides is painted like the shirt
-        F.add(b, P_, sk, tris=860, cull=False, voxel=.0016)
+SLEEVE = lambda sx, al: float(np.linalg.norm([sx * .16 + al * .20, al * .48 - .0085, al * .24]))
 def ao_thun(F, sx, prof, color, ex=.60, r0=.0245, r1=.0232, al=.104, tris=2300, fold=None, y0=.168):
     """T-shirt: body and short sleeves in one skin; the sleeves follow the arms through soft weights"""
     A0 = shell(prof, y0, .345, fold=fold)['sdf']; A = A0; B_ = {}
     for s, b in ((1, 'armA'), (-1, 'armB')):
-        sh, el = np.array((s * sx * .84, SY - .0085, 0)), np.array((s * (sx + al * .20), SY - al * .48, al * .24)); u = (el - sh) / np.linalg.norm(el - sh); L = np.linalg.norm(el - sh) * (ex + .14); e = sh + u * L; c = cap(tuple(sh), tuple(e + u * .02), r0, r1)['sdf']
+        sh, u, _, _ = F.taykhop.ben(s); L = SLEEVE(sx, al) * (ex + .14); e = sh + u * L; c = cap(tuple(sh), tuple(e + u * .02), r0, r1)['sdf']
         B_[b] = (lambda P, c=c, e=e, u=u: smax(c(P), (P - e) @ u, .003))
     def f(P): d = A(P); [d := smin(d, g(P), .017) for g in B_.values()]; return d
     def wt(P):
-        a = A(P); W = {b: ss(a - g(P), -.004, .014) * ss(np.abs(P[:, 0]), sx * .62, sx * 1.02) * (P[:, 0] * (1 if b == 'armA' else -1) > 0) for b, g in B_.items()}; W['spine'] = 1 - W['armA'] - W['armB']; return W
-    F.sleeves = B_; Fig.part(F, 'ao', unit(f), lambda P, n: color(P, n, np.minimum(B_['armA'](P), B_['armB'](P)) < A(P)), 'spine', tris=tris, weights=wt, cull=False, voxel=.0019)
+        a = A(P); W = {b: np.maximum(ss(a - g(P), -.004, .014), ss(a, .0015, .0065) * (g(P) < .004)) * ss(np.abs(P[:, 0]), sx * .50, sx * 1.00) * (P[:, 0] * (1 if b == 'armA' else -1) > 0) for b, g in B_.items()}; W['spine'] = 1 - W['armA'] - W['armB']; return W
+    F.sleeves = B_; Fig.part(F, 'ao', unit(f), lambda P, n: color(P, n, np.minimum(B_['armA'](P), B_['armB'](P)) < A(P)), 'spine', tris=tris, weights=wt, cull=False, voxel=.0019, ao=.20)
 def coao2(F, col, rib, r=.0262, y=.3475, tr=.0036, dip=.0060):
     q = [(math.sin(t) * r * 1.10, y - dip * (.5 + .5 * math.cos(t)), math.cos(t) * r - .001) for t in np.linspace(0, 2 * math.pi, 25)]; F.add('spine', [cap(a, b, tr, tr) for a, b in zip(q, q[1:])], lambda P, n: mix(col, rib, .30 + .25 * np.sin(np.arctan2(P[:, 0], P[:, 2]) * 70)), k=.0, tris=560, cull=False, voxel=.0015)
-def cotay2(F, sx, at_, s, r, col, face=None, w=.0040):
-    F.tayp = (sx, SY, .104); CN.HX, h0 = .32, CN.HX; CN.ctay(F, s, at_, r, col, face, w); CN.HX = h0
 def quan2(F, col, shoe, sole, pw=.0575, pd=.0475, lw=.0264, r1=.0225):
     """trousers in one skin: hips follow the spine, each leg its own bone"""
     dk = mix(col, '#2a2030', np.array([.30]))[0]; A = field([([ell((0, HP + .006, .001), pw * .98, .034, pd * .97)], .0)]); L_ = {b: cap((s * LX, HP - .010, 0), (s * LX * 1.05, .030, .002), lw, r1)['sdf'] for s, b in ((1, 'legA'), (-1, 'legB'))}
@@ -198,8 +189,9 @@ def ba():
         x, y = P[:, 0], P[:, 1]; fr = P[:, 2] > 0; c = mix(SH, SH1, ss(nz3(P * np.array([1, .6, 1]), 60, 4, 2), .1, 1.) * .22); X, Y_ = x, y - .2670
         for q in range(5): t = q * 2 * math.pi / 5; tip = (math.sin(t) * .0165, math.cos(t) * .0165); c = over(c, NV, soft(seg2(X, Y_, [(0, 0), (tip[0] * .62, tip[1] * .62), tip], .0058, .0015), .0005) * fr * ~tay_)
         c = over(c, NV, soft(seg2(X, Y_, [(-.0230, -.0165), (-.0115, -.0230), (0, -.0245), (.0115, -.0230), (.0230, -.0165)], .0013, .0013), .0004) * fr * ~tay_); return over(c, SH1, soft(np.abs(y - .1750) - .0005, .0004) * .8 * ~tay_)
-    ao_thun(F, sx, [(.168, .0635, .0530), (.200, .0615, .0525), (.240, .0620, .0525), (.275, .0650, .0530), (.300, .0660, .0500), (.316, .0640, .0455), (.328, .0550, .0395), (.338, .0410, .0335), (.345, .0310, .0295)], ao, r0=.0238, r1=.0225, fold=lambda a, y: .0014 * np.sin(a * 5 + 1) * np.clip((.23 - y) / .06, 0, 1))
-    coao2(F, SH, SH1, r=.0285, y=.3440, dip=.0080); quan2(F, '#4a4756', '#f7f2ea', '#cfd6e6'); tay(F, sx, SK, r0=.0156, r1=.0112, k=.98, vai=SH1, ex=.60); cotay2(F, sx, .74, 1, .0142, '#3c3947', ('#3c3947', '#5b6a9a'), w=.0040)
+    TK = xuong(F, (sx * .84, SY - .0085, 0), .0610, .0570, ab=46, k=1.06)
+    ao_thun(F, sx, [(.168, .0635, .0530), (.200, .0615, .0525), (.240, .0620, .0525), (.275, .0650, .0530), (.300, .0660, .0500), (.316, .0640, .0455), (.328, .0550, .0395), (.338, .0410, .0335), (.345, .0310, .0295)], ao, r0=.0238, r1=.0207, fold=lambda a, y: .0014 * np.sin(a * 5 + 1) * np.clip((.23 - y) / .06, 0, 1))
+    coao2(F, SH, SH1, r=.0285, y=.3440, dip=.0080); quan2(F, '#4a4756', '#f7f2ea', '#cfd6e6'); canhtay(F, TK, F.skinf, r=(.0150, .0136, .0100), tay_ao=(SLEEVE(sx, .104) * .74 - .0030, SH1)); vong(F, TK, 1, .0095, .0134, '#3c3947', .0040, ('#3c3947', '#5b6a9a'))
     b = F.build(f'{OUT}/ba.glb', 82); mem(f'{OUT}/ba.glb', head); return b
 
 # ───────── Mẹ
@@ -238,8 +230,9 @@ def me():
         song = np.exp(-((n[:, 1] - .22) / .16) ** 2) * ss(-y, -.415, -.385) * ss(s, -.4, .4); khe, sac = lop(P); c = mix(c, '#7d5446', sac * .30); c = mix(over(c, HS, song * .30), '#2c1a1a', khe * .62); return c
     Fig.part(F, 'toc', toc2, mtoc, 'head', tris=7600, density=1.05, voxel=.0018, cull=True, ao=1.0, tint=(.46, .38, .40))
     def ao(P, n, tay_): y = P[:, 1]; c = mix(DE, DE1, ss(nz3(P * np.array([1, .6, 1]), 60, 7, 2), .1, 1.) * .30); return over(c, DE1, soft(np.abs(y - .1740) - .0006, .0004) * .9 * ~tay_)
-    ao_thun(F, sx, [(.168, .0625, .0535), (.190, .0590, .0515), (.225, .0515, .0460), (.250, .0520, .0480), (.278, .0560, .0515), (.300, .0565, .0480), (.315, .0545, .0415), (.327, .0450, .0345), (.337, .0330, .0285), (.345, .0255, .0245)], ao, r0=.0200, r1=.0190, ex=.56, fold=lambda a, y: .0014 * np.sin(a * 7) * np.clip((.215 - y) / .045, 0, 1))
-    coao2(F, DE, DE1, r=.0230, y=.3435, tr=.0030, dip=.0090); quan2(F, '#6b6684', '#fff0dc', '#e8a27c', pw=.0525, pd=.0440, lw=.0246, r1=.0215); tay(F, sx, SK, r0=.0132, r1=.0094, k=.88, vai=DE, ex=.56); cotay2(F, sx, .80, -1, .0110, '#ffc94a', w=.0012)
+    TK = xuong(F, (sx * .84, SY - .0085, 0), .0590, .0550, ab=44, k=.94)
+    ao_thun(F, sx, [(.168, .0625, .0535), (.190, .0590, .0515), (.225, .0515, .0460), (.250, .0520, .0480), (.278, .0560, .0515), (.300, .0565, .0480), (.315, .0545, .0415), (.327, .0450, .0345), (.337, .0330, .0285), (.345, .0255, .0245)], ao, r0=.0202, r1=.0178, ex=.56, fold=lambda a, y: .0014 * np.sin(a * 7) * np.clip((.215 - y) / .045, 0, 1))
+    coao2(F, DE, DE1, r=.0230, y=.3435, tr=.0030, dip=.0090); quan2(F, '#6b6684', '#fff0dc', '#e8a27c', pw=.0525, pd=.0440, lw=.0246, r1=.0215); canhtay(F, TK, F.skinf, r=(.0130, .0117, .0085), tay_ao=(SLEEVE(sx, .104) * .70 - .0030, DE)); vong(F, TK, -1, .0070, .0112, '#ffc94a', .0012)
     b = F.build(f'{OUT}/me.glb', 82); mem(f'{OUT}/me.glb', head); return b
 
 if __name__ == '__main__':

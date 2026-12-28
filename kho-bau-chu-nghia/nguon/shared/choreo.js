@@ -115,7 +115,8 @@ export function createChoreo({ app, world, cast, script }) {
   const stand = (id, p) => { setVisible(id, true); cast.setActorImmediate(id, { x: p.x, y: p.y, z: p.z, yaw: p.yaw ?? 0, pose: 'idle', ignoreCollisions: Boolean(cast.actors[id]?.spec.onTop) }); };
   let curScene = -1, curZone = null, arriveMs = 0;
   function enterScene(s, jump) {
-    const sc = script.scenes[s], prev = script.scenes[curScene], L = `${sc.light}@${sc.zone}`, here = sc.startActors || {}; arriveMs = 0;
+    const sc = script.scenes[s], prev = script.scenes[curScene], L = `${sc.light}@${sc.zone}`, here = sc.startActors || {}; arriveMs = 0; for (const [id, a] of Object.entries(cast.actors)) a.taban = here[id]?.taban;   // taban: height of the table top somebody sits at; the resting hands lie on it (tay.js)
+   
     const dress = (now) => { for (const c of sc.setup || []) run(c, now); };
     if (jump || !prev) {
       world.camera.stopTravel(); world.lighting.apply(L); world.camera.focus(null, true);

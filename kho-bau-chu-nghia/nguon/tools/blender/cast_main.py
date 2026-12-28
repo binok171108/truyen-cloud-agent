@@ -1,5 +1,6 @@
 """The four friends every chapter shares:  python cast_main.py -- OUTDIR com,doozie,gautruc,sao"""
 from figlib import *
+from taykhop import xuong, canhtay
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 OUT = args[0] if args else '/tmp/look'; ONLY = args[1].split(',') if len(args) > 1 else ['com', 'doozie', 'gautruc', 'sao']; os.makedirs(OUT, exist_ok=True)
 M = lambda s, p: (p[0] * s, p[1], p[2])          # mirror
@@ -61,11 +62,12 @@ def com():
     col_ = [ell(M(s, (.0150, .2090, .0195)), .0165, .0045, .0135, (28, s * -22, s * -16)) for s in (-1, 1)]
     F.part('collar', field(col_ + [ring((0, .211, -.002), .0245, .0052)], k=.003), lambda P, n: mix('#ffffff', '#f7dce4', ss(-n[:, 1], -.2, .8)), 'spine', tris=460, voxel=.0013)
     F.part('sash', field([sdf(lambda P: np.maximum(np.abs(np.hypot(P[:, 0], P[:, 2] / .92) - .0412) - .0030, np.abs(P[:, 1] - .1665) - .0062)), bow((0, .1655, -.047), .036, .024, .0075, yaw=180)], k=.003), lambda P, n: mix(ROSE, '#ff9dba', ss(n[:, 1], -.2, 1) * .6), 'spine', tris=900, voxel=.0014)
+    H = xuong(F, (.0500, .1920, 0), .0400, .0305, ab=28, k=.80, bu=1.22, ngan=.80); canhtay(F, H, lambda P, n: mix(SK, '#f0937e', ss(-n[:, 1], .1, 1.) * .16), r=(.0112, .0120, .0102), dau=.35, bend=.0085, tay_ao=(.0330, '#fdf3f1'), tris=1700)
     for s, b in ((1, 'armA'), (-1, 'armB')):
         c = np.array(M(s, (.0560, .1840, 0)))
         def puff(P, c=c, s=s): q = P - c; a = np.arctan2(q[:, 2], q[:, 1] * 1.0 + 1e-9); return .0013 * np.sin(np.arctan2(q[:, 2], q[:, 0]) * 11)
-        sl = field([ell(tuple(c), .0225, .0215, .0228), (ring(M(s, (.0665, .1655, .002)), .0135, .0036), .004)], k=.008, disp=puff)
-        arm(F, s, b, sl, lambda P, n: mix('#fffaf6', '#efd3de', ss(-n[:, 1], .0, 1) * .7), SK)
+        sl = field([ell(tuple(c), .0225, .0215, .0228), (ring(M(s, (.0665, .1655, .002)), .0138, .0038), .004)], k=.008, disp=puff)
+        F.part('sleeve', sl, lambda P, n: mix('#fffaf6', '#efd3de', ss(-n[:, 1], .0, 1) * .7), b, tris=700, ao=.45)
     for s, b in ((1, 'legA'), (-1, 'legB')):
         x = s * .025
         F.part('leg', field([cap((x, .10, 0), (x, .04, 0), .0145, .0128)]), lambda P, n: mix(SK, '#f3a492', ss(-P[:, 1], -.06, -.045) * .2), b, tris=200)

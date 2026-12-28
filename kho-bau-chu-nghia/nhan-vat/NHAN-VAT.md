@@ -4,14 +4,14 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 
 | Tệp | Tên | Là ai | Chương | Cao trong truyện (m) | Tam giác | KB |
 |---|---|---|---|---|---|---|
-| ba.glb | Ba | ba của Cốm: tóc cắt sát, kính gọng mảnh, áo thun vàng | 5 7 12 16 23 30 | 1.28 | 8.137 | 274 |
+| ba.glb | Ba | ba của Cốm: tóc cắt sát, kính gọng mảnh, áo thun vàng | 5 7 12 16 23 30 | 1.28 | 9.577 | 312 |
 | baccu.glb | Bác Cú | giữ Cuốn Sách Cổ | 1 đến 30 | 0.98 | 7.177 | 299 |
 | bacu.glb | Bà cụ | bà cụ mài sắt | 2 | 1.16 | 8.021 | 306 |
 | bap.glb | Bắp | gấu mật ong, khăn cổ đỏ gạch | 4 9 14 16 28 | 0.98 | 5.861 | 224 |
 | bin.glb | Robot Bin | rô bốt lau giếng | 7 | 0.86 | 5.576 | 233 |
 | butlong.glb | Bút Lông Thần | bút lông biết bay, có mặt và ngòi mực | 1 đến 30 | 0.66 | 3.450 | 177 |
-| com.glb | Cốm | bé gái, nhân vật chính | 1 đến 30 | 0.82 | 11.156 | 468 |
-| covi.glb | Cô mất ví | không có lời | 24 | 1.24 | 6.907 | 266 |
+| com.glb | Cốm | bé gái, nhân vật chính | 1 đến 30 | 0.82 | 12.662 | 502 |
+| covi.glb | Cô mất ví | không có lời | 24 | 1.24 | 8.703 | 314 |
 | dau.glb | Đậu | rùa con mai xanh ngọc | 9 14 | 0.82 | 6.052 | 242 |
 | doozie.glb | Doozie | bé gái chủ nhà Doozie | 18 26 | 0.86 | 9.665 | 395 |
 | en.glb | Én | chim én khéo tay | 8 11 12 20 21 23 29 30 | 0.86 | 5.558 | 220 |
@@ -20,7 +20,7 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 | khoai.glb | Khoai | chuột đồng má phính, mũ lá | 6 11 20 | 0.86 | 7.573 | 279 |
 | lichnho.glb | Lịch Nhỏ | quyển lịch bàn biết nói | 3 | 0.78 | 4.040 | 167 |
 | may.glb | Mây | rái cá xanh xám, khăn vàng | 4 5 7 8 13 14 17 21 22 30 | 0.86 | 6.156 | 236 |
-| me.glb | Mẹ | mẹ của Cốm: tóc nâu dài gợn sóng rẽ ngôi, áo thun đen | 5 7 12 16 19 24 30 | 1.24 | 10.350 | 344 |
+| me.glb | Mẹ | mẹ của Cốm: tóc nâu dài gợn sóng rẽ ngôi, áo thun đen | 5 7 12 16 19 24 30 | 1.24 | 11.789 | 382 |
 | mot.glb | Bé Mọt Giấy | mọt sách nhỏ | 1 15 29 30 | 0.36 | 4.197 | 174 |
 | na.glb | Na | vịt con vàng, nơ xanh biển | 10 14 15 19 21 25 30 | 0.87 | 6.217 | 244 |
 | nep.glb | Nếp | thỏ trắng làm bánh | 11 14 27 | 0.98 | 6.388 | 229 |
@@ -40,5 +40,6 @@ Mẫu mới, nặn bằng Blender, dùng trong truyện làm lại. Đây là t�
 ## Cách dùng
 - Trục Y hướng lên, mặt nhìn về phía +Z, chân ở y = 0.
 - Người và bạn thú dùng chung bộ khớp: root, spine, head, armA, armB, legA, legB, mouth, eyes. Các tư thế trong `engine/cast-rig.js` chạy được ngay.
+- Cốm, Ba, Mẹ, cô mất ví (`com ba me covi`) có thêm khớp tay: tayA khA baA ngA cuA và bên B (cánh tay, khuỷu, bàn tay, ngón trỏ, ba ngón kia). Phải đi cùng `shared/tay.js`; thiếu file này thì cánh tay thẳng đơ như que.
 - Năm con vật cuối bảng có khớp riêng, ghi ở cột "Là ai".
 - Mười một bạn Tí, Mây, Bắp, Nhím, Én, Khoai, Nếp, Đậu, Na, Ngô, Lịch Nhỏ thay cho nhân vật của hãng khác trong truyện cũ.

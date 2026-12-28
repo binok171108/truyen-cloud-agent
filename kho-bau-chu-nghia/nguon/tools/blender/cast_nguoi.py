@@ -3,6 +3,7 @@ Speaking friends (nine kit bones): ba me bacu tanaka covi khach1 khach2 bin pixi
 import people2
 from people2 import *
 from scipy.interpolate import PchipInterpolator
+from taykhop import xuong, canhtay
 ALL = ['ba', 'me', 'bacu', 'tanaka', 'covi', 'khach1', 'khach2', 'bin', 'pixie', 'puggie', 'kien', 'khi', 'gacon', 'nghe']
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 OUT = args[0] if args else '/tmp/nguoi'; ONLY = args[1].split(',') if len(args) > 1 else ALL
@@ -76,6 +77,12 @@ def tayao(F, col, skin, kind='dai', sx=.064, cuff=None, sy=.300, al=.104, aw=.02
             u = (el - sh) / np.linalg.norm(el - sh); q = np.array(at(.62)); F.add(b, [cap(at(0), at(.55), aw * 1.12, aw * 1.10)], fabric(col), tris=360, clip=lambda P, q=q, u=u: (P - q) @ u, **kw)
             F.add(b, [cyl(tuple(q - u * .002), tuple(q + u * .006), aw * 1.14, aw * 1.13)], fabric(cuff or col), tris=200, **kw); F.add(b, [cap(at(.3), at(1), aw * .82, aw * .80), cap(at(1), tuple(ha), aw * .80, aw * .68)], F.skinf, tris=420, **kw)
         w = ha + np.array([0, -.0050, .0030]); F.add(b, [ell(tuple(w), .0165 * k, .0180 * k, .0165 * k), ell(tuple(w + np.array([-s * .0015, -.0070, .0060]) * k), .0148 * k, .0125 * k, .0140 * k), cap(tuple(w + np.array([-s * .0090, .0040, .0080]) * k), tuple(w + np.array([-s * .0150, .0030, .0180]) * k), .0062 * k, .0052 * k)], F.skinf, k=.006, tris=360, **kw)
+def aotay(F, H, col, cuff, aw=.0205, r1=.0188, bend=.014):
+    """long sleeves for arms with elbows (taykhop): they bend with the arm"""
+    for s, b in ((1, 'A'), (-1, 'B')):
+        S, u, t, p = H.ben(s); at = lambda d: tuple(S + u * d); L = H.L1 + H.L2; x = lambda P, S=S, u=u: (P - S) @ u; wt = lambda P, b=b, x=x: (lambda e: {'tay' + b: 1 - e, 'kh' + b: e})(ss(x(P), H.L1 - bend, H.L1 + bend))
+        F.add('arm' + b, [cap(at(0), at(H.L1), aw * 1.04, aw * .96), cap(at(H.L1), at(L - .0180), aw * .96, r1)], fabric(col), k=.008, clip=lambda P, x=x: x(P) - L + .0100, weights=wt, tris=900, cull=False, occl=False)
+        F.add('kh' + b, [cyl(at(L - .0150), at(L - .0050), r1 * .98, r1 * .95)], fabric(cuff), k=.0, tris=220, cull=False, occl=False)
 def quan(F, col, shoe, sole='#fff4e2', kind='pants', lx=.032, hp=.165, pw=.060, pd=.050, lw=.0275, sock=None, top=.186):
     """hips and two legs with shoes. kind pants | wide | skin (bare lower legs under a skirt)"""
     if kind != 'skin': F.add('spine', [ell((0, hp + .008, .001), pw, .036, pd)] + [cap((s * lx, hp - .008, 0), (s * lx * 1.03, hp * .80, .001), lw * 1.05, lw * 1.02) for s in (-1, 1)], fabric(col), clip=lambda P: P[:, 1] - top, k=.010)
@@ -316,7 +323,7 @@ def covi():
         def vay(P, n): a = np.arctan2(P[:, 0], P[:, 2]); c = mix(VA, VA1, ss(-np.sin(a * 11), .0, 1.) * .5); return over(over(c, '#ffd9ec', soft(np.abs(P[:, 1] - .0560) - .0018, .0005)), '#ffd9ec', soft(np.abs(P[:, 1] - .0500) - .0007, .0004))
         chanvay(F, [(.038, .0920, .0830), (.070, .0860, .0770), (.110, .0740, .0660), (.150, .0590, .0510), (.175, .0520, .0450)], .038, .175, vay, folds=11, amp=.0034)
         quan(F, SK, '#c8604c', sole='#fff0dc', kind='skin', lw=.0270, sock='#fffaf0')
-        tayao(F, MU, SK, 'dai', sx=.060, cuff=MU1, aw=.0205, k=.95)
+        H = xuong(F, (.0560, .3000, 0), .0590, .0550, ab=25, k=.96); aotay(F, H, MU, MU1); canhtay(F, H, F.skinf, r=(.0130, .0120, .0092))
     return nguoi('covi', than, toc, skin=SK, hair='bob', hair_col='#7a4c3a', eye='#5a3a26', blush='#ff9ea0')
 
 # ───────── Khách 1: a cheerful man with a green cap and a checked shirt

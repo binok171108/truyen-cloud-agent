@@ -27,6 +27,7 @@ def va(f,*cap):
         s=s.replace(x,y)
     open(f'{R}/{f}','w',encoding='utf-8').write(s)
 for f,d in (('com.glb','shared/models/cast/v2'),('tay.js','shared')): shutil.copy(f'{here}/../nhan-vat/com-hanbok/{f}',f'{R}/{d}/{f}')      # Cốm mặc hanbok, bản chuẩn, dù nguồn mượn còn Cốm cũ
+for f in ('ba.glb','me.glb'): shutil.copy(f'{here}/../nhan-vat/ba-me/{f}',f'{R}/shared/models/cast/v2/{f}')      # Ba, Mẹ mẫu mới 29/12, bản chuẩn
 v=int(re.search(r'com\.glb\?v=(\d+)',open(R+'/tools/mkindex.mjs').read()).group(1))
 for f in ('shared/setup.js','tools/mkindex.mjs'): s=open(f'{R}/{f}').read(); open(f'{R}/{f}','w').write(s.replace(f'.glb?v={v}',f'.glb?v={v+1}'))
 v+=1

@@ -28,7 +28,7 @@ Thay vào một truyện:
 |---|---|
 | **Cốm** | `REPO/huong-dan/nhan-vat/com-hanbok/com.glb` và `tay.js`, xem mục ngay trên |
 | Sao Ước, Bác Cú, Bác Tanaka, Robot Bin | `KBCN/nhan-vat/{sao,baccu,tanaka,bin}.glb` |
-| Ba, Mẹ của Cốm | `KBCN/nhan-vat/{ba,me}.glb`, bản Boss duyệt 28/12, có trên `main` từ commit `823b9d1`. Từ 28/12 tay của **Cốm, Ba, Mẹ, `covi`** có khuỷu, cổ tay, ngón (19 khớp): bốn mẫu này phải đi cùng `shared/tay.js` và `shared/nguoilon.js`, khung mới đã lấy sẵn. Xem mục "Tay có khớp" bên dưới. Không dùng `GAU/nguon/ch40/models/cast/bo.glb`, đó là mẫu cũ |
+| **Ba, Mẹ của Cốm** | `REPO/huong-dan/nhan-vat/ba-me/{ba,me}.glb`, mẫu mới Boss duyệt 29/12, xem mục "Ba, Mẹ mới" ngay dưới bảng này. Từ 28/12 tay của **Cốm, Ba, Mẹ, `covi`** có khuỷu, cổ tay, ngón (19 khớp): bốn mẫu này phải đi cùng `shared/tay.js` và `shared/nguoilon.js`, khung mới đã lấy sẵn. Xem mục "Tay có khớp" bên dưới. `GAU/nguon/ch40/models/cast/bo.glb` là cùng file với `ba.glb` |
 | **Gia đình Dẻo**: Dẻo, Dẻo em, Bé Dẻo | mẫu gốc `truyen-cu/nhan-vat/{deo,deo-em,be-deo}.glb`, mặt ở `truyen-cu/nhan-vat/mat-deo/`. Boss dặn 28/12: "Gia đình dẻo ko nặn lại nhé". Cách đưa vào khung ở ngay dưới bảng |
 | Bạn thay cho nhân vật hãng khác | `KBCN/nhan-vat/{ti,may,bap,nhim,en,khoai,nep,dau,na,ngo,lichnho}.glb` |
 | Vai phụ | `KBCN/nhan-vat/{bacu,khach1,khach2,covi,mot}.glb` |
@@ -39,6 +39,15 @@ Thay vào một truyện:
 | Ảnh vân bề mặt | `KBCN/nguon/shared/tex/*.webp` |
 
 Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương) hoặc `chNN/models/cast|props/` (một chương). Mẫu trong repo đã nén, không nén lần nữa.
+
+**Ba, Mẹ mới (Boss duyệt 29/12/2026).** Ảnh: `BA-ME-MOI.jpg` cạnh file này. Mọi truyện có Ba, Mẹ đều dùng hai mẫu này; truyện agent nào làm thì agent đó tự thay.
+- **File:** `REPO/huong-dan/nhan-vat/ba-me/ba.glb` (564620 byte) và `me.glb` (516292 byte). Đây là bản chuẩn: thấy `ba.glb`, `me.glb` ở nơi khác trong repo khác hai file này thì đó là mẫu cũ, đừng lấy. `truyen-cu/nhan-vat/{ba,me}.glb` là mẫu của truyện cũ, không dùng cho truyện làm lại.
+- **Dáng:** Ba tóc cắt sát, kính tròn gọng mảnh, áo thun vàng in ngôi sao, quần xanh đen. Mẹ tóc nâu buộc sau, áo sơ mi xanh, quần ngắn màu kem. Model Boss gửi: không nặn lại, không vẽ lại mặt, không đổi bộ đồ.
+- **Cao trong truyện:** Ba 1,28, Mẹ 1,24, bằng mẫu cũ, nên không phải dời chỗ đứng. 19 khớp cùng tên, đi cùng `tay.js`. Ba 551 KB, Mẹ 504 KB, đã nén, đừng chạy `quantize.py`.
+- **Thay vào truyện:** lấy bản mới nhất của nhánh `main` trước, chép đè hai file vào `shared/models/cast/v2/` (hoặc `chNN/models/cast/`; khung dựng trước 29/12 còn mẫu cũ ở đó), tăng số `?v=`, chụp lại ảnh bìa các chương có Ba, Mẹ, chạy `tay-soat`, `play`, soi hình từng câu. Lời nào nhắc tóc dài hay áo đen của Mẹ thì xem lại.
+- **Khung:** `CC/tao-bo-khung.py` tự lấy hai mẫu này. `CC/tao-truyen-moi.py` không kèm Ba, Mẹ: truyện nào cần thì chép vào theo dòng trên.
+- **Miệng lúc nói:** chỉ có răng trên và khoang tối, không lưỡi. Mảng hồng sát môi dưới từng bị Boss chê là giống lè lưỡi.
+- Trên áo Ba không in chữ hay hình của hãng nào.
 
 **Tay có khớp (Cốm, Ba, Mẹ, `covi`).** Kịch bản viết như cũ: `pose`, `walk`, `hold` ở `FRONT`. Mã tự gập khuỷu, xoay cổ tay, đặt đồ vào lòng bàn tay, chuyển dáng mượt.
 - Tranh, ảnh, bưu thiếp, thẻ chữ (mỏng, bè ngang): `tay.js` bản 29/12 tự cho Cốm cầm hai mép và ngả tấm ra khỏi váy. Bề ngang vừa tay là khoảng 0,3 đến 0,42 m, to hơn thì tay đỡ ở mép dưới.

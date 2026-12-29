@@ -9,7 +9,7 @@ export function setup(S, LOI) {
   // a story line by its code in the locked list; `goc` is what the gate (tools/kiem-loi.mjs) and the game's voice table go by
   const line = (ma) => { const t = LOI.chu[ma]; if (!t) throw new Error(`no line ${ma} in chapter ${S.n}`); return { id: pre + ma.replace(/\./g, '-'), goc: `cn${two}.${ma}`, voice: t[0], speaker: t[1], text: t[2] }; };
   S.line = line; S.title ||= LOI.ten; S.palettePreset ||= 'a-day-out-meadow'; S.theme ||= { exposure: 0.95, sunColor: '#fff4dc', sunIntensity: 1.12, sunDir: [-6, 9, 7.5], clearColor: [0.46, 0.79, 0.92] };
-  const guests = (S.cast || []).map((c) => { if (typeof c === 'string') c = [c]; const b = BAN[c[0]]; return c.length < 3 && b ? [c[0], b[0], b[1], { shared: true, ...(b[2] || {}), ...(c[1] || {}) }] : c; }).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `${o?.shared ? '../shared/models/cast/v2/' : './models/cast/'}${id}.glb?v=${v}`, height, ...o }));
+  const guests = (S.cast || []).map((c) => { if (typeof c === 'string') c = [c]; const b = BAN[c[0]]; return c.length < 3 && b ? [c[0], b[0], b[1], { shared: true, ...(b[2] || {}), ...(c[1] || {}) }] : c; }).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `${o?.shared ? '../shared/models/cast/v2/' : './models/cast/'}${id}.glb?v=${v}.2`, height, ...o }));
   S.sharedProps = [...new Set([...(S.sharedProps || []), ...Object.keys(S.props || {}).map((k) => S.props[k].model || k).filter((k) => CHUNG.includes(k) && !(S.rieng || []).includes(k))])];
   S.cast = [...FRIENDS.filter(([id]) => !(S.away || []).includes(id)).map(([id, label, height, o]) => ({ id, label, type: 'glb', url: `../shared/models/cast/v2/${S.mau?.[id] || id}.glb?v=4`, height, ...o })), ...guests];
   S.scenes.forEach((sc, s) => {

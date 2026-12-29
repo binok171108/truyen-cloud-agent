@@ -38,3 +38,7 @@ Lần hai cùng ngày: các bạn không lồng vào nhau lúc xuất phát, lú
 - Cảnh 4 câu 3: Cốm đứng cạnh Bố sau bàn, không còn bị phụ đề che nửa mặt.
 - Kiểm trên Chromium (WebGL phần mềm): chơi chạm trọn chương, không lỗi, thẻ kết hiện; `pairs` nhanh và thường 0 lồng nhau, 0 xuyên; `walks` 58 lối đi không chạm gì; `quay` 0 nhảy; `tay-soat` không xuyên đồ, không chạm ai, không che mắt, không giật; màn ngang và dọc đã soi. Chưa thử WebGPU của Safari hay iPhone thật.
 - Khung cảnh 4 câu 3 (Bố nói): lại gần Bố hơn, không còn nửa người Gấu Trúc ở mép trái. Khung cảnh 1 câu 2: Doozie không bị cắt ở mép.
+
+## Sửa 29/12/2026: Bố của Cốm dùng mẫu mới lần nữa
+- `models/cast/bo.glb` là cùng file với `huong-dan/nhan-vat/ba-me/ba.glb` (model chủ truyện gửi, tô lại màu, nét), cao 1,28 như cũ. Áo in ngôi sao; lúc nói chỉ thấy răng trên, không lưỡi. Chỗ đứng, động tác, lời thoại không đổi. Ảnh chờ chụp lại.
+- Kiểm trên Chromium: hình từng câu, chơi trọn chương, `tay-soat`, `pairs` thường: không lỗi. Chưa thử iPhone thật.

@@ -11,7 +11,7 @@ const ke = (k) => ({ at: 'banMay', d: [-0.72 + 0.48 * k, 0.06, -0.02] }), tam = 
 const MAY = ['mayxe', 'mayday', 'mayman', 'maymong'], TAM = [0.26, -0.72, 0.72, -0.22];
 const BAM = (k) => ({ at: `maygach/p${k}`, size: 74, do: [['move', `maygach/p${k}`, [0, 0, -0.012], 110], ['glow', `maygach/p${k}`, 0.9, 120], ['emit', 'notes', { at: 'maygach', d: [0, 0.45, 0.1] }, { n: 3 }], ['delay', 170, ['move', `maygach/p${k}`, [0, 0, 0], 150, [0, 0, -0.012]]], ['delay', 420, ['glow', `maygach/p${k}`, 0, 300, 0.9]]] });
 export const CHAPTER_SCRIPT = {
-  n: 40, id: 'phatminh-ch40', v: 4, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
+  n: 40, id: 'phatminh-ch40', v: 5, icon: '📱', title: 'Chiếc điện thoại rời khỏi sợi dây',
   lesson: 'Điện thoại giúp ta gọi cho người ở xa. Còn người ngồi ngay bên cạnh thì mình cất máy đi, nhìn nhau và trò chuyện nhé!',
   cast: [['bo', 'Bố của Cốm', 1.28], ['cooper', 'Chú Cooper', 1.15], ['engel', 'Chú Engel', 1.13], ['co', 'Cô qua đường', 1.1]],
   props: {

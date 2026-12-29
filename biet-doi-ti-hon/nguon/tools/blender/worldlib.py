@@ -489,7 +489,10 @@ class World:
         def col(P, nn):
             a = nz3(P*np.array([1,0,1]), .18, self.seed); b = nz3(P*np.array([1,0,1]), .6, self.seed+4); c = mix(g0, g1, ss(a+.25*b, -.35, .45)); c = mix(c, g2, ss(-a, .25, .75)*.7); c = mix(c, mix(f0, f1, ss(a, -.4, .5)), ss(-P[:,2], 15, 34))
             pz = PZ-np.sin(P[:,0]*.25)*.06; e = np.clip(1-np.abs(P[:,2]-pz)/1.3, 0, 1)*ss(b, -.5, .4); c = mix(c, T['edge'], e*.5 if self.pathkind else e*0)
-            for a_, b_, sc in self.seas: k_ = ss(np.minimum(P[:,0]-a_, b_-P[:,0]) + .8*b, -1.6, .8); q_ = nz3(P*np.array([1,0,1]), .5, self.seed+9); rp = np.sin(P[:,2]*3.1 + P[:,0]*.5 + 1.4*q_)*.5+.5; c = mix(c, mix(mix(sc[0], sc[1], ss(q_, -.4, .5)), sc[2], rp**3*.55), k_)
+            for a_, b_, sc in self.seas:
+                k_ = ss(np.minimum(P[:,0]-a_, b_-P[:,0]) + .8*b, -1.6, .8)
+                if 'shore_back' in T: k_ *= ss(P[:,2]-T['shore_back'], -1.5, .2)
+                q_ = nz3(P*np.array([1,0,1]), .5, self.seed+9); rp = np.sin(P[:,2]*3.1 + P[:,0]*.5 + 1.4*q_)*.5+.5; c = mix(c, mix(mix(sc[0], sc[1], ss(q_, -.4, .5)), sc[2], rp**3*.55), k_)
             for f in ft:                                              # soft contact shade round buildings
                 d = np.hypot(np.maximum(0, np.maximum(f[0]-P[:,0], P[:,0]-f[1])), np.maximum(0, np.maximum(f[2]-P[:,2], P[:,2]-f[3]))); c = c*(1-.16*ss(-d, -.7, 0))[:,None]
             for w in wat:

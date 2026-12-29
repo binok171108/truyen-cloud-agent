@@ -51,7 +51,6 @@ async function loadWorld(app, root, script, helpers) {
     let node = rc.entity;
     while (node.parent && node.parent !== ent && !/^(Z_|Terrain_World)/.test(node.name)) node = node.parent;
     const name = node.name;
-    if(script.n!==1 && (/^Z_[bc]__/.test(name)||name.startsWith('Z_all__wood')))rc.enabled=false;
     const [zn, prof, tx, lm] = name.startsWith('Z_') ? name.slice(2).split('__') : ['all', 'terrain', 'none', 'no'];
     const glow = prof === 'glow', far = prof === 'distant';
     rc.castShadows = !glow && !far && prof !== 'terrain' && prof !== 'roofo' && tx !== 'dirt';
@@ -77,8 +76,8 @@ async function loadWorld(app, root, script, helpers) {
     buildWatercolorTreeBillboards(app, root, { findComponents: () => marks }, LT);
     leafRamp(root.findByName('TreeBillboardCanopies')?.render?.meshInstances?.[0]?.material, J.leaf);
   }
-  buildInstancedMeadow(app, root, { findComponents: () => [] }, SH, LT);
-  plantMeadow(app, root, J, ground);
+  if(J.density!==0) buildInstancedMeadow(app, root, { findComponents: () => [] }, SH, LT);
+  if(J.density!==0) plantMeadow(app, root, J, ground);
   const waters = J.water.map((w) => waterPlane(app, root, w, SH, LT, J));
   return { ent, J, glows, stats, palettePreset, preset, LT, SH, ground, waters };
 }
@@ -131,7 +130,7 @@ function plantMeadow(app, root, J, G) {
   const n = Math.round(W * 470 * J.density), N = Math.max(1, Math.round(W / 13)), parts = Array.from({ length: N }, () => []);
   for (let i = 0; i < n; i++) {
     const b = R(), x = x0 + R() * W, z = b < 0.74 ? -7 + R() * 10.8 : b < 0.88 ? -14 + R() * 7.2 : 1.5 + R() * 2.8, k = G.mask(x, z);
-    if ((x > -6 && J.name !== "ch01") || k < 0.14 || (k < 0.6 && R() > k)) continue;
+    if (k < 0.14 || (k < 0.6 && R() > k)) continue;
     const wave = 0.86 + 0.2 * Math.sin(x * 0.7 + z * 0.4) + 0.12 * Math.sin(x * 1.7 - z * 1.1);
     parts[Math.min(N - 1, Math.floor((x - x0) / W * N))].push([x, G.h(x, z), z, (R() - 0.5) * 10, 52 + (R() - 0.5) * 72, (R() - 0.5) * 10, 0.85 + R() * 0.45, (0.68 + R() * 0.56) * wave * (0.28 + 0.72 * k), 0.95 + R() * 0.25]);
   }
@@ -150,7 +149,7 @@ function plantMeadow(app, root, J, G) {
       const cx = x0 + R() * W, cz = R() < 0.5 ? -5.6 + R() * 5 : 1.2 + R() * 1.5, r = 0.7 + R() * 1.1, m = Math.round(21 * Math.min(2.4, k) * (0.7 + R() * 0.6));
       for (let i = 0; i < m; i++) {
         const a = R() * 6.283, q = Math.sqrt(R()) * r, x = cx + Math.cos(a) * q * 1.4, z = cz + Math.sin(a) * q * 0.8;
-        if ((x > -6 && J.name !== "ch01") || G.mask(x, z) < 0.55) continue;
+        if (G.mask(x, z) < 0.55) continue;
         const s = 0.75 + R() * 0.5; L.push([x, G.h(x, z), z, (R() - 0.5) * 14, R() * 360, (R() - 0.5) * 14, s, s * (0.85 + R() * 0.35), s]);
       }
     }
@@ -257,10 +256,7 @@ export async function buildWorldStage(app, script, helpers = {}) {
   const defs = { ...(script.props || {}) };
   const firstZone = script.scenes[0].zone, first = Object.entries(defs).filter(([, d]) => d.zone === firstZone || d.first).map(([k, d]) => model(d.model || k));
   const W = await loadWorld(app, root, script, helpers);
-  const outdoors=root.children.slice()
   const landscape=atlas(app,root,script.n)
-  const voyage=root.children.slice(outdoors.length)
-  const hasRoom=voyage.length>3
   const rides=Object.entries(defs).filter(([,d])=>d.passenger)
   if(script.n!==1)app.on('prerender',()=>{
     const cast=window.__story?.cast
@@ -324,12 +320,6 @@ export async function buildWorldStage(app, script, helpers = {}) {
       for (const w of W.waters) w.update(el);
       for (const t of [...tweens]) { t.t += dt * 1000; const k = Math.min(1, t.t / t.ms); t.fn(k); if (k >= 1) { tweens.delete(t); t.done?.(); } }
       for (const s of spins.values()) { s.cur += (s.dps - s.cur) * Math.min(1, dt * 3); s.e?.rotateLocal(s.axis === 'x' ? s.cur * dt : 0, s.axis === 'y' ? s.cur * dt : 0, s.axis === 'z' ? s.cur * dt : 0); }
-      if(script.n!==1){
-       const cam=app.root.findByName('MainCamera')
-       const interior=cam&&cam.getPosition().x>-7.37
-       for(const node of voyage.slice(0,2))node.enabled=Boolean(interior)
-       for(const node of outdoors)if(node.name.startsWith("InstancedFlower_")&&hasRoom)node.enabled=false;else if(node.name==='InstancedGrassCarpet'||node===W.ent||node.name==='TreeBillboardCanopies')node.enabled=!interior&&!hasRoom
-      }
       currents(el);landscape(el);dressing.update(el); world.onUpdate?.(el, dt); world.chamTick?.(dt);
     },
   };

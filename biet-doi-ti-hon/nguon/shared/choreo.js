@@ -121,8 +121,11 @@ export function createChoreo({ app, world, cast, script }) {
       world.resetAll(); for (const id of Object.keys(cast.actors)) if (!here[id]) setVisible(id, false); for (const [id, p] of Object.entries(here)) stand(id, p);
       curScene = s; dress(true);
     } else {
-      const moved = sc.zone !== curZone, far = moved ? Math.abs((world.J.zones[sc.zone] ?? 0) - (world.J.zones[curZone] ?? 0)) : 0, ms = moved ? sc.travelMs || Math.max(3600, Math.min(5600, 2300 + far * 135)) : 2300;
-      world.camera.focus(null); world.camera.travelTo(L, { ms, glide: moved }); arriveMs = ms + 150; tuck(sc.carry); for (const c of sc.leave || []) run(c);
+      const moved = sc.zone !== curZone, far = moved ? Math.abs((world.J.zones[sc.zone] ?? 0) - (world.J.zones[curZone] ?? 0)) : 0, ms = moved ? sc.travelMs || Math.max(3600, Math.min(5600, 2300 + far * 135)) : sc.travelMs || 2300;
+      const actor = cast.actors.com;
+      const follow = actor && here.com && !hidden.com && Math.abs(here.com.x - actor.curX) > .25
+        ? { actor, start: actor.curX, end: here.com.x } : null;
+      world.camera.focus(null); world.camera.travelTo(L, { ms, glide: moved || !!sc.travelMs, follow }); arriveMs = ms + 150; tuck(sc.carry); for (const c of sc.leave || []) run(c);
       const runners = []; for (const [id, p] of Object.entries(here)) if (hidden[id]) stand(id, p); else runners.push([id, p]); runAll(runners, ms);
       later(ms * 0.55, () => { if (moved) world.resetZone(prev.zone); for (const id of Object.keys(cast.actors)) if (!here[id]) setVisible(id, false); });
       curScene = s; later(moved ? ms * 0.3 : 100, () => dress(true));

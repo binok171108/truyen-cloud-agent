@@ -24,8 +24,13 @@ for(let n=2;n<=30;n++){
   11:'cloudbank tuiKhi coral',12:'cilia archway tieuCau',13:'crystal viKhuan coral',14:'xuong archway xuong',15:'archway crystal archway',16:'nuoc coral tendril',17:'crystal saoNgu cloudbank',18:'coral archway crystal',19:'tendril cilia tendril',20:'crystal archway flame',21:'crystal coral flame',22:'the flame archway',23:'flame crystal archway',24:'cloudbank saoNgu cloudbank',25:'mam tao tendril',26:'bot nuoc bot',27:'virus coral bachcau',28:'tendril nuoc cloudbank',29:'hongcau cilia crystal',30:'tendril cloudbank tendril'
  })[n].split(' ')
  // The neighbours of each clearing are visible ahead and behind during the journey.
- const centres=[-12,-3,3.8,11.4,-12]
- for(const [j,x] of centres.slice(1,4).entries()){
+ const centres=[-12,-1.85,1.85,12,-12]
+ set('archway',-6,1.25,-1.6,5.15)
+ for(const side of [-1,1]){
+  set(theme[0],-6+side*.88,.36,-2.1,1.45)
+  set(theme[side===1?2:1],6+side*.8,.69,-2.36,1.85,[0,22*side,15*side])
+ }
+ for(const [j,x] of [-1.95,3.12,12].entries()){
   const m=theme[j]
   for(let h=-2;h<=2;h++){
    let q=x+h*1.44,y=.26+.24*Math.sin(h*2+n),z=-2.93+.56*Math.cos(h+n)
@@ -66,8 +71,8 @@ for(let n=2;n<=30;n++){
    const crowd=[...new Set(['minh',...speakers(t),...(n===27&&t===1?['ba']:[])])].filter(a=>guests.includes(a))
    crowd.forEach((id,i)=>actor(id,[1.04,1.91,2.72,-2.7,3.45][i],i%2?-.78:-.08,-45))
   }
-  const camera=inside?shot(.02,.86,[4.32,3.88,4.83][j],[8,-13,9][j],[9,10,6][j]):shot(.01,.81,4.37,-7,9)
-  const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n===24?'dusk':t===5?'golden':t===1?'morning':'day',travelMs:t===5?5100:3460,camera,close:camera,auto:false,startActors:actors,setup:[],cham:[],beats:[]}
+  const camera=inside?shot(.02,.86,[5.45,5.16,5.61][j],[8,-13,9][j],[9,10,6][j]):shot(.01,.81,5.34,-7,9)
+  const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n===24?'dusk':t===5?'golden':t===1?'morning':'day',travelMs:t===5?6000:t===3?2320:5300,camera,close:{...camera,dist:Math.min(5.12,camera.dist)},auto:false,startActors:actors,setup:[],cham:[],beats:[]}
   scenes.push(sc)
   const key='event'+t
   const make=(k,m,pt,size=1,rot=[0,0,0],visible=true)=>{add(k,m,zone,pt,size,rot);if(visible)sc.setup.push(show(k));return k}
@@ -339,6 +344,8 @@ for(let n=2;n<=30;n++){
  }
  const dynamic=Object.keys(props).filter(id=>props[id].hidden)
  for(const sc of scenes){
+  // Pull back to show the whole group before departure.
+  if(sc!==scenes.at(-1))sc.beats.at(-1).focus=null
   sc.setup.unshift(...dynamic.map(hide))
   sc.leave=dynamic.map(hide)
  }

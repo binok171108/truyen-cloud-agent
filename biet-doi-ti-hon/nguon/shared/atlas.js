@@ -36,7 +36,7 @@ export function atlas(app,root,n){
  function line(v,w,x,y,...p){c.beginPath();c.moveTo(x,y);for(let j=0;j<p.length;j+=6)c.bezierCurveTo(...p.slice(j,j+6));c.lineWidth=w;c.lineCap='round';c.strokeStyle=v;c.stroke()}
  function bubble(x,y,r,col){oval(x,y,r,r,grad(y-r,2*r,'#fff9',col+'20',col+'93'));oval(x-r*.36,y-r*.51,r*.22,r*.105,'#fff9',-.65)}
  function star(x,y,r,v){c.fillStyle=v;c.beginPath();for(let j=0;j<8;j++){let a=j*tau/8,d=j%2?r*.23:r;c.lineTo(x+d*Math.cos(a),y+d*1.3*Math.sin(a))}c.fill()}
- const W=4032,H=896,bg=canvas(W,H),centres=[-3,3.8,11.4].map(x=>(x+12)*112)
+ const W=4032,H=896,bg=canvas(W,H),centres=[-1.85,1.85,12].map(x=>(x+12)*112)
  rect(0,0,W,H,0,grad(294,548,night,haze,sun))
  for(const x of centres)glow(x+120,677,399,sun+'a0')
  for(let i=0;i<320;i++)oval(rnd()*W,340+rnd()*520,1+rnd()*3,2,'#fff7')
@@ -133,7 +133,14 @@ export function atlas(app,root,n){
  }
  if(n!==30)ridge(858,48,soil)
  for(let i=0;i<600;i++){let x=rnd()*W,y=405+rnd()*490,r=rnd()**4*6+1;oval(x,y,r,r,'#fff8db8c')}
- plane(bg,6,3.95,-4.42,36,8)
+ // Fixed feathered edges, anchored in world space even when travelling backwards.
+ function edge(w,h,start,end,reverse=false){
+  c.globalCompositeOperation='destination-in'
+  rect(0,0,w,h,0,stops(c.createLinearGradient(start,0,end,0),reverse?['#fff','#fff0']:['#fff0','#fff']))
+  c.globalCompositeOperation='source-over'
+ }
+ edge(W,H,375,660)
+ plane(bg,6,3.95,-4.42,36,8,false,true)
  const ground=canvas(3072,896)
  rect(0,0,3072,896,0,grad(0,896,night,soil,sun,soil,night))
  for(let j=0;j<3;j++){
@@ -144,7 +151,8 @@ export function atlas(app,root,n){
   let x=rnd()*3072,y=rnd()*896,r=1+rnd()**4*14
   oval(x,y,r*1.6,r*.6,pick(['#fff3',night+'24','#ffeebe66']))
  }
- plane(ground,6,.019,-.5,26,9,true)
+ edge(3072,896,0,290)
+ plane(ground,6,.019,-.5,26,9,true,true)
  // Indoor sets use the same drawing tools, in front of the exterior wall.
  const room=({2:'bath',3:'cafe',5:'soda',13:'arcade',16:'noodle',17:'books',18:'music',19:'oven',20:'lab',21:'puzzle',22:'books',23:'tea',24:'bed',25:'market',26:'foam',27:'bed'})[n]
  if(room){
@@ -207,12 +215,13 @@ export function atlas(app,root,n){
   const boards=canvas(1024,512)
   for(let y=0;y<522;y+=52)rect(0,y,1024,52,0,grad(y,52,'#e3b586','#fae4bf','#deb28c'))
   oval(510,183,240,126,tint);oval(510,183,216,110,'#fff5')
-  plane(boards,-12,.024,.8,11.94,5,true)
+  edge(boards.width,boards.height,boards.width*.86,boards.width,true)
+  plane(boards,-12,.024,.8,11.94,5,true,true)
  }
  // Grounding shadows follow cast motion on the walking surface.
  const ink=canvas(96,96);glow(48,48,48,night+'ac')
  plane(ink,0,.033,0,.82,.51,true,true)
- const src=root.children.at(-1);src.enabled=false
+ const src=root.children.at(-1);src.name='FootShadow';src.enabled=false
  let pool=[]
  return (el)=>{
   let i=0

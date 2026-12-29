@@ -13,10 +13,90 @@ export const CHAPTER_SCRIPT = {
  ],
  "props": {
   "set0": {
+   "model": "archway",
+   "zone": "b",
+   "at": [
+    -6,
+    1.25,
+    -1.6
+   ],
+   "scale": 5.15,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": false
+  },
+  "set1": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -5.88,
+    -6.88,
+    0.36,
+    -2.1
+   ],
+   "scale": 1.45,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": false
+  },
+  "set2": {
+   "model": "cloudbank",
+   "zone": "b",
+   "at": [
+    5.2,
+    0.69,
+    -2.36
+   ],
+   "scale": 1.85,
+   "rot": [
+    0,
+    -22,
+    -15
+   ],
+   "hidden": false
+  },
+  "set3": {
+   "model": "tendril",
+   "zone": "b",
+   "at": [
+    -5.12,
+    0.36,
+    -2.1
+   ],
+   "scale": 1.45,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "hidden": false
+  },
+  "set4": {
+   "model": "tendril",
+   "zone": "c",
+   "at": [
+    6.8,
+    0.69,
+    -2.36
+   ],
+   "scale": 1.85,
+   "rot": [
+    0,
+    22,
+    15
+   ],
+   "hidden": false
+  },
+  "set5": {
+   "model": "tendril",
+   "zone": "b",
+   "at": [
+    -4.83,
     0.73,
     -3.4690592851355975
    ],
@@ -28,11 +108,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set1": {
+  "set6": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -4.4399999999999995,
+    -3.3899999999999997,
     0.46,
     -3.3489122166258403
    ],
@@ -44,11 +124,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set2": {
+  "set7": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -3,
+    -1.95,
     0.19,
     -2.843619188062953
    ],
@@ -60,11 +140,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set3": {
+  "set8": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -1.56,
+    -0.51,
     0.46,
     -2.4177442796294626
    ],
@@ -76,11 +156,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set4": {
+  "set9": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -0.1200000000000001,
+    0.9299999999999999,
     0.73,
     -2.4628349181163545
    ],
@@ -92,11 +172,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set5": {
+  "set10": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -5.05,
+    -4,
     -0.16,
     2.27
    ],
@@ -108,11 +188,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set6": {
+  "set11": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -6.05,
+    -5,
     -0.13,
     2.52
    ],
@@ -124,11 +204,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set7": {
+  "set12": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    -0.9500000000000002,
+    0.09999999999999987,
     -0.16,
     2.27
    ],
@@ -140,11 +220,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set8": {
+  "set13": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    0.04999999999999982,
+    1.0999999999999999,
     -0.13,
     2.52
    ],
@@ -156,11 +236,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set9": {
+  "set14": {
    "model": "cloudbank",
    "zone": "b",
    "at": [
-    0.9199999999999999,
+    0.2400000000000002,
     1.7746166626216198,
     -3.4690592851355975
    ],
@@ -172,11 +252,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set10": {
+  "set15": {
    "model": "cloudbank",
    "zone": "b",
    "at": [
-    2.36,
+    1.6800000000000002,
     1.3447284132620347,
     -3.3489122166258403
    ],
@@ -188,11 +268,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set11": {
+  "set16": {
    "model": "cloudbank",
    "zone": "b",
    "at": [
-    3.8,
+    3.12,
     1.1955054529172835,
     -2.843619188062953
    ],
@@ -204,11 +284,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set12": {
+  "set17": {
    "model": "cloudbank",
    "zone": "b",
    "at": [
-    5.24,
+    4.5600000000000005,
     1.46414268315139,
     -2.4177442796294626
    ],
@@ -220,11 +300,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set13": {
+  "set18": {
    "model": "cloudbank",
    "zone": "c",
    "at": [
-    6.68,
+    6,
     1.9036562733711775,
     -2.4628349181163545
    ],
@@ -236,11 +316,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set14": {
+  "set19": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    1.58,
+    0.9000000000000004,
     -0.16,
     2.27
    ],
@@ -252,11 +332,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set15": {
+  "set20": {
    "model": "tendril",
    "zone": "b",
    "at": [
-    0.75,
+    0.07000000000000028,
     -0.13,
     2.52
    ],
@@ -268,11 +348,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set16": {
+  "set21": {
    "model": "tendril",
-   "zone": "c",
+   "zone": "b",
    "at": [
-    6.02,
+    5.34,
     -0.16,
     2.27
    ],
@@ -284,11 +364,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set17": {
+  "set22": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    6.85,
+    6.17,
     -0.13,
     2.52
    ],
@@ -300,11 +380,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set18": {
+  "set23": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    8.52,
+    9.120000000000001,
     0.73,
     -3.4690592851355975
    ],
@@ -316,11 +396,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set19": {
+  "set24": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    9.96,
+    10.56,
     0.46,
     -3.3489122166258403
    ],
@@ -332,11 +412,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set20": {
+  "set25": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    11.4,
+    12,
     0.19,
     -2.843619188062953
    ],
@@ -348,11 +428,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set21": {
+  "set26": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    12.84,
+    13.44,
     0.46,
     -2.4177442796294626
    ],
@@ -364,11 +444,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set22": {
+  "set27": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    14.280000000000001,
+    14.879999999999999,
     0.73,
     -2.4628349181163545
    ],
@@ -380,11 +460,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set23": {
+  "set28": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    9.010000000000002,
+    9.61,
     -0.16,
     2.27
    ],
@@ -396,11 +476,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set24": {
+  "set29": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    8.350000000000001,
+    8.95,
     -0.13,
     2.52
    ],
@@ -412,11 +492,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set25": {
+  "set30": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    13.79,
+    14.39,
     -0.16,
     2.27
    ],
@@ -428,11 +508,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": false
   },
-  "set26": {
+  "set31": {
    "model": "tendril",
    "zone": "c",
    "at": [
-    14.45,
+    15.05,
     -0.13,
     2.52
    ],
@@ -496,7 +576,7 @@ export const CHAPTER_SCRIPT = {
    "model": "lich",
    "zone": "b",
    "at": [
-    -2.44,
+    -1.29,
     0.38,
     -0.72
    ],
@@ -512,7 +592,7 @@ export const CHAPTER_SCRIPT = {
    "model": "bong",
    "zone": "b",
    "at": [
-    4.359999999999999,
+    2.41,
     0.38,
     -0.72
    ],
@@ -528,7 +608,7 @@ export const CHAPTER_SCRIPT = {
    "model": "sohon",
    "zone": "c",
    "at": [
-    11.96,
+    12.56,
     0.38,
     -0.72
    ],
@@ -595,14 +675,14 @@ export const CHAPTER_SCRIPT = {
    "zone": "a",
    "title": "Bình minh trên biển",
    "light": "morning",
-   "travelMs": 3460,
+   "travelMs": 5300,
    "camera": {
     "target": [
      -11.99,
      0.81,
      -0.53
     ],
-    "dist": 4.37,
+    "dist": 5.34,
     "yaw": -7,
     "pitch": 9,
     "fov": 41
@@ -613,7 +693,7 @@ export const CHAPTER_SCRIPT = {
      0.81,
      -0.53
     ],
-    "dist": 4.37,
+    "dist": 5.12,
     "yaw": -7,
     "pitch": 9,
     "fov": 41
@@ -904,17 +984,7 @@ export const CHAPTER_SCRIPT = {
        2
       ]
      ],
-     "focus": {
-      "target": [
-       -12.6298,
-       0.72,
-       -0.010000000000000009
-      ],
-      "dist": 3.17,
-      "yaw": -9,
-      "pitch": 8,
-      "fov": 41
-     }
+     "focus": null
     }
    ],
    "leave": [
@@ -960,25 +1030,25 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "title": "Năm thói quen vàng",
    "light": "day",
-   "travelMs": 3460,
+   "travelMs": 5300,
    "camera": {
     "target": [
-     -2.98,
+     -1.83,
      0.86,
      -0.53
     ],
-    "dist": 4.32,
+    "dist": 5.45,
     "yaw": 8,
     "pitch": 9,
     "fov": 41
    },
    "close": {
     "target": [
-     -2.98,
+     -1.83,
      0.86,
      -0.53
     ],
-    "dist": 4.32,
+    "dist": 5.12,
     "yaw": 8,
     "pitch": 9,
     "fov": 41
@@ -986,37 +1056,37 @@ export const CHAPTER_SCRIPT = {
    "auto": false,
    "startActors": {
     "com": {
-     "x": -4.12,
+     "x": -2.97,
      "z": -0.12,
      "yaw": 48,
      "y": 0
     },
     "lichnho": {
-     "x": -4.98,
+     "x": -3.83,
      "z": -0.72,
      "yaw": 56,
      "y": 0
     },
     "sao": {
-     "x": -2.86,
+     "x": -1.71,
      "z": -0.76,
      "yaw": -24,
      "y": 1.22
     },
     "may": {
-     "x": -1.34,
+     "x": -0.19000000000000017,
      "z": 0.02,
      "yaw": -55,
      "y": 0
     },
     "nhim": {
-     "x": -0.45999999999999996,
+     "x": 0.69,
      "z": -0.64,
      "yaw": -55,
      "y": 0
     },
     "bap": {
-     "x": 0.3799999999999999,
+     "x": 1.5299999999999998,
      "z": 0.02,
      "yaw": -55,
      "y": 0
@@ -1105,11 +1175,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "com",
        [
-        -3.83,
+        -2.68,
         0.04
        ],
        [
-        -2.07,
+        -0.92,
         1.8
        ],
        1.38,
@@ -1119,12 +1189,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        -2.39,
+        -1.2400000000000002,
         1.31,
         -0.76
        ],
        [
-        -2.3,
+        -1.1500000000000001,
         2
        ],
        1.12
@@ -1132,7 +1202,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -2.79,
+       -1.6400000000000001,
        0.79,
        -0.53
       ],
@@ -1164,7 +1234,7 @@ export const CHAPTER_SCRIPT = {
         "emit",
         "sparkle",
         [
-         -2.44,
+         -1.29,
          0.38,
          -0.72
         ],
@@ -1182,7 +1252,7 @@ export const CHAPTER_SCRIPT = {
         "com",
         "cheer",
         [
-         -3,
+         -1.85,
          2
         ],
         true
@@ -1197,12 +1267,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        -2.08,
+        -0.93,
         1.09,
         -0.67
        ],
        [
-        -3,
+        -1.85,
         2
        ],
        1.34
@@ -1216,11 +1286,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "lichnho",
        [
-        -4.29,
+        -3.14,
         -0.41
        ],
        [
-        -2.14,
+        -0.9900000000000001,
         1.8
        ],
        1.38,
@@ -1230,7 +1300,7 @@ export const CHAPTER_SCRIPT = {
        "face",
        "com",
        [
-        -2.38,
+        -1.23,
         -0.64
        ]
       ]
@@ -1244,7 +1314,7 @@ export const CHAPTER_SCRIPT = {
        "nhim",
        "wave",
        [
-        -3.64,
+        -2.49,
         0.86
        ],
        true
@@ -1252,7 +1322,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -1.2981999999999998,
+       -0.1481999999999999,
        0.72,
        -0.74
       ],
@@ -1270,23 +1340,13 @@ export const CHAPTER_SCRIPT = {
        "bap",
        "wave",
        [
-        -3.64,
+        -2.49,
         0.86
        ],
        true
       ]
      ],
-     "focus": {
-      "target": [
-       -0.7353999999999998,
-       0.72,
-       -0.08
-      ],
-      "dist": 3.17,
-      "yaw": 7,
-      "pitch": 8,
-      "fov": 41
-     }
+     "focus": null
     }
    ],
    "leave": [
@@ -1332,25 +1392,25 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "title": "Tập thể dục trên cát",
    "light": "day",
-   "travelMs": 3460,
+   "travelMs": 2320,
    "camera": {
     "target": [
-     3.82,
+     1.87,
      0.86,
      -0.53
     ],
-    "dist": 3.88,
+    "dist": 5.16,
     "yaw": -13,
     "pitch": 10,
     "fov": 41
    },
    "close": {
     "target": [
-     3.82,
+     1.87,
      0.86,
      -0.53
     ],
-    "dist": 3.88,
+    "dist": 5.12,
     "yaw": -13,
     "pitch": 10,
     "fov": 41
@@ -1358,37 +1418,37 @@ export const CHAPTER_SCRIPT = {
    "auto": false,
    "startActors": {
     "com": {
-     "x": 3.09,
+     "x": 1.1400000000000001,
      "z": 0.25,
      "yaw": 48,
      "y": 0
     },
     "lichnho": {
-     "x": 2.09,
+     "x": 0.14000000000000012,
      "z": -0.49,
      "yaw": 56,
      "y": 0
     },
     "sao": {
-     "x": 3.33,
+     "x": 1.3800000000000001,
      "z": -0.76,
      "yaw": -24,
      "y": 1.22
     },
     "may": {
-     "x": 5.46,
+     "x": 3.51,
      "z": 0.02,
      "yaw": -55,
      "y": 0
     },
     "nhim": {
-     "x": 6.34,
+     "x": 4.390000000000001,
      "z": -0.64,
      "yaw": -55,
      "y": 0
     },
     "bap": {
-     "x": 7.18,
+     "x": 5.23,
      "z": 0.02,
      "yaw": -55,
      "y": 0
@@ -1478,7 +1538,7 @@ export const CHAPTER_SCRIPT = {
        "bap",
        "wave",
        [
-        3.1599999999999997,
+        1.21,
         0.86
        ],
        true
@@ -1487,11 +1547,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "com",
        [
-        3.3699999999999997,
+        1.4200000000000002,
         0.41
        ],
        [
-        4.7299999999999995,
+        2.7800000000000002,
         1.8
        ],
        1.38,
@@ -1501,12 +1561,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        3.67,
+        1.7200000000000002,
         1.31,
         -0.76
        ],
        [
-        4.5,
+        2.55,
         2
        ],
        1.12
@@ -1515,11 +1575,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "may",
        [
-        5.17,
+        3.22,
         0.21
        ],
        [
-        3.4699999999999998,
+        1.52,
         1.8
        ],
        1.38,
@@ -1529,7 +1589,7 @@ export const CHAPTER_SCRIPT = {
        "hop",
        "event3",
        [
-        5.199999999999999,
+        3.25,
         0.19,
         -0.6
        ],
@@ -1543,7 +1603,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "cheer",
        [
-        3.8,
+        1.85,
         2
        ],
        true
@@ -1551,7 +1611,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       4.1499999999999995,
+       2.2,
        0.67,
        -0.53
       ],
@@ -1568,12 +1628,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        4.72,
+        2.77,
         1.09,
         -0.67
        ],
        [
-        3.8,
+        1.85,
         2
        ],
        1.34
@@ -1588,7 +1648,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "wave",
        [
-        4.79,
+        2.84,
         0.86
        ],
        true
@@ -1597,11 +1657,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "lichnho",
        [
-        2.51,
+        0.56,
         -0.41
        ],
        [
-        4.66,
+        2.71,
         1.8
        ],
        1.38,
@@ -1611,7 +1671,7 @@ export const CHAPTER_SCRIPT = {
        "face",
        "com",
        [
-        4.42,
+        2.47,
         -0.64
        ]
       ],
@@ -1619,7 +1679,7 @@ export const CHAPTER_SCRIPT = {
        "hop",
        "event3",
        [
-        3.9099999999999997,
+        1.9600000000000002,
         0.2,
         -0.48
        ],
@@ -1638,7 +1698,7 @@ export const CHAPTER_SCRIPT = {
        "nhim",
        "wave",
        [
-        3.1599999999999997,
+        1.21,
         0.86
        ],
        true
@@ -1646,7 +1706,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       5.5018,
+       3.5518000000000005,
        0.72,
        -0.74
       ],
@@ -1664,23 +1724,13 @@ export const CHAPTER_SCRIPT = {
        "sao",
        "wave",
        [
-        3.1599999999999997,
+        1.21,
         0.86
        ],
        true
       ]
      ],
-     "focus": {
-      "target": [
-       3.4851,
-       1,
-       -0.86
-      ],
-      "dist": 3.17,
-      "yaw": 7,
-      "pitch": 8,
-      "fov": 41
-     }
+     "focus": null
     }
    ],
    "leave": [
@@ -1726,25 +1776,25 @@ export const CHAPTER_SCRIPT = {
    "zone": "c",
    "title": "Lịch một ngày khoẻ",
    "light": "day",
-   "travelMs": 3460,
+   "travelMs": 5300,
    "camera": {
     "target": [
-     11.42,
+     12.02,
      0.86,
      -0.53
     ],
-    "dist": 4.83,
+    "dist": 5.61,
     "yaw": 9,
     "pitch": 6,
     "fov": 41
    },
    "close": {
     "target": [
-     11.42,
+     12.02,
      0.86,
      -0.53
     ],
-    "dist": 4.83,
+    "dist": 5.12,
     "yaw": 9,
     "pitch": 6,
     "fov": 41
@@ -1752,37 +1802,37 @@ export const CHAPTER_SCRIPT = {
    "auto": false,
    "startActors": {
     "com": {
-     "x": 10.02,
+     "x": 10.620000000000001,
      "z": -0.28,
      "yaw": 48,
      "y": 0
     },
     "lichnho": {
-     "x": 9.17,
+     "x": 9.77,
      "z": 0.14,
      "yaw": 56,
      "y": 0
     },
     "sao": {
-     "x": 12.540000000000001,
+     "x": 13.14,
      "z": -0.76,
      "yaw": -24,
      "y": 1.22
     },
     "may": {
-     "x": 13.06,
+     "x": 13.66,
      "z": 0.02,
      "yaw": -55,
      "y": 0
     },
     "nhim": {
-     "x": 13.940000000000001,
+     "x": 14.54,
      "z": -0.64,
      "yaw": -55,
      "y": 0
     },
     "bap": {
-     "x": 14.780000000000001,
+     "x": 15.379999999999999,
      "z": 0.02,
      "yaw": -55,
      "y": 0
@@ -1872,7 +1922,7 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "wave",
        [
-        10.76,
+        11.36,
         0.86
        ],
        true
@@ -1881,11 +1931,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "com",
        [
-        10.790000000000001,
+        11.39,
         0.04
        ],
        [
-        12.33,
+        12.93,
         1.8
        ],
        1.38,
@@ -1895,12 +1945,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        12.01,
+        12.61,
         1.31,
         -0.76
        ],
        [
-        12.1,
+        12.7,
         2
        ],
        1.12
@@ -1908,7 +1958,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       11.75,
+       12.35,
        0.75,
        -0.53
       ],
@@ -1926,7 +1976,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "gasp",
        [
-        12.39,
+        12.99,
         0.86
        ],
        true
@@ -1935,12 +1985,12 @@ export const CHAPTER_SCRIPT = {
        "fly",
        "sao",
        [
-        12.32,
+        12.92,
         1.09,
         -0.67
        ],
        [
-        11.4,
+        12,
         2
        ],
        1.34
@@ -1956,7 +2006,7 @@ export const CHAPTER_SCRIPT = {
        "emit",
        "sparkle",
        [
-        11.96,
+        12.56,
         0.38,
         -0.72
        ],
@@ -1972,7 +2022,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       10.4754,
+       11.0754,
        0.72,
        -0.38
       ],
@@ -1996,7 +2046,7 @@ export const CHAPTER_SCRIPT = {
         "com",
         "cheer",
         [
-         11.4,
+         12,
          2
         ],
         true
@@ -2011,11 +2061,11 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "lichnho",
        [
-        10.11,
+        10.71,
         -0.41
        ],
        [
-        12.26,
+        12.86,
         1.8
        ],
        1.38,
@@ -2025,7 +2075,7 @@ export const CHAPTER_SCRIPT = {
        "face",
        "com",
        [
-        12.02,
+        12.62,
         -0.64
        ]
       ]
@@ -2039,7 +2089,7 @@ export const CHAPTER_SCRIPT = {
        "may",
        "wave",
        [
-        10.76,
+        11.36,
         0.86
        ],
        true
@@ -2047,7 +2097,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       12.5122,
+       13.1122,
        0.72,
        -0.08
       ],
@@ -2064,17 +2114,18 @@ export const CHAPTER_SCRIPT = {
        "walk",
        "com",
        [
-        11.74,
+        12.34,
         0.43
        ],
        [
-        13.23,
+        13.83,
         1.8
        ],
        1.38,
        "pointAt"
       ]
-     ]
+     ],
+     "focus": null
     }
    ],
    "leave": [
@@ -2120,14 +2171,14 @@ export const CHAPTER_SCRIPT = {
    "zone": "a",
    "title": "Ngôi nhà quý nhất",
    "light": "golden",
-   "travelMs": 5100,
+   "travelMs": 6000,
    "camera": {
     "target": [
      -11.99,
      0.81,
      -0.53
     ],
-    "dist": 4.37,
+    "dist": 5.34,
     "yaw": -7,
     "pitch": 9,
     "fov": 41
@@ -2138,7 +2189,7 @@ export const CHAPTER_SCRIPT = {
      0.81,
      -0.53
     ],
-    "dist": 4.37,
+    "dist": 5.12,
     "yaw": -7,
     "pitch": 9,
     "fov": 41
@@ -2532,6 +2583,7 @@ export const CHAPTER_SCRIPT = {
   }
  ],
  "sharedProps": [
+  "archway",
   "tendril",
   "cloudbank",
   "lich",

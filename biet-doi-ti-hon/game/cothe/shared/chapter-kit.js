@@ -295,9 +295,9 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
   const api = {
     get traveling() { return Boolean(travel); },
     // glide from where the camera is now into the pose the shell gives the new scene, fading the light on the way
-    travelTo(toKey, { ms = 3800, glide = true } = {}) {
+    travelTo(toKey, { ms = 3800, glide = true, follow = null } = {}) {
       const c = cam();
-      travel = { from: lighting.current || toKey, to: toKey, ms, glide, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov };
+      travel = { from: lighting.current || toKey, to: toKey, ms, glide, follow, acc: 0, p0: c?.getPosition().clone(), r0: c?.getRotation().clone(), f0: c?.camera.fov };
       lighting.current = toKey;
       // the pose we leave from already holds any close-up
       focus.goal = null; focus.k = 0;
@@ -308,6 +308,10 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
     relight(toKey, ms = 2400) { relit = { from: lighting.current || toKey, to: toKey, ms, acc: 0 }; lighting.current = toKey; },
     // close-up for one beat: { target:[x,y,z], yaw, pitch, dist, fov } or null to go back to the scene's own framing
     focus(cfg, instant = false) {
+      const c = cam();
+      focus.from = cfg && !instant && focus.k > 0 && c
+        ? { p:c.getPosition().clone(), q:c.getRotation().clone(), fov:c.camera.fov } : null;
+      if (focus.from) focus.k = 0;
       focus.goal = cfg || null;
       if (cfg) focus.last = cfg;
       if (instant) focus.k = cfg ? 1 : 0;
@@ -325,6 +329,14 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
         if (travel.glide && travel.p0) {
           const lift = Math.sin(Math.PI * e);
           p.lerp(travel.p0, c.getPosition(), e);
+          // Match the runner's distance along the trail. The eased offsets keep
+          // both endpoint compositions, including a close-up at departure.
+          const f = travel.follow;
+          if (f) {
+            const dx = f.actor.curX - f.start;
+            const framing = c.getPosition().x - travel.p0.x - (f.end - f.start);
+            p.x = travel.p0.x + dx + framing * e + (f.end - f.start - dx) * ease(Math.max(0, (t - .82) / .18));
+          }
           p.y += lift * 0.7; p.z += lift * 1.3;
           q.slerp(travel.r0, c.getRotation(), e);
           c.camera.fov = mixN(travel.f0, c.camera.fov, e);
@@ -345,9 +357,9 @@ export function createCamera(app, lighting, { farClip = 130, farZones = 9.4 } = 
         goalT.set(...F.target);
         goalP.set(F.target[0] + Math.sin(yr) * Math.cos(pr) * d, F.target[1] + Math.sin(pr) * d, F.target[2] + Math.cos(yr) * Math.cos(pr) * d);
         probe.setPosition(goalP); probe.lookAt(goalT);
-        p.lerp(c.getPosition(), goalP, e);
-        q.slerp(c.getRotation(), probe.getRotation(), e);
-        c.camera.fov = mixN(c.camera.fov, F.fov, e);
+        p.lerp(focus.from?.p ?? c.getPosition(), goalP, e);
+        q.slerp(focus.from?.q ?? c.getRotation(), probe.getRotation(), e);
+        c.camera.fov = mixN(focus.from?.fov ?? c.camera.fov, F.fov, e);
         c.setPosition(p); c.setRotation(q);
       }
     },

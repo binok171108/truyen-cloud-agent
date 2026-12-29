@@ -10,8 +10,8 @@ import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createSta
 import { createPageBook } from '../engine/book-steps.js?v=2';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js?v=7';
-import { createDressing } from './dress.js';
+import { createChoreo } from './choreo.js?v=8';
+import { createDressing } from './dress.js?v=2';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
 const mixN = (a, b, e) => a + (b - a) * e;

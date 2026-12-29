@@ -10,7 +10,7 @@ export function createDressing(app, root, { script, J, SH, LT, load, heightFn, o
   const list = script.dress || [], fly = script.butterflies || [], files = new Set(list.map(([n]) => { if (!FILE[n]) console.error('DRESS?', n); return FILE[n]; }).filter(Boolean)); if (fly.length) files.add('summer');
   // the friends walk around the solid pieces from the first moment, also while the models are still loading
   list.forEach(([n, x, z, , s = 1, y], i) => { if (SOLID[n] && !(y > (heightFn(x, z) + 0.2))) obstacles.push({ id: `dress_${n}_${i}`, kind: 'circle', x, z, r: SOLID[n] * s }); });
-  const flutter = [], wings = new pc.Entity('Butterflies'); root.addChild(wings);
+  let truoc; const flutter = [], wings = new pc.Entity('Butterflies'); root.addChild(wings);
   // contact shadows: one soft disc per obstacle of the set, all in one draw
   const sh = []; for (const o of J.obstacles) { if (String(o.id).startsWith('dress_')) continue; const hx = o.r || o.hx, hz = o.r || o.hz; if (!(hx > 0.1) || hx > 2.4 || hz > 2) continue; sh.push([o.x + 0.03, heightFn(o.x, o.z + hz) + 0.016, o.z + 0.02, hx * 1.38 + 0.06, hz * 1.38 + 0.07, 'floor']); }
   if (sh.length) root.addChild(discs(app, 'ContactShadows', sh, flatMat(softDot(app, [[0, 1], [0.55, 0.8], [0.8, 0.28], [1, 0]]), J.theme === 'desert' || J.theme === 'coast' ? [0.30, 0.20, 0.20] : [0.12, 0.17, 0.24], 0.27, pc.BLEND_NORMAL)));
@@ -33,8 +33,12 @@ export function createDressing(app, root, { script, J, SH, LT, load, heightFn, o
     update(t) {
       drift(t);
       if (!wings.enabled) return;
+      const dt = Math.min(0.1, Math.max(0, t - (truoc ?? t))), dau = Object.values(window.__story?.cast?.actors || {}).filter((a) => a.wrap?.enabled && a.visible !== false && !a.spec.hover); truoc = t;
       for (const f of flutter) {
-        const u = t * f.v * 0.55 + f.ph, w = 18 + Math.sin(t * 15 + f.ph) * 52; f.e.setPosition(f.x + Math.sin(u) * f.r, f.y + Math.sin(u * 2.3) * 0.12 + Math.sin(t * 9 + f.ph) * 0.012, f.z + Math.sin(u * 1.7 + 1) * f.r * 0.45);
+        const u = t * f.v * 0.55 + f.ph, w = 18 + Math.sin(t * 15 + f.ph) * 52, x = f.x + Math.sin(u) * f.r, z = f.z + Math.sin(u * 1.7 + 1) * f.r * 0.45; let y = f.y + Math.sin(u * 2.3) * 0.12, len = 0;
+        // over people's heads, never across a face: whoever stands under it, or behind it as the camera sees them, lifts it
+        for (const a of dau) { const q = a.wrap.getPosition(), dx = Math.abs(q.x - x), dz = z - q.z; if (dx > 0.95 || dz < -0.45 || dz > 1.7) continue; const k = Math.min(1, (0.95 - dx) / 0.5); len = Math.max(len, (q.y + (a.spec.height || 0.9) + 0.24 - y) * k * k * (3 - 2 * k)); }
+        f.len = f.len === undefined ? len : f.len + (len - f.len) * (1 - Math.exp(-dt * 3.5)); y += f.len + Math.sin(t * 9 + f.ph) * 0.012; f.e.setPosition(x, y, z);
         f.e.setEulerAngles(24, Math.atan2(Math.cos(u), Math.cos(u * 1.7 + 1) * 0.76) * 180 / Math.PI, 0); f.e.setLocalScale(1.25, 1.25, 1.25); f.a.setLocalEulerAngles(0, 0, w); f.b.setLocalEulerAngles(0, 0, -w); f.b.setLocalScale(-1, 1, 1);
       }
     } };

@@ -17,14 +17,13 @@ const di = (k, a = 14, hz = 2.6) => [1, 2, 3].flatMap((i) => [['flap', `${k}/cha
 const gap = (k, ms = 700) => [['turn', `${k}/tayA`, [0, 0, 0], ms], ['size', `${k}/yenA`, 1, ms], ['move', `${k}/chotA`, [0, 0, 0], ms]];   // gập càng, khóa chốt lại
 const CUA = [B - 0.71, 0.03, -1.35], RA = [B + 0.15, 0, -1.10];             // chỗ tôm nằm trong hang · chỗ tôm đứng khi ra ngoài
 export const CHAPTER_SCRIPT = {
-  n: 5, id: 'dongvatla-ch05', v: 1, icon: '🥊', title: 'Tôm tít, võ sĩ đấm siêu tốc',
+  n: 5, id: 'dongvatla-ch05', v: 2, icon: '🥊', title: 'Tôm tít, võ sĩ đấm siêu tốc',
   lesson: 'Tôm tít ép mảnh vỏ yên ngựa như lò xo, nhả chốt là càng bật. Bong bóng xẹp kêu thêm một tiếng tách!',
   cast: [['kinhlan', 'Chú Mắt Kính Lặn', 1.15]],
   props: {
     tomm: { zone: 'a', model: 'tomtit', scale: 1.45, at: [A - 1.60, 0.72, -1.26] },
     vocm: { zone: 'a', model: 'voc', scale: 1.0, at: [A - 1.18, 0.72, -1.19] },
-    thiep: { zone: 'a', at: [A + 0.2, 0.40, 0.76], rot: [-8, 0, 0], hidden: true, scale: 1.5 },
-    dauvay: { zone: 'a', at: [A + 0.29, 0.36, 0.785], rot: [-8, 0, 0], hidden: true, scale: 1.15 },
+    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.76], hidden: true, scale: 1.6, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
     tom: { zone: 'b', model: 'tomtit', scale: 1.7, at: CUA, rot: [0, -30, 0] },
     voc: { zone: 'b', scale: 1.6, at: [B + 0.655, 0, -1.02] },
     nhom: { zone: 'c', at: 'nhom', rot: [0, 150, 0] },
@@ -125,9 +124,9 @@ export const CHAPTER_SCRIPT = {
           interactive: { type: 'tin', hint: '🖍️ Chạm vào chỗ sai trong tin', words: ['Tiếng tách dưới biển', 'là do', 'người bắn pháo'], wrongPart: 2, options: ['tôm tít đấm', 'cá voi hắt hơi'], answer: 0, wrong: '🤔 Nhớ lại chiếc chùy tròn nhé!', onDone: [['fx', 'kinh'], ['sfx', 'ding']] } },
         { voice: 'com', speaker: 'Cốm', text: 'Có bưu thiếp gửi Vẹt! “Bạn đã nhìn tận mắt chưa?” Ký tên Thính Giả Số Một, kèm hình quả bóng tròn đầy vảy. Ai thế nhỉ?',
           focus: { target: [A + 0.42, 0.74, 0.1], yaw: 0, pitch: 5, dist: 2.5, fov: 41, up: 0.05 },
-          do: [['walk', 'com', [A + 0.2, 0.45], [A + 0.35, 4], 1.5], ['walk', 'cunkl', [A + 0.95, 0.2], [A + 0.5, 3], 1.2], ['walk', 'kinhlan', [A + 1.22, -0.75], [A + 0.6, 3], 1.4], ['delay', 800, ['show', 'thiep']], ['delay', 800, ['size', 'thiep', 1, 350, 0.1]], ['delay', 1100, ['show', 'dauvay']], ['delay', 1100, ['size', 'dauvay', 1, 300, 0.1]], ['delay', 760, ['pose', 'com', 'holdShow', [A + 0.35, 4], true]], ['delay', 700, ['sfx', 'ding', 0.6]], ['delay', 900, ['emit', 'sparkle', 'thiep', { n: 8 }]], ['delay', 2600, ['pose', 'cunkl', 'gasp', [A + 0.6, 3]]]] },
+          do: [['walk', 'com', [A + 0.2, 0.45], [A + 0.35, 4], 1.5], ['walk', 'cunkl', [A + 0.95, 0.2], [A + 0.5, 3], 1.2], ['walk', 'kinhlan', [A + 1.22, -0.75], [A + 0.6, 3], 1.4], ['delay', 800, ['hold', 'com', 'thiep']], ['delay', 760, ['pose', 'com', 'holdShow', [A + 0.35, 4], true]], ['delay', 700, ['sfx', 'ding', 0.6]], ['delay', 900, ['emit', 'sparkle', 'thiep', { n: 8 }]], ['delay', 2600, ['pose', 'cunkl', 'gasp', [A + 0.6, 3]]]] },
         { voice: 'kinhlan', speaker: 'Chú Mắt Kính Lặn', text: 'Cái hang là nhà của bạn ấy, mà cú đấm thì đau tay lắm. Lần sau thấy một cái hang dưới biển, mình nên làm gì hả bé?',
-          do: [['hide', 'dauvay'], ['hide', 'thiep'], ['walk', 'kinhlan', [A + 1.0, -0.6], [A + 1.1, 3], 1.4], ['walk', 'cunkl', [A + 1.55, 0.5], [A + 1.4, 4], 1.4], ['walk', 'doozie', [A + 2.0, 0.0], [A + 1.6, 3], 1.4], ['walk', 'com', [A + 0.25, 0.35], [A + 0.5, 3], 1.3], ['delay', 1300, ['pose', 'kinhlan', 'wave', [A + 1.1, 3], true]]],
+          do: [['drop', 'com'], ['hide', 'thiep'], ['walk', 'kinhlan', [A + 1.0, -0.6], [A + 1.1, 3], 1.4], ['walk', 'cunkl', [A + 1.55, 0.5], [A + 1.4, 4], 1.4], ['walk', 'doozie', [A + 2.0, 0.0], [A + 1.6, 3], 1.4], ['walk', 'com', [A + 0.25, 0.35], [A + 0.5, 3], 1.3], ['delay', 1300, ['pose', 'kinhlan', 'wave', [A + 1.1, 3], true]]],
           interactive: { type: 'pick', hint: '🏠 Thấy hang dưới biển thì sao?', options: ['Đứng xa, chỉ ngắm thôi', 'Thò tay vào xem thử'], answer: 0, wrong: '🤔 Nhà người ta mà, chọn lại nhé!', doneText: '👀 Chỉ ngắm, không chọc, không lật đá!', onDone: [['pose', 'cunkl', 'cheer', [A + 1.5, 4]], ['pose', 'kinhlan', 'clap', [A + 1.1, 3]]] } },
         { voice: 'ke', speaker: 'Dẫn truyện', text: 'Còn hai câu đố nữa thôi là Thẻ Siêu Lạ số năm về tay bé rồi!',
           do: [['pose', 'com', 'cheer', [A + 0.5, 3]]],

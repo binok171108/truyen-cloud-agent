@@ -30,11 +30,11 @@ const CUA = { root: [13, -28, 0], nguc: [0, -14, 0], co: [0, -12, -8], dau: [-9,
 const dung = (y) => [['reset', 'bigbao'], ['show', 'bigbao'], ['size', 'bigbao', 1, 0], mo('bigbao'), ['turn', 'bigbao/root', [0, y, 0], 0], ['turn', 'mam/dia', [0, y, 0], 0]];
 const cuaxong = [...dung(10), ...Object.entries(CUA).map(([j, r]) => ['turn', `bigbao/${j}`, r, 0]), ['move', 'bigbao/root', [0, 0.012, 0], 0], ['turn', 'mam/dia', [0, -28, 0], 0]];
 export const CHAPTER_SCRIPT = {
-  n: 10, id: 'dongvatla-ch10', v: 1, icon: '🐆', title: 'Báo gê-pa có chiếc đuôi bánh lái', glassYaw: 12,
+  n: 10, id: 'dongvatla-ch10', v: 2, icon: '🐆', title: 'Báo gê-pa có chiếc đuôi bánh lái', glassYaw: 12,
   lesson: 'Khi rẽ gấp, báo gê-pa quất đuôi sang phía kia để đổi hướng và giữ thăng bằng. Nhìn từ đầu tới đuôi rồi hãy kể nhé!',
   cast: [['dauchan', 'Chú Dấu Chân', 1.15]],
   props: {
-    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.9, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
+    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.6, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
     baoa: { zone: 'a', model: 'baogepa', scale: 3.5, at: [A - 6.6, 0.02, -4.1], hidden: true },
     baob: { zone: 'b', model: 'baogepa', scale: 2.9, at: [B + 0.95, 0.03, -2.95] },
     ...Object.fromEntries([[-0.95, -1.52, -14], [-0.15, -1.28, -4], [0.68, -1.24, 16], [1.45, -1.55, 44]].map(([x, z, r], i) => [`dau${i + 1}`, { zone: 'b', model: 'dau', scale: 1.3, at: [B + x, 0.018, z], rot: [0, r, 0], off: ['co'] }])),

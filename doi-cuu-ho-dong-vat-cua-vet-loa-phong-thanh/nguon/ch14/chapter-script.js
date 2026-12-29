@@ -24,11 +24,11 @@ const LEN = [0.30, 0.38, 0.33, 0.39, 0.28];                             // năm 
 const MB = [[B - 1.0, 0.17, -19.7], [B - 0.5, 0.17, -19.7], [B + 0.3, 0.34, -19.7], [B + 1.0, -0.50, -19.7], [B + 1.3, -0.74, -19.7], [B + 1.6, -0.74, -19.7], [B + 2.1, -0.42, -19.7], [B + 2.8, 0.36, -19.7], [B + 3.6, 0.18, -19.7], [B + 4.35, 0.17, -19.7]];
 const CB = [[B - 2.3, 0.17, -19.2], [B - 2.0, 0.17, -19.2], [B - 1.2, 0.17, -19.2], [B - 0.3, 0.20, -19.2], [B + 0.6, 0.25, -19.2], [B + 1.1, -0.40, -19.2], [B + 1.6, -0.50, -19.2], [B + 2.1, -0.30, -19.2], [B + 2.7, 0.28, -19.2], [B + 3.15, 0.17, -19.2]];
 export const CHAPTER_SCRIPT = {
-  n: 14, id: 'dongvatla-ch14', v: 1, icon: '🐻‍❄️', title: 'Gấu Bắc Cực lông trong suốt, da màu đen',
+  n: 14, id: 'dongvatla-ch14', v: 2, icon: '🐻‍❄️', title: 'Gấu Bắc Cực lông trong suốt, da màu đen',
   lesson: 'Lông gấu Bắc Cực không màu, rỗng ruột, cả bộ nhìn thành trắng. Da thì đen. Gấu ấm nhờ lông dày và lớp mỡ.',
   cast: [['bangtroi', 'Chú Băng Trôi', 1.15]],
   props: {
-    khan1: { zone: 'a', first: true, at: [A - 0.1, 0.4, 0.2], hold: { socket: 'FRONT', offset: [0, 0.150, 0.012] } },
+    khan1: { zone: 'a', first: true, at: [A - 0.1, 0.4, 0.2], hold: { socket: 'FRONT', offset: [0, 0.066, 0.004], mang: true } },
     khan2: { zone: 'a', first: true, at: [A + 1.0, 0.4, 0.1], hold: { socket: 'FRONT', offset: [0, 0.158, 0.012] } },
     cuaso: { zone: 'a', at: 'cuaso', scale: 1.12 },
     xagau: { zone: 'a', model: 'gau', scale: 4.6, at: [A - 4.1, 0.15, -20], rot: [0, -16, 0] },

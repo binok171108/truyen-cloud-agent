@@ -18,7 +18,7 @@ const mau = (L) => L.map(([x, y, z]) => [C + x, y, z + 0.012]);
 const GIOT = [1, 2, 3, 4, 5, 6];
 const TOI = { zone: 'c', at: [C - 0.12, 0.30, -1.75], rot: [0, -18, 0], scale: 3.9, hidden: true };
 export const CHAPTER_SCRIPT = {
-  n: 16, id: 'dongvatla-ch16', v: 1, icon: '🦉', title: 'Chim cú xoay đầu ra sau lưng',
+  n: 16, id: 'dongvatla-ch16', v: 2, icon: '🦉', title: 'Chim cú xoay đầu ra sau lưng',
   lesson: 'Mắt cú gắn chặt nên cả đầu phải quay, tới khoảng ba phần tư vòng rồi quay ngược về. Tin lạ thì hỏi người biết rõ nhé!',
   cast: [['cuda', 'Cụ Đa', 1.12]],
   calls: {
@@ -38,7 +38,7 @@ export const CHAPTER_SCRIPT = {
     cubayb: { zone: 'b', model: 'cubay', at: [B - 0.12, 1.4, -1.5], scale: 1.9, hidden: true },
     dlT: { zone: 'b', model: 'dongla', at: 'laT', scale: 2.5 }, dlP: { zone: 'b', model: 'dongla', at: 'laP', rot: [0, 40, 0], scale: 2.5 },
     denlong: { zone: 'a', at: [A + 1.9, 0.9, -0.6], scale: 1.35, hidden: true, hold: { socket: 'R', offset: [0, 0.02, 0.03] } },
-    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.9, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
+    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.6, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
     nhom: { zone: 'c', at: 'nhom', rot: [0, 150, 0] },
     cuto: { ...TOI }, so14: { ...TOI },
     dongho: { zone: 'c', at: [C + 1.0, 0.19, -1.30], rot: [0, -8, 0], scale: 2.7, hidden: true },

@@ -2,7 +2,7 @@
 import { ease } from './stage.js';
 import { attachInteractive } from './interact.js';
 import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js?v=2';
+import { installNavWalk } from './nav-walk.js?v=3';
 import { createStepGate } from '../engine/book-steps.js?v=2';
 import { sfx } from './sfx.js';
 
@@ -23,17 +23,19 @@ export function createChoreo({ app, world, cast, script }) {
   const flush = (apply) => { const w = waiting; waiting = []; if (apply) for (const c of w.sort((x, y) => x.at - y.at)) if (STATE.has(c.cmd[0])) run(c.cmd, true); };
   const hidden = {}, setVisible = (id, v) => { hidden[id] = !v; cast.setActorVisible(id, v); };
   const xz = (t) => { if (!t) return null; if (Array.isArray(t)) return t.length === 3 ? [t[0], t[2]] : t; const a = cast.actors[t]; if (a) return [a.curX, a.curZ]; const p = world.pos(t); return p ? [p[0], p[2]] : null; };
+  const DEO = {}, deoP = new pc.Vec3(), deoQ = new pc.Quat(), deoR = new pc.Quat();      // what somebody wears (a scarf) while the hands hold something else: it stays on, and is the held thing again once the hands are empty
+  function deo() { for (const [id, h] of Object.entries(DEO)) { const a = cast.actors[id]; if (!a.heldProp || a.heldProp.ent === h.ent) { a.heldProp ||= h; delete DEO[id]; continue; } deoR.copy(h.socket.getRotation()); deoR.transformVector(h.offset, deoP); deoP.add(h.socket.getPosition()); h.ent.setPosition(deoP); h.ent.setRotation(deoR.mul(deoQ.setFromEulerAngles(h.euler[0], h.euler[1], h.euler[2]))); } }
   const free = (key) => { const e = world.props[key]; for (const o of Object.values(cast.actors)) if (o.heldProp?.ent === e) cast.releaseProp(o.spec.id); return e; };
   function hold(id, key, over) {
     const a = cast.actors[id], e = world.props[key], h = { ...(holds[key] || {}), ...(over || {}) }; if (!a || !e) { console.error('HOLD?', id, key); return; }
     if (id === 'vet' && (h.socket || 'FRONT') === 'FRONT') h.offset = [h.offset?.[0] ?? 0, (h.offset?.[1] ?? .02), (h.offset?.[2] ?? .2) + .08];   // round body and binoculars
-    e.enabled = true; unfade(e); if (a.heldProp?.ent === e) return; free(key); if (a.heldProp) cast.releaseProp(id);
-    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]);
+    e.enabled = true; unfade(e); if (a.heldProp?.ent === e) return; free(key); if (a.heldProp?.mang && !h.mang) DEO[id] = a.heldProp; else if (a.heldProp) cast.releaseProp(id);
+    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]); if (a.heldProp) { a.heldProp.mang = h.mang; a.heldProp.yen = h.yen; }      // mang = worn (a helmet), yen = ridden, with where the right-hand grip is: tay.js leaves both where the script puts them
   }
   // Vẹt Loa Phóng Thanh flutters instead of walking, lifts the paper megaphone to the beak and fluffs up when embarrassed. All on top of the kit's own poses
   const VET = { lift: 0, loa: 0, loaGoal: 0, flap: 0, xu: 0 }, qv = new pc.Quat(), qw = new pc.Quat(), LOA = new pc.Quat().setFromEulerAngles(-31.6, 36.7, 132.4);
   { const cu = cast.update; cast.update = (el, dt) => {
-    cu(el, dt); bubbles(el, dt); const a = cast.actors.vet, B = a?.bones; if (!B?.armA || !a.wrap.enabled) return; const d = Math.min(dt, .05);
+    cu(el, dt); deo(); bubbles(el, dt); const a = cast.actors.vet, B = a?.bones; if (!B?.armA || !a.wrap.enabled) return; const d = Math.min(dt, .05);
     VET.lift += ((a._isMoving ? .23 : 0) - VET.lift) * Math.min(1, d * (a._isMoving ? 5 : 4)); VET.loa += Math.sign(VET.loaGoal - VET.loa) * Math.min(Math.abs(VET.loaGoal - VET.loa), d * 3.4); VET.flap = Math.max(0, VET.flap - d); VET.xu = Math.max(0, VET.xu - d);
     const L = VET.lift, up = L > .012 ? L + Math.sin(el * 17) * .02 * Math.min(1, L * 6) : 0, k = Math.max(Math.min(1, L * 7), Math.min(1, VET.flap * 4)), w = Math.sin(el * 19);
     a.holder.setLocalPosition(0, up, 0); if (up) { a.holder.rotateLocal(9 * k * (a._isMoving ? 1 : 0), 0, 0); if (a.heldProp?.ent) a.heldProp.ent.translate(0, up, 0); }
@@ -167,6 +169,7 @@ export function createChoreo({ app, world, cast, script }) {
     const dress = (now) => { for (const c of sc.setup || []) run(c, now); };
     if (jump || !prev) {
       world.camera.stopTravel(); world.lighting.apply(L); world.camera.focus(null, true);
+      for (const k of Object.keys(DEO)) delete DEO[k];
       for (const a of Object.values(cast.actors)) if (a.heldProp) cast.releaseProp(a.spec.id);
       world.resetAll(); for (const id of Object.keys(cast.actors)) if (!here[id]) setVisible(id, false); for (const [id, p] of Object.entries(here)) stand(id, p);
       curScene = s; dress(true);

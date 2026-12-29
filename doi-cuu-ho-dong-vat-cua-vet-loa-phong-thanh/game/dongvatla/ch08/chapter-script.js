@@ -23,7 +23,7 @@ const NAP = [B + 0.55, 0.40, -2.0], GIUA = [B + 0.22, 0.24, -1.42];             
 const VO = [-0.28, 0.10, 0.48, 0.86].map((x) => [B + x, 0.225, -0.75]);
 const dem = (i) => ({ at: { at: `vo${i + 1}`, d: [0, 0.05, 0] }, size: 74, do: [['size', `vo${i + 1}`, 1.65, 160], ['delay', 200, ['size', `vo${i + 1}`, 1.35, 260, 1.65]], ['glow', `vo${i + 1}`, 0.5, 200], ['sfx', 'ding', 0.4], ['turn', 'ca/mangA', [0, 34, 0], 260], ['delay', 340, ['turn', 'ca/mangA', [0, 0, 0], 320, [0, 34, 0]]], ['emit', 'bubbles', { at: 'ca/mangA', d: [-0.05, 0.05, 0.1] }, { n: 4 }], ...ngam('ca', 0, -9, 200)] });
 export const CHAPTER_SCRIPT = {
-  n: 8, id: 'dongvatla-ch08', v: 1, icon: '🐡', title: 'Cá nóc phồng tròn như quả bóng',
+  n: 8, id: 'dongvatla-ch08', v: 2, icon: '🐡', title: 'Cá nóc phồng tròn như quả bóng',
   lesson: 'Cá nóc sợ thì ngậm từng ngụm nước vào dạ dày, phồng to gấp ba, bốn lần. Thấy bạn đang sợ, mình lùi lại và chờ nhé!',
   cast: [['dichoi', 'Dì Chồi Phá', 1.14]],
   props: {
@@ -89,7 +89,7 @@ export const CHAPTER_SCRIPT = {
           interactive: { type: 'tap', hint: '🐚 Mang mở, chạm vỏ sò', focus: GAN, settleMs: 900, targets: [0, 1, 2, 3].map(dem), doneText: '🐡 Phồng mà vẫn thở bằng mang!', onDone: [...tho('ca')] } },
         { voice: 'vet', speaker: 'Vẹt Loa Phóng Thanh', text: 'Vẫn thở đều, mà chẳng thấy sợi dây bóng bay nào! Ơ, cả đội im lặng một lúc lâu là bạn ấy xẹp dần. Vậy trong bụng có gì nhỉ?',
           focus: { target: [B - 0.40, 0.64, -0.6], yaw: 0, pitch: 6, dist: 2.9, fov: 41, up: 0.04 },
-          do: [['put', 'ca', GIUA, [0, -24, 0], 0], ...tho('ca'), ...phong('ca', 0, 4200), ['delay', 300, ['turn', 'ca/ham', [0, 0, -16], 300]], ['delay', 400, ['emit', 'bubbles', { at: 'ca/ham', d: [0.1, 0, 0.05] }, { ms: 3200, rate: 7 }]], ['delay', 4000, ['turn', 'ca/ham', [0, 0, 0], 300, [0, 0, -16]]], ['walk', 'vet', [B - 1.35, 0.5], [B - 1.1, 4], 2.4], ['walk', 'cunkl', [B - 2.15, 0.65], [B - 1.4, 4], 1.4], ['walk', 'dichoi', [B - 2.75, 0.05], [B - 1.6, 3], 1.4], ['delay', 1700, ['pose', 'vet', 'gasp', [B - 1.0, 4], true]], ['delay', 3600, ['pose', 'vet', 'inspectGlasses', [B - 0.8, 3]]]] },
+          do: [['put', 'ca', GIUA, [0, -24, 0], 0], ...tho('ca'), ...phong('ca', 0, 4200), ['delay', 300, ['turn', 'ca/ham', [0, 0, -16], 300]], ['delay', 400, ['emit', 'bubbles', { at: 'ca/ham', d: [0.1, 0, 0.05] }, { ms: 3200, rate: 7 }]], ['delay', 4000, ['turn', 'ca/ham', [0, 0, 0], 300, [0, 0, -16]]], ['walk', 'vet', [B - 1.35, 0.5], [B - 1.1, 4], 2.4], ['walk', 'cunkl', [B - 2.15, 0.65], [B - 1.4, 4], 1.4], ['delay', 900, ['walk', 'dichoi', [B - 2.75, 0.02], [B - 1.6, 3], 1.4]], ['delay', 1700, ['pose', 'vet', 'gasp', [B - 1.0, 4], true]], ['delay', 3600, ['pose', 'vet', 'inspectGlasses', [B - 0.8, 3]]]] },
       ] },
     { id: 's3', title: 'Ô cửa nhìn vào bụng cá', zone: 'c', light: 'bien',
       camera: { target: [C + 0.0, 1.30, -0.6], yaw: 0, pitch: 7, dist: 6.3, fov: 41 }, close: { target: [C + 0.1, 0.95, -0.5], yaw: 0, pitch: 6, dist: 4.5, fov: 41 },

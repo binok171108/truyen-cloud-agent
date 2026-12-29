@@ -33,7 +33,7 @@ const xong = [...gonte, ...tanc, ...BON.map((k) => ['hide', k]), ['show', 'echxo
 const roi = (k, t) => [['delay', t, ['move', `mutuyet/c${k}`, [0, -2.6, 0], 620]], ['delay', t + 330, ['emit', 'snow', { at: `mutuyet/c${k}`, d: [0, 0.9, 0.3] }, { n: 18, area: [0.35, 0.3, 0.2] }]], ['delay', t + 420, ['sfx', 'step', 0.5]], ['delay', t + 640, ['hide', `mutuyet/c${k}`]]];
 const XUAN = [['move', 'tuyeta/tuyet', [0, TAN, 0], 0], ['hide', 'tuyetmai'], ['hide', 'chuong'], ...xanh(MAMA, 'mama', 1)];   // sân trạm khi tuyết đã tan hết
 export const CHAPTER_SCRIPT = {
-  n: 29, id: 'dongvatla-ch29', v: 1, icon: '🐸', title: 'Ếch gỗ ngủ đông cứng như viên đá',
+  n: 29, id: 'dongvatla-ch29', v: 2, icon: '🐸', title: 'Ếch gỗ ngủ đông cứng như viên đá',
   lesson: 'Mùa đông ếch gỗ đông cứng mà vẫn sống: đường ở trong tế bào, băng ở ngoài. Xuân về, tim đập trước, rồi thở, sau cùng chân mới cựa.',
   cast: [['tuyettan', 'Cô Tuyết Tan', 1.13]],
   calls: {
@@ -43,7 +43,7 @@ export const CHAPTER_SCRIPT = {
     nhip: ({ run, later, now }, n, g0, g1) => { if (now) return; let t = 0; for (let i = 0; i < n; i++) { later(t, () => run(['call', 'tim', 1.24])); t += g0 + (g1 - g0) * i / Math.max(1, n - 1); } },
   },
   props: {
-    khan1: { zone: 'a', first: true, at: [A + 0.9, 0.4, -3.2], hold: { socket: 'FRONT', offset: [0, 0.150, 0.012] } },
+    khan1: { zone: 'a', first: true, at: [A + 0.9, 0.4, -3.2], hold: { socket: 'FRONT', offset: [0, 0.066, 0.004], mang: true } },
     khan2: { zone: 'a', first: true, at: [A + 1.6, 0.4, -3.2], hold: { socket: 'FRONT', offset: [0, 0.158, 0.012] } },
     tuyeta: { zone: 'a', first: true, at: [A, 0, 0] }, tuyetb: { zone: 'b', at: [B, 0, 0] }, tuyetc: { zone: 'c', at: [C, 0, 0] },
     tuyetmai: { zone: 'a', first: true, at: [A + 1.2, 0, -1.75] },

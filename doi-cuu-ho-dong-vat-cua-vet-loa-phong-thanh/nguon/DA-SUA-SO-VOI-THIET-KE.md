@@ -43,3 +43,11 @@
 - **29 đến 34 (chương thêm):** ếch gỗ có đường ở trong tế bào, băng ở ngoài; gấu nước không phải gấu và khô rất chậm; hồng hạc hồng dần nhờ lông mới; bọ hung đi lùi đẩy bóng, nhìn dải Ngân Hà; thạch sùng bám nhờ lông li ti, không có keo; voi có vòi toàn cơ, không ai cưỡi.
 - **35 Tê tê:** cuộn tròn tại chỗ, không lăn đi. Cuộn lại chống được thú dữ nhưng không chống được người. Không đọc số điện thoại đường dây nóng.
 - **36 Đại hội:** Sơn Trà là bán đảo, không phải đảo. Không nói chỉ con người biết đặt câu hỏi. Năm nguyên tắc là lời hứa riêng của truyện, không gắn tên tổ chức nào.
+
+## Sửa 28/12/2026: Cốm mới mặc hanbok
+Cả 36 chương dùng mẫu Cốm mới: tóc ngắn cài hoa, áo hồng, váy tím nhạt, hài vàng, tay có khớp khuỷu và cổ tay, chớp mắt, miệng nói. Lời thoại giữ nguyên, không câu nào tả áo quần cũ của Cốm.
+- **Bưu thiếp (chương 5, 10, 16, 27, 32, 35):** Cốm cầm hai mép tấm thiếp, tay và váy không xuyên qua; chương 5 và 27 trước đây tấm thiếp lơ lửng trước người, nay cầm thật.
+- **Khăn quàng (chương 14, 27, 29):** quàng đúng cổ của Cốm mới, vẫn ở trên cổ khi Cốm cầm bưu thiếp.
+- **Chương 8, 27:** dời chỗ đứng một chút để các bạn không chạm nhau, không che mặt nhau.
+- **Bướm:** bay qua trên đầu các bạn, không bay ngang mặt nữa.
+- Ảnh bìa và ảnh chờ của các chương chụp lại.

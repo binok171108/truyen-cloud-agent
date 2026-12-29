@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Đội Cứu Hộ Động Vật · Chương 14: Gấu Bắc Cực lông trong suốt, da màu đen</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%A6%9C%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=8" />
-  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
+  <link rel="modulepreload" href="../shared/stage.js?v=9" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=2.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
 </head>
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 14 · Gấu Bắc Cực lông trong suốt, da màu đen</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1677"><div class="loader-badge">🐻‍❄️</div><div class="loader-text">Đang mở chương 14: Gấu Bắc Cực lông trong suốt, da màu đen</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1815"><div class="loader-badge">🐻‍❄️</div><div class="loader-text">Đang mở chương 14: Gấu Bắc Cực lông trong suốt, da màu đen</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -30,8 +30,8 @@
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/cunkl.glb=shared/models/cast/v2/cunkl.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/vet.glb=shared/models/cast/v2/vet.glb,../shared/models/props/ca1.glb=shared/models/props/ca1.glb,../shared/models/props/ca2.glb=shared/models/props/ca2.glb,../shared/models/props/ca3.glb=shared/models/props/ca3.glb,../shared/models/props/chim.glb=shared/models/props/chim.glb,../shared/models/props/gia.glb=shared/models/props/gia.glb,../shared/models/props/khan.glb=shared/models/props/khan.glb,../shared/models/props/kinh.glb=shared/models/props/kinh.glb,../shared/models/props/nhom.glb=shared/models/props/nhom.glb,../shared/models/props/thiep.glb=shared/models/props/thiep.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/bangtroi.glb=ch14/models/cast/bangtroi.glb,./models/world.glb=ch14/models/world.glb ./late-props.bin|./models/props/am.glb=ch14/models/props/am.glb,./models/props/bao.glb=ch14/models/props/bao.glb,./models/props/chuV.glb=ch14/models/props/chuV.glb,./models/props/chum.glb=ch14/models/props/chum.glb,./models/props/cuaso.glb=ch14/models/props/cuaso.glb,./models/props/dabao.glb=ch14/models/props/dabao.glb,./models/props/dahong.glb=ch14/models/props/dahong.glb,./models/props/gau.glb=ch14/models/props/gau.glb,./models/props/gaucon.glb=ch14/models/props/gaucon.glb,./models/props/haicau.glb=ch14/models/props/haicau.glb,./models/props/khan1.glb=ch14/models/props/khan1.glb,./models/props/khan2.glb=ch14/models/props/khan2.glb,./models/props/lopco.glb=ch14/models/props/lopco.glb,./models/props/lopda.glb=ch14/models/props/lopda.glb,./models/props/loplot.glb=ch14/models/props/loplot.glb,./models/props/lopmo.glb=ch14/models/props/lopmo.glb,./models/props/lopngoai.glb=ch14/models/props/lopngoai.glb,./models/props/nhietke.glb=ch14/models/props/nhietke.glb,./models/props/soi.glb=ch14/models/props/soi.glb,./models/props/vienda.glb=ch14/models/props/vienda.glb"></script>
   <script type="module">
     import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
-    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.7';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=2.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=2.9';
     import { setup } from '../shared/setup.js?v=1';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

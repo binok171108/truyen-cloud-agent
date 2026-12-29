@@ -38,7 +38,7 @@ const batDen = DEN.flatMap(([k]) => [['show', `${k}/glassyquang`], ['glow', `${k
 const DO = [['hold', 'saodem', 'dendo'], ['show', 'dendo'], ['glow', 'dendo/chup', 0.8, 0, 0, '#ff6a3c']];
 const xongHo = [['hide', 'vien'], ['hide', 'bodan']];
 export const CHAPTER_SCRIPT = {
-  n: 32, id: 'dongvatla-ch32', v: 1, icon: '🌌', title: 'Bọ hung nhìn sao để đi thẳng',
+  n: 32, id: 'dongvatla-ch32', v: 2, icon: '🌌', title: 'Bọ hung nhìn sao để đi thẳng',
   lesson: 'Bọ hung nhớ Dải Ngân Hà sáng bên nào để lăn viên phân đi thẳng. Đèn ngoài sân không ai dùng thì mình tắt nhé!',
   cast: [['saodem', 'Chú Sao Đêm', 1.15]],
   calls: { troi: ({ world }) => moTroi(world), saobang: ({ world, now }) => { if (!now && world.__troi) world.__troi.bay = 0; } },
@@ -53,7 +53,7 @@ export const CHAPTER_SCRIPT = {
     dendo: { zone: 'a', first: true, at: [A + 1.45, 0.4, -2.9], scale: 1.45, hidden: true, hold: { socket: 'R', offset: [0, 0.01, 0.03] } },
     boa: { zone: 'a', model: 'boday', at: [A + 3.4, 0.012, 0.95], scale: 1.0, hidden: true },
     ...Object.fromEntries(DEN.map(([k, x, z]) => [k, { zone: 'a', model: 'densan', at: [x, 0, z], scale: 1, off: ['glassyquang'] }])),
-    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.9, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
+    thiep: { zone: 'a', at: [A + 0.2, 0.7, 0.3], scale: 1.6, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.03, 0.36] } },
     dong: { zone: 'b', model: 'dongphan', at: 'dong', scale: 1.35 },
     bob: { zone: 'b', model: 'boday', at: [DX0, YS, ZT], scale: KS },
     bobc: { zone: 'b', model: 'boday', at: LANG[0], rot: [0, 0, 0], scale: KS, hidden: true },

@@ -49,6 +49,13 @@ Bạn cho phép sửa nội dung cho hợp lý. Đây là danh sách gom một c
 - **35 Quả ớt đánh lừa cái lưỡi:** Chương mới (thay "hạt gạo nở thành cơm"). Ý chính: ớt không nóng, chất cay bấm nhầm chiếc chuông báo nóng, báo đau; cay không phải là vị.
 - **36 Đại tiệc khoa học nhà bếp:** Khăn tay đổi thành khăn giấy, dùng xong bỏ thùng có nắp rồi rửa tay hai mươi giây; không nói lấy hạt tiêu ra là hết hắt hơi (cảnh 4 Nồi vẫn hắt hơi vì phấn hoa, lần này đủ các bước); không nêu tốc độ hắt hơi; dặn đừng nín, đừng bịt mũi.
 
+## Sửa 28/12/2026: Cốm mới mặc hanbok
+Cả 36 chương dùng mẫu Cốm mới: tóc ngắn cài hoa, áo hồng, váy tím nhạt, hài vàng, tay có khớp khuỷu và cổ tay, chớp mắt, miệng nói. Lời thoại giữ nguyên, không câu nào tả áo quần cũ của Cốm.
+- **Chương 1:** Cốm đứng xa tấm biển thêm một chút để tay chỉ không chạm biển.
+- **Chương 8:** Kính bảo hộ thu lại vừa khuôn mặt mới.
+- **Bướm:** bay qua trên đầu các bạn, không bay ngang mặt nữa.
+- Ảnh bìa và ảnh chờ của các chương chụp lại.
+
 ## Chưa có nguồn chắc, nên thử thật trước khi thu tiếng
 - **2:** quạt mạnh vào sữa thì sữa bắn mà không đông.
 - **5:** năm thìa nhỏ muối cho cốc khoảng 250 ml (số tự tính).

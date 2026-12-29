@@ -2,7 +2,7 @@
 import { ease } from './stage.js';
 import { attachInteractive } from './interact.js?v=5';
 import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js?v=2';
+import { installNavWalk } from './nav-walk.js?v=3';
 import { createStepGate } from '../engine/book-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {
@@ -20,7 +20,7 @@ export function createChoreo({ app, world, cast, script }) {
     const a = cast.actors[id], e = world.props[key], h = { ...(holds[key] || {}), ...(over || {}) }; if (!a || !e) { console.error('HOLD?', id, key); return; }
     if (id === 'noi' && (h.socket || 'FRONT') === 'FRONT') h.offset = [h.offset?.[0] ?? 0, (h.offset?.[1] ?? .02), (h.offset?.[2] ?? .2) + .17];   // his belly is round
     e.enabled = true; unfade(e); if (a.heldProp?.ent === e) return; free(key); if (a.heldProp) cast.releaseProp(id);
-    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]);
+    cast.holdProp(id, e, h.socket || 'FRONT', h.offset || [0, 0.02, 0.2], h.euler || [0, 0, 0], [1, 1, 1]); if (a.heldProp) { a.heldProp.mang = h.mang; a.heldProp.yen = h.yen; }      // mang = worn (a helmet), yen = ridden, with where the right-hand grip is: tay.js leaves both where the script puts them
   }
   // Nồi Lốc Cốc's lid is the `head` joint: it lifts, hops and rattles on top of whatever pose the kit plays
   const LID = { open: 0, goal: 0, ms: 500, hop: 0, vel: 0, shake: 0, sq: 0 };

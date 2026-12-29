@@ -24,11 +24,11 @@ const HOA = { target: [C - 1.72, 0.88, -1.3], yaw: 0, pitch: 6, dist: 3.0, fov: 
 const THANG = { target: [C + 2.0, 0.70, -1.5], yaw: 0, pitch: 11, dist: 3.4, fov: 41 };
 
 export const CHAPTER_SCRIPT = {
-  n: 8, id: 'bephoahoc-ch08', v: 1, icon: '🥬', title: 'Nước bắp cải tím đổi màu phép thuật',
+  n: 8, id: 'bephoahoc-ch08', v: 2, icon: '🥬', title: 'Nước bắp cải tím đổi màu phép thuật',
   lesson: 'Màu của bắp cải tím đổi theo thứ nó gặp: gặp chua thành hồng, gặp muối nở thành xanh. Lọ không nhãn thì đừng nếm, hãy hỏi người lớn nhé!',
   cast: [['bacman', 'Bác Mận', 1.15]],
   // đeo kính bảo hộ: gắn lên đầu nhân vật
-  calls: { deo: ({ cast, world }) => { for (const [id, k] of [['com', 'kinhbh1'], ['doozie', 'kinhbh2']]) { const b = cast.actors[id]?.bones?.head?.e, e = world.props[k]; if (!b || !e) continue; e.reparent(b); e.enabled = true; e.setLocalPosition(0, 0, 0); e.setLocalEulerAngles(0, 0, 0); e.setLocalScale(1, 1, 1); } } },
+  calls: { deo: ({ cast, world }) => { for (const [id, k] of [['com', 'kinhbh1'], ['doozie', 'kinhbh2']]) { const b = cast.actors[id]?.bones?.head?.e, e = world.props[k]; if (!b || !e) continue; e.reparent(b); e.enabled = true; const g = id === 'com' ? .52 : 1; e.setLocalPosition(0, g < 1 ? -.0015 : 0, g < 1 ? -.004 : 0); e.setLocalEulerAngles(0, 0, 0); e.setLocalScale(g, g, g);   /* Cốm mặc hanbok: mặt nhỏ hơn */ } } },
   props: {
     canh: { zone: 'a', scale: 1.15, at: ban(-0.02, 0, 0.08), off: ['hong'] },
     diachanh: { zone: 'a', at: ban(0.44, 0, 0.12) }, chanh: { zone: 'a', scale: 1.15, at: ban(0.44, 0.096, 0.12), rot: [14, 0, 0] },

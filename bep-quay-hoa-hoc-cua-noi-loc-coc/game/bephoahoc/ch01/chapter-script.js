@@ -2,7 +2,7 @@
 // Ba khu trên một lối đi: a bếp mở nhà Doozie (x -12,5) · b sân chuồng gà cô Lành (x 0) · c vườn mô hình khổng lồ (x 12,5)
 const A = -12.5, B = 0, C = 12.5;
 export const CHAPTER_SCRIPT = {
-  n: 1, id: 'bephoahoc-ch01', v: 3, icon: '🥚', title: 'Quả trứng biết xoay',
+  n: 1, id: 'bephoahoc-ch01', v: 4, icon: '🥚', title: 'Quả trứng biết xoay',
   lesson: 'Không cần đập vỏ vẫn biết trứng nào chín: cho xoay, chạm dừng rồi buông ngay. Cầm trứng xong nhớ rửa tay nhé!',
   cast: [['colanh', 'Cô Lành', 1.14]],
   props: {
@@ -82,7 +82,7 @@ export const CHAPTER_SCRIPT = {
           focus: { target: [C, 0.86, -1.1], yaw: 0, pitch: 9, dist: 3.9, fov: 41 },
           do: [['walk', 'noi', [C + 2.75, 0.25], [C + 1.6, 2], 2.2], ['walk', 'cunbo', [C - 2.7, 0.4], [C - 1.4, 1.6], 1.8], ['walk', 'doozie', [C + 2.0, -0.35], [C + 1.0, 1.2], 1.8], ['delay', 1000, ['pose', 'doozie', 'pointAt', [C + 0.9, 0.8], true]], ['delay', 3600, ['turn', 'bigsong/long', [0, 16, 0], 500]], ['delay', 4200, ['turn', 'bigsong/long', [0, -12, 0], 700, [0, 16, 0]]], ['delay', 5000, ['turn', 'bigsong/long', [0, 0, 0], 600, [0, -12, 0]]]] },
         { voice: 'com', speaker: 'Cốm', text: 'Cùng xoay hai mâm nhé! Bé nhìn vạch đỏ: quả chín quay cả khối, còn quả sống thì vỏ chạy trước, phần lỏng ì lại phía sau.',
-          do: [['walk', 'com', [C - 2.0, -0.35], [C - 1.0, 1.2], 1.6], ['delay', 800, ['pose', 'com', 'pointAt', [C - 0.9, 0.8], true]]],
+          do: [['walk', 'com', [C - 2.1, -0.32], [C - 1.0, 1.2], 1.6], ['delay', 800, ['pose', 'com', 'pointAt', [C - 0.9, 0.8], true]]],
           interactive: { type: 'swipe', hint: '👆 Vuốt qua lại để xoay hai mâm', at: [C, 0.72, -1.2], size: 250, need: 1100, focus: { target: [C, 0.80, -1.2], yaw: 0, pitch: 14, dist: 3.7, fov: 41 },
             drive: [['turn', 'bigchin/quay', [0, 400, 0], [0, 0, 0]], ['turn', 'bigsong/vo', [0, 400, 0], [0, 0, 0]], ['turn', 'bigsong/long', [0, 250, 0], [0, 0, 0]]], doneText: '👀 Phần lỏng bị ì lại, quả sống lắc lư!' } },
         { voice: 'colanh', speaker: 'Cô Lành', text: 'Giờ con giữ hai chiếc vỏ lại xem! Quả chín đứng yên cả khối. Quả sống thì phần lỏng còn quay thêm, đẩy vỏ quay theo.',

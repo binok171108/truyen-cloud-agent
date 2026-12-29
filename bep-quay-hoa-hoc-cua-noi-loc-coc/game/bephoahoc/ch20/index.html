@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Bếp Quậy Hóa Học · Chương 20: Chiếc bánh phồng tôm nở gấp ba</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=8" />
+  <link rel="modulepreload" href="../shared/stage.js?v=9" />
   <link rel="preload" as="fetch" crossorigin href="./world.json?v=2.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 20 · Chiếc bánh phồng tôm nở gấp ba</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1742"><div class="loader-badge">🍤</div><div class="loader-text">Đang mở chương 20: Chiếc bánh phồng tôm nở gấp ba</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1880"><div class="loader-badge">🍤</div><div class="loader-text">Đang mở chương 20: Chiếc bánh phồng tôm nở gấp ba</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -31,7 +31,7 @@
   <script type="module">
     import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
     import { CHAPTER_SCRIPT } from './chapter-script.js?v=2.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=2.8';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=2.9';
     import { setup } from '../shared/setup.js?v=1';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

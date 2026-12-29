@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Bếp Quậy Hóa Học · Chương 1: Quả trứng biết xoay</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%8D%B2%3C/text%3E%3C/svg%3E" />
-  <link rel="modulepreload" href="../shared/stage.js?v=8" />
-  <link rel="preload" as="fetch" crossorigin href="./world.json?v=3.3" />
+  <link rel="modulepreload" href="../shared/stage.js?v=9" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=4.3" />
   <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
   <link rel="stylesheet" href="../shared/chapter.css?v=1" />
 </head>
@@ -15,7 +15,7 @@
     <canvas id="pc-canvas"></canvas>
     <div id="mode-badge">Chương 1 · Quả trứng biết xoay</div>
     <div id="perf-pill">Đang đo hiệu năng...</div>
-    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1589"><div class="loader-badge">🥚</div><div class="loader-text">Đang mở chương 1: Quả trứng biết xoay</div></div>
+    <div id="loader" data-poster="./textures/poster.webp" data-expect-kb="1728"><div class="loader-badge">🥚</div><div class="loader-text">Đang mở chương 1: Quả trứng biết xoay</div></div>
     <script src="../engine/boot-progress.js?v=1"></script>
     <div id="action-zone" class="action-zone"></div>
     <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
@@ -30,8 +30,8 @@
   <script src="../shared/pack.js?v=p2" data-packs="../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/cunbo.glb=shared/models/cast/v2/cunbo.glb,../shared/models/cast/v2/doozie.glb=shared/models/cast/v2/doozie.glb,../shared/models/cast/v2/noi.glb=shared/models/cast/v2/noi.glb,../shared/models/props/gia.glb=shared/models/props/gia.glb,../shared/models/props/khan.glb=shared/models/props/khan.glb,../shared/models/props/kinh.glb=shared/models/props/kinh.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./pack.bin|./models/cast/colanh.glb=ch01/models/cast/colanh.glb,./models/world.glb=ch01/models/world.glb ./late-props.bin|./models/props/bigchin.glb=ch01/models/props/bigchin.glb,./models/props/bigsong.glb=ch01/models/props/bigsong.glb,./models/props/c1.glb=ch01/models/props/c1.glb,./models/props/c2.glb=ch01/models/props/c1.glb,./models/props/diatrung.glb=ch01/models/props/diatrung.glb,./models/props/khay.glb=ch01/models/props/khay.glb,./models/props/mam.glb=ch01/models/props/mam.glb,./models/props/rochin.glb=ch01/models/props/rochin.glb,./models/props/rosong.glb=ch01/models/props/rosong.glb,./models/props/rotrung.glb=ch01/models/props/rotrung.glb,./models/props/trungcam.glb=ch01/models/props/trungcam.glb,./models/props/trungxanh.glb=ch01/models/props/trungxanh.glb,./models/props/x1.glb=ch01/models/props/x1.glb,./models/props/x2.glb=ch01/models/props/x1.glb"></script>
   <script type="module">
     import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=4';
-    import { CHAPTER_SCRIPT } from './chapter-script.js?v=3.3';
-    import { buildWorldStage, createChapterActions } from './world-stage.js?v=3.8';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=4.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=4.9';
     import { setup } from '../shared/setup.js?v=1';
     import { installBook } from '../shared/book.js';
     if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');

@@ -27,7 +27,7 @@ const cat = (keo, t) => [[0, -20], [170, 0], [340, -20], [510, 0]].flatMap(([d, 
 const rung = (ref, t, a = 2) => [['delay', t, ['turn', ref, [0, 0, a], 160]], ['delay', t + 180, ['turn', ref, [0, 0, -a * 0.7], 200, [0, 0, a]]], ['delay', t + 400, ['turn', ref, [0, 0, 0], 220, [0, 0, -a * 0.7]]]];
 const CHO0 = { at: 'bekeo', d: [0, 0.01, 0.05] }, CHO1 = { at: 'bekeo', d: [-0.245, 0.01, 0.05] }, CHO2 = { at: 'bekeo', d: [0.245, 0.01, 0.05] };
 export const CHAPTER_SCRIPT = {
-  n: 32, id: 'bephoahoc-ch32', v: 1, icon: '🍍', title: 'Thạch dứa không chịu đông',
+  n: 32, id: 'bephoahoc-ch32', v: 2, icon: '🍍', title: 'Thạch dứa không chịu đông',
   lesson: 'Dứa tươi có chất cắt lưới gelatin nên thạch cứ lỏng. Dùng dứa hộp, hoặc nấu với rau câu, thì thạch đông được!',
   cast: [['corong', 'Cô Rong Rêu', 1.14]],
   props: {
@@ -149,7 +149,7 @@ export const CHAPTER_SCRIPT = {
             { q: 'Vì sao thạch gelatin thả dứa tươi không đông?', options: ['Vì men dứa cắt đứt lưới gelatin', 'Vì thạch bị cảm nắng', 'Vì dứa quá ngọt'], answer: 0, praise: '🎉 Đúng rồi! Lưới đứt thì nước chảy ra!', hint: 'Nhớ chiếc kéo vàng và tấm lưới hồng khổng lồ nhé!' },
             { q: 'Muốn làm thạch với dứa tươi thì dùng gì?', options: ['Thật nhiều đá lạnh', 'Dứa đông lạnh', 'Rau câu nấu từ rong'], answer: 2, praise: '🎉 Giỏi lắm! Men dứa không cắt được lưới rau câu!', hint: 'Nhớ chùm rong bé vớt cùng cô Rong Rêu nhé!' } ] } },
         { voice: 'noi', speaker: 'Nồi Lốc Cốc', text: 'Chúc mừng sinh nhật Cún Bơ! Hẹn bé chương sau nhé: mấy hạt đậu bé xíu mà hóa thành cả tảng mềm trắng tinh!',
-          do: [['light', 'golden', 0], ...['khuonh', 'khuonx', 'dau', 'cam', 'dua', 'kiwi'].map((k) => ['hide', k]), ['show', 'thachdau'], ['show', 'thachdua'], ['walk', 'noi', [A + 0.95, 0.2], [A + 0.9, 3], 1.5], ['delay', 900, ['rattle', 1300]], ['delay', 2400, ['pose', 'noi', 'cheer', [A + 0.9, 3], true]], ['walk', 'com', [A - 1.35, 0.1], [A - 1.0, 3], 1.4, 'clap'], ['walk', 'cunbo', [A - 0.25, 0.2], [A - 0.2, 3], 1.5, 'cheer'], ['delay', 1500, ['fx', [A + 0.4, 1.4, 0.3]]], ['delay', 1600, ['emit', 'confetti', [A + 0.4, 1.9, 0.1], { n: 28, area: [1.0, 0.1, 0.2] }]]] },
+          do: [['light', 'golden', 0], ...['khuonh', 'khuonx', 'dau', 'cam', 'dua', 'kiwi'].map((k) => ['hide', k]), ['show', 'thachdau'], ['show', 'thachdua'], ['walk', 'noi', [A + 0.95, 0.2], [A + 0.9, 3], 1.5], ['delay', 900, ['rattle', 1300]], ['delay', 2400, ['pose', 'noi', 'cheer', [A + 0.9, 3], true]], ['walk', 'com', [A - 1.08, 0.08], [A - 0.9, 3], 1.4, 'clap'], ['walk', 'cunbo', [A - 0.25, 0.2], [A - 0.2, 3], 1.5, 'cheer'], ['delay', 1500, ['fx', [A + 0.4, 1.4, 0.3]]], ['delay', 1600, ['emit', 'confetti', [A + 0.4, 1.9, 0.1], { n: 28, area: [1.0, 0.1, 0.2] }]]] },
       ] },
   ],
 };

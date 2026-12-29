@@ -11,3 +11,7 @@ Bản kể này giữ mã câu và vai. Trong lần biên tập đầu, 222 chu�
 Chuyến đi bên trong cơ thể là tưởng tượng. Màu chất dinh dưỡng, cổng thành, thư viện, thuyền và đèn báo là những hình ảnh ví von trong truyện. Ở chương 3, bé chọn năm đĩa theo thứ tự ngọt, mặn, chua, đắng và ngọt thịt. Ở chương 25, ô trên cùng của đĩa dinh dưỡng để trống đến khi Minh thêm rau và cà chua.
 
 Một số chương có chung bố cục. Các cảnh dùng mô hình để kể chuyện, chưa tái hiện mọi hành động được nhắc đến trong lời kể.
+
+## Bối cảnh 3D
+
+Từ chương 2 đến chương 30, cảnh nhà, quán, ga tàu, bến thuyền và xưởng được dựng trong Blender. Cốm chạy trên đường nối liền ba khu. Bóng và ánh sáng gián tiếp được tính trước trên các công trình. Năm món ở chương 3 và đĩa thức ăn của chương 25 được đặt trên xe đẩy.

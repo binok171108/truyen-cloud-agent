@@ -1,7 +1,7 @@
 import './pwpatch.mjs'
 import {open} from './lib.mjs'
 import fs from 'node:fs'
-const {p,errs,close}=await open('',{w:800,h:416})
+const {p,errs,close}=await open('',process.env.POSTERS?{w:960,h:520}:{w:800,h:416})
 const host=new URL(p.url()).origin
 const folder=process.env.SHOTS||'/tmp/crossing'
 fs.mkdirSync(folder,{recursive:true})
@@ -50,6 +50,18 @@ for(const n of process.argv.slice(2)){
    return to.travelMs||2300
   }
  })
+ if(process.env.POSTERS){
+  const view=Number("0013111111133110111111131110330"[+n])
+  for(const s of (process.env.VIEW||String(view)).split('').map(Number)){
+   const jpg=await p.evaluate(s=>{
+    __story.goToScene(s,{instant:true,targetBeat:0});runPath(2400)
+    const a=pc.Application.getApplication();a.render()
+    return a.graphicsDevice.canvas.toDataURL('image/jpeg',.93).split(',')[1]
+   },s)
+   fs.writeFileSync(folder+'/'+n+'-'+s+'.jpg',Buffer.from(jpg,'base64'))
+   if(s===view)fs.copyFileSync(folder+'/'+n+'-'+s+'.jpg','/tmp/poster-'+n+'.jpg')
+  }
+ }
  for(const s of (process.env.PATHS||'1234').split('').map(Number)){
   const ms=await p.evaluate(s=>beginPath(s),s),trace=[]
   const shots=+(process.env.COUNT||0)

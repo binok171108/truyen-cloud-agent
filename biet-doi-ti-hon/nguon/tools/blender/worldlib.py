@@ -590,7 +590,14 @@ class World:
         for o in W_:
             for m in o.data.materials: nt = m.node_tree; n = nt.nodes.new('ShaderNodeTexImage'); n.image = img; uvn = nt.nodes.new('ShaderNodeUVMap'); uvn.uv_map = 'UV1'; nt.links.new(uvn.outputs[0], n.inputs[0]); nt.nodes.active = n
         for o in EX: o.hide_render = any(k in o.name for k in ('__distant__', '__glow__', '__clear__'))
-        bpy.ops.object.bake(type='DIFFUSE', pass_filter={'DIRECT','INDIRECT'}, margin=4, use_clear=True, target='IMAGE_TEXTURES')
+        # One bake pass for a shared UV atlas. Keep the export meshes independent.
+        pieces=[]
+        for ob in W_:
+            tmp=ob.copy(); tmp.data=ob.data.copy(); link(tmp); pieces.append(tmp); ob.hide_render=True
+        combined=join(pieces, 'LightingProxy')
+        bpy.ops.object.bake(type='DIFFUSE' , pass_filter={'DIRECT','INDIRECT'}, margin=4, use_clear=True, target='IMAGE_TEXTURES')
+        bpy.data.objects.remove(combined,do_unlink=True)
+        for ob in W_: ob.hide_render=False
         px = np.array(img.pixels[:], np.float32).reshape(LM, LM, 4); rgb = np.clip(px[...,:3]*.28, 0, 1); ok_ = px[...,3] > .5; hi = np.percentile(rgb[ok_], 80, axis=0); rgb = rgb*.74 + hi*.26*np.array([1.04,1.0,.97]);  rgb = np.where(px[...,3:4] > .5, rgb, np.array([.12,.2,.3])); im = Image.fromarray((np.flipud(rgb)*255+.5).astype(np.uint8)); fn = f'{self.name}_lightmap.webp'; im.save(self.out + '/textures/' + fn, quality=84, method=6)
         for o in W_: o.data.uv_layers.active = o.data.uv_layers['UVMap']; o.data.uv_layers['UVMap'].active_render = True
         for o in EX:

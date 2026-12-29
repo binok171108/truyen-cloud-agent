@@ -18,38 +18,16 @@ for(let n=2;n<=30;n++){
  const cast=['lichnho',...guests.map(v=>newIds.includes(v)?[v,roles[v],.73,{shared:true}]:v)]
  const props={},scenes=[],S={n,id:'cothe-'+dir,v:3,icon,cast,props,dress:[],scenes}
  const add=(key,model,zone,at,scale=1,rot=[0,0,0],hidden=true)=>{props[key]={model,zone,at,scale,rot,hidden};return key}
- const set=(model,x,y,z,k,rot=[0,0,0])=>add('set'+Object.keys(props).length,model,x<6?'b':'c',[x,y,z],k,rot,false)
- const theme=({
-  2:'molar molar molar',3:'cilia nuoc cilia',4:'archway tendril archway',5:'bot coral bot',6:'cilia cilia cilia',7:'tauNau cilia tendril',8:'archway crystal coral',9:'archway hongcau archway',10:'hongcau hongcau hongcau',
-  11:'cloudbank tuiKhi coral',12:'cilia archway tieuCau',13:'crystal viKhuan coral',14:'xuong archway xuong',15:'archway crystal archway',16:'nuoc coral tendril',17:'crystal saoNgu cloudbank',18:'coral archway crystal',19:'tendril cilia tendril',20:'crystal archway flame',21:'crystal coral flame',22:'the flame archway',23:'flame crystal archway',24:'cloudbank saoNgu cloudbank',25:'mam tao tendril',26:'bot nuoc bot',27:'virus coral bachcau',28:'tendril nuoc cloudbank',29:'hongcau cilia crystal',30:'tendril cloudbank tendril'
- })[n].split(' ')
- // The neighbours of each clearing are visible ahead and behind during the journey.
  const centres=[-12,-1.85,1.85,12,-12]
- set('archway',-6,1.25,-1.6,5.15)
- for(const side of [-1,1]){
-  set(theme[0],-6+side*.88,.36,-2.1,1.45)
-  set(theme[side===1?2:1],6+side*.8,.69,-2.36,1.85,[0,22*side,15*side])
- }
- for(const [j,x] of [-1.95,3.12,12].entries()){
-  const m=theme[j]
-  for(let h=-2;h<=2;h++){
-   let q=x+h*1.44,y=.26+.24*Math.sin(h*2+n),z=-2.93+.56*Math.cos(h+n)
-   if(m==='molar'){set(m,q,.45+.15*Math.cos(h),z,2.41,[0,h*9,h*4]);if(h%2===0)set(m,q+.56,2.77,z-.49,2.14,[0,0,180-h*5])}
-   else if(m==='cilia'){set(m,q,.26,z,2.68,[0,14,h*7]);set(m,q+.6,.43,z-.84,3.21,[0,-16,18])}
-   else if(m==='archway'){if(Math.abs(h)===2)set(m,q,.89,z,3.98,[0,h*12,0]);else if(!h)set(m,q+.4,.72,-3.43,3.14)}
-   else if(m==='hongcau'||m==='virus'||m==='bachcau'||m==='saoNgu'||m==='bot'||m==='nuoc'||m==='tuiKhi'){
-    set(m,q,.97+.77*Math.sin(h*3.7+n),z,1.3+.47*Math.cos(h),[h*24,h*11,22*h])
-   }else if(m==='xuong')set(m,q,1.37,z,4.86,[0,0,55+h*9])
-   else if(m==='cloudbank')set(m,q,1.65+.46*Math.sin(n+h),z,2.54,[0,0,4*h])
-   else if(m==='the')set(m,q,.4,z,1.9,[0,37,h*13])
-   else set(m,q,.19+.27*Math.abs(h),z,1.57+.81*Math.abs(h),[0,18*h,-h*9])
-  }
-  const front=({2:'molar',3:'cilia',6:'cilia',7:'tendril',8:'crystal',9:'hongcau',10:'hongcau',11:'cloudbank',12:'cilia',14:'xuong',17:'crystal',19:'tendril',21:'crystal',22:'the',24:'cloudbank',25:'mam',26:'bot',30:'tendril'})[n]||'coral'
-  for(let h of [-1,1]){
-   set(front,x+h*(2.05+.17*j),-.16,2.27,1.21,[0,h*16,25*h])
-   set(front,x+h*3.05,-.13,2.52,1.67,[0,0,16*h])
-  }
- }
+ // Place small moving details at their physical sources, clear of the actors.
+ const living=(model,x,y,z,k,tilt=0)=>add('set'+Object.keys(props).length,model,x<6?'b':'c',[x,y,z],k,[0,0,tilt],false)
+ if(n===2||n===26)for(const x of [-.87,.35,1.46])living('bot',12+x,1.95+.14*x,-2.79,.46)
+ if(n===5)for(const x of [2.06,2.96,3.91])living('bot',x,2.62+.36*Math.sin(x),-3.68,.66)
+ if([6,19].includes(n))for(const x of [-4.53,-3.38,3.01,3.57,4.2])living('cilia',x,.21,-2.47,1.46,x*3)
+ if(n===11)for(const x of [-3.65,-2.96,.61,1.01,2.82])living('tuiKhi',x,2.08+.31*Math.cos(x*4),-2.85,1.2)
+ if(n===10)for(let k=0;k<6;k++)living('hongcau',k*3,.44+.14*(k%2),-2.57,.87,18)
+ if(n===24)for(const x of [1.88,2.73,13.57])living('saoNgu',x,x>10?1.12:2.02,-2.82,.82,12)
+ if(n===28)for(const x of [-2,1,3.47])living('nuoc',x,1.83+.38*Math.cos(x),-3.57,.79)
  // A guest stays on the same side of the trail throughout the crossing.
  const local=guests.filter(id=>id!=='minh'&&id!=='ba'&&[2,3,4].some(t=>speakers(t).includes(id)))
  const walk=(id,x,z,tx)=>['walk',id,[x,z],[tx,1.8],1.38,'pointAt']
@@ -71,7 +49,7 @@ for(let n=2;n<=30;n++){
    const crowd=[...new Set(['minh',...speakers(t),...(n===27&&t===1?['ba']:[])])].filter(a=>guests.includes(a))
    crowd.forEach((id,i)=>actor(id,[1.04,1.91,2.72,-2.7,3.45][i],i%2?-.78:-.08,-45))
   }
-  const camera=inside?shot(.02,.86,[5.45,5.16,5.61][j],[8,-13,9][j],[9,10,6][j]):shot(.01,.81,5.34,-7,9)
+  const camera=inside?shot(.02,1.04,[6.08,5.84,6.16][j],[6,-9,7][j],[6,7,6][j]):shot(.01,1.07,6.07,-5,6)
   const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n===24?'dusk':t===5?'golden':t===1?'morning':'day',travelMs:t===5?6000:t===3?2320:5300,camera,close:{...camera,dist:Math.min(5.12,camera.dist)},auto:false,startActors:actors,setup:[],cham:[],beats:[]}
   scenes.push(sc)
   const key='event'+t
@@ -102,13 +80,19 @@ for(let n=2;n<=30;n++){
   if(!inside){
    const model=t===5?'sohon':({3:'namVi',9:'dongHo',11:'mam',15:'bong',25:'diaThieu',29:'tao'})[n]||openers[n]
    const flat=['diaThieu','namVi','dia'].includes(model)
-   make(key,model,at(.05,flat?.54:.4,-.58),t===5?.82:flat?1.53:.96,flat?[-32,0,0]:[0,-12,0])
-   make('support'+t,'raft',at(.04,.11,-.63),flat?2.45:1.51)
-   if(!flat){
-    props[key].scale=t===5?.59:.69
-    sc.setup.push(hide('support'+t),['hold',t===5?'com':n===2?'lichnho':'minh',key,{offset:[0,.025,.263]}])
+   make(key,model,at(.04,flat?.637:.4,-.66),t===5?.82:flat?1.37:.96,flat?[-88,0,0]:[0,-12,0])
+   if(flat){make('support'+t,'xeMon',at(.04,.01,-.66));aim(1,.02,.64,3.13,0,40,-.64)}
+   const soda=n===5&&t===1
+   if(soda){
+    make('cart','xeMon',at(.04,.01,-.66))
+    props[key].at=at(.04,.827,-.66)
+    props[key].scale=.84
+    for(const side of [-1,1])make('can'+side,'lon',at(.04+side*.39,.827,-.66),.84)
    }
-   if(n===5&&t===1)for(let s of [-1,1])make('can'+s,'lon',at(s*.29,.39,-.59),.84)
+   if(!flat&&!soda){
+    props[key].scale=t===5?.59:.69
+    sc.setup.push(['hold',t===5?'com':n===2?'lichnho':'minh',key,{offset:[0,.025,.263]}])
+   }
    if(t===1){
     act(0,['face','com',[x+1,-.04]])
     act(1,glow(key));act(2,walk('com',x-.56,.21,x+1))
@@ -150,7 +134,7 @@ for(let n=2;n<=30;n++){
    }
    if(n===2){
     const candy=at(.5,.46,-.55)
-    for(const s of [-1,1])make('spire'+t+s,'molar',at(.48+s*.77,.39,-1.46),2.2,[0,-s*14,s*7])
+    if(t!==4)for(const s of [-1,1])make('spire'+t+s,'molar',at(.48+s*.77,.32,-1.46),1.75,[0,-s*14,s*7])
     focus('keo',t===3?.43:.8,candy)
     if(t===2){
      aim(1,.24,.86,4.24,-16,9)
@@ -175,17 +159,17 @@ for(let n=2;n<=30;n++){
    }else if(n===3||n===25){
     if(t===3||n===25&&t===4){
      const five=n===3
-     make('tray'+t,'raft',at(.63,.09,-.84),2.22)
-     focus(five?'namVi':'diaThieu',1.76,at(.63,.55,-.83),[-47,0,0])
-     aim(1,.39,.53,3.94,-8,30,-.35)
+     make('tray'+t,'xeMon',at(.63,.01,-.84),1.14)
+     focus(five?'namVi':'diaThieu',1.61,at(.63,.721,-.83),[-88,0,0])
+     aim(1,.48,.71,3.36,-6,44,-.56)
      if(five){
       const points=[[-.31,.132],[0,.132],[.31,.132],[-.161,-.137],[.161,-.137]]
-      tap(1,'Mời quán ăn lên món! Chạm từng đĩa theo đốm sáng.','Nếm đủ năm vị rồi!',points.map(([u,v])=>{let p=at(.63+u*1.76,.61+v*1.2,-.78-v*1.29);return {at:p,size:48,each:[spark(p)]}}),[],true)
+      tap(1,'Mời quán ăn lên món! Chạm từng đĩa theo đốm sáng.','Nếm đủ năm vị rồi!',points.map(([u,v])=>{let p=at(.63+u*1.61,.778,-.83-v*1.61);return {at:p,size:48,each:[spark(p)]}}),[],true)
      }else if(t===4){
-      make('full','dia',at(.63,.55,-.83),1.76,[-47,0,0],false)
+      make('full','dia',at(.63,.721,-.83),1.61,[-88,0,0],false)
       act(1,hide(key),show('full'),spark(at(.5,.92)))
       aim(4,.48,.64,3.28,0,36)
-      tap(4,'Mời bốn nhóm bạn vào tiệc!','Không còn ghế trống!',[[0,-.16],[-.17,0],[.16,0],[0,.16]].map(([u,v])=>{let p=at(.63+u*1.76,.61+v*1.2,-.78-v*1.29);return {at:p,size:47,each:[spark(p)]}}))
+      tap(4,'Mời bốn nhóm bạn vào tiệc!','Không còn ghế trống!',[[0,-.16],[-.17,0],[.16,0],[0,.16]].map(([u,v])=>{let p=at(.63+u*1.61,.778,-.83-v*1.61);return {at:p,size:47,each:[spark(p)]}}))
      }
     }else if(n===3&&t===2){
      focus('nuoc',1.03,at(.61,.48,-.59));make('crumb','banh',at(.54,.2,-.51),.65)
@@ -281,8 +265,11 @@ for(let n=2;n<=30;n++){
     }else path(t===3?'giot':'nuoc',1.03)
    }else if(n===17){
     if(t===2){
-     focus('pupil',2.97,at(.75,.77,-1.56));make('ray','flame',at(.72,.76,-.81),1.2)
-     tap(2,'Dẫn tia sáng qua cửa đồng tử!','Trang truyện hiện ra rồi!',[{at:'ray',size:88}],[put('ray',at(.62,.76,-2.43),960),spark(at(.67,.82)),['light','day',900]])
+     // The theatre screen is centred on the wall at world x=0, y=1.41.
+     focus('pupil',2.91,[0,1.41,-4.43]);make('ray','flame',at(.72,.76,-.81),1.2)
+     aim(1,1.04,1.12,5.24,-12,6,-1.42)
+     aim(2,1.04,1.12,5.24,-12,6,-1.42)
+     tap(2,'Dẫn tia sáng qua cửa đồng tử!','Trang truyện hiện ra rồi!',[{at:'ray',size:88}],[put('ray',[0,1.41,-3.96],960),['delay',910,spark([0,1.41,-3.78])],['light','day',900]])
     }else if(t===3){focus('the',1.1);act(2,phase(key,28));act(3,phase(key,-27))}
     else path('cloudbank',.86)
    }else if(n===18){
@@ -309,11 +296,11 @@ for(let n=2;n<=30;n++){
      if(n===20)act(3,put(key,at(3.08,.61,-.7),930,.45))
     }else path(n===23?'coc':'hop',1.2)
    }else if(n===22){
-    make('desk'+t,'raft',at(.57,.15,-.76),2.57)
-    focus('the',1.09,at(.62,.63,-.92))
+    make('desk'+t,'xeMon',at(.57,.01,-.76),.93)
+    focus('the',1.09,at(.62,.79,-.92))
     if(t===3){
      make('memo','saoNgu',at(-.19,.63,-.26),.51)
-     task(2,{type:'drag',hint:'Giúp Minh cất ngôi sao vào thẻ nhớ.',doneText:'Tìm thấy ngăn của sao rồi!',items:[{prop:'memo',to:at(.62,.63,-.79),snap:53,size:68,goalSize:80}],onDone:[spark(pt),glow(key)]})
+     task(2,{type:'drag',hint:'Giúp Minh cất ngôi sao vào thẻ nhớ.',doneText:'Tìm thấy ngăn của sao rồi!',items:[{prop:'memo',to:at(.62,.79,-.79),snap:53,size:68,goalSize:80}],onDone:[spark(pt),glow(key)]})
     }else act(2,phase(key,31))
    }else if(n===24){
     focus('saoNgu',1.1,at(.65,.79,-.72))

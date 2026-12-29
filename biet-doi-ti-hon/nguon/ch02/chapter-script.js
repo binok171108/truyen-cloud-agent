@@ -11,14 +11,14 @@ export const CHAPTER_SCRIPT = {
  ],
  "props": {
   "set0": {
-   "model": "archway",
-   "zone": "b",
+   "model": "bot",
+   "zone": "c",
    "at": [
-    -6,
-    1.25,
-    -1.6
+    11.13,
+    1.8282,
+    -2.79
    ],
-   "scale": 5.15,
+   "scale": 0.46,
    "rot": [
     0,
     0,
@@ -27,14 +27,14 @@ export const CHAPTER_SCRIPT = {
    "hidden": false
   },
   "set1": {
-   "model": "molar",
-   "zone": "b",
+   "model": "bot",
+   "zone": "c",
    "at": [
-    -6.88,
-    0.36,
-    -2.1
+    12.35,
+    1.9989999999999999,
+    -2.79
    ],
-   "scale": 1.45,
+   "scale": 0.46,
    "rot": [
     0,
     0,
@@ -43,626 +43,18 @@ export const CHAPTER_SCRIPT = {
    "hidden": false
   },
   "set2": {
-   "model": "molar",
-   "zone": "b",
+   "model": "bot",
+   "zone": "c",
    "at": [
-    5.2,
-    0.69,
-    -2.36
+    13.46,
+    2.1544,
+    -2.79
    ],
-   "scale": 1.85,
-   "rot": [
-    0,
-    -22,
-    -15
-   ],
-   "hidden": false
-  },
-  "set3": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -5.12,
-    0.36,
-    -2.1
-   ],
-   "scale": 1.45,
+   "scale": 0.46,
    "rot": [
     0,
     0,
     0
-   ],
-   "hidden": false
-  },
-  "set4": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    6.8,
-    0.69,
-    -2.36
-   ],
-   "scale": 1.85,
-   "rot": [
-    0,
-    22,
-    15
-   ],
-   "hidden": false
-  },
-  "set5": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -4.83,
-    0.38757797451792864,
-    -2.37
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -18,
-    -8
-   ],
-   "hidden": false
-  },
-  "set6": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -4.27,
-    2.77,
-    -2.8600000000000003
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    190
-   ],
-   "hidden": false
-  },
-  "set7": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -3.3899999999999997,
-    0.531045345880221,
-    -2.6274307087138418
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -9,
-    -4
-   ],
-   "hidden": false
-  },
-  "set8": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -1.95,
-    0.6,
-    -3.1630422284664
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": false
-  },
-  "set9": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -1.39,
-    2.77,
-    -3.6530422284663997
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    180
-   ],
-   "hidden": false
-  },
-  "set10": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -0.51,
-    0.531045345880221,
-    -3.4843957980962497
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    9,
-    4
-   ],
-   "hidden": false
-  },
-  "set11": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.9299999999999999,
-    0.38757797451792864,
-    -3.296040427683623
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    18,
-    8
-   ],
-   "hidden": false
-  },
-  "set12": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    1.49,
-    2.77,
-    -3.7860404276836226
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    170
-   ],
-   "hidden": false
-  },
-  "set13": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -4,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    -16,
-    -25
-   ],
-   "hidden": false
-  },
-  "set14": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    -5,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    -16
-   ],
-   "hidden": false
-  },
-  "set15": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.09999999999999987,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    16,
-    25
-   ],
-   "hidden": false
-  },
-  "set16": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    1.0999999999999999,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    16
-   ],
-   "hidden": false
-  },
-  "set17": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.2400000000000002,
-    0.38757797451792864,
-    -2.37
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -18,
-    -8
-   ],
-   "hidden": false
-  },
-  "set18": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.8000000000000003,
-    2.77,
-    -2.8600000000000003
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    190
-   ],
-   "hidden": false
-  },
-  "set19": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    1.6800000000000002,
-    0.531045345880221,
-    -2.6274307087138418
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -9,
-    -4
-   ],
-   "hidden": false
-  },
-  "set20": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    3.12,
-    0.6,
-    -3.1630422284664
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": false
-  },
-  "set21": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    3.68,
-    2.77,
-    -3.6530422284663997
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    180
-   ],
-   "hidden": false
-  },
-  "set22": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    4.5600000000000005,
-    0.531045345880221,
-    -3.4843957980962497
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    9,
-    4
-   ],
-   "hidden": false
-  },
-  "set23": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    6,
-    0.38757797451792864,
-    -3.296040427683623
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    18,
-    8
-   ],
-   "hidden": false
-  },
-  "set24": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    6.5600000000000005,
-    2.77,
-    -3.7860404276836226
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    170
-   ],
-   "hidden": false
-  },
-  "set25": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.9000000000000004,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    -16,
-    -25
-   ],
-   "hidden": false
-  },
-  "set26": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    0.07000000000000028,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    -16
-   ],
-   "hidden": false
-  },
-  "set27": {
-   "model": "molar",
-   "zone": "b",
-   "at": [
-    5.34,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    16,
-    25
-   ],
-   "hidden": false
-  },
-  "set28": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    6.17,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    16
-   ],
-   "hidden": false
-  },
-  "set29": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    9.120000000000001,
-    0.38757797451792864,
-    -2.37
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -18,
-    -8
-   ],
-   "hidden": false
-  },
-  "set30": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    9.680000000000001,
-    2.77,
-    -2.8600000000000003
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    190
-   ],
-   "hidden": false
-  },
-  "set31": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    10.56,
-    0.531045345880221,
-    -2.6274307087138418
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    -9,
-    -4
-   ],
-   "hidden": false
-  },
-  "set32": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    12,
-    0.6,
-    -3.1630422284664
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": false
-  },
-  "set33": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    12.56,
-    2.77,
-    -3.6530422284663997
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    180
-   ],
-   "hidden": false
-  },
-  "set34": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    13.44,
-    0.531045345880221,
-    -3.4843957980962497
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    9,
-    4
-   ],
-   "hidden": false
-  },
-  "set35": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    14.879999999999999,
-    0.38757797451792864,
-    -3.296040427683623
-   ],
-   "scale": 2.41,
-   "rot": [
-    0,
-    18,
-    8
-   ],
-   "hidden": false
-  },
-  "set36": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    15.44,
-    2.77,
-    -3.7860404276836226
-   ],
-   "scale": 2.14,
-   "rot": [
-    0,
-    0,
-    170
-   ],
-   "hidden": false
-  },
-  "set37": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    9.61,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    -16,
-    -25
-   ],
-   "hidden": false
-  },
-  "set38": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    8.95,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    -16
-   ],
-   "hidden": false
-  },
-  "set39": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    14.39,
-    -0.16,
-    2.27
-   ],
-   "scale": 1.21,
-   "rot": [
-    0,
-    16,
-    25
-   ],
-   "hidden": false
-  },
-  "set40": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    15.05,
-    -0.13,
-    2.52
-   ],
-   "scale": 1.67,
-   "rot": [
-    0,
-    0,
-    16
    ],
    "hidden": false
   },
@@ -670,30 +62,14 @@ export const CHAPTER_SCRIPT = {
    "model": "banChai",
    "zone": "a",
    "at": [
-    -11.95,
+    -11.96,
     0.4,
-    -0.58
+    -0.66
    ],
    "scale": 0.69,
    "rot": [
     0,
     -12,
-    0
-   ],
-   "hidden": true
-  },
-  "support1": {
-   "model": "raft",
-   "zone": "a",
-   "at": [
-    -11.96,
-    0.11,
-    -0.63
-   ],
-   "scale": 1.51,
-   "rot": [
-    0,
-    0,
     0
    ],
    "hidden": true
@@ -735,10 +111,10 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "at": [
     -2.14,
-    0.39,
+    0.32,
     -1.46
    ],
-   "scale": 2.2,
+   "scale": 1.75,
    "rot": [
     0,
     14,
@@ -751,10 +127,10 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "at": [
     -0.6000000000000001,
-    0.39,
+    0.32,
     -1.46
    ],
-   "scale": 2.2,
+   "scale": 1.75,
    "rot": [
     0,
     -14,
@@ -783,10 +159,10 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "at": [
     1.56,
-    0.39,
+    0.32,
     -1.46
    ],
-   "scale": 2.2,
+   "scale": 1.75,
    "rot": [
     0,
     14,
@@ -799,10 +175,10 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "at": [
     3.1,
-    0.39,
+    0.32,
     -1.46
    ],
-   "scale": 2.2,
+   "scale": 1.75,
    "rot": [
     0,
     -14,
@@ -842,38 +218,6 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": true
   },
-  "spire4-1": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    11.71,
-    0.39,
-    -1.46
-   ],
-   "scale": 2.2,
-   "rot": [
-    0,
-    14,
-    -7
-   ],
-   "hidden": true
-  },
-  "spire41": {
-   "model": "molar",
-   "zone": "c",
-   "at": [
-    13.25,
-    0.39,
-    -1.46
-   ],
-   "scale": 2.2,
-   "rot": [
-    0,
-    -14,
-    7
-   ],
-   "hidden": true
-  },
   "event4": {
    "model": "keo",
    "zone": "c",
@@ -910,30 +254,14 @@ export const CHAPTER_SCRIPT = {
    "model": "sohon",
    "zone": "a",
    "at": [
-    -11.95,
+    -11.96,
     0.4,
-    -0.58
+    -0.66
    ],
    "scale": 0.59,
    "rot": [
     0,
     -12,
-    0
-   ],
-   "hidden": true
-  },
-  "support5": {
-   "model": "raft",
-   "zone": "a",
-   "at": [
-    -11.96,
-    0.11,
-    -0.63
-   ],
-   "scale": 1.51,
-   "rot": [
-    0,
-    0,
     0
    ],
    "hidden": true
@@ -965,23 +293,23 @@ export const CHAPTER_SCRIPT = {
    "camera": {
     "target": [
      -11.99,
-     0.81,
+     1.07,
      -0.53
     ],
-    "dist": 5.34,
-    "yaw": -7,
-    "pitch": 9,
+    "dist": 6.07,
+    "yaw": -5,
+    "pitch": 6,
     "fov": 41
    },
    "close": {
     "target": [
      -11.99,
-     0.81,
+     1.07,
      -0.53
     ],
     "dist": 5.12,
-    "yaw": -7,
-    "pitch": 9,
+    "yaw": -5,
+    "pitch": 6,
     "fov": 41
    },
    "auto": false,
@@ -1015,10 +343,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event1"
-    ],
-    [
-     "hide",
-     "support1"
     ],
     [
      "hide",
@@ -1058,14 +382,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -1078,23 +394,11 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support5"
-    ],
-    [
-     "hide",
      "ship5"
     ],
     [
      "show",
      "event1"
-    ],
-    [
-     "show",
-     "support1"
-    ],
-    [
-     "hide",
-     "support1"
     ],
     [
      "hold",
@@ -1326,10 +630,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -1366,14 +666,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -1383,10 +675,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -1402,23 +690,23 @@ export const CHAPTER_SCRIPT = {
    "camera": {
     "target": [
      -1.83,
-     0.86,
+     1.04,
      -0.53
     ],
-    "dist": 5.45,
-    "yaw": 8,
-    "pitch": 9,
+    "dist": 6.08,
+    "yaw": 6,
+    "pitch": 6,
     "fov": 41
    },
    "close": {
     "target": [
      -1.83,
-     0.86,
+     1.04,
      -0.53
     ],
     "dist": 5.12,
-    "yaw": 8,
-    "pitch": 9,
+    "yaw": 6,
+    "pitch": 6,
     "fov": 41
    },
    "auto": false,
@@ -1455,10 +743,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -1495,14 +779,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -1512,10 +788,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -1842,10 +1114,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -1882,14 +1150,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -1899,10 +1159,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -1918,23 +1174,23 @@ export const CHAPTER_SCRIPT = {
    "camera": {
     "target": [
      1.87,
-     0.86,
+     1.04,
      -0.53
     ],
-    "dist": 5.16,
-    "yaw": -13,
-    "pitch": 10,
+    "dist": 5.84,
+    "yaw": -9,
+    "pitch": 7,
     "fov": 41
    },
    "close": {
     "target": [
      1.87,
-     0.86,
+     1.04,
      -0.53
     ],
     "dist": 5.12,
-    "yaw": -13,
-    "pitch": 10,
+    "yaw": -9,
+    "pitch": 7,
     "fov": 41
    },
    "auto": false,
@@ -1971,10 +1227,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -2011,14 +1263,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -2028,10 +1272,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -2382,10 +1622,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -2422,14 +1658,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -2439,10 +1667,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -2458,22 +1682,22 @@ export const CHAPTER_SCRIPT = {
    "camera": {
     "target": [
      12.02,
-     0.86,
+     1.04,
      -0.53
     ],
-    "dist": 5.61,
-    "yaw": 9,
+    "dist": 6.16,
+    "yaw": 7,
     "pitch": 6,
     "fov": 41
    },
    "close": {
     "target": [
      12.02,
-     0.86,
+     1.04,
      -0.53
     ],
     "dist": 5.12,
-    "yaw": 9,
+    "yaw": 7,
     "pitch": 6,
     "fov": 41
    },
@@ -2511,10 +1735,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -2551,14 +1771,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -2571,23 +1783,11 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support5"
-    ],
-    [
-     "hide",
      "ship5"
     ],
     [
      "show",
      "ship4"
-    ],
-    [
-     "show",
-     "spire4-1"
-    ],
-    [
-     "show",
-     "spire41"
     ],
     [
      "show",
@@ -2979,10 +2179,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -3019,14 +2215,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -3036,10 +2224,6 @@ export const CHAPTER_SCRIPT = {
     [
      "hide",
      "event5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hide",
@@ -3055,23 +2239,23 @@ export const CHAPTER_SCRIPT = {
    "camera": {
     "target": [
      -11.99,
-     0.81,
+     1.07,
      -0.53
     ],
-    "dist": 5.34,
-    "yaw": -7,
-    "pitch": 9,
+    "dist": 6.07,
+    "yaw": -5,
+    "pitch": 6,
     "fov": 41
    },
    "close": {
     "target": [
      -11.99,
-     0.81,
+     1.07,
      -0.53
     ],
     "dist": 5.12,
-    "yaw": -7,
-    "pitch": 9,
+    "yaw": -5,
+    "pitch": 6,
     "fov": 41
    },
    "auto": false,
@@ -3108,10 +2292,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -3148,14 +2328,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -3168,23 +2340,11 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support5"
-    ],
-    [
-     "hide",
      "ship5"
     ],
     [
      "show",
      "event5"
-    ],
-    [
-     "show",
-     "support5"
-    ],
-    [
-     "hide",
-     "support5"
     ],
     [
      "hold",
@@ -3474,10 +2634,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support1"
-    ],
-    [
-     "hide",
      "ship1"
     ],
     [
@@ -3514,14 +2670,6 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "spire4-1"
-    ],
-    [
-     "hide",
-     "spire41"
-    ],
-    [
-     "hide",
      "event4"
     ],
     [
@@ -3534,21 +2682,16 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "support5"
-    ],
-    [
-     "hide",
      "ship5"
     ]
    ]
   }
  ],
  "sharedProps": [
-  "archway",
-  "molar",
+  "bot",
   "banChai",
-  "raft",
   "tau",
+  "molar",
   "keo",
   "sohon"
  ]

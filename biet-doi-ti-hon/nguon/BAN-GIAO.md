@@ -22,18 +22,18 @@ Kiểm tra tự động trên Chromium gồm diễn tiến cảnh và đường 
 
 `loi/loi-moi.json` lưu toàn bộ thay đổi so với bảng gốc. Chạy `node tools/loi.mjs`, `node tools/voyage.mjs` và `node tools/tts.mjs` theo thứ tự trước khi đóng gói lại. Đối chiếu riêng lần sửa này với bản chơi trước tại `loi/bien-tau.csv`.
 
-Dựng lại học cụ với `blender -b -t 2 --python-exit-code 1 -P tools/blender/anatomy.py` từ thư mục nguồn. Để dựng riêng năm đĩa, thêm `-- namVi`. Dùng Blender 4.3 có NumPy và SciPy. Chương 3 dùng năm đĩa, chương 25 chuyển từ diaThieu sang dia ở cảnh 4. Phông vẽ theo từng khu vực do `shared/atlas.js` tạo.
+Dựng lại học cụ với `blender -b -t 2 --python-exit-code 1 -P tools/blender/anatomy.py` từ thư mục nguồn. Để dựng riêng năm đĩa, thêm `-- namVi`. Dùng Blender 4.3 có NumPy và SciPy. Chương 3 dùng năm đĩa, chương 25 chuyển từ diaThieu sang dia ở cảnh 4. Xe đẩy của quán ăn dùng Blender metaball, dựng bằng `blender -b -t 2 --python-exit-code 1 -P tools/blender/food_cart.py`.
 
 ## Chuyến đi qua ba điểm dừng
 
 - `tools/blender/expedition.py` tạo các GLB mới bằng metaball trong Blender. Chạy từ nguồn bằng `blender -b -t 2 --python-exit-code 1 -P tools/blender/expedition.py`.
 - `tools/voyage.mjs` định vị các đoàn nhân vật, thay đổi đạo cụ qua từng lượt, điều khiển tương tác, đường đi và góc máy. Chương 1 giữ kịch bản riêng.
-- `shared/atlas.js` vẽ cảnh xa và nền di chuyển. `shared/stage.js` điều khiển chuyển động dòng máu, nhung mao, túi khí và các phương tiện. `shared/choreo.js` thực hiện lệnh lên thuyền.
+- `shared/atlas.js` chỉ tạo bóng tiếp xúc dưới chân nhân vật. `shared/stage.js` điều khiển chuyển động dòng máu, nhung mao, túi khí và các phương tiện. `shared/choreo.js` thực hiện lệnh lên thuyền.
 - `node tools/qa/travel.mjs 02 03 10` để xem các cảnh mẫu trong Chromium. Ảnh có trong `/tmp/travel`. `tools/qa/thu.mjs` thử thao tác thật nếu truyền tham số `02 844x390 tro`. Ở máy cloud có thể cần `node --import ./tools/qa/pwpatch.mjs` trước tên tệp thử.
 
 ## Kiểm tra đường đi trong cùng một thế giới
 
-Chương 1 dùng thế giới riêng đã có. Chương 2 đến 30 dùng chung mã dựng trong `tools/blender/journey.py`. Mỗi chương xuất một địa hình riêng với tâm ba khu ở −12, 0 và 12 m. Đường đi, cổng và các bờ nằm cố định. Phông xa và sàn của từng khu được đặt một lần khi tải chương. Không đổi nền theo tọa độ máy quay. Lượt về từ C tới A chạy qua B.
+Chương 1 dùng thế giới riêng đã có. Chương 2 đến 30 dùng chung mã dựng trong `tools/blender/places.py`. Mỗi chương xuất một địa hình riêng với tâm ba khu ở −12, 0 và 12 m. Đường đi, cổng và các bờ nằm cố định. Địa hình, sàn, nhà cửa, cây cối và núi xa được xuất cùng nhau trong `models/world.glb`. Mỗi chương có bản đồ ánh sáng do Cycles dựng và dùng các vật liệu lát sàn, mái ngói, gỗ trong `shared/tex`. Không đổi nền theo tọa độ máy quay. Lượt về từ C tới A chạy qua B.
 
 Từ thư mục nguồn, dựng lại các thế giới và kiểm tra trên Chromium bằng Bash.
 
@@ -45,3 +45,22 @@ SHOTS=/tmp/duong-di COUNT=6 PATHS=14 node tools/qa/crossing.mjs 02 09
 ```
 
 Bài thử bắt đầu ở câu cuối của mỗi cảnh, bước sang câu đầu của cảnh sau rồi lấy mẫu mỗi 40 ms theo đồng hồ mô phỏng. Bài thử báo lỗi khi nền bị tắt, có nhiều địa hình, máy quay nhảy quá 0,75 m trong một bước hoặc tâm Cốm ra ngoài chiều ngang khung hình. Lệnh cuối lưu thêm bảy ảnh mỗi lượt đi và về để xem bố cục, vật che khuất và mối nối giữa các khu. Vẫn cần xem ảnh để đánh giá nội dung có đúng chương hay không.
+
+
+## Dựng bối cảnh
+
+Cách dựng tham khảo khu cắm trại và bưu cục trong Kho Báu Phát Minh. `opening` dựng khu sinh hoạt của Minh. `route` và `later_route` chọn địa điểm theo diễn biến từng chương. Ví dụ, ở chương 3 thuyền ghé bến Năm Vị trước khi đến quán Nhai Kỹ. Ở chương 9 bồn dẫn vào trạm bơm qua hai nhánh ống. Một số địa điểm dùng chung kết cấu như quầy hàng, cổng thành và góc ăn ngoài trời.
+
+Dựng riêng chương 2 từ thư mục nguồn bằng `blender -b -t 2 --python-exit-code 1 -P ch02/src/world.py`. Để dựng một nhóm chương, dùng `blender -b -t 2 --python-exit-code 1 -P tools/blender/all_worlds.py -- 3 9 22`.
+
+Chụp ba khu của từng chương bằng Chromium và lưu ảnh sạch từ WebGL. Dãy số trong VIEW đếm từ 0. Có thể thêm 2 để chụp góc nhìn thứ hai của khu B.
+
+```bash
+SHOTS=/tmp/canh POSTERS=1 VIEW=013 node tools/qa/crossing.mjs {02..30}
+bash tools/qa/posters.sh {02..30}
+node tools/qa/gallery.mjs /tmp/canh /tmp/canh.html
+node tools/qa/sets.mjs 02 03 09
+node tools/qa/thu.mjs 03 844x390 tro
+```
+
+`sets.mjs` lưu cả giao diện trò chơi vào `/tmp/booksets`. Với chương 3, đối chiếu vị trí đĩa với chỗ phát sáng và thử chạm lần lượt cả năm món. Biển hiệu, cửa và dây cờ cần được nhìn ở cả góc rộng và lúc chạy qua.

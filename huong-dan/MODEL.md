@@ -41,6 +41,8 @@ Thay vào một truyện:
 Cách dùng: chép GLB vào `shared/models/cast/v2/` (bạn đi nhiều chương) hoặc `chNN/models/cast|props/` (một chương). Mẫu trong repo đã nén, không nén lần nữa.
 
 **Tay có khớp (Cốm, Ba, Mẹ, `covi`).** Kịch bản viết như cũ: `pose`, `walk`, `hold` ở `FRONT`. Mã tự gập khuỷu, xoay cổ tay, đặt đồ vào lòng bàn tay, chuyển dáng mượt.
+- Tranh, ảnh, bưu thiếp, thẻ chữ (mỏng, bè ngang): `tay.js` bản 29/12 tự cho Cốm cầm hai mép và ngả tấm ra khỏi váy. Bề ngang vừa tay là khoảng 0,3 đến 0,42 m, to hơn thì tay đỡ ở mép dưới.
+- Khăn quàng: ghi `hold: { socket: 'FRONT', offset: [0, 0.066, 0.004], mang: true }`, thiếu `mang` thì Cốm cầm khăn trên tay. Muốn vừa quàng khăn vừa cầm món khác thì lấy `shared/choreo.js` của truyện Vẹt.
 - Đặt món đang cầm xuống: cho bạn đó quay về chỗ đặt trước, rồi mới buông, để món đồ không quệt tay hay tóc: `['pose', 'com', 'holdShow', [chỗ đặt]], ['delay', 480, ['drop', 'com']], ['delay', 480, ['put', …]], ['delay', 900, ['pose', 'com', 'reachTouch', …]]` (mẫu: KBCN chương 21, cảnh 4). `tay.js` tự mở tay ra rồi mới hạ.
 - Người ngồi bàn: ghi `taban: <độ cao mặt bàn>` cho người đó trong `startActors`, tay nghỉ sẽ đặt lên bàn (mẫu: chương 12, cảnh 4 của KBCN).
 - Đồ cầm thì để `hold` ở chỗ mặc định (`FRONT`), đừng dùng `L`, `R` cho Cốm: hai chỗ đó không nằm trong lòng bàn tay mới. Món cao quá 25 cm sẽ che miệng, thu nhỏ lại.

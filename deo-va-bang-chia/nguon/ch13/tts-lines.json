@@ -1,0 +1,606 @@
+{
+ "chapter": "cuuchia-ch13",
+ "title": "Chương 13: Tàu Tích Tắc Ngược Thời Gian",
+ "lines": [
+  {
+   "id": "cuuchia-ch13-t1-l1",
+   "goc": "moi13.t1.l1",
+   "scene": "s1",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "Khoan… đã… các… cháu. Trước… khi… lên… tàu… ông… dặn… mấy… điều…"
+  },
+  {
+   "id": "cuuchia-ch13-t1-l2",
+   "goc": "moi13.t1.l2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Dặn lâu quá! Vua ra lệnh: khởi hành!"
+  },
+  {
+   "id": "cuuchia-ch13-t1-l3",
+   "goc": "moi13.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua kéo cái cần đỏ hết cỡ. Tàu Tích Tắc kêu: Tắc tích! Tắc tích! Rồi lao vút… giật lùi."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l4",
+   "goc": "moi13.t1.l4",
+   "scene": "s1",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "…nhớ… đừng… kéo… cần… đỏ… nhé."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l5",
+   "goc": "moi13.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ông Rùa vẫy tay. Trước mặt ông chỉ còn một cái sân ga trống không."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l6",
+   "goc": "moi13.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, tay áo chị dài ra kìa! À không… là tay chị ngắn lại!"
+  },
+  {
+   "id": "cuuchia-ch13-t1-l7",
+   "goc": "moi13.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu càng lùi, cả nhà càng bé. Cây bút của Bé Dẻo biến thành cái ti giả."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l8",
+   "goc": "moi13.t1.l8",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo co lại thành một cục đất nặn tròn vo, lăn qua lăn lại trên sàn tàu."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l9",
+   "goc": "moi13.t1.l9",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ục. Ục ục."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l10",
+   "goc": "moi13.t1.l10",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còn Vua? Vua bé như cái bánh bao, quấn tã, đội vương miện to như cái thúng."
+  },
+  {
+   "id": "cuuchia-ch13-t1-l11",
+   "goc": "moi13.t1.l11",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "To hơn! To hơn!"
+  },
+  {
+   "id": "cuuchia-ch13-t1-l12",
+   "goc": "moi13.t1.l12",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Em bé Vua chỉ biết nói đúng hai tiếng ấy thôi."
+  },
+  {
+   "id": "cuuchia-ch13-t2-l1",
+   "goc": "moi13.t2.l1",
+   "scene": "s2",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Trời ơi! Ai thả cả một lớp nhà trẻ xuống Ga Thời Gian của cô thế này?"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l2",
+   "goc": "moi13.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cô Tiên ơi… cháu là Cốm… Cháu muốn… lớn lại ạ…"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l3",
+   "goc": "moi13.t2.l3",
+   "scene": "s2",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Đường về có hai chặng. Chặng đầu tiến hai mươi tư tháng, dùng cần xanh, mỗi nấc sáu tháng."
+  },
+  {
+   "id": "cuuchia-ch13-t2-l4",
+   "goc": "moi13.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các bạn bé quá, chẳng ai với tới cần! Sáu nhân mấy bằng hai mươi tư? Bé kéo đúng nấc ấy nhé!"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l5",
+   "goc": "moi13.t2.l5",
+   "scene": "s2",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Bốn nấc! Hai mươi tư chia sáu bằng bốn. Nhìn kìa, lớn lên rồi!"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l6",
+   "goc": "moi13.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cục đất nặn mọc ra tay, mọc ra chân, rồi bụp, mọc ra hai cái mông."
+  },
+  {
+   "id": "cuuchia-ch13-t2-l7",
+   "goc": "moi13.t2.l7",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ có mông rồi! Cốm ơi, tớ lại có mông rồi!"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l8",
+   "goc": "moi13.t2.l8",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Em viết được rồi này! Ơ, sao chữ em như gà bới thế?"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l9",
+   "goc": "moi13.t2.l9",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "To hơn! To hơn!"
+  },
+  {
+   "id": "cuuchia-ch13-t2-l10",
+   "goc": "moi13.t2.l10",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Còn một chặng nữa, Vua ngồi yên cho chị cài lại cái tã đã."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l1",
+   "goc": "moi13.t3.l1",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Chặng hai xa hơn: bốn mươi hai tháng. Lần này là cần vàng, mỗi nấc bảy tháng."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l2",
+   "goc": "moi13.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau đám mây có ai đó giơ lên sáu ngón tay, rồi thụt xuống ngay."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l3",
+   "goc": "moi13.t3.l3",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bạn Dư nhắc bài cho mình đấy! Có đúng không nhỉ? Phải thử mới biết."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l4",
+   "goc": "moi13.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy nhân mấy thì bằng bốn mươi hai? Bé kéo cần vàng tới đúng nấc ấy nào!"
+  },
+  {
+   "id": "cuuchia-ch13-t3-l5",
+   "goc": "moi13.t3.l5",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Sáu nấc! Bốn mươi hai chia bảy bằng sáu. Dư nhắc đúng từng ngón tay!"
+  },
+  {
+   "id": "cuuchia-ch13-t3-l6",
+   "goc": "moi13.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nấc một, Vua mọc răng. Nấc hai, Vua biết bò. Nấc ba, Vua đòi làm vua."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l7",
+   "goc": "moi13.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nấc sáu! Cả nhà lớn lại như cũ. Chỉ có cái tã của Vua là quên chưa biến mất."
+  },
+  {
+   "id": "cuuchia-ch13-t3-l8",
+   "goc": "moi13.t3.l8",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Không ai được nhìn! Quay mặt đi hết!"
+  },
+  {
+   "id": "cuuchia-ch13-t3-l9",
+   "goc": "moi13.t3.l9",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Xong rồi, các cháu nhé. Giờ thì đừng ai đụng vào cần nào nữa…"
+  },
+  {
+   "id": "cuuchia-ch13-t3-l10",
+   "goc": "moi13.t3.l10",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta chỉ muốn to hơn một tí tẹo thôi. Một nấc nữa thôi mà!"
+  },
+  {
+   "id": "cuuchia-ch13-t3-l11",
+   "goc": "moi13.t3.l11",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khục! Vua lại nắm nhầm cái cần đỏ, đẩy tuốt về phía trước. Tàu nhảy một phát… bảy mươi hai năm!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l1",
+   "goc": "moi13.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu dừng ở một khu vườn lạ. Cây con bên đường đã to bằng cả ngôi nhà."
+  },
+  {
+   "id": "cuuchia-ch13-t4-l2",
+   "goc": "moi13.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai kéo cần đỏ thì người ấy già. Râu Vua mọc ra trắng xóa, quấn quanh tàu ba vòng."
+  },
+  {
+   "id": "cuuchia-ch13-t4-l3",
+   "goc": "moi13.t4.l3",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Các… cháu… ơi… Lưng… ta… mỏi… quá…"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l4",
+   "goc": "moi13.t4.l4",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Y hệt ông Rùa! Ông ơi… à quên, em ơi, em ngồi xuống đã!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l5",
+   "goc": "moi13.t4.l5",
+   "scene": "s4",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Dùng cần tím mà quay về! Mỗi nấc chín năm, phải đủ bảy mươi hai năm."
+  },
+  {
+   "id": "cuuchia-ch13-t4-l6",
+   "goc": "moi13.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín nhân mấy thì bằng bảy mươi hai? Bé kéo cần tím cứu cụ Vua, đừng thừa nấc nào nhé!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l7",
+   "goc": "moi13.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tám nấc! Bảy mươi hai chia chín bằng tám. Dừng lại, vừa đẹp!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l8",
+   "goc": "moi13.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cứ mỗi nấc, râu Vua lại thụt vào một khúc: sột… sột… sột…"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l9",
+   "goc": "moi13.t4.l9",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Em thử lại rồi. Bảy mươi hai chia tám nấc, mỗi nấc chín năm. Không lệch ngày nào!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l10",
+   "goc": "moi13.t4.l10",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta nói nhanh lại được rồi! Ta chạy được rồi! Ta không cần to hơn nữa đâu!"
+  },
+  {
+   "id": "cuuchia-ch13-t4-l11",
+   "goc": "moi13.t4.l11",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua cứ lớn từ từ thôi. Lớn vội thì phí mất bao nhiêu trò chơi."
+  },
+  {
+   "id": "cuuchia-ch13-t4-l12",
+   "goc": "moi13.t4.l12",
+   "scene": "s4",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Tặng các cháu tấm ảnh chụp cả chuyến đi. Góc ảnh có ai đang vẫy tay thế nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch13-t5-l1",
+   "goc": "moi13.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tích tắc, tích tắc. Tàu về tới ga, đúng vào cái lúc vừa mới đi."
+  },
+  {
+   "id": "cuuchia-ch13-t5-l2",
+   "goc": "moi13.t5.l2",
+   "scene": "s5",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "…Với… cả… nhớ… về… ăn… cơm… Ơ… sao… chưa… đi… à?"
+  },
+  {
+   "id": "cuuchia-ch13-t5-l3",
+   "goc": "moi13.t5.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cháu đi rồi, bé lại rồi, già đi rồi, về rồi ông ạ! Lần này ông cứ dặn, cháu nghe hết!"
+  },
+  {
+   "id": "cuuchia-ch13-t5-l4",
+   "goc": "moi13.t5.l4",
+   "scene": "s5",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "Thế… thì… điều… thứ… nhất…"
+  },
+  {
+   "id": "cuuchia-ch13-t5-l5",
+   "goc": "moi13.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ngồi khoanh tay, nghe thật. Tới điều thứ ba thì trời tối."
+  },
+  {
+   "id": "cuuchia-ch13-q1-cauHoi",
+   "goc": "moi13.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy nhân mấy thì bằng hai mươi mốt?"
+  },
+  {
+   "id": "cuuchia-ch13-q1-khen",
+   "goc": "moi13.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba nấc! Tàu chạy êm ru."
+  },
+  {
+   "id": "cuuchia-ch13-q1-goiY",
+   "goc": "moi13.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đếm từng nấc bảy: bảy, mười bốn, rồi tới…"
+  },
+  {
+   "id": "cuuchia-ch13-q1-lc1",
+   "goc": "moi13.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba"
+  },
+  {
+   "id": "cuuchia-ch13-q1-lc2",
+   "goc": "moi13.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn"
+  },
+  {
+   "id": "cuuchia-ch13-q1-lc3",
+   "goc": "moi13.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười bốn"
+  },
+  {
+   "id": "cuuchia-ch13-q2-cauHoi",
+   "goc": "moi13.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cần xanh mỗi nấc sáu tháng. Muốn tiến ba mươi tháng thì kéo mấy nấc?"
+  },
+  {
+   "id": "cuuchia-ch13-q2-khen",
+   "goc": "moi13.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm nấc! Đừng kéo thừa kẻo mọc râu."
+  },
+  {
+   "id": "cuuchia-ch13-q2-goiY",
+   "goc": "moi13.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu nhân mấy thì bằng ba mươi?"
+  },
+  {
+   "id": "cuuchia-ch13-q2-lc1",
+   "goc": "moi13.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm nấc"
+  },
+  {
+   "id": "cuuchia-ch13-q2-lc2",
+   "goc": "moi13.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi nấc"
+  },
+  {
+   "id": "cuuchia-ch13-q2-lc3",
+   "goc": "moi13.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu nấc"
+  },
+  {
+   "id": "cuuchia-ch13-q3-cauHoi",
+   "goc": "moi13.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm mươi sáu chia tám bằng mấy? 56 : 8 = ?"
+  },
+  {
+   "id": "cuuchia-ch13-q3-khen",
+   "goc": "moi13.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy! Bé trả lời nhanh gấp mười ông Rùa."
+  },
+  {
+   "id": "cuuchia-ch13-q3-goiY",
+   "goc": "moi13.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám nhân mấy thì bằng năm mươi sáu?"
+  },
+  {
+   "id": "cuuchia-ch13-q3-lc1",
+   "goc": "moi13.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "7"
+  },
+  {
+   "id": "cuuchia-ch13-q3-lc2",
+   "goc": "moi13.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "6"
+  },
+  {
+   "id": "cuuchia-ch13-q3-lc3",
+   "goc": "moi13.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "48"
+  },
+  {
+   "id": "cuuchia-ch13-q4-cauHoi",
+   "goc": "moi13.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao Vua bị lùi thành em bé?"
+  },
+  {
+   "id": "cuuchia-ch13-q4-khen",
+   "goc": "moi13.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nghe hết câu rồi hãy đi nhé."
+  },
+  {
+   "id": "cuuchia-ch13-q4-goiY",
+   "goc": "moi13.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ông Rùa đang nói dở thì Vua làm gì?"
+  },
+  {
+   "id": "cuuchia-ch13-q4-lc1",
+   "goc": "moi13.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì không nghe dặn hết"
+  },
+  {
+   "id": "cuuchia-ch13-q4-lc2",
+   "goc": "moi13.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì ngủ quên"
+  },
+  {
+   "id": "cuuchia-ch13-q4-lc3",
+   "goc": "moi13.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì ăn nhiều kẹo"
+  },
+  {
+   "id": "cuuchia-ch13-ket",
+   "goc": "moi13.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Soi gương trước khi đi ngủ, Vua thấy dưới cằm còn sót đúng một sợi râu bạc. Vua giữ lại làm kỉ niệm."
+  }
+ ]
+}

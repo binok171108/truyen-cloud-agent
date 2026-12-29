@@ -1,0 +1,57 @@
+# Chương 13: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Tàu Tích Tắc Ngược Thời Gian
+t1.l1 | ongrua | Khoan… đã… các… cháu. Trước… khi… lên… tàu… ông… dặn… mấy… điều…
+t1.l2 | deoem | Dặn lâu quá! Vua ra lệnh: khởi hành!
+t1.l3 | ke | Vua kéo cái cần đỏ hết cỡ. Tàu Tích Tắc kêu: Tắc tích! Tắc tích! Rồi lao vút… giật lùi.
+t1.l4 | ongrua | …nhớ… đừng… kéo… cần… đỏ… nhé.
+t1.l5 | ke | Ông Rùa vẫy tay. Trước mặt ông chỉ còn một cái sân ga trống không.
+t1.l6 | com | Ơ, tay áo chị dài ra kìa! À không… là tay chị ngắn lại!
+t1.l7 | ke | Tàu càng lùi, cả nhà càng bé. Cây bút của Bé Dẻo biến thành cái ti giả.
+t1.l8 | ke | Dẻo co lại thành một cục đất nặn tròn vo, lăn qua lăn lại trên sàn tàu.
+t1.l9 | deo | Ục. Ục ục.
+t1.l10 | ke | Còn Vua? Vua bé như cái bánh bao, quấn tã, đội vương miện to như cái thúng.
+t1.l11 | deoem | To hơn! To hơn!
+t1.l12 | ke | Em bé Vua chỉ biết nói đúng hai tiếng ấy thôi.
+t2.l1 | tien | Trời ơi! Ai thả cả một lớp nhà trẻ xuống Ga Thời Gian của cô thế này?
+t2.l2 | com | Cô Tiên ơi… cháu là Cốm… Cháu muốn… lớn lại ạ…
+t2.l3 | tien | Đường về có hai chặng. Chặng đầu tiến hai mươi tư tháng, dùng cần xanh, mỗi nấc sáu tháng.
+t2.l4 | ke | Các bạn bé quá, chẳng ai với tới cần! Sáu nhân mấy bằng hai mươi tư? Bé kéo đúng nấc ấy nhé! | 6 × ? = 24
+t2.l5 | tien | Bốn nấc! Hai mươi tư chia sáu bằng bốn. Nhìn kìa, lớn lên rồi! | 24 : 6 = 4
+t2.l6 | ke | Cục đất nặn mọc ra tay, mọc ra chân, rồi bụp, mọc ra hai cái mông.
+t2.l7 | deo | Tớ có mông rồi! Cốm ơi, tớ lại có mông rồi!
+t2.l8 | bedeo | Em viết được rồi này! Ơ, sao chữ em như gà bới thế?
+t2.l9 | deoem | To hơn! To hơn!
+t2.l10 | com | Còn một chặng nữa, Vua ngồi yên cho chị cài lại cái tã đã.
+t3.l1 | tien | Chặng hai xa hơn: bốn mươi hai tháng. Lần này là cần vàng, mỗi nấc bảy tháng.
+t3.l2 | ke | Sau đám mây có ai đó giơ lên sáu ngón tay, rồi thụt xuống ngay.
+t3.l3 | bedeo | Bạn Dư nhắc bài cho mình đấy! Có đúng không nhỉ? Phải thử mới biết.
+t3.l4 | ke | Bảy nhân mấy thì bằng bốn mươi hai? Bé kéo cần vàng tới đúng nấc ấy nào! | 7 × ? = 42
+t3.l5 | bedeo | Sáu nấc! Bốn mươi hai chia bảy bằng sáu. Dư nhắc đúng từng ngón tay! | 42 : 7 = 6
+t3.l6 | ke | Nấc một, Vua mọc răng. Nấc hai, Vua biết bò. Nấc ba, Vua đòi làm vua.
+t3.l7 | ke | Nấc sáu! Cả nhà lớn lại như cũ. Chỉ có cái tã của Vua là quên chưa biến mất.
+t3.l8 | deoem | Không ai được nhìn! Quay mặt đi hết!
+t3.l9 | tien | Xong rồi, các cháu nhé. Giờ thì đừng ai đụng vào cần nào nữa…
+t3.l10 | deoem | Ta chỉ muốn to hơn một tí tẹo thôi. Một nấc nữa thôi mà!
+t3.l11 | ke | Khục! Vua lại nắm nhầm cái cần đỏ, đẩy tuốt về phía trước. Tàu nhảy một phát… bảy mươi hai năm!
+t4.l1 | ke | Tàu dừng ở một khu vườn lạ. Cây con bên đường đã to bằng cả ngôi nhà.
+t4.l2 | ke | Ai kéo cần đỏ thì người ấy già. Râu Vua mọc ra trắng xóa, quấn quanh tàu ba vòng.
+t4.l3 | deoem | Các… cháu… ơi… Lưng… ta… mỏi… quá…
+t4.l4 | deo | Y hệt ông Rùa! Ông ơi… à quên, em ơi, em ngồi xuống đã!
+t4.l5 | tien | Dùng cần tím mà quay về! Mỗi nấc chín năm, phải đủ bảy mươi hai năm.
+t4.l6 | ke | Chín nhân mấy thì bằng bảy mươi hai? Bé kéo cần tím cứu cụ Vua, đừng thừa nấc nào nhé! | 9 × ? = 72
+t4.l7 | com | Tám nấc! Bảy mươi hai chia chín bằng tám. Dừng lại, vừa đẹp! | 72 : 9 = 8
+t4.l8 | ke | Cứ mỗi nấc, râu Vua lại thụt vào một khúc: sột… sột… sột…
+t4.l9 | bedeo | Em thử lại rồi. Bảy mươi hai chia tám nấc, mỗi nấc chín năm. Không lệch ngày nào! | 72 : 8 = 9
+t4.l10 | deoem | Ta nói nhanh lại được rồi! Ta chạy được rồi! Ta không cần to hơn nữa đâu!
+t4.l11 | com | Vua cứ lớn từ từ thôi. Lớn vội thì phí mất bao nhiêu trò chơi.
+t4.l12 | tien | Tặng các cháu tấm ảnh chụp cả chuyến đi. Góc ảnh có ai đang vẫy tay thế nhỉ?
+t5.l1 | ke | Tích tắc, tích tắc. Tàu về tới ga, đúng vào cái lúc vừa mới đi.
+t5.l2 | ongrua | …Với… cả… nhớ… về… ăn… cơm… Ơ… sao… chưa… đi… à?
+t5.l3 | deoem | Cháu đi rồi, bé lại rồi, già đi rồi, về rồi ông ạ! Lần này ông cứ dặn, cháu nghe hết!
+t5.l4 | ongrua | Thế… thì… điều… thứ… nhất…
+t5.l5 | ke | Vua ngồi khoanh tay, nghe thật. Tới điều thứ ba thì trời tối.
+ket | ke | Soi gương trước khi đi ngủ, Vua thấy dưới cằm còn sót đúng một sợi râu bạc. Vua giữ lại làm kỉ niệm.
+q1 | Bảy nhân mấy thì bằng hai mươi mốt? | Ba / Bốn / Mười bốn | Đếm từng nấc bảy: bảy, mười bốn, rồi tới… | Ba nấc! Tàu chạy êm ru.
+q2 | Cần xanh mỗi nấc sáu tháng. Muốn tiến ba mươi tháng thì kéo mấy nấc? | Năm nấc / Ba mươi nấc / Sáu nấc | Sáu nhân mấy thì bằng ba mươi? | Năm nấc! Đừng kéo thừa kẻo mọc râu.
+q3 | Năm mươi sáu chia tám bằng mấy? 56 : 8 = ? | 7 / 6 / 48 | Tám nhân mấy thì bằng năm mươi sáu? | Bảy! Bé trả lời nhanh gấp mười ông Rùa.
+q4 | Vì sao Vua bị lùi thành em bé? | Vì không nghe dặn hết / Vì ngủ quên / Vì ăn nhiều kẹo | Ông Rùa đang nói dở thì Vua làm gì? | Đúng rồi! Nghe hết câu rồi hãy đi nhé.

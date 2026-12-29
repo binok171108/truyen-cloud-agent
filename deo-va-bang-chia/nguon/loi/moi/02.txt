@@ -1,0 +1,55 @@
+# Chương 2: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Phiên tòa chia đôi
+t1.l1 | ke | Cốc! Cốc! Cốc! Bé Dẻo đội tóc giả bằng bông, gõ búa xuống bàn. Cái bàn kêu: Ái!
+t1.l2 | deo | Gõ nhẹ thôi! Hôm nay tớ vừa làm bàn, vừa làm người đi kiện đấy!
+t1.l3 | bedeo | Tòa mở cửa! Anh Dẻo kiện Vua Tí Hon, tội chia sô-cô-la ăn gian.
+t1.l4 | deo | Chia đôi mà Vua giữ sáu ô, tớ được có hai ô!
+t1.l5 | deoem | Thì chia đôi là cho anh một đôi! Hai ô, đúng một đôi rồi, kiện gì nữa?
+t1.l6 | ke | Cả tòa im phăng phắc. Chim trên cây cũng quên cả hót.
+t1.l7 | bedeo | Một đôi là hai… Nghe đúng từng chữ. Ôi, tòa chóng mặt quá!
+t1.l8 | com | Sáu với hai là tám. Mà thanh này có chín ô cơ mà?
+t1.l9 | deoem | Ô thừa ấy hả? Ta vừa quay đi quay lại là nó biến mất. Ta thề!
+t1.l10 | ke | Cốm chẳng nói gì. Cốm chỉ nhướn một bên lông mày.
+t1.l11 | deoem | Chị đừng nhướn mày nữa! Thôi được, luật mới: chia làm hai phần, nhưng phần Vua to hơn!
+t1.l12 | na | Muốn biết phần nào to hơn thì đem cân! Sân cát nhà tớ có cái bập bênh đấy.
+t1.l13 | ongrua | Thưa… tòa… Hôm… qua… ông… có… nhìn… thấy…
+t1.l14 | bedeo | Ông là người làm chứng ạ? Ông cứ nói dần nhé, tòa ra sân cát trước đây!
+t2.l1 | na | Tám quả dưa này là tám ô sô-cô-la. Vua sáu quả, anh Dẻo hai quả. Mời hai bên ngồi!
+t2.l2 | ke | Vèo! Bên Vua nặng trịch, tụt xuống cái… tõm! Vua ngồi giữa vũng bùn.
+t2.l3 | deo | Còn tớ thì ở tít trên này! Có con chim đang làm tổ trên đầu tớ.
+t2.l4 | deoem | Cho ta lên! Bùn chui vào tai ta rồi!
+t2.l5 | bedeo | Không được ạ. Phần Vua to hơn thì nặng hơn. Nặng hơn thì… ở dưới.
+t2.l6 | com | Muốn cả hai cùng xuống đất thì hai bên phải thế nào nhỉ?
+t2.l7 | ke | Bé giúp Vua nhé! Kéo dưa từ bên nặng sang bên nhẹ, cho bập bênh nằm ngang. | 8 : 2 = ?
+t2.l8 | na | Hai bên bằng nhau rồi! Tám chia hai bằng bốn, mỗi bên bốn quả. | 8 : 2 = 4
+t2.l9 | ongrua | …nhìn… thấy… hai…
+t2.l10 | ke | Bập bênh từ từ nằm ngang. Dẻo đặt chân xuống đất. Con chim đặt luôn một quả trứng lên đầu Dẻo.
+t3.l1 | deoem | Bằng nhau thì chán lắm! Để ta lén ôm thêm ít dưa nữa…
+t3.l2 | ke | Vua ôm thêm những sáu quả. Bây giờ bên Vua mười quả, bên Dẻo vẫn bốn quả.
+t3.l3 | ke | TÕM! Lần này Vua lún tới tận cổ. Trên mặt bùn chỉ còn cái vương miện biết nói.
+t3.l4 | deoem | Ụp… ụp… Ta không sao… ụp… ta thích ở đây mà!
+t3.l5 | deo | Tớ lên cao hơn cả lúc nãy! Cốm ơi, tớ thấy nóc nhà mình rồi!
+t3.l6 | com | Vua hơn Dẻo sáu quả. Hay là chuyển cả sáu quả sang?
+t3.l7 | bedeo | Thế thì anh Dẻo rơi xuống bùn, còn Vua bay lên trời. Kiện nhau tới sáng mai ạ!
+t3.l8 | na | Chỉ chuyển một nửa chỗ hơn thôi. Sáu chia hai bằng ba quả! | 6 : 2 = 3
+t3.l9 | ke | Bé kéo dưa sang bên Dẻo, cho bập bênh nằm ngang lần nữa nhé! | 14 : 2 = ?
+t3.l10 | bedeo | Mười quả bớt ba, bốn quả thêm ba. Mười bốn chia hai bằng bảy! | 14 : 2 = 7
+t3.l11 | ke | Vua trồi lên khỏi bùn, nâu bóng từ đầu đến chân, giống hệt một thanh sô-cô-la.
+t3.l12 | deo | Ôi, nhắc mới nhớ! Sô-cô-la của tớ đâu rồi?
+t4.l1 | ke | Sô-cô-la để trên gốc cây, giữa trưa nắng. Ông Rùa vẫn đứng cạnh, vẫn đang nói dở.
+t4.l2 | ongrua | …con… mắt… Với… cả… sô-cô-la… đang… chảy… đấy… các… cháu.
+t4.l3 | ke | Muộn mất rồi! Sô-cô-la chảy thành vũng. Mười chú kiến chia làm hai đội, mỗi đội năm chú, đang tranh nhau liếm. | 10 : 2 = 5
+t4.l4 | deoem | Hu hu… Thế là cả anh cả em chẳng ai có miếng nào!
+t4.l5 | na | Đừng khóc! Vườn tớ có mười hai quả dâu chín đây. Nhưng ai chia bây giờ?
+t4.l6 | bedeo | Tòa tuyên án: Vua chia, nhưng anh Dẻo được chọn trước!
+t4.l7 | deoem | Đĩa này tám quả, đĩa kia bốn quả. Anh ơi, đĩa bốn… đẹp hơn nhiều nhé!
+t4.l8 | deo | Anh hiền thôi, chứ anh biết đếm. Anh chọn đĩa tám!
+t4.l9 | deoem | Á, chờ đã! Bé ơi, kéo dâu giúp ta cho hai đĩa y hệt nhau, nhanh lên! | 12 : 2 = ?
+t4.l10 | deoem | Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc! | 12 : 2 = 6
+t4.l11 | bedeo | Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!
+t4.l12 | ke | Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau.
+ket | ke | Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?
+q1 | Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa? | Chưa, phải bằng nhau / Đúng, một đôi là hai / Đúng, Vua phải nhiều hơn | Chia đôi là hai phần thế nào nhỉ? | Chuẩn! Mỗi người bốn ô mới là chia đôi.
+q2 | Bên trái bập bênh có bảy quả dưa, bên phải có ba quả. Chuyển mấy quả thì nằm ngang? | Hai quả / Bốn quả / Bảy quả | Bên trái hơn bốn quả. Chỉ chuyển một nửa chỗ hơn thôi. | Hai quả! Vua thoát khỏi bùn rồi.
+q3 | Mười tám chia hai bằng mấy? 18 : 2 = ? | 9 / 8 / 16 | Hai số nào giống hệt nhau cộng lại thành mười tám? | Chín! Tòa xin khen bé một tiếng búa: cốc!
+q4 | Bạn chia bánh, còn em gái bạn được chọn trước. Bạn nên chia thế nào? | Hai phần bằng nhau / Một phần to, một phần nhỏ / Giấu bớt một miếng | Nếu chia lệch thì phần nhỏ sẽ về tay ai? | Bằng nhau thì ai chọn trước cũng vui!

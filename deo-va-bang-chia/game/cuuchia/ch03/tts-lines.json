@@ -1,0 +1,606 @@
+{
+ "chapter": "cuuchia-ch03",
+ "title": "Chương 3: Ba chàng ngự lâm Dẻo",
+ "lines": [
+  {
+   "id": "cuuchia-ch03-t1-l1",
+   "goc": "moi03.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốp! Một cái chai trôi vào bến, nảy lên, rơi trúng đầu Vua Tí Hon."
+  },
+  {
+   "id": "cuuchia-ch03-t1-l2",
+   "goc": "moi03.t1.l2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ái! Biển ném chai vào ta! Ơ… trong chai có bản đồ kho báu!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l3",
+   "goc": "moi03.t1.l3",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Hoa tiêu Ngô báo cáo! Đảo Ba Cây Dừa xa lắm, bé tí như hạt đỗ!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l4",
+   "goc": "moi03.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngô ơi, cậu cầm ngược ống nhòm rồi. Đảo ở ngay kia kìa!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l5",
+   "goc": "moi03.t1.l5",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ba chàng ngự lâm Dẻo, lên đường! Một người vì mọi người, mọi người vì kho báu!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l6",
+   "goc": "moi03.t1.l6",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Hai chàng, một nàng. Anh nói lại cho đúng ạ."
+  },
+  {
+   "id": "cuuchia-ch03-t1-l7",
+   "goc": "moi03.t1.l7",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Mà bến chỉ có một chiếc thuyền, thuyền chỉ có ba ghế. Đội mình thì đông ơi là đông!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l8",
+   "goc": "moi03.t1.l8",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Chị Cốm, anh Dẻo, em, Ngô, với năm thủy thủ gỗ. Vừa đúng chín!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l9",
+   "goc": "moi03.t1.l9",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Còn thuyền trưởng là ta! Luật biển đây: chuyến nào cũng phải có Vua!"
+  },
+  {
+   "id": "cuuchia-ch03-t1-l10",
+   "goc": "moi03.t1.l10",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Nhanh lên cả nhà! Trưa nay nước rút, thuyền mắc cạn là hết đi!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l1",
+   "goc": "moi03.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo lên. Bé Dẻo lên. Ngô lên. Ba người, ba ghế, vừa khít một chuyến!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l2",
+   "goc": "moi03.t2.l2",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Luật biển! Vua cũng lên!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l3",
+   "goc": "moi03.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua nhảy tót vào giữa. Bốn người! Thuyền lún… lún nữa… nước ngập lút mông cả đội."
+  },
+  {
+   "id": "cuuchia-ch03-t2-l4",
+   "goc": "moi03.t2.l4",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Lạnh mông quá! Thuyền này chỉ chở được ba thôi!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l5",
+   "goc": "moi03.t2.l5",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế thì mời một người xuống. Vua thì phải có ghế chứ!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l6",
+   "goc": "moi03.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua chiếm mất một ghế thì mỗi chuyến chỉ sang được hai bạn. Đi tới tối cũng chưa xong!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l7",
+   "goc": "moi03.t2.l7",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Tớ có cái phao vịt! Vua ngồi phao, buộc dây sau thuyền. Chuyến nào cũng có Vua nhé!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l8",
+   "goc": "moi03.t2.l8",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Phao vịt hoàng gia! Duyệt!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l9",
+   "goc": "moi03.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín bạn sang đảo, mỗi chuyến ba bạn. Bé đặt ngón tay lên thuyền, chèo theo vệt sóng cho hết đội nhé!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l10",
+   "goc": "moi03.t2.l10",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Ba chuyến là hết! Chín chia ba bằng ba!"
+  },
+  {
+   "id": "cuuchia-ch03-t2-l11",
+   "goc": "moi03.t2.l11",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chuyến một, Vua hát vang. Chuyến hai, Vua ngân nga. Chuyến ba, Vua chuyển sang màu xanh lá."
+  },
+  {
+   "id": "cuuchia-ch03-t2-l12",
+   "goc": "moi03.t2.l12",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ai… ai bảo cái biển… đứng yên giùm ta với…"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l1",
+   "goc": "moi03.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đảo Ba Cây Dừa đây rồi! Dưới gốc dừa có dấu X to đùng vẽ trên cát."
+  },
+  {
+   "id": "cuuchia-ch03-t3-l2",
+   "goc": "moi03.t3.l2",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Để tớ đào cho! Tay tớ dài, khỏi cần xẻng!"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l3",
+   "goc": "moi03.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo thò tay xuống hố, dài mãi, dài mãi… rồi bàn tay chui lên từ hố khác, vỗ vai Dẻo."
+  },
+  {
+   "id": "cuuchia-ch03-t3-l4",
+   "goc": "moi03.t3.l4",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Á! Ai vừa vỗ vai tớ đấy?"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l5",
+   "goc": "moi03.t3.l5",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Kho báu đây! Toàn là… dừa! Dừa vàng óng!"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l6",
+   "goc": "moi03.t3.l6",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười sáu quả, quả nào cũng nặng bằng một người. Một chuyến chỉ chở được ba quả thôi."
+  },
+  {
+   "id": "cuuchia-ch03-t3-l7",
+   "goc": "moi03.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nước sắp cạn rồi. Còn đi được mấy chuyến nữa hả Ngô?"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l8",
+   "goc": "moi03.t3.l8",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Đúng năm chuyến! Lần này tớ cầm xuôi ống nhòm rồi đấy."
+  },
+  {
+   "id": "cuuchia-ch03-t3-l9",
+   "goc": "moi03.t3.l9",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chở dừa thì… đâu cần có ta, nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch03-t3-l10",
+   "goc": "moi03.t3.l10",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Luật biển ghi là chuyến nào cũng phải có Vua. Mời Vua vào phao vịt ạ."
+  },
+  {
+   "id": "cuuchia-ch03-t3-l11",
+   "goc": "moi03.t3.l11",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ôm chặt gốc dừa. Ba người kéo mãi mới gỡ ra được."
+  },
+  {
+   "id": "cuuchia-ch03-t4-l1",
+   "goc": "moi03.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có mười lăm quả dừa chờ sẵn, mỗi chuyến ba quả. Bé kéo cần, chọn đúng số chuyến nhé!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l2",
+   "goc": "moi03.t4.l2",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Năm chuyến! Mười lăm chia ba bằng năm. Vừa kịp con nước!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l3",
+   "goc": "moi03.t4.l3",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Thế là thừa một quả, để em ôm. Ơ, vừa ở đây mà, nó đâu rồi?"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l4",
+   "goc": "moi03.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi xong ba chuyến, trên đảo còn sáu quả. Nước chỉ còn tới đầu gối!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l5",
+   "goc": "moi03.t4.l5",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Mau lên! Bé chèo nốt, mỗi chuyến ba quả, tới khi hết dừa nhé!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l6",
+   "goc": "moi03.t4.l6",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Hai chuyến nữa! Sáu chia ba bằng hai. Cố lên, thuyền ơi!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l7",
+   "goc": "moi03.t4.l7",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Lắc trái… lắc phải… Ta xin sửa luật! Chuyến nào cũng phải có… anh Dẻo!"
+  },
+  {
+   "id": "cuuchia-ch03-t4-l8",
+   "goc": "moi03.t4.l8",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Sửa luật thì phải kí tên ạ."
+  },
+  {
+   "id": "cuuchia-ch03-t4-l9",
+   "goc": "moi03.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang."
+  },
+  {
+   "id": "cuuchia-ch03-t4-l10",
+   "goc": "moi03.t4.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát."
+  },
+  {
+   "id": "cuuchia-ch03-t5-l1",
+   "goc": "moi03.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào."
+  },
+  {
+   "id": "cuuchia-ch03-t5-l2",
+   "goc": "moi03.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch03-t5-l3",
+   "goc": "moi03.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…"
+  },
+  {
+   "id": "cuuchia-ch03-t5-l4",
+   "goc": "moi03.t5.l4",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta thôi làm cướp biển! Từ nay ta chỉ làm vua… trên cạn."
+  },
+  {
+   "id": "cuuchia-ch03-t5-l5",
+   "goc": "moi03.t5.l5",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Lên lưng anh này. Lưng anh không có sóng đâu!"
+  },
+  {
+   "id": "cuuchia-ch03-t5-l6",
+   "goc": "moi03.t5.l6",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Uống hết ba quả, còn mười hai quả. Ba xe kéo về chợ, mỗi xe bốn quả!"
+  },
+  {
+   "id": "cuuchia-ch03-t5-l7",
+   "goc": "moi03.t5.l7",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Đi xe thì được. Xe thì không… lắc… Ơ, xe cũng lắc!"
+  },
+  {
+   "id": "cuuchia-ch03-q1-cauHoi",
+   "goc": "moi03.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười tám bạn vịt đi thuyền, mỗi chuyến ba bạn. Cần mấy chuyến?"
+  },
+  {
+   "id": "cuuchia-ch03-q1-khen",
+   "goc": "moi03.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu chuyến! Vịt mà cũng đòi đi thuyền cơ đấy."
+  },
+  {
+   "id": "cuuchia-ch03-q1-goiY",
+   "goc": "moi03.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đếm thêm ba cho tới mười tám xem mấy lần nhé."
+  },
+  {
+   "id": "cuuchia-ch03-q1-lc1",
+   "goc": "moi03.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu chuyến"
+  },
+  {
+   "id": "cuuchia-ch03-q1-lc2",
+   "goc": "moi03.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba chuyến"
+  },
+  {
+   "id": "cuuchia-ch03-q1-lc3",
+   "goc": "moi03.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười lăm chuyến"
+  },
+  {
+   "id": "cuuchia-ch03-q2-cauHoi",
+   "goc": "moi03.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thuyền ba ghế, Vua ngồi mãi một ghế. Mỗi chuyến chở thêm được mấy bạn?"
+  },
+  {
+   "id": "cuuchia-ch03-q2-khen",
+   "goc": "moi03.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ hai bạn thôi. Bảo sao Vua phải ra phao vịt!"
+  },
+  {
+   "id": "cuuchia-ch03-q2-goiY",
+   "goc": "moi03.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba ghế mà bớt đi ghế của Vua thì còn mấy ghế?"
+  },
+  {
+   "id": "cuuchia-ch03-q2-lc1",
+   "goc": "moi03.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn"
+  },
+  {
+   "id": "cuuchia-ch03-q2-lc2",
+   "goc": "moi03.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn"
+  },
+  {
+   "id": "cuuchia-ch03-q2-lc3",
+   "goc": "moi03.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn bạn"
+  },
+  {
+   "id": "cuuchia-ch03-q3-cauHoi",
+   "goc": "moi03.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi mốt chia ba bằng mấy? 21 : 3 = ?"
+  },
+  {
+   "id": "cuuchia-ch03-q3-khen",
+   "goc": "moi03.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy! Ngự lâm quân cúi chào bé."
+  },
+  {
+   "id": "cuuchia-ch03-q3-goiY",
+   "goc": "moi03.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba nhân mấy thì bằng hai mươi mốt?"
+  },
+  {
+   "id": "cuuchia-ch03-q3-lc1",
+   "goc": "moi03.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "7"
+  },
+  {
+   "id": "cuuchia-ch03-q3-lc2",
+   "goc": "moi03.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "6"
+  },
+  {
+   "id": "cuuchia-ch03-q3-lc3",
+   "goc": "moi03.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "18"
+  },
+  {
+   "id": "cuuchia-ch03-q4-cauHoi",
+   "goc": "moi03.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có mười quả dừa, mỗi chuyến chở ba quả. Đi ba chuyến thì còn thừa mấy quả?"
+  },
+  {
+   "id": "cuuchia-ch03-q4-khen",
+   "goc": "moi03.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa một quả! Mà quả ấy lại biến mất cho xem."
+  },
+  {
+   "id": "cuuchia-ch03-q4-goiY",
+   "goc": "moi03.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba chuyến chở được chín quả."
+  },
+  {
+   "id": "cuuchia-ch03-q4-lc1",
+   "goc": "moi03.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một quả"
+  },
+  {
+   "id": "cuuchia-ch03-q4-lc2",
+   "goc": "moi03.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không quả nào"
+  },
+  {
+   "id": "cuuchia-ch03-q4-lc3",
+   "goc": "moi03.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba quả"
+  },
+  {
+   "id": "cuuchia-ch03-ket",
+   "goc": "moi03.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài khơi, quả dừa thứ mười sáu đang bơi một mình. Trên quả dừa có hai lỗ tròn… À không, hai con mắt đang chớp!"
+  }
+ ]
+}

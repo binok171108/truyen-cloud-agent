@@ -1,0 +1,582 @@
+{
+ "chapter": "cuuchia-ch17",
+ "title": "Chương 17: Rước Đèn Chia Vương Miện",
+ "lines": [
+  {
+   "id": "cuuchia-ch17-t1-l1",
+   "goc": "moi17.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đêm Trung thu, trăng tròn vành vạnh. Lạ chưa, từ chiều tới giờ Vua Tí Hon ngồi im thin thít."
+  },
+  {
+   "id": "cuuchia-ch17-t1-l2",
+   "goc": "moi17.t1.l2",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vua ơi, hôm nay ra luật gì để em còn chép?"
+  },
+  {
+   "id": "cuuchia-ch17-t1-l3",
+   "goc": "moi17.t1.l3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hôm nay không có luật nào. Em xé hết rồi."
+  },
+  {
+   "id": "cuuchia-ch17-t1-l4",
+   "goc": "moi17.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Dẻo đánh rơi cây bút. Còn Dẻo thì há miệng to quá, cằm rơi xuống tận rốn."
+  },
+  {
+   "id": "cuuchia-ch17-t1-l5",
+   "goc": "moi17.t1.l5",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ xin mấy trang luật ấy dán đèn lồng rồi. Giấy có chữ, thắp lên đẹp lắm!"
+  },
+  {
+   "id": "cuuchia-ch17-t1-l6",
+   "goc": "moi17.t1.l6",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ba mươi ngôi sao giấy, mười cái đèn. Tớ dán mỗi đèn ba ngôi sao nhé!"
+  },
+  {
+   "id": "cuuchia-ch17-t1-l7",
+   "goc": "moi17.t1.l7",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười cái đèn treo lên năm cây sào, mỗi sào hai cái. Không lệch bên nào."
+  },
+  {
+   "id": "cuuchia-ch17-t1-l8",
+   "goc": "moi17.t1.l8",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chị Cốm ơi, em hỏi một câu. Làm vua một mình, với làm em út của cả nhà… cái nào vui hơn?"
+  },
+  {
+   "id": "cuuchia-ch17-t1-l9",
+   "goc": "moi17.t1.l9",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm định trả lời, rồi lại thôi. Cốm chỉ cười, chìa tay ra cho Dẻo em nắm."
+  },
+  {
+   "id": "cuuchia-ch17-t1-l10",
+   "goc": "moi17.t1.l10",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình vừa đi vừa nghĩ nhé. Trống lên rồi kìa!"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l1",
+   "goc": "moi17.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tùng dinh dinh! Dẻo làm đầu lân, mà cũng làm luôn cả đuôi lân."
+  },
+  {
+   "id": "cuuchia-ch17-t2-l2",
+   "goc": "moi17.t2.l2",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Đuôi ơi, theo kịp không? Kịp! Ơ, tớ vừa tự trả lời tớ à?"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l3",
+   "goc": "moi17.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tới bến sông, đầu lân đi vòng, vấp phải đuôi lân. Cả con lân ngã lăn quay."
+  },
+  {
+   "id": "cuuchia-ch17-t2-l4",
+   "goc": "moi17.t2.l4",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Nghỉ chân ăn bánh dẻo nào! Hai mươi tư cái, tám đĩa, mỗi đĩa ba cái."
+  },
+  {
+   "id": "cuuchia-ch17-t2-l5",
+   "goc": "moi17.t2.l5",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Bánh… Dẻo á? Bác ơi, bác gọi tên cháu, hay bác định ăn cháu ạ?"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l6",
+   "goc": "moi17.t2.l6",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cả nhà ơi… Em cũng có cái này muốn chia."
+  },
+  {
+   "id": "cuuchia-ch17-t2-l7",
+   "goc": "moi17.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em tháo vương miện xuống. Vương miện có mười hai cái cánh vàng óng."
+  },
+  {
+   "id": "cuuchia-ch17-t2-l8",
+   "goc": "moi17.t2.l8",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vương miện á? Cả nhà ai cũng có phần á? Cả… em á?"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l9",
+   "goc": "moi17.t2.l9",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mẹ Cốm, chị Cốm, Én, anh Dẻo, chị Bé Dẻo, với em. Sáu người, ai cũng bằng nhau!"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l10",
+   "goc": "moi17.t2.l10",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ cầm kéo cắt rời từng cánh. Bé trao từng cánh cho cả nhà, ai cũng được bằng nhau nhé!"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l11",
+   "goc": "moi17.t2.l11",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mỗi người hai cánh! Mười hai chia sáu bằng hai. Hết veo rồi!"
+  },
+  {
+   "id": "cuuchia-ch17-t2-l12",
+   "goc": "moi17.t2.l12",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo gắn hai cánh lên lưng, nhún chân, vỗ vỗ… rồi rơi bịch xuống đất."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l1",
+   "goc": "moi17.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sột soạt. Bụi hoa rung lên. Hai con mắt tròn xoe, rồi cả một bạn bé tẹo từ từ bước ra."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l2",
+   "goc": "moi17.t3.l2",
+   "scene": "s3",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Tớ chỉ xem thôi ạ. Tớ không lấy gì đâu."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l3",
+   "goc": "moi17.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai tay Dư trống trơn. Ai cũng nhìn xuống cái vương miện: chẳng còn cánh nào."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l4",
+   "goc": "moi17.t3.l4",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười hai cánh, chia hết sạch rồi. Lần đầu tiên… không thừa cái nào cho Dư cả."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l5",
+   "goc": "moi17.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em nhìn hai cánh vàng trong tay mình. Nhìn một cánh. Nhìn cánh kia. Lâu ơi là lâu."
+  },
+  {
+   "id": "cuuchia-ch17-t3-l6",
+   "goc": "moi17.t3.l6",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Không phải đợi đồ thừa nữa. Tớ có hai cánh, chúng mình có hai đứa!"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l7",
+   "goc": "moi17.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé kéo cánh vàng, giúp Dẻo em chia phần của mình với Dư nhé!"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l8",
+   "goc": "moi17.t3.l8",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hai chia hai bằng một. Mỗi đứa một cánh, bằng chằn chặn!"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l9",
+   "goc": "moi17.t3.l9",
+   "scene": "s3",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Của tớ thật ạ? Tớ có phải làm gì không?"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l10",
+   "goc": "moi17.t3.l10",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Có chứ! Phải ở lại chơi, phải ăn bánh, và phải chịu được tiếng anh ngáy!"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l11",
+   "goc": "moi17.t3.l11",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Phần ta bé hơn… mà sao vui to hơn nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l12",
+   "goc": "moi17.t3.l12",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Nhà mình thành bảy người rồi. Bác còn mười bốn cái bánh nướng, mỗi người mấy cái nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l13",
+   "goc": "moi17.t3.l13",
+   "scene": "s3",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Cháu… cháu tính được! Mười bốn chia bảy bằng hai! Không thừa cái nào ạ!"
+  },
+  {
+   "id": "cuuchia-ch17-t3-l14",
+   "goc": "moi17.t3.l14",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dư cười. Cười to quá nên hắt xì. Hai sợi tóc xoăn bung ra như hai cái lò xo."
+  },
+  {
+   "id": "cuuchia-ch17-t4-l1",
+   "goc": "moi17.t4.l1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Để Mẹ thắp nến hoa đăng, các con đứng lùi lại nhé. Mười tám ngọn, chín bông hoa."
+  },
+  {
+   "id": "cuuchia-ch17-t4-l2",
+   "goc": "moi17.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi bông hai ngọn. Mười tám chia chín bằng hai. Cả khúc sông sáng bừng!"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l3",
+   "goc": "moi17.t4.l3",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Còn đèn bay thì không dùng lửa đâu! Trong đèn là bóng điện tí hon, trên đèn buộc bóng bay."
+  },
+  {
+   "id": "cuuchia-ch17-t4-l4",
+   "goc": "moi17.t4.l4",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười hai quả bóng, mỗi đèn ba quả, được bốn cái đèn bay."
+  },
+  {
+   "id": "cuuchia-ch17-t4-l5",
+   "goc": "moi17.t4.l5",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Để tớ giữ bóng cho! Ơ… ơ… nhiều bóng quá rồi…"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l6",
+   "goc": "moi17.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bóng bay lên, kéo tay Dẻo lên. Chân Dẻo vẫn ở dưới đất. Dẻo dài ra như sợi dây diều!"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l7",
+   "goc": "moi17.t4.l7",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Anh đừng giữ một mình! Tám sợi dây, bốn bạn cùng giữ, mỗi bạn hai sợi!"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l8",
+   "goc": "moi17.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé vuốt lên trời, thả từng cái đèn bay lên cạnh ông trăng nhé!"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l9",
+   "goc": "moi17.t4.l9",
+   "scene": "s4",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Tớ định viết điều ước lên đèn: ước có bạn. Mà giờ… chẳng cần ước nữa rồi."
+  },
+  {
+   "id": "cuuchia-ch17-t4-l10",
+   "goc": "moi17.t4.l10",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tối nay cậu về vở ngủ với bọn tớ nhé! Anh Dẻo nằm làm chăn, rộng lắm!"
+  },
+  {
+   "id": "cuuchia-ch17-t4-l11",
+   "goc": "moi17.t4.l11",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đã ghi: từ hôm nay, nhà Dẻo có bốn bạn. Không thừa ai. Đúng từng chữ, cấm cãi!"
+  },
+  {
+   "id": "cuuchia-ch17-q1-cauHoi",
+   "goc": "moi17.q1.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em có hai cánh vương miện, chia đều với Dư. Mỗi bạn mấy cánh?"
+  },
+  {
+   "id": "cuuchia-ch17-q1-khen",
+   "goc": "moi17.q1.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cánh thôi, mà vui to đùng!"
+  },
+  {
+   "id": "cuuchia-ch17-q1-goiY",
+   "goc": "moi17.q1.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai cánh chia cho hai bạn."
+  },
+  {
+   "id": "cuuchia-ch17-q1-lc1",
+   "goc": "moi17.q1.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cánh"
+  },
+  {
+   "id": "cuuchia-ch17-q1-lc2",
+   "goc": "moi17.q1.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai cánh"
+  },
+  {
+   "id": "cuuchia-ch17-q1-lc3",
+   "goc": "moi17.q1.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cánh nào"
+  },
+  {
+   "id": "cuuchia-ch17-q2-cauHoi",
+   "goc": "moi17.q2.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi mốt cái bánh cho nhà bảy người. Mỗi người mấy cái, có thừa không?"
+  },
+  {
+   "id": "cuuchia-ch17-q2-khen",
+   "goc": "moi17.q2.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba cái, vừa hết! Cả Dư cũng có phần."
+  },
+  {
+   "id": "cuuchia-ch17-q2-goiY",
+   "goc": "moi17.q2.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy nhân mấy thì bằng hai mươi mốt?"
+  },
+  {
+   "id": "cuuchia-ch17-q2-lc1",
+   "goc": "moi17.q2.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba cái, không thừa"
+  },
+  {
+   "id": "cuuchia-ch17-q2-lc2",
+   "goc": "moi17.q2.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai cái, thừa một"
+  },
+  {
+   "id": "cuuchia-ch17-q2-lc3",
+   "goc": "moi17.q2.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy cái, không thừa"
+  },
+  {
+   "id": "cuuchia-ch17-q3-cauHoi",
+   "goc": "moi17.q3.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi sáu chia chín bằng mấy? 36 : 9 = ?"
+  },
+  {
+   "id": "cuuchia-ch17-q3-khen",
+   "goc": "moi17.q3.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn! Ông trăng gật đầu khen bé."
+  },
+  {
+   "id": "cuuchia-ch17-q3-goiY",
+   "goc": "moi17.q3.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín nhân mấy thì bằng ba mươi sáu?"
+  },
+  {
+   "id": "cuuchia-ch17-q3-lc1",
+   "goc": "moi17.q3.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "4"
+  },
+  {
+   "id": "cuuchia-ch17-q3-lc2",
+   "goc": "moi17.q3.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "5"
+  },
+  {
+   "id": "cuuchia-ch17-q3-lc3",
+   "goc": "moi17.q3.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "27"
+  },
+  {
+   "id": "cuuchia-ch17-q4-cauHoi",
+   "goc": "moi17.q4.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao phần Dẻo em bé hơn mà Dẻo em lại vui hơn?"
+  },
+  {
+   "id": "cuuchia-ch17-q4-khen",
+   "goc": "moi17.q4.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chia ra thì phần bé lại, còn niềm vui to lên."
+  },
+  {
+   "id": "cuuchia-ch17-q4-goiY",
+   "goc": "moi17.q4.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em đưa cánh vàng thứ hai cho ai nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch17-q4-lc1",
+   "goc": "moi17.q4.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì chia với bạn"
+  },
+  {
+   "id": "cuuchia-ch17-q4-lc2",
+   "goc": "moi17.q4.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì vương miện nặng quá"
+  },
+  {
+   "id": "cuuchia-ch17-q4-lc3",
+   "goc": "moi17.q4.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì được làm vua mãi"
+  },
+  {
+   "id": "cuuchia-ch17-ket",
+   "goc": "moi17.ket",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cuốn vở ô li khép lại, ấm sực. Một lúc sau, nó hắt xì… bốn cái liền."
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "chapter": "cuuchia-ch14",
+ "title": "Chương 14: Đêm Thời Trang Dẻo",
+ "lines": [
+  {
+   "id": "cuuchia-ch14-t1-l1",
+   "goc": "moi14.t1.l1",
+   "scene": "s1",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Kính chào quý khách! Ộp! Đêm Thời Trang Dẻo xin phép được… bắt đầu!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l2",
+   "goc": "moi14.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rèm kéo lên. Năm vị khách vỗ tay rào rào. Trên sân khấu chỉ có Vua, đứng cạnh một cuộn vải."
+  },
+  {
+   "id": "cuuchia-ch14-t1-l3",
+   "goc": "moi14.t1.l3",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thôi chết! Tớ tưởng mai mới diễn. Đã may được cái nào đâu!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l4",
+   "goc": "moi14.t1.l4",
+   "scene": "s1",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ộp… Mời quý khách nghe tạm một bài nhé! Bài này… dài lắm ạ!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l5",
+   "goc": "moi14.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "May nhanh lên! Áo của ai cũng được, nhưng áo Vua phải dài nhất!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l6",
+   "goc": "moi14.t1.l6",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thước dây của tớ đâu rồi? Không có thước thì may kiểu gì?"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l7",
+   "goc": "moi14.t1.l7",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Dùng tay tớ này! Tớ duỗi ra là thành cái thước, vừa dài vừa đẹp trai!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l8",
+   "goc": "moi14.t1.l8",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp đo tay áo bên trái, đúng một tay Dẻo. Xong! Tới tay áo bên phải thì… hắt xì!"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l9",
+   "goc": "moi14.t1.l9",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo hắt xì một cái, cái thước dài thêm hai gang."
+  },
+  {
+   "id": "cuuchia-ch14-t1-l10",
+   "goc": "moi14.t1.l10",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Cũng một tay Dẻo mà! Sao tay trái cụt lủn, tay phải lê dưới đất thế này?"
+  },
+  {
+   "id": "cuuchia-ch14-t1-l11",
+   "goc": "moi14.t1.l11",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua mặc thử, vung tay một cái. Tay áo dài quét bay luôn cái mũ của Nếp."
+  },
+  {
+   "id": "cuuchia-ch14-t1-l12",
+   "goc": "moi14.t1.l12",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thước mà biết hắt xì thì không đo được đâu. Phải tìm thứ gì cứng, không co, không giãn."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l1",
+   "goc": "moi14.t2.l1",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Khúc gỗ này dài đúng hai gang. Em kéo thử rồi, nó không giãn. Em gãi thử, nó cũng không cười."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l2",
+   "goc": "moi14.t2.l2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tốt quá! Cắt nơ trước nhé: dải ruy băng mười sáu gang, mỗi nơ hai gang. Để tớ cầm kéo."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l3",
+   "goc": "moi14.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé đặt khúc gỗ nối đuôi nhau dọc dải ruy băng, rồi vuốt theo vạch cho Nếp cắt!"
+  },
+  {
+   "id": "cuuchia-ch14-t2-l4",
+   "goc": "moi14.t2.l4",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tám lần đặt, tám cái nơ! Mười sáu chia hai bằng tám."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l5",
+   "goc": "moi14.t2.l5",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cho tớ làm thước lại đi! Lần này tớ không… hắt… không hắt… hắt…"
+  },
+  {
+   "id": "cuuchia-ch14-t2-l6",
+   "goc": "moi14.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà cùng bịt mũi Dẻo. Dẻo phồng lên như quả bóng, rồi xì hơi, bay vòng quanh xưởng."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l7",
+   "goc": "moi14.t2.l7",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Giờ tới dây lưng, cũng dải mười sáu gang. Mà khách sốt ruột lắm rồi, đặt khúc nào cho nhanh?"
+  },
+  {
+   "id": "cuuchia-ch14-t2-l8",
+   "goc": "moi14.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dùng khúc bốn gang! Khúc dài gấp đôi thì đặt ít lần hơn."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l9",
+   "goc": "moi14.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé đặt khúc bốn gang dọc dải ruy băng, rồi vuốt cho Nếp cắt nhé!"
+  },
+  {
+   "id": "cuuchia-ch14-t2-l10",
+   "goc": "moi14.t2.l10",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bốn cái dây lưng! Mười sáu chia bốn bằng bốn. Nhanh gấp đôi lúc nãy."
+  },
+  {
+   "id": "cuuchia-ch14-t2-l11",
+   "goc": "moi14.t2.l11",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Còn áo choàng của ta thì đừng đo gì hết! Cứ may cho hết cuộn vải!"
+  },
+  {
+   "id": "cuuchia-ch14-t3-l1",
+   "goc": "moi14.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Áo choàng của Vua may xong rồi. Nó tràn khắp phòng gương, trèo lên ghế, chui ra tận cửa."
+  },
+  {
+   "id": "cuuchia-ch14-t3-l2",
+   "goc": "moi14.t3.l2",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ôi, trong gương có tận mười Vua! Mười Vua đều đẹp!"
+  },
+  {
+   "id": "cuuchia-ch14-t3-l3",
+   "goc": "moi14.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua oai vệ bước đi. Cái áo thì… nằm im. Vua kéo áo. Áo kéo lại Vua."
+  },
+  {
+   "id": "cuuchia-ch14-t3-l4",
+   "goc": "moi14.t3.l4",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Áo nặng gấp ba Vua. Phải có người nâng đuôi áo ạ."
+  },
+  {
+   "id": "cuuchia-ch14-t3-l5",
+   "goc": "moi14.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đuôi áo tự dưng nhẹ bẫng. Một bạn bé tẹo, tóc xoăn, đang lặng lẽ nâng nó lên."
+  },
+  {
+   "id": "cuuchia-ch14-t3-l6",
+   "goc": "moi14.t3.l6",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Suỵt! Dư đấy. Cứ giả vờ không thấy, kẻo bạn ấy ngượng."
+  },
+  {
+   "id": "cuuchia-ch14-t3-l7",
+   "goc": "moi14.t3.l7",
+   "scene": "s3",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ộp ộp! Tớ hát tới lần thứ chín rồi! Vua ra mau đi!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l1",
+   "goc": "moi14.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua bước ra sân khấu. Áo choàng ra theo, phủ hàng ghế đầu, phủ luôn cả năm vị khách!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l2",
+   "goc": "moi14.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới lớp áo có tiếng thì thầm: Ủa, hết phim rồi à?"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l3",
+   "goc": "moi14.t4.l3",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Quý khách bình tĩnh! Đây là chiếc áo… rất rộng lượng, ộp!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l4",
+   "goc": "moi14.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua quay lại chào. Chẳng thấy khán giả đâu, chỉ thấy năm cục vải biết cựa quậy."
+  },
+  {
+   "id": "cuuchia-ch14-t4-l5",
+   "goc": "moi14.t4.l5",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Áo dài nhất mà… chẳng ai nhìn thấy ta. Thôi, cắt bớt đi ạ!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l6",
+   "goc": "moi14.t4.l6",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Phần thừa dài bốn mươi gang. Cắt mỗi khúc tám gang là thành khăn quàng tặng khách!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l7",
+   "goc": "moi14.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé đặt khúc gỗ tám gang nối đuôi nhau cho hết bốn mươi gang, rồi vuốt cho Nếp cắt!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l8",
+   "goc": "moi14.t4.l8",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Năm cái khăn! Bốn mươi chia tám bằng năm. Vừa đủ cho năm vị khách!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l9",
+   "goc": "moi14.t4.l9",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Áo Vua còn hai gang. Đặt khúc gỗ hai gang một lần là hết. Ngắn nhất buổi diễn ạ!"
+  },
+  {
+   "id": "cuuchia-ch14-t4-l10",
+   "goc": "moi14.t4.l10",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ngắn mà… ta chạy được này! Ta nhảy được này! Ta xoay được luôn!"
+  },
+  {
+   "id": "cuuchia-ch14-t5-l1",
+   "goc": "moi14.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua xoay ba vòng, áo xòe ra như bông hoa. Khách vỗ tay to nhất từ đầu buổi!"
+  },
+  {
+   "id": "cuuchia-ch14-t5-l2",
+   "goc": "moi14.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tới lượt Dẻo. Dẻo vươn cao tới đèn chùm, cúi chào một cái, mũi chạm tận hàng ghế cuối."
+  },
+  {
+   "id": "cuuchia-ch14-t5-l3",
+   "goc": "moi14.t5.l3",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tám cái nơ, bốn người mẫu, mỗi người hai cái! Ra chào nào!"
+  },
+  {
+   "id": "cuuchia-ch14-t5-l4",
+   "goc": "moi14.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tiếng vỗ tay to quá. Bé Dư nấp sau rèm giật mình, chui tọt xuống gầm sân khấu."
+  },
+  {
+   "id": "cuuchia-ch14-t5-l5",
+   "goc": "moi14.t5.l5",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ gỡ bớt một cái nơ, để dưới này nhé. Lúc nãy có người nâng áo cho tớ, tớ biết đấy."
+  },
+  {
+   "id": "cuuchia-ch14-q1-cauHoi",
+   "goc": "moi14.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dải vải mười hai gang, đặt khúc gỗ bốn gang mấy lần thì hết?"
+  },
+  {
+   "id": "cuuchia-ch14-q1-khen",
+   "goc": "moi14.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba lần! Nếp cắt cái xoẹt."
+  },
+  {
+   "id": "cuuchia-ch14-q1-goiY",
+   "goc": "moi14.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đếm thêm bốn: bốn, tám, rồi tới…"
+  },
+  {
+   "id": "cuuchia-ch14-q1-lc1",
+   "goc": "moi14.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba lần"
+  },
+  {
+   "id": "cuuchia-ch14-q1-lc2",
+   "goc": "moi14.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn lần"
+  },
+  {
+   "id": "cuuchia-ch14-q1-lc3",
+   "goc": "moi14.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám lần"
+  },
+  {
+   "id": "cuuchia-ch14-q2-cauHoi",
+   "goc": "moi14.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẫn một dải ruy băng, đổi sang khúc gỗ dài hơn thì số lần đặt thế nào?"
+  },
+  {
+   "id": "cuuchia-ch14-q2-khen",
+   "goc": "moi14.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ít đi! Khúc dài thì mau hết dải."
+  },
+  {
+   "id": "cuuchia-ch14-q2-goiY",
+   "goc": "moi14.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khúc hai gang đặt tám lần, còn khúc bốn gang?"
+  },
+  {
+   "id": "cuuchia-ch14-q2-lc1",
+   "goc": "moi14.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ít đi"
+  },
+  {
+   "id": "cuuchia-ch14-q2-lc2",
+   "goc": "moi14.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều lên"
+  },
+  {
+   "id": "cuuchia-ch14-q2-lc3",
+   "goc": "moi14.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẫn thế"
+  },
+  {
+   "id": "cuuchia-ch14-q3-cauHoi",
+   "goc": "moi14.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi hai chia tám bằng mấy? 32 : 8 = ?"
+  },
+  {
+   "id": "cuuchia-ch14-q3-khen",
+   "goc": "moi14.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn! Khéo tay như thợ may."
+  },
+  {
+   "id": "cuuchia-ch14-q3-goiY",
+   "goc": "moi14.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám nhân mấy thì bằng ba mươi hai?"
+  },
+  {
+   "id": "cuuchia-ch14-q3-lc1",
+   "goc": "moi14.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "4"
+  },
+  {
+   "id": "cuuchia-ch14-q3-lc2",
+   "goc": "moi14.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "5"
+  },
+  {
+   "id": "cuuchia-ch14-q3-lc3",
+   "goc": "moi14.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "24"
+  },
+  {
+   "id": "cuuchia-ch14-q4-cauHoi",
+   "goc": "moi14.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao không nên lấy tay Dẻo làm thước?"
+  },
+  {
+   "id": "cuuchia-ch14-q4-khen",
+   "goc": "moi14.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Thước thì phải đứng yên một cỡ."
+  },
+  {
+   "id": "cuuchia-ch14-q4-goiY",
+   "goc": "moi14.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo hắt xì một cái thì chuyện gì xảy ra?"
+  },
+  {
+   "id": "cuuchia-ch14-q4-lc1",
+   "goc": "moi14.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì lúc dài lúc ngắn"
+  },
+  {
+   "id": "cuuchia-ch14-q4-lc2",
+   "goc": "moi14.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì tay Dẻo ngắn quá"
+  },
+  {
+   "id": "cuuchia-ch14-q4-lc3",
+   "goc": "moi14.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì tay Dẻo bận ăn"
+  },
+  {
+   "id": "cuuchia-ch14-ket",
+   "goc": "moi14.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rèm khép lại, đèn tắt hết. Dưới gầm sân khấu, có một cái nơ nhỏ đang tự xoay ba vòng."
+  }
+ ]
+}

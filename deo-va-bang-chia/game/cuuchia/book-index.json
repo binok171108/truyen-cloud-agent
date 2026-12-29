@@ -1,0 +1,178 @@
+{
+ "book": "cuuchia",
+ "title": "Cốm và Dẻo: Bảng Chia Cười Lăn Lộn",
+ "count": 17,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "cd01",
+   "title": "Vua Tí Hon chia cho một",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "cd02",
+   "title": "Phiên tòa chia đôi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "cd03",
+   "title": "Ba chàng ngự lâm Dẻo",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "cd04",
+   "title": "Vua đầu bếp tí hon",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "cd05",
+   "title": "Cửa hàng của Bé Dẻo",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "cd06",
+   "title": "Cứu trứng ngày bão",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "cd07",
+   "title": "Nhật ký Trại Sinh Tồn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "cd08",
+   "title": "Tiệm Giặt Tám Tay",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "cd09",
+   "title": "Chìa Khóa Tí Hon",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "cd10",
+   "title": "Tàu Mười Lên Mặt Trăng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "cd11",
+   "title": "Quái Vật Ăn Kẹo",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "cd12",
+   "title": "Tiệc Ghế Âm Nhạc",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "cd13",
+   "title": "Tàu Tích Tắc Ngược Thời Gian",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "cd14",
+   "title": "Đêm Thời Trang Dẻo",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "cd15",
+   "title": "Ba Chú Gấu Dẻo",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "cd16",
+   "title": "Siêu Đố Chia",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "cd17",
+   "title": "Rước Đèn Chia Vương Miện",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  }
+ ]
+}

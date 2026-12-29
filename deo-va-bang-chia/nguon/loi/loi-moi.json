@@ -1,0 +1,6600 @@
+{
+ "cd01": {
+  "moi": true,
+  "ten": "Vua Tí Hon chia cho một",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l2.phepTinh": "1 : 1 = 1",
+   "t2.l3.phepTinh": "3 : 1 = ?",
+   "t2.l4.phepTinh": "3 : 1 = 3",
+   "t3.l1.phepTinh": "7 : 1 = ?",
+   "t3.l4.phepTinh": "7 : 1 = ?",
+   "t3.l5.phepTinh": "7 : 1 = 7",
+   "t4.l10.phepTinh": "6 : 1 = 6",
+   "t5.l8.phepTinh": "10 : 1 = 10"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Trong cuốn vở ô li của Cốm có ba bạn Dẻo. Sáng nay, cuốn vở tự dưng… hắt xì!"
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Bụp! Bộp! Bộp! Anh cả Dẻo, chị Bé Dẻo và em út Dẻo em bắn cả ra sàn."
+   ],
+   "t1.l3": [
+    "deoem",
+    "Dẻo em",
+    "Chị Cốm ơi, em nhỏ nhất nhà, toàn phải nghe lời. Cho em làm vua một ngày nhé!"
+   ],
+   "t1.l4": [
+    "com",
+    "Cốm",
+    "Được chứ! Nhưng làm vua thì phải có vương miện đã."
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Ta là Vua Tí Hon! Nghe đây, Luật Số Một: cái gì cũng chia cho một người!"
+   ],
+   "t1.l6": [
+    "com",
+    "Cốm",
+    "Khoan, chị hỏi một câu. Một người ấy là ai?"
+   ],
+   "t1.l7": [
+    "deoem",
+    "Dẻo em",
+    "Là ta! Chứ còn ai vào đây nữa?"
+   ],
+   "t1.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Đã ghi! Cái gì cũng chia cho một người: Vua Tí Hon. Đúng từng chữ, cấm cãi!"
+   ],
+   "t1.l9": [
+    "deo",
+    "Dẻo",
+    "Vua đi thì phải có thảm đỏ. Có Dẻo đây!"
+   ],
+   "t1.l10": [
+    "deoem",
+    "Dẻo em",
+    "Thảm ơi, thảm đừng cười! Thảm rung thế này, ta ngã mất!"
+   ],
+   "t2.l1": [
+    "nep",
+    "Nếp",
+    "Mời Vua há miệng! Bánh nở phồng quá, cứ nảy tưng tưng khỏi khay đây này!"
+   ],
+   "t2.l2": [
+    "sao",
+    "Sao Ước",
+    "Hấp! Một cái bánh, một cái miệng. Một chia một bằng một!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba cái nữa nảy lung tung khắp phòng! Bé chạm trúng cái nào, cái ấy bay vào miệng Vua."
+   ],
+   "t2.l4": [
+    "sao",
+    "Sao Ước",
+    "Ba cái bánh, vẫn một cái miệng. Ba chia một bằng ba!"
+   ],
+   "t2.l5": [
+    "deoem",
+    "Dẻo em",
+    "Măm măm! Luật hay thế này, sao không ai nghĩ ra sớm nhỉ?"
+   ],
+   "t2.l6": [
+    "deo",
+    "Dẻo",
+    "Vua ơi, cho anh ngửi một cái thôi được không?"
+   ],
+   "t2.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Cái gì cũng chia cho một người, mùi thơm cũng thế. Anh bịt mũi lại!"
+   ],
+   "t2.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo bịt mũi thật. Còn bụng Vua cứ phình ra, tròn như quả bóng."
+   ],
+   "t2.l9": [
+    "com",
+    "Cốm",
+    "Vua đi hay Vua lăn đây? Tàu hoàng gia sắp chạy rồi!"
+   ],
+   "t3.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Tàu có bảy toa. Theo luật, cả bảy toa chia cho một hành khách: Vua!"
+   ],
+   "t3.l2": [
+    "com",
+    "Cốm",
+    "Khoan, chị hỏi một câu. Vua có mỗi một cái mông, ngồi bảy toa kiểu gì?"
+   ],
+   "t3.l3": [
+    "deoem",
+    "Dẻo em",
+    "Thì ta nhảy! Nhảy thật nhanh là toa nào cũng có ta!"
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Toa nào vắng Vua là kêu ầm lên: Còn trống! Bé chạm vào toa đang kêu cho Vua nhảy tới nhé!"
+   ],
+   "t3.l5": [
+    "sao",
+    "Sao Ước",
+    "Bảy toa, một người ngồi, đủ bảy cú nhảy. Bảy chia một vẫn y nguyên là bảy!"
+   ],
+   "t3.l6": [
+    "deoem",
+    "Dẻo em",
+    "Hộc… hộc… Đi tàu gì mà… mệt hơn đi bộ!"
+   ],
+   "t3.l7": [
+    "deo",
+    "Dẻo",
+    "Còn tận sáu toa trống kìa. Cho cả nhà lên ngồi hộ với!"
+   ],
+   "t3.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Luật là luật! Vua đi tàu, còn cả nhà… đi bộ."
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng."
+   ],
+   "t4.l2": [
+    "khoai",
+    "Khoai",
+    "Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm."
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng."
+   ],
+   "t4.l4": [
+    "com",
+    "Cốm",
+    "Ôi! Để cả nhà nhặt giúp cho nhanh."
+   ],
+   "t4.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Không được ạ! Nhặt bi cũng chia cho một người. Mời Vua nhặt!"
+   ],
+   "t4.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Thương Vua quá! Bé dẫn cái túi đi theo vệt sáng, gom bi giúp Vua nhé!"
+   ],
+   "t4.l7": [
+    "deoem",
+    "Dẻo em",
+    "Xong! Ta tự bê, không ai được động vào!"
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ôm túi bi, gồng hết sức. Hự… hự… BẸP! Vua mỏng như cái bánh tráng."
+   ],
+   "t4.l9": [
+    "deo",
+    "Dẻo",
+    "Ơ, em cũng biết làm thảm à? Làm đẹp hơn cả anh!"
+   ],
+   "t4.l10": [
+    "nep",
+    "Nếp",
+    "Vua ơi, chờ đã! Còn sáu cái đĩa bẩn. Sáu chia một bằng sáu, Vua rửa cả ạ!"
+   ],
+   "t4.l11": [
+    "deoem",
+    "Dẻo em",
+    "Thôi, ta bận rồi! Ta bận… ra bãi cát chơi trốn tìm!"
+   ],
+   "t5.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Trốn tìm cũng chia cho một người. Vậy chỉ mình Vua được chơi ạ."
+   ],
+   "t5.l2": [
+    "deoem",
+    "Dẻo em",
+    "Ta trốn đây… Ta đi tìm đây… A, ta thấy ta rồi!"
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Ta thắng! Mà… ta cũng thua luôn."
+   ],
+   "t5.l4": [
+    "com",
+    "Cốm",
+    "Khoan, chị hỏi một câu. Làm vua có vui không em?"
+   ],
+   "t5.l5": [
+    "deoem",
+    "Dẻo em",
+    "Không ạ… Bụng thì căng, chân thì mỏi. Mà chẳng có ai chơi với em."
+   ],
+   "t5.l6": [
+    "deo",
+    "Dẻo",
+    "Có Dẻo đây! Đĩa thì rửa chung, bi thì chơi chung. Đổ bi ra nào!"
+   ],
+   "t5.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Sao Ước viết gì trên cát thế nhỉ? Bé vuốt lớp cát ra xem nào!"
+   ],
+   "t5.l8": [
+    "sao",
+    "Sao Ước",
+    "Số nào chia cho một cũng y nguyên. Vậy mười viên bi của Vua phải còn đủ mười!"
+   ],
+   "t5.l9": [
+    "com",
+    "Cốm",
+    "Nhưng chị đếm đi đếm lại, chỉ có chín. Ai lấy mất một viên?"
+   ],
+   "t5.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Để em khám! Dưới vương miện không có. Trong khăn cũng không có!"
+   ],
+   "t5.l11": [
+    "deoem",
+    "Dẻo em",
+    "Ha ha, nhột quá! Ta có giấu đâu mà!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Sau lâu đài cát, một viên bi lăn ra… rồi lại bị kéo tọt vào. Ở đó, hai con mắt tròn xoe đang chớp chớp!"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Năm cái kẹo chia cho một người. Người đó được mấy cái?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Năm cái"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Một cái"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn cái"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Có ai lấy bớt cái nào không nhỉ?"
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi, cả năm cái! Nhớ đánh răng nhé!"
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Tám viên bi chia cho một mình Vua. Vua đếm được bảy. Thiếu mấy viên?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Một viên"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy viên"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Không thiếu"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia cho một thì phải còn y nguyên tám viên."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Thiếu một viên! Bé tinh mắt như thám tử."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Chín chia một bằng mấy? 9 : 1 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "9"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "1"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "10"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia cho một thì số cứ y nguyên."
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chín! Nhanh như Vua Tí Hon!"
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười việc nhà, chia cho một mình Vua. Vua phải làm mấy việc?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Mười việc"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Một việc"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Không việc nào"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Nhớ luật nhé: cái gì cũng chia cho một người."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Cả mười việc! Bảo sao Vua hết muốn làm vua."
+   ]
+  }
+ },
+ "cd02": {
+  "moi": true,
+  "ten": "Phiên tòa chia đôi",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l7.phepTinh": "8 : 2 = ?",
+   "t2.l8.phepTinh": "8 : 2 = 4",
+   "t3.l8.phepTinh": "6 : 2 = 3",
+   "t3.l9.phepTinh": "14 : 2 = ?",
+   "t3.l10.phepTinh": "14 : 2 = 7",
+   "t4.l3.phepTinh": "10 : 2 = 5",
+   "t4.l9.phepTinh": "12 : 2 = ?",
+   "t4.l10.phepTinh": "12 : 2 = 6"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Cốc! Cốc! Cốc! Bé Dẻo đội tóc giả bằng bông, gõ búa xuống bàn. Cái bàn kêu: Ái!"
+   ],
+   "t1.l2": [
+    "deo",
+    "Dẻo",
+    "Gõ nhẹ thôi! Hôm nay tớ vừa làm bàn, vừa làm người đi kiện đấy!"
+   ],
+   "t1.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Tòa mở cửa! Anh Dẻo kiện Vua Tí Hon, tội chia sô-cô-la ăn gian."
+   ],
+   "t1.l4": [
+    "deo",
+    "Dẻo",
+    "Chia đôi mà Vua giữ sáu ô, tớ được có hai ô!"
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Thì chia đôi là cho anh một đôi! Hai ô, đúng một đôi rồi, kiện gì nữa?"
+   ],
+   "t1.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Cả tòa im phăng phắc. Chim trên cây cũng quên cả hót."
+   ],
+   "t1.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Một đôi là hai… Nghe đúng từng chữ. Ôi, tòa chóng mặt quá!"
+   ],
+   "t1.l8": [
+    "com",
+    "Cốm",
+    "Sáu với hai là tám. Mà thanh này có chín ô cơ mà?"
+   ],
+   "t1.l9": [
+    "deoem",
+    "Dẻo em",
+    "Ô thừa ấy hả? Ta vừa quay đi quay lại là nó biến mất. Ta thề!"
+   ],
+   "t1.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Cốm chẳng nói gì. Cốm chỉ nhướn một bên lông mày."
+   ],
+   "t1.l11": [
+    "deoem",
+    "Dẻo em",
+    "Chị đừng nhướn mày nữa! Thôi được, luật mới: chia làm hai phần, nhưng phần Vua to hơn!"
+   ],
+   "t1.l12": [
+    "na",
+    "Na",
+    "Muốn biết phần nào to hơn thì đem cân! Sân cát nhà tớ có cái bập bênh đấy."
+   ],
+   "t1.l13": [
+    "ongrua",
+    "Ông Rùa",
+    "Thưa… tòa… Hôm… qua… ông… có… nhìn… thấy…"
+   ],
+   "t1.l14": [
+    "bedeo",
+    "Bé Dẻo",
+    "Ông là người làm chứng ạ? Ông cứ nói dần nhé, tòa ra sân cát trước đây!"
+   ],
+   "t2.l1": [
+    "na",
+    "Na",
+    "Tám quả dưa này là tám ô sô-cô-la. Vua sáu quả, anh Dẻo hai quả. Mời hai bên ngồi!"
+   ],
+   "t2.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vèo! Bên Vua nặng trịch, tụt xuống cái… tõm! Vua ngồi giữa vũng bùn."
+   ],
+   "t2.l3": [
+    "deo",
+    "Dẻo",
+    "Còn tớ thì ở tít trên này! Có con chim đang làm tổ trên đầu tớ."
+   ],
+   "t2.l4": [
+    "deoem",
+    "Dẻo em",
+    "Cho ta lên! Bùn chui vào tai ta rồi!"
+   ],
+   "t2.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Không được ạ. Phần Vua to hơn thì nặng hơn. Nặng hơn thì… ở dưới."
+   ],
+   "t2.l6": [
+    "com",
+    "Cốm",
+    "Muốn cả hai cùng xuống đất thì hai bên phải thế nào nhỉ?"
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé giúp Vua nhé! Kéo dưa từ bên nặng sang bên nhẹ, cho bập bênh nằm ngang."
+   ],
+   "t2.l8": [
+    "na",
+    "Na",
+    "Hai bên bằng nhau rồi! Tám chia hai bằng bốn, mỗi bên bốn quả."
+   ],
+   "t2.l9": [
+    "ongrua",
+    "Ông Rùa",
+    "…nhìn… thấy… hai…"
+   ],
+   "t2.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Bập bênh từ từ nằm ngang. Dẻo đặt chân xuống đất. Con chim đặt luôn một quả trứng lên đầu Dẻo."
+   ],
+   "t3.l1": [
+    "deoem",
+    "Dẻo em",
+    "Bằng nhau thì chán lắm! Để ta lén ôm thêm ít dưa nữa…"
+   ],
+   "t3.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ôm thêm những sáu quả. Bây giờ bên Vua mười quả, bên Dẻo vẫn bốn quả."
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "TÕM! Lần này Vua lún tới tận cổ. Trên mặt bùn chỉ còn cái vương miện biết nói."
+   ],
+   "t3.l4": [
+    "deoem",
+    "Dẻo em",
+    "Ụp… ụp… Ta không sao… ụp… ta thích ở đây mà!"
+   ],
+   "t3.l5": [
+    "deo",
+    "Dẻo",
+    "Tớ lên cao hơn cả lúc nãy! Cốm ơi, tớ thấy nóc nhà mình rồi!"
+   ],
+   "t3.l6": [
+    "com",
+    "Cốm",
+    "Vua hơn Dẻo sáu quả. Hay là chuyển cả sáu quả sang?"
+   ],
+   "t3.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Thế thì anh Dẻo rơi xuống bùn, còn Vua bay lên trời. Kiện nhau tới sáng mai ạ!"
+   ],
+   "t3.l8": [
+    "na",
+    "Na",
+    "Chỉ chuyển một nửa chỗ hơn thôi. Sáu chia hai bằng ba quả!"
+   ],
+   "t3.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé kéo dưa sang bên Dẻo, cho bập bênh nằm ngang lần nữa nhé!"
+   ],
+   "t3.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười quả bớt ba, bốn quả thêm ba. Mười bốn chia hai bằng bảy!"
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Vua trồi lên khỏi bùn, nâu bóng từ đầu đến chân, giống hệt một thanh sô-cô-la."
+   ],
+   "t3.l12": [
+    "deo",
+    "Dẻo",
+    "Ôi, nhắc mới nhớ! Sô-cô-la của tớ đâu rồi?"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Sô-cô-la để trên gốc cây, giữa trưa nắng. Ông Rùa vẫn đứng cạnh, vẫn đang nói dở."
+   ],
+   "t4.l2": [
+    "ongrua",
+    "Ông Rùa",
+    "…con… mắt… Với… cả… sô-cô-la… đang… chảy… đấy… các… cháu."
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Muộn mất rồi! Sô-cô-la chảy thành vũng. Mười chú kiến chia làm hai đội, mỗi đội năm chú, đang tranh nhau liếm."
+   ],
+   "t4.l4": [
+    "deoem",
+    "Dẻo em",
+    "Hu hu… Thế là cả anh cả em chẳng ai có miếng nào!"
+   ],
+   "t4.l5": [
+    "na",
+    "Na",
+    "Đừng khóc! Vườn tớ có mười hai quả dâu chín đây. Nhưng ai chia bây giờ?"
+   ],
+   "t4.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Tòa tuyên án: Vua chia, nhưng anh Dẻo được chọn trước!"
+   ],
+   "t4.l7": [
+    "deoem",
+    "Dẻo em",
+    "Đĩa này tám quả, đĩa kia bốn quả. Anh ơi, đĩa bốn… đẹp hơn nhiều nhé!"
+   ],
+   "t4.l8": [
+    "deo",
+    "Dẻo",
+    "Anh hiền thôi, chứ anh biết đếm. Anh chọn đĩa tám!"
+   ],
+   "t4.l9": [
+    "deoem",
+    "Dẻo em",
+    "Á, chờ đã! Bé ơi, kéo dâu giúp ta cho hai đĩa y hệt nhau, nhanh lên!"
+   ],
+   "t4.l10": [
+    "deoem",
+    "Dẻo em",
+    "Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc!"
+   ],
+   "t4.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!"
+   ],
+   "t4.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Chưa, phải bằng nhau"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng, một đôi là hai"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng, Vua phải nhiều hơn"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia đôi là hai phần thế nào nhỉ?"
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chuẩn! Mỗi người bốn ô mới là chia đôi."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bên trái bập bênh có bảy quả dưa, bên phải có ba quả. Chuyển mấy quả thì nằm ngang?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Hai quả"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn quả"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy quả"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bên trái hơn bốn quả. Chỉ chuyển một nửa chỗ hơn thôi."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Hai quả! Vua thoát khỏi bùn rồi."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười tám chia hai bằng mấy? 18 : 2 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "9"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "8"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "16"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Hai số nào giống hệt nhau cộng lại thành mười tám?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chín! Tòa xin khen bé một tiếng búa: cốc!"
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bạn chia bánh, còn em gái bạn được chọn trước. Bạn nên chia thế nào?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Hai phần bằng nhau"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Một phần to, một phần nhỏ"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Giấu bớt một miếng"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Nếu chia lệch thì phần nhỏ sẽ về tay ai?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bằng nhau thì ai chọn trước cũng vui!"
+   ]
+  }
+ },
+ "cd03": {
+  "moi": true,
+  "ten": "Ba chàng ngự lâm Dẻo",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l1.phepTinh": "3 : 3 = 1",
+   "t2.l9.phepTinh": "9 : 3 = ?",
+   "t2.l10.phepTinh": "9 : 3 = 3",
+   "t4.l1.phepTinh": "15 : 3 = ?",
+   "t4.l2.phepTinh": "15 : 3 = 5",
+   "t4.l5.phepTinh": "6 : 3 = ?",
+   "t4.l6.phepTinh": "6 : 3 = 2",
+   "t5.l6.phepTinh": "12 : 3 = 4"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Cốp! Một cái chai trôi vào bến, nảy lên, rơi trúng đầu Vua Tí Hon."
+   ],
+   "t1.l2": [
+    "deoem",
+    "Dẻo em",
+    "Ái! Biển ném chai vào ta! Ơ… trong chai có bản đồ kho báu!"
+   ],
+   "t1.l3": [
+    "ngo",
+    "Ngô",
+    "Hoa tiêu Ngô báo cáo! Đảo Ba Cây Dừa xa lắm, bé tí như hạt đỗ!"
+   ],
+   "t1.l4": [
+    "com",
+    "Cốm",
+    "Ngô ơi, cậu cầm ngược ống nhòm rồi. Đảo ở ngay kia kìa!"
+   ],
+   "t1.l5": [
+    "deo",
+    "Dẻo",
+    "Ba chàng ngự lâm Dẻo, lên đường! Một người vì mọi người, mọi người vì kho báu!"
+   ],
+   "t1.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Hai chàng, một nàng. Anh nói lại cho đúng ạ."
+   ],
+   "t1.l7": [
+    "ngo",
+    "Ngô",
+    "Mà bến chỉ có một chiếc thuyền, thuyền chỉ có ba ghế. Đội mình thì đông ơi là đông!"
+   ],
+   "t1.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Chị Cốm, anh Dẻo, em, Ngô, với năm thủy thủ gỗ. Vừa đúng chín!"
+   ],
+   "t1.l9": [
+    "deoem",
+    "Dẻo em",
+    "Còn thuyền trưởng là ta! Luật biển đây: chuyến nào cũng phải có Vua!"
+   ],
+   "t1.l10": [
+    "ngo",
+    "Ngô",
+    "Nhanh lên cả nhà! Trưa nay nước rút, thuyền mắc cạn là hết đi!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo lên. Bé Dẻo lên. Ngô lên. Ba người, ba ghế, vừa khít một chuyến!"
+   ],
+   "t2.l2": [
+    "deoem",
+    "Dẻo em",
+    "Luật biển! Vua cũng lên!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nhảy tót vào giữa. Bốn người! Thuyền lún… lún nữa… nước ngập lút mông cả đội."
+   ],
+   "t2.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Lạnh mông quá! Thuyền này chỉ chở được ba thôi!"
+   ],
+   "t2.l5": [
+    "deoem",
+    "Dẻo em",
+    "Thế thì mời một người xuống. Vua thì phải có ghế chứ!"
+   ],
+   "t2.l6": [
+    "com",
+    "Cốm",
+    "Vua chiếm mất một ghế thì mỗi chuyến chỉ sang được hai bạn. Đi tới tối cũng chưa xong!"
+   ],
+   "t2.l7": [
+    "ngo",
+    "Ngô",
+    "Tớ có cái phao vịt! Vua ngồi phao, buộc dây sau thuyền. Chuyến nào cũng có Vua nhé!"
+   ],
+   "t2.l8": [
+    "deoem",
+    "Dẻo em",
+    "Phao vịt hoàng gia! Duyệt!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Chín bạn sang đảo, mỗi chuyến ba bạn. Bé đặt ngón tay lên thuyền, chèo theo vệt sóng cho hết đội nhé!"
+   ],
+   "t2.l10": [
+    "ngo",
+    "Ngô",
+    "Ba chuyến là hết! Chín chia ba bằng ba!"
+   ],
+   "t2.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Chuyến một, Vua hát vang. Chuyến hai, Vua ngân nga. Chuyến ba, Vua chuyển sang màu xanh lá."
+   ],
+   "t2.l12": [
+    "deoem",
+    "Dẻo em",
+    "Ai… ai bảo cái biển… đứng yên giùm ta với…"
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Đảo Ba Cây Dừa đây rồi! Dưới gốc dừa có dấu X to đùng vẽ trên cát."
+   ],
+   "t3.l2": [
+    "deo",
+    "Dẻo",
+    "Để tớ đào cho! Tay tớ dài, khỏi cần xẻng!"
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo thò tay xuống hố, dài mãi, dài mãi… rồi bàn tay chui lên từ hố khác, vỗ vai Dẻo."
+   ],
+   "t3.l4": [
+    "deo",
+    "Dẻo",
+    "Á! Ai vừa vỗ vai tớ đấy?"
+   ],
+   "t3.l5": [
+    "ngo",
+    "Ngô",
+    "Kho báu đây! Toàn là… dừa! Dừa vàng óng!"
+   ],
+   "t3.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười sáu quả, quả nào cũng nặng bằng một người. Một chuyến chỉ chở được ba quả thôi."
+   ],
+   "t3.l7": [
+    "com",
+    "Cốm",
+    "Nước sắp cạn rồi. Còn đi được mấy chuyến nữa hả Ngô?"
+   ],
+   "t3.l8": [
+    "ngo",
+    "Ngô",
+    "Đúng năm chuyến! Lần này tớ cầm xuôi ống nhòm rồi đấy."
+   ],
+   "t3.l9": [
+    "deoem",
+    "Dẻo em",
+    "Chở dừa thì… đâu cần có ta, nhỉ?"
+   ],
+   "t3.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Luật biển ghi là chuyến nào cũng phải có Vua. Mời Vua vào phao vịt ạ."
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ôm chặt gốc dừa. Ba người kéo mãi mới gỡ ra được."
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Có mười lăm quả dừa chờ sẵn, mỗi chuyến ba quả. Bé kéo cần, chọn đúng số chuyến nhé!"
+   ],
+   "t4.l2": [
+    "ngo",
+    "Ngô",
+    "Năm chuyến! Mười lăm chia ba bằng năm. Vừa kịp con nước!"
+   ],
+   "t4.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Thế là thừa một quả, để em ôm. Ơ, vừa ở đây mà, nó đâu rồi?"
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Đi xong ba chuyến, trên đảo còn sáu quả. Nước chỉ còn tới đầu gối!"
+   ],
+   "t4.l5": [
+    "ngo",
+    "Ngô",
+    "Mau lên! Bé chèo nốt, mỗi chuyến ba quả, tới khi hết dừa nhé!"
+   ],
+   "t4.l6": [
+    "deo",
+    "Dẻo",
+    "Hai chuyến nữa! Sáu chia ba bằng hai. Cố lên, thuyền ơi!"
+   ],
+   "t4.l7": [
+    "deoem",
+    "Dẻo em",
+    "Lắc trái… lắc phải… Ta xin sửa luật! Chuyến nào cũng phải có… anh Dẻo!"
+   ],
+   "t4.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Sửa luật thì phải kí tên ạ."
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang."
+   ],
+   "t4.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát."
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào."
+   ],
+   "t5.l2": [
+    "com",
+    "Cốm",
+    "Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?"
+   ],
+   "t5.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…"
+   ],
+   "t5.l4": [
+    "deoem",
+    "Dẻo em",
+    "Ta thôi làm cướp biển! Từ nay ta chỉ làm vua… trên cạn."
+   ],
+   "t5.l5": [
+    "deo",
+    "Dẻo",
+    "Lên lưng anh này. Lưng anh không có sóng đâu!"
+   ],
+   "t5.l6": [
+    "ngo",
+    "Ngô",
+    "Uống hết ba quả, còn mười hai quả. Ba xe kéo về chợ, mỗi xe bốn quả!"
+   ],
+   "t5.l7": [
+    "deoem",
+    "Dẻo em",
+    "Đi xe thì được. Xe thì không… lắc… Ơ, xe cũng lắc!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Ngoài khơi, quả dừa thứ mười sáu đang bơi một mình. Trên quả dừa có hai lỗ tròn… À không, hai con mắt đang chớp!"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười tám bạn vịt đi thuyền, mỗi chuyến ba bạn. Cần mấy chuyến?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu chuyến"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Ba chuyến"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười lăm chuyến"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Đếm thêm ba cho tới mười tám xem mấy lần nhé."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu chuyến! Vịt mà cũng đòi đi thuyền cơ đấy."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Thuyền ba ghế, Vua ngồi mãi một ghế. Mỗi chuyến chở thêm được mấy bạn?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Hai bạn"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Ba bạn"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn bạn"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Ba ghế mà bớt đi ghế của Vua thì còn mấy ghế?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chỉ hai bạn thôi. Bảo sao Vua phải ra phao vịt!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi mốt chia ba bằng mấy? 21 : 3 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "18"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Ba nhân mấy thì bằng hai mươi mốt?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy! Ngự lâm quân cúi chào bé."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Có mười quả dừa, mỗi chuyến chở ba quả. Đi ba chuyến thì còn thừa mấy quả?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Một quả"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Không quả nào"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba quả"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Ba chuyến chở được chín quả."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa một quả! Mà quả ấy lại biến mất cho xem."
+   ]
+  }
+ },
+ "cd04": {
+  "moi": true,
+  "ten": "Vua đầu bếp tí hon",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l8.phepTinh": "4 : 4 = 1",
+   "t2.l9.phepTinh": "8 : 4 = ?",
+   "t2.l10.phepTinh": "8 : 4 = 2",
+   "t3.l7.phepTinh": "12 : 4 = ?",
+   "t3.l8.phepTinh": "12 : 4 = 3",
+   "t4.l5.phepTinh": "20 : 4 = ?",
+   "t4.l6.phepTinh": "20 : 4 = 5",
+   "t5.l5.phepTinh": "16 : 4 = 4"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "RẦM! Bột bay trắng xóa cả bếp. Không ai thấy ai, chỉ nghe tiếng ho khù khụ."
+   ],
+   "t1.l2": [
+    "nep",
+    "Nếp",
+    "Bột của tớ! Ai vừa ngã vào thau bột thế?"
+   ],
+   "t1.l3": [
+    "deo",
+    "Dẻo",
+    "Tớ đây! Tớ vấp phải một cái chân dài ơi là dài. Hóa ra là chân tớ."
+   ],
+   "t1.l4": [
+    "nep",
+    "Nếp",
+    "Dẻo ơi, cậu lẫn hết vào bột rồi. Nằm im để tớ vỗ cho ra nhé!"
+   ],
+   "t1.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Vỗ, vỗ, vỗ! Bột chẳng ra, mà Dẻo bẹp dần, tròn xoe, thành cái đế bánh to nhất phố."
+   ],
+   "t1.l6": [
+    "deoem",
+    "Dẻo em",
+    "Bánh đẹp quá! Ta làm Vua Đầu Bếp! Mũ của ta đâu?"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Cái mũ đầu bếp cao gấp đôi Vua. Nó sụp một phát, xuống tận rốn."
+   ],
+   "t1.l8": [
+    "ot",
+    "Ớt",
+    "Nhanh lên nào! Tớ là giám khảo thi bánh. Tớ khó tính, mà tớ còn đang đói nữa!"
+   ],
+   "t1.l9": [
+    "com",
+    "Cốm",
+    "Thế bánh nào thì được điểm cao hả Ớt?"
+   ],
+   "t1.l10": [
+    "ot",
+    "Ớt",
+    "Cắt bốn phần, phần nào cũng y như nhau. Thiếu một quả ô liu là tớ biết ngay!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Bánh Dẻo nằm trên bàn xoay. Nếp vẽ hai vạch bột chéo nhau, thành bốn phần."
+   ],
+   "t2.l2": [
+    "deoem",
+    "Dẻo em",
+    "Đầu bếp Vua ra lệnh: để ta rải nhân, cấm ai nhắc!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua đổ ụp cả tám quả ô liu vào một phần, vì phần ấy gần Vua nhất."
+   ],
+   "t2.l4": [
+    "deo",
+    "Dẻo",
+    "Hí hí… Lệch quá! Bên phải nặng trĩu! Nhột! Nhột!"
+   ],
+   "t2.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo vặn mình một cái. Ô liu bắn tung lên, dính vào mũi cả nhà, mỗi mũi một quả."
+   ],
+   "t2.l6": [
+    "deoem",
+    "Dẻo em",
+    "Ta đã bảo cấm ai nhắc cơ mà!"
+   ],
+   "t2.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vua cấm người, chứ có cấm bánh đâu ạ."
+   ],
+   "t2.l8": [
+    "nep",
+    "Nếp",
+    "Bánh nhột vì chưa đều đấy. Cứ xoay một vòng, thả bốn quả, mỗi phần một quả là êm!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xoay tròn cái bàn bằng ngón tay! Phần nào tới trước mặt thì thả một quả ô liu, cho hết tám quả."
+   ],
+   "t2.l10": [
+    "deo",
+    "Dẻo",
+    "Hai vòng! Tám chia bốn bằng hai. Phần nào cũng hai quả, êm như ru!"
+   ],
+   "t3.l1": [
+    "deoem",
+    "Dẻo em",
+    "Xoay thế thì chậm quá! Tới lượt nấm, để ta thổi cho nó quay nhanh!"
+   ],
+   "t3.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vua phồng má thổi phù phù. Bàn xoay quay tít như chong chóng."
+   ],
+   "t3.l3": [
+    "deo",
+    "Dẻo",
+    "Cốm ơi! Tớ thấy ba Cốm! Bốn Cốm! Á á á…"
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo bay vèo lên như cái đĩa bay, lượn quanh cột đèn, rồi… phạch! Úp trọn lên Vua."
+   ],
+   "t3.l5": [
+    "deoem",
+    "Dẻo em",
+    "Ơ, sao trời tối nhanh thế? Mà trời lại có mùi bột?"
+   ],
+   "t3.l6": [
+    "com",
+    "Cốm",
+    "Quay chậm thôi, thả cho đúng chỗ, Vua nhé."
+   ],
+   "t3.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xoay bàn giúp Vua, mỗi phần tới thì thả một cái nấm, cho hết mười hai cái!"
+   ],
+   "t3.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Ba vòng, mỗi phần ba cái nấm. Mười hai chia bốn bằng ba!"
+   ],
+   "t3.l9": [
+    "deo",
+    "Dẻo",
+    "Khoan! Bên trái thiếu một quả! Tớ thấy nhột!"
+   ],
+   "t3.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà quay sang nhìn Ớt. Ớt ngó lên trời, miệng nhai nhóp nhép."
+   ],
+   "t3.l11": [
+    "ot",
+    "Ớt",
+    "Tớ… tớ chấm thử thôi mà! Trên kệ còn hai quả ô liu kia. Ơ, ô liu gì mà biết chớp?"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Nhìn lại thì kệ trống trơn. Nếp dụi mắt, rồi lấy một quả ô liu trong lọ bù vào."
+   ],
+   "t4.l2": [
+    "nep",
+    "Nếp",
+    "Món cuối cùng: hai mươi lát xúc xích! Phải xoay mấy vòng đây?"
+   ],
+   "t4.l3": [
+    "deoem",
+    "Dẻo em",
+    "Một trăm vòng! Càng nhiều càng ngon!"
+   ],
+   "t4.l4": [
+    "com",
+    "Cốm",
+    "Mỗi vòng chỉ hết bốn lát thôi. Vua đếm vòng nhé, đừng thổi nữa."
+   ],
+   "t4.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xoay bàn, thả xúc xích cho hết hai mươi lát, và đếm xem mấy vòng!"
+   ],
+   "t4.l6": [
+    "deoem",
+    "Dẻo em",
+    "Năm vòng! Hai mươi chia bốn bằng năm. Anh ơi, anh có nhột chỗ nào không?"
+   ],
+   "t4.l7": [
+    "deo",
+    "Dẻo",
+    "Không nhột tí nào. Êm quá! Rồi làm gì nữa hả Nếp?"
+   ],
+   "t4.l8": [
+    "nep",
+    "Nếp",
+    "Rồi thì… cho vào lò nướng chứ sao!"
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Cả bếp im lặng. Cái bánh từ từ ngồi dậy."
+   ],
+   "t4.l10": [
+    "deo",
+    "Dẻo",
+    "Bánh… bánh xin phép về nhà ạ!"
+   ],
+   "t4.l11": [
+    "com",
+    "Cốm",
+    "Không ai nướng Dẻo đâu! Nếp ơi, tìm cái đế bánh thật đi!"
+   ],
+   "t4.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo úp người xuống đế bánh thật, lắc mông một cái. Nhân rơi sang hết, vẫn đều tăm tắp!"
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Nếp đeo găng dày, tự tay đưa bánh vào lò. Mùi thơm bay ra tận cuối phố."
+   ],
+   "t5.l2": [
+    "ot",
+    "Ớt",
+    "Bốn miếng giống nhau như sinh đôi… à, sinh tư! Mười điểm!"
+   ],
+   "t5.l3": [
+    "nep",
+    "Nếp",
+    "Bốn miếng cho bốn cái bụng đói: Vua, Ớt, Cốm, Bé Dẻo. Dẻo không ăn à?"
+   ],
+   "t5.l4": [
+    "deo",
+    "Dẻo",
+    "Thôi, tớ vừa làm bánh xong. Ăn bánh cứ thấy… như ăn họ hàng."
+   ],
+   "t5.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười sáu cái khăn giấy đây, mỗi bạn bốn cái. Vua lau mặt trước ạ!"
+   ],
+   "t5.l6": [
+    "deoem",
+    "Dẻo em",
+    "Anh ơi, há miệng ra. Phần em chia cho anh một nửa. Nấm thôi, không phải họ hàng đâu!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Đêm ấy Dẻo ngủ say mà người vẫn xoay tròn trên giường. Bé Dẻo ngồi cạnh, đếm khẽ: vòng một, vòng hai…"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bánh có bốn phần. Vua rải mười sáu quả ô liu cho đều. Mỗi phần mấy quả?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn quả"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai quả"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười sáu quả"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mỗi vòng xoay hết bốn quả. Mấy vòng thì hết?"
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn quả! Bánh nằm im, không cười khúc khích nữa."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Phần này ba cái nấm, phần kia hai cái. Bánh Dẻo sẽ làm gì?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Nhột và vặn mình"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Ngủ ngon lành"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Bay lên mặt trăng"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bánh Dẻo chỉ nằm yên khi các phần thế nào?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chưa đều là nhột ngay!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi tám chia bốn bằng mấy? 28 : 4 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "24"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Đếm thêm bốn, từ hai mươi: hai mươi tư, rồi tới…"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy vòng! Đầu bếp tí hon ngả mũ chào bé."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Xoay bàn ba vòng, mỗi vòng thả bốn lát cà chua. Hết bao nhiêu lát?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai lát"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy lát"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lát"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lần bốn là bao nhiêu nhỉ?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai lát, chia cho bốn phần lại về ba!"
+   ]
+  }
+ },
+ "cd05": {
+  "moi": true,
+  "ten": "Cửa hàng của Bé Dẻo",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t1.l4.phepTinh": "10 : 5 = 2",
+   "t3.l8.phepTinh": "20 : 5 = ?",
+   "t3.l9.phepTinh": "20 : 5 = 4",
+   "t4.l5.phepTinh": "35 : 5 = ?",
+   "t4.l6.phepTinh": "35 : 5 = 7",
+   "t4.l10.phepTinh": "15 : 5 = ?",
+   "t4.l11.phepTinh": "15 : 5 = 3",
+   "t5.l5.phepTinh": "45 : 5 = 9"
+  },
+  "chu": {
+   "t1.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mua gì cũng được! Hỏi gì cũng được! Mặc cả thì không được! Cửa hàng mở rồi đây!"
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Chợ sáng đông vui. Cửa hàng bé xíu của Bé Dẻo có nơ, có kẹo, có cả bóng bay."
+   ],
+   "t1.l3": [
+    "tanaka",
+    "Bác Tanaka",
+    "Bác mua cái nơ mười nghìn. Bác trả hai tờ năm nghìn nhé, cháu chủ tiệm!"
+   ],
+   "t1.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười chia năm bằng hai. Đủ hai tờ! Cảm ơn bác Tanaka ạ."
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Ta mua hết! Hết cả cửa hàng! Nhưng mà… ta chẳng có đồng nào."
+   ],
+   "t1.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng lúc ấy, một chiếc lá bàng rơi xuống, đậu ngay trên mũi Vua."
+   ],
+   "t1.l7": [
+    "deoem",
+    "Dẻo em",
+    "A ha! Từ giờ phút này, lá cây là tiền!"
+   ],
+   "t1.l8": [
+    "dau",
+    "Đậu",
+    "Vèo… két! Đậu giao hàng đây! Lá là tiền á? Cả xe tớ toàn lá, tớ giàu to rồi!"
+   ],
+   "t1.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Thế là cả chợ ùa ra vặt lá. Mua kẹo, một nắm lá. Mua bóng, một ôm lá!"
+   ],
+   "t1.l10": [
+    "com",
+    "Cốm",
+    "Bé Dẻo ơi, em nhận lá thật à?"
+   ],
+   "t1.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vua đã nói thì em phải theo. Với lại… em chưa bao giờ giàu thế này!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tới trưa, cửa hàng hết sạch đồ. Chỉ có lá, lá ngập tới tận cằm cô chủ."
+   ],
+   "t2.l2": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em giàu nhất chợ! Em có… em có… Ơ, em không cử động được."
+   ],
+   "t2.l3": [
+    "tanaka",
+    "Bác Tanaka",
+    "Bác bán vải, nhưng bác không lấy lá đâu cháu ạ. Ngày mai nó héo mất rồi."
+   ],
+   "t2.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Vù! Một cơn gió đi ngang qua. Cả gia tài của Bé Dẻo bay lên trời."
+   ],
+   "t2.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Tiền ơi, quay lại đây! Thôi… em hết giàu rồi."
+   ],
+   "t2.l6": [
+    "deoem",
+    "Dẻo em",
+    "Nóng quá! Bóng râm của ta chạy đi đâu mất rồi?"
+   ],
+   "t2.l7": [
+    "com",
+    "Cốm",
+    "Bóng râm là nhờ lá, Vua ạ. Mà lá thì Vua tiêu hết rồi còn gì."
+   ],
+   "t2.l8": [
+    "deo",
+    "Dẻo",
+    "Cái cây trụi lủi, thương quá. Để tớ ôm nó một cái!"
+   ],
+   "t2.l9": [
+    "dau",
+    "Đậu",
+    "Vèo… két! Hàng mới về! Có cái ô to đùng, che được cả nhà!"
+   ],
+   "t2.l10": [
+    "deoem",
+    "Dẻo em",
+    "Ta mua cái ô! Bao nhiêu… lá?"
+   ],
+   "t2.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Không lá lủng gì nữa ạ! Em lắp máy bán hàng rồi. Máy này chỉ ăn tờ năm nghìn."
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Cái máy đứng sừng sững, miệng là một cái khe. Vua nhét thử chiếc lá. Máy nhai nhai, rồi… phì!"
+   ],
+   "t3.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Lá dính kín mặt Vua. Vua bèn giật cúc áo, đút vào. Máy ợ một tiếng: Tôi không ăn cúc!"
+   ],
+   "t3.l3": [
+    "deo",
+    "Dẻo",
+    "Tránh ra để tớ! Tớ nằm bẹp xuống, giả làm tờ tiền!"
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo mỏng dính, vuông vức, dán mình trước khe. Máy kêu: Tờ này biết cười. Không nhận!"
+   ],
+   "t3.l5": [
+    "com",
+    "Cốm",
+    "Chị có mấy tờ năm nghìn, tiền chị gấp nơ giúp bác Tanaka đây. Mình tiêu cho khéo nhé."
+   ],
+   "t3.l6": [
+    "tanaka",
+    "Bác Tanaka",
+    "Mỗi tờ là năm nghìn. Giá bao nhiêu nghìn thì cháu xem có mấy lần năm."
+   ],
+   "t3.l7": [
+    "deoem",
+    "Dẻo em",
+    "Khát khô cả cổ! Mua chai nước trước đã, hai mươi nghìn!"
+   ],
+   "t3.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Bé nhét từng tờ năm nghìn vào khe, đủ hai mươi nghìn thì bấm nút chai nước nhé!"
+   ],
+   "t3.l9": [
+    "dau",
+    "Đậu",
+    "Bốn tờ! Hai mươi chia năm bằng bốn. Nước ra rồi, chộp lấy!"
+   ],
+   "t3.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Ừng ực! Vua uống một hơi. Bụng Vua căng tròn, đi một bước kêu óc ách một tiếng."
+   ],
+   "t4.l1": [
+    "deoem",
+    "Dẻo em",
+    "Giờ tới cái ô ba mươi lăm nghìn. Nhét một tờ thôi, máy chẳng biết đâu!"
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Máy lắc lư cạch cạch: Thiếu! Thiếu! Thiếu!"
+   ],
+   "t4.l3": [
+    "deoem",
+    "Dẻo em",
+    "Khó tính thế! Vậy thì ba mươi lăm tờ?"
+   ],
+   "t4.l4": [
+    "com",
+    "Cốm",
+    "Khoan, chị hỏi một câu. Một tờ đã là năm nghìn, thì ba mươi lăm tờ mua được mấy cái ô?"
+   ],
+   "t4.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Bé giúp Vua nào! Nhét cho tới khi đèn cái ô bật sáng, rồi bấm nút!"
+   ],
+   "t4.l6": [
+    "deoem",
+    "Dẻo em",
+    "Bảy tờ! Ba mươi lăm chia năm bằng bảy!"
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Phụt! Ô bắn ra, bung ngay trên đầu. Gió thổi, cái ô nhấc bổng Vua lên!"
+   ],
+   "t4.l8": [
+    "deo",
+    "Dẻo",
+    "Anh giữ được chân em rồi! Ơ… sao anh cũng dài ra thế này?"
+   ],
+   "t4.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn đúng ba tờ. Kẹo mút mười lăm nghìn, kem hai mươi lăm nghìn, bóng bay bốn mươi lăm nghìn."
+   ],
+   "t4.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Vua muốn mua quà cảm ơn cả nhà. Bé chạm chọn món vừa đúng ba tờ nhé!"
+   ],
+   "t4.l11": [
+    "dau",
+    "Đậu",
+    "Gói kẹo mút! Mười lăm chia năm bằng ba. Túi vừa sạch bóng!"
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà ngồi trong công viên, dưới cái ô, mỗi người một cái kẹo mút."
+   ],
+   "t5.l2": [
+    "deoem",
+    "Dẻo em",
+    "Cây ơi, ta xin lỗi nhé. Ta tiêu hết tóc của cây rồi."
+   ],
+   "t5.l3": [
+    "deo",
+    "Dẻo",
+    "Trong lúc chờ lá mọc, để tớ làm cây cho! Ai cần bóng râm, mời vào!"
+   ],
+   "t5.l4": [
+    "tanaka",
+    "Bác Tanaka",
+    "Mình vun lá rụng vào gốc, làm cái chăn cho cây. Cây ấm là lại ra lá non thôi."
+   ],
+   "t5.l5": [
+    "dau",
+    "Đậu",
+    "Thế còn quả bóng bốn mươi lăm nghìn? Phải chín tờ cơ! Bao giờ mua, tớ giao tận nơi!"
+   ],
+   "t5.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn cái cúc áo thì vẫn kẹt trong máy. Vua phải đền em đấy ạ."
+   ],
+   "t5.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Vua lục túi, rồi rụt rè chìa ra… một chiếc lá. Cả công viên nín thở."
+   ],
+   "t5.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Lá này đẹp. Em nhận. Nhưng là nhận quà, không phải nhận tiền đâu nhé!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Chợ tan, trong máy còn thừa một cái kẹo. Một bàn tay bé xíu lấy nó đi, rồi nhét vào khe một chiếc lá non."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Quả bóng giá ba mươi nghìn. Máy chỉ ăn tờ năm nghìn. Phải nhét mấy tờ?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu tờ"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi tờ"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Năm tờ"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Đếm thêm năm cho tới ba mươi xem mấy lần."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu tờ! Máy no bụng, nhả bóng ra ngay."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Trong túi có bốn tờ năm nghìn. Bé mua được món nào?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Chai nước hai mươi nghìn"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Kem hai mươi lăm nghìn"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Cái ô ba mươi lăm nghìn"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn tờ năm nghìn là bao nhiêu nghìn nhỉ?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi, chai nước! Uống từ từ kẻo óc ách nhé."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn mươi chia năm bằng mấy? 40 : 5 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "8"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "9"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "35"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Năm nhân mấy thì bằng bốn mươi?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Tám! Tính nhanh như cô chủ tiệm."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vua đút cái cúc áo vào máy. Máy ợ ra câu gì?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Tôi không ăn cúc!"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Cảm ơn quý khách!"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Cho xin thêm cúc!"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Máy này chỉ ăn tờ năm nghìn thôi mà."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Cúc áo là để cài áo."
+   ]
+  }
+ },
+ "cd06": {
+  "moi": true,
+  "ten": "Cứu trứng ngày bão",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t1.l7.phepTinh": "6 : 6 = ?",
+   "t1.l8.phepTinh": "6 : 6 = 1",
+   "t2.l6.phepTinh": "12 : 6 = ?",
+   "t2.l7.phepTinh": "12 : 6 = 2",
+   "t3.l3.phepTinh": "18 : 6 = ?",
+   "t3.l4.phepTinh": "18 : 6 = 3",
+   "t4.l7.phepTinh": "24 : 6 = ?",
+   "t4.l8.phepTinh": "24 : 6 = 4",
+   "t5.l6.phepTinh": "30 : 6 = 5"
+  },
+  "chu": {
+   "t1.l1": [
+    "ba",
+    "Ba",
+    "Con ơi, có thấy cái mũ của Ba đâu không?"
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Cái mũ vừa bay ngang cửa sổ. Bay theo sau là cái chậu, chiếc tất, và một cô gà mái đang… đi lùi."
+   ],
+   "t1.l3": [
+    "com",
+    "Cốm",
+    "Bão sắp về rồi! Ba ơi, ổ trứng trên mái chuồng gà đang lung lay kìa!"
+   ],
+   "t1.l4": [
+    "ba",
+    "Ba",
+    "Đừng ai trèo lên nhé, mái trơn lắm. Mình đứng dưới mà hứng. Rổ đây, vừa đúng sáu ô!"
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Trứng nào cũng là của ta! Để ta canh, không ai được động vào!"
+   ],
+   "t1.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Bộp! Một quả trứng rơi trúng đầu Vua, nằm gọn trong vương miện như ngồi trong cốc."
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Trứng lăn xuống nữa kìa! Bé đẩy rổ sang trái, sang phải, hứng cho đầy sáu ô nhé!"
+   ],
+   "t1.l8": [
+    "sao",
+    "Sao Ước",
+    "Đủ sáu quả là đầy một rổ. Sáu chia sáu bằng một!"
+   ],
+   "t1.l9": [
+    "deo",
+    "Dẻo",
+    "Tớ nằm nghiêng làm cầu trượt nhé, cho trứng xuống êm hơn!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Quả trứng đầu tiên lăn qua ngực Dẻo, qua bụng Dẻo, rồi lọt vào… rốn Dẻo."
+   ],
+   "t2.l2": [
+    "deo",
+    "Dẻo",
+    "Hi hi hi! Đừng xoay trong đấy! Tớ rung mất!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo rung một cái, trứng nảy tung lên như bắp rang. Gió lại thổi ngang nữa chứ!"
+   ],
+   "t2.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn mười hai quả đang bay trên trời, mà một rổ chỉ có sáu ô thôi ạ!"
+   ],
+   "t2.l5": [
+    "com",
+    "Cốm",
+    "Đầy rổ này thì đổi ngay rổ khác nhé!"
+   ],
+   "t2.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Gió đổi chiều liên tục đấy! Bé nhìn bóng trứng dưới đất, đẩy rổ cho nhanh, hứng hết mười hai quả!"
+   ],
+   "t2.l7": [
+    "sao",
+    "Sao Ước",
+    "Mười hai chia sáu bằng hai. Hai rổ đầy ắp, không vỡ quả nào!"
+   ],
+   "t2.l8": [
+    "ba",
+    "Ba",
+    "Giỏi quá! Mang hết vào xưởng gỗ, Ba có lồng ấp. Trứng này sắp nở rồi đấy."
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Ai cũng ôm một rổ mà chạy. Riêng Vua bị gió đẩy, lăn lông lốc, lẫn luôn vào đám trứng."
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Trong xưởng ấm áp, mưa gõ ầm ầm trên mái. Cốm xếp trứng vào hộp, mỗi hộp sáu ô."
+   ],
+   "t3.l2": [
+    "com",
+    "Cốm",
+    "Sáu quả, thêm mười hai quả, là mười tám quả. Mấy hộp thì vừa nhỉ?"
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Bé kéo cần, chọn đúng số hộp cho mười tám quả trứng nhé!"
+   ],
+   "t3.l4": [
+    "sao",
+    "Sao Ước",
+    "Mười tám chia sáu bằng ba. Ba hộp đầy khít!"
+   ],
+   "t3.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Đầy khít rồi. Vậy hai quả trên bàn kia ở đâu ra ạ?"
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Một quả to đùng, đội vương miện. Một quả nhỏ hơn, đứng im thin thít."
+   ],
+   "t3.l7": [
+    "com",
+    "Cốm",
+    "Quả trứng đội vương miện ơi, sao trứng lại có hai cái chân?"
+   ],
+   "t3.l8": [
+    "deoem",
+    "Dẻo em",
+    "Ta… ta là trứng thật mà! Cục ta cục tác!"
+   ],
+   "t3.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Cục tác là gà. Trứng thì không biết nói. Mời Vua xuống!"
+   ],
+   "t3.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Hắt xì! Vua giật mình, vì… không phải Vua vừa hắt xì."
+   ],
+   "t3.l11": [
+    "deo",
+    "Dẻo",
+    "Không phải tớ. Không phải Cốm. Vậy là… quả trứng thừa biết hắt xì à?"
+   ],
+   "t3.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Quả trứng lạ có hai sợi tóc xoăn thò ra ngoài vỏ. Cả nhà ghé lại gần, gần nữa, gần nữa…"
+   ],
+   "t3.l13": [
+    "ke",
+    "Dẫn truyện",
+    "Hắt xì! Quả trứng mọc ra hai cái chân, chạy vèo ra khỏi cửa!"
+   ],
+   "t4.l1": [
+    "ba",
+    "Ba",
+    "Bão tan rồi, ra xem nào. Đi ủng vào nhé, đường trơn lắm đấy!"
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vết chân bé xíu dẫn vào rừng chuối, rồi mất hút. Trên cành chuối lại treo toàn… ủng tí hon."
+   ],
+   "t4.l3": [
+    "deo",
+    "Dẻo",
+    "Ủng của ai mà bé thế? Tớ xỏ một ngón tay còn chật."
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Dưới tàu lá, đàn kiến đứng run, chân trần cả lũ. Kiến anh cả mếu máo: Gió cuỗm hết ủng rồi!"
+   ],
+   "t4.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Kiến có sáu chân. Phải đủ sáu chiếc ủng thì một bạn mới đi được."
+   ],
+   "t4.l6": [
+    "deoem",
+    "Dẻo em",
+    "Ủng nào cũng là của… à thôi! Ủng của kiến thì trả kiến!"
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng!"
+   ],
+   "t4.l8": [
+    "sao",
+    "Sao Ước",
+    "Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi!"
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu."
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!"
+   ],
+   "t5.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!"
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Hả? Không phải! Ta là Vua, ta không phải mẹ!"
+   ],
+   "t5.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vua bảo trứng nào cũng là của Vua mà. Trứng nở ra gà, thì gà cũng của Vua ạ."
+   ],
+   "t5.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Vua chạy quanh bàn. Sáu chú gà chạy theo quanh bàn, vừa chạy vừa gọi mẹ."
+   ],
+   "t5.l6": [
+    "ba",
+    "Ba",
+    "Chúng nó đói đấy. Ba mươi hạt thóc, chia cho sáu chú, mỗi chú năm hạt nhé, mẹ gà!"
+   ],
+   "t5.l7": [
+    "deoem",
+    "Dẻo em",
+    "Xếp hàng nào… Ơ, nó ngủ trên bụng ta rồi. Suỵt! Cấm ai nói to!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Ngoài hiên có một cái vỏ trứng rỗng, vẫn còn ấm. Trong vỏ sót lại đúng một sợi tóc xoăn."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Có mười ba quả trứng, mỗi hộp sáu ô. Xếp đầy hai hộp thì sao?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa một quả"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vừa hết"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Thiếu một quả"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Hai hộp đựng được mười hai quả."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa một! Coi chừng nó hắt xì đấy."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Kiến có sáu chân. Có mười tám chiếc ủng thì mấy bạn kiến đủ ủng đi?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ba bạn"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Mười tám bạn"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu bạn"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mỗi bạn kiến cần sáu chiếc cơ."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba bạn! Rầm rập, rầm rập!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi sáu chia sáu bằng mấy? 36 : 6 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "5"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "30"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu nhân với chính nó đấy."
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu! Đúng sáu ô, đầy một rổ."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vì sao gà con chạy theo Vua gọi mẹ?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vì mới nở đã thấy Vua"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vì Vua biết đẻ trứng"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vì Vua có cánh"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Lúc chui ra khỏi vỏ, gà con nhìn thấy ai?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Vua thành mẹ gà mất rồi."
+   ]
+  }
+ },
+ "cd07": {
+  "moi": true,
+  "ten": "Nhật ký Trại Sinh Tồn",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l9.phepTinh": "14 : 7 = ?",
+   "t2.l10.phepTinh": "14 : 7 = 2",
+   "t3.l3.phepTinh": "21 : 7 = ?",
+   "t3.l4.phepTinh": "21 : 7 = 3",
+   "t3.l9.phepTinh": "42 : 7 = ?",
+   "t3.l10.phepTinh": "42 : 7 = 6",
+   "t5.l3.phepTinh": "28 : 7 = 4",
+   "t5.l4.phepTinh": "7 : 7 = 1"
+  },
+  "chu": {
+   "t1.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Nhật ký Trại Sinh Tồn. Ngày đầu tiên: lều gãy cột. Anh Dẻo đứng vào làm cột lều."
+   ],
+   "t1.l2": [
+    "deo",
+    "Dẻo",
+    "Có cột đây! Cả nhà cứ dựa thoải mái!"
+   ],
+   "t1.l3": [
+    "deoem",
+    "Dẻo em",
+    "Anh giúp một tuần thôi nhé. Vua hứa đấy!"
+   ],
+   "t1.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Rồi trời mưa. Rồi trời nắng. Rồi lại mưa. Bây giờ là… ngày bao nhiêu rồi nhỉ?"
+   ],
+   "t1.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Cột lều vẫn đứng đó, mắt nhắm tịt. Trên đầu nó mọc hai cây nấm và một cái tổ chim."
+   ],
+   "t1.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Khò… khòòò! Bác gấu ở hang bên cạnh sang gõ lều: Làm ơn ngáy nhỏ thôi, cả rừng mất ngủ!"
+   ],
+   "t1.l7": [
+    "com",
+    "Cốm",
+    "Vua ơi, em hứa một tuần. Đã hết tuần chưa em?"
+   ],
+   "t1.l8": [
+    "deoem",
+    "Dẻo em",
+    "Mới tuần đầu mà chị! Luật trại của ta: cứ hết Chủ nhật là đếm lại từ đầu!"
+   ],
+   "t1.l9": [
+    "op",
+    "DJ Ộp",
+    "Ộp! Thảo nào! Sáng thứ hai nào trưởng trại tớ cũng phải làm lễ khai mạc!"
+   ],
+   "t1.l10": [
+    "com",
+    "Cốm",
+    "Mở nhật ký ra xem là biết. Ngày nào Bé Dẻo chẳng ghi."
+   ],
+   "t1.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em ghi đủ cả. Nhưng mưa… đọc trước em mất rồi."
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Bé Dẻo treo cuốn nhật ký lên dây phơi. Chữ nhòe hết, ngoằn ngoèo như giun."
+   ],
+   "t2.l2": [
+    "op",
+    "DJ Ộp",
+    "Chỗ này còn đọc được: Hôm nay cả trại ăn… dép? À, ăn dứa!"
+   ],
+   "t2.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn chỗ này: Cả trại nhảy xuống… nồi? À, xuống suối."
+   ],
+   "t2.l4": [
+    "deoem",
+    "Dẻo em",
+    "Thấy chưa, nhòe rồi! Không ai biết là bao nhiêu ngày đâu. Hì hì!"
+   ],
+   "t2.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Nhưng mỗi sáng em gạch thêm một vạch bút chì. Bút chì thì không sợ nước."
+   ],
+   "t2.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nuốt nước bọt cái ực."
+   ],
+   "t2.l7": [
+    "com",
+    "Cốm",
+    "Cứ bảy vạch là một tuần. Mình xé một tờ lịch tuần, bớt đi bảy vạch."
+   ],
+   "t2.l8": [
+    "op",
+    "DJ Ộp",
+    "Thử với Mơ trước nhé! Mơ bảo vừa chợp mắt một tí, mà sổ ghi mười bốn vạch."
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé vuốt để xé tờ lịch tuần, mỗi tờ bớt bảy vạch, tới khi hết mười bốn vạch!"
+   ],
+   "t2.l10": [
+    "op",
+    "DJ Ộp",
+    "Hai tờ! Mười bốn chia bảy bằng hai. Mơ chợp mắt những hai tuần!"
+   ],
+   "t2.l11": [
+    "mo",
+    "Mơ",
+    "Oáp… Hai tuần rồi á? Thảo nào tớ thấy… hơi đỡ buồn ngủ… khò…"
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tới lượt cột lều. Cốm mở trang của Dẻo: hai mươi mốt vạch, thẳng tắp."
+   ],
+   "t3.l2": [
+    "deoem",
+    "Dẻo em",
+    "Hai mươi mốt ngày thì… chắc cũng gần bằng một tuần thôi mà!"
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xé lịch tiếp nhé! Mỗi tờ một tuần, xé cho hết hai mươi mốt vạch!"
+   ],
+   "t3.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Hai mươi mốt chia bảy bằng ba. Vua hứa một tuần, hóa ra ba tuần!"
+   ],
+   "t3.l5": [
+    "deoem",
+    "Dẻo em",
+    "Ba tuần thì… cũng ngắn, nhỉ?"
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Gió lật trang giấy. Mặt sau… cũng kín vạch!"
+   ],
+   "t3.l7": [
+    "op",
+    "DJ Ộp",
+    "Ộp ộp! Cả hai mặt là bốn mươi hai vạch! Lần này phải xé từ đầu!"
+   ],
+   "t3.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Từ phía lều, tiếng ngáy vọng tới. Cứ mỗi tiếng khò, lá trên cây lại rụng một chiếc."
+   ],
+   "t3.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xé lịch tuần, bớt dần bảy vạch, tới khi không còn vạch nào nhé!"
+   ],
+   "t3.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bốn mươi hai chia bảy bằng sáu. Sáu tờ, sáu tuần, không sai một vạch."
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nhìn sáu tờ lịch dưới chân. Rồi Vua nhìn về phía lều. Vua không cười nữa."
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Vua rón rén tới bên cột lều, phủi lá khô, gỡ hai cây nấm, rồi lay lay ngón chân anh."
+   ],
+   "t4.l2": [
+    "deoem",
+    "Dẻo em",
+    "Anh ơi… Em hứa một tuần, mà để anh đứng tận sáu tuần. Em xin lỗi anh."
+   ],
+   "t4.l3": [
+    "deo",
+    "Dẻo",
+    "Hả? Sáng rồi à? Anh vừa ngủ một giấc ngon tuyệt!"
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo vươn vai một cái. Rắc! Rắc! Phụp! Cả cái lều đổ ập xuống đầu mọi người."
+   ],
+   "t4.l5": [
+    "op",
+    "DJ Ộp",
+    "Ộp? Ai vừa tắt mặt trời đi thế?"
+   ],
+   "t4.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Cho công bằng, Vua nợ anh Dẻo sáu tuần làm cột. Bắt đầu từ tối nay ạ."
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nhỏ xíu giơ hai tay lên trời, đứng thật thẳng, đầu gối run run."
+   ],
+   "t4.l8": [
+    "deo",
+    "Dẻo",
+    "Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho."
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò."
+   ],
+   "t5.l2": [
+    "mo",
+    "Mơ",
+    "Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…"
+   ],
+   "t5.l3": [
+    "com",
+    "Cốm",
+    "Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé!"
+   ],
+   "t5.l4": [
+    "op",
+    "DJ Ộp",
+    "Từ nay cứ đủ bảy ngày là sang tuần mới, cấm đếm lại! Bảy chia bảy bằng một!"
+   ],
+   "t5.l5": [
+    "deoem",
+    "Dẻo em",
+    "Yên tâm! Ta là cột lều khỏe nhất… khỏe nhất… khì… khì…"
+   ],
+   "t5.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Cột lều tí hon ngủ mất rồi, ngáy bé như muỗi kêu. Cái lều từ từ xẹp xuống theo."
+   ],
+   "t5.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Nhật ký, tối cuối cùng: Vua làm cột được năm phút. Nhưng là năm phút rất cố gắng."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Sáng ra, dưới dòng ấy có thêm một dòng chữ li ti, không ai nhận là của mình: Vui quá. Ước gì được chơi cùng."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mơ ngủ ba mươi lăm ngày liền. Thế là mấy tuần?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Năm tuần"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy tuần"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi lăm tuần"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Cứ bảy ngày xé một tờ lịch tuần."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Năm tuần! Dậy đánh răng đi Mơ ơi!"
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Có mười bốn vạch, bớt đi một tuần thì còn mấy vạch?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy vạch"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Mười ba vạch"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười bốn vạch"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Một tuần là bảy vạch, không phải một vạch đâu."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Còn bảy vạch, là đúng một tuần nữa!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Năm mươi sáu chia bảy bằng mấy? 56 : 7 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "8"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "49"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy nhân mấy thì bằng năm mươi sáu?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Tám tuần! Trại này cắm lâu thật."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vì sao Bé Dẻo vẫn biết Dẻo đứng mấy ngày?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Nhờ vạch bút chì mỗi sáng"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Nhờ bác gấu kể lại"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Nhờ đếm nấm trên đầu"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chữ nhòe hết, nhưng có thứ không sợ nước."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Mỗi ngày một vạch, không cãi vào đâu được."
+   ]
+  }
+ },
+ "cd08": {
+  "moi": true,
+  "ten": "Tiệm Giặt Tám Tay",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l7.phepTinh": "8 : 8 = ?",
+   "t2.l8.phepTinh": "8 : 8 = 1",
+   "t3.l5.phepTinh": "16 : 8 = ?",
+   "t3.l6.phepTinh": "16 : 8 = 2",
+   "t3.l8.phepTinh": "24 : 8 = ?",
+   "t3.l9.phepTinh": "24 : 8 = 3",
+   "t4.l2.phepTinh": "32 : 8 = 4",
+   "t4.l12.phepTinh": "40 : 8 = 5"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Trong tiệm giặt, đống quần áo bẩn tự đứng dậy. Nó đi ba bước, rồi chìa ra một bàn tay."
+   ],
+   "t1.l2": [
+    "khoai",
+    "Khoai",
+    "Á! Tớ còn chưa giặt mà quần áo đã sống dậy rồi!"
+   ],
+   "t1.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Đống đồ rũ một cái. Thò ra một cái vương miện, trên vương miện vắt chiếc tất hôi."
+   ],
+   "t1.l4": [
+    "deoem",
+    "Dẻo em",
+    "Ta đây! Hôm nay ta vui, nên ai gặp ta cũng phải bắt tay!"
+   ],
+   "t1.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bắt tay thì được. Nhưng sao tay Vua dính thế ạ?"
+   ],
+   "t1.l6": [
+    "deoem",
+    "Dẻo em",
+    "Mật ong đấy. Ta vừa ăn sáng xong!"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Cửa mở. Khách mới là Tuộc, bạn bạch tuộc con, mang theo tám chiếc găng cần giặt."
+   ],
+   "t1.l8": [
+    "khoai",
+    "Khoai",
+    "Tuộc ơi, đừng có bắt…"
+   ],
+   "t1.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Muộn rồi! Tuộc lễ phép chìa ra cả tám tay. Bắt, bắt, bắt, bắt, bắt, bắt, bắt, bắt!"
+   ],
+   "t1.l10": [
+    "deoem",
+    "Dẻo em",
+    "Dính rồi! Tay này là tay ta hay tay Tuộc thế?"
+   ],
+   "t1.l11": [
+    "deo",
+    "Dẻo",
+    "Có Dẻo đây! Để anh gỡ cho, dễ ợt!"
+   ],
+   "t1.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo luồn tay lên, vòng xuống, rồi kéo. Thít! Tay Dẻo với tám tay Tuộc thành một cái nơ khổng lồ."
+   ],
+   "t1.l13": [
+    "bedeo",
+    "Bé Dẻo",
+    "Đẹp quá. Thế gỡ ra kiểu gì ạ?"
+   ],
+   "t2.l1": [
+    "mit",
+    "Mít",
+    "Máy Phun Bọt của Mít đây! Tớ tự chế đấy. Chạy tốt lắm, hôm qua mới bung nắp có một lần!"
+   ],
+   "t2.l2": [
+    "khoai",
+    "Khoai",
+    "Bôi bọt cho trơn là nút tự tuột. Nhưng cả tám tay phải trơn như nhau cơ!"
+   ],
+   "t2.l3": [
+    "com",
+    "Cốm",
+    "Khoan, chị hỏi một…"
+   ],
+   "t2.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Ùng ục! Máy chạy ầm ầm, chẳng ai nghe thấy gì. Cốm đành chỉ tay: bọt chỉ ra có một vòi!"
+   ],
+   "t2.l5": [
+    "deo",
+    "Dẻo",
+    "Ối! Tay này trơn, bảy tay kia lại thít vào! Tớ sắp thành cái quẩy rồi!"
+   ],
+   "t2.l6": [
+    "mit",
+    "Mít",
+    "Ống có ba tầng, gặp ngã nào cũng phải rẽ đôi: một thành hai, hai thành bốn, bốn thành tám!"
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé gạt từng cái van, tầng một, tầng hai, tầng ba, cho tám cốc bọt ra đủ tám vòi nhé!"
+   ],
+   "t2.l8": [
+    "mit",
+    "Mít",
+    "Tám chia tám bằng một. Mỗi tay được một cốc, đều tăm tắp!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Cái nơ nhúc nhích… xoay được nửa vòng… rồi đứng im. Chưa đủ trơn!"
+   ],
+   "t3.l1": [
+    "khoai",
+    "Khoai",
+    "Mười sáu cốc! Tớ đổ gấp đôi nhé!"
+   ],
+   "t3.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Tầng một, mỗi bên tám cốc. Tầng hai, mỗi ống bốn cốc. Tầng ba thì… ơ, tắc rồi!"
+   ],
+   "t3.l3": [
+    "deoem",
+    "Dẻo em",
+    "Không phải tại ta! Ta chỉ… ngồi nhờ lên cái ống một tí thôi."
+   ],
+   "t3.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vua ngồi đúng chỗ rẽ rồi. Cái ống này bị tắc mông ạ!"
+   ],
+   "t3.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Bé kéo Vua ra khỏi ống, rồi gạt van ba tầng cho mười sáu cốc chia đều tám tay!"
+   ],
+   "t3.l6": [
+    "mit",
+    "Mít",
+    "Mười sáu chia tám bằng hai! Tuột được bốn tay rồi, thêm nữa đi!"
+   ],
+   "t3.l7": [
+    "com",
+    "Cốm",
+    "Chia đôi, chia đôi, lại chia đôi. Ba lần chia đôi chính là chia cho tám đấy!"
+   ],
+   "t3.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Vua vặn vòi hết cỡ. Hai mươi tư cốc cùng đổ xuống! Bé gạt van thật nhanh nhé!"
+   ],
+   "t3.l9": [
+    "mit",
+    "Mít",
+    "Mười hai… sáu… ba! Hai mươi tư chia tám bằng ba!"
+   ],
+   "t3.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Bụp! Cái nơ bung ra! Ai cũng ngã phịch xuống, trượt vèo vèo trên sàn như chim cánh cụt."
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Bọt dâng gần tới trần. Khoai ngồi trong cái chậu trôi ngang qua, tay vẫn cầm cái bánh."
+   ],
+   "t3.l12": [
+    "khoai",
+    "Khoai",
+    "Tiệm tớ… sạch chưa từng thấy!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Đồ giặt xong đem ra bãi biển phơi. Nắng to, gió lộng, dây phơi dài tít tắp."
+   ],
+   "t4.l2": [
+    "com",
+    "Cốm",
+    "Ba mươi hai cái kẹp, tám chiếc găng. Mỗi chiếc bốn cái kẹp là gió chịu thua!"
+   ],
+   "t4.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn tất, em xếp thành từng đôi rồi. Sao vẫn thừa ra một chiếc nhỉ?"
+   ],
+   "t4.l4": [
+    "khoai",
+    "Khoai",
+    "Tiệm nào mà chẳng thừa một chiếc tất. Từ xưa tới nay vẫn thế!"
+   ],
+   "t4.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà vừa quay đi, chiếc tất thừa đã lạch bạch đi mất, khuất sau đụn cát."
+   ],
+   "t4.l6": [
+    "deoem",
+    "Dẻo em",
+    "Tất biết đi là chuyện thường. Sáng nay ta làm cả đống đồ biết đi cơ mà!"
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Tới lúc Tuộc về. Tuộc cảm động quá, lại chìa ra cả tám tay chào Vua."
+   ],
+   "t4.l8": [
+    "deoem",
+    "Dẻo em",
+    "Thôi thôi thôi! Từ giờ chỉ được… vẫy tay chào từ xa!"
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Tuộc vẫy cả tám tay một lúc. Gió nổi lên, thổi Vua ngã ngửa ra cát."
+   ],
+   "t4.l10": [
+    "deo",
+    "Dẻo",
+    "Để tớ quay cái dây phơi cho mau khô nhé! Một vòng, hai vòng… ơ kìa?"
+   ],
+   "t4.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Tay Dẻo xoắn vào dây phơi, thắt thành cái nơ còn đẹp hơn lúc nãy!"
+   ],
+   "t4.l12": [
+    "mit",
+    "Mít",
+    "Bốn mươi cốc bọt đây! Bốn mươi chia tám bằng năm, mỗi vòi năm cốc! Ai gọi máy của Mít nào?"
+   ],
+   "t4.l13": [
+    "deo",
+    "Dẻo",
+    "Đừng gỡ vội! Gió mát quá, cho tớ phơi thêm một lúc."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Thế là chiều hôm ấy trên dây có tám chiếc găng, một dãy tất, và một bạn Dẻo đang ngủ khì."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười sáu cốc bọt, chia đôi một lần thì mỗi bên mấy cốc?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Tám cốc"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Hai cốc"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười sáu cốc"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mới chia đôi một lần thôi nhé, chưa đủ ba lần."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Tám cốc! Chia đôi hai lần nữa là còn hai."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Muốn chia cho tám thì chia đôi mấy lần liền?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lần"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Tám lần"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Hai lần"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Một thành hai, hai thành bốn, bốn thành tám."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lần! Bé gạt van giỏi hơn cả Mít."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn mươi tám chia tám bằng mấy? 48 : 8 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "40"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia đôi dần xem: hai mươi tư, mười hai, rồi tới…"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu! Tuộc giơ cả tám tay khen bé."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy tay có bọt, một tay khô thì cái nơ thế nào?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn thít ở tay khô"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Tuột ra ngay"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Biến mất"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Tám tay phải trơn như nhau cơ mà."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi, thiếu một tay cũng chưa xong!"
+   ]
+  }
+ },
+ "cd09": {
+  "moi": true,
+  "ten": "Chìa Khóa Tí Hon",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t3.l2.phepTinh": "81 : 9 = 9",
+   "t3.l3.phepTinh": "18 : 9 = 2",
+   "t3.l4.phepTinh": "1 + 8 = 9",
+   "t3.l7.phepTinh": "? : 9 = 3",
+   "t3.l8.phepTinh": "27 : 9 = 3",
+   "t3.l9.phepTinh": "? : 9 = 4",
+   "t3.l10.phepTinh": "36 : 9 = 4",
+   "t4.l3.phepTinh": "? : 9 = 5",
+   "t4.l4.phepTinh": "45 : 9 = 5"
+  },
+  "chu": {
+   "t1.l1": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Tin vui: cả nhà đã vào trong tháp đồng hồ. Tin buồn: cửa vừa sập."
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Ai cũng quay lại nhìn Vua. Vua đang cầm cái tay nắm cửa… mà không có cửa."
+   ],
+   "t1.l3": [
+    "deoem",
+    "Dẻo em",
+    "Nó tự rời ra đấy! Ta chỉ kéo có… chín cái thôi mà!"
+   ],
+   "t1.l4": [
+    "besao",
+    "Bé Sao",
+    "Đừng lo! Tớ là Bé Sao, tớ giữ đèn ở đây. Phải tìm đúng cửa thật mới ra được."
+   ],
+   "t1.l5": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Có bảng chỉ đường: Cửa thật mang số chia hết cho…"
+   ],
+   "t1.l6": [
+    "deoem",
+    "Dẻo em",
+    "Để ta đọc! Ở đây Vua đọc số, cấm ai sửa!"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Cái bảng treo lỏng, đang xoay tít. Nó dừng lại, và số chín thì… lộn ngược."
+   ],
+   "t1.l8": [
+    "deoem",
+    "Dẻo em",
+    "Số sáu! Cửa thật chia hết cho sáu!"
+   ],
+   "t1.l9": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Nhưng cái bảng đang…"
+   ],
+   "t1.l10": [
+    "deoem",
+    "Dẻo em",
+    "Cấm sửa!"
+   ],
+   "t1.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Robot Bin ngậm miệng lại. Chỉ có cái đèn trên đầu cứ nhấp nháy, đủ chín cái."
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Hành lang dài hun hút, toàn cửa là cửa. Vua chạy tới cửa mười hai, mở đánh xoạch!"
+   ],
+   "t2.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Trong đó là cái tủ tối om. Một cái chổi thò đầu ra: Chào cậu!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Rầm! Vua chạy sang cửa hai mươi tư. Cái chổi lại thò ra: Lại là cậu à?"
+   ],
+   "t2.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Vua mở nốt cửa ba mươi. Cái chổi thở dài: Thôi, vào hẳn đây uống trà đi."
+   ],
+   "t2.l5": [
+    "deoem",
+    "Dẻo em",
+    "Sao chỗ nào cũng có chổi? Cái tháp này hỏng rồi!"
+   ],
+   "t2.l6": [
+    "com",
+    "Cốm",
+    "Chị mang cái bảng theo đây. Vua đọc lại một lần xem?"
+   ],
+   "t2.l7": [
+    "deoem",
+    "Dẻo em",
+    "Ta đọc đúng rồi mà! Nhưng mà… lỡ sai thì… ngượng lắm chị ạ."
+   ],
+   "t2.l8": [
+    "deo",
+    "Dẻo",
+    "Vậy thì không ai sửa số cả. Anh chỉ sửa… cái đầu em thôi!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo ôm hai chân Vua, nhẹ nhàng dốc ngược Vua lên."
+   ],
+   "t2.l10": [
+    "deoem",
+    "Dẻo em",
+    "Ơ! Số chín! Rõ ràng là số chín! Ai vừa lật cái tháp thế?"
+   ],
+   "t2.l11": [
+    "besao",
+    "Bé Sao",
+    "Số chín thì có mẹo! Cộng hai chữ số lại, được chín thì chia hết cho chín."
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Từ lúc ấy Vua đi bằng tay, chân chổng lên trời, để đọc cho chuẩn."
+   ],
+   "t3.l2": [
+    "deoem",
+    "Dẻo em",
+    "Cửa này số tám mươi mốt!"
+   ],
+   "t3.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em đứng xuôi thì lại thấy mười tám ạ."
+   ],
+   "t3.l4": [
+    "besao",
+    "Bé Sao",
+    "Cả hai đều được! Một cộng tám là chín, mà tám cộng một cũng là chín!"
+   ],
+   "t3.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Cửa thật đây rồi! Nhưng trên cửa có ba ổ khóa tròn, ổ nào cũng bị mất số."
+   ],
+   "t3.l6": [
+    "besao",
+    "Bé Sao",
+    "Ổ thứ nhất còn số hai đứng trước. Số nào cộng với hai thì được chín?"
+   ],
+   "t3.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xoay vòng số bằng ngón tay, tới đúng số ấy thì khóa kêu tách nhé!"
+   ],
+   "t3.l8": [
+    "bin",
+    "Robot Bin",
+    "Tách! Hai mươi bảy chia chín bằng ba. Bíp bíp bíp!"
+   ],
+   "t3.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Ổ thứ hai còn số ba đứng trước. Bé xoay tiếp nào!"
+   ],
+   "t3.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Ba với sáu là chín. Ba mươi sáu chia chín bằng bốn!"
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ghé mắt nhìn vào lỗ khóa cuối cùng. Từ bên kia, một con mắt tròn xoe… nhìn lại Vua!"
+   ],
+   "t3.l12": [
+    "deoem",
+    "Dẻo em",
+    "Áaa! Cái khóa nó nhìn trộm ta!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Cốm ghé vào xem, thì lỗ khóa lại tối om như thường."
+   ],
+   "t4.l2": [
+    "com",
+    "Cốm",
+    "Ổ này mất cả hai số, chỉ còn mẩu giấy: Tôi chia cho chín thì được năm."
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Bé xoay cả hai vòng số, tìm ra số bí mật ấy nhé!"
+   ],
+   "t4.l4": [
+    "besao",
+    "Bé Sao",
+    "Bốn với năm là chín. Bốn mươi lăm chia chín bằng năm!"
+   ],
+   "t4.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Tách! Cửa mở ra… một cái cửa nữa, bé tí, cao chưa tới bụng Cốm."
+   ],
+   "t4.l6": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Cửa này chỉ bạn nào tí hon mới chui lọt. Đang quét… Vua Tí Hon!"
+   ],
+   "t4.l7": [
+    "deoem",
+    "Dẻo em",
+    "Một mình ta á? Bên trong có… chổi không?"
+   ],
+   "t4.l8": [
+    "deo",
+    "Dẻo",
+    "Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!"
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng."
+   ],
+   "t4.l10": [
+    "deoem",
+    "Dẻo em",
+    "Chìa khóa tí hon! Nó đúng là cỡ của ta!"
+   ],
+   "t5.l1": [
+    "besao",
+    "Bé Sao",
+    "Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!"
+   ],
+   "t5.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác."
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé."
+   ],
+   "t5.l4": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Nhắc khẽ: vương miện của Vua đang đội ở chân."
+   ],
+   "t5.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Cổng tháp từ từ mở. Nắng chiều ùa vào, vàng rực cả sàn."
+   ],
+   "t5.l6": [
+    "com",
+    "Cốm",
+    "Ơ, có ai đứng chờ mình ngoài kia thế nhỉ?"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Cái chổi đang quét sân, ngẩng lên: Lối ra à? Tôi đi ra đi vào suốt. Sao không ai hỏi tôi?"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Cửa nào là cửa thật, số chia hết cho chín?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "54"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "46"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "19"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Cộng hai chữ số lại, xem số nào được chín."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Năm với bốn là chín! Cửa mở rồi."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Số chín lộn ngược thì trông giống số nào?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Số sáu"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Số tám"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Số không"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Thử nghiêng đầu như Vua đi bằng tay xem!"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Số sáu! Vì thế Vua mới gặp cái chổi hoài."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu mươi ba chia chín bằng mấy? 63 : 9 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "9"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chín nhân mấy thì bằng sáu mươi ba?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy! Tách một cái là mở."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Ổ khóa còn số bảy đứng trước. Số nào đi cùng để chia hết cho chín?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Số hai"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Số chín"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Số bảy"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy cộng mấy thì được chín?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Số hai! Bảy mươi hai chia chín bằng tám đấy."
+   ]
+  }
+ },
+ "cd10": {
+  "moi": true,
+  "ten": "Tàu Mười Lên Mặt Trăng",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l7.phepTinh": "80 : 10 = ?",
+   "t2.l8.phepTinh": "80 : 10 = 8",
+   "t3.l6.phepTinh": "100 : 10 = ?",
+   "t3.l7.phepTinh": "100 : 10 = 10",
+   "t3.l8.phepTinh": "50 : 10 = 5",
+   "t4.l9.phepTinh": "90 : 10 = 9",
+   "t5.l4.phepTinh": "30 : 10 = 3"
+  },
+  "chu": {
+   "t1.l1": [
+    "dau",
+    "Đậu",
+    "Mười! Chín! Tám! Bảy! Sáu! Năm!"
+   ],
+   "t1.l2": [
+    "en",
+    "Én",
+    "Đậu ơi, đếm chậm thôi! Tớ chưa cài xong dây an toàn!"
+   ],
+   "t1.l3": [
+    "dau",
+    "Đậu",
+    "Bốn ba hai một, bay! Vèo!"
+   ],
+   "t1.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Tàu Mười phóng vọt lên. Má ai cũng bẹp ra sau. Riêng má Dẻo dài tới tận đuôi tàu."
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Ta là cơ trưởng! Nút nào to nhất là của ta!"
+   ],
+   "t1.l6": [
+    "com",
+    "Cốm",
+    "Vua đừng bấm vội, để chị đọc cái nhãn đã…"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bụp! Cái nút đỏ to nhất đã lún xuống. Cả tàu nghe một tiếng: ục ục… xoáááy!"
+   ],
+   "t1.l8": [
+    "deo",
+    "Dẻo",
+    "Ai xả bồn cầu đấy? Tớ đang rửa tay, nó hút mất cái khăn rồi!"
+   ],
+   "t1.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Nút to nhất trên tàu là nút xả nước nhà vệ sinh. Chúc mừng cơ trưởng ạ."
+   ],
+   "t1.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Nước bắn vào công tắc trọng lực. Tách! Mọi thứ nhẹ bẫng, từ từ bay lên."
+   ],
+   "t1.l11": [
+    "deoem",
+    "Dẻo em",
+    "Ta bay rồi! Ta bay… Ơ, ta lộn rồi! Trần nhà ở dưới chân ta!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Trong khoang hàng, thùng bay, hộp bay. Chữ số trên nhãn cũng tróc ra, lượn vòng như ruồi."
+   ],
+   "t2.l2": [
+    "en",
+    "Én",
+    "Đây là kẹo mang tặng chú Cuội. Phải đóng hộp mười viên thì hạ cánh mới không đổ."
+   ],
+   "t2.l3": [
+    "dau",
+    "Đậu",
+    "Thùng này ghi tám viên thôi à? Lúc nãy còn tám mươi cơ mà!"
+   ],
+   "t2.l4": [
+    "com",
+    "Cốm",
+    "Số không bay mất rồi! Tám mươi viên, mỗi hộp mười viên, thì cần… đúng tám hộp!"
+   ],
+   "t2.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bỏ số không ở cuối đi là ra số hộp. Cái nhãn tự làm toán hộ mình ạ!"
+   ],
+   "t2.l6": [
+    "en",
+    "Én",
+    "Nhưng phải dán lại, không thì chú Cuội tưởng chỉ có tám viên, chú dỗi mất!"
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Số không đang lượn quanh đầu Dẻo. Bé chạm thật nhanh, bắt nó về dán vào nhãn nhé!"
+   ],
+   "t2.l8": [
+    "dau",
+    "Đậu",
+    "Bắt được rồi! Tám mươi chia mười bằng tám! Vèo, đóng đủ tám hộp!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo xòe bàn tay thành cái vợt, vợt kẹo lia lịa. Vợt được cả một chiếc dép của Vua."
+   ],
+   "t3.l1": [
+    "en",
+    "Én",
+    "Tới thùng to nhất tàu: một trăm viên! Ơ, nó rơi mất cả hai số không!"
+   ],
+   "t3.l2": [
+    "deoem",
+    "Dẻo em",
+    "Khỏi cần tìm! Bỏ hết số không, còn số một. Một hộp là đủ, ta tính nhanh chưa?"
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà nhồi một trăm viên vào một cái hộp. Hộp phồng lên… phồng nữa… phồng nữa…"
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "BÙM! Kẹo tung khắp khoang. Kẹo dính đầy người Vua, lấp lánh như cây thông Noel."
+   ],
+   "t3.l5": [
+    "com",
+    "Cốm",
+    "Chia cho mười thì chỉ bỏ một số không thôi, Vua ơi!"
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Hai số không, mỗi số bay một góc. Bé bắt cả hai, dán lại vào nhãn thùng nhé!"
+   ],
+   "t3.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Một trăm chia mười bằng mười. Mười hộp thì kẹo mới có chỗ mà thở!"
+   ],
+   "t3.l8": [
+    "dau",
+    "Đậu",
+    "Còn năm mươi cái bánh quế, năm hộp, vèo, xong!"
+   ],
+   "t3.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn còn một số không lạc đường. Nó lượn một vòng, rồi đậu xuống đầu Vua."
+   ],
+   "t3.l10": [
+    "deoem",
+    "Dẻo em",
+    "Vương miện mới của ta! Tròn xoe, sáng bóng, lại còn biết bay!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tàu Mười đáp xuống Mặt Trăng, êm như đáp xuống gối."
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nhảy một cái. Cả nhà dỡ xong hàng, Vua mới rơi xuống."
+   ],
+   "t4.l3": [
+    "deo",
+    "Dẻo",
+    "Xem bước chân dài nhất vũ trụ này! Chân trước ở đây, còn chân sau… vẫn ở cửa tàu!"
+   ],
+   "t4.l4": [
+    "en",
+    "Én",
+    "Chú Cuội đi vắng rồi, mình để quà dưới gốc đa nhé."
+   ],
+   "t4.l5": [
+    "dau",
+    "Đậu",
+    "Nguy rồi! Đồng hồ báo còn chín phút nữa là tàu tự bay về!"
+   ],
+   "t4.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vô lí! Lúc nãy em nhìn, rõ ràng là chín mươi phút cơ mà."
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà nhìn cái đồng hồ. Rồi cả nhà nhìn lên đầu Vua."
+   ],
+   "t4.l8": [
+    "deoem",
+    "Dẻo em",
+    "Ơ… đây là vương miện của ta mà…"
+   ],
+   "t4.l9": [
+    "com",
+    "Cốm",
+    "Chín mươi mà mất số không thì chỉ còn chín. Mình mất gần hết giờ chơi đấy!"
+   ],
+   "t4.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Số không hoảng quá, bật khỏi đầu Vua, nảy tưng tưng! Bé đuổi theo bắt lấy, dán vào đồng hồ nhé!"
+   ],
+   "t4.l11": [
+    "deoem",
+    "Dẻo em",
+    "Trả đồng hồ này! Ta đội cái cũ thôi. Cái cũ không… nhảy lung tung."
+   ],
+   "t5.l1": [
+    "com",
+    "Cốm",
+    "Số không đứng một mình thì chẳng là gì. Đứng sau số chín, nó làm nên cả một buổi chơi!"
+   ],
+   "t5.l2": [
+    "deo",
+    "Dẻo",
+    "Giống Dẻo em nhỉ? Bé tí tẹo, mà đứng vào đâu là chỗ ấy có chuyện!"
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Ta coi đó là lời khen!"
+   ],
+   "t5.l4": [
+    "en",
+    "Én",
+    "Chú Cuội để lại ba mươi hạt đa tặng mình. Gói mười hạt một túi, được ba túi!"
+   ],
+   "t5.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Để em đếm vết chân ghi vào sổ. Mình có sáu bạn… Sao lại có bảy hàng vết chân?"
+   ],
+   "t5.l6": [
+    "dau",
+    "Đậu",
+    "Vèo… két! Hết giờ rồi, lên tàu thôi! Vua ngồi xa các nút ra nhé!"
+   ],
+   "t5.l7": [
+    "deoem",
+    "Dẻo em",
+    "Ta chỉ bấm cái nút bé nhất thôi mà!"
+   ],
+   "t5.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Tít. Nút bé nhất là nút… hát ru. Cả phi hành đoàn gục xuống, ngủ khò khò."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Hàng vết chân thứ bảy đi thẳng tới gốc đa… rồi quay ngoắt lại, cuống cuồng chạy về phía con tàu."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Thùng sáu mươi viên kẹo, mỗi hộp mười viên. Cần mấy hộp?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu hộp"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hộp"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Năm mươi hộp"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bỏ một số không ở cuối số sáu mươi xem."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu hộp! Nhanh như tên lửa."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Một trăm viên kẹo mà Vua chỉ lấy một hộp mười viên. Sai ở đâu?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Bỏ mất hai số không"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bỏ mất một số không"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Không sai gì cả"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia cho mười thì được bỏ mấy số không?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi, bỏ hai số là nổ hộp đấy!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy mươi chia mười bằng mấy? 70 : 10 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "10"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "60"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Số không ở cuối bay đi thì còn lại số nào?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy! Số không vẫy tay chào bé."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Nút to nhất trên Tàu Mười để làm gì?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Xả nước nhà vệ sinh"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Phóng tàu"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mở nhạc"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Lúc ấy Dẻo đang rửa tay ở đâu nhỉ?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Trước khi bấm nhớ đọc nhãn nhé."
+   ]
+  }
+ },
+ "cd11": {
+  "moi": true,
+  "ten": "Quái Vật Ăn Kẹo",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t1.l10.phepTinh": "8 : 2 = ?",
+   "t1.l11.phepTinh": "8 : 2 = 4",
+   "t2.l1.phepTinh": "10 : 2 = 5",
+   "t2.l7.phepTinh": "12 : 3 = ?",
+   "t2.l8.phepTinh": "12 : 3 = 4",
+   "t3.l2.phepTinh": "10 : 5 = 2",
+   "t3.l6.phepTinh": "12 : 4 = ?",
+   "t3.l7.phepTinh": "12 : 4 = 3",
+   "t3.l9.phepTinh": "2 : 2 = 1",
+   "t5.l6.phepTinh": "15 : 5 = 3"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Phụt! Mất điện. Cả nhà tối om như trong bụng cá voi."
+   ],
+   "t1.l2": [
+    "deo",
+    "Dẻo",
+    "Ai vừa giẫm vào chân tớ đấy?"
+   ],
+   "t1.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em. Chân anh dài từ cửa tới tận giường, em tránh sao nổi."
+   ],
+   "t1.l4": [
+    "deoem",
+    "Dẻo em",
+    "Ta… ta không sợ! Đêm nay quái vật cũng phải sợ Vua!"
+   ],
+   "t1.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nói câu ấy từ trong chăn, dưới gối, sau lưng con gấu bông."
+   ],
+   "t1.l6": [
+    "com",
+    "Cốm",
+    "Điểm danh nào! Ai có mặt thì lên tiếng."
+   ],
+   "t1.l7": [
+    "deo",
+    "Dẻo",
+    "Có Dẻo đây!"
+   ],
+   "t1.l8": [
+    "deoem",
+    "Dẻo em",
+    "Có… có Vua đây!"
+   ],
+   "t1.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Có em đây. Với chị Cốm nữa là bốn, đủ cả nhà."
+   ],
+   "t1.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Cốm tìm được cái đèn pin rồi! Bé rọi khắp phòng, tìm cho ra từng đôi mắt nhé!"
+   ],
+   "t1.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Tám con mắt, mỗi bạn hai mắt. Tám chia hai bằng bốn, đủ bốn bạn!"
+   ],
+   "t1.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Vòng sáng lướt qua gầm bàn. Ở đó… thêm hai con mắt nữa, chớp chớp!"
+   ],
+   "t2.l1": [
+    "com",
+    "Cốm",
+    "Mười con mắt thì phải là năm bạn. Mà nhà mình chỉ có bốn. Ai là bạn thứ năm?"
+   ],
+   "t2.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Lạch bạch, lạch bạch! Đôi mắt ấy chạy vụt ra vườn."
+   ],
+   "t2.l3": [
+    "deoem",
+    "Dẻo em",
+    "Nó sợ ta đấy! Nhưng mà… sao ta cũng đang chạy nhỉ?"
+   ],
+   "t2.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Ngoài vườn, bụi cây nào cũng đầy mắt. Mắt xanh, mắt vàng, mắt nào cũng lườm lườm."
+   ],
+   "t2.l5": [
+    "deo",
+    "Dẻo",
+    "Chào các bác quái vật! Các bác ăn cơm chưa ạ?"
+   ],
+   "t2.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Loại quái vật này có ba mắt. Phải đếm cẩn thận mới biết là mấy con."
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé rọi đèn vào bụi cây, cứ đủ ba con mắt là lộ ra một con quái vật!"
+   ],
+   "t2.l8": [
+    "com",
+    "Cốm",
+    "Mười hai chia ba bằng bốn. Bốn con quái vật… bằng giấy?"
+   ],
+   "t2.l9": [
+    "ot",
+    "Ớt",
+    "Úm ba la! Hù! Đèn lồng quái vật của tớ đấy!"
+   ],
+   "t2.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Vua trùm chăn, hù lại một tiếng. Ớt nhảy dựng lên, cái đuôi xù to như chổi."
+   ],
+   "t2.l11": [
+    "ot",
+    "Ớt",
+    "Tớ treo đèn để dọa kẻ trộm kẹo! Hễ tớ chia kẹo mà thừa một cái là cái ấy biến mất!"
+   ],
+   "t3.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Để em khám. Trên hũ kẹo có mười dấu ngón tay."
+   ],
+   "t3.l2": [
+    "com",
+    "Cốm",
+    "Mỗi bàn tay năm ngón. Mười chia năm bằng hai bàn tay!"
+   ],
+   "t3.l3": [
+    "deo",
+    "Dẻo",
+    "Kẻ trộm có hai tay… Tớ cũng có hai tay! Hay là tớ nhỉ?"
+   ],
+   "t3.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Dấu tay này bé xíu. Tay anh thì ôm hết cả cái hũ."
+   ],
+   "t3.l5": [
+    "ot",
+    "Ớt",
+    "Tớ nghi lũ mèo hàng xóm lắm. Dưới đất toàn vết chân kìa!"
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Mỗi con mèo có bốn chân. Bé rọi đèn tìm vết chân, xem mấy con mèo vừa đi qua nhé!"
+   ],
+   "t3.l7": [
+    "com",
+    "Cốm",
+    "Mười hai chia bốn bằng ba con mèo!"
+   ],
+   "t3.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Meo! Meo! Meo! Ba con mèo trên mái nhà quay mặt đi: Kẹo á? Bọn tôi chỉ ăn cá thôi."
+   ],
+   "t3.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Còn hai vết chân bé tí, đi về phía quầy kẹo. Hai vết là của một bạn thôi."
+   ],
+   "t4.l1": [
+    "deoem",
+    "Dẻo em",
+    "Quái vật sợ Vua! Ta đi đầu! Cả nhà… đi trước ta nhé!"
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Vua bước một bước. Trong bóng tối, ai đó cũng bước một bước."
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua giơ tay. Người ta giơ tay. Vua nghiêng đầu. Người ta cũng nghiêng đầu."
+   ],
+   "t4.l4": [
+    "deoem",
+    "Dẻo em",
+    "À, cái gương! Trông ta oai phết!"
+   ],
+   "t4.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Hắt xì! Cái gương… vừa hắt xì."
+   ],
+   "t4.l6": [
+    "deoem",
+    "Dẻo em",
+    "ÁÁÁ!"
+   ],
+   "t4.l7": [
+    "du",
+    "Bé Dư",
+    "ÁÁÁ!"
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Hai bạn cùng hét, cùng chạy, rồi cùng trốn vào đúng một chỗ: sau lưng Cốm!"
+   ],
+   "t4.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ló ra bên trái. Bạn kia ló ra bên phải. Cộp! Hai cái mũi đụng nhau."
+   ],
+   "t4.l10": [
+    "com",
+    "Cốm",
+    "Bé ơi, hạ đèn xuống nhé. Rọi nhẹ dưới đất thôi, kẻo bạn chói mắt."
+   ],
+   "t4.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Trong vòng sáng là một bạn bé tẹo, hai sợi tóc xoăn, ôm khư khư một chiếc tất."
+   ],
+   "t5.l1": [
+    "du",
+    "Bé Dư",
+    "Tớ… tớ là Dư. Chia xong mà thừa ra một, thì cái ấy là phần tớ."
+   ],
+   "t5.l2": [
+    "du",
+    "Bé Dư",
+    "Tớ không ăn trộm đâu. Tớ tưởng đồ thừa thì chẳng ai cần… giống tớ."
+   ],
+   "t5.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Không ai nói gì. Vua gãi gãi vương miện, rồi hắng giọng."
+   ],
+   "t5.l4": [
+    "deoem",
+    "Dẻo em",
+    "Thừa đâu mà thừa! Lúc nãy có cậu hét cùng, tớ đỡ sợ hẳn!"
+   ],
+   "t5.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười con mắt, năm bạn, mỗi bạn hai mắt. Em tính lại rồi, không thừa ai cả."
+   ],
+   "t5.l6": [
+    "ot",
+    "Ớt",
+    "Hũ còn mười lăm cái kẹo. Mười lăm chia năm bằng ba, mỗi cậu ba cái! Tớ ăn suốt rồi."
+   ],
+   "t5.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Phụt! Đèn bật sáng trưng. Bé Dư đỏ bừng hai má, chạy biến vào bụi cây."
+   ],
+   "t5.l8": [
+    "com",
+    "Cốm",
+    "Bạn ấy nhát thôi. Mình để dành phần kẹo cho bạn nhé."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Sáng hôm sau, trên gối của Vua có một viên bi ve, lau sáng bóng. Đúng viên thứ mười!"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Trong bụi có mười hai con mắt, mỗi bạn cú hai mắt. Có mấy bạn cú?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu bạn"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai bạn"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười bạn"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Hai con mắt mới là một bạn thôi."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu bạn cú! Cú cũng phải nể bé."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Ba con mèo đi qua thì để lại mấy vết chân? Mỗi chân một vết nhé."
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai vết"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy vết"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba vết"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mỗi con mèo có bốn chân cơ."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai vết! Bé là thám tử số một."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi chia bốn bằng mấy? 20 : 4 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "5"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "4"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "16"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn nhân mấy thì bằng hai mươi?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Năm! Quái vật giấy vỗ tay rào rào."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bé Dư hay nhận phần nào?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Cái thừa ra sau khi chia"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Cái to nhất"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Tất cả"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mười viên bi mà chỉ còn chín, cái mất đi là cái nào?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi. Từ nay nhớ chia cả phần Dư nhé!"
+   ]
+  }
+ },
+ "cd12": {
+  "moi": true,
+  "ten": "Tiệc Ghế Âm Nhạc",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l2.phepTinh": "12 : 3 = ?",
+   "t2.l3.phepTinh": "12 : 3 = 4",
+   "t2.l8.phepTinh": "10 : 5 = 2",
+   "t2.l9.phepTinh": "12 : 4 = ?",
+   "t2.l10.phepTinh": "12 : 4 = 3",
+   "t3.l6.phepTinh": "12 : 2 = 6",
+   "t4.l3.phepTinh": "12 : ? = 2",
+   "t4.l4.phepTinh": "12 : 6 = 2",
+   "t4.l10.phepTinh": "12 : 6 = 2"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Lạch bạch, lạch bạch! Một cái ghế chạy ngang phòng tiệc. Trên ghế, Mơ đang ngủ ngon lành."
+   ],
+   "t1.l2": [
+    "com",
+    "Cốm",
+    "Mơ ơi, dậy đi! Ghế của cậu đang chạy kìa!"
+   ],
+   "t1.l3": [
+    "mo",
+    "Mơ",
+    "Ừ… cho tớ xuống… bến sau nhé… khò…"
+   ],
+   "t1.l4": [
+    "op",
+    "DJ Ộp",
+    "Ộp! Đàn ghế này mê nhạc lắm. Trống đúng nhịp thì ngoan, sai nhịp là bỏ chạy!"
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "Thế thì dễ! Nhạc phải theo ý Vua! Đưa dùi đây!"
+   ],
+   "t1.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Tùng! Cắc cắc! Beng! Tùng tùng tùng… xoảng!"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Cả mười hai cái ghế khựng lại. Rồi chúng quay đầu, chạy tán loạn!"
+   ],
+   "t1.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Có một cái mỏi chân quá, ngồi phịch luôn… lên lưng Dẻo."
+   ],
+   "t1.l9": [
+    "deo",
+    "Dẻo",
+    "Ơ, hôm nay đến lượt ghế ngồi lên người à? Ghế ngồi có êm không?"
+   ],
+   "t1.l10": [
+    "deoem",
+    "Dẻo em",
+    "Chị Cốm khoan hỏi! Em biết rồi, em đánh trống dở ẹc!"
+   ],
+   "t1.l11": [
+    "op",
+    "DJ Ộp",
+    "Ra sân nhảy mau! Ghế của Mơ phi ra ngoài đó rồi, ộp!"
+   ],
+   "t2.l1": [
+    "op",
+    "DJ Ộp",
+    "Nghe này: TÙNG cắc cắc! Một mạnh, hai nhẹ. Nhịp ba thì cứ ba ghế nắm tay thành một vòng."
+   ],
+   "t2.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Bé gõ trống nhịp ba nhé! Nhấn mạnh tiếng đầu, gọi cả mười hai cái ghế quay về!"
+   ],
+   "t2.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bốn vòng! Mười hai chia ba bằng bốn."
+   ],
+   "t2.l4": [
+    "op",
+    "DJ Ộp",
+    "Nhưng sân chỉ có ba vòng đèn. Vòng thứ tư đứng trong tối, nó sợ, nó lại chạy mất!"
+   ],
+   "t2.l5": [
+    "com",
+    "Cốm",
+    "Muốn bớt một vòng thì mỗi vòng phải đông ghế hơn."
+   ],
+   "t2.l6": [
+    "deoem",
+    "Dẻo em",
+    "Thế thì nhịp năm! Ta thích số năm!"
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Năm ghế một vòng, năm ghế một vòng. Còn hai cái ghế đứng ngơ ngác giữa sân."
+   ],
+   "t2.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười cái thì vừa hai vòng. Hai cái lẻ đang giận, đòi ngồi lên đầu Vua kìa!"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé thử gõ nhịp bốn xem sao, một mạnh ba nhẹ nhé!"
+   ],
+   "t2.l10": [
+    "op",
+    "DJ Ộp",
+    "Ba vòng ghế, ba vòng đèn, vừa khít! Mười hai chia bốn bằng ba, ộp!"
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Đàn ghế xoay tròn dưới đèn, nhẹ nhàng như thiên nga. Thiên nga bốn chân."
+   ],
+   "t3.l2": [
+    "mo",
+    "Mơ",
+    "Mẹ ơi… sao hôm nay… trái đất quay nhanh thế…"
+   ],
+   "t3.l3": [
+    "com",
+    "Cốm",
+    "Ghế của Mơ kẹt giữa vòng rồi. Phải cho đàn ghế tách ra từng đôi thì mới có lối vào."
+   ],
+   "t3.l4": [
+    "deoem",
+    "Dẻo em",
+    "Từng đôi là nhịp hai! Để ta đánh… khẽ thôi, cho Mơ ngủ."
+   ],
+   "t3.l5": [
+    "ke",
+    "Dẫn truyện",
+    "TÙNG cắc, TÙNG cắc. Lần đầu tiên, tiếng trống của Vua dịu dàng như ru em."
+   ],
+   "t3.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Sáu đôi, thẳng hàng. Mười hai chia hai bằng sáu. Vua đánh đúng rồi ạ!"
+   ],
+   "t3.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo vươn tay qua ba đôi ghế, bế Mơ lên, nhẹ như bế một cái gối."
+   ],
+   "t3.l8": [
+    "deo",
+    "Dẻo",
+    "Nhạc êm quá… tớ cũng… buồn ngủ… Ơ, ai đỡ tớ với, tớ đang bế Mơ!"
+   ],
+   "t3.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Sau tấm rèm có tiếng chân ai nhịp theo trống. Trống ngừng, tiếng chân cũng ngừng."
+   ],
+   "t3.l10": [
+    "deoem",
+    "Dẻo em",
+    "Dư à? Ra đây nhảy với tớ đi!"
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Tấm rèm run run. Một ngón chân cái thò ra, vẫy vẫy, rồi thụt vào mất."
+   ],
+   "t4.l1": [
+    "op",
+    "DJ Ộp",
+    "Bánh vòng ra lò rồi! Nhưng chỉ có hai cái bàn tròn. Mười hai ghế phải vào vừa hai bàn!"
+   ],
+   "t4.l2": [
+    "com",
+    "Cốm",
+    "Chỉ hai vòng thôi thì mỗi vòng phải mấy ghế nhỉ?"
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Đến lượt khó nhất! Bé tự chọn nhịp rồi gõ, sao cho đàn ghế chia đều vào hai bàn!"
+   ],
+   "t4.l4": [
+    "op",
+    "DJ Ộp",
+    "Nhịp sáu! Mười hai chia sáu bằng hai. Ộp ộp, tay trống số một đây rồi!"
+   ],
+   "t4.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vẫn mười hai cái ghế ấy. Mỗi vòng càng đông thì số vòng càng ít."
+   ],
+   "t4.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Ai cũng vừa định ngồi xuống thì đàn ghế thở hổn hển. Cả ngày nay chúng chạy có nghỉ đâu."
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Một cái ghế kéo áo Vua, chỉ chỉ xuống sàn."
+   ],
+   "t4.l8": [
+    "deoem",
+    "Dẻo em",
+    "Hả? Ghế mỏi chân nên ghế muốn… ngồi lên ta?"
+   ],
+   "t4.l9": [
+    "deo",
+    "Dẻo",
+    "Phải đấy! Ghế cho mình ngồi bao nhiêu lần rồi mà."
+   ],
+   "t4.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Cả bọn nằm sấp xuống cạnh Mơ đang ngủ. Sáu cái lưng, mỗi lưng hai cái ghế ngồi, đung đưa bốn chân."
+   ],
+   "t4.l11": [
+    "deoem",
+    "Dẻo em",
+    "Từ nay muốn đánh trống thì phải nghe trước đã. Nghe bằng tai, và… bằng cả lưng nữa. Ui da!"
+   ],
+   "t4.l12": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bánh còn thừa một cái, em để cạnh tấm rèm, có gắn tên: Phần của Dư."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Khuya lắm, tiệc tan hết rồi, Mơ mới ngồi bật dậy, tỉnh như sáo: Ủa, tiệc bắt đầu chưa?"
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai cái ghế nghe trống nhịp sáu thì tụ thành mấy vòng?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Hai vòng"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu vòng"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Ba vòng"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Nhịp sáu thì mỗi vòng có sáu ghế."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Hai vòng! Bé có tai nghe nhạc đấy."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Đang nhịp ba, đổi sang nhịp bốn thì số vòng ghế thế nào?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ít đi"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Nhiều lên"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn thế"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mỗi vòng đông hơn mà số ghế vẫn thế."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ít đi một vòng, từ bốn còn ba!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi tư chia sáu bằng mấy? 24 : 6 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "4"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "3"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "18"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu nhân mấy thì bằng hai mươi tư?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn! Tùng cắc cắc cắc cắc cắc!"
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai cái ghế mà đánh nhịp năm thì sao?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa hai cái ghế"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vừa đủ ba vòng"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa năm cái ghế"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Hai vòng năm ghế là mười ghế rồi."
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Thừa hai! Cẩn thận chúng ngồi lên đầu đấy."
+   ]
+  }
+ },
+ "cd13": {
+  "moi": true,
+  "ten": "Tàu Tích Tắc Ngược Thời Gian",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l4.phepTinh": "6 × ? = 24",
+   "t2.l5.phepTinh": "24 : 6 = 4",
+   "t3.l4.phepTinh": "7 × ? = 42",
+   "t3.l5.phepTinh": "42 : 7 = 6",
+   "t4.l6.phepTinh": "9 × ? = 72",
+   "t4.l7.phepTinh": "72 : 9 = 8",
+   "t4.l9.phepTinh": "72 : 8 = 9"
+  },
+  "chu": {
+   "t1.l1": [
+    "ongrua",
+    "Ông Rùa",
+    "Khoan… đã… các… cháu. Trước… khi… lên… tàu… ông… dặn… mấy… điều…"
+   ],
+   "t1.l2": [
+    "deoem",
+    "Dẻo em",
+    "Dặn lâu quá! Vua ra lệnh: khởi hành!"
+   ],
+   "t1.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua kéo cái cần đỏ hết cỡ. Tàu Tích Tắc kêu: Tắc tích! Tắc tích! Rồi lao vút… giật lùi."
+   ],
+   "t1.l4": [
+    "ongrua",
+    "Ông Rùa",
+    "…nhớ… đừng… kéo… cần… đỏ… nhé."
+   ],
+   "t1.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Ông Rùa vẫy tay. Trước mặt ông chỉ còn một cái sân ga trống không."
+   ],
+   "t1.l6": [
+    "com",
+    "Cốm",
+    "Ơ, tay áo chị dài ra kìa! À không… là tay chị ngắn lại!"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Tàu càng lùi, cả nhà càng bé. Cây bút của Bé Dẻo biến thành cái ti giả."
+   ],
+   "t1.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo co lại thành một cục đất nặn tròn vo, lăn qua lăn lại trên sàn tàu."
+   ],
+   "t1.l9": [
+    "deo",
+    "Dẻo",
+    "Ục. Ục ục."
+   ],
+   "t1.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Còn Vua? Vua bé như cái bánh bao, quấn tã, đội vương miện to như cái thúng."
+   ],
+   "t1.l11": [
+    "deoem",
+    "Dẻo em",
+    "To hơn! To hơn!"
+   ],
+   "t1.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Em bé Vua chỉ biết nói đúng hai tiếng ấy thôi."
+   ],
+   "t2.l1": [
+    "tien",
+    "Cô Tiên",
+    "Trời ơi! Ai thả cả một lớp nhà trẻ xuống Ga Thời Gian của cô thế này?"
+   ],
+   "t2.l2": [
+    "com",
+    "Cốm",
+    "Cô Tiên ơi… cháu là Cốm… Cháu muốn… lớn lại ạ…"
+   ],
+   "t2.l3": [
+    "tien",
+    "Cô Tiên",
+    "Đường về có hai chặng. Chặng đầu tiến hai mươi tư tháng, dùng cần xanh, mỗi nấc sáu tháng."
+   ],
+   "t2.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Các bạn bé quá, chẳng ai với tới cần! Sáu nhân mấy bằng hai mươi tư? Bé kéo đúng nấc ấy nhé!"
+   ],
+   "t2.l5": [
+    "tien",
+    "Cô Tiên",
+    "Bốn nấc! Hai mươi tư chia sáu bằng bốn. Nhìn kìa, lớn lên rồi!"
+   ],
+   "t2.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Cục đất nặn mọc ra tay, mọc ra chân, rồi bụp, mọc ra hai cái mông."
+   ],
+   "t2.l7": [
+    "deo",
+    "Dẻo",
+    "Tớ có mông rồi! Cốm ơi, tớ lại có mông rồi!"
+   ],
+   "t2.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em viết được rồi này! Ơ, sao chữ em như gà bới thế?"
+   ],
+   "t2.l9": [
+    "deoem",
+    "Dẻo em",
+    "To hơn! To hơn!"
+   ],
+   "t2.l10": [
+    "com",
+    "Cốm",
+    "Còn một chặng nữa, Vua ngồi yên cho chị cài lại cái tã đã."
+   ],
+   "t3.l1": [
+    "tien",
+    "Cô Tiên",
+    "Chặng hai xa hơn: bốn mươi hai tháng. Lần này là cần vàng, mỗi nấc bảy tháng."
+   ],
+   "t3.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Sau đám mây có ai đó giơ lên sáu ngón tay, rồi thụt xuống ngay."
+   ],
+   "t3.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bạn Dư nhắc bài cho mình đấy! Có đúng không nhỉ? Phải thử mới biết."
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy nhân mấy thì bằng bốn mươi hai? Bé kéo cần vàng tới đúng nấc ấy nào!"
+   ],
+   "t3.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Sáu nấc! Bốn mươi hai chia bảy bằng sáu. Dư nhắc đúng từng ngón tay!"
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Nấc một, Vua mọc răng. Nấc hai, Vua biết bò. Nấc ba, Vua đòi làm vua."
+   ],
+   "t3.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Nấc sáu! Cả nhà lớn lại như cũ. Chỉ có cái tã của Vua là quên chưa biến mất."
+   ],
+   "t3.l8": [
+    "deoem",
+    "Dẻo em",
+    "Không ai được nhìn! Quay mặt đi hết!"
+   ],
+   "t3.l9": [
+    "tien",
+    "Cô Tiên",
+    "Xong rồi, các cháu nhé. Giờ thì đừng ai đụng vào cần nào nữa…"
+   ],
+   "t3.l10": [
+    "deoem",
+    "Dẻo em",
+    "Ta chỉ muốn to hơn một tí tẹo thôi. Một nấc nữa thôi mà!"
+   ],
+   "t3.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Khục! Vua lại nắm nhầm cái cần đỏ, đẩy tuốt về phía trước. Tàu nhảy một phát… bảy mươi hai năm!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tàu dừng ở một khu vườn lạ. Cây con bên đường đã to bằng cả ngôi nhà."
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Ai kéo cần đỏ thì người ấy già. Râu Vua mọc ra trắng xóa, quấn quanh tàu ba vòng."
+   ],
+   "t4.l3": [
+    "deoem",
+    "Dẻo em",
+    "Các… cháu… ơi… Lưng… ta… mỏi… quá…"
+   ],
+   "t4.l4": [
+    "deo",
+    "Dẻo",
+    "Y hệt ông Rùa! Ông ơi… à quên, em ơi, em ngồi xuống đã!"
+   ],
+   "t4.l5": [
+    "tien",
+    "Cô Tiên",
+    "Dùng cần tím mà quay về! Mỗi nấc chín năm, phải đủ bảy mươi hai năm."
+   ],
+   "t4.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Chín nhân mấy thì bằng bảy mươi hai? Bé kéo cần tím cứu cụ Vua, đừng thừa nấc nào nhé!"
+   ],
+   "t4.l7": [
+    "com",
+    "Cốm",
+    "Tám nấc! Bảy mươi hai chia chín bằng tám. Dừng lại, vừa đẹp!"
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Cứ mỗi nấc, râu Vua lại thụt vào một khúc: sột… sột… sột…"
+   ],
+   "t4.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em thử lại rồi. Bảy mươi hai chia tám nấc, mỗi nấc chín năm. Không lệch ngày nào!"
+   ],
+   "t4.l10": [
+    "deoem",
+    "Dẻo em",
+    "Ta nói nhanh lại được rồi! Ta chạy được rồi! Ta không cần to hơn nữa đâu!"
+   ],
+   "t4.l11": [
+    "com",
+    "Cốm",
+    "Vua cứ lớn từ từ thôi. Lớn vội thì phí mất bao nhiêu trò chơi."
+   ],
+   "t4.l12": [
+    "tien",
+    "Cô Tiên",
+    "Tặng các cháu tấm ảnh chụp cả chuyến đi. Góc ảnh có ai đang vẫy tay thế nhỉ?"
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tích tắc, tích tắc. Tàu về tới ga, đúng vào cái lúc vừa mới đi."
+   ],
+   "t5.l2": [
+    "ongrua",
+    "Ông Rùa",
+    "…Với… cả… nhớ… về… ăn… cơm… Ơ… sao… chưa… đi… à?"
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Cháu đi rồi, bé lại rồi, già đi rồi, về rồi ông ạ! Lần này ông cứ dặn, cháu nghe hết!"
+   ],
+   "t5.l4": [
+    "ongrua",
+    "Ông Rùa",
+    "Thế… thì… điều… thứ… nhất…"
+   ],
+   "t5.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ngồi khoanh tay, nghe thật. Tới điều thứ ba thì trời tối."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Soi gương trước khi đi ngủ, Vua thấy dưới cằm còn sót đúng một sợi râu bạc. Vua giữ lại làm kỉ niệm."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy nhân mấy thì bằng hai mươi mốt?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ba"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Mười bốn"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Đếm từng nấc bảy: bảy, mười bốn, rồi tới…"
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba nấc! Tàu chạy êm ru."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Cần xanh mỗi nấc sáu tháng. Muốn tiến ba mươi tháng thì kéo mấy nấc?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Năm nấc"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi nấc"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu nấc"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu nhân mấy thì bằng ba mươi?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Năm nấc! Đừng kéo thừa kẻo mọc râu."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Năm mươi sáu chia tám bằng mấy? 56 : 8 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "7"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "6"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "48"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Tám nhân mấy thì bằng năm mươi sáu?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy! Bé trả lời nhanh gấp mười ông Rùa."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vì sao Vua bị lùi thành em bé?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vì không nghe dặn hết"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vì ngủ quên"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vì ăn nhiều kẹo"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Ông Rùa đang nói dở thì Vua làm gì?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Nghe hết câu rồi hãy đi nhé."
+   ]
+  }
+ },
+ "cd14": {
+  "moi": true,
+  "ten": "Đêm Thời Trang Dẻo",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l3.phepTinh": "16 : 2 = ?",
+   "t2.l4.phepTinh": "16 : 2 = 8",
+   "t2.l9.phepTinh": "16 : 4 = ?",
+   "t2.l10.phepTinh": "16 : 4 = 4",
+   "t4.l7.phepTinh": "40 : 8 = ?",
+   "t4.l8.phepTinh": "40 : 8 = 5",
+   "t4.l9.phepTinh": "2 : 2 = 1",
+   "t5.l3.phepTinh": "8 : 4 = 2"
+  },
+  "chu": {
+   "t1.l1": [
+    "op",
+    "DJ Ộp",
+    "Kính chào quý khách! Ộp! Đêm Thời Trang Dẻo xin phép được… bắt đầu!"
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Rèm kéo lên. Năm vị khách vỗ tay rào rào. Trên sân khấu chỉ có Vua, đứng cạnh một cuộn vải."
+   ],
+   "t1.l3": [
+    "nep",
+    "Nếp",
+    "Thôi chết! Tớ tưởng mai mới diễn. Đã may được cái nào đâu!"
+   ],
+   "t1.l4": [
+    "op",
+    "DJ Ộp",
+    "Ộp… Mời quý khách nghe tạm một bài nhé! Bài này… dài lắm ạ!"
+   ],
+   "t1.l5": [
+    "deoem",
+    "Dẻo em",
+    "May nhanh lên! Áo của ai cũng được, nhưng áo Vua phải dài nhất!"
+   ],
+   "t1.l6": [
+    "nep",
+    "Nếp",
+    "Thước dây của tớ đâu rồi? Không có thước thì may kiểu gì?"
+   ],
+   "t1.l7": [
+    "deo",
+    "Dẻo",
+    "Dùng tay tớ này! Tớ duỗi ra là thành cái thước, vừa dài vừa đẹp trai!"
+   ],
+   "t1.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Nếp đo tay áo bên trái, đúng một tay Dẻo. Xong! Tới tay áo bên phải thì… hắt xì!"
+   ],
+   "t1.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo hắt xì một cái, cái thước dài thêm hai gang."
+   ],
+   "t1.l10": [
+    "nep",
+    "Nếp",
+    "Cũng một tay Dẻo mà! Sao tay trái cụt lủn, tay phải lê dưới đất thế này?"
+   ],
+   "t1.l11": [
+    "ke",
+    "Dẫn truyện",
+    "Vua mặc thử, vung tay một cái. Tay áo dài quét bay luôn cái mũ của Nếp."
+   ],
+   "t1.l12": [
+    "com",
+    "Cốm",
+    "Thước mà biết hắt xì thì không đo được đâu. Phải tìm thứ gì cứng, không co, không giãn."
+   ],
+   "t2.l1": [
+    "bedeo",
+    "Bé Dẻo",
+    "Khúc gỗ này dài đúng hai gang. Em kéo thử rồi, nó không giãn. Em gãi thử, nó cũng không cười."
+   ],
+   "t2.l2": [
+    "nep",
+    "Nếp",
+    "Tốt quá! Cắt nơ trước nhé: dải ruy băng mười sáu gang, mỗi nơ hai gang. Để tớ cầm kéo."
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Bé đặt khúc gỗ nối đuôi nhau dọc dải ruy băng, rồi vuốt theo vạch cho Nếp cắt!"
+   ],
+   "t2.l4": [
+    "nep",
+    "Nếp",
+    "Tám lần đặt, tám cái nơ! Mười sáu chia hai bằng tám."
+   ],
+   "t2.l5": [
+    "deo",
+    "Dẻo",
+    "Cho tớ làm thước lại đi! Lần này tớ không… hắt… không hắt… hắt…"
+   ],
+   "t2.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà cùng bịt mũi Dẻo. Dẻo phồng lên như quả bóng, rồi xì hơi, bay vòng quanh xưởng."
+   ],
+   "t2.l7": [
+    "nep",
+    "Nếp",
+    "Giờ tới dây lưng, cũng dải mười sáu gang. Mà khách sốt ruột lắm rồi, đặt khúc nào cho nhanh?"
+   ],
+   "t2.l8": [
+    "com",
+    "Cốm",
+    "Dùng khúc bốn gang! Khúc dài gấp đôi thì đặt ít lần hơn."
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Bé đặt khúc bốn gang dọc dải ruy băng, rồi vuốt cho Nếp cắt nhé!"
+   ],
+   "t2.l10": [
+    "bedeo",
+    "Bé Dẻo",
+    "Bốn cái dây lưng! Mười sáu chia bốn bằng bốn. Nhanh gấp đôi lúc nãy."
+   ],
+   "t2.l11": [
+    "deoem",
+    "Dẻo em",
+    "Còn áo choàng của ta thì đừng đo gì hết! Cứ may cho hết cuộn vải!"
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Áo choàng của Vua may xong rồi. Nó tràn khắp phòng gương, trèo lên ghế, chui ra tận cửa."
+   ],
+   "t3.l2": [
+    "deoem",
+    "Dẻo em",
+    "Ôi, trong gương có tận mười Vua! Mười Vua đều đẹp!"
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua oai vệ bước đi. Cái áo thì… nằm im. Vua kéo áo. Áo kéo lại Vua."
+   ],
+   "t3.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Áo nặng gấp ba Vua. Phải có người nâng đuôi áo ạ."
+   ],
+   "t3.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Đuôi áo tự dưng nhẹ bẫng. Một bạn bé tẹo, tóc xoăn, đang lặng lẽ nâng nó lên."
+   ],
+   "t3.l6": [
+    "deo",
+    "Dẻo",
+    "Suỵt! Dư đấy. Cứ giả vờ không thấy, kẻo bạn ấy ngượng."
+   ],
+   "t3.l7": [
+    "op",
+    "DJ Ộp",
+    "Ộp ộp! Tớ hát tới lần thứ chín rồi! Vua ra mau đi!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Vua bước ra sân khấu. Áo choàng ra theo, phủ hàng ghế đầu, phủ luôn cả năm vị khách!"
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Dưới lớp áo có tiếng thì thầm: Ủa, hết phim rồi à?"
+   ],
+   "t4.l3": [
+    "op",
+    "DJ Ộp",
+    "Quý khách bình tĩnh! Đây là chiếc áo… rất rộng lượng, ộp!"
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Vua quay lại chào. Chẳng thấy khán giả đâu, chỉ thấy năm cục vải biết cựa quậy."
+   ],
+   "t4.l5": [
+    "deoem",
+    "Dẻo em",
+    "Áo dài nhất mà… chẳng ai nhìn thấy ta. Thôi, cắt bớt đi ạ!"
+   ],
+   "t4.l6": [
+    "nep",
+    "Nếp",
+    "Phần thừa dài bốn mươi gang. Cắt mỗi khúc tám gang là thành khăn quàng tặng khách!"
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé đặt khúc gỗ tám gang nối đuôi nhau cho hết bốn mươi gang, rồi vuốt cho Nếp cắt!"
+   ],
+   "t4.l8": [
+    "nep",
+    "Nếp",
+    "Năm cái khăn! Bốn mươi chia tám bằng năm. Vừa đủ cho năm vị khách!"
+   ],
+   "t4.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Áo Vua còn hai gang. Đặt khúc gỗ hai gang một lần là hết. Ngắn nhất buổi diễn ạ!"
+   ],
+   "t4.l10": [
+    "deoem",
+    "Dẻo em",
+    "Ngắn mà… ta chạy được này! Ta nhảy được này! Ta xoay được luôn!"
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Vua xoay ba vòng, áo xòe ra như bông hoa. Khách vỗ tay to nhất từ đầu buổi!"
+   ],
+   "t5.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Tới lượt Dẻo. Dẻo vươn cao tới đèn chùm, cúi chào một cái, mũi chạm tận hàng ghế cuối."
+   ],
+   "t5.l3": [
+    "nep",
+    "Nếp",
+    "Tám cái nơ, bốn người mẫu, mỗi người hai cái! Ra chào nào!"
+   ],
+   "t5.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Tiếng vỗ tay to quá. Bé Dư nấp sau rèm giật mình, chui tọt xuống gầm sân khấu."
+   ],
+   "t5.l5": [
+    "deoem",
+    "Dẻo em",
+    "Tớ gỡ bớt một cái nơ, để dưới này nhé. Lúc nãy có người nâng áo cho tớ, tớ biết đấy."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Rèm khép lại, đèn tắt hết. Dưới gầm sân khấu, có một cái nơ nhỏ đang tự xoay ba vòng."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Dải vải mười hai gang, đặt khúc gỗ bốn gang mấy lần thì hết?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lần"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn lần"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Tám lần"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Đếm thêm bốn: bốn, tám, rồi tới…"
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba lần! Nếp cắt cái xoẹt."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn một dải ruy băng, đổi sang khúc gỗ dài hơn thì số lần đặt thế nào?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ít đi"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Nhiều lên"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn thế"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Khúc hai gang đặt tám lần, còn khúc bốn gang?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ít đi! Khúc dài thì mau hết dải."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi hai chia tám bằng mấy? 32 : 8 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "4"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "5"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "24"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Tám nhân mấy thì bằng ba mươi hai?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn! Khéo tay như thợ may."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vì sao không nên lấy tay Dẻo làm thước?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vì lúc dài lúc ngắn"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vì tay Dẻo ngắn quá"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vì tay Dẻo bận ăn"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo hắt xì một cái thì chuyện gì xảy ra?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Thước thì phải đứng yên một cỡ."
+   ]
+  }
+ },
+ "cd15": {
+  "moi": true,
+  "ten": "Ba Chú Gấu Dẻo",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t2.l6.phepTinh": "18 : 3 = ?",
+   "t2.l7.phepTinh": "18 : 3 = 6",
+   "t3.l6.phepTinh": "18 : 6 = ?",
+   "t3.l7.phepTinh": "18 : 6 = 3",
+   "t4.l8.phepTinh": "18 : 9 = ?",
+   "t4.l9.phepTinh": "18 : 9 = 2",
+   "t5.l1.phepTinh": "9 : 9 = 1",
+   "t5.l2.phepTinh": "9 : 3 = 3"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Ngày xửa ngày xưa, trong rừng có ba chú gấu…"
+   ],
+   "t1.l2": [
+    "deoem",
+    "Dẻo em",
+    "Cho ta vào truyện với! Ta làm gấu!"
+   ],
+   "t1.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Ơ… ừ thì… Ngày xửa ngày xưa, có ba chú gấu… Dẻo."
+   ],
+   "t1.l4": [
+    "deo",
+    "Dẻo",
+    "Có gấu Dẻo đây! Tớ làm gấu to. Gừ! Thế đã to chưa nhỉ?"
+   ],
+   "t1.l5": [
+    "bedeo",
+    "Bé Dẻo",
+    "Em là gấu vừa. Em gầm vừa thôi: gừ."
+   ],
+   "t1.l6": [
+    "deoem",
+    "Dẻo em",
+    "Ta là gấu bé! GỪ Ừ Ừ!"
+   ],
+   "t1.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Gấu bé gầm to nhất. Cây rung lên, hạt dẻ rơi lộp bộp xuống đầu gấu to."
+   ],
+   "t1.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Giữa rừng có ngôi nhà gỗ, cửa mở hé. Trong bếp, nồi cháo đang bốc khói thơm lừng."
+   ],
+   "t1.l9": [
+    "deoem",
+    "Dẻo em",
+    "Truyện gấu thì nhà này là nhà của gấu. Ta là gấu. Vậy là nhà ta!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Trên bàn có ba cái bát: bát to, bát vừa, bát bé."
+   ],
+   "t2.l2": [
+    "deoem",
+    "Dẻo em",
+    "Truyện này kể ngược nhé: gấu bé được bát to!"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Vua ôm cái bát to hơn cả người mình. Nhìn sang chỉ thấy hai cái tai gấu."
+   ],
+   "t2.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Có mười tám quả dâu rừng. Mình rắc lên cháo cho thơm."
+   ],
+   "t2.l5": [
+    "deo",
+    "Dẻo",
+    "Bát to bát nhỏ gì thì dâu cũng phải đều nhau nhé!"
+   ],
+   "t2.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Bé rắc dâu vào ba bát cháo, cho bát nào cũng bằng nhau!"
+   ],
+   "t2.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mỗi bát sáu quả. Mười tám chia ba bằng sáu!"
+   ],
+   "t2.l8": [
+    "deoem",
+    "Dẻo em",
+    "Sáu quả dâu của ta! Há miệng nào… a…"
+   ],
+   "t2.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Kính coong! Nhanh như chớp, Vua úp cái nồi không lên đầu, giấu bát cháo vào lòng."
+   ],
+   "t2.l10": [
+    "deoem",
+    "Dẻo em",
+    "Không có ai ở nhà! Không có cháo đâu!"
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Có khách rồi! Bé kéo cánh cửa ra xem ai tới nhé!"
+   ],
+   "t3.l2": [
+    "ba",
+    "Ba",
+    "Chào các… chú gấu. Ba, Cốm với Khoai đi hái nấm, bị lạc đường."
+   ],
+   "t3.l3": [
+    "khoai",
+    "Khoai",
+    "Tớ thì không lạc. Tớ đi theo mùi cháo."
+   ],
+   "t3.l4": [
+    "com",
+    "Cốm",
+    "Ơ, sao cái nồi kia lại biết run nhỉ?"
+   ],
+   "t3.l5": [
+    "deo",
+    "Dẻo",
+    "Mời cả nhà vào! Thêm ba người là sáu bát. Mà dâu vẫn chỉ có mười tám quả thôi."
+   ],
+   "t3.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Thêm người thì mỗi bát nhiều lên hay ít đi? Bé san dâu cho sáu bát bằng nhau nhé!"
+   ],
+   "t3.l7": [
+    "khoai",
+    "Khoai",
+    "Mỗi bát ba quả! Mười tám chia sáu bằng ba."
+   ],
+   "t3.l8": [
+    "deoem",
+    "Dẻo em",
+    "Ơ… lúc nãy sáu quả cơ mà? Dâu của ta co lại rồi à?"
+   ],
+   "t3.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Dâu vẫn thế ạ. Chỉ có người ăn là đông gấp đôi."
+   ],
+   "t3.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Kính coong! Kính coong! Cái nồi lại chụp xuống: cộp!"
+   ],
+   "t4.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Bé mở cửa lần nữa nào! Ngoài cửa là ba cái bóng lù lù, ba cái mũi ướt. Ba chú gấu… thật!"
+   ],
+   "t4.l2": [
+    "deo",
+    "Dẻo",
+    "Áo gấu của các bác may khéo thế! Y như thật ấy!"
+   ],
+   "t4.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Gấu bố gãi đầu: Xin lỗi nhé… nhưng mà… đây là nhà tôi."
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Cả nhà cứng đờ. Cái nồi trên đầu Vua rơi xuống sàn: loảng xoảng!"
+   ],
+   "t4.l5": [
+    "deoem",
+    "Dẻo em",
+    "Cháu… cháu không phải gấu ạ. Cháu là Dẻo em. Cháu xin lỗi hai bác!"
+   ],
+   "t4.l6": [
+    "ba",
+    "Ba",
+    "Bọn em xin lỗi bác! Các con nhớ nhé, chủ nhà chưa mời thì không được vào."
+   ],
+   "t4.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Gấu bố cười ồ ồ: Biết xin lỗi là tốt rồi! Nhà đông càng vui. Còn cháo không?"
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Thành chín bát rồi, mà vẫn mười tám quả dâu ấy. Bé san đều giúp cả nhà nhé!"
+   ],
+   "t4.l9": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mỗi bát hai quả. Mười tám chia chín bằng hai."
+   ],
+   "t4.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Trong cái bát to đùng của Vua, hai quả dâu lăn một vòng, rồi cụng nhau: cốp."
+   ],
+   "t5.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Nhà chật quá, cả đoàn khiêng bàn ra bờ suối. Gấu mẹ mang thêm chín cái bánh mật, mỗi người một cái!"
+   ],
+   "t5.l2": [
+    "khoai",
+    "Khoai",
+    "Còn chín con cá nướng, xếp ba đĩa, mỗi đĩa ba con! Truyện này hay nhất đời tớ!"
+   ],
+   "t5.l3": [
+    "deoem",
+    "Dẻo em",
+    "Bát to để làm gì nhỉ? Gấu bé ơi, cậu có muốn ngồi chung không?"
+   ],
+   "t5.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Thế là Vua và gấu bé chui cả vào cái bát to, vừa khít, bập bềnh như đi thuyền."
+   ],
+   "t5.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Kính coong! Cả nhà nhìn Vua. Vua nhìn cái nồi… rồi đi lấy thêm một cái bát."
+   ],
+   "t5.l6": [
+    "deoem",
+    "Dẻo em",
+    "Ai đấy? Vào ăn với bọn tớ đi!"
+   ],
+   "t5.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Trước cửa nhà gấu chẳng có ai, chỉ có một rổ dâu vừa hái, còn dính cả lá."
+   ],
+   "t5.l8": [
+    "com",
+    "Cốm",
+    "Dư đấy! Bạn ấy góp thêm phần, mà vẫn chưa dám vào."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Thế là hết truyện ba chú gấu. Chỉ có điều, trong truyện này, ba chú gấu… có tận sáu chú."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Mười hai quả dâu. Ba bạn ăn, rồi thêm ba bạn nữa thành sáu. Mỗi bát còn mấy quả?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Hai quả"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn quả"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu quả"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chia mười hai quả cho đủ sáu bát nhé."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Hai quả! Đông người thì phần nhỏ lại."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Dâu vẫn thế, người ăn đông thêm. Phần mỗi người thế nào?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Nhỏ lại"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "To ra"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vẫn thế"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Nhớ bát to của Vua xem: sáu, ba, rồi hai."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Nhỏ lại, nhưng tiệc thì vui hơn!"
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi bảy chia chín bằng mấy? 27 : 9 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "3"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "4"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "18"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chín nhân mấy thì bằng hai mươi bảy?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba! Gấu bố gật gù khen giỏi."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Thấy nhà người khác mở cửa, bé nên làm gì?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Gõ cửa và chờ mời"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vào ăn cháo luôn"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Úp nồi lên đầu"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Gấu bố vừa về tới nhà đã thấy gì?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Được mời thì cháo mới ngon."
+   ]
+  }
+ },
+ "cd16": {
+  "moi": true,
+  "ten": "Siêu Đố Chia",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t1.l11.phepTinh": "10 : 2 = 5",
+   "t2.l4.phepTinh": "12 : 4 = 3",
+   "t2.l6.phepTinh": "30 : 5 = 6",
+   "t2.l8.phepTinh": "24 : 6 = 4",
+   "t2.l10.phepTinh": "10 : 1 = 10",
+   "t3.l5.phepTinh": "40 : 8 = 5",
+   "t3.l6.phepTinh": "14 : 7 = 2",
+   "t3.l7.phepTinh": "21 : 3 = 7",
+   "t4.l3.phepTinh": "27 : 9 = 3",
+   "t4.l7.phepTinh": "7 : 7 = 1",
+   "t4.l10.phepTinh": "2 : 2 = 1"
+  },
+  "chu": {
+   "t1.l1": [
+    "bin",
+    "Robot Bin",
+    "Đáp án là: con mèo! Câu hỏi là gì nào? Bíp!"
+   ],
+   "t1.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Cả trường quay ngơ ngác. Đèn nhấp nháy, máy quay lia tới, ai cũng tròn mắt."
+   ],
+   "t1.l3": [
+    "deo",
+    "Dẻo",
+    "À! Câu hỏi là: Ai vừa ăn vụng con cá?"
+   ],
+   "t1.l4": [
+    "bin",
+    "Robot Bin",
+    "Chính xác! Chào mừng đến với Siêu Đố Chia, trò chơi ngược nhất vũ trụ!"
+   ],
+   "t1.l5": [
+    "besao",
+    "Bé Sao",
+    "Anh Bin đọc đáp án, các đội tìm phép chia. Đội đỏ là Vua và Dẻo, đội xanh là Cốm và Bé Dẻo!"
+   ],
+   "t1.l6": [
+    "deoem",
+    "Dẻo em",
+    "Vua phải được bấm chuông trước!"
+   ],
+   "t1.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Cứ tự nhiên ạ. Nhưng Vua nhớ nhé, chuông đỏ mới là chuông của đội Vua."
+   ],
+   "t1.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Vua có nghe đâu. Vua đang ngắm cái chuông xanh, vì nó to hơn một tí."
+   ],
+   "t1.l9": [
+    "bin",
+    "Robot Bin",
+    "Đáp án là năm! Phép chia nào ra năm?"
+   ],
+   "t1.l10": [
+    "ke",
+    "Dẫn truyện",
+    "KENG! Vua nhảy cả người lên chuông. Chuông xanh."
+   ],
+   "t1.l11": [
+    "deoem",
+    "Dẻo em",
+    "Mười chia hai bằng năm!"
+   ],
+   "t1.l12": [
+    "bin",
+    "Robot Bin",
+    "Đúng! Cộng một điểm… cho đội xanh!"
+   ],
+   "t2.l1": [
+    "deo",
+    "Dẻo",
+    "Vua giỏi quá! Mà sao bảng bên kia lại sáng đèn nhỉ?"
+   ],
+   "t2.l2": [
+    "deoem",
+    "Dẻo em",
+    "Đèn hỏng đấy! Kệ nó, câu nữa đi!"
+   ],
+   "t2.l3": [
+    "bin",
+    "Robot Bin",
+    "Đáp án là ba!"
+   ],
+   "t2.l4": [
+    "deoem",
+    "Dẻo em",
+    "Keng! Mười hai chia bốn bằng ba!"
+   ],
+   "t2.l5": [
+    "bin",
+    "Robot Bin",
+    "Đáp án là sáu!"
+   ],
+   "t2.l6": [
+    "deoem",
+    "Dẻo em",
+    "Keng! Ba mươi chia năm bằng sáu!"
+   ],
+   "t2.l7": [
+    "com",
+    "Cốm",
+    "Vua ơi, cái chuông ấy là của đội chị mà…"
+   ],
+   "t2.l8": [
+    "deoem",
+    "Dẻo em",
+    "Chị đừng làm em mất tập trung! Keng! Hai mươi tư chia sáu bằng bốn!"
+   ],
+   "t2.l9": [
+    "bin",
+    "Robot Bin",
+    "Bíp? Tôi còn chưa đọc đáp án. Mà… đúng là bốn thật. Câu cuối! Đáp án là mười!"
+   ],
+   "t2.l10": [
+    "deoem",
+    "Dẻo em",
+    "Mười cái bánh, chia cho một mình ta! Bài này ta học từ hồi còn ăn một mình."
+   ],
+   "t2.l11": [
+    "bin",
+    "Robot Bin",
+    "Năm câu, đúng cả năm. Tỉ số: năm không!"
+   ],
+   "t2.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Vua lộn nhào ăn mừng. Dẻo tung Vua lên trời. Pháo giấy thì bắn… sang bên đội xanh."
+   ],
+   "t2.l13": [
+    "bedeo",
+    "Bé Dẻo",
+    "Cảm ơn Vua ạ. Đội em chưa phải trả lời câu nào."
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Vua nhìn cái chuông. Nhìn tay mình. Nhìn bảng điểm. Rồi ngồi phịch xuống đất."
+   ],
+   "t3.l2": [
+    "deo",
+    "Dẻo",
+    "Anh vẫn thấy em giỏi nhất đội! Đội mình… có hai người, nhưng mà vẫn là nhất!"
+   ],
+   "t3.l3": [
+    "besao",
+    "Bé Sao",
+    "Vòng hai không có chuông đâu! Thẻ phép chia bay quanh hành tinh kìa, hai đội cùng bắt nhé!"
+   ],
+   "t3.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Thẻ nào cũng cần một bạn cùng đáp án. Bé kéo vệt sáng, nối ba cặp thẻ đầu tiên nào!"
+   ],
+   "t3.l5": [
+    "com",
+    "Cốm",
+    "Bốn mươi chia tám bằng năm, năm mươi chia mười cũng ra năm. Nối vào nhau!"
+   ],
+   "t3.l6": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười bốn chia bảy bằng hai, mười tám chia chín cũng ra hai. Thành một đôi!"
+   ],
+   "t3.l7": [
+    "deoem",
+    "Dẻo em",
+    "Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông!"
+   ],
+   "t3.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!"
+   ],
+   "t3.l9": [
+    "deo",
+    "Dẻo",
+    "Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!"
+   ],
+   "t4.l1": [
+    "bin",
+    "Robot Bin",
+    "Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó."
+   ],
+   "t4.l2": [
+    "ke",
+    "Dẫn truyện",
+    "Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy."
+   ],
+   "t4.l3": [
+    "bedeo",
+    "Bé Dẻo",
+    "Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ!"
+   ],
+   "t4.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Còn đúng một tấm thẻ đứng chơ vơ. Trên thẻ chỉ ghi: Đáp án là một."
+   ],
+   "t4.l5": [
+    "bin",
+    "Robot Bin",
+    "Bíp… Thẻ kia rơi mất rồi. Thiếu nó thì không đội nào có cúp."
+   ],
+   "t4.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Từ trong hố thiên thạch, một bàn tay bé xíu thò lên, giơ cao tấm thẻ bị lạc."
+   ],
+   "t4.l7": [
+    "du",
+    "Bé Dư",
+    "Bảy… bảy chia bảy. Số nào chia cho chính nó… cũng bằng một."
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Bé nối hai tấm thẻ cuối cùng lại nào! Còn Dư thấy mình nói nhiều quá, chui tọt xuống hố."
+   ],
+   "t4.l9": [
+    "besao",
+    "Bé Sao",
+    "Đủ cặp hết rồi! Cả nhà cùng thắng!"
+   ],
+   "t4.l10": [
+    "bin",
+    "Robot Bin",
+    "Cúp này có hai quai. Hai đội, mỗi đội cầm một quai!"
+   ],
+   "t4.l11": [
+    "deoem",
+    "Dẻo em",
+    "Cho em bấm chuông ăn mừng một cái thôi nhé? Đúng chuông đỏ luôn!"
+   ],
+   "t4.l12": [
+    "ke",
+    "Dẫn truyện",
+    "KENG! Chuông đỏ bật lò xo. Vua rung bần bật như thạch rau câu, mà vẫn cười toe toét."
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Bảng điểm tắt dần. Dòng cuối còn nhấp nháy: Đội thứ ba, một điểm. Người chơi: Dư."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Đáp án là bốn. Phép chia nào đúng?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "20 : 5"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "20 : 4"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "12 : 4"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Tính thử từng phép xem cái nào ra bốn."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Keng! Mà nhớ bấm đúng chuông đội mình nhé."
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Thẻ nào cùng đáp án với mười sáu chia hai?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "40 : 5"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "16 : 4"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "14 : 2"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Mười sáu chia hai bằng tám. Tìm thẻ nào cũng ra tám."
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đều bằng tám! Một đôi hoàn hảo."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Năm mươi tư chia sáu bằng mấy? 54 : 6 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "9"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "8"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "48"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Sáu nhân mấy thì bằng năm mươi tư?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Chín! Robot Bin nháy đèn thán phục."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vua trả lời đúng cả năm câu. Vì sao đội đỏ vẫn không có điểm?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vì bấm chuông đội xanh"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vì tính sai"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vì Dẻo ngủ quên"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Cái chuông to hơn một tí ấy màu gì?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Tính giỏi mà còn phải nhìn kỹ nữa."
+   ]
+  }
+ },
+ "cd17": {
+  "moi": true,
+  "ten": "Rước Đèn Chia Vương Miện",
+  "dung": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "bo": {
+   "t1.l6.phepTinh": "30 : 10 = 3",
+   "t1.l7.phepTinh": "10 : 5 = 2",
+   "t2.l4.phepTinh": "24 : 8 = 3",
+   "t2.l10.phepTinh": "12 : 6 = ?",
+   "t2.l11.phepTinh": "12 : 6 = 2",
+   "t3.l7.phepTinh": "2 : 2 = ?",
+   "t3.l8.phepTinh": "2 : 2 = 1",
+   "t3.l13.phepTinh": "14 : 7 = 2",
+   "t4.l2.phepTinh": "18 : 9 = 2",
+   "t4.l4.phepTinh": "12 : 3 = 4",
+   "t4.l7.phepTinh": "8 : 4 = 2"
+  },
+  "chu": {
+   "t1.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Đêm Trung thu, trăng tròn vành vạnh. Lạ chưa, từ chiều tới giờ Vua Tí Hon ngồi im thin thít."
+   ],
+   "t1.l2": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vua ơi, hôm nay ra luật gì để em còn chép?"
+   ],
+   "t1.l3": [
+    "deoem",
+    "Dẻo em",
+    "Hôm nay không có luật nào. Em xé hết rồi."
+   ],
+   "t1.l4": [
+    "ke",
+    "Dẫn truyện",
+    "Bé Dẻo đánh rơi cây bút. Còn Dẻo thì há miệng to quá, cằm rơi xuống tận rốn."
+   ],
+   "t1.l5": [
+    "me",
+    "Mẹ",
+    "Mẹ xin mấy trang luật ấy dán đèn lồng rồi. Giấy có chữ, thắp lên đẹp lắm!"
+   ],
+   "t1.l6": [
+    "en",
+    "Én",
+    "Ba mươi ngôi sao giấy, mười cái đèn. Tớ dán mỗi đèn ba ngôi sao nhé!"
+   ],
+   "t1.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười cái đèn treo lên năm cây sào, mỗi sào hai cái. Không lệch bên nào."
+   ],
+   "t1.l8": [
+    "deoem",
+    "Dẻo em",
+    "Chị Cốm ơi, em hỏi một câu. Làm vua một mình, với làm em út của cả nhà… cái nào vui hơn?"
+   ],
+   "t1.l9": [
+    "ke",
+    "Dẫn truyện",
+    "Cốm định trả lời, rồi lại thôi. Cốm chỉ cười, chìa tay ra cho Dẻo em nắm."
+   ],
+   "t1.l10": [
+    "com",
+    "Cốm",
+    "Mình vừa đi vừa nghĩ nhé. Trống lên rồi kìa!"
+   ],
+   "t2.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Tùng dinh dinh! Dẻo làm đầu lân, mà cũng làm luôn cả đuôi lân."
+   ],
+   "t2.l2": [
+    "deo",
+    "Dẻo",
+    "Đuôi ơi, theo kịp không? Kịp! Ơ, tớ vừa tự trả lời tớ à?"
+   ],
+   "t2.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Tới bến sông, đầu lân đi vòng, vấp phải đuôi lân. Cả con lân ngã lăn quay."
+   ],
+   "t2.l4": [
+    "me",
+    "Mẹ",
+    "Nghỉ chân ăn bánh dẻo nào! Hai mươi tư cái, tám đĩa, mỗi đĩa ba cái."
+   ],
+   "t2.l5": [
+    "deo",
+    "Dẻo",
+    "Bánh… Dẻo á? Bác ơi, bác gọi tên cháu, hay bác định ăn cháu ạ?"
+   ],
+   "t2.l6": [
+    "deoem",
+    "Dẻo em",
+    "Cả nhà ơi… Em cũng có cái này muốn chia."
+   ],
+   "t2.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo em tháo vương miện xuống. Vương miện có mười hai cái cánh vàng óng."
+   ],
+   "t2.l8": [
+    "bedeo",
+    "Bé Dẻo",
+    "Vương miện á? Cả nhà ai cũng có phần á? Cả… em á?"
+   ],
+   "t2.l9": [
+    "deoem",
+    "Dẻo em",
+    "Mẹ Cốm, chị Cốm, Én, anh Dẻo, chị Bé Dẻo, với em. Sáu người, ai cũng bằng nhau!"
+   ],
+   "t2.l10": [
+    "ke",
+    "Dẫn truyện",
+    "Mẹ cầm kéo cắt rời từng cánh. Bé trao từng cánh cho cả nhà, ai cũng được bằng nhau nhé!"
+   ],
+   "t2.l11": [
+    "deoem",
+    "Dẻo em",
+    "Mỗi người hai cánh! Mười hai chia sáu bằng hai. Hết veo rồi!"
+   ],
+   "t2.l12": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo gắn hai cánh lên lưng, nhún chân, vỗ vỗ… rồi rơi bịch xuống đất."
+   ],
+   "t3.l1": [
+    "ke",
+    "Dẫn truyện",
+    "Sột soạt. Bụi hoa rung lên. Hai con mắt tròn xoe, rồi cả một bạn bé tẹo từ từ bước ra."
+   ],
+   "t3.l2": [
+    "du",
+    "Bé Dư",
+    "Tớ chỉ xem thôi ạ. Tớ không lấy gì đâu."
+   ],
+   "t3.l3": [
+    "ke",
+    "Dẫn truyện",
+    "Hai tay Dư trống trơn. Ai cũng nhìn xuống cái vương miện: chẳng còn cánh nào."
+   ],
+   "t3.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười hai cánh, chia hết sạch rồi. Lần đầu tiên… không thừa cái nào cho Dư cả."
+   ],
+   "t3.l5": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo em nhìn hai cánh vàng trong tay mình. Nhìn một cánh. Nhìn cánh kia. Lâu ơi là lâu."
+   ],
+   "t3.l6": [
+    "deoem",
+    "Dẻo em",
+    "Không phải đợi đồ thừa nữa. Tớ có hai cánh, chúng mình có hai đứa!"
+   ],
+   "t3.l7": [
+    "ke",
+    "Dẫn truyện",
+    "Bé kéo cánh vàng, giúp Dẻo em chia phần của mình với Dư nhé!"
+   ],
+   "t3.l8": [
+    "deoem",
+    "Dẻo em",
+    "Hai chia hai bằng một. Mỗi đứa một cánh, bằng chằn chặn!"
+   ],
+   "t3.l9": [
+    "du",
+    "Bé Dư",
+    "Của tớ thật ạ? Tớ có phải làm gì không?"
+   ],
+   "t3.l10": [
+    "deo",
+    "Dẻo",
+    "Có chứ! Phải ở lại chơi, phải ăn bánh, và phải chịu được tiếng anh ngáy!"
+   ],
+   "t3.l11": [
+    "deoem",
+    "Dẻo em",
+    "Phần ta bé hơn… mà sao vui to hơn nhỉ?"
+   ],
+   "t3.l12": [
+    "me",
+    "Mẹ",
+    "Nhà mình thành bảy người rồi. Bác còn mười bốn cái bánh nướng, mỗi người mấy cái nhỉ?"
+   ],
+   "t3.l13": [
+    "du",
+    "Bé Dư",
+    "Cháu… cháu tính được! Mười bốn chia bảy bằng hai! Không thừa cái nào ạ!"
+   ],
+   "t3.l14": [
+    "ke",
+    "Dẫn truyện",
+    "Dư cười. Cười to quá nên hắt xì. Hai sợi tóc xoăn bung ra như hai cái lò xo."
+   ],
+   "t4.l1": [
+    "me",
+    "Mẹ",
+    "Để Mẹ thắp nến hoa đăng, các con đứng lùi lại nhé. Mười tám ngọn, chín bông hoa."
+   ],
+   "t4.l2": [
+    "com",
+    "Cốm",
+    "Mỗi bông hai ngọn. Mười tám chia chín bằng hai. Cả khúc sông sáng bừng!"
+   ],
+   "t4.l3": [
+    "en",
+    "Én",
+    "Còn đèn bay thì không dùng lửa đâu! Trong đèn là bóng điện tí hon, trên đèn buộc bóng bay."
+   ],
+   "t4.l4": [
+    "bedeo",
+    "Bé Dẻo",
+    "Mười hai quả bóng, mỗi đèn ba quả, được bốn cái đèn bay."
+   ],
+   "t4.l5": [
+    "deo",
+    "Dẻo",
+    "Để tớ giữ bóng cho! Ơ… ơ… nhiều bóng quá rồi…"
+   ],
+   "t4.l6": [
+    "ke",
+    "Dẫn truyện",
+    "Bóng bay lên, kéo tay Dẻo lên. Chân Dẻo vẫn ở dưới đất. Dẻo dài ra như sợi dây diều!"
+   ],
+   "t4.l7": [
+    "bedeo",
+    "Bé Dẻo",
+    "Anh đừng giữ một mình! Tám sợi dây, bốn bạn cùng giữ, mỗi bạn hai sợi!"
+   ],
+   "t4.l8": [
+    "ke",
+    "Dẫn truyện",
+    "Bé vuốt lên trời, thả từng cái đèn bay lên cạnh ông trăng nhé!"
+   ],
+   "t4.l9": [
+    "du",
+    "Bé Dư",
+    "Tớ định viết điều ước lên đèn: ước có bạn. Mà giờ… chẳng cần ước nữa rồi."
+   ],
+   "t4.l10": [
+    "deoem",
+    "Dẻo em",
+    "Tối nay cậu về vở ngủ với bọn tớ nhé! Anh Dẻo nằm làm chăn, rộng lắm!"
+   ],
+   "t4.l11": [
+    "bedeo",
+    "Bé Dẻo",
+    "Đã ghi: từ hôm nay, nhà Dẻo có bốn bạn. Không thừa ai. Đúng từng chữ, cấm cãi!"
+   ],
+   "ket": [
+    "ke",
+    "Dẫn truyện",
+    "Cuốn vở ô li khép lại, ấm sực. Một lúc sau, nó hắt xì… bốn cái liền."
+   ],
+   "q1.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo em có hai cánh vương miện, chia đều với Dư. Mỗi bạn mấy cánh?"
+   ],
+   "q1.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Một cánh"
+   ],
+   "q1.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Hai cánh"
+   ],
+   "q1.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Không cánh nào"
+   ],
+   "q1.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Hai cánh chia cho hai bạn."
+   ],
+   "q1.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Một cánh thôi, mà vui to đùng!"
+   ],
+   "q2.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Hai mươi mốt cái bánh cho nhà bảy người. Mỗi người mấy cái, có thừa không?"
+   ],
+   "q2.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Ba cái, không thừa"
+   ],
+   "q2.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Hai cái, thừa một"
+   ],
+   "q2.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy cái, không thừa"
+   ],
+   "q2.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Bảy nhân mấy thì bằng hai mươi mốt?"
+   ],
+   "q2.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Ba cái, vừa hết! Cả Dư cũng có phần."
+   ],
+   "q3.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Ba mươi sáu chia chín bằng mấy? 36 : 9 = ?"
+   ],
+   "q3.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "4"
+   ],
+   "q3.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "5"
+   ],
+   "q3.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "27"
+   ],
+   "q3.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Chín nhân mấy thì bằng ba mươi sáu?"
+   ],
+   "q3.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Bốn! Ông trăng gật đầu khen bé."
+   ],
+   "q4.cauHoi": [
+    "ke",
+    "Dẫn truyện",
+    "Vì sao phần Dẻo em bé hơn mà Dẻo em lại vui hơn?"
+   ],
+   "q4.lc1": [
+    "ke",
+    "Dẫn truyện",
+    "Vì chia với bạn"
+   ],
+   "q4.lc2": [
+    "ke",
+    "Dẫn truyện",
+    "Vì vương miện nặng quá"
+   ],
+   "q4.lc3": [
+    "ke",
+    "Dẫn truyện",
+    "Vì được làm vua mãi"
+   ],
+   "q4.goiY": [
+    "ke",
+    "Dẫn truyện",
+    "Dẻo em đưa cánh vàng thứ hai cho ai nhỉ?"
+   ],
+   "q4.khen": [
+    "ke",
+    "Dẫn truyện",
+    "Đúng rồi! Chia ra thì phần bé lại, còn niềm vui to lên."
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+# Chương 7: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Nhật ký Trại Sinh Tồn
+t1.l1 | bedeo | Nhật ký Trại Sinh Tồn. Ngày đầu tiên: lều gãy cột. Anh Dẻo đứng vào làm cột lều.
+t1.l2 | deo | Có cột đây! Cả nhà cứ dựa thoải mái!
+t1.l3 | deoem | Anh giúp một tuần thôi nhé. Vua hứa đấy!
+t1.l4 | ke | Rồi trời mưa. Rồi trời nắng. Rồi lại mưa. Bây giờ là… ngày bao nhiêu rồi nhỉ?
+t1.l5 | ke | Cột lều vẫn đứng đó, mắt nhắm tịt. Trên đầu nó mọc hai cây nấm và một cái tổ chim.
+t1.l6 | ke | Khò… khòòò! Bác gấu ở hang bên cạnh sang gõ lều: Làm ơn ngáy nhỏ thôi, cả rừng mất ngủ!
+t1.l7 | com | Vua ơi, em hứa một tuần. Đã hết tuần chưa em?
+t1.l8 | deoem | Mới tuần đầu mà chị! Luật trại của ta: cứ hết Chủ nhật là đếm lại từ đầu!
+t1.l9 | op | Ộp! Thảo nào! Sáng thứ hai nào trưởng trại tớ cũng phải làm lễ khai mạc!
+t1.l10 | com | Mở nhật ký ra xem là biết. Ngày nào Bé Dẻo chẳng ghi.
+t1.l11 | bedeo | Em ghi đủ cả. Nhưng mưa… đọc trước em mất rồi.
+t2.l1 | ke | Bé Dẻo treo cuốn nhật ký lên dây phơi. Chữ nhòe hết, ngoằn ngoèo như giun.
+t2.l2 | op | Chỗ này còn đọc được: Hôm nay cả trại ăn… dép? À, ăn dứa!
+t2.l3 | bedeo | Còn chỗ này: Cả trại nhảy xuống… nồi? À, xuống suối.
+t2.l4 | deoem | Thấy chưa, nhòe rồi! Không ai biết là bao nhiêu ngày đâu. Hì hì!
+t2.l5 | bedeo | Nhưng mỗi sáng em gạch thêm một vạch bút chì. Bút chì thì không sợ nước.
+t2.l6 | ke | Vua nuốt nước bọt cái ực.
+t2.l7 | com | Cứ bảy vạch là một tuần. Mình xé một tờ lịch tuần, bớt đi bảy vạch.
+t2.l8 | op | Thử với Mơ trước nhé! Mơ bảo vừa chợp mắt một tí, mà sổ ghi mười bốn vạch.
+t2.l9 | ke | Bé vuốt để xé tờ lịch tuần, mỗi tờ bớt bảy vạch, tới khi hết mười bốn vạch! | 14 : 7 = ?
+t2.l10 | op | Hai tờ! Mười bốn chia bảy bằng hai. Mơ chợp mắt những hai tuần! | 14 : 7 = 2
+t2.l11 | mo | Oáp… Hai tuần rồi á? Thảo nào tớ thấy… hơi đỡ buồn ngủ… khò…
+t3.l1 | ke | Tới lượt cột lều. Cốm mở trang của Dẻo: hai mươi mốt vạch, thẳng tắp.
+t3.l2 | deoem | Hai mươi mốt ngày thì… chắc cũng gần bằng một tuần thôi mà!
+t3.l3 | ke | Bé xé lịch tiếp nhé! Mỗi tờ một tuần, xé cho hết hai mươi mốt vạch! | 21 : 7 = ?
+t3.l4 | bedeo | Hai mươi mốt chia bảy bằng ba. Vua hứa một tuần, hóa ra ba tuần! | 21 : 7 = 3
+t3.l5 | deoem | Ba tuần thì… cũng ngắn, nhỉ?
+t3.l6 | ke | Gió lật trang giấy. Mặt sau… cũng kín vạch!
+t3.l7 | op | Ộp ộp! Cả hai mặt là bốn mươi hai vạch! Lần này phải xé từ đầu!
+t3.l8 | ke | Từ phía lều, tiếng ngáy vọng tới. Cứ mỗi tiếng khò, lá trên cây lại rụng một chiếc.
+t3.l9 | ke | Bé xé lịch tuần, bớt dần bảy vạch, tới khi không còn vạch nào nhé! | 42 : 7 = ?
+t3.l10 | bedeo | Bốn mươi hai chia bảy bằng sáu. Sáu tờ, sáu tuần, không sai một vạch. | 42 : 7 = 6
+t3.l11 | ke | Vua nhìn sáu tờ lịch dưới chân. Rồi Vua nhìn về phía lều. Vua không cười nữa.
+t4.l1 | ke | Vua rón rén tới bên cột lều, phủi lá khô, gỡ hai cây nấm, rồi lay lay ngón chân anh.
+t4.l2 | deoem | Anh ơi… Em hứa một tuần, mà để anh đứng tận sáu tuần. Em xin lỗi anh.
+t4.l3 | deo | Hả? Sáng rồi à? Anh vừa ngủ một giấc ngon tuyệt!
+t4.l4 | ke | Dẻo vươn vai một cái. Rắc! Rắc! Phụp! Cả cái lều đổ ập xuống đầu mọi người.
+t4.l5 | op | Ộp? Ai vừa tắt mặt trời đi thế?
+t4.l6 | bedeo | Cho công bằng, Vua nợ anh Dẻo sáu tuần làm cột. Bắt đầu từ tối nay ạ.
+t4.l7 | ke | Vua nhỏ xíu giơ hai tay lên trời, đứng thật thẳng, đầu gối run run.
+t4.l8 | deo | Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho.
+t5.l1 | ke | Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò.
+t5.l2 | mo | Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…
+t5.l3 | com | Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé! | 28 : 7 = 4
+t5.l4 | op | Từ nay cứ đủ bảy ngày là sang tuần mới, cấm đếm lại! Bảy chia bảy bằng một! | 7 : 7 = 1
+t5.l5 | deoem | Yên tâm! Ta là cột lều khỏe nhất… khỏe nhất… khì… khì…
+t5.l6 | ke | Cột lều tí hon ngủ mất rồi, ngáy bé như muỗi kêu. Cái lều từ từ xẹp xuống theo.
+t5.l7 | bedeo | Nhật ký, tối cuối cùng: Vua làm cột được năm phút. Nhưng là năm phút rất cố gắng.
+ket | ke | Sáng ra, dưới dòng ấy có thêm một dòng chữ li ti, không ai nhận là của mình: Vui quá. Ước gì được chơi cùng.
+q1 | Mơ ngủ ba mươi lăm ngày liền. Thế là mấy tuần? | Năm tuần / Bảy tuần / Ba mươi lăm tuần | Cứ bảy ngày xé một tờ lịch tuần. | Năm tuần! Dậy đánh răng đi Mơ ơi!
+q2 | Có mười bốn vạch, bớt đi một tuần thì còn mấy vạch? | Bảy vạch / Mười ba vạch / Mười bốn vạch | Một tuần là bảy vạch, không phải một vạch đâu. | Còn bảy vạch, là đúng một tuần nữa!
+q3 | Năm mươi sáu chia bảy bằng mấy? 56 : 7 = ? | 8 / 7 / 49 | Bảy nhân mấy thì bằng năm mươi sáu? | Tám tuần! Trại này cắm lâu thật.
+q4 | Vì sao Bé Dẻo vẫn biết Dẻo đứng mấy ngày? | Nhờ vạch bút chì mỗi sáng / Nhờ bác gấu kể lại / Nhờ đếm nấm trên đầu | Chữ nhòe hết, nhưng có thứ không sợ nước. | Đúng rồi! Mỗi ngày một vạch, không cãi vào đâu được.

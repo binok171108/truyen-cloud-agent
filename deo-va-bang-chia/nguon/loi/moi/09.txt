@@ -1,0 +1,57 @@
+# Chương 9: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Chìa Khóa Tí Hon
+t1.l1 | bin | Bíp. Tin vui: cả nhà đã vào trong tháp đồng hồ. Tin buồn: cửa vừa sập.
+t1.l2 | ke | Ai cũng quay lại nhìn Vua. Vua đang cầm cái tay nắm cửa… mà không có cửa.
+t1.l3 | deoem | Nó tự rời ra đấy! Ta chỉ kéo có… chín cái thôi mà!
+t1.l4 | besao | Đừng lo! Tớ là Bé Sao, tớ giữ đèn ở đây. Phải tìm đúng cửa thật mới ra được.
+t1.l5 | bin | Bíp. Có bảng chỉ đường: Cửa thật mang số chia hết cho…
+t1.l6 | deoem | Để ta đọc! Ở đây Vua đọc số, cấm ai sửa!
+t1.l7 | ke | Cái bảng treo lỏng, đang xoay tít. Nó dừng lại, và số chín thì… lộn ngược.
+t1.l8 | deoem | Số sáu! Cửa thật chia hết cho sáu!
+t1.l9 | bin | Bíp. Nhưng cái bảng đang…
+t1.l10 | deoem | Cấm sửa!
+t1.l11 | ke | Robot Bin ngậm miệng lại. Chỉ có cái đèn trên đầu cứ nhấp nháy, đủ chín cái.
+t2.l1 | ke | Hành lang dài hun hút, toàn cửa là cửa. Vua chạy tới cửa mười hai, mở đánh xoạch!
+t2.l2 | ke | Trong đó là cái tủ tối om. Một cái chổi thò đầu ra: Chào cậu!
+t2.l3 | ke | Rầm! Vua chạy sang cửa hai mươi tư. Cái chổi lại thò ra: Lại là cậu à?
+t2.l4 | ke | Vua mở nốt cửa ba mươi. Cái chổi thở dài: Thôi, vào hẳn đây uống trà đi.
+t2.l5 | deoem | Sao chỗ nào cũng có chổi? Cái tháp này hỏng rồi!
+t2.l6 | com | Chị mang cái bảng theo đây. Vua đọc lại một lần xem?
+t2.l7 | deoem | Ta đọc đúng rồi mà! Nhưng mà… lỡ sai thì… ngượng lắm chị ạ.
+t2.l8 | deo | Vậy thì không ai sửa số cả. Anh chỉ sửa… cái đầu em thôi!
+t2.l9 | ke | Dẻo ôm hai chân Vua, nhẹ nhàng dốc ngược Vua lên.
+t2.l10 | deoem | Ơ! Số chín! Rõ ràng là số chín! Ai vừa lật cái tháp thế?
+t2.l11 | besao | Số chín thì có mẹo! Cộng hai chữ số lại, được chín thì chia hết cho chín.
+t3.l1 | ke | Từ lúc ấy Vua đi bằng tay, chân chổng lên trời, để đọc cho chuẩn.
+t3.l2 | deoem | Cửa này số tám mươi mốt! | 81 : 9 = 9
+t3.l3 | bedeo | Em đứng xuôi thì lại thấy mười tám ạ. | 18 : 9 = 2
+t3.l4 | besao | Cả hai đều được! Một cộng tám là chín, mà tám cộng một cũng là chín! | 1 + 8 = 9
+t3.l5 | ke | Cửa thật đây rồi! Nhưng trên cửa có ba ổ khóa tròn, ổ nào cũng bị mất số.
+t3.l6 | besao | Ổ thứ nhất còn số hai đứng trước. Số nào cộng với hai thì được chín?
+t3.l7 | ke | Bé xoay vòng số bằng ngón tay, tới đúng số ấy thì khóa kêu tách nhé! | ? : 9 = 3
+t3.l8 | bin | Tách! Hai mươi bảy chia chín bằng ba. Bíp bíp bíp! | 27 : 9 = 3
+t3.l9 | ke | Ổ thứ hai còn số ba đứng trước. Bé xoay tiếp nào! | ? : 9 = 4
+t3.l10 | bedeo | Ba với sáu là chín. Ba mươi sáu chia chín bằng bốn! | 36 : 9 = 4
+t3.l11 | ke | Vua ghé mắt nhìn vào lỗ khóa cuối cùng. Từ bên kia, một con mắt tròn xoe… nhìn lại Vua!
+t3.l12 | deoem | Áaa! Cái khóa nó nhìn trộm ta!
+t4.l1 | ke | Cốm ghé vào xem, thì lỗ khóa lại tối om như thường.
+t4.l2 | com | Ổ này mất cả hai số, chỉ còn mẩu giấy: Tôi chia cho chín thì được năm.
+t4.l3 | ke | Bé xoay cả hai vòng số, tìm ra số bí mật ấy nhé! | ? : 9 = 5
+t4.l4 | besao | Bốn với năm là chín. Bốn mươi lăm chia chín bằng năm! | 45 : 9 = 5
+t4.l5 | ke | Tách! Cửa mở ra… một cái cửa nữa, bé tí, cao chưa tới bụng Cốm.
+t4.l6 | bin | Bíp. Cửa này chỉ bạn nào tí hon mới chui lọt. Đang quét… Vua Tí Hon!
+t4.l7 | deoem | Một mình ta á? Bên trong có… chổi không?
+t4.l8 | deo | Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!
+t4.l9 | ke | Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng.
+t4.l10 | deoem | Chìa khóa tí hon! Nó đúng là cỡ của ta!
+t5.l1 | besao | Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!
+t5.l2 | ke | Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác.
+t5.l3 | deoem | Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé.
+t5.l4 | bin | Bíp. Nhắc khẽ: vương miện của Vua đang đội ở chân.
+t5.l5 | ke | Cổng tháp từ từ mở. Nắng chiều ùa vào, vàng rực cả sàn.
+t5.l6 | com | Ơ, có ai đứng chờ mình ngoài kia thế nhỉ?
+ket | ke | Cái chổi đang quét sân, ngẩng lên: Lối ra à? Tôi đi ra đi vào suốt. Sao không ai hỏi tôi?
+q1 | Cửa nào là cửa thật, số chia hết cho chín? | 54 / 46 / 19 | Cộng hai chữ số lại, xem số nào được chín. | Năm với bốn là chín! Cửa mở rồi.
+q2 | Số chín lộn ngược thì trông giống số nào? | Số sáu / Số tám / Số không | Thử nghiêng đầu như Vua đi bằng tay xem! | Số sáu! Vì thế Vua mới gặp cái chổi hoài.
+q3 | Sáu mươi ba chia chín bằng mấy? 63 : 9 = ? | 7 / 6 / 9 | Chín nhân mấy thì bằng sáu mươi ba? | Bảy! Tách một cái là mở.
+q4 | Ổ khóa còn số bảy đứng trước. Số nào đi cùng để chia hết cho chín? | Số hai / Số chín / Số bảy | Bảy cộng mấy thì được chín? | Số hai! Bảy mươi hai chia chín bằng tám đấy.

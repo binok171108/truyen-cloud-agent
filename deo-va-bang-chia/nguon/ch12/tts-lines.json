@@ -1,0 +1,558 @@
+{
+ "chapter": "cuuchia-ch12",
+ "title": "Chương 12: Tiệc Ghế Âm Nhạc",
+ "lines": [
+  {
+   "id": "cuuchia-ch12-t1-l1",
+   "goc": "moi12.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lạch bạch, lạch bạch! Một cái ghế chạy ngang phòng tiệc. Trên ghế, Mơ đang ngủ ngon lành."
+  },
+  {
+   "id": "cuuchia-ch12-t1-l2",
+   "goc": "moi12.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mơ ơi, dậy đi! Ghế của cậu đang chạy kìa!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l3",
+   "goc": "moi12.t1.l3",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Ừ… cho tớ xuống… bến sau nhé… khò…"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l4",
+   "goc": "moi12.t1.l4",
+   "scene": "s1",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ộp! Đàn ghế này mê nhạc lắm. Trống đúng nhịp thì ngoan, sai nhịp là bỏ chạy!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l5",
+   "goc": "moi12.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế thì dễ! Nhạc phải theo ý Vua! Đưa dùi đây!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l6",
+   "goc": "moi12.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tùng! Cắc cắc! Beng! Tùng tùng tùng… xoảng!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l7",
+   "goc": "moi12.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả mười hai cái ghế khựng lại. Rồi chúng quay đầu, chạy tán loạn!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l8",
+   "goc": "moi12.t1.l8",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có một cái mỏi chân quá, ngồi phịch luôn… lên lưng Dẻo."
+  },
+  {
+   "id": "cuuchia-ch12-t1-l9",
+   "goc": "moi12.t1.l9",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ơ, hôm nay đến lượt ghế ngồi lên người à? Ghế ngồi có êm không?"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l10",
+   "goc": "moi12.t1.l10",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chị Cốm khoan hỏi! Em biết rồi, em đánh trống dở ẹc!"
+  },
+  {
+   "id": "cuuchia-ch12-t1-l11",
+   "goc": "moi12.t1.l11",
+   "scene": "s1",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ra sân nhảy mau! Ghế của Mơ phi ra ngoài đó rồi, ộp!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l1",
+   "goc": "moi12.t2.l1",
+   "scene": "s2",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Nghe này: TÙNG cắc cắc! Một mạnh, hai nhẹ. Nhịp ba thì cứ ba ghế nắm tay thành một vòng."
+  },
+  {
+   "id": "cuuchia-ch12-t2-l2",
+   "goc": "moi12.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé gõ trống nhịp ba nhé! Nhấn mạnh tiếng đầu, gọi cả mười hai cái ghế quay về!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l3",
+   "goc": "moi12.t2.l3",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bốn vòng! Mười hai chia ba bằng bốn."
+  },
+  {
+   "id": "cuuchia-ch12-t2-l4",
+   "goc": "moi12.t2.l4",
+   "scene": "s2",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Nhưng sân chỉ có ba vòng đèn. Vòng thứ tư đứng trong tối, nó sợ, nó lại chạy mất!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l5",
+   "goc": "moi12.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Muốn bớt một vòng thì mỗi vòng phải đông ghế hơn."
+  },
+  {
+   "id": "cuuchia-ch12-t2-l6",
+   "goc": "moi12.t2.l6",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế thì nhịp năm! Ta thích số năm!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l7",
+   "goc": "moi12.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm ghế một vòng, năm ghế một vòng. Còn hai cái ghế đứng ngơ ngác giữa sân."
+  },
+  {
+   "id": "cuuchia-ch12-t2-l8",
+   "goc": "moi12.t2.l8",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười cái thì vừa hai vòng. Hai cái lẻ đang giận, đòi ngồi lên đầu Vua kìa!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l9",
+   "goc": "moi12.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé thử gõ nhịp bốn xem sao, một mạnh ba nhẹ nhé!"
+  },
+  {
+   "id": "cuuchia-ch12-t2-l10",
+   "goc": "moi12.t2.l10",
+   "scene": "s2",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ba vòng ghế, ba vòng đèn, vừa khít! Mười hai chia bốn bằng ba, ộp!"
+  },
+  {
+   "id": "cuuchia-ch12-t3-l1",
+   "goc": "moi12.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đàn ghế xoay tròn dưới đèn, nhẹ nhàng như thiên nga. Thiên nga bốn chân."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l2",
+   "goc": "moi12.t3.l2",
+   "scene": "s3",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Mẹ ơi… sao hôm nay… trái đất quay nhanh thế…"
+  },
+  {
+   "id": "cuuchia-ch12-t3-l3",
+   "goc": "moi12.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ghế của Mơ kẹt giữa vòng rồi. Phải cho đàn ghế tách ra từng đôi thì mới có lối vào."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l4",
+   "goc": "moi12.t3.l4",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Từng đôi là nhịp hai! Để ta đánh… khẽ thôi, cho Mơ ngủ."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l5",
+   "goc": "moi12.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "TÙNG cắc, TÙNG cắc. Lần đầu tiên, tiếng trống của Vua dịu dàng như ru em."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l6",
+   "goc": "moi12.t3.l6",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Sáu đôi, thẳng hàng. Mười hai chia hai bằng sáu. Vua đánh đúng rồi ạ!"
+  },
+  {
+   "id": "cuuchia-ch12-t3-l7",
+   "goc": "moi12.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo vươn tay qua ba đôi ghế, bế Mơ lên, nhẹ như bế một cái gối."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l8",
+   "goc": "moi12.t3.l8",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Nhạc êm quá… tớ cũng… buồn ngủ… Ơ, ai đỡ tớ với, tớ đang bế Mơ!"
+  },
+  {
+   "id": "cuuchia-ch12-t3-l9",
+   "goc": "moi12.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau tấm rèm có tiếng chân ai nhịp theo trống. Trống ngừng, tiếng chân cũng ngừng."
+  },
+  {
+   "id": "cuuchia-ch12-t3-l10",
+   "goc": "moi12.t3.l10",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Dư à? Ra đây nhảy với tớ đi!"
+  },
+  {
+   "id": "cuuchia-ch12-t3-l11",
+   "goc": "moi12.t3.l11",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tấm rèm run run. Một ngón chân cái thò ra, vẫy vẫy, rồi thụt vào mất."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l1",
+   "goc": "moi12.t4.l1",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Bánh vòng ra lò rồi! Nhưng chỉ có hai cái bàn tròn. Mười hai ghế phải vào vừa hai bàn!"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l2",
+   "goc": "moi12.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chỉ hai vòng thôi thì mỗi vòng phải mấy ghế nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l3",
+   "goc": "moi12.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đến lượt khó nhất! Bé tự chọn nhịp rồi gõ, sao cho đàn ghế chia đều vào hai bàn!"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l4",
+   "goc": "moi12.t4.l4",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Nhịp sáu! Mười hai chia sáu bằng hai. Ộp ộp, tay trống số một đây rồi!"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l5",
+   "goc": "moi12.t4.l5",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vẫn mười hai cái ghế ấy. Mỗi vòng càng đông thì số vòng càng ít."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l6",
+   "goc": "moi12.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai cũng vừa định ngồi xuống thì đàn ghế thở hổn hển. Cả ngày nay chúng chạy có nghỉ đâu."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l7",
+   "goc": "moi12.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cái ghế kéo áo Vua, chỉ chỉ xuống sàn."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l8",
+   "goc": "moi12.t4.l8",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hả? Ghế mỏi chân nên ghế muốn… ngồi lên ta?"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l9",
+   "goc": "moi12.t4.l9",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Phải đấy! Ghế cho mình ngồi bao nhiêu lần rồi mà."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l10",
+   "goc": "moi12.t4.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả bọn nằm sấp xuống cạnh Mơ đang ngủ. Sáu cái lưng, mỗi lưng hai cái ghế ngồi, đung đưa bốn chân."
+  },
+  {
+   "id": "cuuchia-ch12-t4-l11",
+   "goc": "moi12.t4.l11",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Từ nay muốn đánh trống thì phải nghe trước đã. Nghe bằng tai, và… bằng cả lưng nữa. Ui da!"
+  },
+  {
+   "id": "cuuchia-ch12-t4-l12",
+   "goc": "moi12.t4.l12",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bánh còn thừa một cái, em để cạnh tấm rèm, có gắn tên: Phần của Dư."
+  },
+  {
+   "id": "cuuchia-ch12-q1-cauHoi",
+   "goc": "moi12.q1.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai cái ghế nghe trống nhịp sáu thì tụ thành mấy vòng?"
+  },
+  {
+   "id": "cuuchia-ch12-q1-khen",
+   "goc": "moi12.q1.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai vòng! Bé có tai nghe nhạc đấy."
+  },
+  {
+   "id": "cuuchia-ch12-q1-goiY",
+   "goc": "moi12.q1.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhịp sáu thì mỗi vòng có sáu ghế."
+  },
+  {
+   "id": "cuuchia-ch12-q1-lc1",
+   "goc": "moi12.q1.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai vòng"
+  },
+  {
+   "id": "cuuchia-ch12-q1-lc2",
+   "goc": "moi12.q1.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu vòng"
+  },
+  {
+   "id": "cuuchia-ch12-q1-lc3",
+   "goc": "moi12.q1.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba vòng"
+  },
+  {
+   "id": "cuuchia-ch12-q2-cauHoi",
+   "goc": "moi12.q2.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đang nhịp ba, đổi sang nhịp bốn thì số vòng ghế thế nào?"
+  },
+  {
+   "id": "cuuchia-ch12-q2-khen",
+   "goc": "moi12.q2.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ít đi một vòng, từ bốn còn ba!"
+  },
+  {
+   "id": "cuuchia-ch12-q2-goiY",
+   "goc": "moi12.q2.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi vòng đông hơn mà số ghế vẫn thế."
+  },
+  {
+   "id": "cuuchia-ch12-q2-lc1",
+   "goc": "moi12.q2.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ít đi"
+  },
+  {
+   "id": "cuuchia-ch12-q2-lc2",
+   "goc": "moi12.q2.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều lên"
+  },
+  {
+   "id": "cuuchia-ch12-q2-lc3",
+   "goc": "moi12.q2.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẫn thế"
+  },
+  {
+   "id": "cuuchia-ch12-q3-cauHoi",
+   "goc": "moi12.q3.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi tư chia sáu bằng mấy? 24 : 6 = ?"
+  },
+  {
+   "id": "cuuchia-ch12-q3-khen",
+   "goc": "moi12.q3.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn! Tùng cắc cắc cắc cắc cắc!"
+  },
+  {
+   "id": "cuuchia-ch12-q3-goiY",
+   "goc": "moi12.q3.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu nhân mấy thì bằng hai mươi tư?"
+  },
+  {
+   "id": "cuuchia-ch12-q3-lc1",
+   "goc": "moi12.q3.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "4"
+  },
+  {
+   "id": "cuuchia-ch12-q3-lc2",
+   "goc": "moi12.q3.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "3"
+  },
+  {
+   "id": "cuuchia-ch12-q3-lc3",
+   "goc": "moi12.q3.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "18"
+  },
+  {
+   "id": "cuuchia-ch12-q4-cauHoi",
+   "goc": "moi12.q4.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai cái ghế mà đánh nhịp năm thì sao?"
+  },
+  {
+   "id": "cuuchia-ch12-q4-khen",
+   "goc": "moi12.q4.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa hai! Cẩn thận chúng ngồi lên đầu đấy."
+  },
+  {
+   "id": "cuuchia-ch12-q4-goiY",
+   "goc": "moi12.q4.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai vòng năm ghế là mười ghế rồi."
+  },
+  {
+   "id": "cuuchia-ch12-q4-lc1",
+   "goc": "moi12.q4.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa hai cái ghế"
+  },
+  {
+   "id": "cuuchia-ch12-q4-lc2",
+   "goc": "moi12.q4.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa đủ ba vòng"
+  },
+  {
+   "id": "cuuchia-ch12-q4-lc3",
+   "goc": "moi12.q4.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa năm cái ghế"
+  },
+  {
+   "id": "cuuchia-ch12-ket",
+   "goc": "moi12.ket",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khuya lắm, tiệc tan hết rồi, Mơ mới ngồi bật dậy, tỉnh như sáo: Ủa, tiệc bắt đầu chưa?"
+  }
+ ]
+}

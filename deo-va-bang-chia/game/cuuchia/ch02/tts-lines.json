@@ -1,0 +1,590 @@
+{
+ "chapter": "cuuchia-ch02",
+ "title": "Chương 2: Phiên tòa chia đôi",
+ "lines": [
+  {
+   "id": "cuuchia-ch02-t1-l1",
+   "goc": "moi02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốc! Cốc! Cốc! Bé Dẻo đội tóc giả bằng bông, gõ búa xuống bàn. Cái bàn kêu: Ái!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l2",
+   "goc": "moi02.t1.l2",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Gõ nhẹ thôi! Hôm nay tớ vừa làm bàn, vừa làm người đi kiện đấy!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l3",
+   "goc": "moi02.t1.l3",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Tòa mở cửa! Anh Dẻo kiện Vua Tí Hon, tội chia sô-cô-la ăn gian."
+  },
+  {
+   "id": "cuuchia-ch02-t1-l4",
+   "goc": "moi02.t1.l4",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Chia đôi mà Vua giữ sáu ô, tớ được có hai ô!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l5",
+   "goc": "moi02.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thì chia đôi là cho anh một đôi! Hai ô, đúng một đôi rồi, kiện gì nữa?"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l6",
+   "goc": "moi02.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả tòa im phăng phắc. Chim trên cây cũng quên cả hót."
+  },
+  {
+   "id": "cuuchia-ch02-t1-l7",
+   "goc": "moi02.t1.l7",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Một đôi là hai… Nghe đúng từng chữ. Ôi, tòa chóng mặt quá!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l8",
+   "goc": "moi02.t1.l8",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sáu với hai là tám. Mà thanh này có chín ô cơ mà?"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l9",
+   "goc": "moi02.t1.l9",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ô thừa ấy hả? Ta vừa quay đi quay lại là nó biến mất. Ta thề!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l10",
+   "goc": "moi02.t1.l10",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chẳng nói gì. Cốm chỉ nhướn một bên lông mày."
+  },
+  {
+   "id": "cuuchia-ch02-t1-l11",
+   "goc": "moi02.t1.l11",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chị đừng nhướn mày nữa! Thôi được, luật mới: chia làm hai phần, nhưng phần Vua to hơn!"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l12",
+   "goc": "moi02.t1.l12",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Muốn biết phần nào to hơn thì đem cân! Sân cát nhà tớ có cái bập bênh đấy."
+  },
+  {
+   "id": "cuuchia-ch02-t1-l13",
+   "goc": "moi02.t1.l13",
+   "scene": "s1",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "Thưa… tòa… Hôm… qua… ông… có… nhìn… thấy…"
+  },
+  {
+   "id": "cuuchia-ch02-t1-l14",
+   "goc": "moi02.t1.l14",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Ông là người làm chứng ạ? Ông cứ nói dần nhé, tòa ra sân cát trước đây!"
+  },
+  {
+   "id": "cuuchia-ch02-t2-l1",
+   "goc": "moi02.t2.l1",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tám quả dưa này là tám ô sô-cô-la. Vua sáu quả, anh Dẻo hai quả. Mời hai bên ngồi!"
+  },
+  {
+   "id": "cuuchia-ch02-t2-l2",
+   "goc": "moi02.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vèo! Bên Vua nặng trịch, tụt xuống cái… tõm! Vua ngồi giữa vũng bùn."
+  },
+  {
+   "id": "cuuchia-ch02-t2-l3",
+   "goc": "moi02.t2.l3",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Còn tớ thì ở tít trên này! Có con chim đang làm tổ trên đầu tớ."
+  },
+  {
+   "id": "cuuchia-ch02-t2-l4",
+   "goc": "moi02.t2.l4",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cho ta lên! Bùn chui vào tai ta rồi!"
+  },
+  {
+   "id": "cuuchia-ch02-t2-l5",
+   "goc": "moi02.t2.l5",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Không được ạ. Phần Vua to hơn thì nặng hơn. Nặng hơn thì… ở dưới."
+  },
+  {
+   "id": "cuuchia-ch02-t2-l6",
+   "goc": "moi02.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Muốn cả hai cùng xuống đất thì hai bên phải thế nào nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch02-t2-l7",
+   "goc": "moi02.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé giúp Vua nhé! Kéo dưa từ bên nặng sang bên nhẹ, cho bập bênh nằm ngang."
+  },
+  {
+   "id": "cuuchia-ch02-t2-l8",
+   "goc": "moi02.t2.l8",
+   "scene": "s2",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Hai bên bằng nhau rồi! Tám chia hai bằng bốn, mỗi bên bốn quả."
+  },
+  {
+   "id": "cuuchia-ch02-t2-l9",
+   "goc": "moi02.t2.l9",
+   "scene": "s2",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "…nhìn… thấy… hai…"
+  },
+  {
+   "id": "cuuchia-ch02-t2-l10",
+   "goc": "moi02.t2.l10",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bập bênh từ từ nằm ngang. Dẻo đặt chân xuống đất. Con chim đặt luôn một quả trứng lên đầu Dẻo."
+  },
+  {
+   "id": "cuuchia-ch02-t3-l1",
+   "goc": "moi02.t3.l1",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bằng nhau thì chán lắm! Để ta lén ôm thêm ít dưa nữa…"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l2",
+   "goc": "moi02.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ôm thêm những sáu quả. Bây giờ bên Vua mười quả, bên Dẻo vẫn bốn quả."
+  },
+  {
+   "id": "cuuchia-ch02-t3-l3",
+   "goc": "moi02.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "TÕM! Lần này Vua lún tới tận cổ. Trên mặt bùn chỉ còn cái vương miện biết nói."
+  },
+  {
+   "id": "cuuchia-ch02-t3-l4",
+   "goc": "moi02.t3.l4",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ụp… ụp… Ta không sao… ụp… ta thích ở đây mà!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l5",
+   "goc": "moi02.t3.l5",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ lên cao hơn cả lúc nãy! Cốm ơi, tớ thấy nóc nhà mình rồi!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l6",
+   "goc": "moi02.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua hơn Dẻo sáu quả. Hay là chuyển cả sáu quả sang?"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l7",
+   "goc": "moi02.t3.l7",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Thế thì anh Dẻo rơi xuống bùn, còn Vua bay lên trời. Kiện nhau tới sáng mai ạ!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l8",
+   "goc": "moi02.t3.l8",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Chỉ chuyển một nửa chỗ hơn thôi. Sáu chia hai bằng ba quả!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l9",
+   "goc": "moi02.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé kéo dưa sang bên Dẻo, cho bập bênh nằm ngang lần nữa nhé!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l10",
+   "goc": "moi02.t3.l10",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười quả bớt ba, bốn quả thêm ba. Mười bốn chia hai bằng bảy!"
+  },
+  {
+   "id": "cuuchia-ch02-t3-l11",
+   "goc": "moi02.t3.l11",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua trồi lên khỏi bùn, nâu bóng từ đầu đến chân, giống hệt một thanh sô-cô-la."
+  },
+  {
+   "id": "cuuchia-ch02-t3-l12",
+   "goc": "moi02.t3.l12",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ôi, nhắc mới nhớ! Sô-cô-la của tớ đâu rồi?"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l1",
+   "goc": "moi02.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sô-cô-la để trên gốc cây, giữa trưa nắng. Ông Rùa vẫn đứng cạnh, vẫn đang nói dở."
+  },
+  {
+   "id": "cuuchia-ch02-t4-l2",
+   "goc": "moi02.t4.l2",
+   "scene": "s4",
+   "voice": "ongrua",
+   "speaker": "Ông Rùa",
+   "text": "…con… mắt… Với… cả… sô-cô-la… đang… chảy… đấy… các… cháu."
+  },
+  {
+   "id": "cuuchia-ch02-t4-l3",
+   "goc": "moi02.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muộn mất rồi! Sô-cô-la chảy thành vũng. Mười chú kiến chia làm hai đội, mỗi đội năm chú, đang tranh nhau liếm."
+  },
+  {
+   "id": "cuuchia-ch02-t4-l4",
+   "goc": "moi02.t4.l4",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hu hu… Thế là cả anh cả em chẳng ai có miếng nào!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l5",
+   "goc": "moi02.t4.l5",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Đừng khóc! Vườn tớ có mười hai quả dâu chín đây. Nhưng ai chia bây giờ?"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l6",
+   "goc": "moi02.t4.l6",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Tòa tuyên án: Vua chia, nhưng anh Dẻo được chọn trước!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l7",
+   "goc": "moi02.t4.l7",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Đĩa này tám quả, đĩa kia bốn quả. Anh ơi, đĩa bốn… đẹp hơn nhiều nhé!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l8",
+   "goc": "moi02.t4.l8",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Anh hiền thôi, chứ anh biết đếm. Anh chọn đĩa tám!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l9",
+   "goc": "moi02.t4.l9",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Á, chờ đã! Bé ơi, kéo dâu giúp ta cho hai đĩa y hệt nhau, nhanh lên!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l10",
+   "goc": "moi02.t4.l10",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l11",
+   "goc": "moi02.t4.l11",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!"
+  },
+  {
+   "id": "cuuchia-ch02-t4-l12",
+   "goc": "moi02.t4.l12",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau."
+  },
+  {
+   "id": "cuuchia-ch02-q1-cauHoi",
+   "goc": "moi02.q1.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa?"
+  },
+  {
+   "id": "cuuchia-ch02-q1-khen",
+   "goc": "moi02.q1.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chuẩn! Mỗi người bốn ô mới là chia đôi."
+  },
+  {
+   "id": "cuuchia-ch02-q1-goiY",
+   "goc": "moi02.q1.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia đôi là hai phần thế nào nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch02-q1-lc1",
+   "goc": "moi02.q1.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chưa, phải bằng nhau"
+  },
+  {
+   "id": "cuuchia-ch02-q1-lc2",
+   "goc": "moi02.q1.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng, một đôi là hai"
+  },
+  {
+   "id": "cuuchia-ch02-q1-lc3",
+   "goc": "moi02.q1.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng, Vua phải nhiều hơn"
+  },
+  {
+   "id": "cuuchia-ch02-q2-cauHoi",
+   "goc": "moi02.q2.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên trái bập bênh có bảy quả dưa, bên phải có ba quả. Chuyển mấy quả thì nằm ngang?"
+  },
+  {
+   "id": "cuuchia-ch02-q2-khen",
+   "goc": "moi02.q2.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai quả! Vua thoát khỏi bùn rồi."
+  },
+  {
+   "id": "cuuchia-ch02-q2-goiY",
+   "goc": "moi02.q2.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên trái hơn bốn quả. Chỉ chuyển một nửa chỗ hơn thôi."
+  },
+  {
+   "id": "cuuchia-ch02-q2-lc1",
+   "goc": "moi02.q2.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai quả"
+  },
+  {
+   "id": "cuuchia-ch02-q2-lc2",
+   "goc": "moi02.q2.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn quả"
+  },
+  {
+   "id": "cuuchia-ch02-q2-lc3",
+   "goc": "moi02.q2.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy quả"
+  },
+  {
+   "id": "cuuchia-ch02-q3-cauHoi",
+   "goc": "moi02.q3.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười tám chia hai bằng mấy? 18 : 2 = ?"
+  },
+  {
+   "id": "cuuchia-ch02-q3-khen",
+   "goc": "moi02.q3.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín! Tòa xin khen bé một tiếng búa: cốc!"
+  },
+  {
+   "id": "cuuchia-ch02-q3-goiY",
+   "goc": "moi02.q3.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai số nào giống hệt nhau cộng lại thành mười tám?"
+  },
+  {
+   "id": "cuuchia-ch02-q3-lc1",
+   "goc": "moi02.q3.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "9"
+  },
+  {
+   "id": "cuuchia-ch02-q3-lc2",
+   "goc": "moi02.q3.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "8"
+  },
+  {
+   "id": "cuuchia-ch02-q3-lc3",
+   "goc": "moi02.q3.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "16"
+  },
+  {
+   "id": "cuuchia-ch02-q4-cauHoi",
+   "goc": "moi02.q4.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn chia bánh, còn em gái bạn được chọn trước. Bạn nên chia thế nào?"
+  },
+  {
+   "id": "cuuchia-ch02-q4-khen",
+   "goc": "moi02.q4.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bằng nhau thì ai chọn trước cũng vui!"
+  },
+  {
+   "id": "cuuchia-ch02-q4-goiY",
+   "goc": "moi02.q4.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếu chia lệch thì phần nhỏ sẽ về tay ai?"
+  },
+  {
+   "id": "cuuchia-ch02-q4-lc1",
+   "goc": "moi02.q4.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai phần bằng nhau"
+  },
+  {
+   "id": "cuuchia-ch02-q4-lc2",
+   "goc": "moi02.q4.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một phần to, một phần nhỏ"
+  },
+  {
+   "id": "cuuchia-ch02-q4-lc3",
+   "goc": "moi02.q4.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu bớt một miếng"
+  },
+  {
+   "id": "cuuchia-ch02-ket",
+   "goc": "moi02.ket",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?"
+  }
+ ]
+}

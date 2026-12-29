@@ -1,0 +1,614 @@
+{
+ "chapter": "cuuchia-ch11",
+ "title": "Chương 11: Quái Vật Ăn Kẹo",
+ "lines": [
+  {
+   "id": "cuuchia-ch11-t1-l1",
+   "goc": "moi11.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phụt! Mất điện. Cả nhà tối om như trong bụng cá voi."
+  },
+  {
+   "id": "cuuchia-ch11-t1-l2",
+   "goc": "moi11.t1.l2",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ai vừa giẫm vào chân tớ đấy?"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l3",
+   "goc": "moi11.t1.l3",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Em. Chân anh dài từ cửa tới tận giường, em tránh sao nổi."
+  },
+  {
+   "id": "cuuchia-ch11-t1-l4",
+   "goc": "moi11.t1.l4",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta… ta không sợ! Đêm nay quái vật cũng phải sợ Vua!"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l5",
+   "goc": "moi11.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua nói câu ấy từ trong chăn, dưới gối, sau lưng con gấu bông."
+  },
+  {
+   "id": "cuuchia-ch11-t1-l6",
+   "goc": "moi11.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Điểm danh nào! Ai có mặt thì lên tiếng."
+  },
+  {
+   "id": "cuuchia-ch11-t1-l7",
+   "goc": "moi11.t1.l7",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Có Dẻo đây!"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l8",
+   "goc": "moi11.t1.l8",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Có… có Vua đây!"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l9",
+   "goc": "moi11.t1.l9",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Có em đây. Với chị Cốm nữa là bốn, đủ cả nhà."
+  },
+  {
+   "id": "cuuchia-ch11-t1-l10",
+   "goc": "moi11.t1.l10",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm tìm được cái đèn pin rồi! Bé rọi khắp phòng, tìm cho ra từng đôi mắt nhé!"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l11",
+   "goc": "moi11.t1.l11",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Tám con mắt, mỗi bạn hai mắt. Tám chia hai bằng bốn, đủ bốn bạn!"
+  },
+  {
+   "id": "cuuchia-ch11-t1-l12",
+   "goc": "moi11.t1.l12",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vòng sáng lướt qua gầm bàn. Ở đó… thêm hai con mắt nữa, chớp chớp!"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l1",
+   "goc": "moi11.t2.l1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mười con mắt thì phải là năm bạn. Mà nhà mình chỉ có bốn. Ai là bạn thứ năm?"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l2",
+   "goc": "moi11.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lạch bạch, lạch bạch! Đôi mắt ấy chạy vụt ra vườn."
+  },
+  {
+   "id": "cuuchia-ch11-t2-l3",
+   "goc": "moi11.t2.l3",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Nó sợ ta đấy! Nhưng mà… sao ta cũng đang chạy nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l4",
+   "goc": "moi11.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài vườn, bụi cây nào cũng đầy mắt. Mắt xanh, mắt vàng, mắt nào cũng lườm lườm."
+  },
+  {
+   "id": "cuuchia-ch11-t2-l5",
+   "goc": "moi11.t2.l5",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Chào các bác quái vật! Các bác ăn cơm chưa ạ?"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l6",
+   "goc": "moi11.t2.l6",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Loại quái vật này có ba mắt. Phải đếm cẩn thận mới biết là mấy con."
+  },
+  {
+   "id": "cuuchia-ch11-t2-l7",
+   "goc": "moi11.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé rọi đèn vào bụi cây, cứ đủ ba con mắt là lộ ra một con quái vật!"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l8",
+   "goc": "moi11.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mười hai chia ba bằng bốn. Bốn con quái vật… bằng giấy?"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l9",
+   "goc": "moi11.t2.l9",
+   "scene": "s2",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Úm ba la! Hù! Đèn lồng quái vật của tớ đấy!"
+  },
+  {
+   "id": "cuuchia-ch11-t2-l10",
+   "goc": "moi11.t2.l10",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua trùm chăn, hù lại một tiếng. Ớt nhảy dựng lên, cái đuôi xù to như chổi."
+  },
+  {
+   "id": "cuuchia-ch11-t2-l11",
+   "goc": "moi11.t2.l11",
+   "scene": "s2",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ treo đèn để dọa kẻ trộm kẹo! Hễ tớ chia kẹo mà thừa một cái là cái ấy biến mất!"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l1",
+   "goc": "moi11.t3.l1",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Để em khám. Trên hũ kẹo có mười dấu ngón tay."
+  },
+  {
+   "id": "cuuchia-ch11-t3-l2",
+   "goc": "moi11.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi bàn tay năm ngón. Mười chia năm bằng hai bàn tay!"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l3",
+   "goc": "moi11.t3.l3",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Kẻ trộm có hai tay… Tớ cũng có hai tay! Hay là tớ nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l4",
+   "goc": "moi11.t3.l4",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Dấu tay này bé xíu. Tay anh thì ôm hết cả cái hũ."
+  },
+  {
+   "id": "cuuchia-ch11-t3-l5",
+   "goc": "moi11.t3.l5",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ nghi lũ mèo hàng xóm lắm. Dưới đất toàn vết chân kìa!"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l6",
+   "goc": "moi11.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi con mèo có bốn chân. Bé rọi đèn tìm vết chân, xem mấy con mèo vừa đi qua nhé!"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l7",
+   "goc": "moi11.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mười hai chia bốn bằng ba con mèo!"
+  },
+  {
+   "id": "cuuchia-ch11-t3-l8",
+   "goc": "moi11.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Meo! Meo! Meo! Ba con mèo trên mái nhà quay mặt đi: Kẹo á? Bọn tôi chỉ ăn cá thôi."
+  },
+  {
+   "id": "cuuchia-ch11-t3-l9",
+   "goc": "moi11.t3.l9",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Còn hai vết chân bé tí, đi về phía quầy kẹo. Hai vết là của một bạn thôi."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l1",
+   "goc": "moi11.t4.l1",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Quái vật sợ Vua! Ta đi đầu! Cả nhà… đi trước ta nhé!"
+  },
+  {
+   "id": "cuuchia-ch11-t4-l2",
+   "goc": "moi11.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua bước một bước. Trong bóng tối, ai đó cũng bước một bước."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l3",
+   "goc": "moi11.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua giơ tay. Người ta giơ tay. Vua nghiêng đầu. Người ta cũng nghiêng đầu."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l4",
+   "goc": "moi11.t4.l4",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "À, cái gương! Trông ta oai phết!"
+  },
+  {
+   "id": "cuuchia-ch11-t4-l5",
+   "goc": "moi11.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hắt xì! Cái gương… vừa hắt xì."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l6",
+   "goc": "moi11.t4.l6",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "ÁÁÁ!"
+  },
+  {
+   "id": "cuuchia-ch11-t4-l7",
+   "goc": "moi11.t4.l7",
+   "scene": "s4",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "ÁÁÁ!"
+  },
+  {
+   "id": "cuuchia-ch11-t4-l8",
+   "goc": "moi11.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cùng hét, cùng chạy, rồi cùng trốn vào đúng một chỗ: sau lưng Cốm!"
+  },
+  {
+   "id": "cuuchia-ch11-t4-l9",
+   "goc": "moi11.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ló ra bên trái. Bạn kia ló ra bên phải. Cộp! Hai cái mũi đụng nhau."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l10",
+   "goc": "moi11.t4.l10",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bé ơi, hạ đèn xuống nhé. Rọi nhẹ dưới đất thôi, kẻo bạn chói mắt."
+  },
+  {
+   "id": "cuuchia-ch11-t4-l11",
+   "goc": "moi11.t4.l11",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong vòng sáng là một bạn bé tẹo, hai sợi tóc xoăn, ôm khư khư một chiếc tất."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l1",
+   "goc": "moi11.t5.l1",
+   "scene": "s5",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Tớ… tớ là Dư. Chia xong mà thừa ra một, thì cái ấy là phần tớ."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l2",
+   "goc": "moi11.t5.l2",
+   "scene": "s5",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Tớ không ăn trộm đâu. Tớ tưởng đồ thừa thì chẳng ai cần… giống tớ."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l3",
+   "goc": "moi11.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai nói gì. Vua gãi gãi vương miện, rồi hắng giọng."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l4",
+   "goc": "moi11.t5.l4",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thừa đâu mà thừa! Lúc nãy có cậu hét cùng, tớ đỡ sợ hẳn!"
+  },
+  {
+   "id": "cuuchia-ch11-t5-l5",
+   "goc": "moi11.t5.l5",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười con mắt, năm bạn, mỗi bạn hai mắt. Em tính lại rồi, không thừa ai cả."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l6",
+   "goc": "moi11.t5.l6",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Hũ còn mười lăm cái kẹo. Mười lăm chia năm bằng ba, mỗi cậu ba cái! Tớ ăn suốt rồi."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l7",
+   "goc": "moi11.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phụt! Đèn bật sáng trưng. Bé Dư đỏ bừng hai má, chạy biến vào bụi cây."
+  },
+  {
+   "id": "cuuchia-ch11-t5-l8",
+   "goc": "moi11.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn ấy nhát thôi. Mình để dành phần kẹo cho bạn nhé."
+  },
+  {
+   "id": "cuuchia-ch11-q1-cauHoi",
+   "goc": "moi11.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong bụi có mười hai con mắt, mỗi bạn cú hai mắt. Có mấy bạn cú?"
+  },
+  {
+   "id": "cuuchia-ch11-q1-khen",
+   "goc": "moi11.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu bạn cú! Cú cũng phải nể bé."
+  },
+  {
+   "id": "cuuchia-ch11-q1-goiY",
+   "goc": "moi11.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai con mắt mới là một bạn thôi."
+  },
+  {
+   "id": "cuuchia-ch11-q1-lc1",
+   "goc": "moi11.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu bạn"
+  },
+  {
+   "id": "cuuchia-ch11-q1-lc2",
+   "goc": "moi11.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai bạn"
+  },
+  {
+   "id": "cuuchia-ch11-q1-lc3",
+   "goc": "moi11.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười bạn"
+  },
+  {
+   "id": "cuuchia-ch11-q2-cauHoi",
+   "goc": "moi11.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba con mèo đi qua thì để lại mấy vết chân? Mỗi chân một vết nhé."
+  },
+  {
+   "id": "cuuchia-ch11-q2-khen",
+   "goc": "moi11.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai vết! Bé là thám tử số một."
+  },
+  {
+   "id": "cuuchia-ch11-q2-goiY",
+   "goc": "moi11.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi con mèo có bốn chân cơ."
+  },
+  {
+   "id": "cuuchia-ch11-q2-lc1",
+   "goc": "moi11.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hai vết"
+  },
+  {
+   "id": "cuuchia-ch11-q2-lc2",
+   "goc": "moi11.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy vết"
+  },
+  {
+   "id": "cuuchia-ch11-q2-lc3",
+   "goc": "moi11.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba vết"
+  },
+  {
+   "id": "cuuchia-ch11-q3-cauHoi",
+   "goc": "moi11.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mươi chia bốn bằng mấy? 20 : 4 = ?"
+  },
+  {
+   "id": "cuuchia-ch11-q3-khen",
+   "goc": "moi11.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm! Quái vật giấy vỗ tay rào rào."
+  },
+  {
+   "id": "cuuchia-ch11-q3-goiY",
+   "goc": "moi11.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn nhân mấy thì bằng hai mươi?"
+  },
+  {
+   "id": "cuuchia-ch11-q3-lc1",
+   "goc": "moi11.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "5"
+  },
+  {
+   "id": "cuuchia-ch11-q3-lc2",
+   "goc": "moi11.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "4"
+  },
+  {
+   "id": "cuuchia-ch11-q3-lc3",
+   "goc": "moi11.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "16"
+  },
+  {
+   "id": "cuuchia-ch11-q4-cauHoi",
+   "goc": "moi11.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Dư hay nhận phần nào?"
+  },
+  {
+   "id": "cuuchia-ch11-q4-khen",
+   "goc": "moi11.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi. Từ nay nhớ chia cả phần Dư nhé!"
+  },
+  {
+   "id": "cuuchia-ch11-q4-goiY",
+   "goc": "moi11.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười viên bi mà chỉ còn chín, cái mất đi là cái nào?"
+  },
+  {
+   "id": "cuuchia-ch11-q4-lc1",
+   "goc": "moi11.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái thừa ra sau khi chia"
+  },
+  {
+   "id": "cuuchia-ch11-q4-lc2",
+   "goc": "moi11.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái to nhất"
+  },
+  {
+   "id": "cuuchia-ch11-q4-lc3",
+   "goc": "moi11.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tất cả"
+  },
+  {
+   "id": "cuuchia-ch11-ket",
+   "goc": "moi11.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng hôm sau, trên gối của Vua có một viên bi ve, lau sáng bóng. Đúng viên thứ mười!"
+  }
+ ]
+}

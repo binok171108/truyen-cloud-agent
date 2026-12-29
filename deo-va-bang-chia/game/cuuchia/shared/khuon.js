@@ -1,0 +1,50 @@
+// Scene 5 of every chapter (put the word in its blank, the seed into the Old Book, a new leaf on the tree), built from one pattern.
+//   import { trang5, dov5 } from '../shared/khuon.js';  import { SACH } from ch's own sach.js;
+//   props: { …yours, ...dov5(SACH, { zone: 'c' }) }      scenes: [ …, trang5(SACH, { zone: 'c', x: 12 + 1.05, light: 'dusk', title: '…' }) ]
+// x = world x of the book stand (zone centre + the GX given to gia_sach in world.py), z = its GZ (default -1.55), guong = true: the tree and Bác Cú left, Cốm right.
+// ban = more friends who stay and watch: { ti: { x, z, yaw } } (offsets from x, mirrored for you); troi: 0.2 = more sky in the opening picture; extra: { l2: [cmds], ket: [cmds], … } = your own additions to a line
+const RIGHT = [-18, 0, 0];
+const dat = (o) => { const a = 18 * Math.PI / 180, y = o.y - 0.075, z = 0.05; return [o.x, y * Math.cos(a) + z * Math.sin(a), -y * Math.sin(a) + z * Math.cos(a)]; };   // where a tile stands on the leaning page
+export function dov5(SACH, { zone = 'c', at = 'giasach' } = {}) {
+  const P = { sachbia: { zone, at }, trang: { zone, at, off: SACH.vang.map((_, i) => `vang${i + 1}`) }, cay: { zone, at: 'chau' }, la: { zone, at: 'chau', off: ['lamoi'] }, hat: { zone, at: { at, d: [-0.325, 0.05, 0.12] }, hidden: true, hold: { socket: 'FRONT', offset: [0, 0.05, 0.2] } }, trangbay: { zone, at: { at, d: [0.33, 0.12, 0.12] }, rot: [-18, 0, 0], hidden: true } };
+  SACH.o.forEach((o, g) => o.the.forEach((t, k) => { const n = o.the.length; P[`the${g + 1}${k}`] = { zone, at: { at: 'kechu', d: [(k - (n - 1) / 2) * 0.46, 0, 0] }, rot: [-8, 0, 0], hidden: g > 0 }; }));
+  return P;
+}
+export function trang5(SACH, o) {
+  const X = o.x, dz = (o.z ?? -1.55) + 1.55, m = o.guong ? -1 : 1, x = (d) => X + m * d, z = (v) => v + dz, G = SACH.o.length, L = SACH.vang.length, H = o.hatTu;
+  const giay = (y) => { const a = 18 * Math.PI / 180; return [y * Math.cos(a), -y * Math.sin(a)]; };   // height on the page -> up, depth
+  const viet = SACH.vang.flatMap((v, i) => { const [u, d] = giay(v.y), t = 850 + i * 900, y = 0.855 + u + 0.15, zz = z(-1.55 + d + 0.15); return [['delay', t - 250, ['fly', 'butlong', [X + 0.325 - v.w / 2, y, zz], [X + 0.1, 3], 1.6]], ['delay', t, ['fade', `trang/vang${i + 1}`, 1, 700, 0]], ['delay', t + 60, ['fly', 'butlong', [X + 0.325 + v.w / 2, y, zz], [X + 0.4, 3], 0.75]]]; });
+  const tatThe = SACH.o.flatMap((q, g) => q.the.map((_, k) => ['hide', `the${g + 1}${k}`])), dung = SACH.o.map((q, g) => `the${g + 1}${q.dung}`), oan = SACH.o.map((_, g) => ['hide', `trang/o${g + 1}`]);
+  const vang = SACH.vang.map((_, i) => ['show', `trang/vang${i + 1}`]), E = o.extra || {}, g5 = 'giasach', mid = { at: g5, d: [0.33, 0.1, 0.12] };
+  const items = SACH.o.flatMap((q, g) => q.the.map((_, k) => ({ prop: `the${g + 1}${k}`, g, sai: k !== q.dung || undefined, to: { at: g5, d: dat(q) }, rot: RIGHT, size: 68, goalSize: 64, snap: 48, grab: [0, 0.075, 0] })));
+  const cu = o.baccu || { x: 1.95, z: -0.98, yaw: -35 }, com = o.com || { x: -1.07, z: -0.86, yaw: 40 }, F = (c) => ({ fov: 40, yaw: 0, pitch: 6, ...c }), saoP = o.sao || { x: -1.63, y: 1.0, z: -1.45 }, but = o.butlong || { x: -0.99, y: 1.0, z: -1.32 };
+  const seedPose = [['hold', 'com', 'hat']];
+  return {
+    zone: o.zone || 'c', light: o.light || 'dusk', title: o.title || 'Ghép câu, hạt về sách',
+    camera: { target: [x(-0.15), 1.0 + (o.troi || 0), z(-0.9)], yaw: 0, pitch: 6 - (o.troi || 0) * 12, dist: 5.4, fov: 41, ...o.camera }, close: { target: [x(0), 0.92, z(-0.9)], yaw: 0, pitch: 6, dist: 4.0, fov: 41 }, ...(o.travelMs ? { travelMs: o.travelMs } : {}),
+    startActors: { com: { x: x(com.x), z: z(com.z), yaw: m * com.yaw }, baccu: { x: x(cu.x), z: z(cu.z), yaw: m * cu.yaw }, sao: { x: x(saoP.x), y: saoP.y, z: z(saoP.z), yaw: m * 30 }, butlong: { x: x(but.x), y: but.y, z: z(but.z), yaw: m * 20 }, ...Object.fromEntries(Object.entries(o.ban || {}).map(([k, q]) => [k, { ...q, x: x(q.x), z: z(q.z), yaw: m * (q.yaw || 0) }])) },
+    setup: [...(H ? [] : [['hide', 'hat']]), ...(o.setup || [])],
+    cham: [{ goc: 't5.c1', at: 'butlong', d: [0, 0.42, 0], tu: 1 }, { goc: 't5.c2', at: 'baccu', d: [0, 0.52, 0], tu: 2 }, { goc: 't5.c3', at: 'sao', d: [0, 0.3, 0], tu: 4, pose: 'cheer' }],
+    beats: [
+      { goc: 't5.l1', do: [['pose', 'butlong', 'pointAt', [X - 0.2, 0.6], true], ...(E.l1 || [])],
+        interactive: { type: 'drag', goc: 't5.v1', focus: F({ target: [x(0.15), 0.76, z(-1.15)], pitch: 7, dist: 3.0, ...o.focusChu }), items,
+          onDone: [...dung.map((k) => ['emit', 'sparkle', { at: k, d: [0, 0.08, 0.05] }, { n: 14, area: [0.1, 0.06, 0.02] }]), ['pose', 'com', 'cheer', [X - 0.6, 2]], ['pose', 'baccu', 'clap', [X + m, 1.4]]] } },
+      { goc: 't5.l2', focus: F({ target: [x(-0.1), 0.84, z(-1.2)], yaw: -2 * m, dist: 2.3 }),
+        do: [...SACH.o.flatMap((q, g) => q.the.map((_, k) => (k === q.dung ? ['show', `the${g + 1}${k}`] : ['hide', `the${g + 1}${k}`]))), ...SACH.o.map((q, g) => ['put', dung[g], { at: g5, d: dat(q) }, RIGHT, 0, 0]), ...viet, ['delay', 150, ['size', 'trang/chu', [1, 1, 0.02], 300]], ['delay', 460, ['hide', 'trang/chu']], ...dung.map((k) => ['delay', 100, ['size', k, 0.02, 380, 1]]), ...dung.map((k) => ['delay', 500, ['hide', k]]), ...oan.map((c) => ['delay', 480, c]), ['delay', 850, ['emit', 'sparkle', { at: g5, d: [0.33, 0.1, 0.12] }, { ms: 900 * L + 500, rate: 9, area: [0.25, 0.2, 0.02] }]], ...(E.l2 || [])] },
+      { goc: 't5.l3', focus: F({ target: [x(-0.63), 0.76, z(-0.9)], dist: 2.8, ...(o.guong ? { target: [x(-0.55), 0.76, z(-0.9)] } : {}) }),
+        do: [...vang, ['hide', 'trang/chu'], ...oan, ...tatThe, ...SACH.vang.map((_, i) => ['glow', `trang/vang${i + 1}`, 0.45, 600, 0]), ...SACH.vang.map((_, i) => ['delay', 1900, ['glow', `trang/vang${i + 1}`, 0.08, 700, 0.45]]), ['emit', 'light', { at: g5, d: [0.3, 0.1, 0.15] }, { n: 8, area: [0.3, 0.15, 0.03] }], ['fly', 'butlong', [x(-0.95), 1.12, z(-1.4)], [X - 0.6, 3]], ...(H ? [] : [['show', 'hat'], ['put', 'hat', { at: g5, d: [-0.325, 0.05, 0.12] }, [0, 0, 0], 0, 0], ['size', 'hat', 1, 500, 0.05], ['fx', { at: g5, d: [-0.325, 0.05, 0.14] }]]),
+          ['delay', 900, ['pose', 'com', 'holdShow', [x(-0.95), 3]]], ['delay', 1000, ['put', 'hat', { at: 'com', d: [0.02, -0.12, 0.26] }, [0, 0, 0], 1500, 0.14]], ['delay', 1200, ['emit', 'sparkle', 'hat', { ms: 1400, rate: 9, area: [0.05, 0.05, 0.05] }]], ['delay', 2520, seedPose[0]], ...(E.l3 || [])] },
+      { goc: 't5.l4', do: [['show', 'hat'], ['size', 'hat', 1, 0], seedPose[0], ['pose', 'com', 'holdShow', [x(-0.55), 2.2]], ...(E.l4 || [])],
+        interactive: { type: 'drag', hint: '👆 Kéo hạt vào Cuốn Sách Cổ', focus: F({ target: [x(-0.33), 0.74, z(-1.0)], pitch: 7, dist: 2.8 }), items: [{ prop: 'hat', to: { at: g5, d: [0, 0.02, 0.12] }, rot: RIGHT, size: 88, goalSize: 84, pick: [['drop', 'com']], do: [['size', 'hat', 0.02, 500, 1]] }], settleMs: 650, doneText: '🌱 Hạt đã vào sách!',
+          onDone: [['hide', 'hat'], ['emit', 'light', { at: g5, d: [0, 0.1, 0.15] }, { n: 14, area: [0.35, 0.2, 0.03] }], ['fx', { at: g5, d: [0, 0.1, 0.2] }], ['pose', 'com', 'cheer', [x(-0.55), 2.2]], ['delay', 600, ['focus', F({ target: [x(1.15), 0.86, z(-1.4)], pitch: 5, dist: 3.0 })]], ['delay', 1300, ['size', 'la/lamoi', 1, 1200, 0.03]], ['delay', 1500, ['fx', 'la/lamoi']], ['delay', 1500, ['emit', 'sparkle', 'la/lamoi', { ms: 1800, rate: 10, area: [0.12, 0.15, 0.05] }]]] } },
+      { goc: 't5.l5', focus: F({ target: [x(1.4), 0.84, z(-1.4)], yaw: -4 * m, pitch: 5, dist: 2.8 }), do: [['size', 'la/lamoi', 1, 0], ['pose', 'baccu', 'clap', [x(1.55), 1.6]], ['emit', 'sparkle', 'la/lamoi', { ms: 2000, rate: 7, area: [0.12, 0.12, 0.05] }], ['delay', 500, ['turn', 'la/lamoi', [0, 0, 7], 500]], ['delay', 1050, ['turn', 'la/lamoi', [0, 0, 0], 600, [0, 0, 7]]], ...(E.l5 || [])] },
+      { goc: 't5.l6', focus: F({ target: [x(1.3), 0.72, z(-1.0)], yaw: 5 * m, dist: 2.9 }), do: [['pose', 'baccu', 'cheer', [x(1.15), 2.0], true], ['face', 'com', 'baccu'], ['delay', 500, ['pose', 'com', 'cheer', [x(-0.25), 2.6]]], ...(E.l6 || [])] },
+      { goc: 't5.l7', focus: { target: [x(0.3), 1.2, z(-1.1)], yaw: 0, pitch: 3, dist: 4.3, fov: 42 }, do: [['show', 'trangbay'], ['put', 'trangbay', { at: g5, d: [0.25, 0.75, 0.5] }, [-6, 0, 6], 1200, 0.1], ...vo(9), ['delay', 1500, ['put', 'trangbay', o.bayToi || [X + 4.55, 4.4, -6], [-10, -30, 14], 2700, 0.5]], ['delay', 300, ['emit', 'sparkle', 'trangbay', { ms: 1500, rate: 8, area: [0.15, 0.1, 0.05] }]], ['delay', 1300, ['pose', 'com', 'wave', [X + 0.55, 2.4]]], ['delay', 1300, ['pose', 'baccu', 'wave', [X + 0.55, 2.4]]], ['delay', 4300, ['hide', 'trangbay']], ...(E.l7 || [])] },
+      { text: 'Hai câu hỏi nhỏ nào!', focus: { target: [x(0.15), 1.0, z(-0.9)], yaw: 0, pitch: 6, dist: 4.6, fov: 41 }, do: [['hide', 'trangbay'], ['pose', 'com', 'cheer', [x(-0.65), 3]], ['pose', 'baccu', 'wave', [x(0.75), 3]]], interactive: { type: 'quiz' } },
+      { goc: 'ket', focus: { target: [x(0.35), 0.92, z(-1.1)], yaw: 0, pitch: 5, dist: 4.1, fov: 41 }, do: [['pose', 'com', 'clap', [x(-0.45), 3]], ['pose', 'baccu', 'cheer', [x(0.85), 3]], ['pose', 'sao', 'cheer', [x(1.45), 3]], ['fx', 'la/lamoi'], ['glow', 'la/lamoi', 0.35, 800, 0], ['emit', 'confetti', [x(0.25), 2.0, z(-0.6)], { n: 28, area: [1.0, 0.1, 0.2] }], ...(E.ket || [])] },
+    ],
+  };
+}
+export const vo = (n = 6, p = 'trangbay') => Array.from({ length: n }, (_, i) => [['delay', i * 420, ['turn', `${p}/canhT`, [0, 38, 0], 200, [0, -30, 0]]], ['delay', i * 420, ['turn', `${p}/canhP`, [0, -38, 0], 200, [0, 30, 0]]], ['delay', i * 420 + 210, ['turn', `${p}/canhT`, [0, -30, 0], 200, [0, 38, 0]]], ['delay', i * 420 + 210, ['turn', `${p}/canhP`, [0, 30, 0], 200, [0, -38, 0]]]]).flat();
+// the mouth of a jointed animal prop (khi, nghe, ech …) opens and shuts n times
+export const noi = (id, n = 4, ms = 260, dong = 1, mo = 1.7) => Array.from({ length: n }, (_, i) => [['delay', i * ms * 2, ['size', `${id}/mieng`, [1, mo, 1], ms * 0.8, dong]], ['delay', i * ms * 2 + ms, ['size', `${id}/mieng`, dong, ms * 0.8, [1, mo, 1]]]]).flat();

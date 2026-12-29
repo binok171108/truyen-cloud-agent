@@ -1,0 +1,614 @@
+{
+ "chapter": "cuuchia-ch05",
+ "title": "Chương 5: Cửa hàng của Bé Dẻo",
+ "lines": [
+  {
+   "id": "cuuchia-ch05-t1-l1",
+   "goc": "moi05.t1.l1",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mua gì cũng được! Hỏi gì cũng được! Mặc cả thì không được! Cửa hàng mở rồi đây!"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l2",
+   "goc": "moi05.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chợ sáng đông vui. Cửa hàng bé xíu của Bé Dẻo có nơ, có kẹo, có cả bóng bay."
+  },
+  {
+   "id": "cuuchia-ch05-t1-l3",
+   "goc": "moi05.t1.l3",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác mua cái nơ mười nghìn. Bác trả hai tờ năm nghìn nhé, cháu chủ tiệm!"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l4",
+   "goc": "moi05.t1.l4",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười chia năm bằng hai. Đủ hai tờ! Cảm ơn bác Tanaka ạ."
+  },
+  {
+   "id": "cuuchia-ch05-t1-l5",
+   "goc": "moi05.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta mua hết! Hết cả cửa hàng! Nhưng mà… ta chẳng có đồng nào."
+  },
+  {
+   "id": "cuuchia-ch05-t1-l6",
+   "goc": "moi05.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng lúc ấy, một chiếc lá bàng rơi xuống, đậu ngay trên mũi Vua."
+  },
+  {
+   "id": "cuuchia-ch05-t1-l7",
+   "goc": "moi05.t1.l7",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "A ha! Từ giờ phút này, lá cây là tiền!"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l8",
+   "goc": "moi05.t1.l8",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Vèo… két! Đậu giao hàng đây! Lá là tiền á? Cả xe tớ toàn lá, tớ giàu to rồi!"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l9",
+   "goc": "moi05.t1.l9",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thế là cả chợ ùa ra vặt lá. Mua kẹo, một nắm lá. Mua bóng, một ôm lá!"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l10",
+   "goc": "moi05.t1.l10",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bé Dẻo ơi, em nhận lá thật à?"
+  },
+  {
+   "id": "cuuchia-ch05-t1-l11",
+   "goc": "moi05.t1.l11",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vua đã nói thì em phải theo. Với lại… em chưa bao giờ giàu thế này!"
+  },
+  {
+   "id": "cuuchia-ch05-t2-l1",
+   "goc": "moi05.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tới trưa, cửa hàng hết sạch đồ. Chỉ có lá, lá ngập tới tận cằm cô chủ."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l2",
+   "goc": "moi05.t2.l2",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Em giàu nhất chợ! Em có… em có… Ơ, em không cử động được."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l3",
+   "goc": "moi05.t2.l3",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác bán vải, nhưng bác không lấy lá đâu cháu ạ. Ngày mai nó héo mất rồi."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l4",
+   "goc": "moi05.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vù! Một cơn gió đi ngang qua. Cả gia tài của Bé Dẻo bay lên trời."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l5",
+   "goc": "moi05.t2.l5",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Tiền ơi, quay lại đây! Thôi… em hết giàu rồi."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l6",
+   "goc": "moi05.t2.l6",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Nóng quá! Bóng râm của ta chạy đi đâu mất rồi?"
+  },
+  {
+   "id": "cuuchia-ch05-t2-l7",
+   "goc": "moi05.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bóng râm là nhờ lá, Vua ạ. Mà lá thì Vua tiêu hết rồi còn gì."
+  },
+  {
+   "id": "cuuchia-ch05-t2-l8",
+   "goc": "moi05.t2.l8",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cái cây trụi lủi, thương quá. Để tớ ôm nó một cái!"
+  },
+  {
+   "id": "cuuchia-ch05-t2-l9",
+   "goc": "moi05.t2.l9",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Vèo… két! Hàng mới về! Có cái ô to đùng, che được cả nhà!"
+  },
+  {
+   "id": "cuuchia-ch05-t2-l10",
+   "goc": "moi05.t2.l10",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta mua cái ô! Bao nhiêu… lá?"
+  },
+  {
+   "id": "cuuchia-ch05-t2-l11",
+   "goc": "moi05.t2.l11",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Không lá lủng gì nữa ạ! Em lắp máy bán hàng rồi. Máy này chỉ ăn tờ năm nghìn."
+  },
+  {
+   "id": "cuuchia-ch05-t3-l1",
+   "goc": "moi05.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái máy đứng sừng sững, miệng là một cái khe. Vua nhét thử chiếc lá. Máy nhai nhai, rồi… phì!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l2",
+   "goc": "moi05.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lá dính kín mặt Vua. Vua bèn giật cúc áo, đút vào. Máy ợ một tiếng: Tôi không ăn cúc!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l3",
+   "goc": "moi05.t3.l3",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tránh ra để tớ! Tớ nằm bẹp xuống, giả làm tờ tiền!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l4",
+   "goc": "moi05.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo mỏng dính, vuông vức, dán mình trước khe. Máy kêu: Tờ này biết cười. Không nhận!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l5",
+   "goc": "moi05.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chị có mấy tờ năm nghìn, tiền chị gấp nơ giúp bác Tanaka đây. Mình tiêu cho khéo nhé."
+  },
+  {
+   "id": "cuuchia-ch05-t3-l6",
+   "goc": "moi05.t3.l6",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mỗi tờ là năm nghìn. Giá bao nhiêu nghìn thì cháu xem có mấy lần năm."
+  },
+  {
+   "id": "cuuchia-ch05-t3-l7",
+   "goc": "moi05.t3.l7",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Khát khô cả cổ! Mua chai nước trước đã, hai mươi nghìn!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l8",
+   "goc": "moi05.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé nhét từng tờ năm nghìn vào khe, đủ hai mươi nghìn thì bấm nút chai nước nhé!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l9",
+   "goc": "moi05.t3.l9",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bốn tờ! Hai mươi chia năm bằng bốn. Nước ra rồi, chộp lấy!"
+  },
+  {
+   "id": "cuuchia-ch05-t3-l10",
+   "goc": "moi05.t3.l10",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ừng ực! Vua uống một hơi. Bụng Vua căng tròn, đi một bước kêu óc ách một tiếng."
+  },
+  {
+   "id": "cuuchia-ch05-t4-l1",
+   "goc": "moi05.t4.l1",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Giờ tới cái ô ba mươi lăm nghìn. Nhét một tờ thôi, máy chẳng biết đâu!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l2",
+   "goc": "moi05.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy lắc lư cạch cạch: Thiếu! Thiếu! Thiếu!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l3",
+   "goc": "moi05.t4.l3",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Khó tính thế! Vậy thì ba mươi lăm tờ?"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l4",
+   "goc": "moi05.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan, chị hỏi một câu. Một tờ đã là năm nghìn, thì ba mươi lăm tờ mua được mấy cái ô?"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l5",
+   "goc": "moi05.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé giúp Vua nào! Nhét cho tới khi đèn cái ô bật sáng, rồi bấm nút!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l6",
+   "goc": "moi05.t4.l6",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bảy tờ! Ba mươi lăm chia năm bằng bảy!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l7",
+   "goc": "moi05.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phụt! Ô bắn ra, bung ngay trên đầu. Gió thổi, cái ô nhấc bổng Vua lên!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l8",
+   "goc": "moi05.t4.l8",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Anh giữ được chân em rồi! Ơ… sao anh cũng dài ra thế này?"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l9",
+   "goc": "moi05.t4.l9",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Còn đúng ba tờ. Kẹo mút mười lăm nghìn, kem hai mươi lăm nghìn, bóng bay bốn mươi lăm nghìn."
+  },
+  {
+   "id": "cuuchia-ch05-t4-l10",
+   "goc": "moi05.t4.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua muốn mua quà cảm ơn cả nhà. Bé chạm chọn món vừa đúng ba tờ nhé!"
+  },
+  {
+   "id": "cuuchia-ch05-t4-l11",
+   "goc": "moi05.t4.l11",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Gói kẹo mút! Mười lăm chia năm bằng ba. Túi vừa sạch bóng!"
+  },
+  {
+   "id": "cuuchia-ch05-t5-l1",
+   "goc": "moi05.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà ngồi trong công viên, dưới cái ô, mỗi người một cái kẹo mút."
+  },
+  {
+   "id": "cuuchia-ch05-t5-l2",
+   "goc": "moi05.t5.l2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cây ơi, ta xin lỗi nhé. Ta tiêu hết tóc của cây rồi."
+  },
+  {
+   "id": "cuuchia-ch05-t5-l3",
+   "goc": "moi05.t5.l3",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Trong lúc chờ lá mọc, để tớ làm cây cho! Ai cần bóng râm, mời vào!"
+  },
+  {
+   "id": "cuuchia-ch05-t5-l4",
+   "goc": "moi05.t5.l4",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mình vun lá rụng vào gốc, làm cái chăn cho cây. Cây ấm là lại ra lá non thôi."
+  },
+  {
+   "id": "cuuchia-ch05-t5-l5",
+   "goc": "moi05.t5.l5",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Thế còn quả bóng bốn mươi lăm nghìn? Phải chín tờ cơ! Bao giờ mua, tớ giao tận nơi!"
+  },
+  {
+   "id": "cuuchia-ch05-t5-l6",
+   "goc": "moi05.t5.l6",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Còn cái cúc áo thì vẫn kẹt trong máy. Vua phải đền em đấy ạ."
+  },
+  {
+   "id": "cuuchia-ch05-t5-l7",
+   "goc": "moi05.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua lục túi, rồi rụt rè chìa ra… một chiếc lá. Cả công viên nín thở."
+  },
+  {
+   "id": "cuuchia-ch05-t5-l8",
+   "goc": "moi05.t5.l8",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Lá này đẹp. Em nhận. Nhưng là nhận quà, không phải nhận tiền đâu nhé!"
+  },
+  {
+   "id": "cuuchia-ch05-q1-cauHoi",
+   "goc": "moi05.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả bóng giá ba mươi nghìn. Máy chỉ ăn tờ năm nghìn. Phải nhét mấy tờ?"
+  },
+  {
+   "id": "cuuchia-ch05-q1-khen",
+   "goc": "moi05.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu tờ! Máy no bụng, nhả bóng ra ngay."
+  },
+  {
+   "id": "cuuchia-ch05-q1-goiY",
+   "goc": "moi05.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đếm thêm năm cho tới ba mươi xem mấy lần."
+  },
+  {
+   "id": "cuuchia-ch05-q1-lc1",
+   "goc": "moi05.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu tờ"
+  },
+  {
+   "id": "cuuchia-ch05-q1-lc2",
+   "goc": "moi05.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi tờ"
+  },
+  {
+   "id": "cuuchia-ch05-q1-lc3",
+   "goc": "moi05.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm tờ"
+  },
+  {
+   "id": "cuuchia-ch05-q2-cauHoi",
+   "goc": "moi05.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong túi có bốn tờ năm nghìn. Bé mua được món nào?"
+  },
+  {
+   "id": "cuuchia-ch05-q2-khen",
+   "goc": "moi05.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi, chai nước! Uống từ từ kẻo óc ách nhé."
+  },
+  {
+   "id": "cuuchia-ch05-q2-goiY",
+   "goc": "moi05.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn tờ năm nghìn là bao nhiêu nghìn nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch05-q2-lc1",
+   "goc": "moi05.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chai nước hai mươi nghìn"
+  },
+  {
+   "id": "cuuchia-ch05-q2-lc2",
+   "goc": "moi05.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kem hai mươi lăm nghìn"
+  },
+  {
+   "id": "cuuchia-ch05-q2-lc3",
+   "goc": "moi05.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái ô ba mươi lăm nghìn"
+  },
+  {
+   "id": "cuuchia-ch05-q3-cauHoi",
+   "goc": "moi05.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn mươi chia năm bằng mấy? 40 : 5 = ?"
+  },
+  {
+   "id": "cuuchia-ch05-q3-khen",
+   "goc": "moi05.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám! Tính nhanh như cô chủ tiệm."
+  },
+  {
+   "id": "cuuchia-ch05-q3-goiY",
+   "goc": "moi05.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm nhân mấy thì bằng bốn mươi?"
+  },
+  {
+   "id": "cuuchia-ch05-q3-lc1",
+   "goc": "moi05.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "8"
+  },
+  {
+   "id": "cuuchia-ch05-q3-lc2",
+   "goc": "moi05.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "9"
+  },
+  {
+   "id": "cuuchia-ch05-q3-lc3",
+   "goc": "moi05.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "35"
+  },
+  {
+   "id": "cuuchia-ch05-q4-cauHoi",
+   "goc": "moi05.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua đút cái cúc áo vào máy. Máy ợ ra câu gì?"
+  },
+  {
+   "id": "cuuchia-ch05-q4-khen",
+   "goc": "moi05.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cúc áo là để cài áo."
+  },
+  {
+   "id": "cuuchia-ch05-q4-goiY",
+   "goc": "moi05.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy này chỉ ăn tờ năm nghìn thôi mà."
+  },
+  {
+   "id": "cuuchia-ch05-q4-lc1",
+   "goc": "moi05.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tôi không ăn cúc!"
+  },
+  {
+   "id": "cuuchia-ch05-q4-lc2",
+   "goc": "moi05.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cảm ơn quý khách!"
+  },
+  {
+   "id": "cuuchia-ch05-q4-lc3",
+   "goc": "moi05.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cho xin thêm cúc!"
+  },
+  {
+   "id": "cuuchia-ch05-ket",
+   "goc": "moi05.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chợ tan, trong máy còn thừa một cái kẹo. Một bàn tay bé xíu lấy nó đi, rồi nhét vào khe một chiếc lá non."
+  }
+ ]
+}

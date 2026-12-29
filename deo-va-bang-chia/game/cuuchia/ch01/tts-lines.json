@@ -1,0 +1,598 @@
+{
+ "chapter": "cuuchia-ch01",
+ "title": "Chương 1: Vua Tí Hon chia cho một",
+ "lines": [
+  {
+   "id": "cuuchia-ch01-t1-l1",
+   "goc": "moi01.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong cuốn vở ô li của Cốm có ba bạn Dẻo. Sáng nay, cuốn vở tự dưng… hắt xì!"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l2",
+   "goc": "moi01.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bụp! Bộp! Bộp! Anh cả Dẻo, chị Bé Dẻo và em út Dẻo em bắn cả ra sàn."
+  },
+  {
+   "id": "cuuchia-ch01-t1-l3",
+   "goc": "moi01.t1.l3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chị Cốm ơi, em nhỏ nhất nhà, toàn phải nghe lời. Cho em làm vua một ngày nhé!"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l4",
+   "goc": "moi01.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Được chứ! Nhưng làm vua thì phải có vương miện đã."
+  },
+  {
+   "id": "cuuchia-ch01-t1-l5",
+   "goc": "moi01.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta là Vua Tí Hon! Nghe đây, Luật Số Một: cái gì cũng chia cho một người!"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l6",
+   "goc": "moi01.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan, chị hỏi một câu. Một người ấy là ai?"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l7",
+   "goc": "moi01.t1.l7",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Là ta! Chứ còn ai vào đây nữa?"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l8",
+   "goc": "moi01.t1.l8",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đã ghi! Cái gì cũng chia cho một người: Vua Tí Hon. Đúng từng chữ, cấm cãi!"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l9",
+   "goc": "moi01.t1.l9",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Vua đi thì phải có thảm đỏ. Có Dẻo đây!"
+  },
+  {
+   "id": "cuuchia-ch01-t1-l10",
+   "goc": "moi01.t1.l10",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thảm ơi, thảm đừng cười! Thảm rung thế này, ta ngã mất!"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l1",
+   "goc": "moi01.t2.l1",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Mời Vua há miệng! Bánh nở phồng quá, cứ nảy tưng tưng khỏi khay đây này!"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l2",
+   "goc": "moi01.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hấp! Một cái bánh, một cái miệng. Một chia một bằng một!"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l3",
+   "goc": "moi01.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba cái nữa nảy lung tung khắp phòng! Bé chạm trúng cái nào, cái ấy bay vào miệng Vua."
+  },
+  {
+   "id": "cuuchia-ch01-t2-l4",
+   "goc": "moi01.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba cái bánh, vẫn một cái miệng. Ba chia một bằng ba!"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l5",
+   "goc": "moi01.t2.l5",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Măm măm! Luật hay thế này, sao không ai nghĩ ra sớm nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l6",
+   "goc": "moi01.t2.l6",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Vua ơi, cho anh ngửi một cái thôi được không?"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l7",
+   "goc": "moi01.t2.l7",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Cái gì cũng chia cho một người, mùi thơm cũng thế. Anh bịt mũi lại!"
+  },
+  {
+   "id": "cuuchia-ch01-t2-l8",
+   "goc": "moi01.t2.l8",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo bịt mũi thật. Còn bụng Vua cứ phình ra, tròn như quả bóng."
+  },
+  {
+   "id": "cuuchia-ch01-t2-l9",
+   "goc": "moi01.t2.l9",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua đi hay Vua lăn đây? Tàu hoàng gia sắp chạy rồi!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l1",
+   "goc": "moi01.t3.l1",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Tàu có bảy toa. Theo luật, cả bảy toa chia cho một hành khách: Vua!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l2",
+   "goc": "moi01.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan, chị hỏi một câu. Vua có mỗi một cái mông, ngồi bảy toa kiểu gì?"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l3",
+   "goc": "moi01.t3.l3",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thì ta nhảy! Nhảy thật nhanh là toa nào cũng có ta!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l4",
+   "goc": "moi01.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Toa nào vắng Vua là kêu ầm lên: Còn trống! Bé chạm vào toa đang kêu cho Vua nhảy tới nhé!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l5",
+   "goc": "moi01.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bảy toa, một người ngồi, đủ bảy cú nhảy. Bảy chia một vẫn y nguyên là bảy!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l6",
+   "goc": "moi01.t3.l6",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hộc… hộc… Đi tàu gì mà… mệt hơn đi bộ!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l7",
+   "goc": "moi01.t3.l7",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Còn tận sáu toa trống kìa. Cho cả nhà lên ngồi hộ với!"
+  },
+  {
+   "id": "cuuchia-ch01-t3-l8",
+   "goc": "moi01.t3.l8",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Luật là luật! Vua đi tàu, còn cả nhà… đi bộ."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l1",
+   "goc": "moi01.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l2",
+   "goc": "moi01.t4.l2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l3",
+   "goc": "moi01.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l4",
+   "goc": "moi01.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi! Để cả nhà nhặt giúp cho nhanh."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l5",
+   "goc": "moi01.t4.l5",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Không được ạ! Nhặt bi cũng chia cho một người. Mời Vua nhặt!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l6",
+   "goc": "moi01.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thương Vua quá! Bé dẫn cái túi đi theo vệt sáng, gom bi giúp Vua nhé!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l7",
+   "goc": "moi01.t4.l7",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Xong! Ta tự bê, không ai được động vào!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l8",
+   "goc": "moi01.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ôm túi bi, gồng hết sức. Hự… hự… BẸP! Vua mỏng như cái bánh tráng."
+  },
+  {
+   "id": "cuuchia-ch01-t4-l9",
+   "goc": "moi01.t4.l9",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ơ, em cũng biết làm thảm à? Làm đẹp hơn cả anh!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l10",
+   "goc": "moi01.t4.l10",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Vua ơi, chờ đã! Còn sáu cái đĩa bẩn. Sáu chia một bằng sáu, Vua rửa cả ạ!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l11",
+   "goc": "moi01.t4.l11",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thôi, ta bận rồi! Ta bận… ra bãi cát chơi trốn tìm!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l1",
+   "goc": "moi01.t5.l1",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Trốn tìm cũng chia cho một người. Vậy chỉ mình Vua được chơi ạ."
+  },
+  {
+   "id": "cuuchia-ch01-t5-l2",
+   "goc": "moi01.t5.l2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta trốn đây… Ta đi tìm đây… A, ta thấy ta rồi!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l3",
+   "goc": "moi01.t5.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta thắng! Mà… ta cũng thua luôn."
+  },
+  {
+   "id": "cuuchia-ch01-t5-l4",
+   "goc": "moi01.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan, chị hỏi một câu. Làm vua có vui không em?"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l5",
+   "goc": "moi01.t5.l5",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Không ạ… Bụng thì căng, chân thì mỏi. Mà chẳng có ai chơi với em."
+  },
+  {
+   "id": "cuuchia-ch01-t5-l6",
+   "goc": "moi01.t5.l6",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Có Dẻo đây! Đĩa thì rửa chung, bi thì chơi chung. Đổ bi ra nào!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l7",
+   "goc": "moi01.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sao Ước viết gì trên cát thế nhỉ? Bé vuốt lớp cát ra xem nào!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l8",
+   "goc": "moi01.t5.l8",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Số nào chia cho một cũng y nguyên. Vậy mười viên bi của Vua phải còn đủ mười!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l9",
+   "goc": "moi01.t5.l9",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhưng chị đếm đi đếm lại, chỉ có chín. Ai lấy mất một viên?"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l10",
+   "goc": "moi01.t5.l10",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Để em khám! Dưới vương miện không có. Trong khăn cũng không có!"
+  },
+  {
+   "id": "cuuchia-ch01-t5-l11",
+   "goc": "moi01.t5.l11",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ha ha, nhột quá! Ta có giấu đâu mà!"
+  },
+  {
+   "id": "cuuchia-ch01-q1-cauHoi",
+   "goc": "moi01.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm cái kẹo chia cho một người. Người đó được mấy cái?"
+  },
+  {
+   "id": "cuuchia-ch01-q1-khen",
+   "goc": "moi01.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi, cả năm cái! Nhớ đánh răng nhé!"
+  },
+  {
+   "id": "cuuchia-ch01-q1-goiY",
+   "goc": "moi01.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có ai lấy bớt cái nào không nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch01-q1-lc1",
+   "goc": "moi01.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm cái"
+  },
+  {
+   "id": "cuuchia-ch01-q1-lc2",
+   "goc": "moi01.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cái"
+  },
+  {
+   "id": "cuuchia-ch01-q1-lc3",
+   "goc": "moi01.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn cái"
+  },
+  {
+   "id": "cuuchia-ch01-q2-cauHoi",
+   "goc": "moi01.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám viên bi chia cho một mình Vua. Vua đếm được bảy. Thiếu mấy viên?"
+  },
+  {
+   "id": "cuuchia-ch01-q2-khen",
+   "goc": "moi01.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thiếu một viên! Bé tinh mắt như thám tử."
+  },
+  {
+   "id": "cuuchia-ch01-q2-goiY",
+   "goc": "moi01.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia cho một thì phải còn y nguyên tám viên."
+  },
+  {
+   "id": "cuuchia-ch01-q2-lc1",
+   "goc": "moi01.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một viên"
+  },
+  {
+   "id": "cuuchia-ch01-q2-lc2",
+   "goc": "moi01.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy viên"
+  },
+  {
+   "id": "cuuchia-ch01-q2-lc3",
+   "goc": "moi01.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không thiếu"
+  },
+  {
+   "id": "cuuchia-ch01-q3-cauHoi",
+   "goc": "moi01.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín chia một bằng mấy? 9 : 1 = ?"
+  },
+  {
+   "id": "cuuchia-ch01-q3-khen",
+   "goc": "moi01.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín! Nhanh như Vua Tí Hon!"
+  },
+  {
+   "id": "cuuchia-ch01-q3-goiY",
+   "goc": "moi01.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia cho một thì số cứ y nguyên."
+  },
+  {
+   "id": "cuuchia-ch01-q3-lc1",
+   "goc": "moi01.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "9"
+  },
+  {
+   "id": "cuuchia-ch01-q3-lc2",
+   "goc": "moi01.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "1"
+  },
+  {
+   "id": "cuuchia-ch01-q3-lc3",
+   "goc": "moi01.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "10"
+  },
+  {
+   "id": "cuuchia-ch01-q4-cauHoi",
+   "goc": "moi01.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười việc nhà, chia cho một mình Vua. Vua phải làm mấy việc?"
+  },
+  {
+   "id": "cuuchia-ch01-q4-khen",
+   "goc": "moi01.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả mười việc! Bảo sao Vua hết muốn làm vua."
+  },
+  {
+   "id": "cuuchia-ch01-q4-goiY",
+   "goc": "moi01.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ luật nhé: cái gì cũng chia cho một người."
+  },
+  {
+   "id": "cuuchia-ch01-q4-lc1",
+   "goc": "moi01.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười việc"
+  },
+  {
+   "id": "cuuchia-ch01-q4-lc2",
+   "goc": "moi01.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một việc"
+  },
+  {
+   "id": "cuuchia-ch01-q4-lc3",
+   "goc": "moi01.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không việc nào"
+  },
+  {
+   "id": "cuuchia-ch01-ket",
+   "goc": "moi01.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau lâu đài cát, một viên bi lăn ra… rồi lại bị kéo tọt vào. Ở đó, hai con mắt tròn xoe đang chớp chớp!"
+  }
+ ]
+}

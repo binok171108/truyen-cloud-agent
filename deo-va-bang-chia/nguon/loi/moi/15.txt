@@ -1,0 +1,54 @@
+# Chương 15: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Ba Chú Gấu Dẻo
+t1.l1 | ke | Ngày xửa ngày xưa, trong rừng có ba chú gấu…
+t1.l2 | deoem | Cho ta vào truyện với! Ta làm gấu!
+t1.l3 | ke | Ơ… ừ thì… Ngày xửa ngày xưa, có ba chú gấu… Dẻo.
+t1.l4 | deo | Có gấu Dẻo đây! Tớ làm gấu to. Gừ! Thế đã to chưa nhỉ?
+t1.l5 | bedeo | Em là gấu vừa. Em gầm vừa thôi: gừ.
+t1.l6 | deoem | Ta là gấu bé! GỪ Ừ Ừ!
+t1.l7 | ke | Gấu bé gầm to nhất. Cây rung lên, hạt dẻ rơi lộp bộp xuống đầu gấu to.
+t1.l8 | ke | Giữa rừng có ngôi nhà gỗ, cửa mở hé. Trong bếp, nồi cháo đang bốc khói thơm lừng.
+t1.l9 | deoem | Truyện gấu thì nhà này là nhà của gấu. Ta là gấu. Vậy là nhà ta!
+t2.l1 | ke | Trên bàn có ba cái bát: bát to, bát vừa, bát bé.
+t2.l2 | deoem | Truyện này kể ngược nhé: gấu bé được bát to!
+t2.l3 | ke | Vua ôm cái bát to hơn cả người mình. Nhìn sang chỉ thấy hai cái tai gấu.
+t2.l4 | bedeo | Có mười tám quả dâu rừng. Mình rắc lên cháo cho thơm.
+t2.l5 | deo | Bát to bát nhỏ gì thì dâu cũng phải đều nhau nhé!
+t2.l6 | ke | Bé rắc dâu vào ba bát cháo, cho bát nào cũng bằng nhau! | 18 : 3 = ?
+t2.l7 | bedeo | Mỗi bát sáu quả. Mười tám chia ba bằng sáu! | 18 : 3 = 6
+t2.l8 | deoem | Sáu quả dâu của ta! Há miệng nào… a…
+t2.l9 | ke | Kính coong! Nhanh như chớp, Vua úp cái nồi không lên đầu, giấu bát cháo vào lòng.
+t2.l10 | deoem | Không có ai ở nhà! Không có cháo đâu!
+t3.l1 | ke | Có khách rồi! Bé kéo cánh cửa ra xem ai tới nhé!
+t3.l2 | ba | Chào các… chú gấu. Ba, Cốm với Khoai đi hái nấm, bị lạc đường.
+t3.l3 | khoai | Tớ thì không lạc. Tớ đi theo mùi cháo.
+t3.l4 | com | Ơ, sao cái nồi kia lại biết run nhỉ?
+t3.l5 | deo | Mời cả nhà vào! Thêm ba người là sáu bát. Mà dâu vẫn chỉ có mười tám quả thôi.
+t3.l6 | ke | Thêm người thì mỗi bát nhiều lên hay ít đi? Bé san dâu cho sáu bát bằng nhau nhé! | 18 : 6 = ?
+t3.l7 | khoai | Mỗi bát ba quả! Mười tám chia sáu bằng ba. | 18 : 6 = 3
+t3.l8 | deoem | Ơ… lúc nãy sáu quả cơ mà? Dâu của ta co lại rồi à?
+t3.l9 | bedeo | Dâu vẫn thế ạ. Chỉ có người ăn là đông gấp đôi.
+t3.l10 | ke | Kính coong! Kính coong! Cái nồi lại chụp xuống: cộp!
+t4.l1 | ke | Bé mở cửa lần nữa nào! Ngoài cửa là ba cái bóng lù lù, ba cái mũi ướt. Ba chú gấu… thật!
+t4.l2 | deo | Áo gấu của các bác may khéo thế! Y như thật ấy!
+t4.l3 | ke | Gấu bố gãi đầu: Xin lỗi nhé… nhưng mà… đây là nhà tôi.
+t4.l4 | ke | Cả nhà cứng đờ. Cái nồi trên đầu Vua rơi xuống sàn: loảng xoảng!
+t4.l5 | deoem | Cháu… cháu không phải gấu ạ. Cháu là Dẻo em. Cháu xin lỗi hai bác!
+t4.l6 | ba | Bọn em xin lỗi bác! Các con nhớ nhé, chủ nhà chưa mời thì không được vào.
+t4.l7 | ke | Gấu bố cười ồ ồ: Biết xin lỗi là tốt rồi! Nhà đông càng vui. Còn cháo không?
+t4.l8 | ke | Thành chín bát rồi, mà vẫn mười tám quả dâu ấy. Bé san đều giúp cả nhà nhé! | 18 : 9 = ?
+t4.l9 | bedeo | Mỗi bát hai quả. Mười tám chia chín bằng hai. | 18 : 9 = 2
+t4.l10 | ke | Trong cái bát to đùng của Vua, hai quả dâu lăn một vòng, rồi cụng nhau: cốp.
+t5.l1 | ke | Nhà chật quá, cả đoàn khiêng bàn ra bờ suối. Gấu mẹ mang thêm chín cái bánh mật, mỗi người một cái! | 9 : 9 = 1
+t5.l2 | khoai | Còn chín con cá nướng, xếp ba đĩa, mỗi đĩa ba con! Truyện này hay nhất đời tớ! | 9 : 3 = 3
+t5.l3 | deoem | Bát to để làm gì nhỉ? Gấu bé ơi, cậu có muốn ngồi chung không?
+t5.l4 | ke | Thế là Vua và gấu bé chui cả vào cái bát to, vừa khít, bập bềnh như đi thuyền.
+t5.l5 | ke | Kính coong! Cả nhà nhìn Vua. Vua nhìn cái nồi… rồi đi lấy thêm một cái bát.
+t5.l6 | deoem | Ai đấy? Vào ăn với bọn tớ đi!
+t5.l7 | ke | Trước cửa nhà gấu chẳng có ai, chỉ có một rổ dâu vừa hái, còn dính cả lá.
+t5.l8 | com | Dư đấy! Bạn ấy góp thêm phần, mà vẫn chưa dám vào.
+ket | ke | Thế là hết truyện ba chú gấu. Chỉ có điều, trong truyện này, ba chú gấu… có tận sáu chú.
+q1 | Mười hai quả dâu. Ba bạn ăn, rồi thêm ba bạn nữa thành sáu. Mỗi bát còn mấy quả? | Hai quả / Bốn quả / Sáu quả | Chia mười hai quả cho đủ sáu bát nhé. | Hai quả! Đông người thì phần nhỏ lại.
+q2 | Dâu vẫn thế, người ăn đông thêm. Phần mỗi người thế nào? | Nhỏ lại / To ra / Vẫn thế | Nhớ bát to của Vua xem: sáu, ba, rồi hai. | Nhỏ lại, nhưng tiệc thì vui hơn!
+q3 | Hai mươi bảy chia chín bằng mấy? 27 : 9 = ? | 3 / 4 / 18 | Chín nhân mấy thì bằng hai mươi bảy? | Ba! Gấu bố gật gù khen giỏi.
+q4 | Thấy nhà người khác mở cửa, bé nên làm gì? | Gõ cửa và chờ mời / Vào ăn cháo luôn / Úp nồi lên đầu | Gấu bố vừa về tới nhà đã thấy gì? | Đúng rồi! Được mời thì cháo mới ngon.

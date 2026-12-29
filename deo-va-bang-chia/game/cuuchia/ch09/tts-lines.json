@@ -1,0 +1,606 @@
+{
+ "chapter": "cuuchia-ch09",
+ "title": "Chương 9: Chìa Khóa Tí Hon",
+ "lines": [
+  {
+   "id": "cuuchia-ch09-t1-l1",
+   "goc": "moi09.t1.l1",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Tin vui: cả nhà đã vào trong tháp đồng hồ. Tin buồn: cửa vừa sập."
+  },
+  {
+   "id": "cuuchia-ch09-t1-l2",
+   "goc": "moi09.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai cũng quay lại nhìn Vua. Vua đang cầm cái tay nắm cửa… mà không có cửa."
+  },
+  {
+   "id": "cuuchia-ch09-t1-l3",
+   "goc": "moi09.t1.l3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Nó tự rời ra đấy! Ta chỉ kéo có… chín cái thôi mà!"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l4",
+   "goc": "moi09.t1.l4",
+   "scene": "s1",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Đừng lo! Tớ là Bé Sao, tớ giữ đèn ở đây. Phải tìm đúng cửa thật mới ra được."
+  },
+  {
+   "id": "cuuchia-ch09-t1-l5",
+   "goc": "moi09.t1.l5",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Có bảng chỉ đường: Cửa thật mang số chia hết cho…"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l6",
+   "goc": "moi09.t1.l6",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Để ta đọc! Ở đây Vua đọc số, cấm ai sửa!"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l7",
+   "goc": "moi09.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái bảng treo lỏng, đang xoay tít. Nó dừng lại, và số chín thì… lộn ngược."
+  },
+  {
+   "id": "cuuchia-ch09-t1-l8",
+   "goc": "moi09.t1.l8",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Số sáu! Cửa thật chia hết cho sáu!"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l9",
+   "goc": "moi09.t1.l9",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Nhưng cái bảng đang…"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l10",
+   "goc": "moi09.t1.l10",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cấm sửa!"
+  },
+  {
+   "id": "cuuchia-ch09-t1-l11",
+   "goc": "moi09.t1.l11",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Robot Bin ngậm miệng lại. Chỉ có cái đèn trên đầu cứ nhấp nháy, đủ chín cái."
+  },
+  {
+   "id": "cuuchia-ch09-t2-l1",
+   "goc": "moi09.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hành lang dài hun hút, toàn cửa là cửa. Vua chạy tới cửa mười hai, mở đánh xoạch!"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l2",
+   "goc": "moi09.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong đó là cái tủ tối om. Một cái chổi thò đầu ra: Chào cậu!"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l3",
+   "goc": "moi09.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rầm! Vua chạy sang cửa hai mươi tư. Cái chổi lại thò ra: Lại là cậu à?"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l4",
+   "goc": "moi09.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua mở nốt cửa ba mươi. Cái chổi thở dài: Thôi, vào hẳn đây uống trà đi."
+  },
+  {
+   "id": "cuuchia-ch09-t2-l5",
+   "goc": "moi09.t2.l5",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Sao chỗ nào cũng có chổi? Cái tháp này hỏng rồi!"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l6",
+   "goc": "moi09.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chị mang cái bảng theo đây. Vua đọc lại một lần xem?"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l7",
+   "goc": "moi09.t2.l7",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta đọc đúng rồi mà! Nhưng mà… lỡ sai thì… ngượng lắm chị ạ."
+  },
+  {
+   "id": "cuuchia-ch09-t2-l8",
+   "goc": "moi09.t2.l8",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Vậy thì không ai sửa số cả. Anh chỉ sửa… cái đầu em thôi!"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l9",
+   "goc": "moi09.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo ôm hai chân Vua, nhẹ nhàng dốc ngược Vua lên."
+  },
+  {
+   "id": "cuuchia-ch09-t2-l10",
+   "goc": "moi09.t2.l10",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ơ! Số chín! Rõ ràng là số chín! Ai vừa lật cái tháp thế?"
+  },
+  {
+   "id": "cuuchia-ch09-t2-l11",
+   "goc": "moi09.t2.l11",
+   "scene": "s2",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Số chín thì có mẹo! Cộng hai chữ số lại, được chín thì chia hết cho chín."
+  },
+  {
+   "id": "cuuchia-ch09-t3-l1",
+   "goc": "moi09.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ lúc ấy Vua đi bằng tay, chân chổng lên trời, để đọc cho chuẩn."
+  },
+  {
+   "id": "cuuchia-ch09-t3-l2",
+   "goc": "moi09.t3.l2",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cửa này số tám mươi mốt!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l3",
+   "goc": "moi09.t3.l3",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Em đứng xuôi thì lại thấy mười tám ạ."
+  },
+  {
+   "id": "cuuchia-ch09-t3-l4",
+   "goc": "moi09.t3.l4",
+   "scene": "s3",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Cả hai đều được! Một cộng tám là chín, mà tám cộng một cũng là chín!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l5",
+   "goc": "moi09.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cửa thật đây rồi! Nhưng trên cửa có ba ổ khóa tròn, ổ nào cũng bị mất số."
+  },
+  {
+   "id": "cuuchia-ch09-t3-l6",
+   "goc": "moi09.t3.l6",
+   "scene": "s3",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Ổ thứ nhất còn số hai đứng trước. Số nào cộng với hai thì được chín?"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l7",
+   "goc": "moi09.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé xoay vòng số bằng ngón tay, tới đúng số ấy thì khóa kêu tách nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l8",
+   "goc": "moi09.t3.l8",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Tách! Hai mươi bảy chia chín bằng ba. Bíp bíp bíp!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l9",
+   "goc": "moi09.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ổ thứ hai còn số ba đứng trước. Bé xoay tiếp nào!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l10",
+   "goc": "moi09.t3.l10",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Ba với sáu là chín. Ba mươi sáu chia chín bằng bốn!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l11",
+   "goc": "moi09.t3.l11",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua ghé mắt nhìn vào lỗ khóa cuối cùng. Từ bên kia, một con mắt tròn xoe… nhìn lại Vua!"
+  },
+  {
+   "id": "cuuchia-ch09-t3-l12",
+   "goc": "moi09.t3.l12",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Áaa! Cái khóa nó nhìn trộm ta!"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l1",
+   "goc": "moi09.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ghé vào xem, thì lỗ khóa lại tối om như thường."
+  },
+  {
+   "id": "cuuchia-ch09-t4-l2",
+   "goc": "moi09.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ổ này mất cả hai số, chỉ còn mẩu giấy: Tôi chia cho chín thì được năm."
+  },
+  {
+   "id": "cuuchia-ch09-t4-l3",
+   "goc": "moi09.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé xoay cả hai vòng số, tìm ra số bí mật ấy nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l4",
+   "goc": "moi09.t4.l4",
+   "scene": "s4",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Bốn với năm là chín. Bốn mươi lăm chia chín bằng năm!"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l5",
+   "goc": "moi09.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tách! Cửa mở ra… một cái cửa nữa, bé tí, cao chưa tới bụng Cốm."
+  },
+  {
+   "id": "cuuchia-ch09-t4-l6",
+   "goc": "moi09.t4.l6",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Cửa này chỉ bạn nào tí hon mới chui lọt. Đang quét… Vua Tí Hon!"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l7",
+   "goc": "moi09.t4.l7",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Một mình ta á? Bên trong có… chổi không?"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l8",
+   "goc": "moi09.t4.l8",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!"
+  },
+  {
+   "id": "cuuchia-ch09-t4-l9",
+   "goc": "moi09.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng."
+  },
+  {
+   "id": "cuuchia-ch09-t4-l10",
+   "goc": "moi09.t4.l10",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chìa khóa tí hon! Nó đúng là cỡ của ta!"
+  },
+  {
+   "id": "cuuchia-ch09-t5-l1",
+   "goc": "moi09.t5.l1",
+   "scene": "s5",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t5-l2",
+   "goc": "moi09.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác."
+  },
+  {
+   "id": "cuuchia-ch09-t5-l3",
+   "goc": "moi09.t5.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé."
+  },
+  {
+   "id": "cuuchia-ch09-t5-l4",
+   "goc": "moi09.t5.l4",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Nhắc khẽ: vương miện của Vua đang đội ở chân."
+  },
+  {
+   "id": "cuuchia-ch09-t5-l5",
+   "goc": "moi09.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cổng tháp từ từ mở. Nắng chiều ùa vào, vàng rực cả sàn."
+  },
+  {
+   "id": "cuuchia-ch09-t5-l6",
+   "goc": "moi09.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, có ai đứng chờ mình ngoài kia thế nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch09-q1-cauHoi",
+   "goc": "moi09.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cửa nào là cửa thật, số chia hết cho chín?"
+  },
+  {
+   "id": "cuuchia-ch09-q1-khen",
+   "goc": "moi09.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm với bốn là chín! Cửa mở rồi."
+  },
+  {
+   "id": "cuuchia-ch09-q1-goiY",
+   "goc": "moi09.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cộng hai chữ số lại, xem số nào được chín."
+  },
+  {
+   "id": "cuuchia-ch09-q1-lc1",
+   "goc": "moi09.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "54"
+  },
+  {
+   "id": "cuuchia-ch09-q1-lc2",
+   "goc": "moi09.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "46"
+  },
+  {
+   "id": "cuuchia-ch09-q1-lc3",
+   "goc": "moi09.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "19"
+  },
+  {
+   "id": "cuuchia-ch09-q2-cauHoi",
+   "goc": "moi09.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số chín lộn ngược thì trông giống số nào?"
+  },
+  {
+   "id": "cuuchia-ch09-q2-khen",
+   "goc": "moi09.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số sáu! Vì thế Vua mới gặp cái chổi hoài."
+  },
+  {
+   "id": "cuuchia-ch09-q2-goiY",
+   "goc": "moi09.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thử nghiêng đầu như Vua đi bằng tay xem!"
+  },
+  {
+   "id": "cuuchia-ch09-q2-lc1",
+   "goc": "moi09.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số sáu"
+  },
+  {
+   "id": "cuuchia-ch09-q2-lc2",
+   "goc": "moi09.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số tám"
+  },
+  {
+   "id": "cuuchia-ch09-q2-lc3",
+   "goc": "moi09.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số không"
+  },
+  {
+   "id": "cuuchia-ch09-q3-cauHoi",
+   "goc": "moi09.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu mươi ba chia chín bằng mấy? 63 : 9 = ?"
+  },
+  {
+   "id": "cuuchia-ch09-q3-khen",
+   "goc": "moi09.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy! Tách một cái là mở."
+  },
+  {
+   "id": "cuuchia-ch09-q3-goiY",
+   "goc": "moi09.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín nhân mấy thì bằng sáu mươi ba?"
+  },
+  {
+   "id": "cuuchia-ch09-q3-lc1",
+   "goc": "moi09.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "7"
+  },
+  {
+   "id": "cuuchia-ch09-q3-lc2",
+   "goc": "moi09.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "6"
+  },
+  {
+   "id": "cuuchia-ch09-q3-lc3",
+   "goc": "moi09.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "9"
+  },
+  {
+   "id": "cuuchia-ch09-q4-cauHoi",
+   "goc": "moi09.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ổ khóa còn số bảy đứng trước. Số nào đi cùng để chia hết cho chín?"
+  },
+  {
+   "id": "cuuchia-ch09-q4-khen",
+   "goc": "moi09.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số hai! Bảy mươi hai chia chín bằng tám đấy."
+  },
+  {
+   "id": "cuuchia-ch09-q4-goiY",
+   "goc": "moi09.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy cộng mấy thì được chín?"
+  },
+  {
+   "id": "cuuchia-ch09-q4-lc1",
+   "goc": "moi09.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số hai"
+  },
+  {
+   "id": "cuuchia-ch09-q4-lc2",
+   "goc": "moi09.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số chín"
+  },
+  {
+   "id": "cuuchia-ch09-q4-lc3",
+   "goc": "moi09.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số bảy"
+  },
+  {
+   "id": "cuuchia-ch09-ket",
+   "goc": "moi09.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái chổi đang quét sân, ngẩng lên: Lối ra à? Tôi đi ra đi vào suốt. Sao không ai hỏi tôi?"
+  }
+ ]
+}

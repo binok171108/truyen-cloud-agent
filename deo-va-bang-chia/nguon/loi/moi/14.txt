@@ -1,0 +1,52 @@
+# Chương 14: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Đêm Thời Trang Dẻo
+t1.l1 | op | Kính chào quý khách! Ộp! Đêm Thời Trang Dẻo xin phép được… bắt đầu!
+t1.l2 | ke | Rèm kéo lên. Năm vị khách vỗ tay rào rào. Trên sân khấu chỉ có Vua, đứng cạnh một cuộn vải.
+t1.l3 | nep | Thôi chết! Tớ tưởng mai mới diễn. Đã may được cái nào đâu!
+t1.l4 | op | Ộp… Mời quý khách nghe tạm một bài nhé! Bài này… dài lắm ạ!
+t1.l5 | deoem | May nhanh lên! Áo của ai cũng được, nhưng áo Vua phải dài nhất!
+t1.l6 | nep | Thước dây của tớ đâu rồi? Không có thước thì may kiểu gì?
+t1.l7 | deo | Dùng tay tớ này! Tớ duỗi ra là thành cái thước, vừa dài vừa đẹp trai!
+t1.l8 | ke | Nếp đo tay áo bên trái, đúng một tay Dẻo. Xong! Tới tay áo bên phải thì… hắt xì!
+t1.l9 | ke | Dẻo hắt xì một cái, cái thước dài thêm hai gang.
+t1.l10 | nep | Cũng một tay Dẻo mà! Sao tay trái cụt lủn, tay phải lê dưới đất thế này?
+t1.l11 | ke | Vua mặc thử, vung tay một cái. Tay áo dài quét bay luôn cái mũ của Nếp.
+t1.l12 | com | Thước mà biết hắt xì thì không đo được đâu. Phải tìm thứ gì cứng, không co, không giãn.
+t2.l1 | bedeo | Khúc gỗ này dài đúng hai gang. Em kéo thử rồi, nó không giãn. Em gãi thử, nó cũng không cười.
+t2.l2 | nep | Tốt quá! Cắt nơ trước nhé: dải ruy băng mười sáu gang, mỗi nơ hai gang. Để tớ cầm kéo.
+t2.l3 | ke | Bé đặt khúc gỗ nối đuôi nhau dọc dải ruy băng, rồi vuốt theo vạch cho Nếp cắt! | 16 : 2 = ?
+t2.l4 | nep | Tám lần đặt, tám cái nơ! Mười sáu chia hai bằng tám. | 16 : 2 = 8
+t2.l5 | deo | Cho tớ làm thước lại đi! Lần này tớ không… hắt… không hắt… hắt…
+t2.l6 | ke | Cả nhà cùng bịt mũi Dẻo. Dẻo phồng lên như quả bóng, rồi xì hơi, bay vòng quanh xưởng.
+t2.l7 | nep | Giờ tới dây lưng, cũng dải mười sáu gang. Mà khách sốt ruột lắm rồi, đặt khúc nào cho nhanh?
+t2.l8 | com | Dùng khúc bốn gang! Khúc dài gấp đôi thì đặt ít lần hơn.
+t2.l9 | ke | Bé đặt khúc bốn gang dọc dải ruy băng, rồi vuốt cho Nếp cắt nhé! | 16 : 4 = ?
+t2.l10 | bedeo | Bốn cái dây lưng! Mười sáu chia bốn bằng bốn. Nhanh gấp đôi lúc nãy. | 16 : 4 = 4
+t2.l11 | deoem | Còn áo choàng của ta thì đừng đo gì hết! Cứ may cho hết cuộn vải!
+t3.l1 | ke | Áo choàng của Vua may xong rồi. Nó tràn khắp phòng gương, trèo lên ghế, chui ra tận cửa.
+t3.l2 | deoem | Ôi, trong gương có tận mười Vua! Mười Vua đều đẹp!
+t3.l3 | ke | Vua oai vệ bước đi. Cái áo thì… nằm im. Vua kéo áo. Áo kéo lại Vua.
+t3.l4 | bedeo | Áo nặng gấp ba Vua. Phải có người nâng đuôi áo ạ.
+t3.l5 | ke | Đuôi áo tự dưng nhẹ bẫng. Một bạn bé tẹo, tóc xoăn, đang lặng lẽ nâng nó lên.
+t3.l6 | deo | Suỵt! Dư đấy. Cứ giả vờ không thấy, kẻo bạn ấy ngượng.
+t3.l7 | op | Ộp ộp! Tớ hát tới lần thứ chín rồi! Vua ra mau đi!
+t4.l1 | ke | Vua bước ra sân khấu. Áo choàng ra theo, phủ hàng ghế đầu, phủ luôn cả năm vị khách!
+t4.l2 | ke | Dưới lớp áo có tiếng thì thầm: Ủa, hết phim rồi à?
+t4.l3 | op | Quý khách bình tĩnh! Đây là chiếc áo… rất rộng lượng, ộp!
+t4.l4 | ke | Vua quay lại chào. Chẳng thấy khán giả đâu, chỉ thấy năm cục vải biết cựa quậy.
+t4.l5 | deoem | Áo dài nhất mà… chẳng ai nhìn thấy ta. Thôi, cắt bớt đi ạ!
+t4.l6 | nep | Phần thừa dài bốn mươi gang. Cắt mỗi khúc tám gang là thành khăn quàng tặng khách!
+t4.l7 | ke | Bé đặt khúc gỗ tám gang nối đuôi nhau cho hết bốn mươi gang, rồi vuốt cho Nếp cắt! | 40 : 8 = ?
+t4.l8 | nep | Năm cái khăn! Bốn mươi chia tám bằng năm. Vừa đủ cho năm vị khách! | 40 : 8 = 5
+t4.l9 | bedeo | Áo Vua còn hai gang. Đặt khúc gỗ hai gang một lần là hết. Ngắn nhất buổi diễn ạ! | 2 : 2 = 1
+t4.l10 | deoem | Ngắn mà… ta chạy được này! Ta nhảy được này! Ta xoay được luôn!
+t5.l1 | ke | Vua xoay ba vòng, áo xòe ra như bông hoa. Khách vỗ tay to nhất từ đầu buổi!
+t5.l2 | ke | Tới lượt Dẻo. Dẻo vươn cao tới đèn chùm, cúi chào một cái, mũi chạm tận hàng ghế cuối.
+t5.l3 | nep | Tám cái nơ, bốn người mẫu, mỗi người hai cái! Ra chào nào! | 8 : 4 = 2
+t5.l4 | ke | Tiếng vỗ tay to quá. Bé Dư nấp sau rèm giật mình, chui tọt xuống gầm sân khấu.
+t5.l5 | deoem | Tớ gỡ bớt một cái nơ, để dưới này nhé. Lúc nãy có người nâng áo cho tớ, tớ biết đấy.
+ket | ke | Rèm khép lại, đèn tắt hết. Dưới gầm sân khấu, có một cái nơ nhỏ đang tự xoay ba vòng.
+q1 | Dải vải mười hai gang, đặt khúc gỗ bốn gang mấy lần thì hết? | Ba lần / Bốn lần / Tám lần | Đếm thêm bốn: bốn, tám, rồi tới… | Ba lần! Nếp cắt cái xoẹt.
+q2 | Vẫn một dải ruy băng, đổi sang khúc gỗ dài hơn thì số lần đặt thế nào? | Ít đi / Nhiều lên / Vẫn thế | Khúc hai gang đặt tám lần, còn khúc bốn gang? | Ít đi! Khúc dài thì mau hết dải.
+q3 | Ba mươi hai chia tám bằng mấy? 32 : 8 = ? | 4 / 5 / 24 | Tám nhân mấy thì bằng ba mươi hai? | Bốn! Khéo tay như thợ may.
+q4 | Vì sao không nên lấy tay Dẻo làm thước? | Vì lúc dài lúc ngắn / Vì tay Dẻo ngắn quá / Vì tay Dẻo bận ăn | Dẻo hắt xì một cái thì chuyện gì xảy ra? | Đúng rồi! Thước thì phải đứng yên một cỡ.

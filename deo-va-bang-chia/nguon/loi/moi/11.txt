@@ -1,0 +1,58 @@
+# Chương 11: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Quái Vật Ăn Kẹo
+t1.l1 | ke | Phụt! Mất điện. Cả nhà tối om như trong bụng cá voi.
+t1.l2 | deo | Ai vừa giẫm vào chân tớ đấy?
+t1.l3 | bedeo | Em. Chân anh dài từ cửa tới tận giường, em tránh sao nổi.
+t1.l4 | deoem | Ta… ta không sợ! Đêm nay quái vật cũng phải sợ Vua!
+t1.l5 | ke | Vua nói câu ấy từ trong chăn, dưới gối, sau lưng con gấu bông.
+t1.l6 | com | Điểm danh nào! Ai có mặt thì lên tiếng.
+t1.l7 | deo | Có Dẻo đây!
+t1.l8 | deoem | Có… có Vua đây!
+t1.l9 | bedeo | Có em đây. Với chị Cốm nữa là bốn, đủ cả nhà.
+t1.l10 | ke | Cốm tìm được cái đèn pin rồi! Bé rọi khắp phòng, tìm cho ra từng đôi mắt nhé! | 8 : 2 = ?
+t1.l11 | bedeo | Tám con mắt, mỗi bạn hai mắt. Tám chia hai bằng bốn, đủ bốn bạn! | 8 : 2 = 4
+t1.l12 | ke | Vòng sáng lướt qua gầm bàn. Ở đó… thêm hai con mắt nữa, chớp chớp!
+t2.l1 | com | Mười con mắt thì phải là năm bạn. Mà nhà mình chỉ có bốn. Ai là bạn thứ năm? | 10 : 2 = 5
+t2.l2 | ke | Lạch bạch, lạch bạch! Đôi mắt ấy chạy vụt ra vườn.
+t2.l3 | deoem | Nó sợ ta đấy! Nhưng mà… sao ta cũng đang chạy nhỉ?
+t2.l4 | ke | Ngoài vườn, bụi cây nào cũng đầy mắt. Mắt xanh, mắt vàng, mắt nào cũng lườm lườm.
+t2.l5 | deo | Chào các bác quái vật! Các bác ăn cơm chưa ạ?
+t2.l6 | bedeo | Loại quái vật này có ba mắt. Phải đếm cẩn thận mới biết là mấy con.
+t2.l7 | ke | Bé rọi đèn vào bụi cây, cứ đủ ba con mắt là lộ ra một con quái vật! | 12 : 3 = ?
+t2.l8 | com | Mười hai chia ba bằng bốn. Bốn con quái vật… bằng giấy? | 12 : 3 = 4
+t2.l9 | ot | Úm ba la! Hù! Đèn lồng quái vật của tớ đấy!
+t2.l10 | ke | Vua trùm chăn, hù lại một tiếng. Ớt nhảy dựng lên, cái đuôi xù to như chổi.
+t2.l11 | ot | Tớ treo đèn để dọa kẻ trộm kẹo! Hễ tớ chia kẹo mà thừa một cái là cái ấy biến mất!
+t3.l1 | bedeo | Để em khám. Trên hũ kẹo có mười dấu ngón tay.
+t3.l2 | com | Mỗi bàn tay năm ngón. Mười chia năm bằng hai bàn tay! | 10 : 5 = 2
+t3.l3 | deo | Kẻ trộm có hai tay… Tớ cũng có hai tay! Hay là tớ nhỉ?
+t3.l4 | bedeo | Dấu tay này bé xíu. Tay anh thì ôm hết cả cái hũ.
+t3.l5 | ot | Tớ nghi lũ mèo hàng xóm lắm. Dưới đất toàn vết chân kìa!
+t3.l6 | ke | Mỗi con mèo có bốn chân. Bé rọi đèn tìm vết chân, xem mấy con mèo vừa đi qua nhé! | 12 : 4 = ?
+t3.l7 | com | Mười hai chia bốn bằng ba con mèo! | 12 : 4 = 3
+t3.l8 | ke | Meo! Meo! Meo! Ba con mèo trên mái nhà quay mặt đi: Kẹo á? Bọn tôi chỉ ăn cá thôi.
+t3.l9 | bedeo | Còn hai vết chân bé tí, đi về phía quầy kẹo. Hai vết là của một bạn thôi. | 2 : 2 = 1
+t4.l1 | deoem | Quái vật sợ Vua! Ta đi đầu! Cả nhà… đi trước ta nhé!
+t4.l2 | ke | Vua bước một bước. Trong bóng tối, ai đó cũng bước một bước.
+t4.l3 | ke | Vua giơ tay. Người ta giơ tay. Vua nghiêng đầu. Người ta cũng nghiêng đầu.
+t4.l4 | deoem | À, cái gương! Trông ta oai phết!
+t4.l5 | ke | Hắt xì! Cái gương… vừa hắt xì.
+t4.l6 | deoem | ÁÁÁ!
+t4.l7 | du | ÁÁÁ!
+t4.l8 | ke | Hai bạn cùng hét, cùng chạy, rồi cùng trốn vào đúng một chỗ: sau lưng Cốm!
+t4.l9 | ke | Vua ló ra bên trái. Bạn kia ló ra bên phải. Cộp! Hai cái mũi đụng nhau.
+t4.l10 | com | Bé ơi, hạ đèn xuống nhé. Rọi nhẹ dưới đất thôi, kẻo bạn chói mắt.
+t4.l11 | ke | Trong vòng sáng là một bạn bé tẹo, hai sợi tóc xoăn, ôm khư khư một chiếc tất.
+t5.l1 | du | Tớ… tớ là Dư. Chia xong mà thừa ra một, thì cái ấy là phần tớ.
+t5.l2 | du | Tớ không ăn trộm đâu. Tớ tưởng đồ thừa thì chẳng ai cần… giống tớ.
+t5.l3 | ke | Không ai nói gì. Vua gãi gãi vương miện, rồi hắng giọng.
+t5.l4 | deoem | Thừa đâu mà thừa! Lúc nãy có cậu hét cùng, tớ đỡ sợ hẳn!
+t5.l5 | bedeo | Mười con mắt, năm bạn, mỗi bạn hai mắt. Em tính lại rồi, không thừa ai cả.
+t5.l6 | ot | Hũ còn mười lăm cái kẹo. Mười lăm chia năm bằng ba, mỗi cậu ba cái! Tớ ăn suốt rồi. | 15 : 5 = 3
+t5.l7 | ke | Phụt! Đèn bật sáng trưng. Bé Dư đỏ bừng hai má, chạy biến vào bụi cây.
+t5.l8 | com | Bạn ấy nhát thôi. Mình để dành phần kẹo cho bạn nhé.
+ket | ke | Sáng hôm sau, trên gối của Vua có một viên bi ve, lau sáng bóng. Đúng viên thứ mười!
+q1 | Trong bụi có mười hai con mắt, mỗi bạn cú hai mắt. Có mấy bạn cú? | Sáu bạn / Mười hai bạn / Mười bạn | Hai con mắt mới là một bạn thôi. | Sáu bạn cú! Cú cũng phải nể bé.
+q2 | Ba con mèo đi qua thì để lại mấy vết chân? Mỗi chân một vết nhé. | Mười hai vết / Bảy vết / Ba vết | Mỗi con mèo có bốn chân cơ. | Mười hai vết! Bé là thám tử số một.
+q3 | Hai mươi chia bốn bằng mấy? 20 : 4 = ? | 5 / 4 / 16 | Bốn nhân mấy thì bằng hai mươi? | Năm! Quái vật giấy vỗ tay rào rào.
+q4 | Bé Dư hay nhận phần nào? | Cái thừa ra sau khi chia / Cái to nhất / Tất cả | Mười viên bi mà chỉ còn chín, cái mất đi là cái nào? | Đúng rồi. Từ nay nhớ chia cả phần Dư nhé!

@@ -1,0 +1,598 @@
+{
+ "chapter": "cuuchia-ch10",
+ "title": "Chương 10: Tàu Mười Lên Mặt Trăng",
+ "lines": [
+  {
+   "id": "cuuchia-ch10-t1-l1",
+   "goc": "moi10.t1.l1",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mười! Chín! Tám! Bảy! Sáu! Năm!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l2",
+   "goc": "moi10.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đậu ơi, đếm chậm thôi! Tớ chưa cài xong dây an toàn!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l3",
+   "goc": "moi10.t1.l3",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bốn ba hai một, bay! Vèo!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l4",
+   "goc": "moi10.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu Mười phóng vọt lên. Má ai cũng bẹp ra sau. Riêng má Dẻo dài tới tận đuôi tàu."
+  },
+  {
+   "id": "cuuchia-ch10-t1-l5",
+   "goc": "moi10.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta là cơ trưởng! Nút nào to nhất là của ta!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l6",
+   "goc": "moi10.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua đừng bấm vội, để chị đọc cái nhãn đã…"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l7",
+   "goc": "moi10.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bụp! Cái nút đỏ to nhất đã lún xuống. Cả tàu nghe một tiếng: ục ục… xoáááy!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l8",
+   "goc": "moi10.t1.l8",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ai xả bồn cầu đấy? Tớ đang rửa tay, nó hút mất cái khăn rồi!"
+  },
+  {
+   "id": "cuuchia-ch10-t1-l9",
+   "goc": "moi10.t1.l9",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Nút to nhất trên tàu là nút xả nước nhà vệ sinh. Chúc mừng cơ trưởng ạ."
+  },
+  {
+   "id": "cuuchia-ch10-t1-l10",
+   "goc": "moi10.t1.l10",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước bắn vào công tắc trọng lực. Tách! Mọi thứ nhẹ bẫng, từ từ bay lên."
+  },
+  {
+   "id": "cuuchia-ch10-t1-l11",
+   "goc": "moi10.t1.l11",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta bay rồi! Ta bay… Ơ, ta lộn rồi! Trần nhà ở dưới chân ta!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l1",
+   "goc": "moi10.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong khoang hàng, thùng bay, hộp bay. Chữ số trên nhãn cũng tróc ra, lượn vòng như ruồi."
+  },
+  {
+   "id": "cuuchia-ch10-t2-l2",
+   "goc": "moi10.t2.l2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đây là kẹo mang tặng chú Cuội. Phải đóng hộp mười viên thì hạ cánh mới không đổ."
+  },
+  {
+   "id": "cuuchia-ch10-t2-l3",
+   "goc": "moi10.t2.l3",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Thùng này ghi tám viên thôi à? Lúc nãy còn tám mươi cơ mà!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l4",
+   "goc": "moi10.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Số không bay mất rồi! Tám mươi viên, mỗi hộp mười viên, thì cần… đúng tám hộp!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l5",
+   "goc": "moi10.t2.l5",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bỏ số không ở cuối đi là ra số hộp. Cái nhãn tự làm toán hộ mình ạ!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l6",
+   "goc": "moi10.t2.l6",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhưng phải dán lại, không thì chú Cuội tưởng chỉ có tám viên, chú dỗi mất!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l7",
+   "goc": "moi10.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số không đang lượn quanh đầu Dẻo. Bé chạm thật nhanh, bắt nó về dán vào nhãn nhé!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l8",
+   "goc": "moi10.t2.l8",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bắt được rồi! Tám mươi chia mười bằng tám! Vèo, đóng đủ tám hộp!"
+  },
+  {
+   "id": "cuuchia-ch10-t2-l9",
+   "goc": "moi10.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo xòe bàn tay thành cái vợt, vợt kẹo lia lịa. Vợt được cả một chiếc dép của Vua."
+  },
+  {
+   "id": "cuuchia-ch10-t3-l1",
+   "goc": "moi10.t3.l1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tới thùng to nhất tàu: một trăm viên! Ơ, nó rơi mất cả hai số không!"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l2",
+   "goc": "moi10.t3.l2",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Khỏi cần tìm! Bỏ hết số không, còn số một. Một hộp là đủ, ta tính nhanh chưa?"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l3",
+   "goc": "moi10.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà nhồi một trăm viên vào một cái hộp. Hộp phồng lên… phồng nữa… phồng nữa…"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l4",
+   "goc": "moi10.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "BÙM! Kẹo tung khắp khoang. Kẹo dính đầy người Vua, lấp lánh như cây thông Noel."
+  },
+  {
+   "id": "cuuchia-ch10-t3-l5",
+   "goc": "moi10.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chia cho mười thì chỉ bỏ một số không thôi, Vua ơi!"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l6",
+   "goc": "moi10.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai số không, mỗi số bay một góc. Bé bắt cả hai, dán lại vào nhãn thùng nhé!"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l7",
+   "goc": "moi10.t3.l7",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Một trăm chia mười bằng mười. Mười hộp thì kẹo mới có chỗ mà thở!"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l8",
+   "goc": "moi10.t3.l8",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Còn năm mươi cái bánh quế, năm hộp, vèo, xong!"
+  },
+  {
+   "id": "cuuchia-ch10-t3-l9",
+   "goc": "moi10.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẫn còn một số không lạc đường. Nó lượn một vòng, rồi đậu xuống đầu Vua."
+  },
+  {
+   "id": "cuuchia-ch10-t3-l10",
+   "goc": "moi10.t3.l10",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Vương miện mới của ta! Tròn xoe, sáng bóng, lại còn biết bay!"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l1",
+   "goc": "moi10.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu Mười đáp xuống Mặt Trăng, êm như đáp xuống gối."
+  },
+  {
+   "id": "cuuchia-ch10-t4-l2",
+   "goc": "moi10.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua nhảy một cái. Cả nhà dỡ xong hàng, Vua mới rơi xuống."
+  },
+  {
+   "id": "cuuchia-ch10-t4-l3",
+   "goc": "moi10.t4.l3",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Xem bước chân dài nhất vũ trụ này! Chân trước ở đây, còn chân sau… vẫn ở cửa tàu!"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l4",
+   "goc": "moi10.t4.l4",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Chú Cuội đi vắng rồi, mình để quà dưới gốc đa nhé."
+  },
+  {
+   "id": "cuuchia-ch10-t4-l5",
+   "goc": "moi10.t4.l5",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Nguy rồi! Đồng hồ báo còn chín phút nữa là tàu tự bay về!"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l6",
+   "goc": "moi10.t4.l6",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vô lí! Lúc nãy em nhìn, rõ ràng là chín mươi phút cơ mà."
+  },
+  {
+   "id": "cuuchia-ch10-t4-l7",
+   "goc": "moi10.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà nhìn cái đồng hồ. Rồi cả nhà nhìn lên đầu Vua."
+  },
+  {
+   "id": "cuuchia-ch10-t4-l8",
+   "goc": "moi10.t4.l8",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ơ… đây là vương miện của ta mà…"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l9",
+   "goc": "moi10.t4.l9",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chín mươi mà mất số không thì chỉ còn chín. Mình mất gần hết giờ chơi đấy!"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l10",
+   "goc": "moi10.t4.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số không hoảng quá, bật khỏi đầu Vua, nảy tưng tưng! Bé đuổi theo bắt lấy, dán vào đồng hồ nhé!"
+  },
+  {
+   "id": "cuuchia-ch10-t4-l11",
+   "goc": "moi10.t4.l11",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Trả đồng hồ này! Ta đội cái cũ thôi. Cái cũ không… nhảy lung tung."
+  },
+  {
+   "id": "cuuchia-ch10-t5-l1",
+   "goc": "moi10.t5.l1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Số không đứng một mình thì chẳng là gì. Đứng sau số chín, nó làm nên cả một buổi chơi!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l2",
+   "goc": "moi10.t5.l2",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Giống Dẻo em nhỉ? Bé tí tẹo, mà đứng vào đâu là chỗ ấy có chuyện!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l3",
+   "goc": "moi10.t5.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta coi đó là lời khen!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l4",
+   "goc": "moi10.t5.l4",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Chú Cuội để lại ba mươi hạt đa tặng mình. Gói mười hạt một túi, được ba túi!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l5",
+   "goc": "moi10.t5.l5",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Để em đếm vết chân ghi vào sổ. Mình có sáu bạn… Sao lại có bảy hàng vết chân?"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l6",
+   "goc": "moi10.t5.l6",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Vèo… két! Hết giờ rồi, lên tàu thôi! Vua ngồi xa các nút ra nhé!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l7",
+   "goc": "moi10.t5.l7",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta chỉ bấm cái nút bé nhất thôi mà!"
+  },
+  {
+   "id": "cuuchia-ch10-t5-l8",
+   "goc": "moi10.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tít. Nút bé nhất là nút… hát ru. Cả phi hành đoàn gục xuống, ngủ khò khò."
+  },
+  {
+   "id": "cuuchia-ch10-q1-cauHoi",
+   "goc": "moi10.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thùng sáu mươi viên kẹo, mỗi hộp mười viên. Cần mấy hộp?"
+  },
+  {
+   "id": "cuuchia-ch10-q1-khen",
+   "goc": "moi10.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu hộp! Nhanh như tên lửa."
+  },
+  {
+   "id": "cuuchia-ch10-q1-goiY",
+   "goc": "moi10.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ một số không ở cuối số sáu mươi xem."
+  },
+  {
+   "id": "cuuchia-ch10-q1-lc1",
+   "goc": "moi10.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu hộp"
+  },
+  {
+   "id": "cuuchia-ch10-q1-lc2",
+   "goc": "moi10.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười hộp"
+  },
+  {
+   "id": "cuuchia-ch10-q1-lc3",
+   "goc": "moi10.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm mươi hộp"
+  },
+  {
+   "id": "cuuchia-ch10-q2-cauHoi",
+   "goc": "moi10.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một trăm viên kẹo mà Vua chỉ lấy một hộp mười viên. Sai ở đâu?"
+  },
+  {
+   "id": "cuuchia-ch10-q2-khen",
+   "goc": "moi10.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi, bỏ hai số là nổ hộp đấy!"
+  },
+  {
+   "id": "cuuchia-ch10-q2-goiY",
+   "goc": "moi10.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia cho mười thì được bỏ mấy số không?"
+  },
+  {
+   "id": "cuuchia-ch10-q2-lc1",
+   "goc": "moi10.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ mất hai số không"
+  },
+  {
+   "id": "cuuchia-ch10-q2-lc2",
+   "goc": "moi10.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ mất một số không"
+  },
+  {
+   "id": "cuuchia-ch10-q2-lc3",
+   "goc": "moi10.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không sai gì cả"
+  },
+  {
+   "id": "cuuchia-ch10-q3-cauHoi",
+   "goc": "moi10.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy mươi chia mười bằng mấy? 70 : 10 = ?"
+  },
+  {
+   "id": "cuuchia-ch10-q3-khen",
+   "goc": "moi10.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảy! Số không vẫy tay chào bé."
+  },
+  {
+   "id": "cuuchia-ch10-q3-goiY",
+   "goc": "moi10.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số không ở cuối bay đi thì còn lại số nào?"
+  },
+  {
+   "id": "cuuchia-ch10-q3-lc1",
+   "goc": "moi10.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "7"
+  },
+  {
+   "id": "cuuchia-ch10-q3-lc2",
+   "goc": "moi10.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "10"
+  },
+  {
+   "id": "cuuchia-ch10-q3-lc3",
+   "goc": "moi10.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "60"
+  },
+  {
+   "id": "cuuchia-ch10-q4-cauHoi",
+   "goc": "moi10.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nút to nhất trên Tàu Mười để làm gì?"
+  },
+  {
+   "id": "cuuchia-ch10-q4-khen",
+   "goc": "moi10.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Trước khi bấm nhớ đọc nhãn nhé."
+  },
+  {
+   "id": "cuuchia-ch10-q4-goiY",
+   "goc": "moi10.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lúc ấy Dẻo đang rửa tay ở đâu nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch10-q4-lc1",
+   "goc": "moi10.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xả nước nhà vệ sinh"
+  },
+  {
+   "id": "cuuchia-ch10-q4-lc2",
+   "goc": "moi10.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phóng tàu"
+  },
+  {
+   "id": "cuuchia-ch10-q4-lc3",
+   "goc": "moi10.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mở nhạc"
+  },
+  {
+   "id": "cuuchia-ch10-ket",
+   "goc": "moi10.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng vết chân thứ bảy đi thẳng tới gốc đa… rồi quay ngoắt lại, cuống cuồng chạy về phía con tàu."
+  }
+ ]
+}

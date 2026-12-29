@@ -1,0 +1,582 @@
+{
+ "chapter": "cuuchia-ch06",
+ "title": "Chương 6: Cứu trứng ngày bão",
+ "lines": [
+  {
+   "id": "cuuchia-ch06-t1-l1",
+   "goc": "moi06.t1.l1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Con ơi, có thấy cái mũ của Ba đâu không?"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l2",
+   "goc": "moi06.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái mũ vừa bay ngang cửa sổ. Bay theo sau là cái chậu, chiếc tất, và một cô gà mái đang… đi lùi."
+  },
+  {
+   "id": "cuuchia-ch06-t1-l3",
+   "goc": "moi06.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bão sắp về rồi! Ba ơi, ổ trứng trên mái chuồng gà đang lung lay kìa!"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l4",
+   "goc": "moi06.t1.l4",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đừng ai trèo lên nhé, mái trơn lắm. Mình đứng dưới mà hứng. Rổ đây, vừa đúng sáu ô!"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l5",
+   "goc": "moi06.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Trứng nào cũng là của ta! Để ta canh, không ai được động vào!"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l6",
+   "goc": "moi06.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bộp! Một quả trứng rơi trúng đầu Vua, nằm gọn trong vương miện như ngồi trong cốc."
+  },
+  {
+   "id": "cuuchia-ch06-t1-l7",
+   "goc": "moi06.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trứng lăn xuống nữa kìa! Bé đẩy rổ sang trái, sang phải, hứng cho đầy sáu ô nhé!"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l8",
+   "goc": "moi06.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đủ sáu quả là đầy một rổ. Sáu chia sáu bằng một!"
+  },
+  {
+   "id": "cuuchia-ch06-t1-l9",
+   "goc": "moi06.t1.l9",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ nằm nghiêng làm cầu trượt nhé, cho trứng xuống êm hơn!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l1",
+   "goc": "moi06.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả trứng đầu tiên lăn qua ngực Dẻo, qua bụng Dẻo, rồi lọt vào… rốn Dẻo."
+  },
+  {
+   "id": "cuuchia-ch06-t2-l2",
+   "goc": "moi06.t2.l2",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Hi hi hi! Đừng xoay trong đấy! Tớ rung mất!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l3",
+   "goc": "moi06.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo rung một cái, trứng nảy tung lên như bắp rang. Gió lại thổi ngang nữa chứ!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l4",
+   "goc": "moi06.t2.l4",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Còn mười hai quả đang bay trên trời, mà một rổ chỉ có sáu ô thôi ạ!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l5",
+   "goc": "moi06.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đầy rổ này thì đổi ngay rổ khác nhé!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l6",
+   "goc": "moi06.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió đổi chiều liên tục đấy! Bé nhìn bóng trứng dưới đất, đẩy rổ cho nhanh, hứng hết mười hai quả!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l7",
+   "goc": "moi06.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mười hai chia sáu bằng hai. Hai rổ đầy ắp, không vỡ quả nào!"
+  },
+  {
+   "id": "cuuchia-ch06-t2-l8",
+   "goc": "moi06.t2.l8",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Giỏi quá! Mang hết vào xưởng gỗ, Ba có lồng ấp. Trứng này sắp nở rồi đấy."
+  },
+  {
+   "id": "cuuchia-ch06-t2-l9",
+   "goc": "moi06.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai cũng ôm một rổ mà chạy. Riêng Vua bị gió đẩy, lăn lông lốc, lẫn luôn vào đám trứng."
+  },
+  {
+   "id": "cuuchia-ch06-t3-l1",
+   "goc": "moi06.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong xưởng ấm áp, mưa gõ ầm ầm trên mái. Cốm xếp trứng vào hộp, mỗi hộp sáu ô."
+  },
+  {
+   "id": "cuuchia-ch06-t3-l2",
+   "goc": "moi06.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sáu quả, thêm mười hai quả, là mười tám quả. Mấy hộp thì vừa nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l3",
+   "goc": "moi06.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé kéo cần, chọn đúng số hộp cho mười tám quả trứng nhé!"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l4",
+   "goc": "moi06.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mười tám chia sáu bằng ba. Ba hộp đầy khít!"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l5",
+   "goc": "moi06.t3.l5",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đầy khít rồi. Vậy hai quả trên bàn kia ở đâu ra ạ?"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l6",
+   "goc": "moi06.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một quả to đùng, đội vương miện. Một quả nhỏ hơn, đứng im thin thít."
+  },
+  {
+   "id": "cuuchia-ch06-t3-l7",
+   "goc": "moi06.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Quả trứng đội vương miện ơi, sao trứng lại có hai cái chân?"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l8",
+   "goc": "moi06.t3.l8",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta… ta là trứng thật mà! Cục ta cục tác!"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l9",
+   "goc": "moi06.t3.l9",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Cục tác là gà. Trứng thì không biết nói. Mời Vua xuống!"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l10",
+   "goc": "moi06.t3.l10",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hắt xì! Vua giật mình, vì… không phải Vua vừa hắt xì."
+  },
+  {
+   "id": "cuuchia-ch06-t3-l11",
+   "goc": "moi06.t3.l11",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Không phải tớ. Không phải Cốm. Vậy là… quả trứng thừa biết hắt xì à?"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l12",
+   "goc": "moi06.t3.l12",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả trứng lạ có hai sợi tóc xoăn thò ra ngoài vỏ. Cả nhà ghé lại gần, gần nữa, gần nữa…"
+  },
+  {
+   "id": "cuuchia-ch06-t3-l13",
+   "goc": "moi06.t3.l13",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hắt xì! Quả trứng mọc ra hai cái chân, chạy vèo ra khỏi cửa!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l1",
+   "goc": "moi06.t4.l1",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bão tan rồi, ra xem nào. Đi ủng vào nhé, đường trơn lắm đấy!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l2",
+   "goc": "moi06.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vết chân bé xíu dẫn vào rừng chuối, rồi mất hút. Trên cành chuối lại treo toàn… ủng tí hon."
+  },
+  {
+   "id": "cuuchia-ch06-t4-l3",
+   "goc": "moi06.t4.l3",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ủng của ai mà bé thế? Tớ xỏ một ngón tay còn chật."
+  },
+  {
+   "id": "cuuchia-ch06-t4-l4",
+   "goc": "moi06.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới tàu lá, đàn kiến đứng run, chân trần cả lũ. Kiến anh cả mếu máo: Gió cuỗm hết ủng rồi!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l5",
+   "goc": "moi06.t4.l5",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Kiến có sáu chân. Phải đủ sáu chiếc ủng thì một bạn mới đi được."
+  },
+  {
+   "id": "cuuchia-ch06-t4-l6",
+   "goc": "moi06.t4.l6",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ủng nào cũng là của… à thôi! Ủng của kiến thì trả kiến!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l7",
+   "goc": "moi06.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l8",
+   "goc": "moi06.t4.l8",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi!"
+  },
+  {
+   "id": "cuuchia-ch06-t4-l9",
+   "goc": "moi06.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu."
+  },
+  {
+   "id": "cuuchia-ch06-t5-l1",
+   "goc": "moi06.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!"
+  },
+  {
+   "id": "cuuchia-ch06-t5-l2",
+   "goc": "moi06.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!"
+  },
+  {
+   "id": "cuuchia-ch06-t5-l3",
+   "goc": "moi06.t5.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hả? Không phải! Ta là Vua, ta không phải mẹ!"
+  },
+  {
+   "id": "cuuchia-ch06-t5-l4",
+   "goc": "moi06.t5.l4",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Vua bảo trứng nào cũng là của Vua mà. Trứng nở ra gà, thì gà cũng của Vua ạ."
+  },
+  {
+   "id": "cuuchia-ch06-t5-l5",
+   "goc": "moi06.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua chạy quanh bàn. Sáu chú gà chạy theo quanh bàn, vừa chạy vừa gọi mẹ."
+  },
+  {
+   "id": "cuuchia-ch06-t5-l6",
+   "goc": "moi06.t5.l6",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Chúng nó đói đấy. Ba mươi hạt thóc, chia cho sáu chú, mỗi chú năm hạt nhé, mẹ gà!"
+  },
+  {
+   "id": "cuuchia-ch06-t5-l7",
+   "goc": "moi06.t5.l7",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Xếp hàng nào… Ơ, nó ngủ trên bụng ta rồi. Suỵt! Cấm ai nói to!"
+  },
+  {
+   "id": "cuuchia-ch06-q1-cauHoi",
+   "goc": "moi06.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có mười ba quả trứng, mỗi hộp sáu ô. Xếp đầy hai hộp thì sao?"
+  },
+  {
+   "id": "cuuchia-ch06-q1-khen",
+   "goc": "moi06.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa một! Coi chừng nó hắt xì đấy."
+  },
+  {
+   "id": "cuuchia-ch06-q1-goiY",
+   "goc": "moi06.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai hộp đựng được mười hai quả."
+  },
+  {
+   "id": "cuuchia-ch06-q1-lc1",
+   "goc": "moi06.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thừa một quả"
+  },
+  {
+   "id": "cuuchia-ch06-q1-lc2",
+   "goc": "moi06.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa hết"
+  },
+  {
+   "id": "cuuchia-ch06-q1-lc3",
+   "goc": "moi06.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thiếu một quả"
+  },
+  {
+   "id": "cuuchia-ch06-q2-cauHoi",
+   "goc": "moi06.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kiến có sáu chân. Có mười tám chiếc ủng thì mấy bạn kiến đủ ủng đi?"
+  },
+  {
+   "id": "cuuchia-ch06-q2-khen",
+   "goc": "moi06.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn! Rầm rập, rầm rập!"
+  },
+  {
+   "id": "cuuchia-ch06-q2-goiY",
+   "goc": "moi06.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi bạn kiến cần sáu chiếc cơ."
+  },
+  {
+   "id": "cuuchia-ch06-q2-lc1",
+   "goc": "moi06.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn"
+  },
+  {
+   "id": "cuuchia-ch06-q2-lc2",
+   "goc": "moi06.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười tám bạn"
+  },
+  {
+   "id": "cuuchia-ch06-q2-lc3",
+   "goc": "moi06.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu bạn"
+  },
+  {
+   "id": "cuuchia-ch06-q3-cauHoi",
+   "goc": "moi06.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mươi sáu chia sáu bằng mấy? 36 : 6 = ?"
+  },
+  {
+   "id": "cuuchia-ch06-q3-khen",
+   "goc": "moi06.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu! Đúng sáu ô, đầy một rổ."
+  },
+  {
+   "id": "cuuchia-ch06-q3-goiY",
+   "goc": "moi06.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu nhân với chính nó đấy."
+  },
+  {
+   "id": "cuuchia-ch06-q3-lc1",
+   "goc": "moi06.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "6"
+  },
+  {
+   "id": "cuuchia-ch06-q3-lc2",
+   "goc": "moi06.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "5"
+  },
+  {
+   "id": "cuuchia-ch06-q3-lc3",
+   "goc": "moi06.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "30"
+  },
+  {
+   "id": "cuuchia-ch06-q4-cauHoi",
+   "goc": "moi06.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao gà con chạy theo Vua gọi mẹ?"
+  },
+  {
+   "id": "cuuchia-ch06-q4-khen",
+   "goc": "moi06.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Vua thành mẹ gà mất rồi."
+  },
+  {
+   "id": "cuuchia-ch06-q4-goiY",
+   "goc": "moi06.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lúc chui ra khỏi vỏ, gà con nhìn thấy ai?"
+  },
+  {
+   "id": "cuuchia-ch06-q4-lc1",
+   "goc": "moi06.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì mới nở đã thấy Vua"
+  },
+  {
+   "id": "cuuchia-ch06-q4-lc2",
+   "goc": "moi06.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Vua biết đẻ trứng"
+  },
+  {
+   "id": "cuuchia-ch06-q4-lc3",
+   "goc": "moi06.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Vua có cánh"
+  },
+  {
+   "id": "cuuchia-ch06-ket",
+   "goc": "moi06.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài hiên có một cái vỏ trứng rỗng, vẫn còn ấm. Trong vỏ sót lại đúng một sợi tóc xoăn."
+  }
+ ]
+}

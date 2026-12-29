@@ -1,0 +1,54 @@
+# Chương 6: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Cứu trứng ngày bão
+t1.l1 | ba | Con ơi, có thấy cái mũ của Ba đâu không?
+t1.l2 | ke | Cái mũ vừa bay ngang cửa sổ. Bay theo sau là cái chậu, chiếc tất, và một cô gà mái đang… đi lùi.
+t1.l3 | com | Bão sắp về rồi! Ba ơi, ổ trứng trên mái chuồng gà đang lung lay kìa!
+t1.l4 | ba | Đừng ai trèo lên nhé, mái trơn lắm. Mình đứng dưới mà hứng. Rổ đây, vừa đúng sáu ô!
+t1.l5 | deoem | Trứng nào cũng là của ta! Để ta canh, không ai được động vào!
+t1.l6 | ke | Bộp! Một quả trứng rơi trúng đầu Vua, nằm gọn trong vương miện như ngồi trong cốc.
+t1.l7 | ke | Trứng lăn xuống nữa kìa! Bé đẩy rổ sang trái, sang phải, hứng cho đầy sáu ô nhé! | 6 : 6 = ?
+t1.l8 | sao | Đủ sáu quả là đầy một rổ. Sáu chia sáu bằng một! | 6 : 6 = 1
+t1.l9 | deo | Tớ nằm nghiêng làm cầu trượt nhé, cho trứng xuống êm hơn!
+t2.l1 | ke | Quả trứng đầu tiên lăn qua ngực Dẻo, qua bụng Dẻo, rồi lọt vào… rốn Dẻo.
+t2.l2 | deo | Hi hi hi! Đừng xoay trong đấy! Tớ rung mất!
+t2.l3 | ke | Dẻo rung một cái, trứng nảy tung lên như bắp rang. Gió lại thổi ngang nữa chứ!
+t2.l4 | bedeo | Còn mười hai quả đang bay trên trời, mà một rổ chỉ có sáu ô thôi ạ!
+t2.l5 | com | Đầy rổ này thì đổi ngay rổ khác nhé!
+t2.l6 | ke | Gió đổi chiều liên tục đấy! Bé nhìn bóng trứng dưới đất, đẩy rổ cho nhanh, hứng hết mười hai quả! | 12 : 6 = ?
+t2.l7 | sao | Mười hai chia sáu bằng hai. Hai rổ đầy ắp, không vỡ quả nào! | 12 : 6 = 2
+t2.l8 | ba | Giỏi quá! Mang hết vào xưởng gỗ, Ba có lồng ấp. Trứng này sắp nở rồi đấy.
+t2.l9 | ke | Ai cũng ôm một rổ mà chạy. Riêng Vua bị gió đẩy, lăn lông lốc, lẫn luôn vào đám trứng.
+t3.l1 | ke | Trong xưởng ấm áp, mưa gõ ầm ầm trên mái. Cốm xếp trứng vào hộp, mỗi hộp sáu ô.
+t3.l2 | com | Sáu quả, thêm mười hai quả, là mười tám quả. Mấy hộp thì vừa nhỉ?
+t3.l3 | ke | Bé kéo cần, chọn đúng số hộp cho mười tám quả trứng nhé! | 18 : 6 = ?
+t3.l4 | sao | Mười tám chia sáu bằng ba. Ba hộp đầy khít! | 18 : 6 = 3
+t3.l5 | bedeo | Đầy khít rồi. Vậy hai quả trên bàn kia ở đâu ra ạ?
+t3.l6 | ke | Một quả to đùng, đội vương miện. Một quả nhỏ hơn, đứng im thin thít.
+t3.l7 | com | Quả trứng đội vương miện ơi, sao trứng lại có hai cái chân?
+t3.l8 | deoem | Ta… ta là trứng thật mà! Cục ta cục tác!
+t3.l9 | bedeo | Cục tác là gà. Trứng thì không biết nói. Mời Vua xuống!
+t3.l10 | ke | Hắt xì! Vua giật mình, vì… không phải Vua vừa hắt xì.
+t3.l11 | deo | Không phải tớ. Không phải Cốm. Vậy là… quả trứng thừa biết hắt xì à?
+t3.l12 | ke | Quả trứng lạ có hai sợi tóc xoăn thò ra ngoài vỏ. Cả nhà ghé lại gần, gần nữa, gần nữa…
+t3.l13 | ke | Hắt xì! Quả trứng mọc ra hai cái chân, chạy vèo ra khỏi cửa!
+t4.l1 | ba | Bão tan rồi, ra xem nào. Đi ủng vào nhé, đường trơn lắm đấy!
+t4.l2 | ke | Vết chân bé xíu dẫn vào rừng chuối, rồi mất hút. Trên cành chuối lại treo toàn… ủng tí hon.
+t4.l3 | deo | Ủng của ai mà bé thế? Tớ xỏ một ngón tay còn chật.
+t4.l4 | ke | Dưới tàu lá, đàn kiến đứng run, chân trần cả lũ. Kiến anh cả mếu máo: Gió cuỗm hết ủng rồi!
+t4.l5 | bedeo | Kiến có sáu chân. Phải đủ sáu chiếc ủng thì một bạn mới đi được.
+t4.l6 | deoem | Ủng nào cũng là của… à thôi! Ủng của kiến thì trả kiến!
+t4.l7 | ke | Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng! | 24 : 6 = ?
+t4.l8 | sao | Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi! | 24 : 6 = 4
+t4.l9 | ke | Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu.
+t5.l1 | ke | Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!
+t5.l2 | ke | Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!
+t5.l3 | deoem | Hả? Không phải! Ta là Vua, ta không phải mẹ!
+t5.l4 | bedeo | Vua bảo trứng nào cũng là của Vua mà. Trứng nở ra gà, thì gà cũng của Vua ạ.
+t5.l5 | ke | Vua chạy quanh bàn. Sáu chú gà chạy theo quanh bàn, vừa chạy vừa gọi mẹ.
+t5.l6 | ba | Chúng nó đói đấy. Ba mươi hạt thóc, chia cho sáu chú, mỗi chú năm hạt nhé, mẹ gà! | 30 : 6 = 5
+t5.l7 | deoem | Xếp hàng nào… Ơ, nó ngủ trên bụng ta rồi. Suỵt! Cấm ai nói to!
+ket | ke | Ngoài hiên có một cái vỏ trứng rỗng, vẫn còn ấm. Trong vỏ sót lại đúng một sợi tóc xoăn.
+q1 | Có mười ba quả trứng, mỗi hộp sáu ô. Xếp đầy hai hộp thì sao? | Thừa một quả / Vừa hết / Thiếu một quả | Hai hộp đựng được mười hai quả. | Thừa một! Coi chừng nó hắt xì đấy.
+q2 | Kiến có sáu chân. Có mười tám chiếc ủng thì mấy bạn kiến đủ ủng đi? | Ba bạn / Mười tám bạn / Sáu bạn | Mỗi bạn kiến cần sáu chiếc cơ. | Ba bạn! Rầm rập, rầm rập!
+q3 | Ba mươi sáu chia sáu bằng mấy? 36 : 6 = ? | 6 / 5 / 30 | Sáu nhân với chính nó đấy. | Sáu! Đúng sáu ô, đầy một rổ.
+q4 | Vì sao gà con chạy theo Vua gọi mẹ? | Vì mới nở đã thấy Vua / Vì Vua biết đẻ trứng / Vì Vua có cánh | Lúc chui ra khỏi vỏ, gà con nhìn thấy ai? | Đúng rồi! Vua thành mẹ gà mất rồi.

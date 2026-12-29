@@ -1,0 +1,57 @@
+# Chương 3: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Ba chàng ngự lâm Dẻo
+t1.l1 | ke | Cốp! Một cái chai trôi vào bến, nảy lên, rơi trúng đầu Vua Tí Hon.
+t1.l2 | deoem | Ái! Biển ném chai vào ta! Ơ… trong chai có bản đồ kho báu!
+t1.l3 | ngo | Hoa tiêu Ngô báo cáo! Đảo Ba Cây Dừa xa lắm, bé tí như hạt đỗ!
+t1.l4 | com | Ngô ơi, cậu cầm ngược ống nhòm rồi. Đảo ở ngay kia kìa!
+t1.l5 | deo | Ba chàng ngự lâm Dẻo, lên đường! Một người vì mọi người, mọi người vì kho báu!
+t1.l6 | bedeo | Hai chàng, một nàng. Anh nói lại cho đúng ạ.
+t1.l7 | ngo | Mà bến chỉ có một chiếc thuyền, thuyền chỉ có ba ghế. Đội mình thì đông ơi là đông!
+t1.l8 | bedeo | Chị Cốm, anh Dẻo, em, Ngô, với năm thủy thủ gỗ. Vừa đúng chín!
+t1.l9 | deoem | Còn thuyền trưởng là ta! Luật biển đây: chuyến nào cũng phải có Vua!
+t1.l10 | ngo | Nhanh lên cả nhà! Trưa nay nước rút, thuyền mắc cạn là hết đi!
+t2.l1 | ke | Dẻo lên. Bé Dẻo lên. Ngô lên. Ba người, ba ghế, vừa khít một chuyến! | 3 : 3 = 1
+t2.l2 | deoem | Luật biển! Vua cũng lên!
+t2.l3 | ke | Vua nhảy tót vào giữa. Bốn người! Thuyền lún… lún nữa… nước ngập lút mông cả đội.
+t2.l4 | bedeo | Lạnh mông quá! Thuyền này chỉ chở được ba thôi!
+t2.l5 | deoem | Thế thì mời một người xuống. Vua thì phải có ghế chứ!
+t2.l6 | com | Vua chiếm mất một ghế thì mỗi chuyến chỉ sang được hai bạn. Đi tới tối cũng chưa xong!
+t2.l7 | ngo | Tớ có cái phao vịt! Vua ngồi phao, buộc dây sau thuyền. Chuyến nào cũng có Vua nhé!
+t2.l8 | deoem | Phao vịt hoàng gia! Duyệt!
+t2.l9 | ke | Chín bạn sang đảo, mỗi chuyến ba bạn. Bé đặt ngón tay lên thuyền, chèo theo vệt sóng cho hết đội nhé! | 9 : 3 = ?
+t2.l10 | ngo | Ba chuyến là hết! Chín chia ba bằng ba! | 9 : 3 = 3
+t2.l11 | ke | Chuyến một, Vua hát vang. Chuyến hai, Vua ngân nga. Chuyến ba, Vua chuyển sang màu xanh lá.
+t2.l12 | deoem | Ai… ai bảo cái biển… đứng yên giùm ta với…
+t3.l1 | ke | Đảo Ba Cây Dừa đây rồi! Dưới gốc dừa có dấu X to đùng vẽ trên cát.
+t3.l2 | deo | Để tớ đào cho! Tay tớ dài, khỏi cần xẻng!
+t3.l3 | ke | Dẻo thò tay xuống hố, dài mãi, dài mãi… rồi bàn tay chui lên từ hố khác, vỗ vai Dẻo.
+t3.l4 | deo | Á! Ai vừa vỗ vai tớ đấy?
+t3.l5 | ngo | Kho báu đây! Toàn là… dừa! Dừa vàng óng!
+t3.l6 | bedeo | Mười sáu quả, quả nào cũng nặng bằng một người. Một chuyến chỉ chở được ba quả thôi.
+t3.l7 | com | Nước sắp cạn rồi. Còn đi được mấy chuyến nữa hả Ngô?
+t3.l8 | ngo | Đúng năm chuyến! Lần này tớ cầm xuôi ống nhòm rồi đấy.
+t3.l9 | deoem | Chở dừa thì… đâu cần có ta, nhỉ?
+t3.l10 | bedeo | Luật biển ghi là chuyến nào cũng phải có Vua. Mời Vua vào phao vịt ạ.
+t3.l11 | ke | Vua ôm chặt gốc dừa. Ba người kéo mãi mới gỡ ra được.
+t4.l1 | ke | Có mười lăm quả dừa chờ sẵn, mỗi chuyến ba quả. Bé kéo cần, chọn đúng số chuyến nhé! | 15 : 3 = ?
+t4.l2 | ngo | Năm chuyến! Mười lăm chia ba bằng năm. Vừa kịp con nước! | 15 : 3 = 5
+t4.l3 | bedeo | Thế là thừa một quả, để em ôm. Ơ, vừa ở đây mà, nó đâu rồi?
+t4.l4 | ke | Đi xong ba chuyến, trên đảo còn sáu quả. Nước chỉ còn tới đầu gối!
+t4.l5 | ngo | Mau lên! Bé chèo nốt, mỗi chuyến ba quả, tới khi hết dừa nhé! | 6 : 3 = ?
+t4.l6 | deo | Hai chuyến nữa! Sáu chia ba bằng hai. Cố lên, thuyền ơi! | 6 : 3 = 2
+t4.l7 | deoem | Lắc trái… lắc phải… Ta xin sửa luật! Chuyến nào cũng phải có… anh Dẻo!
+t4.l8 | bedeo | Sửa luật thì phải kí tên ạ.
+t4.l9 | ke | Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang.
+t4.l10 | ke | Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát.
+t5.l1 | ke | Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào.
+t5.l2 | com | Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?
+t5.l3 | ke | Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…
+t5.l4 | deoem | Ta thôi làm cướp biển! Từ nay ta chỉ làm vua… trên cạn.
+t5.l5 | deo | Lên lưng anh này. Lưng anh không có sóng đâu!
+t5.l6 | ngo | Uống hết ba quả, còn mười hai quả. Ba xe kéo về chợ, mỗi xe bốn quả! | 12 : 3 = 4
+t5.l7 | deoem | Đi xe thì được. Xe thì không… lắc… Ơ, xe cũng lắc!
+ket | ke | Ngoài khơi, quả dừa thứ mười sáu đang bơi một mình. Trên quả dừa có hai lỗ tròn… À không, hai con mắt đang chớp!
+q1 | Mười tám bạn vịt đi thuyền, mỗi chuyến ba bạn. Cần mấy chuyến? | Sáu chuyến / Ba chuyến / Mười lăm chuyến | Đếm thêm ba cho tới mười tám xem mấy lần nhé. | Sáu chuyến! Vịt mà cũng đòi đi thuyền cơ đấy.
+q2 | Thuyền ba ghế, Vua ngồi mãi một ghế. Mỗi chuyến chở thêm được mấy bạn? | Hai bạn / Ba bạn / Bốn bạn | Ba ghế mà bớt đi ghế của Vua thì còn mấy ghế? | Chỉ hai bạn thôi. Bảo sao Vua phải ra phao vịt!
+q3 | Hai mươi mốt chia ba bằng mấy? 21 : 3 = ? | 7 / 6 / 18 | Ba nhân mấy thì bằng hai mươi mốt? | Bảy! Ngự lâm quân cúi chào bé.
+q4 | Có mười quả dừa, mỗi chuyến chở ba quả. Đi ba chuyến thì còn thừa mấy quả? | Một quả / Không quả nào / Ba quả | Ba chuyến chở được chín quả. | Thừa một quả! Mà quả ấy lại biến mất cho xem.

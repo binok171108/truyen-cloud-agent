@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cốm và Dẻo: Bảng Chia Cười Lăn Lộn</title>
+<meta name="claude:search" content="Cốm và Dẻo: Bảng Chia Cười Lăn Lộn: truyện 3D tương tác cho bé, 17 chương, có trang mục lục. Chương chưa xong hiện mờ và chưa mở được." />
+<style>
+@font-face{font-family:"Baloo 2";font-weight:700;src:url(shared/fonts/baloo-2-latin-700-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0-FF,U+2013-2026}
+@font-face{font-family:"Baloo 2";font-weight:700;src:url(shared/fonts/baloo-2-latin-ext-700-normal.woff2) format("woff2");font-display:swap;unicode-range:U+100-101,U+104-10F,U+112-127,U+12A-167,U+16A-19F}
+@font-face{font-family:"Baloo 2";font-weight:700;src:url(shared/fonts/baloo-2-vietnamese-700-normal.woff2) format("woff2");font-display:swap;unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}
+:root{color-scheme:light;--bg:#fbf0d9;--card:#fffdf6;--ink:#24306b;--sun:#c8432c;--line:#e6cf9f;--bong:#dfc692;--tam:#ecd9b0;--phu:#5b638e;--mo:#f5e7c9;--movien:#efdeb9;--moso:#dbc08b;--mochu:#4f5681;--khoa:#bf9b58}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 16px/1.4 "Baloo 2","Nunito",system-ui,sans-serif;overflow-x:clip}
+body.open{overflow:hidden}
+header{position:relative;height:clamp(200px,58vh,480px);overflow:hidden;background:var(--tam)}
+header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+main>div{max-width:1240px;margin:0 auto;padding:18px 16px 4px}
+h1{margin:0;font-size:clamp(28px,5vw,48px);line-height:1.1;text-wrap:balance}
+main p{margin:6px 0 0;font-size:17px;color:var(--phu)}
+ol{list-style:none;margin:0 auto;padding:14px 16px 40px;max-width:1240px;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.c{display:grid;grid-template-rows:auto 1fr;width:100%;height:100%;border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);box-shadow:0 5px 0 var(--bong);touch-action:manipulation}
+.c i{display:block;aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--tam);font-style:normal}
+.c img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block}
+.c b{position:absolute;left:10px;top:10px;min-width:40px;height:40px;padding:0 10px;display:grid;place-items:center;border-radius:20px;background:var(--sun);color:#fff;font-size:21px;line-height:1}
+.c em{position:absolute;right:10px;top:10px;padding:4px 12px;border-radius:16px;background:#2f7a35;color:#fff;font-style:normal;font-size:14px}
+.c span{display:block;padding:10px 14px 13px}
+.c strong{display:block;font-size:19px;line-height:1.2;text-wrap:balance}
+.c small{display:block;margin-top:3px;font-size:15px;color:var(--phu)}
+a.c:active{transform:translateY(3px);box-shadow:0 2px 0 var(--bong)}
+a.c:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+div.c{background:var(--mo);color:var(--mochu);border-color:var(--movien);box-shadow:none;cursor:default}
+div.c i{background:var(--movien);display:grid;place-items:center}
+div.c b{background:var(--moso);color:var(--mochu)}
+div.c small{color:var(--mochu)}
+svg{width:46px;height:46px;fill:none;stroke:var(--khoa);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#f{position:fixed;inset:0;width:100%;height:100%;border:0;background:var(--tam);z-index:9}
+</style>
+</head>
+<body>
+<header><img src="shared/cover.webp" alt="Cốm và Dẻo: Bảng Chia Cười Lăn Lộn" /></header>
+<main><div><h1>Cốm và Dẻo: Bảng Chia Cười Lăn Lộn</h1><p id="s">Đang mở mục lục</p></div><ol id="l"></ol></main>
+<script>
+{
+const $ = (i) => document.getElementById(i), list = $('l');
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const read = () => { try { return JSON.parse(localStorage.getItem('cuuchia-read') || '[]'); } catch (e) { return seen; } };
+const seen = []; let book = null, frame = null, top0 = 0;
+const LOCK = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="20" rx="5"/><path d="M16 21v-6a8 8 0 0 1 16 0v6M24 29v5"/></svg>';
+function draw() {
+  const done = new Set([...read(), ...seen]), n = book.chapters.filter((c) => c.ready).length;
+  $('s').textContent = n === book.chapters.length ? `Đủ ${n} chương, chạm vào một chương để mở` : `Đã xong ${n} trên ${book.chapters.length} chương. Chương mờ đang được dựng, chưa mở được`;
+  list.innerHTML = book.chapters.map((c) => c.ready
+    ? `<li><a class="c" href="#chuong-${c.n}"><i><img loading="lazy" src="${esc(c.dir)}/textures/poster.webp" alt="" /><b>${c.n}</b>${done.has(c.n) ? '<em>Đã đọc</em>' : ''}</i><span><strong>${esc(c.title)}</strong><small>${esc(c.topic || 'Chạm để mở')}</small></span></a></li>`
+    : `<li><div class="c" aria-disabled="true"><i>${LOCK}<b>${c.n}</b></i><span><strong>${esc(c.title)}</strong><small>Đang dựng, chưa mở được</small></span></div></li>`).join('');
+}
+function route() {   // #chuong-3 opens chapter 3; anything else, a chapter that is not finished included, shows the contents
+  const m = /^#chuong-(\d+)$/.exec(location.hash), c = m && book.chapters.find((k) => k.n === +m[1] && k.ready);
+  if (!c) { if (m) location.hash = 'muc-luc'; close(); return; }
+  if (frame?.dataset.n === String(c.n)) return;
+  close(true); top0 = top0 || scrollY;
+  frame = document.createElement('iframe'); frame.id = 'f'; frame.name = 'cuuchia-chapter'; frame.title = `Chương ${c.n}: ${c.title}`; frame.dataset.n = c.n; frame.allow = 'autoplay; fullscreen'; frame.src = `${c.dir}/index.html`;
+  // if this browser refuses the chapter inside the page, open the chapter's own page instead
+  const f = frame; f.addEventListener('load', () => { f.focus(); setTimeout(() => { if (frame === f && !f.dataset.on) location.href = `${c.dir}/index.html`; }, 9000); }); document.body.append(frame); document.body.classList.add('open');
+}
+function close(keep) { if (!frame) return; frame.src = 'about:blank'; frame.remove(); frame = null; if (keep) return; document.body.classList.remove('open'); draw(); scrollTo(0, top0); top0 = 0; }
+addEventListener('message', (e) => {
+  if (!frame || e.source !== frame.contentWindow || e.data?.source !== 'cuuchia') return;
+  frame.dataset.on = 1;
+  if (e.data.type === 'chapter-complete' && !seen.includes(e.data.n)) seen.push(e.data.n);
+  if (e.data.type === 'go') location.hash = e.data.to ? `chuong-${Number(e.data.to)}` : 'muc-luc';
+  else if (parent !== window) parent.postMessage(e.data, '*');   // chapter events for the game around the book
+});
+addEventListener('hashchange', () => book && route());
+fetch('book-index.json').then((r) => r.json()).then((j) => { book = j; draw(); route(); }).catch(() => { $('s').textContent = 'Chưa mở được mục lục. Bạn tải lại trang nhé.'; });
+}
+</script>
+</body>
+</html>

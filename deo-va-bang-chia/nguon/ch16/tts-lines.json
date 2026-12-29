@@ -1,0 +1,574 @@
+{
+ "chapter": "cuuchia-ch16",
+ "title": "Chương 16: Siêu Đố Chia",
+ "lines": [
+  {
+   "id": "cuuchia-ch16-t1-l1",
+   "goc": "moi16.t1.l1",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Đáp án là: con mèo! Câu hỏi là gì nào? Bíp!"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l2",
+   "goc": "moi16.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả trường quay ngơ ngác. Đèn nhấp nháy, máy quay lia tới, ai cũng tròn mắt."
+  },
+  {
+   "id": "cuuchia-ch16-t1-l3",
+   "goc": "moi16.t1.l3",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "À! Câu hỏi là: Ai vừa ăn vụng con cá?"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l4",
+   "goc": "moi16.t1.l4",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Chính xác! Chào mừng đến với Siêu Đố Chia, trò chơi ngược nhất vũ trụ!"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l5",
+   "goc": "moi16.t1.l5",
+   "scene": "s1",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Anh Bin đọc đáp án, các đội tìm phép chia. Đội đỏ là Vua và Dẻo, đội xanh là Cốm và Bé Dẻo!"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l6",
+   "goc": "moi16.t1.l6",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Vua phải được bấm chuông trước!"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l7",
+   "goc": "moi16.t1.l7",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Cứ tự nhiên ạ. Nhưng Vua nhớ nhé, chuông đỏ mới là chuông của đội Vua."
+  },
+  {
+   "id": "cuuchia-ch16-t1-l8",
+   "goc": "moi16.t1.l8",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua có nghe đâu. Vua đang ngắm cái chuông xanh, vì nó to hơn một tí."
+  },
+  {
+   "id": "cuuchia-ch16-t1-l9",
+   "goc": "moi16.t1.l9",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Đáp án là năm! Phép chia nào ra năm?"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l10",
+   "goc": "moi16.t1.l10",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "KENG! Vua nhảy cả người lên chuông. Chuông xanh."
+  },
+  {
+   "id": "cuuchia-ch16-t1-l11",
+   "goc": "moi16.t1.l11",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mười chia hai bằng năm!"
+  },
+  {
+   "id": "cuuchia-ch16-t1-l12",
+   "goc": "moi16.t1.l12",
+   "scene": "s1",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Đúng! Cộng một điểm… cho đội xanh!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l1",
+   "goc": "moi16.t2.l1",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Vua giỏi quá! Mà sao bảng bên kia lại sáng đèn nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l2",
+   "goc": "moi16.t2.l2",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Đèn hỏng đấy! Kệ nó, câu nữa đi!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l3",
+   "goc": "moi16.t2.l3",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Đáp án là ba!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l4",
+   "goc": "moi16.t2.l4",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Keng! Mười hai chia bốn bằng ba!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l5",
+   "goc": "moi16.t2.l5",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Đáp án là sáu!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l6",
+   "goc": "moi16.t2.l6",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Keng! Ba mươi chia năm bằng sáu!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l7",
+   "goc": "moi16.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vua ơi, cái chuông ấy là của đội chị mà…"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l8",
+   "goc": "moi16.t2.l8",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Chị đừng làm em mất tập trung! Keng! Hai mươi tư chia sáu bằng bốn!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l9",
+   "goc": "moi16.t2.l9",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp? Tôi còn chưa đọc đáp án. Mà… đúng là bốn thật. Câu cuối! Đáp án là mười!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l10",
+   "goc": "moi16.t2.l10",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mười cái bánh, chia cho một mình ta! Bài này ta học từ hồi còn ăn một mình."
+  },
+  {
+   "id": "cuuchia-ch16-t2-l11",
+   "goc": "moi16.t2.l11",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Năm câu, đúng cả năm. Tỉ số: năm không!"
+  },
+  {
+   "id": "cuuchia-ch16-t2-l12",
+   "goc": "moi16.t2.l12",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua lộn nhào ăn mừng. Dẻo tung Vua lên trời. Pháo giấy thì bắn… sang bên đội xanh."
+  },
+  {
+   "id": "cuuchia-ch16-t2-l13",
+   "goc": "moi16.t2.l13",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Cảm ơn Vua ạ. Đội em chưa phải trả lời câu nào."
+  },
+  {
+   "id": "cuuchia-ch16-t3-l1",
+   "goc": "moi16.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua nhìn cái chuông. Nhìn tay mình. Nhìn bảng điểm. Rồi ngồi phịch xuống đất."
+  },
+  {
+   "id": "cuuchia-ch16-t3-l2",
+   "goc": "moi16.t3.l2",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Anh vẫn thấy em giỏi nhất đội! Đội mình… có hai người, nhưng mà vẫn là nhất!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l3",
+   "goc": "moi16.t3.l3",
+   "scene": "s3",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Vòng hai không có chuông đâu! Thẻ phép chia bay quanh hành tinh kìa, hai đội cùng bắt nhé!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l4",
+   "goc": "moi16.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thẻ nào cũng cần một bạn cùng đáp án. Bé kéo vệt sáng, nối ba cặp thẻ đầu tiên nào!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l5",
+   "goc": "moi16.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bốn mươi chia tám bằng năm, năm mươi chia mười cũng ra năm. Nối vào nhau!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l6",
+   "goc": "moi16.t3.l6",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Mười bốn chia bảy bằng hai, mười tám chia chín cũng ra hai. Thành một đôi!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l7",
+   "goc": "moi16.t3.l7",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l8",
+   "goc": "moi16.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!"
+  },
+  {
+   "id": "cuuchia-ch16-t3-l9",
+   "goc": "moi16.t3.l9",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!"
+  },
+  {
+   "id": "cuuchia-ch16-t4-l1",
+   "goc": "moi16.t4.l1",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l2",
+   "goc": "moi16.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l3",
+   "goc": "moi16.t4.l3",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ!"
+  },
+  {
+   "id": "cuuchia-ch16-t4-l4",
+   "goc": "moi16.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còn đúng một tấm thẻ đứng chơ vơ. Trên thẻ chỉ ghi: Đáp án là một."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l5",
+   "goc": "moi16.t4.l5",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp… Thẻ kia rơi mất rồi. Thiếu nó thì không đội nào có cúp."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l6",
+   "goc": "moi16.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ trong hố thiên thạch, một bàn tay bé xíu thò lên, giơ cao tấm thẻ bị lạc."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l7",
+   "goc": "moi16.t4.l7",
+   "scene": "s4",
+   "voice": "du",
+   "speaker": "Bé Dư",
+   "text": "Bảy… bảy chia bảy. Số nào chia cho chính nó… cũng bằng một."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l8",
+   "goc": "moi16.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé nối hai tấm thẻ cuối cùng lại nào! Còn Dư thấy mình nói nhiều quá, chui tọt xuống hố."
+  },
+  {
+   "id": "cuuchia-ch16-t4-l9",
+   "goc": "moi16.t4.l9",
+   "scene": "s4",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Đủ cặp hết rồi! Cả nhà cùng thắng!"
+  },
+  {
+   "id": "cuuchia-ch16-t4-l10",
+   "goc": "moi16.t4.l10",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Cúp này có hai quai. Hai đội, mỗi đội cầm một quai!"
+  },
+  {
+   "id": "cuuchia-ch16-t4-l11",
+   "goc": "moi16.t4.l11",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cho em bấm chuông ăn mừng một cái thôi nhé? Đúng chuông đỏ luôn!"
+  },
+  {
+   "id": "cuuchia-ch16-t4-l12",
+   "goc": "moi16.t4.l12",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "KENG! Chuông đỏ bật lò xo. Vua rung bần bật như thạch rau câu, mà vẫn cười toe toét."
+  },
+  {
+   "id": "cuuchia-ch16-q1-cauHoi",
+   "goc": "moi16.q1.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đáp án là bốn. Phép chia nào đúng?"
+  },
+  {
+   "id": "cuuchia-ch16-q1-khen",
+   "goc": "moi16.q1.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Keng! Mà nhớ bấm đúng chuông đội mình nhé."
+  },
+  {
+   "id": "cuuchia-ch16-q1-goiY",
+   "goc": "moi16.q1.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tính thử từng phép xem cái nào ra bốn."
+  },
+  {
+   "id": "cuuchia-ch16-q1-lc1",
+   "goc": "moi16.q1.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "20 : 5"
+  },
+  {
+   "id": "cuuchia-ch16-q1-lc2",
+   "goc": "moi16.q1.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "20 : 4"
+  },
+  {
+   "id": "cuuchia-ch16-q1-lc3",
+   "goc": "moi16.q1.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "12 : 4"
+  },
+  {
+   "id": "cuuchia-ch16-q2-cauHoi",
+   "goc": "moi16.q2.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thẻ nào cùng đáp án với mười sáu chia hai?"
+  },
+  {
+   "id": "cuuchia-ch16-q2-khen",
+   "goc": "moi16.q2.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đều bằng tám! Một đôi hoàn hảo."
+  },
+  {
+   "id": "cuuchia-ch16-q2-goiY",
+   "goc": "moi16.q2.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười sáu chia hai bằng tám. Tìm thẻ nào cũng ra tám."
+  },
+  {
+   "id": "cuuchia-ch16-q2-lc1",
+   "goc": "moi16.q2.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "40 : 5"
+  },
+  {
+   "id": "cuuchia-ch16-q2-lc2",
+   "goc": "moi16.q2.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "16 : 4"
+  },
+  {
+   "id": "cuuchia-ch16-q2-lc3",
+   "goc": "moi16.q2.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "14 : 2"
+  },
+  {
+   "id": "cuuchia-ch16-q3-cauHoi",
+   "goc": "moi16.q3.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm mươi tư chia sáu bằng mấy? 54 : 6 = ?"
+  },
+  {
+   "id": "cuuchia-ch16-q3-khen",
+   "goc": "moi16.q3.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chín! Robot Bin nháy đèn thán phục."
+  },
+  {
+   "id": "cuuchia-ch16-q3-goiY",
+   "goc": "moi16.q3.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáu nhân mấy thì bằng năm mươi tư?"
+  },
+  {
+   "id": "cuuchia-ch16-q3-lc1",
+   "goc": "moi16.q3.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "9"
+  },
+  {
+   "id": "cuuchia-ch16-q3-lc2",
+   "goc": "moi16.q3.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "8"
+  },
+  {
+   "id": "cuuchia-ch16-q3-lc3",
+   "goc": "moi16.q3.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "48"
+  },
+  {
+   "id": "cuuchia-ch16-q4-cauHoi",
+   "goc": "moi16.q4.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua trả lời đúng cả năm câu. Vì sao đội đỏ vẫn không có điểm?"
+  },
+  {
+   "id": "cuuchia-ch16-q4-khen",
+   "goc": "moi16.q4.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tính giỏi mà còn phải nhìn kỹ nữa."
+  },
+  {
+   "id": "cuuchia-ch16-q4-goiY",
+   "goc": "moi16.q4.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái chuông to hơn một tí ấy màu gì?"
+  },
+  {
+   "id": "cuuchia-ch16-q4-lc1",
+   "goc": "moi16.q4.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì bấm chuông đội xanh"
+  },
+  {
+   "id": "cuuchia-ch16-q4-lc2",
+   "goc": "moi16.q4.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì tính sai"
+  },
+  {
+   "id": "cuuchia-ch16-q4-lc3",
+   "goc": "moi16.q4.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Dẻo ngủ quên"
+  },
+  {
+   "id": "cuuchia-ch16-ket",
+   "goc": "moi16.ket",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảng điểm tắt dần. Dòng cuối còn nhấp nháy: Đội thứ ba, một điểm. Người chơi: Dư."
+  }
+ ]
+}

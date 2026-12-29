@@ -1,0 +1,17 @@
+// node tools/qa/nang-chuong.mjs THU-MUC-BAN-DANG [trần MB=4.5]  — cửa "chương nào chỉ tải model của chương đó" (chạy sau tools/mkpub.mjs, trong thư mục nguồn)
+// Với mỗi chương: cỡ mọi gói sẽ tải, ai nằm trong gói tải sẵn, ai có trong kịch bản. Báo lỗi khi tải người không có mặt, gói lõi chở model từ 100 KB mà ít chương dùng, thiếu người, hoặc quá trần.
+import fs from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
+const O = path.resolve(process.argv[2]), MAX = +(process.argv[3] || 4.5), kb = (f) => fs.statSync(f).size / 1024; Object.assign(globalThis, { innerWidth: 844, innerHeight: 390 });
+const { setup } = await import(pathToFileURL(path.resolve('shared/setup.js'))); let bad = 0, T = []; const loi = new Set(), dung = {};
+for (const c of fs.readdirSync(O).filter((x) => /^ch\d\d$/.test(x)).sort()) {
+  const html = fs.readFileSync(`${O}/${c}/index.html`, 'utf8'), P = html.match(/data-packs="([^"]*)"/)[1].split(' ').map((p) => ({ cho: p[0] === '~', url: p.replace(/^~/, '').split('|')[0].split('?')[0], l: p.split('|')[1].split(',').map((x) => x.split('=')[1]) }));
+  const { CHAPTER_SCRIPT: S } = await import(pathToFileURL(path.resolve(c, 'chapter-script.js'))), LOI = fs.existsSync(`${c}/loi.js`) ? Object.values(await import(pathToFileURL(path.resolve(c, 'loi.js'))))[0] : undefined, X = setup(S, LOI), co = new Set([...X.cast.map((a) => path.basename(a.url.split('?')[0], '.glb')), ...Object.entries(X.props || {}).map(([k, p]) => p.model || k), ...(X.sharedProps || [])]);
+  const set = JSON.stringify(X.dress || []).length > 2 || X.butterflies?.length, tai = P.filter((p) => !p.cho && (!p.url.includes('late-set') || set)), f = (p) => path.resolve(`${O}/${c}`, p.url), mb = tai.reduce((a, p) => a + kb(f(p)), 0) + fs.readdirSync(`${O}/${c}`, { recursive: true }).map((x) => `${O}/${c}/${x}`).filter((x) => fs.statSync(x).isFile() && !/(pack|late-)[^/]*\.(json|bin)$/.test(x)).reduce((a, x) => a + kb(x), 0), M = mb / 1024;
+  const thua = tai.filter((p) => p.url.includes('/ban-')).flatMap((p) => p.l.map((x) => path.basename(x, '.glb'))).filter((x) => !co.has(x)), dau = new Set(tai.flatMap((p) => p.l.map((x) => path.basename(x, '.glb')))), thieu = X.cast.map((a) => path.basename(a.url.split('?')[0], '.glb')).filter((x) => !dau.has(x));
+  for (const p of P) if (/shared\/pack\./.test(p.url)) for (const x of p.l) if (kb(x) >= 100) loi.add(path.basename(x, '.glb')); for (const x of co) dung[x] = (dung[x] || 0) + 1;
+  const e = [thua.length && `tải thừa ${thua}`, thieu.length && `thiếu ${thieu}`, M > MAX && `quá ${MAX} MB`].filter(Boolean); bad += e.length; T.push(M); console.log(`${c} ${M.toFixed(1)} MB · người: ${X.cast.map((a) => a.id).join(' ')}${e.length ? ' · LỖI ' + e.join('; ') : ''}`);
+}
+const it = [...loi].filter((x) => (dung[x] || 0) < T.length / 2); if (it.length) { bad++; console.log('LỖI: gói lõi shared/pack chở model mà chưa tới nửa số chương dùng:', it.join(' ')); }
+const N = JSON.parse(fs.readFileSync('book-index.json')).count, V2 = 'shared/models/cast/v2', bo = fs.readdirSync(V2).filter((f) => f.endsWith('.glb') && !dung[f.slice(0, -4)]);
+if (bo.length) { const het = T.length >= N; if (het) bad++; console.log(`${het ? 'LỖI' : 'nhắc'}: ${V2} có model không chương nào${het ? '' : ' (trong các chương đã xong)'} dùng, vẫn bị đóng vào gói:`, bo.join(' ')); }
+console.log(`${T.length} chương, ${Math.min(...T).toFixed(1)} đến ${Math.max(...T).toFixed(1)} MB, trung bình ${(T.reduce((a, b) => a + b, 0) / T.length).toFixed(1)}; ${bad} lỗi`); process.exit(bad ? 1 : 0);

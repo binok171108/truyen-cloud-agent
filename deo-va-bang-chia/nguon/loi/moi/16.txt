@@ -1,0 +1,53 @@
+# Chương 16: lời viết lại. Mỗi dòng: mã | vai | chữ | phép tính (nếu có). Câu đố: q1 | hỏi | đúng / sai / sai | gợi ý | khen
+ten | Siêu Đố Chia
+t1.l1 | bin | Đáp án là: con mèo! Câu hỏi là gì nào? Bíp!
+t1.l2 | ke | Cả trường quay ngơ ngác. Đèn nhấp nháy, máy quay lia tới, ai cũng tròn mắt.
+t1.l3 | deo | À! Câu hỏi là: Ai vừa ăn vụng con cá?
+t1.l4 | bin | Chính xác! Chào mừng đến với Siêu Đố Chia, trò chơi ngược nhất vũ trụ!
+t1.l5 | besao | Anh Bin đọc đáp án, các đội tìm phép chia. Đội đỏ là Vua và Dẻo, đội xanh là Cốm và Bé Dẻo!
+t1.l6 | deoem | Vua phải được bấm chuông trước!
+t1.l7 | bedeo | Cứ tự nhiên ạ. Nhưng Vua nhớ nhé, chuông đỏ mới là chuông của đội Vua.
+t1.l8 | ke | Vua có nghe đâu. Vua đang ngắm cái chuông xanh, vì nó to hơn một tí.
+t1.l9 | bin | Đáp án là năm! Phép chia nào ra năm?
+t1.l10 | ke | KENG! Vua nhảy cả người lên chuông. Chuông xanh.
+t1.l11 | deoem | Mười chia hai bằng năm! | 10 : 2 = 5
+t1.l12 | bin | Đúng! Cộng một điểm… cho đội xanh!
+t2.l1 | deo | Vua giỏi quá! Mà sao bảng bên kia lại sáng đèn nhỉ?
+t2.l2 | deoem | Đèn hỏng đấy! Kệ nó, câu nữa đi!
+t2.l3 | bin | Đáp án là ba!
+t2.l4 | deoem | Keng! Mười hai chia bốn bằng ba! | 12 : 4 = 3
+t2.l5 | bin | Đáp án là sáu!
+t2.l6 | deoem | Keng! Ba mươi chia năm bằng sáu! | 30 : 5 = 6
+t2.l7 | com | Vua ơi, cái chuông ấy là của đội chị mà…
+t2.l8 | deoem | Chị đừng làm em mất tập trung! Keng! Hai mươi tư chia sáu bằng bốn! | 24 : 6 = 4
+t2.l9 | bin | Bíp? Tôi còn chưa đọc đáp án. Mà… đúng là bốn thật. Câu cuối! Đáp án là mười!
+t2.l10 | deoem | Mười cái bánh, chia cho một mình ta! Bài này ta học từ hồi còn ăn một mình. | 10 : 1 = 10
+t2.l11 | bin | Năm câu, đúng cả năm. Tỉ số: năm không!
+t2.l12 | ke | Vua lộn nhào ăn mừng. Dẻo tung Vua lên trời. Pháo giấy thì bắn… sang bên đội xanh.
+t2.l13 | bedeo | Cảm ơn Vua ạ. Đội em chưa phải trả lời câu nào.
+t3.l1 | ke | Vua nhìn cái chuông. Nhìn tay mình. Nhìn bảng điểm. Rồi ngồi phịch xuống đất.
+t3.l2 | deo | Anh vẫn thấy em giỏi nhất đội! Đội mình… có hai người, nhưng mà vẫn là nhất!
+t3.l3 | besao | Vòng hai không có chuông đâu! Thẻ phép chia bay quanh hành tinh kìa, hai đội cùng bắt nhé!
+t3.l4 | ke | Thẻ nào cũng cần một bạn cùng đáp án. Bé kéo vệt sáng, nối ba cặp thẻ đầu tiên nào!
+t3.l5 | com | Bốn mươi chia tám bằng năm, năm mươi chia mười cũng ra năm. Nối vào nhau! | 40 : 8 = 5
+t3.l6 | bedeo | Mười bốn chia bảy bằng hai, mười tám chia chín cũng ra hai. Thành một đôi! | 14 : 7 = 2
+t3.l7 | deoem | Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông! | 21 : 3 = 7
+t3.l8 | ke | Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!
+t3.l9 | deo | Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!
+t4.l1 | bin | Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó.
+t4.l2 | ke | Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy.
+t4.l3 | bedeo | Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ! | 27 : 9 = 3
+t4.l4 | ke | Còn đúng một tấm thẻ đứng chơ vơ. Trên thẻ chỉ ghi: Đáp án là một.
+t4.l5 | bin | Bíp… Thẻ kia rơi mất rồi. Thiếu nó thì không đội nào có cúp.
+t4.l6 | ke | Từ trong hố thiên thạch, một bàn tay bé xíu thò lên, giơ cao tấm thẻ bị lạc.
+t4.l7 | du | Bảy… bảy chia bảy. Số nào chia cho chính nó… cũng bằng một. | 7 : 7 = 1
+t4.l8 | ke | Bé nối hai tấm thẻ cuối cùng lại nào! Còn Dư thấy mình nói nhiều quá, chui tọt xuống hố.
+t4.l9 | besao | Đủ cặp hết rồi! Cả nhà cùng thắng!
+t4.l10 | bin | Cúp này có hai quai. Hai đội, mỗi đội cầm một quai! | 2 : 2 = 1
+t4.l11 | deoem | Cho em bấm chuông ăn mừng một cái thôi nhé? Đúng chuông đỏ luôn!
+t4.l12 | ke | KENG! Chuông đỏ bật lò xo. Vua rung bần bật như thạch rau câu, mà vẫn cười toe toét.
+ket | ke | Bảng điểm tắt dần. Dòng cuối còn nhấp nháy: Đội thứ ba, một điểm. Người chơi: Dư.
+q1 | Đáp án là bốn. Phép chia nào đúng? | 20 : 5 / 20 : 4 / 12 : 4 | Tính thử từng phép xem cái nào ra bốn. | Keng! Mà nhớ bấm đúng chuông đội mình nhé.
+q2 | Thẻ nào cùng đáp án với mười sáu chia hai? | 40 : 5 / 16 : 4 / 14 : 2 | Mười sáu chia hai bằng tám. Tìm thẻ nào cũng ra tám. | Đều bằng tám! Một đôi hoàn hảo.
+q3 | Năm mươi tư chia sáu bằng mấy? 54 : 6 = ? | 9 / 8 / 48 | Sáu nhân mấy thì bằng năm mươi tư? | Chín! Robot Bin nháy đèn thán phục.
+q4 | Vua trả lời đúng cả năm câu. Vì sao đội đỏ vẫn không có điểm? | Vì bấm chuông đội xanh / Vì tính sai / Vì Dẻo ngủ quên | Cái chuông to hơn một tí ấy màu gì? | Đúng rồi! Tính giỏi mà còn phải nhìn kỹ nữa.

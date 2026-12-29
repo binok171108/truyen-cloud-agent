@@ -120,3 +120,7 @@ Mười một vai của truyện cũ là nhân vật của hãng khác, nên tha
 - Cốm đổi sang mẫu mặc hanbok ở cả 30 chương: `shared/models/cast/v2/com.glb`, `shared/tay.js`, cao 0,95 m (`shared/setup.js`). Lời truyện giữ nguyên, không câu nào nhắc áo quần cũ của Cốm.
 - Bút Lông Thần, Sao Ước bay tránh đầu Cốm ở chương 2, 5, 10, 16, 24, 28. Chương 10 cảnh 3: Cốm buông tay rồi cây sào mới dựng lại.
 - Ảnh bìa truyện và 30 ảnh bìa chương chụp lại.
+
+## Ba, Mẹ mới (29/12/2026)
+- Ba, Mẹ của Cốm đổi sang mẫu mới ở 8 chương 5, 7, 12, 16, 19, 23, 24, 30: `shared/models/cast/v2/ba.glb`, `me.glb`. Chiều cao, chỗ đứng, động tác và lời truyện giữ nguyên; không câu nào nhắc tóc hay áo cũ.
+- Ảnh bìa chương 5, 12, 16, 23, 24 chụp lại.

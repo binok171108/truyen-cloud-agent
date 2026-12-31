@@ -129,4 +129,65 @@ def f():      # Vua giống hệt thanh sô-cô-la: thanh sáu ô bọc thân, g
 @P('chongmat')
 def f():      # vòng sao xoay quanh đầu khi chóng mặt; gốc giữa
     return nhe('chongmat', [([extr(star(.036,.017), .012, (.155*math.sin(a),.014*(k % 2),.155*math.cos(a)), (0,a*57.3,0)) for k, a in enumerate(np.linspace(0,6.283,6)[:-1])], VANG), (ring((0,.004,0), .155, .003, n=30), '#fff2b4')], .5)
+
+# ═════ trang t6: hàng khách tới kiện. Con vật một khối, đầu to mắt to, nhìn ra +z, gốc giữa đáy
+MD = '#2f2836'
+def mat(x, y, z, r, k=.42):      # đôi mắt long lanh: lòng đen, đốm sáng to nhỏ
+    return [([ell((s*x,y,z), r,r*1.22,r*.62) for s in (-1,1)], MD), ([ell((s*x-r*.28,y+r*.45,z+r*.52), r*k) for s in (-1,1)]+[ell((s*x+r*.34,y-r*.40,z+r*.54), r*.20) for s in (-1,1)], '#ffffff')]
+def ma(x, y, z, r): return ([ell((s*x,y,z), r,r*.62,r*.40) for s in (-1,1)], '#f6a08c')
+def soc(ten, dam, sang, bung, no):
+    g = hai(sang, dam); T = [(-.0,.050,-.075,.040), (0,.090,-.128,.054), (0,.150,-.150,.064), (0,.212,-.132,.066), (0,.258,-.094,.056), (0,.262,-.058,.036)]
+    return nhe(ten, [([ell((0,.085,0), .068,.082,.062)]+[ell((s*.045,.040,.012), .036,.044,.050) for s in (-1,1)], g), (ell((0,.200,.012), .083,.072,.070), g), ([ell((s*.050,.183,.045), .036,.030,.032) for s in (-1,1)]+[ell((0,.088,.034), .044,.060,.036)], bung),
+        ([ell((x,y,z), r*.92,r,r) for x,y,z,r in T], lambda P, n: mix(mix(dam, sang, ss(n[:,1]*.5+n[:,2]*.4+nz3(P,16)*.35, -.6, .8)), bung, ss(P[:,1], .235, .300)*.75)), ([cap((s*.050,.252,.0), (s*.066,.300,-.006), .023,.009) for s in (-1,1)], g), ([cap((s*.050,.258,.013), (s*.062,.285,.008), .011,.005) for s in (-1,1)], '#f6b8a4'),
+        *mat(.034, .206, .072, .0165), ma(.063, .182, .060, .015), (ell((0,.190,.084), .0085,.0065,.006), '#8a4a48'), ([box((s*.0055,.168,.0775), .0050,.0085,.0025,.001) for s in (-1,1)], '#fffdf6'), ([cap((s*.052,.118,.026), (s*.040,.108,.078), .0165,.0150) for s in (-1,1)], g), ([ell((s*.038,.012,.052), .024,.013,.036) for s in (-1,1)], sang),
+        ([ell((0,.137,.058), .020,.013,.012), ell((-.026,.139,.052), .020,.016,.010,(0,0,20)), ell((.026,.139,.052), .020,.016,.010,(0,0,-20))], no)], .40, goc=60)
+@P('soca')
+def f(): return soc('soca', '#b86a3c', '#ec9c5c', '#fff0d8', '#4a88a6')
+@P('socb')
+def f(): return soc('socb', '#7c7690', '#b8b4cc', '#fff4ea', '#f0826c')
+@P('hatde')
+def f():      # hạt dẻ căng bóng, chóp nhọn, đáy nhạt; gốc ở tâm
+    d = grid('d', lambda U, W: (lambda r, y: np.stack([r*np.sin(U*2*np.pi), y, r*.90*np.cos(U*2*np.pi)], 1))(.060*np.sin(np.pi*W**.86)**.62*(1-.42*np.clip(W-.62,0,1)**1.0*1.6), -.050+.108*W), 18, 11, lambda P, n: np.where((P[:,1] < -.026+.004*np.sin(np.arctan2(P[:,0],P[:,2])*6))[:,None], hexrgb('#e8c498'), mix(mix('#6e3a2c', '#a45c3c', ss(n[:,1]*.6+n[:,2]*.5, -.6, .8)), '#fff0d8', ss(n@np.array([-.46,.60,.65]), .945, .985)*.8)), jitter=0)
+    return fuse('hatde', [d, nhe('c', [(cap((0,.052,0), (0,.068,0), .007,.003), '#f0d8b0')], .35)])
+def vit(ten, khan, khan2):      # vịt mẹ trùm khăn, tay (cánh) khép
+    W = hai('#fffdf6', '#dcd8e4')
+    return nhe(ten, [([ell((0,.120,-.010), .096,.082,.128), ell((0,.150,-.105), .046,.040,.062,(38,0,0)), cap((0,.155,.055), (0,.250,.075), .050,.044)], W), (ell((0,.290,.078), .068,.064,.064), W), ([ell((s*.090,.135,-.022), .022,.056,.088,(-12,0,0)) for s in (-1,1)], hai('#f4f2fa', '#c4c4d8')),
+        ([ell((0,.322,.052), .074,.056,.066)], lambda P, n: np.where((np.sin(P[:,0]*150)*np.sin(P[:,1]*150+P[:,2]*60) > .55)[:,None], hexrgb('#fff6e0'), mix(khan2, khan, ss(n[:,1]*.6+n[:,2]*.4, -.7, .7)))), (ell((0,.283,.106), .056,.050,.044), '#fffdf6'), ([ell((s*.030,.218,.110), .026,.015,.013,(0,0,-s*24)) for s in (-1,1)]+[ell((0,.224,.114), .012)], khan),
+        *mat(.029, .294, .1425, .0150), ([cap((s*.041,.304,.141), (s*.051,.313,.137), .0022,.0012) for s in (-1,1)], MD), ma(.044, .272, .132, .012), (ell((0,.271,.160), .029,.011,.030), '#f6a03c'), (ell((0,.260,.153), .022,.007,.022), '#e07838'), ([ell((s*.040,.008,.030), .030,.008,.040) for s in (-1,1)]+[cap((s*.038,.012,.012), (s*.040,.060,.0), .010) for s in (-1,1)], '#f6a03c')], .42, goc=70)
+@P('vita')
+def f(): return vit('vita', '#5aa4b8', '#3c80a6')
+@P('vitb')
+def f(): return vit('vitb', '#f49ab0', '#dc7490')
+@P('vitcon')
+def f():      # vịt con bông vàng, đầu to, chỏm lông
+    Y = hai('#ffe27a', '#f2ac3c')
+    return nhe('vitcon', [([ell((0,.046,-.006), .040,.036,.048), ell((0,.056,-.050), .014,.012,.020,(36,0,0))], Y), (ell((0,.098,.014), .041,.039,.038), Y), ([ell((s*.038,.050,-.010), .011,.022,.030,(-14,0,0)) for s in (-1,1)], hai('#ffd050', '#e89c34')), ([cap((0,.132,.010), (dx,.152,-.004), .005,.002) for dx in (-.009,.008)], '#f6b83c'), *mat(.0175, .102, .0465, .0088), ma(.028, .089, .042, .0075), (ell((0,.091,.058), .0145,.0065,.014), '#f08838'), ([ell((s*.017,.005,.010), .014,.005,.020) for s in (-1,1)], '#f08838')], .36, goc=70)
+def oc(ten, vo, vo2, no):      # chị ốc sên: mắt trên hai râu, má hồng, nơ, vỏ cuộn
+    than = hai('#fbe0b0', '#dcae84'); q = [cap((0,.030,-.120), (0,.034,.060), .020,.034), cap((0,.034,.060), (0,.118,.112), .036,.038), ell((0,.012,-.030), .046,.012,.125)]; xoan = []
+    for k in range(30): t = k/29; a = t*2*math.pi*2.05; r = .078*(1-t)**.85+.006; xoan.append((r*math.cos(a)*1.0, r*math.sin(a)))
+    C = (0,.118,-.035); V_ = [ell(C, .052,.090,.090)]
+    vach = [cap((s*(.044+.016*(1-math.hypot(*xoan[k])/.09)),C[1]+xoan[k][1],C[2]+xoan[k][0]), (s*(.044+.016*(1-math.hypot(*xoan[k+1])/.09)),C[1]+xoan[k+1][1],C[2]+xoan[k+1][0]), .0085) for s in (-1,1) for k in range(0, 29)]
+    return nhe(ten, [(q, than), (ell((0,.128,.122), .048,.043,.040), than), (V_, hai(vo, vo2)), (vach[::1], KEM), ([cap((s*.018,.160,.118), (s*.034,.218,.124), .0085,.0070) for s in (-1,1)], than), ([ell((s*.035,.230,.126), .0230) for s in (-1,1)], '#fffdf6'), ([ell((s*.034,.229,.1420), .0125,.0150,.0085) for s in (-1,1)], MD), ([ell((s*.034-.004,.235,.1492), .0048) for s in (-1,1)], '#ffffff'), ([cap((s*(.042+.008*k),.246,.140), (s*(.048+.012*k),.258,.142), .0022,.0014) for s in (-1,1) for k in (0,1)], MD),
+        ma(.031, .118, .150, .0115), (tube([(-.012,.111,.1600),(0,.106,.1625),(.012,.111,.1600)], .0030), '#b4584c'), ([ell((s*.019,.176,.108), .019,.014,.010,(0,0,s*22)) for s in (-1,1)]+[ell((0,.174,.112), .0085)], no)], .34, goc=60)
+@P('oca')
+def f(): return oc('oca', '#f8b4c4', '#e07c94', '#f0826c')
+@P('ocb')
+def f(): return oc('ocb', '#9cd4d8', '#4a94aa', '#ffc84a')
+@P('rau')
+def f():      # lá rau cải: 'tuoi' xanh giòn, 'heo' dưa muối vàng oặt; gốc giữa đáy
+    def la(U, W): u = U*2-1; w = .066*np.sin(np.pi*np.clip(W*.92+.06,0,1))**.7; return np.stack([u*w*(1+.10*np.sin(W*22)*np.abs(u)), .008+.030*(u*u)+.012*np.sin(W*9+u*2)*np.abs(u)+.018*(2*W-1)**2, -.095+.19*W], 1)
+    def ve(c0, c1, g): return lambda P, n: mix(mix(c0, c1, ss(np.abs(P[:,0]), .012, .060)), g, np.exp(-(P[:,0]/.0065)**2)*.9)
+    a = grid('a', la, np.linspace(0,1,9), np.linspace(0,1,12), ve('#8ccc5c', '#4aa050', '#e8f6c0'), jitter=0, wrap=False); b = grid('b', lambda U, W: la(U, W)*np.array([1,1,1])-np.array([0,.0035,0]), np.linspace(0,1,9), np.linspace(0,1,12), ve('#78bc54', '#3f9454', '#d8ecac'), jitter=0, wrap=False, flip=True)
+    def oat(U, W): p = la(U, W); return np.stack([p[:,0]*.86, .010+.022*np.cos(p[:,0]*30)-.010+.012*np.sin(W*13), p[:,2]*.92], 1)
+    c = grid('c', oat, np.linspace(0,1,9), np.linspace(0,1,12), ve('#c8b84c', '#a09038', '#ecdf90'), jitter=0, wrap=False); d = grid('d', lambda U, W: oat(U, W)-np.array([0,.0035,0]), np.linspace(0,1,9), np.linspace(0,1,12), ve('#b4a444', '#908034', '#dccf84'), jitter=0, wrap=False, flip=True)
+    cu = nhe('cu', [(cap((0,.026,-.090), (0,.020,-.122), .0095,.0075), '#e8f6c0')], .4); cu2 = nhe('cu2', [(cap((0,.018,-.084), (0,.010,-.114), .0085,.0065), '#ecdf90')], .4)
+    return [fuse('tuoi', [a, b, cu], pivot=(0,0,0)), fuse('heo', [c, d, cu2], pivot=(0,0,0))]
+@P('vung')
+def f(): return nhe('vung', [(cap((0,.014,0), (0,.040,0), .0150,.0045), lambda P, n: mix('#e8c890', '#fffaf0', ss(n[:,1]*.5+n[:,2]*.6, -.6, .8)))], .6)
+@P('hu')
+def f():      # hũ dưa muối của Vua: hũ sành men lam, dưa vàng thò lên miệng, nhãn hình lá cải; gốc giữa đáy
+    return nhe('hu', [(lathe(curve([(0,0),(.052,0),(.080,.045),(.082,.085),(.062,.122),(.058,.132),(.068,.142),(.066,.146),(.054,.140),(.050,.128),(0,.120)], 2), n=26), lambda P, n: mix(mix('#4a88a6', '#a8dce8', ss(n[:,1]*.5+n[:,2]*.6, -.6, .9)), '#fffaf0', (np.abs(P[:,1]-.108) < .005)*1.0)), ([ell((.030*math.sin(a),.146+.008*(k % 2),.030*math.cos(a)), .026,.013,.017,(0,a*57,18)) for k, a in enumerate((.3,1.6,2.9,4.1,5.3))]+[ell((0,.154,0), .024,.014,.020)], lambda P, n: mix('#a89838', '#e8d868', ss(n[:,1]+nz3(P,60)*.5, -.5, .8))), (box((0,.066,.078), .032,.024,.007,.004), KEM), (ell((0,.066,.085), .011,.017,.003), '#84b84c')], .55, goc=50)
+@P('sao')
+def f():      # một tiếng cốc: ngôi sao vàng phồng, gốc ở tâm
+    return nhe('sao', [(extr(star(.056,.030), .016), hai('#ffd860', '#f2a83c')), (extr(star(.038,.020), .024), '#fff0a8')], .6)
 P.run()

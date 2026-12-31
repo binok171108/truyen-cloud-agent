@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l7.phepTinh": "8 : 8 = ?", "t2.l8.phepTinh": "8 : 8 = 1", "t3.l5.phepTinh": "16 : 8 = ?", "t3.l6.phepTinh": "16 : 8 = 2", "t3.l8.phepTinh": "24 : 8 = ?", "t3.l9.phepTinh": "24 : 8 = 3", "t4.l2.phepTinh": "32 : 8 = 4", "t4.l12.phepTinh": "40 : 8 = 5"
+  "t2.l7.phepTinh": "8 : 8 = ?", "t2.l8.phepTinh": "8 : 8 = 1", "t3.l5.phepTinh": "16 : 8 = ?", "t3.l6.phepTinh": "16 : 8 = 2", "t3.l8.phepTinh": "24 : 8 = ?", "t3.l9.phepTinh": "24 : 8 = 3", "t4.l2.phepTinh": "32 : 8 = 4", "t6.l3.phepTinh": "48 : 8 = ?", "t6.l4.phepTinh": "48 : 8 = 6", "t6.l7.phepTinh": "56 : 8 = 7", "t6.l9.phepTinh": "64 : 8 = 8", "t6.l12.phepTinh": "72 : 8 = ?", "t6.l13.phepTinh": "72 : 8 = 9", "t6.l14.phepTinh": "80 : 8 = 10", "t4.l12.phepTinh": "40 : 8 = 5"
  },
  "chu": {
   "t1.l1": ["ke", "Dẫn truyện", "Trong tiệm giặt, đống quần áo bẩn tự đứng dậy. Nó đi ba bước, rồi chìa ra một bàn tay."],
@@ -50,6 +50,20 @@ export const LOI = {
   "t4.l4": ["khoai", "Khoai", "Tiệm nào mà chẳng thừa một chiếc tất. Từ xưa tới nay vẫn thế!"],
   "t4.l5": ["ke", "Dẫn truyện", "Cả nhà vừa quay đi, chiếc tất thừa đã lạch bạch đi mất, khuất sau đụn cát."],
   "t4.l6": ["deoem", "Dẻo em", "Tất biết đi là chuyện thường. Sáng nay ta làm cả đống đồ biết đi cơ mà!"],
+  "t6.l1": ["khoai", "Khoai", "Khăn khô rồi, gấp thôi! Cái khăn này to bằng cái sân, có bốn mươi tám chấm xanh."],
+  "t6.l2": ["com", "Cốm", "Gấp đôi, gấp đôi, lại gấp đôi. Ba lần gấp là thành tám ô chồng lên nhau đấy."],
+  "t6.l3": ["ke", "Dẫn truyện", "Bé vuốt ba cái để gấp khăn giúp Khoai! Bốn mươi tám chấm, mỗi ô được mấy chấm nhỉ?"],
+  "t6.l4": ["bedeo", "Bé Dẻo", "Bốn mươi tám chia tám bằng sáu. Mỗi ô sáu chấm. Ơ, sao cái khăn lại… ngáy?"],
+  "t6.l5": ["ke", "Dẫn truyện", "Mở ra xem! Dẻo ngủ quên trong khăn, bị gấp làm tám, vuông vức như cái bánh chưng."],
+  "t6.l6": ["deo", "Dẻo", "Êm quá… Ai gấp thêm cho tớ một lần nữa đi!"],
+  "t6.l7": ["khoai", "Khoai", "Khăn sọc năm mươi sáu chấm. Năm mươi sáu chia tám bằng bảy! Gấp thế này mới gọi là gấp chứ!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Còn Vua gấp kiểu của Vua: vo tròn, nhét vào rổ, rồi ngồi lên cho phẳng."],
+  "t6.l9": ["mit", "Mít", "Để Máy Gấp Khăn của Mít! Sáu mươi tư chấm, cạch cạch cạch! Sáu mươi tư chia tám bằng tám!"],
+  "t6.l10": ["ke", "Dẫn truyện", "Hết khăn, máy gấp luôn cái chậu. Gấp cái ghế. Gấp cả Mít thành một hình vuông có đuôi!"],
+  "t6.l11": ["mit", "Mít", "Tắt… tắt máy giùm tớ! Cái nút ở sau lưng, mà lưng tớ gấp mất rồi!"],
+  "t6.l12": ["ke", "Dẫn truyện", "Phù! Vẫn là gấp tay hay hơn. Khăn này bảy mươi hai chấm, bé vuốt gấp ba lần nhé!"],
+  "t6.l13": ["bedeo", "Bé Dẻo", "Bảy mươi hai chia tám bằng chín. Đẹp hơn máy, lại không gấp nhầm ai!"],
+  "t6.l14": ["khoai", "Khoai", "Chiếc đẹp nhất, tám mươi chấm vàng. Tám mươi chia tám bằng mười. Tớ tặng Tuộc làm khăn choàng!"],
   "t4.l7": ["ke", "Dẫn truyện", "Tới lúc Tuộc về. Tuộc cảm động quá, lại chìa ra cả tám tay chào Vua."],
   "t4.l8": ["deoem", "Dẻo em", "Thôi thôi thôi! Từ giờ chỉ được… vẫy tay chào từ xa!"],
   "t4.l9": ["ke", "Dẫn truyện", "Tuộc vẫy cả tám tay một lúc. Gió nổi lên, thổi Vua ngã ngửa ra cát."],

@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l1.phepTinh": "3 : 3 = 1", "t2.l9.phepTinh": "9 : 3 = ?", "t2.l10.phepTinh": "9 : 3 = 3", "t4.l1.phepTinh": "15 : 3 = ?", "t4.l2.phepTinh": "15 : 3 = 5", "t4.l5.phepTinh": "6 : 3 = ?", "t4.l6.phepTinh": "6 : 3 = 2", "t5.l6.phepTinh": "12 : 3 = 4"
+  "t2.l1.phepTinh": "3 : 3 = 1", "t2.l9.phepTinh": "9 : 3 = ?", "t2.l10.phepTinh": "9 : 3 = 3", "t4.l1.phepTinh": "15 : 3 = ?", "t4.l2.phepTinh": "15 : 3 = 5", "t4.l5.phepTinh": "6 : 3 = ?", "t4.l6.phepTinh": "6 : 3 = 2", "t6.l5.phepTinh": "18 : 3 = 6", "t6.l7.phepTinh": "21 : 3 = ?", "t6.l8.phepTinh": "21 : 3 = 7", "t6.l9.phepTinh": "24 : 3 = 8", "t6.l10.phepTinh": "27 : 3 = 9", "t6.l12.phepTinh": "30 : 3 = ?", "t6.l13.phepTinh": "30 : 3 = 10", "t5.l6.phepTinh": "12 : 3 = 4"
  },
  "chu": {
   "t1.l1": ["ke", "Dẫn truyện", "Cốp! Một cái chai trôi vào bến, nảy lên, rơi trúng đầu Vua Tí Hon."],
@@ -53,6 +53,21 @@ export const LOI = {
   "t4.l8": ["bedeo", "Bé Dẻo", "Sửa luật thì phải kí tên ạ."],
   "t4.l9": ["ke", "Dẫn truyện", "Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang."],
   "t4.l10": ["ke", "Dẫn truyện", "Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát."],
+  "t6.l1": ["ke", "Dẫn truyện", "Trên bãi cát cạn có tiếng gọi tí xíu: Biển đâu rồi? Ai vừa lấy mất biển của chúng tớ?"],
+  "t6.l2": ["ngo", "Ngô", "Các bạn cua mắc cạn! Phải đưa ra chỗ nước sâu ngay, nắng lắm rồi!"],
+  "t6.l3": ["deo", "Dẻo", "Có Dẻo đây! Tớ giăng tay làm cái ná. Mỗi lượt ba bạn, ngồi cho chắc nhé!"],
+  "t6.l4": ["ke", "Dẫn truyện", "Véo… tõm, tõm, tõm! Ba bạn cua bay một vòng, cười khanh khách, rơi đúng chỗ nước sâu."],
+  "t6.l5": ["ngo", "Ngô", "Mười tám bạn, sáu lượt là xong. Mười tám chia ba bằng sáu!"],
+  "t6.l6": ["bedeo", "Bé Dẻo", "Khoan đã! Mấy bạn ấy bơi vào, xếp hàng lại, còn rủ thêm ba bạn nữa ạ!"],
+  "t6.l7": ["ke", "Dẫn truyện", "Hai mươi mốt bạn, ai cũng đòi bay! Bé kéo tay ná ra sau rồi thả, mỗi lượt ba bạn nhé!"],
+  "t6.l8": ["ngo", "Ngô", "Bảy lượt! Hai mươi mốt chia ba bằng bảy. Ơ, lại rủ thêm nữa kìa!"],
+  "t6.l9": ["deo", "Dẻo", "Hai mươi tư chia ba bằng tám. Tám lượt nữa thì… tay tớ dài tới nhà mất!"],
+  "t6.l10": ["ke", "Dẫn truyện", "Hai mươi bảy bạn! Có cả một bác sứa đeo kính râm. Hai mươi bảy chia ba bằng chín lượt."],
+  "t6.l11": ["com", "Cốm", "Lượt cuối nhé các bạn! Ba mươi bạn cả thảy, bay xong là về nhà ăn cơm!"],
+  "t6.l12": ["ke", "Dẫn truyện", "Tay ná mỏi nhừ rồi. Bé kéo thật khéo, đưa cả ba mươi bạn về biển nào!"],
+  "t6.l13": ["ngo", "Ngô", "Ba mươi chia ba bằng mười. Mười lượt, không sót một ai!"],
+  "t6.l14": ["deoem", "Dẻo em", "Tới lượt ta! Ta cũng muốn b…"],
+  "t6.l15": ["ke", "Dẫn truyện", "Phựt! Vua bay vèo qua đầu cả nhà, rơi gọn lỏn vào giữa con vịt phao."],
   "t5.l1": ["ke", "Dẫn truyện", "Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào."],
   "t5.l2": ["com", "Cốm", "Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?"],
   "t5.l3": ["ke", "Dẫn truyện", "Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…"],

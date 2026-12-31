@@ -1,4 +1,4 @@
-# đồ vật chương 16: hai chuông (đỏ sao, xanh lá), thẻ bay hai màu viền, bảng điểm, hành tinh vành khuyên, sao chổi, máy quay, súng pháo giấy, cúp hai quai, cánh tay Bé Dư
+# đồ vật chương 16: hai chuông (đỏ sao, xanh lá), thẻ bay hai màu viền, bảng điểm, hành tinh vành khuyên, sao chổi háu ăn, khói số tám, tóc dựng, máy quay, súng pháo giấy, cúp hai quai, cánh tay Bé Dư
 import sys, os; sys.path.insert(0, '/home/user/book/tools/blender')
 from claylib import *
 import claylib
@@ -62,12 +62,38 @@ def f():      # hành tinh vành khuyên, bán kính 1.12, gốc ở tâm. cau (
     va = v('v1', 1.34, 1.56, '#8ccad8', '#d8f0f0'); vb = v('v2', 1.60, 1.76, '#ffd88c', '#fff4d0'); vc = v('v3', 1.80, 1.88, '#c4a4ec', '#ecdcfa'); o = fuse('vanh', [va, vb, vc]); o.name = 'vanh'; return [cau, o]
 
 @P('saochoi')
-def f():      # sao chổi bay về +x: đầu sao tròn có mặt cười, đuôi ba dải kéo về -x, chỗ nắm ở (-1.05,0,0)
-    d = nhe('dau', [([extr([(x*(1), y) for x, y in star(.25,.155)], .16, (0,0,0)), ell((0,0,0), .18,.18,.13)], bongl('#ffc040','#ffe890')), ([ell((q*.062,.030,.118), .026,.034,.014) for q in (-1,1)], MUC), ([ell((q*.056,.042,.130), .009) for q in (-1,1)], '#ffffff'), ([ell((q*.105,-.020,.112), .026,.017,.010) for q in (-1,1)], '#ff9a84'), ([ell((0,-.040,.128), .030,.026,.010)], '#a8486c')], .8)
+def f():      # sao chổi bay về +x: đầu là quả cầu băng xanh bạc hà có hố lõm, hai mắt to nhỏ không đều, bờm lửa cam vuốt ra sau; đuôi ba dải kéo về -x, chỗ nắm ở (-1.05,0,0)
+    # nút rời để diễn: mat (lòng trắng, gốc giữa hai mắt), con (con ngươi), moi (miệng ngậm), ha (miệng há, gốc ở miệng), luoi (lưỡi lè, gốc ở chân lưỡi), ma (hai má phồng)
+    BA, BB = '#6cc8c0', '#d8f8ec'
+    def da(Q, n): c = mix(BA, BB, ss(n[:,1]*.6+n[:,2]*.5, -.4, .95)); return mix(c, '#4ca8ac', ss(-Q[:,1], .10, .30)*.45)
+    ho = [((.20,.13,.150), .040), ((-.215,-.115,.125), .045), ((.235,-.105,.095), .030), ((-.10,.262,.075), .034)]
+    bom = [ell((-.21,.17,-.02), .17,.075,.075,(0,0,-34)), ell((-.27,.05,-.02), .19,.080,.080,(0,0,-8)), ell((-.25,-.09,-.02), .17,.072,.075,(0,0,18)), ell((-.10,.265,-.02), .14,.055,.060,(0,0,-52))]
+    d = nhe('dau', [([ell((0,0,0), .300,.285,.215)], da), ([ell(c, r, r, r*.62) for c, r in ho], '#58b4b4'), (bom, Y('#f4925c','#ffd890'))], .60, jitter=.006)
+    def nut_(n, parts, p, res=.45): o = nhe(n, parts, res, jitter=.004); o.location = Vector(B(p)); return o
+    MT = (.035,.115,.185)
+    mat = nut_('mat', [([ell((-.075,.012,0), .088,.098,.050), ell((.085,-.002,.004), .068,.076,.046)], '#fffdf6')], MT)
+    con = nut_('con', [([ell((-.066,.002,.040), .040,.048,.020), ell((.078,-.008,.040), .032,.039,.018)], MUC), ([ell((-.053,.021,.057), .013), ell((.088,.008,.055), .011)], '#ffffff')], MT)
+    MM = (.035,-.105,.200)
+    moi = nut_('moi', [([tube([(-.085,.022,-.012),(-.045,-.012,.004),(0,-.020,.008),(.045,-.012,.004),(.085,.026,-.016)], .0125)], '#8c3c5c'), ([ell((.040,-.030,.010), .016,.020,.008)], '#fffdf6')], MM)
+    ha = nut_('ha', [([extr([(.150*math.cos(a), .125*math.sin(a)) for a in np.linspace(0, 2*math.pi, 25)[:-1]], .030, (0,0,-.004))], '#f08c7c'), ([extr([(.126*math.cos(a), .101*math.sin(a)) for a in np.linspace(0, 2*math.pi, 25)[:-1]], .012, (0,0,.012))], '#6c2c4c'), ([ell((0,-.058,.018), .078,.040,.012)], '#f47c94'), ([box((-.040,.082,.022), .020,.022,.007,.006), box((.052,-.080,.026), .017,.019,.007,.006)], '#fffdf6')], MM, .5)
+    luoi = nut_('luoi', [([ell((0,-.075,.026), .058,.098,.020)], Y('#e8607c','#ff9cae')), ([ell((0,-.060,.044), .007,.062,.006)], '#cc4868')], MM)
+    ma = nut_('ma', [([ell((-.205,0,0), .085,.080,.065), ell((.205,.010,-.02), .080,.078,.065)], lambda Q, n: mix('#f4a4a8', '#ffd0c8', ss(n[:,1]*.6+n[:,2]*.5, -.3, .95)))], (.030,-.075,.115))
     def dai(name, y0, z, r0, c0, c1, L):
-        def fn(U, V): x = -.12-(L-.12)*V; r = r0*(1-V)**.8+.010; b = U*2*np.pi; cy = y0*(1+.6*x/-L)+.035*np.sin(x*7+y0*20); return np.stack([x, cy+r*np.cos(b), z+r*np.sin(b)], 1)
+        def fn(U, V): x = -.16-(L-.16)*V; r = r0*(1-V)**.8+.010; b = U*2*np.pi; cy = y0*(1+.6*x/-L)+.035*np.sin(x*7+y0*20); return np.stack([x, cy+r*np.cos(b), z+r*np.sin(b)], 1)
         return grid(name, fn, 10, 18, lambda Q, n: mix(c0, c1, ss(-Q[:,0], .1, L)))
-    t = fuse('duoi', [dai('t1', 0, 0, .105, '#fff0a8', '#ffd070', 1.18), dai('t2', .085, -.03, .06, '#ffb48c', '#f8a4b8', .98), dai('t3', -.085, -.03, .06, '#8cdce0', '#a8c4f4', 1.02), nhe('t4', [([ell((-1.10,0,0), .05)], '#fff6c8')], .6)]); t.name = 'duoi'; return [d, t]
+    t = fuse('duoi', [dai('t1', 0, 0, .125, '#ffb46c', '#ffe08a', 1.18), dai('t2', .095, -.03, .075, '#f8a08c', '#f8b4c4', .98), dai('t3', -.095, -.03, .075, '#8cdce0', '#a8c4f4', 1.02), nhe('t4', [([ell((-1.10,0,0), .05)], '#fff6c8')], .6)]); t.name = 'duoi'; return [d, mat, con, moi, ha, luoi, ma, t]
+
+@P('khoi8')
+def f():      # đám khói ợ ra hình số tám, cao .92, gốc ở giữa
+    P8 = [(.185*math.sin(a), .215+.190*math.cos(a), .098+.012*(k%2)) for k, a in enumerate(np.linspace(0, 2*math.pi, 10)[:-1])]+[(.235*math.sin(a), -.215+.225*math.cos(a), .112+.012*(k%2)) for k, a in enumerate(np.linspace(0, 2*math.pi, 11)[:-1])]
+    return nhe('khoi', [([ell((x,y,.02*(k%3-1)), r, r*.94, r*.80) for k, (x, y, r) in enumerate(P8)], lambda Q, n: mix('#bcaee4', '#fffdf8', ss(n[:,1]*.6+n[:,2]*.6, -.5, .7)))], .48, jitter=.008)
+
+@P('tocdung')
+def f():      # chùm tóc Dẻo dựng đứng: mười một sợi nhọn xòe như bàn chải, gốc ở đỉnh đầu
+    def soi(k):
+        g = math.radians(-62+124*k/10); L = .235+.045*(k%2)+.03*math.cos(g); z = .022*((k%3)-1); q = lambda u, w: (math.sin(g)*L*u+math.cos(g)*w, math.cos(g)*L*u-abs(math.sin(g))*.03-math.sin(g)*w, z)
+        return [cap(q(0,0), q(.36,.016), .016, .0135), cap(q(.36,.016), q(.68,-.014), .0135, .009), cap(q(.68,-.014), q(1,.004), .009, .003)]
+    return nhe('toc', [([soi(k) for k in range(11)]+[ell((0,.004,0), .085,.030,.060)], Y('#2c2834','#5c566c'))], .4)
 
 @P('mayquay')
 def f():      # máy quay phim ba bánh; dau xoay được, gốc ở (0,.72,0), ống kính về +z

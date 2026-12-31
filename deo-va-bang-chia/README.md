@@ -30,8 +30,9 @@ python3 -m http.server 8080
 3. Sửa nội dung thì sửa trong `nguon/` rồi xuất lại, không sửa thẳng trong `game/`.
 
 ## Khác bản cũ ở đâu
-- **Lời viết lại toàn bộ**: 1.243 chuỗi thay cho 2.676. Trong đó 835 câu truyện (cũ 1.649) và 68 câu đố (cũ 174).
+- **Lời viết lại toàn bộ**: 1.395 chuỗi thay cho 2.676. Trong đó 987 câu truyện (cũ 1.649) và 68 câu đố (cũ 174).
 - Tên 17 chương, thứ tự chương và bảng chia của mỗi chương giữ như cũ.
+- Chương 1 đến 10: mỗi chương có đủ mười phép của bảng mình, từng phép gắn với một việc xảy ra trong chuyện. Chương 16 ôn 41 phép của cả mười bảng.
 - Mỗi chương một câu chuyện và một kiểu chơi khác nhau, không còn xếp sẵn đồ ra rồi chia.
 - Mười bạn có tên mới và dáng mới, thêm một bạn mới là Bé Dư.
 - Bản cũ vẫn nguyên ở `truyen-cu/07-deo-va-bang-chia`.

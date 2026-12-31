@@ -275,9 +275,97 @@
    "text": "Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!"
   },
   {
+   "id": "cuuchia-ch16-t6-l1",
+   "goc": "moi16.t6.l1",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cốm ơi, cái sao chổi này không có phanh!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l2",
+   "goc": "moi16.t6.l2",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Sao chổi háu ăn. Phải cho nó ăn đúng thẻ thì nó mới bay chậm lại."
+  },
+  {
+   "id": "cuuchia-ch16-t6-l3",
+   "goc": "moi16.t6.l3",
+   "scene": "s4",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Đuôi nó đang sáng số chín kìa! Nó thèm thẻ nào có đáp án là chín!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l4",
+   "goc": "moi16.t6.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thẻ bay vèo vèo quanh Dẻo. Bé chạm hết những thẻ có đáp án là chín cho sao chổi ăn nhé!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l5",
+   "goc": "moi16.t6.l5",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tám mươi mốt chia chín bằng chín, chín mươi chia mười cũng ra chín. Nó nuốt ực một cái!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l6",
+   "goc": "moi16.t6.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sao chổi ợ ra một đám khói hình số tám. Hóa ra nó đổi món rồi!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l7",
+   "goc": "moi16.t6.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lần này là thẻ có đáp án bằng tám. Nhìn cho kĩ nhé bé, có thẻ giả vờ đấy!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l8",
+   "goc": "moi16.t6.l8",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Năm mươi sáu chia bảy bằng tám, sáu mươi tư chia tám cũng ra tám. Nó no căng rồi ạ!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l9",
+   "goc": "moi16.t6.l9",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Để ta cho ăn thêm! Sáu chia một bằng sáu, há miệng ra nào!"
+  },
+  {
+   "id": "cuuchia-ch16-t6-l10",
+   "goc": "moi16.t6.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phụt! Sao chổi no quá, phun luôn cả Dẻo ra, nhẹ như nhả hạt dưa."
+  },
+  {
+   "id": "cuuchia-ch16-t6-l11",
+   "goc": "moi16.t6.l11",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ về rồi đây! Vừa đúng mười phút nhé! Ơ, sao tóc tớ dựng đứng cả lên thế này?"
+  },
+  {
    "id": "cuuchia-ch16-t4-l1",
    "goc": "moi16.t4.l1",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "bin",
    "speaker": "Robot Bin",
    "text": "Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó."
@@ -285,7 +373,7 @@
   {
    "id": "cuuchia-ch16-t4-l2",
    "goc": "moi16.t4.l2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy."
@@ -293,7 +381,7 @@
   {
    "id": "cuuchia-ch16-t4-l3",
    "goc": "moi16.t4.l3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "bedeo",
    "speaker": "Bé Dẻo",
    "text": "Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ!"
@@ -301,7 +389,7 @@
   {
    "id": "cuuchia-ch16-t4-l4",
    "goc": "moi16.t4.l4",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Còn đúng một tấm thẻ đứng chơ vơ. Trên thẻ chỉ ghi: Đáp án là một."
@@ -309,7 +397,7 @@
   {
    "id": "cuuchia-ch16-t4-l5",
    "goc": "moi16.t4.l5",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "bin",
    "speaker": "Robot Bin",
    "text": "Bíp… Thẻ kia rơi mất rồi. Thiếu nó thì không đội nào có cúp."
@@ -317,7 +405,7 @@
   {
    "id": "cuuchia-ch16-t4-l6",
    "goc": "moi16.t4.l6",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Từ trong hố thiên thạch, một bàn tay bé xíu thò lên, giơ cao tấm thẻ bị lạc."
@@ -325,7 +413,7 @@
   {
    "id": "cuuchia-ch16-t4-l7",
    "goc": "moi16.t4.l7",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "du",
    "speaker": "Bé Dư",
    "text": "Bảy… bảy chia bảy. Số nào chia cho chính nó… cũng bằng một."
@@ -333,7 +421,7 @@
   {
    "id": "cuuchia-ch16-t4-l8",
    "goc": "moi16.t4.l8",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bé nối hai tấm thẻ cuối cùng lại nào! Còn Dư thấy mình nói nhiều quá, chui tọt xuống hố."
@@ -341,7 +429,7 @@
   {
    "id": "cuuchia-ch16-t4-l9",
    "goc": "moi16.t4.l9",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "besao",
    "speaker": "Bé Sao",
    "text": "Đủ cặp hết rồi! Cả nhà cùng thắng!"
@@ -349,7 +437,7 @@
   {
    "id": "cuuchia-ch16-t4-l10",
    "goc": "moi16.t4.l10",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "bin",
    "speaker": "Robot Bin",
    "text": "Cúp này có hai quai. Hai đội, mỗi đội cầm một quai!"
@@ -357,7 +445,7 @@
   {
    "id": "cuuchia-ch16-t4-l11",
    "goc": "moi16.t4.l11",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Cho em bấm chuông ăn mừng một cái thôi nhé? Đúng chuông đỏ luôn!"
@@ -365,7 +453,7 @@
   {
    "id": "cuuchia-ch16-t4-l12",
    "goc": "moi16.t4.l12",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "KENG! Chuông đỏ bật lò xo. Vua rung bần bật như thạch rau câu, mà vẫn cười toe toét."
@@ -373,7 +461,7 @@
   {
    "id": "cuuchia-ch16-q1-cauHoi",
    "goc": "moi16.q1.cauHoi",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đáp án là bốn. Phép chia nào đúng?"
@@ -381,7 +469,7 @@
   {
    "id": "cuuchia-ch16-q1-khen",
    "goc": "moi16.q1.khen",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Keng! Mà nhớ bấm đúng chuông đội mình nhé."
@@ -389,7 +477,7 @@
   {
    "id": "cuuchia-ch16-q1-goiY",
    "goc": "moi16.q1.goiY",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tính thử từng phép xem cái nào ra bốn."
@@ -397,7 +485,7 @@
   {
    "id": "cuuchia-ch16-q1-lc1",
    "goc": "moi16.q1.lc1",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "20 : 5"
@@ -405,7 +493,7 @@
   {
    "id": "cuuchia-ch16-q1-lc2",
    "goc": "moi16.q1.lc2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "20 : 4"
@@ -413,7 +501,7 @@
   {
    "id": "cuuchia-ch16-q1-lc3",
    "goc": "moi16.q1.lc3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "12 : 4"
@@ -421,7 +509,7 @@
   {
    "id": "cuuchia-ch16-q2-cauHoi",
    "goc": "moi16.q2.cauHoi",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Thẻ nào cùng đáp án với mười sáu chia hai?"
@@ -429,7 +517,7 @@
   {
    "id": "cuuchia-ch16-q2-khen",
    "goc": "moi16.q2.khen",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đều bằng tám! Một đôi hoàn hảo."
@@ -437,7 +525,7 @@
   {
    "id": "cuuchia-ch16-q2-goiY",
    "goc": "moi16.q2.goiY",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười sáu chia hai bằng tám. Tìm thẻ nào cũng ra tám."
@@ -445,7 +533,7 @@
   {
    "id": "cuuchia-ch16-q2-lc1",
    "goc": "moi16.q2.lc1",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "40 : 5"
@@ -453,7 +541,7 @@
   {
    "id": "cuuchia-ch16-q2-lc2",
    "goc": "moi16.q2.lc2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "16 : 4"
@@ -461,7 +549,7 @@
   {
    "id": "cuuchia-ch16-q2-lc3",
    "goc": "moi16.q2.lc3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "14 : 2"
@@ -469,7 +557,7 @@
   {
    "id": "cuuchia-ch16-q3-cauHoi",
    "goc": "moi16.q3.cauHoi",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm mươi tư chia sáu bằng mấy? 54 : 6 = ?"
@@ -477,7 +565,7 @@
   {
    "id": "cuuchia-ch16-q3-khen",
    "goc": "moi16.q3.khen",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chín! Robot Bin nháy đèn thán phục."
@@ -485,7 +573,7 @@
   {
    "id": "cuuchia-ch16-q3-goiY",
    "goc": "moi16.q3.goiY",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sáu nhân mấy thì bằng năm mươi tư?"
@@ -493,7 +581,7 @@
   {
    "id": "cuuchia-ch16-q3-lc1",
    "goc": "moi16.q3.lc1",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "9"
@@ -501,7 +589,7 @@
   {
    "id": "cuuchia-ch16-q3-lc2",
    "goc": "moi16.q3.lc2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "8"
@@ -509,7 +597,7 @@
   {
    "id": "cuuchia-ch16-q3-lc3",
    "goc": "moi16.q3.lc3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "48"
@@ -517,7 +605,7 @@
   {
    "id": "cuuchia-ch16-q4-cauHoi",
    "goc": "moi16.q4.cauHoi",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vua trả lời đúng cả năm câu. Vì sao đội đỏ vẫn không có điểm?"
@@ -525,7 +613,7 @@
   {
    "id": "cuuchia-ch16-q4-khen",
    "goc": "moi16.q4.khen",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đúng rồi! Tính giỏi mà còn phải nhìn kỹ nữa."
@@ -533,7 +621,7 @@
   {
    "id": "cuuchia-ch16-q4-goiY",
    "goc": "moi16.q4.goiY",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cái chuông to hơn một tí ấy màu gì?"
@@ -541,7 +629,7 @@
   {
    "id": "cuuchia-ch16-q4-lc1",
    "goc": "moi16.q4.lc1",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vì bấm chuông đội xanh"
@@ -549,7 +637,7 @@
   {
    "id": "cuuchia-ch16-q4-lc2",
    "goc": "moi16.q4.lc2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vì tính sai"
@@ -557,7 +645,7 @@
   {
    "id": "cuuchia-ch16-q4-lc3",
    "goc": "moi16.q4.lc3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vì Dẻo ngủ quên"
@@ -565,7 +653,7 @@
   {
    "id": "cuuchia-ch16-ket",
    "goc": "moi16.ket",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảng điểm tắt dần. Dòng cuối còn nhấp nháy: Đội thứ ba, một điểm. Người chơi: Dư."

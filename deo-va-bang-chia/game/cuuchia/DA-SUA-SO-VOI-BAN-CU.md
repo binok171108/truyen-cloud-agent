@@ -6,10 +6,27 @@ Truyện này làm lại từ `truyen-cu/07-deo-va-bang-chia`. Bản cũ giữ n
 Tên 17 chương, thứ tự chương, bảng chia của mỗi chương, gia đình Dẻo (Dẻo, Dẻo em, Bé Dẻo), và ý Dẻo em làm Vua Tí Hon.
 
 ## Làm mới
-- **Lời**: viết lại toàn bộ, 1.243 chuỗi thay cho 2.676. Không câu truyện nào giữ chữ cũ. Câu đố mỗi chương còn 4, trước là 10 đến 12.
+- **Lời**: viết lại toàn bộ, 1.395 chuỗi thay cho 2.676. Không câu truyện nào giữ chữ cũ. Câu đố mỗi chương còn 4, trước là 10 đến 12.
 - **Hình**: mỗi chương là một thế giới 3D liền mạch, nhân vật chạy sang khu mới, trò chơi nằm ngay trên đồ vật trong cảnh.
 - **Trò chơi**: có thêm hứng đồ rơi, xoay tròn, gõ trống theo nhịp, rọi đèn pin, nối thẻ.
 - **Sợi dây cả truyện**: món thừa ra cứ biến mất, chỉ thấy hai con mắt tròn. Chương 11 Bé Dư lộ mặt, chương 17 được mời vào nhà.
+
+## Trang thêm để đủ bảng chia (31/12)
+Mười chương đầu mỗi chương thêm một trang có rắc rối và trò chơi riêng, chương 16 thêm một trang ôn. Không đọc bảng thành danh sách.
+
+| Ch | Trang mới | Bé làm |
+|---|---|---|
+| 1 | Vua ôm hết hành lý của cả nhà rồi leo tám bậc thang | Giữ Vua khỏi đổ |
+| 2 | Cả làng xếp hàng đòi chia đôi: hai nhà sóc, hai mẹ vịt | Chẻ đôi dãy hạt dẻ, tách đàn vịt con |
+| 3 | Dẻo giăng tay làm ná, đưa các bạn cua mắc cạn về biển | Kéo ná rồi thả |
+| 4 | Cả phố kéo tới ăn, bánh nướng bị thiếu | Vuốt tung bánh, gạt cần lò |
+| 5 | Đi giao hàng kiếm tiền mua quà cho cái cây | Lái xe năm chuyến, xòe xấp tiền |
+| 6 | Bão thổi mất nhà của đàn ong | Vuốt theo ong, dựng phòng sáu cạnh |
+| 7 | Bưu tá ốc sên đưa thư đã gửi từ mấy tuần trước | Xoay lịch, bóc tem thư |
+| 8 | Gấp khăn tắm ở bãi biển | Gấp khăn ba lần |
+| 9 | Chín chim cúc cu đói, đồng hồ chạy ngược | Canh quả lắc, rắc hạt |
+| 10 | Thi nhảy mười mét trên Mặt Trăng | Vuốt cho Dẻo và Vua nhảy đủ số cú |
+| 16 | Sao chổi háu ăn cuốn Dẻo bay | Chạm thẻ có đáp án sao chổi thèm |
 
 ## Từng chương
 | Ch | Tên | Chuyện cũ | Chuyện mới | Cách chia | Bé làm |

@@ -112,5 +112,5 @@ W.zone('all', 0)
 for x, z, r, c in ((-19.5,-19,4.2,('#7cc47c','#c4e484')), (-3.5,-27,5.0,('#8cc8a0','#c8e89c')), (9.5,-21,3.6,('#84c884','#c8e88c')), (24,-24,5.5,('#8cc8a0','#c8e89c'))):
     W.add([ell((x,-.5,z), r, r*.34, r*.6), ell((x+r*.5,-.5,z+.4), r*.6, r*.24, r*.42)], lambda P, n: mix(mix(c[0], c[1], ss(n[:,1]+nz3(P,.8)*.5, -.2, .9)), '#f3dfb4', ss(-P[:,1], -.28, .02)), 'distant', res=.6, bake=False)
     for k in range(3): W.tree(x+(k-1)*r*.42, z+.3*(k % 2), .95+.12*k, y=r*.24)
-W.mountains('soft'); W.waters.append(W._sea0); W.decks[:0] = [[-25,25,-2.05,1.95,0], [6.5,25,-3.5,-2.05,0], [-25,-13.6,-3.2,-2.05,0]]; W.foot.append((3.0, 30, -30, 14)); W.foot.append((-5.2, 5, -30, 14))
+W.mountains('soft'); W.waters.append(W._sea0); W.decks[:0] = [[-25,25,-2.05,1.95,0], [6.5,25,-3.5,-2.05,0], [-25,-13.6,-3.2,-2.05,0], [1.9,4.2,-3.0,-2.05,0]]; W.foot.append((3.0, 30, -30, 14)); W.foot.append((-5.2, 5, -30, 14))
 W.finish(bake='nobake' not in sys.argv)

@@ -34,6 +34,18 @@ t3.l6 | bedeo | Mười bốn chia bảy bằng hai, mười tám chia chín cũ
 t3.l7 | deoem | Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông! | 21 : 3 = 7
 t3.l8 | ke | Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!
 t3.l9 | deo | Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t3.l9
+t6.l1 | deo | Cốm ơi, cái sao chổi này không có phanh!
+t6.l2 | bin | Bíp. Sao chổi háu ăn. Phải cho nó ăn đúng thẻ thì nó mới bay chậm lại.
+t6.l3 | besao | Đuôi nó đang sáng số chín kìa! Nó thèm thẻ nào có đáp án là chín!
+t6.l4 | ke | Thẻ bay vèo vèo quanh Dẻo. Bé chạm hết những thẻ có đáp án là chín cho sao chổi ăn nhé!
+t6.l5 | com | Tám mươi mốt chia chín bằng chín, chín mươi chia mười cũng ra chín. Nó nuốt ực một cái! | 81 : 9 = 9
+t6.l6 | ke | Sao chổi ợ ra một đám khói hình số tám. Hóa ra nó đổi món rồi!
+t6.l7 | ke | Lần này là thẻ có đáp án bằng tám. Nhìn cho kĩ nhé bé, có thẻ giả vờ đấy!
+t6.l8 | bedeo | Năm mươi sáu chia bảy bằng tám, sáu mươi tư chia tám cũng ra tám. Nó no căng rồi ạ! | 56 : 7 = 8
+t6.l9 | deoem | Để ta cho ăn thêm! Sáu chia một bằng sáu, há miệng ra nào! | 6 : 1 = 6
+t6.l10 | ke | Phụt! Sao chổi no quá, phun luôn cả Dẻo ra, nhẹ như nhả hạt dưa.
+t6.l11 | deo | Tớ về rồi đây! Vừa đúng mười phút nhé! Ơ, sao tóc tớ dựng đứng cả lên thế này?
 t4.l1 | bin | Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó.
 t4.l2 | ke | Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy.
 t4.l3 | bedeo | Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ! | 27 : 9 = 3

@@ -219,17 +219,113 @@
    "text": "Luật là luật! Vua đi tàu, còn cả nhà… đi bộ."
   },
   {
-   "id": "cuuchia-ch01-t4-l1",
-   "goc": "moi01.t4.l1",
+   "id": "cuuchia-ch01-t6-l1",
+   "goc": "moi01.t6.l1",
    "scene": "s4",
    "voice": "ke",
    "speaker": "Dẫn truyện",
-   "text": "Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng."
+   "text": "Tàu chạy một vòng, lại về đúng sân ga. Hành lý của cả nhà rơi lộp bộp xuống đất."
+  },
+  {
+   "id": "cuuchia-ch01-t6-l2",
+   "goc": "moi01.t6.l2",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Hành lý cũng chia cho một người ạ. Mời Vua xách!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l3",
+   "goc": "moi01.t6.l3",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Hai cái va li thôi chứ gì? Hai chia một bằng hai. Nhẹ như không!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l4",
+   "goc": "moi01.t6.l4",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Còn năm cái mũ của anh nữa. Năm chia một bằng năm!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l5",
+   "goc": "moi01.t6.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm cái mũ chồng lên vương miện. Vua cao hơn cả Cốm, mà chẳng thấy đường đâu."
+  },
+  {
+   "id": "cuuchia-ch01-t6-l6",
+   "goc": "moi01.t6.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan, chị hỏi một câu. Bốn cái ô này, Vua cầm bằng tay nào?"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l7",
+   "goc": "moi01.t6.l7",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bốn chia một bằng bốn. Ta kẹp nách, kẹp cằm, kẹp… hết chỗ kẹp rồi!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l8",
+   "goc": "moi01.t6.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước mặt là tám bậc thang! Chồng đồ lắc lư. Bé vuốt sang bên nào Vua sắp đổ, đỡ cho Vua leo hết nhé!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l9",
+   "goc": "moi01.t6.l9",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tám bậc, một mình Vua leo. Tám chia một bằng tám, chẳng bớt được bậc nào!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l10",
+   "goc": "moi01.t6.l10",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Còn chín quả bóng bay của em nữa ạ. Chín chia một bằng chín!"
+  },
+  {
+   "id": "cuuchia-ch01-t6-l11",
+   "goc": "moi01.t6.l11",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vua vừa cầm dây thì… vèo! Chín quả bóng nhấc bổng Vua với cả đống hành lý lên trời."
+  },
+  {
+   "id": "cuuchia-ch01-t6-l12",
+   "goc": "moi01.t6.l12",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ơ… đi nhờ thế này… cũng được đấy chứ!"
+  },
+  {
+   "id": "cuuchia-ch01-t4-l1",
+   "goc": "moi01.t4.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà đi bộ tới cửa hàng đồ chơi, vừa lúc Vua rơi cái bịch trước cửa. Khoai đã chờ sẵn."
   },
   {
    "id": "cuuchia-ch01-t4-l2",
    "goc": "moi01.t4.l2",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "khoai",
    "speaker": "Khoai",
    "text": "Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm."
@@ -237,7 +333,7 @@
   {
    "id": "cuuchia-ch01-t4-l3",
    "goc": "moi01.t4.l3",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng."
@@ -245,7 +341,7 @@
   {
    "id": "cuuchia-ch01-t4-l4",
    "goc": "moi01.t4.l4",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "com",
    "speaker": "Cốm",
    "text": "Ôi! Để cả nhà nhặt giúp cho nhanh."
@@ -253,7 +349,7 @@
   {
    "id": "cuuchia-ch01-t4-l5",
    "goc": "moi01.t4.l5",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "bedeo",
    "speaker": "Bé Dẻo",
    "text": "Không được ạ! Nhặt bi cũng chia cho một người. Mời Vua nhặt!"
@@ -261,7 +357,7 @@
   {
    "id": "cuuchia-ch01-t4-l6",
    "goc": "moi01.t4.l6",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Thương Vua quá! Bé dẫn cái túi đi theo vệt sáng, gom bi giúp Vua nhé!"
@@ -269,7 +365,7 @@
   {
    "id": "cuuchia-ch01-t4-l7",
    "goc": "moi01.t4.l7",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Xong! Ta tự bê, không ai được động vào!"
@@ -277,7 +373,7 @@
   {
    "id": "cuuchia-ch01-t4-l8",
    "goc": "moi01.t4.l8",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vua ôm túi bi, gồng hết sức. Hự… hự… BẸP! Vua mỏng như cái bánh tráng."
@@ -285,7 +381,7 @@
   {
    "id": "cuuchia-ch01-t4-l9",
    "goc": "moi01.t4.l9",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "deo",
    "speaker": "Dẻo",
    "text": "Ơ, em cũng biết làm thảm à? Làm đẹp hơn cả anh!"
@@ -293,7 +389,7 @@
   {
    "id": "cuuchia-ch01-t4-l10",
    "goc": "moi01.t4.l10",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "nep",
    "speaker": "Nếp",
    "text": "Vua ơi, chờ đã! Còn sáu cái đĩa bẩn. Sáu chia một bằng sáu, Vua rửa cả ạ!"
@@ -301,7 +397,7 @@
   {
    "id": "cuuchia-ch01-t4-l11",
    "goc": "moi01.t4.l11",
-   "scene": "s4",
+   "scene": "s5",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Thôi, ta bận rồi! Ta bận… ra bãi cát chơi trốn tìm!"
@@ -309,7 +405,7 @@
   {
    "id": "cuuchia-ch01-t5-l1",
    "goc": "moi01.t5.l1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "bedeo",
    "speaker": "Bé Dẻo",
    "text": "Trốn tìm cũng chia cho một người. Vậy chỉ mình Vua được chơi ạ."
@@ -317,7 +413,7 @@
   {
    "id": "cuuchia-ch01-t5-l2",
    "goc": "moi01.t5.l2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Ta trốn đây… Ta đi tìm đây… A, ta thấy ta rồi!"
@@ -325,7 +421,7 @@
   {
    "id": "cuuchia-ch01-t5-l3",
    "goc": "moi01.t5.l3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Ta thắng! Mà… ta cũng thua luôn."
@@ -333,7 +429,7 @@
   {
    "id": "cuuchia-ch01-t5-l4",
    "goc": "moi01.t5.l4",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "com",
    "speaker": "Cốm",
    "text": "Khoan, chị hỏi một câu. Làm vua có vui không em?"
@@ -341,7 +437,7 @@
   {
    "id": "cuuchia-ch01-t5-l5",
    "goc": "moi01.t5.l5",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Không ạ… Bụng thì căng, chân thì mỏi. Mà chẳng có ai chơi với em."
@@ -349,7 +445,7 @@
   {
    "id": "cuuchia-ch01-t5-l6",
    "goc": "moi01.t5.l6",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deo",
    "speaker": "Dẻo",
    "text": "Có Dẻo đây! Đĩa thì rửa chung, bi thì chơi chung. Đổ bi ra nào!"
@@ -357,7 +453,7 @@
   {
    "id": "cuuchia-ch01-t5-l7",
    "goc": "moi01.t5.l7",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sao Ước viết gì trên cát thế nhỉ? Bé vuốt lớp cát ra xem nào!"
@@ -365,7 +461,7 @@
   {
    "id": "cuuchia-ch01-t5-l8",
    "goc": "moi01.t5.l8",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "sao",
    "speaker": "Sao Ước",
    "text": "Số nào chia cho một cũng y nguyên. Vậy mười viên bi của Vua phải còn đủ mười!"
@@ -373,7 +469,7 @@
   {
    "id": "cuuchia-ch01-t5-l9",
    "goc": "moi01.t5.l9",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "com",
    "speaker": "Cốm",
    "text": "Nhưng chị đếm đi đếm lại, chỉ có chín. Ai lấy mất một viên?"
@@ -381,7 +477,7 @@
   {
    "id": "cuuchia-ch01-t5-l10",
    "goc": "moi01.t5.l10",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "bedeo",
    "speaker": "Bé Dẻo",
    "text": "Để em khám! Dưới vương miện không có. Trong khăn cũng không có!"
@@ -389,7 +485,7 @@
   {
    "id": "cuuchia-ch01-t5-l11",
    "goc": "moi01.t5.l11",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Ha ha, nhột quá! Ta có giấu đâu mà!"
@@ -397,7 +493,7 @@
   {
    "id": "cuuchia-ch01-q1-cauHoi",
    "goc": "moi01.q1.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm cái kẹo chia cho một người. Người đó được mấy cái?"
@@ -405,7 +501,7 @@
   {
    "id": "cuuchia-ch01-q1-khen",
    "goc": "moi01.q1.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đúng rồi, cả năm cái! Nhớ đánh răng nhé!"
@@ -413,7 +509,7 @@
   {
    "id": "cuuchia-ch01-q1-goiY",
    "goc": "moi01.q1.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Có ai lấy bớt cái nào không nhỉ?"
@@ -421,7 +517,7 @@
   {
    "id": "cuuchia-ch01-q1-lc1",
    "goc": "moi01.q1.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm cái"
@@ -429,7 +525,7 @@
   {
    "id": "cuuchia-ch01-q1-lc2",
    "goc": "moi01.q1.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Một cái"
@@ -437,7 +533,7 @@
   {
    "id": "cuuchia-ch01-q1-lc3",
    "goc": "moi01.q1.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bốn cái"
@@ -445,7 +541,7 @@
   {
    "id": "cuuchia-ch01-q2-cauHoi",
    "goc": "moi01.q2.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám viên bi chia cho một mình Vua. Vua đếm được bảy. Thiếu mấy viên?"
@@ -453,7 +549,7 @@
   {
    "id": "cuuchia-ch01-q2-khen",
    "goc": "moi01.q2.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Thiếu một viên! Bé tinh mắt như thám tử."
@@ -461,7 +557,7 @@
   {
    "id": "cuuchia-ch01-q2-goiY",
    "goc": "moi01.q2.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chia cho một thì phải còn y nguyên tám viên."
@@ -469,7 +565,7 @@
   {
    "id": "cuuchia-ch01-q2-lc1",
    "goc": "moi01.q2.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Một viên"
@@ -477,7 +573,7 @@
   {
    "id": "cuuchia-ch01-q2-lc2",
    "goc": "moi01.q2.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy viên"
@@ -485,7 +581,7 @@
   {
    "id": "cuuchia-ch01-q2-lc3",
    "goc": "moi01.q2.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Không thiếu"
@@ -493,7 +589,7 @@
   {
    "id": "cuuchia-ch01-q3-cauHoi",
    "goc": "moi01.q3.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chín chia một bằng mấy? 9 : 1 = ?"
@@ -501,7 +597,7 @@
   {
    "id": "cuuchia-ch01-q3-khen",
    "goc": "moi01.q3.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chín! Nhanh như Vua Tí Hon!"
@@ -509,7 +605,7 @@
   {
    "id": "cuuchia-ch01-q3-goiY",
    "goc": "moi01.q3.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chia cho một thì số cứ y nguyên."
@@ -517,7 +613,7 @@
   {
    "id": "cuuchia-ch01-q3-lc1",
    "goc": "moi01.q3.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "9"
@@ -525,7 +621,7 @@
   {
    "id": "cuuchia-ch01-q3-lc2",
    "goc": "moi01.q3.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "1"
@@ -533,7 +629,7 @@
   {
    "id": "cuuchia-ch01-q3-lc3",
    "goc": "moi01.q3.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "10"
@@ -541,7 +637,7 @@
   {
    "id": "cuuchia-ch01-q4-cauHoi",
    "goc": "moi01.q4.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười việc nhà, chia cho một mình Vua. Vua phải làm mấy việc?"
@@ -549,7 +645,7 @@
   {
    "id": "cuuchia-ch01-q4-khen",
    "goc": "moi01.q4.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cả mười việc! Bảo sao Vua hết muốn làm vua."
@@ -557,7 +653,7 @@
   {
    "id": "cuuchia-ch01-q4-goiY",
    "goc": "moi01.q4.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Nhớ luật nhé: cái gì cũng chia cho một người."
@@ -565,7 +661,7 @@
   {
    "id": "cuuchia-ch01-q4-lc1",
    "goc": "moi01.q4.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười việc"
@@ -573,7 +669,7 @@
   {
    "id": "cuuchia-ch01-q4-lc2",
    "goc": "moi01.q4.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Một việc"
@@ -581,7 +677,7 @@
   {
    "id": "cuuchia-ch01-q4-lc3",
    "goc": "moi01.q4.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Không việc nào"
@@ -589,7 +685,7 @@
   {
    "id": "cuuchia-ch01-ket",
    "goc": "moi01.ket",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sau lâu đài cát, một viên bi lăn ra… rồi lại bị kéo tọt vào. Ở đó, hai con mắt tròn xoe đang chớp chớp!"

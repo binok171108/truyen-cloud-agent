@@ -48,6 +48,21 @@ t4.l9 | deoem | Á, chờ đã! Bé ơi, kéo dâu giúp ta cho hai đĩa y hệ
 t4.l10 | deoem | Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc! | 12 : 2 = 6
 t4.l11 | bedeo | Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!
 t4.l12 | ke | Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau.
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t4.l12
+t6.l1 | ke | Tòa vừa tan thì ngoài cửa đã xếp hàng dài dằng dặc. Bạn nào cũng đòi chia đôi!
+t6.l2 | bedeo | Tòa mở cửa lại! Cái bàn đâu rồi ạ?
+t6.l3 | deo | Bàn đây! Gõ nhẹ thôi nhé, bàn vừa ăn dâu no lắm.
+t6.l4 | bedeo | Hai chú kiến, hai hạt vừng. Hai chia hai bằng một. Mỗi chú một hạt. Cốc! | 2 : 2 = 1
+t6.l5 | ke | Hai chị ốc sên đi kiện từ tuần trước, bây giờ mới bò tới nơi, đội theo bốn lá rau.
+t6.l6 | deoem | Bốn chia hai bằng hai! Hai chị ăn nhanh kẻo… rau thành dưa muối mất! | 4 : 2 = 2
+t6.l7 | na | Nguy to! Hai nhà sóc đang giành nhau cả một dãy hạt dẻ dài tới tận cửa kìa!
+t6.l8 | ke | Mời bé làm thẩm phán! Vuốt một đường thẳng, chẻ đôi dãy mười sáu hạt dẻ cho thật đều nhé! | 16 : 2 = ?
+t6.l9 | bedeo | Mười sáu chia hai bằng tám. Hai nhà sóc ôm nhau rồi. Cốc! | 16 : 2 = 8
+t6.l10 | ke | Cạp cạp! Hai mẹ vịt ùa vào, mười tám chú vịt con chạy lẫn lộn. Bé vuốt tách đàn giúp nhé! | 18 : 2 = ?
+t6.l11 | deoem | Mười tám chia hai bằng chín. Mỗi mẹ chín con! Ơ, sao có chú cứ đi theo ta? | 18 : 2 = 9
+t6.l12 | deo | Tòa ơi, còn bàn cũng muốn kiện. Từ sáng tới giờ bàn bị gõ hai mươi cái rồi!
+t6.l13 | bedeo | Hai mươi chia hai bằng mười. Anh chịu mười cái là đủ. Còn mười cái… mời Vua! | 20 : 2 = 10
+t6.l14 | ke | Vua nằm xuống làm bàn. Cốc một tiếng, vương miện lại nảy lên một cái, đúng mười lần.
 ket | ke | Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?
 q1 | Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa? | Chưa, phải bằng nhau / Đúng, một đôi là hai / Đúng, Vua phải nhiều hơn | Chia đôi là hai phần thế nào nhỉ? | Chuẩn! Mỗi người bốn ô mới là chia đôi.
 q2 | Bên trái bập bênh có bảy quả dưa, bên phải có ba quả. Chuyển mấy quả thì nằm ngang? | Hai quả / Bốn quả / Bảy quả | Bên trái hơn bốn quả. Chỉ chuyển một nửa chỗ hơn thôi. | Hai quả! Vua thoát khỏi bùn rồi.

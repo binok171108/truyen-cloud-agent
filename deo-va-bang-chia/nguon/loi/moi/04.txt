@@ -49,6 +49,22 @@ t5.l3 | nep | Bốn miếng cho bốn cái bụng đói: Vua, Ớt, Cốm, Bé D
 t5.l4 | deo | Thôi, tớ vừa làm bánh xong. Ăn bánh cứ thấy… như ăn họ hàng.
 t5.l5 | bedeo | Mười sáu cái khăn giấy đây, mỗi bạn bốn cái. Vua lau mặt trước ạ! | 16 : 4 = 4
 t5.l6 | deoem | Anh ơi, há miệng ra. Phần em chia cho anh một nửa. Nấm thôi, không phải họ hàng đâu!
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t5.l6
+t6.l1 | ke | Mùi bánh bay khắp phố. Cả phố hít một hơi, thế là… cả phố kéo tới!
+t6.l2 | ot | Hai mươi tư khách, mỗi khách một miếng! Mau lên, họ cũng đói như tớ đấy!
+t6.l3 | deoem | Bánh cắt bốn, thì nướng bốn cái là đủ! Vua đã nói là đúng!
+t6.l4 | ke | Thiếu bánh rồi! Khách đói quá, xúm vào gặm luôn cái mũ đầu bếp của Vua.
+t6.l5 | nep | Mỗi bánh bốn miếng cơ mà! Hai mươi tư chia bốn bằng sáu. Phải sáu cái bánh! | 24 : 4 = 6
+t6.l6 | ke | Lại thêm khách, hai mươi tám bạn! Bé vuốt lên để tung đế bánh giúp Nếp, đủ số bánh thì dừng nhé! | 28 : 4 = ?
+t6.l7 | nep | Bảy cái! Hai mươi tám chia bốn bằng bảy. Đỡ lấy, đỡ lấy, chúng nó rơi xuống đấy! | 28 : 4 = 7
+t6.l8 | ke | Phạch! Phạch! Phạch! Đế bánh úp lên đầu từng người. Nhìn quanh, cả bếp toàn… nấm biết đi.
+t6.l9 | deo | Khoan, bác khách ơi! Bánh này biết nói! Bánh này không bán đâu!
+t6.l10 | ot | Nhà mèo tới, ba mươi hai bạn! Ba mươi hai chia bốn bằng tám cái, toàn vị cá nhé! | 32 : 4 = 8
+t6.l11 | bedeo | Nhà kiến ba mươi sáu bạn. Ba mươi sáu chia bốn bằng chín. Mà kiến khiêng luôn cả đĩa rồi ạ! | 36 : 4 = 9
+t6.l12 | com | Vua ơi, bốn mươi bạn cuối cùng đang chờ. Lần này Vua tính giúp chị nhé?
+t6.l13 | ke | Vua hít một hơi thật sâu. Bé kéo cần lò, chọn đúng số bánh cho bốn mươi bạn nào! | 40 : 4 = ?
+t6.l14 | deoem | Mười cái! Bốn mươi chia bốn bằng mười! Không thiếu một miếng, không ai gặm mũ ta nữa! | 40 : 4 = 10
+t6.l15 | ke | Cả phố no căng, vỗ tay rào rào. Mũ đầu bếp chỉ còn mỗi cái vành, Vua vẫn đội rất oai.
 ket | ke | Đêm ấy Dẻo ngủ say mà người vẫn xoay tròn trên giường. Bé Dẻo ngồi cạnh, đếm khẽ: vòng một, vòng hai…
 q1 | Bánh có bốn phần. Vua rải mười sáu quả ô liu cho đều. Mỗi phần mấy quả? | Bốn quả / Mười hai quả / Mười sáu quả | Mỗi vòng xoay hết bốn quả. Mấy vòng thì hết? | Bốn quả! Bánh nằm im, không cười khúc khích nữa.
 q2 | Phần này ba cái nấm, phần kia hai cái. Bánh Dẻo sẽ làm gì? | Nhột và vặn mình / Ngủ ngon lành / Bay lên mặt trăng | Bánh Dẻo chỉ nằm yên khi các phần thế nào? | Chưa đều là nhột ngay!

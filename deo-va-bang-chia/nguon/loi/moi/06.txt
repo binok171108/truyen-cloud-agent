@@ -40,6 +40,21 @@ t4.l6 | deoem | Ủng nào cũng là của… à thôi! Ủng của kiến thì 
 t4.l7 | ke | Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng! | 24 : 6 = ?
 t4.l8 | sao | Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi! | 24 : 6 = 4
 t4.l9 | ke | Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu.
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t4.l9
+t6.l1 | ke | Trên đường về có tiếng vo ve buồn thiu. Bão đã thổi bay mất nhà của đàn ong rồi!
+t6.l2 | ba | Đứng xa xa thôi các con, nói nhỏ thôi. Mình giúp từ đây, đừng thò tay vào tổ nhé.
+t6.l3 | com | Phòng nào của nhà ong cũng có sáu cạnh. Mỗi phòng ghép đủ sáu que sáp là xong.
+t6.l4 | bedeo | Các bạn kiến khiêng tới ba mươi sáu que. Ba mươi sáu chia sáu bằng sáu. Có sáu phòng rồi! | 36 : 6 = 6
+t6.l5 | deoem | Sáu phòng mà ong đông thế kia, ngủ chồng lên nhau như bánh kếp à?
+t6.l6 | ke | Kiến khiêng thêm que, giờ có bốn mươi hai que cả thảy. Bé vuốt quanh sáu cạnh, dựng thêm phòng nhé! | 42 : 6 = ?
+t6.l7 | sao | Bốn mươi hai chia sáu bằng bảy. Phòng thứ bảy vừa khít, không hở một kẽ nào! | 42 : 6 = 7
+t6.l8 | deo | Tớ cũng làm phòng được này! Tay gập, chân gập, vừa đúng sáu cạnh!
+t6.l9 | ke | Bốn mươi tám que rồi. Bốn mươi tám chia sáu bằng tám. Vậy mà ong lại thích phòng Dẻo hơn. | 48 : 6 = 8
+t6.l10 | deo | Hí hí, có ai đang trải chăn trong rốn tớ! Nhột quá, tớ méo mất cạnh rồi!
+t6.l11 | bedeo | Năm mươi tư chia sáu bằng chín. Chín phòng đủ cả, chỉ thiếu phòng cho ong chúa thôi ạ. | 54 : 6 = 9
+t6.l12 | ke | Đây là sáu que cuối cùng, tròn sáu mươi que! Bé dựng phòng đẹp nhất cho ong chúa nào! | 60 : 6 = ?
+t6.l13 | sao | Sáu mươi chia sáu bằng mười. Mười phòng sáng lấp lánh như một chùm đèn lồng! | 60 : 6 = 10
+t6.l14 | ke | Ong chúa bay ra, đậu lên vương miện của Vua. Hai vua nhìn nhau, rồi cùng cúi chào thật thấp.
 t5.l1 | ke | Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!
 t5.l2 | ke | Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!
 t5.l3 | deoem | Hả? Không phải! Ta là Vua, ta không phải mẹ!

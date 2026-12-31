@@ -4,7 +4,7 @@ from worldlib import *
 from lite import *
 from worldlib import _sbox
 from deco import archbridge, gazebo, cushion, climb, bike, reeds
-W = World('/home/user/book/ch05', zones=dict(a=-12, b=0, c=12), theme='olive', seed=505, path='paving', theme_over=dict(ground=['#a4c85c','#c4dc78','#8cb454'], leaf=['#478a6a','#74ac68','#a4c86c','#d0e094'], grass=['#d8ec84','#aed063','#84b454','#588e4e'], flowers=dict(lavender=1.5, butter=1.0, pink=.9, daisy=.6)))
+W = World('/home/user/book/ch05', margin=17, zones=dict(a=-12, b=0, c=12), theme='olive', seed=505, path='paving', theme_over=dict(ground=['#a4c85c','#c4dc78','#8cb454'], leaf=['#478a6a','#74ac68','#a4c86c','#d0e094'], grass=['#d8ec84','#aed063','#84b454','#588e4e'], flowers=dict(lavender=1.5, butter=1.0, pink=.9, daisy=.6)))
 track(W); small(W, 1.0)
 CR, BL, TE, CO, YE, PK, WD = '#fffaf0', '#4a88a6', '#458a88', '#f0826c', '#ffc84a', '#f29eb6', '#e2b886'
 def pt(W, x, z, r=.2, h=.3, col='#4a88a6', fl=None, plant='#64b84a', y=None):
@@ -76,7 +76,11 @@ W.house(-5.4, -5.4, w=3.4, d=2.4, wh=2.2, rh=3.5, axis='x', wall=('plaster', '#d
 W.house(.9, -6.0, w=3.0, d=2.4, wh=2.4, rh=4.0, axis='z', wall=('plaster', '#fff0d6'), roof=('tiles', '#5fa4b4')); W.window(.9, 2.6, -6.0, .6, .7, shutters='#e0895c')
 W.house(4.6, -5.6, w=3.2, d=2.4, wh=2.1, rh=3.3, axis='x', wall=('plaster', '#fde0d4'), roof=('tiles', '#e8a070')); W.window(3.8, 1.2, -5.6, .7, .8, shutters='#3c80a6'); W.door(4.7, -5.6, .8, 1.7, '#458a88'); W.window(5.6, 1.2, -5.6, .7, .8, shutters='#3c80a6'); bonhoa(5.6, .72, -5.48, .9)
 W.bunting((-5.2,2.55,-3.5), (-.6,2.75,-3.6), 14, .30); W.bunting((2.7,2.75,-3.5), (6.2,2.6,-3.5), 12, .28); W.lamp(-5.6, -2.9, 2.0, '#4f7a8c'); W.lamp(5.55, -2.95, 2.0, '#4f7a8c')
-ghem(-5.5, -1.30, .9, '#5aa4b8'); W.crate(-3.0, -2.85, .34); W.crate(2.55, -2.62, .32); W.sack(2.62, -2.10, .22); shr(W, -6.3, -1.9, .46, fl='#f8c0d0'); shr(W, 5.6, -1.5, .46, fl='#fff0b0'); W.tree(-7.0, -3.7, 1.05); W.tree(7.3, -4.4, 1.05); pt(W, 5.0, -.75, .18, .3, '#4a88a6', fl='#f29eb6'); pt(W, -4.75, -.70, .17, .28, '#f0a878', fl='#ffd85a'); W.fence(-8.2, -2.5, -6.0, -2.5)
+ghem(-5.5, -1.30, .9, '#5aa4b8'); W.crate(-3.0, -2.85, .34); W.crate(2.55, -2.62, .32); W.sack(2.62, -2.10, .22); shr(W, -5.75, -2.35, .40, fl='#f8c0d0'); shr(W, 5.6, -1.5, .46, fl='#fff0b0'); W.tree(-7.0, -3.7, 1.05); W.tree(7.3, -4.4, 1.05); pt(W, 5.0, -.75, .18, .3, '#4a88a6', fl='#f29eb6'); pt(W, -4.75, -.70, .17, .28, '#f0a878', fl='#ffd85a')
+# xóm sáu nhà bên trái chợ (nhà là đồ vật 'xom' ở props.py, gốc -9.6): con đường lát, chỗ đặt nhà, cây sau nhà
+W.paving(-13.4, -4.9, -1.95, -.05, 'paving', '#f8ecd4'); W.add([box((x,.022,-.05), .30,.022,.05,.012) for x in np.arange(-13.1, -4.8, .62)], '#e0cba8', 'stone', res=.35); W.clear(-13.4, -6.2, -3.4, -.02)
+for u in (2.8, 1.7, .57, -.57, -1.7, -2.8): W.block(-9.6+u, -2.86+.105*u*u, .52, .34)
+W.tree(-10.6, -5.0, 1.1); W.tree(-13.6, -4.4, 1.0); W.lamp(-5.95, -1.75, 1.9, '#4f7a8c')
 # ═════ b · quảng trường nhỏ, vòm hoa giấy
 W.zone('b')
 W.add(cyl((0,-.02,-1.62), (0,.030,-1.62), 2.35, n=40), '#f3e6cc', 'stone', 'paving', res=1); W.deck(-2.2, 2.2, -3.5, -.05, .0); W.clear(-2.5, 2.5, -3.9, -.02)

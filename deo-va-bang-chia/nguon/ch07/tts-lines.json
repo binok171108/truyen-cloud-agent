@@ -331,9 +331,129 @@
    "text": "Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho."
   },
   {
+   "id": "cuuchia-ch07-t6-l1",
+   "goc": "moi07.t6.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lạch cạch, lạch cạch. Bưu tá tới! Bưu tá là một bác ốc sên, kéo theo một túi thư to đùng."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l2",
+   "goc": "moi07.t6.l2",
+   "scene": "s5",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ộp! Thư này gửi ba mươi lăm ngày trước. Ba mươi lăm chia bảy bằng năm. Đi đường mất năm tuần!"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l3",
+   "goc": "moi07.t6.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Của Mẹ chị đấy! Mẹ viết: Bánh vừa ra lò, các con ăn ngay cho nóng nhé."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l4",
+   "goc": "moi07.t6.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo gõ thử cái bánh. Cốp! Cứng như đá. Cả nhà bèn dùng luôn làm búa đóng cọc lều."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l5",
+   "goc": "moi07.t6.l5",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Gói này có một hạt đậu, gửi bốn mươi chín ngày rồi. Sao cái gói cứ cựa quậy thế ạ?"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l6",
+   "goc": "moi07.t6.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé xoay vòng lịch nhé, mỗi vòng là một tuần! Xoay hết bốn mươi chín ngày, xem hạt đậu lớn tới đâu!"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l7",
+   "goc": "moi07.t6.l7",
+   "scene": "s5",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Bảy vòng! Bốn mươi chín chia bảy bằng bảy! Ộp, nó mọc xuyên phong bì, đội cả tớ lên rồi!"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l8",
+   "goc": "moi07.t6.l8",
+   "scene": "s5",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Thư của tớ này… Năm mươi sáu chia bảy bằng tám… Mời Mơ dự tiệc ngủ… tám tuần trước… lỡ mất rồi…"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l9",
+   "goc": "moi07.t6.l9",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Hộp này gửi sáu mươi ba ngày, ghi là: Tặng Vua một bạn sâu, nhớ mở ngay."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l10",
+   "goc": "moi07.t6.l10",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Sáu mươi ba chia bảy bằng chín. Chín tuần thì bạn sâu lớn lắm rồi. Vua mở khẽ thôi ạ!"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l11",
+   "goc": "moi07.t6.l11",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nắp hộp bật ra. Sâu đâu chẳng thấy, chỉ thấy một chú bướm vàng đậu lên mũi Vua."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l12",
+   "goc": "moi07.t6.l12",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còn lá cuối cùng, đi tận bảy mươi ngày. Bé vuốt bóc từng con tem, mỗi con tem là một tuần!"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l13",
+   "goc": "moi07.t6.l13",
+   "scene": "s5",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Bảy mươi chia bảy bằng mười. Mười tuần! Người gửi là… tớ? Tớ gửi cho tớ à?"
+  },
+  {
+   "id": "cuuchia-ch07-t6-l14",
+   "goc": "moi07.t6.l14",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trong thư dặn: Ộp nhớ mang ô nhé, trại này hay mưa lắm."
+  },
+  {
+   "id": "cuuchia-ch07-t6-l15",
+   "goc": "moi07.t6.l15",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lộp bộp… Ào! Mưa đổ xuống đúng lúc đọc xong. Cả nhà ôm nhau dưới… lá đậu khổng lồ."
+  },
+  {
    "id": "cuuchia-ch07-t5-l1",
    "goc": "moi07.t5.l1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò."
@@ -341,7 +461,7 @@
   {
    "id": "cuuchia-ch07-t5-l2",
    "goc": "moi07.t5.l2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "mo",
    "speaker": "Mơ",
    "text": "Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…"
@@ -349,7 +469,7 @@
   {
    "id": "cuuchia-ch07-t5-l3",
    "goc": "moi07.t5.l3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "com",
    "speaker": "Cốm",
    "text": "Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé!"
@@ -357,7 +477,7 @@
   {
    "id": "cuuchia-ch07-t5-l4",
    "goc": "moi07.t5.l4",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "op",
    "speaker": "DJ Ộp",
    "text": "Từ nay cứ đủ bảy ngày là sang tuần mới, cấm đếm lại! Bảy chia bảy bằng một!"
@@ -365,7 +485,7 @@
   {
    "id": "cuuchia-ch07-t5-l5",
    "goc": "moi07.t5.l5",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Yên tâm! Ta là cột lều khỏe nhất… khỏe nhất… khì… khì…"
@@ -373,7 +493,7 @@
   {
    "id": "cuuchia-ch07-t5-l6",
    "goc": "moi07.t5.l6",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cột lều tí hon ngủ mất rồi, ngáy bé như muỗi kêu. Cái lều từ từ xẹp xuống theo."
@@ -381,7 +501,7 @@
   {
    "id": "cuuchia-ch07-t5-l7",
    "goc": "moi07.t5.l7",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "bedeo",
    "speaker": "Bé Dẻo",
    "text": "Nhật ký, tối cuối cùng: Vua làm cột được năm phút. Nhưng là năm phút rất cố gắng."
@@ -389,7 +509,7 @@
   {
    "id": "cuuchia-ch07-q1-cauHoi",
    "goc": "moi07.q1.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mơ ngủ ba mươi lăm ngày liền. Thế là mấy tuần?"
@@ -397,7 +517,7 @@
   {
    "id": "cuuchia-ch07-q1-khen",
    "goc": "moi07.q1.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm tuần! Dậy đánh răng đi Mơ ơi!"
@@ -405,7 +525,7 @@
   {
    "id": "cuuchia-ch07-q1-goiY",
    "goc": "moi07.q1.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cứ bảy ngày xé một tờ lịch tuần."
@@ -413,7 +533,7 @@
   {
    "id": "cuuchia-ch07-q1-lc1",
    "goc": "moi07.q1.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm tuần"
@@ -421,7 +541,7 @@
   {
    "id": "cuuchia-ch07-q1-lc2",
    "goc": "moi07.q1.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy tuần"
@@ -429,7 +549,7 @@
   {
    "id": "cuuchia-ch07-q1-lc3",
    "goc": "moi07.q1.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Ba mươi lăm tuần"
@@ -437,7 +557,7 @@
   {
    "id": "cuuchia-ch07-q2-cauHoi",
    "goc": "moi07.q2.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Có mười bốn vạch, bớt đi một tuần thì còn mấy vạch?"
@@ -445,7 +565,7 @@
   {
    "id": "cuuchia-ch07-q2-khen",
    "goc": "moi07.q2.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Còn bảy vạch, là đúng một tuần nữa!"
@@ -453,7 +573,7 @@
   {
    "id": "cuuchia-ch07-q2-goiY",
    "goc": "moi07.q2.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Một tuần là bảy vạch, không phải một vạch đâu."
@@ -461,7 +581,7 @@
   {
    "id": "cuuchia-ch07-q2-lc1",
    "goc": "moi07.q2.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy vạch"
@@ -469,7 +589,7 @@
   {
    "id": "cuuchia-ch07-q2-lc2",
    "goc": "moi07.q2.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười ba vạch"
@@ -477,7 +597,7 @@
   {
    "id": "cuuchia-ch07-q2-lc3",
    "goc": "moi07.q2.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười bốn vạch"
@@ -485,7 +605,7 @@
   {
    "id": "cuuchia-ch07-q3-cauHoi",
    "goc": "moi07.q3.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm mươi sáu chia bảy bằng mấy? 56 : 7 = ?"
@@ -493,7 +613,7 @@
   {
    "id": "cuuchia-ch07-q3-khen",
    "goc": "moi07.q3.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám tuần! Trại này cắm lâu thật."
@@ -501,7 +621,7 @@
   {
    "id": "cuuchia-ch07-q3-goiY",
    "goc": "moi07.q3.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy nhân mấy thì bằng năm mươi sáu?"
@@ -509,7 +629,7 @@
   {
    "id": "cuuchia-ch07-q3-lc1",
    "goc": "moi07.q3.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "8"
@@ -517,7 +637,7 @@
   {
    "id": "cuuchia-ch07-q3-lc2",
    "goc": "moi07.q3.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "7"
@@ -525,7 +645,7 @@
   {
    "id": "cuuchia-ch07-q3-lc3",
    "goc": "moi07.q3.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "49"
@@ -533,7 +653,7 @@
   {
    "id": "cuuchia-ch07-q4-cauHoi",
    "goc": "moi07.q4.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vì sao Bé Dẻo vẫn biết Dẻo đứng mấy ngày?"
@@ -541,7 +661,7 @@
   {
    "id": "cuuchia-ch07-q4-khen",
    "goc": "moi07.q4.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đúng rồi! Mỗi ngày một vạch, không cãi vào đâu được."
@@ -549,7 +669,7 @@
   {
    "id": "cuuchia-ch07-q4-goiY",
    "goc": "moi07.q4.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chữ nhòe hết, nhưng có thứ không sợ nước."
@@ -557,7 +677,7 @@
   {
    "id": "cuuchia-ch07-q4-lc1",
    "goc": "moi07.q4.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Nhờ vạch bút chì mỗi sáng"
@@ -565,7 +685,7 @@
   {
    "id": "cuuchia-ch07-q4-lc2",
    "goc": "moi07.q4.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Nhờ bác gấu kể lại"
@@ -573,7 +693,7 @@
   {
    "id": "cuuchia-ch07-q4-lc3",
    "goc": "moi07.q4.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Nhờ đếm nấm trên đầu"
@@ -581,7 +701,7 @@
   {
    "id": "cuuchia-ch07-ket",
    "goc": "moi07.ket",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sáng ra, dưới dòng ấy có thêm một dòng chữ li ti, không ai nhận là của mình: Vui quá. Ước gì được chơi cùng."

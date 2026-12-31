@@ -1,5 +1,6 @@
 // Chương 2 · Phiên tòa chia đôi.  a: tòa án dưới nhà sàn ôm cây sồi (x -12) · b: sân cát, bập bênh, vũng bùn (x 0) · c: vườn rau của Na (x 12)
 // Dẻo nằm làm cái bàn; bập bênh nghiêng thật theo số dưa hai bên; Vua lún bùn chỉ còn vương miện; hai đĩa dâu; ông Rùa nói mãi mới xong câu chuyện hai con mắt.
+// Trang t6 (29/12): tòa mở cửa lại, chia đôi 2, 4, 16, 18, 20; bé vuốt chẻ dãy hạt dẻ và vuốt tách đàn vịt
 import { TAY_NGHE as T } from '../shared/tay-nghe.js?v=1';
 const A = -12, B = 0, C = 12, V = 'deoem', R2D = 180 / Math.PI;
 const khung = (x, y, z, dist, pitch = 6, yaw = 0, up) => ({ target: [x, y, z], yaw, pitch, dist, fov: 40, ...(up ? { up } : {}) });
@@ -47,10 +48,10 @@ const calls = {
     xoayKhop(a.bones.legA, -58); xoayKhop(a.bones.legB, -58); xoayKhop(a.bones.armA, -104); xoayKhop(a.bones.armB, -104); xoayKhop(a.bones.head, -14, -84, 0); giu(a, { s: [1, 1, 1], r: [90, 0, 0], y: BAN.y }); bong(a, false); run(['put', 'matban', MATBAN, [0, 0, 0], 0]); world.props.matban.reparent(a.wrap); world.props.matban.setPosition(...MATBAN);      // ván nằm trên lưng Dẻo nên đi theo Dẻo
   },
   // Bé Dẻo gõ búa n cái, mỗi cái cái bàn giật nảy lên
-  go(ctx, n = 3, ms = 620, dau = 1) {
+  go(ctx, n = 3, ms = 620, dau = 1, ai = 'deo') {
     const { cast, world, run, now } = ctx, a = cast.actors.bedeo, b = a?.bones?.armB; if (!b) return; T.gan(ctx, 'bua', 'bedeo', 'armB', [-0.022, -0.262, 0.004], [153, 0, 0], 1); a.gian = { tay: 1.06 }; const me = a.__go = {}; let da = 0; if (now) { tra(a); a.gian = null; return; }
     world.tween(n * ms + 260, (k) => { if (a.__go !== me) return; const t = k * (n * ms + 260), i = Math.min(n - 1, Math.floor(t / ms)), u = t >= n * ms ? 1 : t / ms - i, g = u < 0.55 ? -80 - 85 * muot(u / 0.55) : -165 + 85 * Math.min(1, ((u - 0.55) / 0.20)) ** 2; xoayKhop(b, t >= n * ms ? -80 * (1 - muot((t - n * ms) / 260)) : g); if (k >= 1) { tra(a); a.gian = null; }
-      if (u >= 0.74 && da <= i && t < n * ms) { da = i + 1; run(['fx', [MATBAN[0] + 0.045, MATBAN[1] + 0.10, MATBAN[2] - 0.05]]); if (dau) calls.nay(ctx, i === n - 1 ? 0.10 : 0.05); } });
+      if (u >= 0.74 && da <= i && t < n * ms) { da = i + 1; if (!ai) return; run(['fx', [MATBAN[0] + 0.045, MATBAN[1] + 0.10, MATBAN[2] - 0.05]]); if (ai === V) { calls.nayV(ctx, i); return; } calls.batBan(ctx); if (dau) calls.nay(ctx, i === n - 1 && dau === 1 ? 0.10 : 0.05); } });
   },
   catbua({ cast, world }) { const a = cast.actors.bedeo; a.__go = null; tra(a); a.gian = null; world.props.bua.enabled = false; },
   nay({ cast, world, run }, h) { const a = cast.actors.deo, m = world.props.matban, me = a.__nay = {}; world.tween(420, (k) => { if (a.__nay !== me || !a.__laban) return; const y = Math.sin(Math.PI * k) * h, q = Math.sin(Math.PI * k * 2) * 0.07 * (h / 0.1); giu(a, { s: [1 + q, 1 - q, 1 + q], r: [90 + Math.sin(k * 9) * 3 * (1 - k), 0, 0], y: BAN.y + y }); m.setPosition(MATBAN[0], MATBAN[1] + y * 1.6, MATBAN[2]); m.setLocalEulerAngles(0, 0, Math.sin(k * 12) * 5 * (1 - k)); if (k >= 1) { m.setPosition(...MATBAN); m.setLocalEulerAngles(0, 0, 0); } }); if (h > 0.08) run(['emit', 'star', { at: [A + 0.42, 0.62, -1.35] }, { n: 6 }]); },
@@ -140,6 +141,128 @@ const calls = {
 const canhB = (x = B - 0.05, y = 0.86, d = 4.6, p = 9) => khung(x, y, -1.3, d, p);
 const KEO = (i, ben, o) => ({ prop: `d${i}`, to: DICH[i], rot: [0, 0, 0], size: 92, goalSize: 60, snap: 70, pick: [['call', 'nhac', i]], do: [['call', 'tha', i, ben, o]] });
 
+// ═════════════════ TRANG t6 · tòa mở cửa lại: kiến, ốc sên, sóc, vịt xếp hàng đòi chia đôi, rồi tới lượt cái bàn cũng kiện
+const khungR = (x, y, z, ngang, doc, pitch) => ({ ...khung(x, y, z, ngang, pitch), get dist() { return innerWidth < innerHeight ? doc : ngang; } });      // cầm dọc lùi thêm cho đủ bề ngang
+const XH = A + 0.02, ZH = -0.50, BH = 0.13, HAT = day(16, (i) => `e${i}`), RAU = day(4, (i) => `r${i}`), SAO = day(20, (i) => `s${i}`), VIT = day(18, (i) => `v${i}`), THU = ['kt1', 'kt2', 'oA', 'oB', 'sA1', 'sA2', 'sB1', 'sB2', 'vA', 'vB', ...VIT];
+const MAU = { kt1: 'kien', kt2: 'kien', oA: 'oca', oB: 'ocb', sA1: 'soca', sA2: 'soca', sB1: 'socb', sB2: 'socb', vA: 'vita', vB: 'vitb' };
+const VUON = { x0: XH - 0.92, x1: XH + 0.86, z0: -0.56, z1: 0.24 };      // khoảng sân vịt con chạy lẫn lộn
+const oVit = (s, i) => [XH + s * (0.66 + 0.185 * (i % 3)), -0.40 + 0.20 * Math.floor(i / 3)], ben = (S) => (S.ben ||= [[], []]);
+const chiaDu = (S) => { const b = ben(S); for (const k of VIT) if (!b[0].includes(k) && !b[1].includes(k)) (b[0].length < 9 ? b[0] : b[1]).push(k); return b; };
+const xepVit = (S, them = {}) => Object.fromEntries(ben(S).flatMap((b, s) => b.map((k, i) => { const p = oVit(s ? 1 : -1, i); return [k, { x: p[0], z: p[1], yaw: s ? -22 : 22, v: 1.5, ...them }]; })));
+const ME = { vA: { x: XH - 1.40, z: -0.22, yaw: 32, v: 1.4 }, vB: { x: XH + 1.42, z: -0.22, yaw: -32, v: 1.4 } }, OC = { oA: { x: A + 2.02, z: -0.50, yaw: -38, v: 0.028 }, oB: { x: A + 2.44, z: -0.40, yaw: -50, v: 0.028 } };
+const SOC = (che, dx1, dx2) => ({ sA1: { x: XH - dx1, z: ZH, yaw: 90, che, v: 1.5 }, sA2: { x: XH - dx2, z: ZH + 0.05, yaw: 76, che, co: 0.66, v: 1.5 }, sB1: { x: XH + dx1, z: ZH, yaw: -90, che, v: 1.5 }, sB2: { x: XH + dx2, z: ZH + 0.05, yaw: -76, che, co: 0.66, v: 1.5 } });
+const DAN = {      // mỗi thế: con nào ở đâu, đang làm gì; hat, rau, sao: đồ đi kèm
+  hang: () => ({ m: Object.fromEntries([['kt1', 2.55, 1], ['kt2', 2.92, 1], ['sA1', 3.42, 1], ['sA2', 3.74, 0.66], ['sB1', 4.10, 1], ['sB2', 4.42, 0.66], ['vA', 4.86, 1], ...VIT.slice(0, 9).map((k, i) => [k, 5.18 + 0.16 * (i / 2 | 0), 1, i % 2 ? -0.30 : -0.50]), ['vB', 6.18, 1, -0.47], ...VIT.slice(9).map((k, i) => [k, 6.50 + 0.16 * (i / 2 | 0), 1, i % 2 ? -0.38 : -0.56])].map(([k, x, co, z]) => [k, { x: A + x, z: z ?? -0.40, yaw: -72, co, che: 'doi' }])) }),
+  kien: () => ({ m: { kt1: { x: A - 0.17, z: -1.27, yaw: 42, co: 0.42, che: 'ban' }, kt2: { x: A + 0.08, z: -1.27, yaw: -42, co: 0.42, che: 'ban' } }, vung: 1 }),
+  oc: (ctx) => ({ m: Object.fromEntries(Object.entries(OC).map(([k, p]) => [k, { ...p, tu: [p.x + 0.24, p.z] }])), rau: 'doi' }),
+  rau: () => ({ m: OC, rau: 'chia' }), heo: () => ({ m: OC, rau: 'heo' }),
+  soc: () => ({ m: { ...OC, ...SOC('keo', 7.5 * BH + 0.20, 7.5 * BH + 0.44) }, rau: 'heo', hat: { keo: 1 } }),
+  om: () => ({ m: { ...OC, ...SOC('om', 0.092, 0.31) }, rau: 'heo', hat: { ho: 0.46 } }),
+  vit: (ctx, S) => ({ m: { ...OC, ...Object.fromEntries(Object.entries(SOC('di', 4.5, 4.8)).map(([k, p]) => [k, { ...p, z: 0.42, yaw: -p.yaw, ra: 1, v: 1.9 }])), vA: { ...ME.vA, tu: [A + 3.7, 0.30], v: 2.6 }, vB: { ...ME.vB, tu: [A + 3.3, 0.10], v: 1.6 }, ...Object.fromEntries(VIT.map((k, i) => [k, { che: 'chay', x: VUON.x0 + (VUON.x1 - VUON.x0) * ((i * 0.618) % 1), z: VUON.z0 + (VUON.z1 - VUON.z0) * ((i * 0.377 + 0.1) % 1), yaw: i * 47, tu: [A + 3.4 + 0.13 * i, 0.12 + 0.13 * (i % 3)], v: 1.5 + 0.1 * (i % 4) }])) }, rau: 'heo', hat: { ho: 0.46, ra: 1 } }),
+  chin: (ctx, S) => { chiaDu(S); return { m: { ...OC, ...ME, ...xepVit(S) }, rau: 'heo' }; },
+  theo: (ctx, S) => { chiaDu(S); return { m: { ...OC, ...ME, ...xepVit(S), [ben(S)[1][0]]: { che: 'theo', x: XH + 0.66, z: -0.40, yaw: -90, v: 0.62 } }, rau: 'heo' }; },
+  sao: (ctx, S) => { chiaDu(S); const lon = ben(S)[1][0], di = xepVit(S), f = {}; for (const [k, p] of Object.entries(di)) { const s = p.x < XH ? -1 : 1; f[k] = { x: XH + s * 4.6, z: 0.36, yaw: s * 90, ra: 1, v: 1.25, cho: 0.35 + Math.abs(p.x - XH) * -0.2 + 0.05 }; } f.vA = { x: XH - 4.6, z: 0.30, yaw: -90, ra: 1, v: 1.35 }; f.vB = { x: XH + 4.6, z: 0.30, yaw: 90, ra: 1, v: 1.35 }; f[lon] = { che: 'theo', x: A + 0.52, z: -0.72, yaw: 60, v: 0.8 }; return { m: { ...OC, ...f }, rau: 'heo', sao: { n: 20 } }; },
+  tach: (ctx, S) => { chiaDu(S); return { m: { ...OC, [ben(S)[1][0]]: { che: 'theo', x: A + 0.52, z: -0.72, yaw: 60, v: 0.8 } }, rau: 'heo', sao: { n: 20, tach: 1 } }; },
+  vua: (ctx, S) => { chiaDu(S); return { m: { ...OC, [ben(S)[1][0]]: { che: 'ban', x: A - 0.29, z: -1.35, yaw: 24, v: 1.6 } }, rau: 'heo', sao: { n: 20, tach: 1, bo: 1, vua: 1, con: ctx.now ? 0 : 10 } }; },
+  het: (ctx, S) => { chiaDu(S); return { m: { ...OC, [ben(S)[1][0]]: { che: 'theo', x: A + 0.52, z: -0.72, yaw: 20, v: 0.8 } }, rau: 'heo' }; },
+  toi: () => ({ m: {} }),
+};
+const BUNG = { d: [0, 0.02, 0.085], co: 0.80 };
+const spr = (o, k, dich, dt, c = 70, d = 11) => { const v = `v_${k}`; o[v] = (o[v] || 0) + ((dich - (o[k] || 0)) * c - (o[v] || 0) * d) * dt; o[k] = (o[k] || 0) + o[v] * dt; return o[k]; };
+let NGU = null;      // world, run của lần gọi gần nhất: hai trò vuốt dùng
+// vệt sao lấp lánh chạy theo ngón tay: điểm trên màn hình đưa về mặt phẳng đứng của dãy hạt
+const vetSao = (sx, sy) => { const c = pc.Application.getApplication().root.findByName('MainCamera').camera, r = pc.Application.getApplication().graphicsDevice.canvas.getBoundingClientRect(), a = c.screenToWorld(sx - r.left, sy - r.top, c.nearClip), b = c.screenToWorld(sx - r.left, sy - r.top, 20), k = (ZH + 0.12 - a.z) / (b.z - a.z); NGU?.run(['emit', 'sparkle', { at: [a.x + (b.x - a.x) * k, Math.max(0.03, a.y + (b.y - a.y) * k), ZH + 0.12] }, { n: 3 }]); };
+const loiNhac = (t) => { const h = document.querySelector('.kb-panel:not([data-k=done]) .sort-prompt'); if (h) h.textContent = t; };
+const manHinh = (x, y, z) => { const c = pc.Application.getApplication().root.findByName('MainCamera').camera, s = new pc.Vec3(), r = pc.Application.getApplication().graphicsDevice.canvas.getBoundingClientRect(); c.worldToScreen(new pc.Vec3(x, y, z), s); return [s.x + r.left, s.y + r.top]; };
+// trò 1: bé vuốt một đường xuống qua dãy hạt dẻ, đứt đúng chỗ ngón tay đi qua. Chưa đều thì hai nửa tách ra cho bé thấy lệch, rồi chụm lại
+function batVuotChe(pad) {
+  if (pad.dataset.che) return; pad.dataset.che = 1; const shell = document.getElementById('app-shell'); let on = null, ngang = 0, ban = false, truot = 0;
+  const X = (j) => manHinh(XH + (j - 7.5) * BH, 0.10, ZH), nghi = () => { on = null; };
+  const xong = () => { if (ban) return; ban = true; nghi(); loiNhac('🌰 Bên 8, bên 8: thật đều!'); document.querySelector('.kb-help')?.click(); };
+  const chem = (sx) => { let i = 0; for (let j = 0; j < 16; j++) if (X(j)[0] < sx) i++; const buoc = Math.abs(X(8)[0] - X(7)[0]), giua = (X(7)[0] + X(8)[0]) / 2; if (Math.abs(sx - giua) < Math.max(buoc * 0.62, 13)) { xong(); return; } if (i < 1 || i > 15 || !NGU) return; nghi(); ban = true; truot++; NGU.run(['call', 'che', i, 'sai']); loiNhac(`🌰 Bên ${i}, bên ${16 - i}: chưa đều! Vuốt lại nhé`); setTimeout(() => { ban = false; if (truot > 1) NGU.run(['call', 'che', 0, 'goi']); if (ngang > pad.offsetWidth * 3) xong(); }, 1900); };
+  const nghe = (e) => {
+    if (!pad.isConnected) { for (const k of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) shell.removeEventListener(k, nghe, true); nghi(); return; } if (e.target !== pad) return; e.stopPropagation(); e.stopImmediatePropagation(); 
+    if (e.type === 'pointerdown') { if (ban) return; on = { x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, cat: null }; try { pad.setPointerCapture(e.pointerId); } catch (_) { /* tay giả */ } return; }
+    if (e.type !== 'pointermove') { nghi(); return; } const x = e.clientX, y = e.clientY; if (e.buttons || on) ngang += Math.abs(e.movementX || (on ? x - on.lx : 0)); if (!on || ban) return;
+    const hy = X(7.5)[1]; if ((on.ly - hy) * (y - hy) <= 0 && on.ly !== y) on.cat = on.lx + (x - on.lx) * (hy - on.ly) / (y - on.ly); on.lx = x; on.ly = y; const dx = x - on.x, dy = y - on.y, L = Math.hypot(dx, dy); if (L > 8 && Math.hypot(x - (on.vx ?? on.x), y - (on.vy ?? on.y)) > 9) { on.vx = x; on.vy = y; vetSao(x, y); }
+    if (on.cat !== null && Math.abs(dy) > 48 && Math.abs(dy) > Math.abs(dx) * 0.9 && Math.abs(y - hy) > 20) chem(on.cat); else if (ngang > pad.offsetWidth * 3) xong();
+  };
+  for (const k of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) shell.addEventListener(k, nghe, true);
+}
+// trò 2: mỗi vuốt sang bên nào thì ba chú vịt gần bên ấy chạy về mẹ bên ấy; mẹ nào đủ chín thì vịt quay sang mẹ kia
+let huongTay = 0; function batVuotVit(pad) { if (pad.dataset.vit) return; pad.dataset.vit = 1; huongTay = 0; let lx = null; pad.parentNode.addEventListener('pointermove', (e) => { if (e.target !== pad) return; if (lx !== null && Math.abs(e.clientX - lx) > 0.5) huongTay = Math.sign(e.clientX - lx); lx = e.clientX; }, true); }
+
+Object.assign(calls, {
+  // dọn hết đồ và dáng của trang t6 (gọi ở đầu mọi trang)
+  don(ctx) { const S = ctx.world.__dan; if (S) { S.tok = null; ctx.world.__dan = null; } for (const k of [...THU, ...HAT, ...RAU, ...SAO, 'm1', 'm2', 'hu', 'bung']) if (ctx.world.props[k]) { ctx.world.props[k].enabled = false; } calls.banV(ctx, 0); },
+  // cả đàn sang thế khác
+  dan(ctx, kieu) {
+    const { world, now, cast, run } = ctx, P = world.props, S = world.__dan ||= { m: {}, st: {}, gio: 0, ho: 0, out: 0 }, D_ = DAN[kieu](ctx, S); NGU = { world, run }; if (kieu === 'vit' && !now) S.ben = [[], []]; if (kieu === 'vit' && now) S.ben = [[], []];
+    for (const k of THU) { const p = D_.m[k]; if (!p || (now && p.ra)) { delete S.m[k]; P[k].enabled = false; continue; } let q = S.m[k]; if (!q || now) { const t = now ? null : p.tu; q = S.m[k] = { x: t ? t[0] : p.x, z: t ? t[1] : p.z, yaw: t ? Math.atan2(p.x - t[0], p.z - t[1]) * R2D : p.yaw, y: null, pha: (THU.indexOf(k) * 1.7) % 6.28 }; } Object.assign(q, { tx: p.x, tz: p.z, ty: p.yaw, v: p.v || 1, che: p.che || '', co: p.co || 1, ra: p.ra, cho: p.cho || 0, d0: Math.max(0.01, Math.hypot(p.x - q.x, p.z - q.z)), vong: q.che === 'keo' && p.che === 'om' ? 0.26 : 0 }); }
+    const hatCu = S.hat; S.hat = D_.hat || null; if (S.hat && !hatCu) Object.assign(S, { ho: S.hat.ho || 0, hoT: S.hat.ho || 0, hoP: S.hat.ho || 0, v_ho: 0, v_hoP: 0, cat: 8, out: 0 }); if (S.hat) { S.cat = 8; S.hoT = S.hat.ho || 0; if (now) { S.ho = S.hoP = S.hoT; S.v_ho = S.v_hoP = 0; S.out = 0; } if (S.hat.ra && now) S.hat = null; }
+    S.goi = 0; S.rau = D_.rau || null; if (S.rau !== S.rauCu) { S.rauT = now || (S.rau === 'heo' && S.rauCu !== 'chia') ? 9 : 0; S.rauCu = S.rau; } if (now) S.rauT = 9; S.vung = D_.vung || 0; if (S.vung) S.vungT = now ? 9 : 0;
+    const saoCu = S.sao; S.sao = D_.sao || null; if (S.sao) S.saoT = saoCu || now ? 99 : 0;
+    if (S.tok && !now) return; const me = S.tok = {}, q = new pc.Quat(), q2 = new pc.Quat(); let t1 = 0;
+    const san = (x, z) => world.heightFn(x, z), nut = (e, t) => { for (const [n, on] of [['tuoi', !t], ['heo', t]]) { const c = e.findByName(n); if (c) c.enabled = on; } };
+    const buoc = (dt) => {
+      const t = S.gio += dt, mb = P.matban.getPosition(), yb = mb.y + 0.032; let keo = 0;
+      if (S.hat) {      // dãy hạt dẻ: khoảng hở đi theo lò xo, hai nửa cùng một nhịp nên lúc nào cũng tách đều
+        if (S.hat.keo) keo = Math.sin(t * 2.5) * 0.085 + Math.sin(t * 15) * 0.012; if (S.dung) keo = 0; S.keo = (S.keo || 0) + (keo - (S.keo || 0)) * Math.min(1, dt * 9); if (!S.hat.keo) S.keo *= 1 - Math.min(1, dt * 9); spr(S, 'ho', S.hoT, dt, 60, 9); if (S.hat.ra) S.out += dt * 1.9;
+        for (let j = 0; j < 16; j++) { const e = P[HAT[j]], s = j < S.cat ? -1 : 1, r = S.hat.ra ? S.out : 0, x = XH + (j - 7.5) * BH + s * (S.ho + r) + S.keo, z = ZH + Math.min(0.92, r * 1.3), b = S.nay ? Math.max(0, t - S.nay - Math.abs(j - S.cat + 0.5) * 0.045) : 9, h = b < 0.36 ? Math.sin(Math.PI * b / 0.36) * 0.11 : 0, g = S.goi && (j === 7 || j === 8) ? Math.abs(Math.sin(t * 5)) * 0.06 : 0; e.enabled = Math.abs(x - XH) < 4.6; e.setPosition(x, san(x, z) + 0.050 + h + g, z); q.setFromEulerAngles(0, 0, -s * r * 900 - S.keo * 220 + Math.sin(t * 9 + j) * (S.hat.keo ? 3 : 0)); q2.setFromEulerAngles(0, (j * 53) % 80 - 40, 0); e.setRotation(q.clone().mul(q2)); }
+      } else for (const k of HAT) P[k].enabled = false;
+      const chay = Object.entries(S.m).filter(([, a]) => a.che === 'chay');
+      for (const [k, a] of Object.entries(S.m)) {
+        const e = P[k], loai = k[0] === 'v' ? (k === 'vA' || k === 'vB' ? 'me' : 'vit') : k[0]; let di = 0, roll = 0, pit = 0, nhac = 0, sx = 1, sy = 1, sz = 1; if (a.cho > 0) { a.cho -= dt; }
+        if (a.che === 'keo') { a.tx = a.x = XH + Math.sign(a.x - XH || 1) * (7.5 * BH + (k.endsWith('2') ? 0.42 : 0.185) + S.ho) + S.keo; a.z = a.tz; const f = Math.sign(a.x - XH), k2 = Math.cos(t * 2.5) * f; pit = -13 - 9 * k2; nhac = Math.abs(Math.sin(t * 9 + a.pha)) * 0.012; }
+        else if (a.che === 'theo') { const V_ = cast.actors[V], d = Math.hypot(V_.curX - a.x, V_.curZ - a.z); if (d > 0.40 && a.cho <= 0) { a.tx = V_.curX + (a.x - V_.curX) / d * 0.36; a.tz = V_.curZ + (a.z - V_.curZ) / d * 0.36; } a.ty = Math.atan2(V_.curX - a.x, V_.curZ - a.z) * R2D; if (d < 0.45) roll = Math.max(0, Math.sin(t * 1.9)) * 14; }
+        else if (a.che === 'chay') { a.het = (a.het ?? (a.pha % 1)) - dt; if (a.het < 0 || Math.hypot(a.tx - a.x, a.tz - a.z) < 0.06) { const i = VIT.indexOf(k), n = a.n = (a.n || 0) + 1; a.tx = VUON.x0 + (VUON.x1 - VUON.x0) * ((i * 0.618 + n * 0.447) % 1); a.tz = VUON.z0 + (VUON.z1 - VUON.z0) * ((i * 0.377 + n * 0.713) % 1); a.het = 0.9 + ((i * 7 + n * 3) % 5) * 0.18; } for (const [, b] of chay) { if (b === a) continue; const dx = a.x - b.x, dz = a.z - b.z, d = Math.hypot(dx, dz) || 0.01; if (d < 0.135) { const f = (0.135 - d) * Math.min(1, dt * 12); a.x += dx / d * f; a.z += dz / d * f; } } }
+        const dx = a.tx - a.x, dz = a.tz - a.z, d = Math.hypot(dx, dz), v = a.cho > 0 ? 0 : a.v * (a.che === 'chay' ? 0.62 : 1); if (d > 0.004 && v) { const b = Math.min(d, v * dt); a.x += dx / d * b; a.z += dz / d * b; di = d > 0.02 ? 1 : 0; }
+        const vz = a.vong ? Math.sin(Math.PI * Math.min(1, d / a.d0)) * a.vong : 0; if (d <= 0.02 && a.ra) { delete S.m[k]; e.enabled = false; continue; } let g = di && loai !== 'o' ? Math.atan2(dx, dz) * R2D : a.ty, y = ((g - a.yaw + 540) % 360) - 180; a.yaw += y * Math.min(1, dt * (loai === 'k' ? 6 : 9));
+        if (loai === 's') { if (di) { nhac = Math.abs(Math.sin(t * 9 + a.pha)) * 0.085; pit = 10; } else if (a.che === 'om') { if (k.endsWith('1')) { pit = 11; roll = Math.sin(t * 2.6) * 5; sy = 1 + Math.sin(t * 5.2) * 0.02; } else { nhac = Math.abs(Math.sin(t * 6 + a.pha)) * 0.10; roll = Math.sin(t * 6) * 6; } } else if (a.che !== 'keo') { sy = 1 + Math.sin(t * 5 + a.pha) * 0.025; } }
+        else if (loai === 'vit' || loai === 'me') { const f = loai === 'me' ? 11 : 19; if (di) { roll = Math.sin(t * f + a.pha) * 10; nhac = Math.abs(Math.sin(t * f + a.pha)) * (loai === 'me' ? 0.012 : 0.016); } else { nhac = Math.max(0, Math.sin(t * 3.1 + a.pha * 2)) ** 8 * 0.05; if (a.che === 'doi') roll += Math.sin(t * 2 + a.pha) * 5; } }
+        else if (loai === 'o') { const u = Math.sin(t * 2.4 + a.pha); sz = 1 + u * (di ? 0.10 : 0.025); sy = 1 - u * (di ? 0.055 : 0.02); if (di) pit = 6; else if (S.rau === 'heo' || S.rau === 'chia') pit = Math.max(0, Math.sin(t * 6 + a.pha)) * 8; }
+        else if (loai === 'k') { nhac = a.che === 'ban' ? 0 : Math.abs(Math.sin(t * 4 + a.pha)) * 0.02; roll = Math.sin(t * 5 + a.pha) * 4; }
+        let y0; if (a.che === 'ban') { const b = S.bat ? t - S.bat : 9; y0 = (loai === 'vit' && di ? san(a.x, a.z) + (yb - san(a.x, a.z)) * (1 - Math.min(1, d / a.d0)) + Math.sin(Math.PI * Math.min(1, d / a.d0)) * 0.34 : yb) + (b < 0.42 ? Math.sin(Math.PI * b / 0.42) * 0.12 : 0); if (b < 0.42) roll += Math.sin(b * 30) * 14; } else { const s = san(a.x, a.z + vz); y0 = a.y = a.y == null ? s : a.y + (s - a.y) * Math.min(1, dt * 14); }
+        e.enabled = true; e.__touched = true; e.setPosition(a.x, y0 + nhac, a.z + vz); q.setFromEulerAngles(0, a.yaw, 0); q2.setFromEulerAngles(pit, 0, roll); e.setRotation(q.clone().mul(q2)); e.setLocalScale(a.co * sx, a.co * sy, a.co * sz);
+      }
+      S.vungT = (S.vungT || 0) + dt; for (const [i, k] of ['m1', 'm2'].entries()) { const e = P[k], a = S.m[`kt${i + 1}`]; e.enabled = Boolean(S.vung && a); if (!e.enabled) continue; const f = muot(Math.max(0, Math.min(1, (S.vungT - 2.1 - i * 0.55) / 0.55))), c = P[`kt${i + 1}`].getPosition(), s = 1.6, x0 = A - 0.067 + i * 0.045; e.setPosition(x0 + (c.x - x0) * f, yb + (c.y + 0.115 - yb) * f + Math.sin(Math.PI * f) * 0.05, -1.27 + (c.z + 0.012 + 1.27) * f); e.setLocalEulerAngles(0, 0, f * 90 * (i ? -1 : 1)); e.setLocalScale(s, s, s); }
+      S.rauT = (S.rauT || 0) + dt; for (const [i, k] of RAU.entries()) {      // bốn lá đội chồng chất trên vỏ chị ốc đi trước, rồi mỗi chị hai lá
+        const e = P[k], a = S.m.oA, b = S.m.oB; e.enabled = Boolean(S.rau && a); if (!e.enabled) continue; const c = P.oA.getPosition(), ra = a.yaw / R2D, cx = c.x - Math.sin(ra) * 0.035, cz = c.z - Math.cos(ra) * 0.035, lac = Math.sin(t * 2.4 + i * 0.5) * 0.007 * i, T0 = [cx + lac, c.y + 0.200 + i * 0.036, cz], o = i % 2 ? b : a, h = o.yaw / R2D, m = i < 2 ? -1 : 1, T1 = [o.tx + Math.sin(h) * 0.225 + Math.cos(h) * m * 0.072, 0, o.tz + Math.cos(h) * 0.225 - Math.sin(h) * m * 0.072]; T1[1] = san(T1[0], T1[2]) + 0.004;
+        const f = S.rau === 'doi' ? 0 : muot(Math.max(0, Math.min(1, (S.rau === 'heo' ? S.rauT + 9 : S.rauT - 0.3 - (3 - i) * 0.28) / 0.6))); e.setPosition(T0[0] + (T1[0] - T0[0]) * f, T0[1] + (T1[1] - T0[1]) * f + Math.sin(Math.PI * f) * 0.16, T0[2] + (T1[2] - T0[2]) * f); e.setLocalEulerAngles(0, a.yaw + (i * 47 - 60) * (1 - f) + (o.yaw - a.yaw + m * 14) * f, Math.sin(t * 2.4 + i) * 5 * (1 - f)); e.setLocalScale(1.05, 1.05, 1.05); nut(e, S.rau === 'heo' && S.rauT > i * 0.12);
+      }
+      S.saoT = (S.saoT || 0) + dt; for (let i = 0; i < 20; i++) {      // hai mươi tiếng cốc: hai vòng cung mười ngôi sao quanh đầu tòa; vòng ngoài bay sang Vua
+        const e = P[SAO[i]], o = S.sao, w = S.st[i] ||= { s: 0 }, ngoai = i >= 10, j = i % 10; let on = o && (!ngoai || o.con === undefined || j < o.con) && !(o.bo && !ngoai) && S.saoT > (ngoai ? 0.09 * (j + 10) : 0.09 * j) ? 1 : 0; const g = (18 + 16 * j) / R2D; let c = [A + 0.0, 0.60, -1.70], R_ = ngoai ? 0.635 : 0.475;
+        if (o?.tach && ngoai && !o.vua) { const v_ = cast.actors[V]; c = [v_.curX, san(v_.curX, v_.curZ) + 0.40, v_.curZ - 0.04]; R_ = 0.40; } if (o?.vua) R_ = 0.52; const T0 = [c[0] - Math.cos(g) * R_, c[1] + Math.sin(g) * R_ * 0.94 + Math.sin(t * 3 + j) * 0.008, c[2]]; if (w.s < 0.02 || now === 'x') { w.x = T0[0]; w.y = T0[1]; w.z = T0[2]; if (on && !now && S.saoT < 5) run(['emit', 'sparkle', { at: T0 }, { n: 2 }]); } const f = Math.min(1, dt * 4.5); w.x += (T0[0] - w.x) * f; w.y += (T0[1] - w.y) * f; w.z += (T0[2] - w.z) * f; spr(w, 's', on, dt, 160, 14); if (!on && w.s < 0.02) { w.s = 0; w.v_s = 0; } e.enabled = w.s > 0.02; if (e.enabled) { e.setPosition(w.x, w.y, w.z); e.setLocalEulerAngles(0, Math.sin(t * 2 + i) * 16, (j - 4.5) * -9); const s = Math.max(0.02, w.s); e.setLocalScale(s, s, s); }
+      }
+    };
+    if (now) { for (const w of Object.values(S.st)) w.s = 0; for (let i = 0; i < 40; i++) buoc(0.03); if (['chay'].includes(S.m.v1?.che)) { /* đang chạy */ } } world.tween(3e6, (k) => { if (S.tok !== me) return; const t = k * 3000, dt = Math.min(0.05, t - t1); t1 = t; if (dt > 0) buoc(dt); });
+  },
+  // chẻ dãy hạt dẻ sau hạt thứ i. kiểu: 'sai' = lệch, tách ra cho bé thấy rồi chụm lại; 'goi' = hai hạt giữa nhún gọi; bỏ trống = đúng giữa
+  che({ world, run, later, now }, i, kieu) {
+    const S = world.__dan; if (!S?.hat) return; if (kieu === 'goi') { S.goi = 1; return; } S.goi = 0; S.dung = 1; S.cat = i; S.nay = S.gio; if (now) { S.hoT = S.ho = 0.46; return; } const x = XH + (i - 8) * BH; run(['fx', [x, 0.16, ZH + 0.04]]);
+    if (kieu === 'sai') { S.hoT = 0.17; later(1450, () => { if (world.__dan === S && S.hat && S.cat === i) S.hoT = 0; }); later(1850, () => { S.dung = 0; }); return; }
+    S.hoT = 0.46; run(['emit', 'star', { at: [x, 0.16, ZH] }, { n: 12 }]); later(700, () => { S.nay = S.gio; });
+  },
+  // ba chú vịt chạy về một mẹ
+  dua3({ world, run }, huong) {
+    const S = world.__dan; if (!S) return; const b = ben(S); let s = huong > 0 ? 1 : 0; if (huong && b[s].length >= 9) { run(['emit', 'notes', { at: s ? 'vB' : 'vA', d: [0, 0.4, 0] }, { n: 2 }]); s = 1 - s; } if (!huong) s = b[0].length > b[1].length ? 1 : 0; if (b[s].length >= 9) s = 1 - s;
+    const f = VIT.filter((k) => !b[0].includes(k) && !b[1].includes(k)).sort((p, q) => (S.m[q].x - S.m[p].x) * (s ? 1 : -1)).slice(0, 3); for (const k of f) { const p = oVit(s ? 1 : -1, b[s].length); b[s].push(k); Object.assign(S.m[k], { che: '', tx: p[0], tz: p[1], ty: s ? -22 : 22, v: 1.7, d0: 1 }); } loiNhac(`🐥 Mẹ xanh ${b[0].length} con · mẹ hồng ${b[1].length} con`);
+  },
+  batBan({ world }) { const S = world.__dan; if (S) S.bat = S.gio; },
+  // Vua làm bàn: chân tay dài ngoẵng chống xuống, đầu ngẩng nhìn bé, ván đặt trên lưng
+  banV(ctx, on = 1) {
+    const { cast, run, world, now } = ctx, a = cast.actors[V]; if (!a) return; if (!on) { if (!a.__laban) return; a.__laban = 0; tra(a); a.gian = null; a.__gian = { tay: 1, chan: 1, lai: 1 }; a.__dang = a.__dangNow = null; bong(a, true); return; }
+    if (!a.__laban) { a.__laban = 1; } a.__lac = null; a.__hop = null; cast.setActorImmediate(V, { x: BAN.x + 0.20, z: BAN.z, yaw: 90, pose: 'idle', ignoreCollisions: true }); a.gian = { tay: 1.95, chan: 2.55 }; a.__gian = { tay: 1.95, chan: 2.55, lai: 1 };
+    xoayKhop(a.bones.legA, -58); xoayKhop(a.bones.legB, -58); xoayKhop(a.bones.armA, -104); xoayKhop(a.bones.armB, -104); const h = a.bones.head, g = xuongGoc(h), r = new pc.Quat().setFromEulerAngles(0, 90, 0).mul(new pc.Quat().setFromEulerAngles(90, 0, 0)).invert(); h.bq = r.mul(new pc.Quat().setFromEulerAngles(4, 24, 0)).mul(g);
+    giu(a, { s: [1, 1, 1], r: [90, 0, 0], y: BAN.y }); bong(a, false); world.props.matban.__anim = null; run(['put', 'matban', MATBAN, [0, 0, 0], 0]); world.props.matban.reparent(a.wrap); world.props.matban.setPosition(...MATBAN); T.doi(ctx, 'vuongmien', V, {}); const v = world.props.vuongmien; v.__lp = v.getLocalPosition().clone();
+  },
+  // một tiếng cốc: Vua giật nảy, vương miện bật tung lên rồi rơi đúng đầu, một ngôi sao nổ
+  nayV({ cast, world, run }, i) {
+    const a = cast.actors[V], m = world.props.matban, c = world.props.vuongmien, me = a.__nay = {}, S = world.__dan; if (S) { S.bat = S.gio; if (S.sao) S.sao.con = Math.max(0, 9 - i); } run(['pose', V, i % 2 ? 'gasp' : 'cheer']); const w = S?.st[19 - i]; if (w) run(['emit', 'star', { at: [w.x, w.y, w.z] }, { n: 5 }]);
+    world.tween(440, (k) => { if (a.__nay !== me || !a.__laban) return; const y = Math.sin(Math.PI * k) * 0.05, q = Math.sin(Math.PI * k * 2) * 0.09; giu(a, { s: [1 + q, 1 - q, 1 + q], r: [90 + Math.sin(k * 9) * 3 * (1 - k), 0, 0], y: BAN.y + y }); m.setPosition(MATBAN[0], MATBAN[1] + y * 1.6, MATBAN[2]); m.setLocalEulerAngles(0, 0, Math.sin(k * 12) * 5 * (1 - k)); c.setLocalPosition(c.__lp); const p = c.getPosition(); c.setPosition(p.x, p.y + Math.sin(Math.PI * k) * 0.21, p.z); c.setLocalEulerAngles(0, k * 360, Math.sin(Math.PI * k) * 16); if (k >= 1) { m.setPosition(...MATBAN); m.setLocalEulerAngles(0, 0, 0); c.setLocalPosition(c.__lp); c.setLocalEulerAngles(0, 0, 0); } });
+  },
+});
+
 export const CHAPTER_SCRIPT = {
   n: 2, id: 'cuuchia-ch02', v: 1, away: ['sao'], icon: '⚖️', calls,
   cast: ['na', 'ongrua'],
@@ -155,6 +278,8 @@ export const CHAPTER_SCRIPT = {
     ro: { zone: 'c', at: [C + 3.5, 0.3, -1.5], hidden: true, hold: { socket: 'FRONT', offset: [0, -0.13, 0.25] } }, diaA: { model: 'diadau', zone: 'c', at: DIA[1] }, diaB: { model: 'diadau', zone: 'c', at: DIA[0] },
     ...Object.fromEntries(DAU.map((k) => [k, { model: 'dauqua', zone: 'c', at: MAM, hidden: true }])),
     so2: { zone: 'c', at: [C + 1.6, 0.6, -2.2], hidden: true, hold: { socket: 'FRONT', offset: [0, -0.01, 0.19], euler: [-14, 0, 0] } },
+    ...Object.fromEntries(Object.entries({ ...MAU, ...Object.fromEntries([...VIT.map((k) => [k, 'vitcon']), ...HAT.map((k) => [k, 'hatde']), ...RAU.map((k) => [k, 'rau']), ...SAO.map((k) => [k, 'sao']), ['m1', 'vung'], ['m2', 'vung']]) }).map(([k, model]) => [k, { model, at: [A + 3, 0.05, -0.4], hidden: true }])),
+    hu: { at: [A + 1, 0.4, -0.8], hidden: true, hold: { socket: 'FRONT', offset: [0, -0.10, 0.17] } }, bung: { at: [A, 0.5, -1.4], hidden: true },
   },
   dress: [],
   moods: { toi: { tint: [0.74, 0.80, 1.0], sun: '#d8e0ff', k: 1.25, dir: [-4, 7.4, 8.6], ambient: [0.25, 0.27, 0.40], clear: [0.36, 0.42, 0.72], exposure: 1.16, fog: '#8c9ccc', glow: 0.95, sky: ['#2c4690', '#3c5cac', '#5676c2', '#8094d2', '#a4b0de'], cloud: ['#aebce6', '#5a70b0', 0.6], stars: 1, orb: 1 } },
@@ -163,7 +288,7 @@ export const CHAPTER_SCRIPT = {
     { zone: 'a', light: 'morning', title: 'Tòa án gốc sồi',
       camera: { target: [A + 0.15, 1.30, -1.4], yaw: 0, pitch: 4, dist: 5.9, fov: 41 }, close: { target: [A + 0.2, 0.86, -1.4], yaw: 0, pitch: 7, dist: 3.9, fov: 41 },
       startActors: { na: { x: A - 2.72, z: -0.92, yaw: 40 }, com: { x: A - 1.62, z: -0.72, yaw: 40 }, deo: { x: BAN.x, z: BAN.z, yaw: 90 }, bedeo: { x: DEN[0], z: DEN[1], yaw: 0 }, deoem: { x: A + 1.0, z: -1.0, yaw: -10 }, ongrua: { x: A + 2.95, z: -1.28, yaw: -25 } },
-      setup: [['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'ban', 1], DOI, ['call', 'toc'], ['call', 'chim', 'dau'], ['show', 'bua'], ...chiaO()],
+      setup: [['call', 'don'], ['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'ban', 1], DOI, ['call', 'toc'], ['call', 'chim', 'dau'], ['show', 'bua'], ...chiaO()],
       cham: [],
       beats: [
         { goc: 't1.l1', do: [['call', 'ban', 1], ['call', 'toc'], DOI, ...chiaO(), im('bedeo', [A, 2]), ...sau(500, ['focus', khung(A + 0.10, 0.58, -1.5, 2.0, 8)]), ...sau(1500, ['call', 'go', 3, 700]), ...sau(3350, ['pose', 'deo', 'gasp']), ...sau(4500, ['pose', 'deo', 'idle', undefined, true])] },
@@ -186,7 +311,7 @@ export const CHAPTER_SCRIPT = {
       camera: { target: [B - 0.1, 1.16, -1.4], yaw: 0, pitch: 5, dist: 5.8, fov: 41 }, close: canhB(),
       leave: [['call', 'ban', 0], ['call', 'catbua'], ['call', 'chim', 0]],
       startActors: { com: { x: B - 2.72, z: -0.92, yaw: 40 }, deo: { x: B - 1.62, z: -0.62, yaw: 25 }, na: { x: B - 0.10, z: -2.14, yaw: 10 }, deoem: { x: B + 0.42, z: -0.42, yaw: 5 }, bedeo: { x: B + 2.92, z: -1.02, yaw: -30 } },
-      setup: [['call', 'ban', 0], ['call', 'may', 0], ['call', 'choang', 0, 0], ['call', 'lam', 0], ['call', 'tai', 0], ['call', 'chim', 0], ['call', 'catbua'], ['call', 'xuong'], DOI, ['call', 'toc'], ['call', 'bb', { moi: 1, dat: 'xe', khoa: 0 }]],
+      setup: [['call', 'don'], ['call', 'ban', 0], ['call', 'may', 0], ['call', 'choang', 0, 0], ['call', 'lam', 0], ['call', 'tai', 0], ['call', 'chim', 0], ['call', 'catbua'], ['call', 'xuong'], DOI, ['call', 'toc'], ['call', 'bb', { moi: 1, dat: 'xe', khoa: 0 }]],
       cham: [],
       beats: [
         { goc: 't2.l1', do: [['call', 'bb', { khoa: 0, dat: 'chia', mau: 420 }], noi('na', [B + 0.3, 2], 'pointAt'), im('com', [B - 0.4, 0.4]), ...sau(4300, ['call', 'bb', { ngoi: 1 }], noi('na', [B, 2], 'cheer'))] },
@@ -205,7 +330,7 @@ export const CHAPTER_SCRIPT = {
     { zone: 'b', light: 'day', title: 'Vua lún tới cổ', travelMs: 2400,
       camera: { target: [B + 0.1, 1.08, -1.4], yaw: 0, pitch: 6, dist: 5.3, fov: 41 }, close: canhB(),
       startActors: { com: { x: B - 2.72, z: -0.92, yaw: 40 }, deo: { x: B - 1.62, z: -0.62, yaw: 25 }, na: { x: B - 0.10, z: -2.14, yaw: 10 }, deoem: { x: B + 0.42, z: -0.42, yaw: 5 }, bedeo: { x: B + 2.92, z: -1.02, yaw: -30 } },
-      setup: [['hide', 'sc'], ['call', 'aosc', 0], ['call', 'lam', 0], DOI, ['call', 'toc'], ['call', 'tai', 0], ['call', 'bb', { dat: 'bon', ngoi: 1, khoa: null, muc: 90, lun: 0, cham: 1, bong: 0 }], ['call', 'chim', 'trung']],
+      setup: [['call', 'don'], ['hide', 'sc'], ['call', 'aosc', 0], ['call', 'lam', 0], DOI, ['call', 'toc'], ['call', 'tai', 0], ['call', 'bb', { dat: 'bon', ngoi: 1, khoa: null, muc: 90, lun: 0, cham: 1, bong: 0 }], ['call', 'chim', 'trung']],
       cham: [],
       beats: [
         { goc: 't3.l1', focus: khung(B + 1.95, 0.66, -1.5, 2.5, 7), do: [['call', 'bb', { dat: 'bon', cham: 1 }], noi(V, [B + 1.3, 2]), ...sau(700, noi(V, [B - 0.4, -0.6])), ...sau(1500, noi(V, [B + 2.0, 1.4], 'holdShow')), ['walk', 'bedeo', [B + 4.12, -0.95], [B + 5.2, 0.4], 1.6], ...sau(2300, noi(V, [B + 3.4, -1.80]), ['call', 'voi', 1]), ...sau(3500, ['glow', 'd14', 0, 900, 0.8], ['glow', 'd10', 0, 900, 0.8])] },
@@ -227,7 +352,7 @@ export const CHAPTER_SCRIPT = {
       camera: { target: [C - 0.2, 1.36, -1.4], yaw: 0, pitch: 3.5, dist: 5.6, fov: 41 }, close: { target: [C + 0.6, 0.72, -1.3], yaw: 0, pitch: 9, dist: 3.9, fov: 41 },
       leave: [['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'chim', 0]],
       startActors: { ongrua: { x: C - 2.02, z: -1.45, yaw: 28 }, deoem: { x: C - 0.20, z: -0.62, yaw: -40 }, deo: { x: C + 0.10, z: -1.62, yaw: -30 }, com: { x: C + 0.56, z: -2.08, yaw: -25 }, bedeo: { x: C + 2.72, z: -1.10, yaw: -40 }, na: { x: C + 3.40, z: -1.62, yaw: -40 } },
-      setup: [['call', 'ban', 0], ['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'tai', 0], ['call', 'chim', 0], ['call', 'may', 0], ['call', 'catbua'], ['call', 'choang', 0, 0], DOI, ['call', 'toc'], ['size', 'chay/vung', [0.55, 0.6, 0.55], 0], ['call', 'kien', 0]],
+      setup: [['call', 'don'], ['call', 'ban', 0], ['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'tai', 0], ['call', 'chim', 0], ['call', 'may', 0], ['call', 'catbua'], ['call', 'choang', 0, 0], DOI, ['call', 'toc'], ['size', 'chay/vung', [0.55, 0.6, 0.55], 0], ['call', 'kien', 0]],
       cham: [],
       beats: [
         { goc: 't4.l1', do: [['size', 'chay/vung', [0.55, 0.6, 0.55], 0], ['size', 'chay/o', 1, 0], ['pose', 'ongrua', 'pointAt', [C - 0.6, 0.6], true], im('deo', [C - 0.8, -0.4]), im(V, [C - 1.0, -1.4]), im('com', [C - 0.6, -0.4]), ...sau(3000, ['focus', khung(C - 1.42, 0.62, -1.55, 2.5, 13)])] },
@@ -243,8 +368,33 @@ export const CHAPTER_SCRIPT = {
         { goc: 't4.l10', focus: khung(C + 1.62, 0.50, -1.32, 2.15, 22), do: [['call', 'dau', 'sau'], im('deo', [C + 1.5, 1.4]), noi(V, [C + 1.9, 2], 'cheer'), ...sau(2600, noi(V, [C + 1.6, 1.4], 'holdShow'))] },
         { goc: 't4.l11', focus: khung(C + 1.62, 0.60, -2.0, 2.05, 9), do: [['walk', 'com', [C - 0.25, -1.05], [C + 1.4, -0.4], 2.2], ['call', 'dau', 'sau'], im(V, [C + 1.8, 1]), ['show', 'so2'], ['hold', 'bedeo', 'so2'], noi('bedeo', [C + 1.62, 2], 'holdShow'), ...sau(5200, noi('bedeo', [C + 1.62, 2], 'cheer'))] },
         { goc: 't4.l12', focus: khung(C + 1.62, 0.46, -1.45, 1.52, 12), do: [['hide', 'so2'], ['call', 'dau', 'sau'], ['walk', 'bedeo', [C + 0.30, -2.15], [C + 1.4, -0.6], 2.6], ['walk', 'com', [C - 0.25, -1.05], [C + 1.4, -0.4], 1.8], ['enter', 'deo', [C + 1.24, -1.60], [C + 1.4, 2]], ['enter', V, [C + 2.02, -1.60], [C + 1.9, 2]], im('deo', [C + 1.7, 0.6]), im(V, [C + 1.5, 0.6]), ['call', 'cop']] },
-        { text: 'Mấy câu hỏi nhỏ nào!', focus: khung(C + 1.35, 0.92, -1.4, 4.0, 8), do: [['call', 'choang', 0, 0], ['dang', 'deo', null, 200], ['dang', V, null, 200], ['call', 'dau', 'sau'], ['hide', 'so2'], im('deo', [C + 1.3, 2]), im(V, [C + 1.9, 2]), im('na', [C + 2.4, 2], 'holdShow'), ['enter', 'com', [C + 0.56, -2.08], [C + 0.8, 2]], ['enter', 'bedeo', [C + 1.62, -2.22], [C + 1.62, 2]]], interactive: { type: 'quiz' } },
-        { goc: 'ket', focus: khung(C - 1.62, 0.66, -1.45, 2.35, 7), do: [['light', 'toi', 1800], ...['deo', V, 'bedeo', 'com', 'na'].map((id, i) => ['leave', id, [C + 5.2 - i * 0.7, -0.2 + (i % 2) * 0.5], 3.4]), ['hide', 'ro'], ['size', 'chay/vung', 1, 0], ['size', 'chay/o', [1.12, 0.25, 1.12], 0], ['call', 'kien', 2], ['emit', 'firefly', [C - 1.5, 0.9, -1.6], { ms: 14000, rate: 5, area: [1.4, 0.4, 0.5] }], noi('ongrua', [C - 1.7, 2], 'holdShow'), ...sau(6200, noi('ongrua', [C + 0.4, -0.4])), ...sau(8000, noi('ongrua', [C - 4.0, 0.2])), ...sau(9400, noi('ongrua', [C - 1.8, 2], 'gasp'))] },
+      ] },
+    // ═════ Trang 5 (mã câu t6) · tòa mở cửa lại: cả hàng dài khách đòi chia đôi, rồi tới lượt cái bàn cũng kiện
+    { zone: 'a', light: 'golden', title: 'Tòa mở cửa lại', travelMs: 6200,
+      camera: { target: [A + 0.15, 1.30, -1.4], yaw: 0, pitch: 4, dist: 5.9, fov: 41 }, close: { target: [A + 0.2, 0.86, -1.4], yaw: 0, pitch: 7, dist: 3.9, fov: 41 },
+      leave: [['call', 'choang', 0, 0], ['call', 'kien', 0]],
+      startActors: { na: { x: A - 1.90, z: -0.98, yaw: 40 }, deo: { x: A - 1.05, z: -1.02, yaw: 30 }, bedeo: { x: DEN[0], z: DEN[1], yaw: 0 }, deoem: { x: A + 1.0, z: -1.0, yaw: -10 }, com: { x: A + 1.86, z: -1.24, yaw: -25 } },
+      setup: [['call', 'don'], ['call', 'ban', 0], ['call', 'xuong'], ['call', 'aosc', 0], ['call', 'lam', 0], ['call', 'tai', 0], ['call', 'chim', 0], ['call', 'may', 0], ['call', 'catbua'], ['call', 'choang', 0, 0], DOI, ['call', 'toc'], ['hide', 'sc'], ['put', 'matban', [A - 0.62, 0.26, -1.60], [-78, 0, 0], 0], ['call', 'dan', 'hang']],
+      cham: [],
+      beats: [
+        { goc: 't6.l1', focus: khung(A + 0.80, 0.98, -1.2, 4.7, 7), do: [['call', 'dan', 'hang'], ['face', 'bedeo', [A + 3, 0]], ...['com', 'na', 'deo', V].map((id) => im(id, [A + 3.4, 0.2])), ...sau(900, ['focus', khung(A + 4.05, 0.22, -0.55, 2.9, 12, -34)]), ...sau(1500, im(V, [A + 3.4, 0.2], 'gasp'), im('com', [A + 3.4, 0.2], 'gasp'))] },
+        { goc: 't6.l2', focus: khung(A - 0.02, 0.72, -1.95, 2.05, 5), do: [['call', 'dan', 'hang'], ['show', 'bua'], noi('bedeo', [A, 2], 'cheer'), ...sau(1500, ['call', 'go', 1, 640, 0, 0]), ...sau(1980, ['call', 'xoay', 'bedeo', 760]), ...sau(2800, noi('bedeo', [A - 0.3, 2], 'gasp')), im('deo', 'bedeo')] },
+        { goc: 't6.l3', focus: khung(A + 0.10, 0.56, -1.44, 2.05, 6), do: [['call', 'dan', 'kien'], ['walk', 'deo', [A - 0.60, -1.06], [A + 0.4, 0.6], 2.6], ['call', 'phong', 'deo', 0.45, 0, BUNG], ...sau(620, ['call', 'ban', 1], ['fx', [A - 0.1, 0.62, -1.3]], ['pose', 'deo', 'idle', undefined, true], im('bedeo', [A + 0.2, 1])), ...sau(2300, ['call', 'go', 1, 560, 2]), ...sau(2800, ['call', 'phong', 'deo', 0.75, 260, BUNG], ['pose', 'deo', 'gasp', undefined, true]), ...sau(3500, ['call', 'phong', 'deo', 0.45, 700, BUNG], ['pose', 'deo', 'idle', undefined, true])] },
+        { goc: 't6.l4', focus: khung(A - 0.08, 0.64, -1.60, 1.50, 14), do: [['call', 'ban', 1], ['call', 'phong', 'deo', 0.45, 0, BUNG], ['pose', 'deo', 'idle'], ['call', 'dan', 'kien'], noi('bedeo', [A, 2]), ...sau(4300, ['call', 'go', 1, 560, 2])] },
+        { goc: 't6.l5', focus: khung(A + 1.72, 0.40, -0.72, 2.0, 9), do: [['pose', 'deo', 'idle'], ['call', 'dan', 'oc'], im('com', [A + 2.0, 0.2]), im(V, [A + 1.4, 0.8]), ['emit', 'dust', { at: 'oA', d: [0.16, 0.04, -0.02] }, { ms: 6000, rate: 7 }], ['emit', 'dust', { at: 'oB', d: [0.16, 0.04, -0.02] }, { ms: 6000, rate: 7 }], ...sau(1400, ['emit', 'zzz', { at: V, d: [0.12, 0.30, 0.05] }, { ms: 4600, rate: 1.3 }], ['call', 'lac', V, { deg: 13, hz: 0.45, ms: 5200 }])] },
+        { goc: 't6.l6', focus: khung(A + 1.70, 0.42, -0.72, 2.0, 10), do: [['stop', 'zzz'], ['stop', 'dust'], ['call', 'dan', 'rau'], ['show', 'hu'], ['hold', V, 'hu'], noi(V, [A + 1.7, 0.8], 'holdShow'), ...sau(3300, ['call', 'dan', 'heo'], ['emit', 'steam', { at: [A + 2.05, 0.10, -0.25] }, { n: 8 }], im('com', [A + 2.0, 0.2], 'gasp')), ...sau(3700, ['nhun', V, 0.08, 2, 700])] },
+        { goc: 't6.l7', focus: khung(A - 0.72, 0.52, -0.78, 2.75, 9), do: [['drop', V], ['hide', 'hu'], ['call', 'dan', 'soc'], im(V, [A + 0.4, 0.2]), im('com', [A + 0.6, 0.4]), im('bedeo', [A, 0.6], 'gasp'), ['pose', 'deo', 'idle'], noi('na', [A - 1.2, 1.4], 'gasp'), ...sau(1300, noi('na', [A - 0.8, 0.8], 'pointAt')), ...sau(2700, ['focus', khung(A + 0.05, 0.52, -0.78, 3.3, 11)])] },
+        { goc: 't6.l8', focus: khung(A + 0.02, 0.36, -0.62, 2.75, 14), do: [['call', 'dan', 'soc'], im('na', [A - 0.6, 0.2]), im('bedeo', [A, 1.2]), im(V, [A + 0.2, 0.4])],
+          interactive: { type: 'swipe', hint: '🌰 Vuốt một đường xuống, chẻ đôi dãy hạt!', focus: khungR(A + 0.02, 0.30, -0.62, 2.55, 3.3, 15), size: 216, need: 900, helpMs: 1750, at: () => { const p = document.querySelector('.kb-pad.kb-swipe:not([data-che])'); if (p) batVuotChe(p); return [XH, 0.12, ZH]; }, steps: [{ at: 0.01, do: [['call', 'che', 8]] }], doneText: '✅ Hai bên bằng nhau!', onDone: [['call', 'dan', 'soc'], ['call', 'che', 8]] } },
+        { goc: 't6.l9', focus: khungR(A + 0.03, 0.50, -0.95, 3.0, 3.6, 10), do: [['call', 'dan', 'om'], noi('bedeo', [A + 0.1, 2], 'cheer'), ['emit', 'hearts', [XH, 0.34, ZH], { ms: 4500, rate: 3, area: [0.2, 0.04, 0.05] }], im('na', [A - 0.4, 0.2], 'clap'), im(V, [A + 0.2, 0.4], 'clap'), ...sau(2600, ['focus', khung(XH, 0.27, -0.55, 1.75, 11)]), ...sau(4100, ['call', 'go', 1, 560, 2], im('na', [A - 0.4, 0.2])), ...sau(4300, ['focus', khung(A + 0.03, 0.50, -0.95, 3.0, 10)])] },
+        { goc: 't6.l10', focus: khung(A + 0.02, 0.36, -0.55, 3.1, 15), do: [['stop', 'hearts'], ['call', 'dan', 'vit'], im('bedeo', [A, 1.2], 'gasp'), im(V, [A + 0.4, 0.4], 'gasp'), im('na', [A - 0.6, 0.2], 'gasp'), im('com', [A + 0.8, 0.3])],
+          interactive: { type: 'swipe', hint: '🐥 Vuốt sang trái, sang phải cho vịt về với mẹ!', focus: khungR(A + 0.02, 0.33, -0.55, 3.0, 3.5, 16), size: 216, strokes: 6, minStroke: 44, at: () => { const p = document.querySelector('.kb-pad.kb-swipe:not([data-vit])'); if (p) batVuotVit(p); return [XH, 0.10, -0.14]; }, onStroke: () => { calls.dua3(NGU, huongTay); huongTay = 0; }, doneText: '✅ Đủ đàn rồi!', onDone: [['call', 'dan', 'chin']] } },
+        { goc: 't6.l11', focus: khungR(A + 0.02, 0.40, -0.62, 3.1, 3.5, 13), do: [['call', 'dan', 'chin'], im('bedeo', [A, 1.2]), im('na', [A - 0.8, 0.2]), noi(V, [A + 0.6, 1.4], 'cheer'), ...sau(2700, ['call', 'dan', 'theo'], ['walk', V, [A + 0.12, -0.86], [A + 0.35, 2], 0.62], ['focus', khung(A + 0.34, 0.20, -0.78, 1.55, 9)]), ...sau(4700, noi(V, [A + 0.62, -0.5], 'gasp'))] },
+        { goc: 't6.l12', focus: khung(A + 0.36, 0.72, -1.5, 2.8, 6), do: [['call', 'ban', 1], ['call', 'phong', 'deo', 0.4, 0, BUNG], ['call', 'dan', 'chin'], noi('deo'), ['walk', V, [A + 1.0, -1.0], [A + 0.4, 0.8], 1.2], ...sau(1900, ['call', 'dan', 'sao'], im('bedeo', [A, 2], 'gasp')), ...sau(3900, noi('deo', undefined, 'gasp'))] },
+        { goc: 't6.l13', focus: khung(A + 0.38, 0.72, -1.5, 2.9, 6), do: [['call', 'ban', 1], ['call', 'dan', 'sao'], ['enter', V, [A + 1.0, -1.0], [A + 0.8, 1]], ['pose', 'deo', 'idle'], noi('bedeo', [A + 0.1, 2], 'holdShow'), ...sau(1500, ['call', 'dan', 'tach']), ...sau(2600, im(V, [A + 0.8, 1], 'gasp')), ...sau(4400, noi('bedeo', [A + 0.9, 0], 'pointAt'), ['call', 'lac', V, { deg: 6, hz: 6, ms: 1600 }])] },
+        { goc: 't6.l14', focus: khung(A - 0.02, 0.64, -1.5, 2.2, 7), do: [['call', 'ban', 0], ['call', 'phong', 'deo', 0.12, 0], ['enter', 'deo', [A - 1.05, -1.02], [A - 0.2, 0.8]], ['pose', 'deo', 'cheer', [A - 0.2, 0.8]], im('bedeo', [A, 2]), ['call', 'banV', 1], ['fx', [A - 0.1, 0.62, -1.3]], ['call', 'dan', 'vua'], ...sau(1250, ['call', 'go', 10, 600, 1, V])] },
+        { text: 'Mấy câu hỏi nhỏ nào!', focus: khung(A + 0.15, 0.92, -1.4, 4.0, 8), do: [['call', 'catbua'], ['call', 'banV', 0], ['call', 'dan', 'het'], DOI, ['put', 'matban', [A - 0.62, 0.26, -1.60], [-78, 0, 0], 0], ['enter', V, [A + 1.0, -1.0], [A + 0.8, 2]], ['call', 'choang', V, 0.8, 0.30], ['enter', 'deo', [A - 1.05, -1.02], [A - 0.6, 2]], im('bedeo', [A, 2]), im('na', [A - 1.5, 2]), im('com', [A + 1.6, 2]), ['enter', 'ongrua', [A + 5.6, -0.30], [A + 4, -0.3]], ['walk', 'ongrua', [A + 2.95, -1.28], [A + 2.7, 2], 0.30]], interactive: { type: 'quiz' } },
+        { goc: 'ket', focus: khung(A + 2.72, 0.74, -1.4, 2.35, 6), do: [['light', 'toi', 1800], ['call', 'choang', 0, 0], ['call', 'dan', 'toi'], ['call', 'phong', 'deo', 0, 0], ...['deo', V, 'bedeo', 'com', 'na'].map((id, i) => ['leave', id, [A - 4.6 + i * 0.6, 0.3 + (i % 2) * 0.5], 3.4]), ['walk', 'ongrua', [A + 2.95, -1.28], [A + 2.6, 2], 1.0], ['emit', 'firefly', [A + 2.6, 0.95, -1.5], { ms: 14000, rate: 5, area: [1.4, 0.4, 0.5] }], ...sau(2600, noi('ongrua', [A + 2.6, 2], 'holdShow')), ...sau(6200, noi('ongrua', [A + 0.6, -0.4])), ...sau(8000, noi('ongrua', [A + 5.0, 0.2])), ...sau(9400, noi('ongrua', [A + 2.7, 2], 'gasp'))] },
       ] },
   ],
 };

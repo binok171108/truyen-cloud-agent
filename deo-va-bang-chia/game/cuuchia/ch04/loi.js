@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l8.phepTinh": "4 : 4 = 1", "t2.l9.phepTinh": "8 : 4 = ?", "t2.l10.phepTinh": "8 : 4 = 2", "t3.l7.phepTinh": "12 : 4 = ?", "t3.l8.phepTinh": "12 : 4 = 3", "t4.l5.phepTinh": "20 : 4 = ?", "t4.l6.phepTinh": "20 : 4 = 5", "t5.l5.phepTinh": "16 : 4 = 4"
+  "t2.l8.phepTinh": "4 : 4 = 1", "t2.l9.phepTinh": "8 : 4 = ?", "t2.l10.phepTinh": "8 : 4 = 2", "t3.l7.phepTinh": "12 : 4 = ?", "t3.l8.phepTinh": "12 : 4 = 3", "t4.l5.phepTinh": "20 : 4 = ?", "t4.l6.phepTinh": "20 : 4 = 5", "t5.l5.phepTinh": "16 : 4 = 4", "t6.l5.phepTinh": "24 : 4 = 6", "t6.l6.phepTinh": "28 : 4 = ?", "t6.l7.phepTinh": "28 : 4 = 7", "t6.l10.phepTinh": "32 : 4 = 8", "t6.l11.phepTinh": "36 : 4 = 9", "t6.l13.phepTinh": "40 : 4 = ?", "t6.l14.phepTinh": "40 : 4 = 10"
  },
  "chu": {
   "t1.l1": ["ke", "Dẫn truyện", "RẦM! Bột bay trắng xóa cả bếp. Không ai thấy ai, chỉ nghe tiếng ho khù khụ."],
@@ -59,6 +59,21 @@ export const LOI = {
   "t5.l4": ["deo", "Dẻo", "Thôi, tớ vừa làm bánh xong. Ăn bánh cứ thấy… như ăn họ hàng."],
   "t5.l5": ["bedeo", "Bé Dẻo", "Mười sáu cái khăn giấy đây, mỗi bạn bốn cái. Vua lau mặt trước ạ!"],
   "t5.l6": ["deoem", "Dẻo em", "Anh ơi, há miệng ra. Phần em chia cho anh một nửa. Nấm thôi, không phải họ hàng đâu!"],
+  "t6.l1": ["ke", "Dẫn truyện", "Mùi bánh bay khắp phố. Cả phố hít một hơi, thế là… cả phố kéo tới!"],
+  "t6.l2": ["ot", "Ớt", "Hai mươi tư khách, mỗi khách một miếng! Mau lên, họ cũng đói như tớ đấy!"],
+  "t6.l3": ["deoem", "Dẻo em", "Bánh cắt bốn, thì nướng bốn cái là đủ! Vua đã nói là đúng!"],
+  "t6.l4": ["ke", "Dẫn truyện", "Thiếu bánh rồi! Khách đói quá, xúm vào gặm luôn cái mũ đầu bếp của Vua."],
+  "t6.l5": ["nep", "Nếp", "Mỗi bánh bốn miếng cơ mà! Hai mươi tư chia bốn bằng sáu. Phải sáu cái bánh!"],
+  "t6.l6": ["ke", "Dẫn truyện", "Lại thêm khách, hai mươi tám bạn! Bé vuốt lên để tung đế bánh giúp Nếp, đủ số bánh thì dừng nhé!"],
+  "t6.l7": ["nep", "Nếp", "Bảy cái! Hai mươi tám chia bốn bằng bảy. Đỡ lấy, đỡ lấy, chúng nó rơi xuống đấy!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Phạch! Phạch! Phạch! Đế bánh úp lên đầu từng người. Nhìn quanh, cả bếp toàn… nấm biết đi."],
+  "t6.l9": ["deo", "Dẻo", "Khoan, bác khách ơi! Bánh này biết nói! Bánh này không bán đâu!"],
+  "t6.l10": ["ot", "Ớt", "Nhà mèo tới, ba mươi hai bạn! Ba mươi hai chia bốn bằng tám cái, toàn vị cá nhé!"],
+  "t6.l11": ["bedeo", "Bé Dẻo", "Nhà kiến ba mươi sáu bạn. Ba mươi sáu chia bốn bằng chín. Mà kiến khiêng luôn cả đĩa rồi ạ!"],
+  "t6.l12": ["com", "Cốm", "Vua ơi, bốn mươi bạn cuối cùng đang chờ. Lần này Vua tính giúp chị nhé?"],
+  "t6.l13": ["ke", "Dẫn truyện", "Vua hít một hơi thật sâu. Bé kéo cần lò, chọn đúng số bánh cho bốn mươi bạn nào!"],
+  "t6.l14": ["deoem", "Dẻo em", "Mười cái! Bốn mươi chia bốn bằng mười! Không thiếu một miếng, không ai gặm mũ ta nữa!"],
+  "t6.l15": ["ke", "Dẫn truyện", "Cả phố no căng, vỗ tay rào rào. Mũ đầu bếp chỉ còn mỗi cái vành, Vua vẫn đội rất oai."],
   "ket": ["ke", "Dẫn truyện", "Đêm ấy Dẻo ngủ say mà người vẫn xoay tròn trên giường. Bé Dẻo ngồi cạnh, đếm khẽ: vòng một, vòng hai…"],
   "q1.cauHoi": ["ke", "Dẫn truyện", "Bánh có bốn phần. Vua rải mười sáu quả ô liu cho đều. Mỗi phần mấy quả?"],
   "q1.lc1": ["ke", "Dẫn truyện", "Bốn quả"],

@@ -197,4 +197,36 @@ def f():      # bảng nút ở cửa tàu: hai nút to có dán giấy cấm, m
 @P('zzz')
 def f():      # ba chữ Z ngáy bay lên. nút z1 z2 z3
     return [chu(f'z{i+1}', 'Z', q, .022, (x,y,0), '#8c7ad4', hi='#c8b8f4', lung=True) for i, (x,y,q) in enumerate(((0,0,.13),(.10,.13,.17),(.23,.30,.22)))]
+# ── trang t6: thi nhảy mười mét
+@P('moc')
+def f():      # tám cọc mốc trên bụi trăng: Xuất phát, 10 m … 70 m, cách nhau 1,15 m; mỗi cọc kèm vạch phấn chạy ra trước. nút m0..m7, gốc ở chân cọc
+    CO_ = ['#3f8fa8','#e8806c','#e0a03c','#4f9c94','#d87c9c','#5c86c4','#58a47c','#9078c8']; out = []
+    for i in range(8):
+        x = 1.15*i; c = CO_[i]; w = .285 if i else .40; y = 1.14
+        pr = [([cap((x,0,0), (x,.98,0), .022), ell((x,.012,0), .085,.022,.070)], '#fffaf0'), ([ring((x,.30+.34*k,0), .026,.012,'y',10) for k in range(2)], c), ([box((x,y,0), w,.165,.026,.05)], Y(c, mix(c, '#ffffff', .25))), ([box((x,y,.020), w-.030,.135,.014,.04)], '#fff8ea'), ([ell((x+s*(w-.055),y+.10,.036), .010) for s in (-1,1)], '#ffc84a')]
+        pr += [([box((x,.010,.22+.15*k), .026,.006,.050,.004) for k in range(6)], '#fffdf6')]
+        t = chu(f'c{i}', f'{i}0 m' if i else 'Xuất phát', .235 if i else .155, .012, (x, y-(.080 if i else .048), .034), CHI, res=1, w_max=(w-.05)*2)
+        o = ve(f'm{i}', [nhe('p', pr, .28), t], pivot=(x,0,0)); out.append(o)
+    return out
+@P('cung')
+def f():      # một cú nhảy vẽ bằng bụi sao: vòng cung mười một chấm, dài 1,15 m, cao 0,92. Gốc ở chỗ nhún, chạy về +x
+    return nhe('cung', [([ell((1.15*t, .10+.92*math.sin(math.pi*t)**.85, 0), .028+.014*math.sin(math.pi*t)) for t in np.linspace(.035,.965,12)], '#ffe08a'), ([extr(star(.080,.036,5), .020, (1.15*.5, 1.02, .012))], '#ffc84a')], .3)
+@P('hothien')
+def f():      # hố thiên thạch: vành đất nhô, lòng tối. Gốc giữa, mặt đất
+    vanh_ = lathe(curve([(.255,.02),(.275,.13),(.325,.185),(.385,.125),(.455,.030),(.50,-.01)],3), n=34)
+    return nhe('ho', [([vanh_], lambda Q, n: mix(mix('#8896c4','#d8dff0', ss(n[:,1]+nz3(Q,6)*.25, -.1, .95)), '#7480b4', ss(.30-np.hypot(Q[:,0],Q[:,2]), .0, .05))), ([cyl((0,.004,0), (0,.030,0), .275, n=26)], '#3c3f6e'), ([ell((.44*math.cos(a),.035+.01*(k%2),.44*math.sin(a)), .026+.012*(k%3),.030+.012*(k%2),.034) for k, a in enumerate(np.linspace(.3,6.0,9))], '#b4bedc')], .55)
+@P('datrang')
+def f():      # hòn đá Mặt Trăng đội trên đầu Đậu. Gốc ở đáy
+    H_ = ((-.05,.13,.135,.034),(.075,.085,.125,.024),(.02,.19,.085,.022),(-.115,.07,.09,.020))
+    return nhe('da', [([ell((0,.105,0), .165,.115,.145), ell((.075,.13,-.02), .10,.095,.10), ell((-.08,.10,.03), .095,.085,.09)], lambda Q, n: mix('#8c98c0','#e4e9f6', ss(n[:,1]*.7+n[:,2]*.35+nz3(Q,12)*.25, -.4, .9))), ([ell((x,y,z), r,r,.010) for x, y, z, r in H_], '#7c88b4')], .55)
+@P('vayphong')
+def f():      # váy Bé Dẻo phồng như cái dù: chuông hồng tám múi, viền kem. Gốc ở eo, phủ xuống
+    n = 48; R = lambda V: .055+.27*np.sin(np.minimum(1,V*1.02)*1.5)**.8; Yv = lambda V: .030-.205*V**1.9
+    g = lambda U, V: np.stack([R(V)*(1+.035*V*np.cos(U*8*6.2832))*np.cos(U*6.2832), Yv(V)+.012*V*np.cos(U*8*6.2832), R(V)*(1+.035*V*np.cos(U*8*6.2832))*np.sin(U*6.2832)], 1)
+    c = lambda Q, nn: mix(mix('#f0688c','#f8a0b8', ss(np.cos(np.arctan2(Q[:,2],Q[:,0])*8), -.5, .8)), '#fff4e8', ss(np.hypot(Q[:,0],Q[:,2]), .300, .312))
+    a = grid('v1', g, n, [0,.12,.28,.45,.62,.78,.90,1.0], c, wrap=True); b = grid('v2', lambda U, V: g(U,V)-np.array([0,.006,0]), n, [0,.45,.78,1.0], '#e05c80', wrap=True, flip=True)
+    return ve('vay', [a, b])
+@P('cup')
+def f():      # cúp vàng ngôi sao, giải nhảy xa. Gốc giữa đáy
+    return nhe('cup', [([lathe(curve([(.075,0),(.075,.030),(.030,.050),(.022,.085),(.060,.115),(.098,.170),(.108,.235),(.094,.235),(.080,.170),(0,.130)],3), n=26)], Y('#e8a02c','#ffe08c')), ([ring((s*.112,.175,0), .040,.011,'z',16) for s in (-1,1)], '#f0b440'), ([box((0,.014,0), .085,.020,.085,.010)], '#8c5a48'), ([extr(star(.046,.020,5), .012, (0,.178,.100))], '#fffaf0')], .5)
 P.run()

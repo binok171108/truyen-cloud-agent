@@ -27,7 +27,20 @@ t3.l5 | sao | Bảy toa, một người ngồi, đủ bảy cú nhảy. Bảy ch
 t3.l6 | deoem | Hộc… hộc… Đi tàu gì mà… mệt hơn đi bộ!
 t3.l7 | deo | Còn tận sáu toa trống kìa. Cho cả nhà lên ngồi hộ với!
 t3.l8 | bedeo | Luật là luật! Vua đi tàu, còn cả nhà… đi bộ.
-t4.l1 | ke | Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng.
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t3.l8
+t6.l1 | ke | Tàu chạy một vòng, lại về đúng sân ga. Hành lý của cả nhà rơi lộp bộp xuống đất.
+t6.l2 | bedeo | Hành lý cũng chia cho một người ạ. Mời Vua xách!
+t6.l3 | deoem | Hai cái va li thôi chứ gì? Hai chia một bằng hai. Nhẹ như không! | 2 : 1 = 2
+t6.l4 | deo | Còn năm cái mũ của anh nữa. Năm chia một bằng năm! | 5 : 1 = 5
+t6.l5 | ke | Năm cái mũ chồng lên vương miện. Vua cao hơn cả Cốm, mà chẳng thấy đường đâu.
+t6.l6 | com | Khoan, chị hỏi một câu. Bốn cái ô này, Vua cầm bằng tay nào?
+t6.l7 | deoem | Bốn chia một bằng bốn. Ta kẹp nách, kẹp cằm, kẹp… hết chỗ kẹp rồi! | 4 : 1 = 4
+t6.l8 | ke | Trước mặt là tám bậc thang! Chồng đồ lắc lư. Bé vuốt sang bên nào Vua sắp đổ, đỡ cho Vua leo hết nhé! | 8 : 1 = ?
+t6.l9 | sao | Tám bậc, một mình Vua leo. Tám chia một bằng tám, chẳng bớt được bậc nào! | 8 : 1 = 8
+t6.l10 | bedeo | Còn chín quả bóng bay của em nữa ạ. Chín chia một bằng chín! | 9 : 1 = 9
+t6.l11 | ke | Vua vừa cầm dây thì… vèo! Chín quả bóng nhấc bổng Vua với cả đống hành lý lên trời.
+t6.l12 | deoem | Ơ… đi nhờ thế này… cũng được đấy chứ!
+t4.l1 | ke | Cả nhà đi bộ tới cửa hàng đồ chơi, vừa lúc Vua rơi cái bịch trước cửa. Khoai đã chờ sẵn.
 t4.l2 | khoai | Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm.
 t4.l3 | ke | Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng.
 t4.l4 | com | Ôi! Để cả nhà nhặt giúp cho nhanh.

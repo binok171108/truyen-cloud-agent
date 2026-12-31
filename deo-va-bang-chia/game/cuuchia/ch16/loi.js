@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t1.l11.phepTinh": "10 : 2 = 5", "t2.l4.phepTinh": "12 : 4 = 3", "t2.l6.phepTinh": "30 : 5 = 6", "t2.l8.phepTinh": "24 : 6 = 4", "t2.l10.phepTinh": "10 : 1 = 10", "t3.l5.phepTinh": "40 : 8 = 5", "t3.l6.phepTinh": "14 : 7 = 2", "t3.l7.phepTinh": "21 : 3 = 7", "t4.l3.phepTinh": "27 : 9 = 3", "t4.l7.phepTinh": "7 : 7 = 1", "t4.l10.phepTinh": "2 : 2 = 1"
+  "t1.l11.phepTinh": "10 : 2 = 5", "t2.l4.phepTinh": "12 : 4 = 3", "t2.l6.phepTinh": "30 : 5 = 6", "t2.l8.phepTinh": "24 : 6 = 4", "t2.l10.phepTinh": "10 : 1 = 10", "t3.l5.phepTinh": "40 : 8 = 5", "t3.l6.phepTinh": "14 : 7 = 2", "t3.l7.phepTinh": "21 : 3 = 7", "t6.l5.phepTinh": "81 : 9 = 9", "t6.l8.phepTinh": "56 : 7 = 8", "t6.l9.phepTinh": "6 : 1 = 6", "t4.l3.phepTinh": "27 : 9 = 3", "t4.l7.phepTinh": "7 : 7 = 1", "t4.l10.phepTinh": "2 : 2 = 1"
  },
  "chu": {
   "t1.l1": ["bin", "Robot Bin", "Đáp án là: con mèo! Câu hỏi là gì nào? Bíp!"],
@@ -44,6 +44,17 @@ export const LOI = {
   "t3.l7": ["deoem", "Dẻo em", "Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông!"],
   "t3.l8": ["ke", "Dẫn truyện", "Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!"],
   "t3.l9": ["deo", "Dẻo", "Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!"],
+  "t6.l1": ["deo", "Dẻo", "Cốm ơi, cái sao chổi này không có phanh!"],
+  "t6.l2": ["bin", "Robot Bin", "Bíp. Sao chổi háu ăn. Phải cho nó ăn đúng thẻ thì nó mới bay chậm lại."],
+  "t6.l3": ["besao", "Bé Sao", "Đuôi nó đang sáng số chín kìa! Nó thèm thẻ nào có đáp án là chín!"],
+  "t6.l4": ["ke", "Dẫn truyện", "Thẻ bay vèo vèo quanh Dẻo. Bé chạm hết những thẻ có đáp án là chín cho sao chổi ăn nhé!"],
+  "t6.l5": ["com", "Cốm", "Tám mươi mốt chia chín bằng chín, chín mươi chia mười cũng ra chín. Nó nuốt ực một cái!"],
+  "t6.l6": ["ke", "Dẫn truyện", "Sao chổi ợ ra một đám khói hình số tám. Hóa ra nó đổi món rồi!"],
+  "t6.l7": ["ke", "Dẫn truyện", "Lần này là thẻ có đáp án bằng tám. Nhìn cho kĩ nhé bé, có thẻ giả vờ đấy!"],
+  "t6.l8": ["bedeo", "Bé Dẻo", "Năm mươi sáu chia bảy bằng tám, sáu mươi tư chia tám cũng ra tám. Nó no căng rồi ạ!"],
+  "t6.l9": ["deoem", "Dẻo em", "Để ta cho ăn thêm! Sáu chia một bằng sáu, há miệng ra nào!"],
+  "t6.l10": ["ke", "Dẫn truyện", "Phụt! Sao chổi no quá, phun luôn cả Dẻo ra, nhẹ như nhả hạt dưa."],
+  "t6.l11": ["deo", "Dẻo", "Tớ về rồi đây! Vừa đúng mười phút nhé! Ơ, sao tóc tớ dựng đứng cả lên thế này?"],
   "t4.l1": ["bin", "Robot Bin", "Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó."],
   "t4.l2": ["ke", "Dẫn truyện", "Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy."],
   "t4.l3": ["bedeo", "Bé Dẻo", "Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ!"],

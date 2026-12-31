@@ -44,6 +44,21 @@ t4.l7 | deoem | Một mình ta á? Bên trong có… chổi không?
 t4.l8 | deo | Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!
 t4.l9 | ke | Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng.
 t4.l10 | deoem | Chìa khóa tí hon! Nó đúng là cỡ của ta!
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t4.l10
+t6.l1 | ke | Trong phòng đồng hồ, chín con chim cúc cu nằm lăn quay. Đồng hồ thì đứng im re.
+t6.l2 | besao | Chim đói đấy! Đủ chín bạn cùng kêu thì đồng hồ mới chịu chạy.
+t6.l3 | deoem | Ta có chín hạt kê đây. Chín chia chín bằng một. Mỗi bạn một hạt nhé! | 9 : 9 = 1
+t6.l4 | ke | Cúc… Cả chín bạn chỉ kêu được một nửa, rồi lại lăn ra. Chưa đủ no!
+t6.l5 | bin | Bíp. Tìm thấy túi năm mươi tư hạt. Năm cộng bốn là chín. Chia được!
+t6.l6 | ke | Quả lắc đung đưa, rắc hạt cho chim. Bé chạm đúng lúc quả lắc tới giữa thì hạt mới rơi đều nhé! | 54 : 9 = ?
+t6.l7 | bedeo | Năm mươi tư chia chín bằng sáu. Mỗi bạn sáu hạt, má bạn nào cũng phồng lên! | 54 : 9 = 6
+t6.l8 | ke | Cúc cu! Đồng hồ giật mình, chạy… ngược. Dẻo đang đi tới, tự dưng đi giật lùi.
+t6.l9 | besao | Sáu mươi ba hạt nữa nào! Sáu mươi ba chia chín bằng bảy! | 63 : 9 = 7
+t6.l10 | ke | Lần này nó chạy nhanh quá! Chân ai cũng quay tít, Vua chạy ba vòng quanh phòng rồi mới biết.
+t6.l11 | deoem | Bảy mươi hai chia chín bằng tám! Ăn đi, ăn cho no, rồi đi chậm lại giùm ta! | 72 : 9 = 8
+t6.l12 | com | Thôi thôi, no quá rồi! Chim tròn như quả bưởi, kẹt cả vào cửa tổ kìa.
+t6.l13 | ke | Còn chín mươi hạt để dành bữa mai. Bé rắc cho đều vào chín cái bát nhé! | 90 : 9 = ?
+t6.l14 | bin | Bíp. Chín mươi chia chín bằng mười. Mỗi bát mười hạt. Các bạn chim gật đầu, đúng nhịp tích tắc. | 90 : 9 = 10
 t5.l1 | besao | Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!
 t5.l2 | ke | Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác.
 t5.l3 | deoem | Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé.

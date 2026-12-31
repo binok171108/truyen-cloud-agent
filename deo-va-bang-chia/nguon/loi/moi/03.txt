@@ -43,6 +43,22 @@ t4.l7 | deoem | Lắc trái… lắc phải… Ta xin sửa luật! Chuyến nà
 t4.l8 | bedeo | Sửa luật thì phải kí tên ạ.
 t4.l9 | ke | Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang.
 t4.l10 | ke | Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát.
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t4.l10
+t6.l1 | ke | Trên bãi cát cạn có tiếng gọi tí xíu: Biển đâu rồi? Ai vừa lấy mất biển của chúng tớ?
+t6.l2 | ngo | Các bạn cua mắc cạn! Phải đưa ra chỗ nước sâu ngay, nắng lắm rồi!
+t6.l3 | deo | Có Dẻo đây! Tớ giăng tay làm cái ná. Mỗi lượt ba bạn, ngồi cho chắc nhé!
+t6.l4 | ke | Véo… tõm, tõm, tõm! Ba bạn cua bay một vòng, cười khanh khách, rơi đúng chỗ nước sâu.
+t6.l5 | ngo | Mười tám bạn, sáu lượt là xong. Mười tám chia ba bằng sáu! | 18 : 3 = 6
+t6.l6 | bedeo | Khoan đã! Mấy bạn ấy bơi vào, xếp hàng lại, còn rủ thêm ba bạn nữa ạ!
+t6.l7 | ke | Hai mươi mốt bạn, ai cũng đòi bay! Bé kéo tay ná ra sau rồi thả, mỗi lượt ba bạn nhé! | 21 : 3 = ?
+t6.l8 | ngo | Bảy lượt! Hai mươi mốt chia ba bằng bảy. Ơ, lại rủ thêm nữa kìa! | 21 : 3 = 7
+t6.l9 | deo | Hai mươi tư chia ba bằng tám. Tám lượt nữa thì… tay tớ dài tới nhà mất! | 24 : 3 = 8
+t6.l10 | ke | Hai mươi bảy bạn! Có cả một bác sứa đeo kính râm. Hai mươi bảy chia ba bằng chín lượt. | 27 : 3 = 9
+t6.l11 | com | Lượt cuối nhé các bạn! Ba mươi bạn cả thảy, bay xong là về nhà ăn cơm!
+t6.l12 | ke | Tay ná mỏi nhừ rồi. Bé kéo thật khéo, đưa cả ba mươi bạn về biển nào! | 30 : 3 = ?
+t6.l13 | ngo | Ba mươi chia ba bằng mười. Mười lượt, không sót một ai! | 30 : 3 = 10
+t6.l14 | deoem | Tới lượt ta! Ta cũng muốn b…
+t6.l15 | ke | Phựt! Vua bay vèo qua đầu cả nhà, rơi gọn lỏn vào giữa con vịt phao.
 t5.l1 | ke | Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào.
 t5.l2 | com | Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?
 t5.l3 | ke | Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…

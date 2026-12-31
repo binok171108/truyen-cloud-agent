@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l7.phepTinh": "8 : 2 = ?", "t2.l8.phepTinh": "8 : 2 = 4", "t3.l8.phepTinh": "6 : 2 = 3", "t3.l9.phepTinh": "14 : 2 = ?", "t3.l10.phepTinh": "14 : 2 = 7", "t4.l3.phepTinh": "10 : 2 = 5", "t4.l9.phepTinh": "12 : 2 = ?", "t4.l10.phepTinh": "12 : 2 = 6"
+  "t2.l7.phepTinh": "8 : 2 = ?", "t2.l8.phepTinh": "8 : 2 = 4", "t3.l8.phepTinh": "6 : 2 = 3", "t3.l9.phepTinh": "14 : 2 = ?", "t3.l10.phepTinh": "14 : 2 = 7", "t4.l3.phepTinh": "10 : 2 = 5", "t4.l9.phepTinh": "12 : 2 = ?", "t4.l10.phepTinh": "12 : 2 = 6", "t6.l4.phepTinh": "2 : 2 = 1", "t6.l6.phepTinh": "4 : 2 = 2", "t6.l8.phepTinh": "16 : 2 = ?", "t6.l9.phepTinh": "16 : 2 = 8", "t6.l10.phepTinh": "18 : 2 = ?", "t6.l11.phepTinh": "18 : 2 = 9", "t6.l13.phepTinh": "20 : 2 = 10"
  },
  "chu": {
   "t1.l1": ["ke", "Dẫn truyện", "Cốc! Cốc! Cốc! Bé Dẻo đội tóc giả bằng bông, gõ búa xuống bàn. Cái bàn kêu: Ái!"],
@@ -58,6 +58,20 @@ export const LOI = {
   "t4.l10": ["deoem", "Dẻo em", "Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc!"],
   "t4.l11": ["bedeo", "Bé Dẻo", "Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!"],
   "t4.l12": ["ke", "Dẫn truyện", "Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau."],
+  "t6.l1": ["ke", "Dẫn truyện", "Tòa vừa tan thì ngoài cửa đã xếp hàng dài dằng dặc. Bạn nào cũng đòi chia đôi!"],
+  "t6.l2": ["bedeo", "Bé Dẻo", "Tòa mở cửa lại! Cái bàn đâu rồi ạ?"],
+  "t6.l3": ["deo", "Dẻo", "Bàn đây! Gõ nhẹ thôi nhé, bàn vừa ăn dâu no lắm."],
+  "t6.l4": ["bedeo", "Bé Dẻo", "Hai chú kiến, hai hạt vừng. Hai chia hai bằng một. Mỗi chú một hạt. Cốc!"],
+  "t6.l5": ["ke", "Dẫn truyện", "Hai chị ốc sên đi kiện từ tuần trước, bây giờ mới bò tới nơi, đội theo bốn lá rau."],
+  "t6.l6": ["deoem", "Dẻo em", "Bốn chia hai bằng hai! Hai chị ăn nhanh kẻo… rau thành dưa muối mất!"],
+  "t6.l7": ["na", "Na", "Nguy to! Hai nhà sóc đang giành nhau cả một dãy hạt dẻ dài tới tận cửa kìa!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Mời bé làm thẩm phán! Vuốt một đường thẳng, chẻ đôi dãy mười sáu hạt dẻ cho thật đều nhé!"],
+  "t6.l9": ["bedeo", "Bé Dẻo", "Mười sáu chia hai bằng tám. Hai nhà sóc ôm nhau rồi. Cốc!"],
+  "t6.l10": ["ke", "Dẫn truyện", "Cạp cạp! Hai mẹ vịt ùa vào, mười tám chú vịt con chạy lẫn lộn. Bé vuốt tách đàn giúp nhé!"],
+  "t6.l11": ["deoem", "Dẻo em", "Mười tám chia hai bằng chín. Mỗi mẹ chín con! Ơ, sao có chú cứ đi theo ta?"],
+  "t6.l12": ["deo", "Dẻo", "Tòa ơi, còn bàn cũng muốn kiện. Từ sáng tới giờ bàn bị gõ hai mươi cái rồi!"],
+  "t6.l13": ["bedeo", "Bé Dẻo", "Hai mươi chia hai bằng mười. Anh chịu mười cái là đủ. Còn mười cái… mời Vua!"],
+  "t6.l14": ["ke", "Dẫn truyện", "Vua nằm xuống làm bàn. Cốc một tiếng, vương miện lại nảy lên một cái, đúng mười lần."],
   "ket": ["ke", "Dẫn truyện", "Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?"],
   "q1.cauHoi": ["ke", "Dẫn truyện", "Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa?"],
   "q1.lc1": ["ke", "Dẫn truyện", "Chưa, phải bằng nhau"],

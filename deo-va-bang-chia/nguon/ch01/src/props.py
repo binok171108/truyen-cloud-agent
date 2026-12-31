@@ -1,4 +1,4 @@
-# đồ vật chương 1: vương miện giấy, sổ tay thư kí, khay và bánh, bụng no, kẹp mũi, tàu hoàng gia bảy toa, biển Còn trống, túi bi rách, mười viên bi, vệt sáng, sáu cái đĩa bẩn, xô xẻng, bảng cát, khăn, hang cát có hai con mắt
+# đồ vật chương 1: vương miện giấy, sổ tay thư kí, khay và bánh, bụng no, kẹp mũi, tàu hoàng gia bảy toa, biển Còn trống, túi bi rách, mười viên bi, vệt sáng, sáu cái đĩa bẩn, xô xẻng, bảng cát, khăn, hang cát có hai con mắt; trang t6: cầu thang tám bậc, hai va li, năm mũ, bốn ô, chín bóng bay
 import sys, os; sys.path.insert(0, '/home/user/book/tools/blender')
 from claylib import *
 from chu3d import chu
@@ -146,4 +146,48 @@ def f():      # mô cát nghiêng về phía bé: 'nen' và mười dòng 'd1'..
     for k in range(10):
         cot, hang = k//5, k % 5; o = chu(f'd{k+1}', f'{k+1} : 1 = {k+1}', .205, .010, (0,0,0), '#a87648', hi='#8a5c3c'); v = H-.215-hang*.150; ob = nghieng(o, -(90-G)); d = dai(-.50+cot*1.0, v); ob.data.transform(Matrix.Translation(Vector(B((d[0], d[1]+.012, d[2]+.008))))); ob.data.update(); O.append(ob)
     return O
+
+# ── trang t6: cầu thang tám bậc, hai va li, năm cái mũ, bốn cái ô, chín quả bóng bay
+Y2 = lambda c, d, a=-.6, b=.7: (lambda P, n: mix(d, c, ss(n[:,1]*.7+n[:,2]*.5, a, b)))
+MB8 = ['#f0907c','#f8b870','#ffd86c','#a8d488','#74c4a8','#74bcd4','#8ca8e0','#c0a0dc']
+@P('thang')
+def f():      # gốc ở mép trái chân thang; mỗi bậc một nút b1..b8 (b8 là chiếu nghỉ) để sáng lên từng bậc; lan can và biển ở phía sau, không che người leo
+    O = []; TW, TH, ZH = .22, .09, .33
+    for k in range(1, 9):
+        x0 = TW*(k-1); w = TW if k < 8 else 1.0; y = .06+TH*k
+        O.append(nhe('bac', [(box((x0+w/2,(y-.02-.04)/2,0), w/2,(y-.02+.04)/2,ZH,.003), lambda P, n: mix('#e6d6bc', '#fff4e0', ss(n[:,1]*.4+n[:,2]*.7, -.3, .8))), (box((x0+w/2-.006,y-.013,0), w/2+.008,.013,ZH+.012,.005), Y2(MB8[k-1], MB8[k-1], 0, 1)), (box((x0+.022,y+.0012,0), .010,.0012,ZH-.03,.0005), KEM)], .5))
+        so = chu('so', str(k), .085, .006, (x0+w/2, y-.112, ZH+.002), '#4f7598') if k < 8 else fuse('so', [nhe('huy', [(extr(circle(.165, 28), .006, (x0+w/2, .42, ZH+.003)), MB8[7]), (extr(circle(.140, 28), .007, (x0+w/2, .42, ZH+.006)), '#fffaf0')], .5), chu('so8', '8', .200, .008, (x0+w/2, .345, ZH+.012), '#8a6cc0')])      # số bậc ở thành bên, bé đếm theo
+        O[-1] = fuse(f'b{k}', [O[-1], so], pivot=(x0+w/2, y, 0))
+    top = .06+TH*8; X1 = TW*7+1.0; Z = -ZH+.03; tay = lambda x: .06+TH*min(8, x/TW+1)+.40
+    pts = [(.05, tay(.05), Z), (TW*7+.04, top+.40, Z), (X1-.05, top+.40, Z)]
+    O.append(nhe('lancan', [([cap((x, tay(x)-.42, Z), (x, tay(x), Z), .013) for x in (.05,.38,.72,1.06,1.40)]+[cap((x, top, Z), (x, top+.40, Z), .013) for x in (1.72,2.12,X1-.05)], '#fffaf0'), ([cap(a, b, .020) for a, b in zip(pts, pts[1:])], '#5aa4b8'), ([ball(p, .032) for p in (pts[0], pts[-1])], VANG),
+        ([cap((X1-.50, top, Z-.03), (X1-.50, top+.62, Z-.03), .016)], GO), (box((X1-.50, top+.70, Z-.02), .250,.090,.012,.02), '#3f8fa8'), (box((X1-.50, top+.70, Z-.018), .236,.076,.012,.015), '#4a9cb4')], .5)); O[-1] = fuse('lancan', [O[-1], chu('lr', 'Lối ra', .115, .010, (X1-.50, top+.665, Z-.004), '#fffaf0')])
+    return O
+def vali_(c, d):      # va li nhỏ vừa tay vua: gốc ở quai xách
+    return nhe('vali', [(box((0,-.150,0), .125,.090,.050,.018), Y2(c, d)), ([box((s*.066,-.150,0), .011,.0925,.0525,.003) for s in (-1,1)], '#fff2dc'), ([box((s*.066,-.105,.053), .015,.012,.005,.003) for s in (-1,1)], GOLD), ([cap((-.042,-.012,0), (.042,-.012,0), .011), cap((-.042,-.062,0), (-.042,-.012,0), .009), cap((.042,-.062,0), (.042,-.012,0), .009)], '#8e6656'), (extr(star(.030,.014), .004, (0,-.150,.051)), '#ffd868')], .5)
+P('vali1')(lambda: vali_('#f0826c', '#cc6458')); P('vali2')(lambda: vali_('#5aa4b8', '#3f8098'))
+def mu_(prof, c, d, dai, rd, yd, them=()):      # mũ tiện tròn: prof từ tâm đáy ra vành rồi lên chóp; dải băng quanh thân ở độ cao yd; gốc giữa đáy
+    return nhe('mu', [(lathe(prof, n=30), Y2(c, d)), (lathe([(rd,yd),(rd+.004,yd+.002),(rd+.003,yd+.022),(rd-.002,yd+.024)], n=30), dai), *them], .6)
+@P('mu1')
+def f(): return mu_([(0,.004),(.100,.002),(.172,.010),(.190,.022),(.186,.028),(.120,.016),(.114,.060),(.104,.098),(.070,.112),(0,.104)], '#f0826c', '#cc6458', KEM, .117, .020)
+@P('mu2')
+def f(): return mu_([(0,.004),(.100,.002),(.168,.004),(.172,.010),(.168,.015),(.108,.014),(.105,.076),(.098,.082),(0,.082)], '#f8dc98', '#dcb468', '#4a88b8', .108, .020)
+@P('mu3')
+def f(): return mu_([(0,.004),(.090,.002),(.128,.008),(.146,.026),(.140,.030),(.108,.016),(.106,.050),(.090,.086),(.050,.106),(0,.110)], '#a894d8', '#8470b8', '#ffd86c', .108, .018)
+@P('mu4')
+def f():      # mũ lưỡi trai: lưỡi trai chìa ra trước
+    return nhe('mu', [(lathe([(0,.004),(.104,.004),(.108,.012),(.104,.044),(.086,.076),(.050,.092),(0,.096)], n=30), Y2('#78c49c', '#509c78')), (ell((0,.012,.115), .078,.010,.082), Y2('#fff2dc', '#e4d0ac')), (ell((0,.097,0), .015,.010,.015), '#fff2dc'), (extr(star(.030,.014), .008, (0,.046,.099), (-14,0,0)), '#ffd868')], .6)
+@P('mu5')
+def f(): return mu_([(0,.004),(.090,.002),(.138,.004),(.148,.016),(.142,.021),(.096,.014),(.092,.080),(.102,.150),(.098,.156),(0,.156)], '#4a9cb4', '#357890', '#ffc84a', .097, .018)
+def o_(c, d):      # cái ô cụp, dài .44: trục dọc y, gốc giữa thân, cán cong ở dưới
+    k = 8; nep = grid('nep', lambda U, W: np.stack([(.006+.034*np.sin(np.pi*np.clip(W*.86+.10,0,1))**.8)*(1+.16*np.cos(U*2*np.pi*k))*np.sin(U*2*np.pi), -.075+.265*W, (.006+.034*np.sin(np.pi*np.clip(W*.86+.10,0,1))**.8)*(1+.16*np.cos(U*2*np.pi*k))*np.cos(U*2*np.pi)], 1), k*4, 7, lambda P, n: np.where((np.abs(P[:,1]+.055) < .008)[:,None], hexrgb('#fff2dc'), mix(d, c, ss(np.cos(np.arctan2(P[:,0],P[:,2])*k), -.6, .8))), jitter=0)
+    can = nhe('can', [(cap((0,-.17,0), (0,.215,0), .006), '#e8d0a8'), (cap((0,.19,0), (0,.222,0), .007, .003), GOLD), (tube([(0,-.150,0),(0,-.190,0),(.010,-.212,0),(.030,-.220,0),(.050,-.210,0),(.056,-.188,0)], .0105), '#a8785c')], .5)
+    return fuse('o', [nep, can])
+for i_, (c, d) in enumerate((('#ffcf5c','#e0a038'), ('#f29eb6','#d07894'), ('#7cc8e0','#4c9cc0'), ('#8cd09c','#58a470'))): P(f'o{i_+1}')((lambda c, d: lambda: o_(c, d))(c, d))
+@P('bong9')
+def f():      # chín quả bóng bay chụm dây ở gốc: hàng 2, 3, 4, không quả nào che quả nào
+    C = ['#f0826c','#ffcf5c','#74bcd4','#f29eb6','#78c49c','#a894d8','#ffb070','#5aa4b8','#f8dc7c']; R = .112; Q = [(-.125,.50,.04),(.125,.50,-.04),(-.245,.735,-.03),(0,.745,.05),(.245,.735,-.03),(-.37,.965,.03),(-.125,.985,-.05),(.125,.985,.04),(.37,.965,-.03)]; L = []
+    for (x, y, z), c in zip(Q, C):
+        o = nhe('q', [(ell((x,y,z), R,R*1.13,R), (lambda c: lambda P, n: mix(mix(np.array(hexrgb(c))*.84, hexrgb(c), ss(n[:,1]*.6+n[:,2]*.6, -.6, .5)), '#ffffff', ss(n@np.array([-.45,.62,.64]), .88, .97)*.75))(c)), (ell((x,y-R*1.16,z), .014,.012,.014), c), (tube([(x,y-R*1.17,z), (x*.62,(y-R)*.62,z*.6), (0,0,0)], .0034), '#fffaf0')], .5); L.append(o)
+    return fuse('bong9', L)
 P.run()

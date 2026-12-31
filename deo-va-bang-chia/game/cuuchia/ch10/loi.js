@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l7.phepTinh": "80 : 10 = ?", "t2.l8.phepTinh": "80 : 10 = 8", "t3.l6.phepTinh": "100 : 10 = ?", "t3.l7.phepTinh": "100 : 10 = 10", "t3.l8.phepTinh": "50 : 10 = 5", "t4.l9.phepTinh": "90 : 10 = 9", "t5.l4.phepTinh": "30 : 10 = 3"
+  "t2.l7.phepTinh": "80 : 10 = ?", "t2.l8.phepTinh": "80 : 10 = 8", "t3.l6.phepTinh": "100 : 10 = ?", "t3.l7.phepTinh": "100 : 10 = 10", "t3.l8.phepTinh": "50 : 10 = 5", "t4.l9.phepTinh": "90 : 10 = 9", "t6.l2.phepTinh": "10 : 10 = 1", "t6.l4.phepTinh": "20 : 10 = 2", "t6.l6.phepTinh": "40 : 10 = ?", "t6.l7.phepTinh": "40 : 10 = 4", "t6.l9.phepTinh": "60 : 10 = 6", "t6.l12.phepTinh": "70 : 10 = ?", "t6.l13.phepTinh": "70 : 10 = 7", "t5.l4.phepTinh": "30 : 10 = 3"
  },
  "chu": {
   "t1.l1": ["dau", "Đậu", "Mười! Chín! Tám! Bảy! Sáu! Năm!"],
@@ -51,6 +51,20 @@ export const LOI = {
   "t4.l9": ["com", "Cốm", "Chín mươi mà mất số không thì chỉ còn chín. Mình mất gần hết giờ chơi đấy!"],
   "t4.l10": ["ke", "Dẫn truyện", "Số không hoảng quá, bật khỏi đầu Vua, nảy tưng tưng! Bé đuổi theo bắt lấy, dán vào đồng hồ nhé!"],
   "t4.l11": ["deoem", "Dẻo em", "Trả đồng hồ này! Ta đội cái cũ thôi. Cái cũ không… nhảy lung tung."],
+  "t6.l1": ["deoem", "Dẻo em", "Thi nhảy đi! Trên này nhún một cái là xa tận mười mét!"],
+  "t6.l2": ["en", "Én", "Vạch đầu tiên cách đây mười mét. Mười chia mười bằng một. Một cú nhảy là tới!"],
+  "t6.l3": ["ke", "Dẫn truyện", "Vua nhún một cái… bay qua vạch… bay qua cả Én… vừa bay vừa vẫy tay chào."],
+  "t6.l4": ["dau", "Đậu", "Tớ nhảy hai mươi mét! Hai mươi chia mười bằng hai. Hai cú, vèo!"],
+  "t6.l5": ["ke", "Dẫn truyện", "Phập! Đậu cắm đầu xuống hố thiên thạch. Chỉ còn hai cái chân ngọ nguậy trên miệng hố."],
+  "t6.l6": ["ke", "Dẫn truyện", "Cái hố cách đây bốn mươi mét. Bé vuốt lên cho Dẻo nhảy tới cứu Đậu, đúng số cú nhé!"],
+  "t6.l7": ["deo", "Dẻo", "Bốn cú! Bốn mươi chia mười bằng bốn. Đậu ơi, nắm lấy tay tớ!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Bốc! Đậu bật ra như cái nút chai, trên đầu còn đội nguyên một hòn đá Mặt Trăng."],
+  "t6.l9": ["bedeo", "Bé Dẻo", "Em nhảy sáu mươi mét. Sáu mươi chia mười bằng sáu. Em sẽ nhảy thật nghiêm túc ạ."],
+  "t6.l10": ["ke", "Dẫn truyện", "Váy Bé Dẻo phồng lên như cái dù. Cú thứ sáu, cô bé cứ lơ lửng mãi, mặt vẫn rất nghiêm túc."],
+  "t6.l11": ["com", "Cốm", "Vua đâu rồi nhỉ? Trời ơi, trôi ra tận bảy mươi mét rồi kìa!"],
+  "t6.l12": ["ke", "Dẫn truyện", "Bé giúp Vua nhảy về nhé! Bảy mươi mét, thiếu một cú là chưa tới nhà đâu!"],
+  "t6.l13": ["deoem", "Dẻo em", "Bảy mươi chia mười bằng bảy! Ta về đích rồi! Về… bằng mông!"],
+  "t6.l14": ["en", "Én", "Giải nhảy xa nhất: Vua Tí Hon! Giải nhảy đúng chỗ nhất: để dành, chưa ai nhận được."],
   "t5.l1": ["com", "Cốm", "Số không đứng một mình thì chẳng là gì. Đứng sau số chín, nó làm nên cả một buổi chơi!"],
   "t5.l2": ["deo", "Dẻo", "Giống Dẻo em nhỉ? Bé tí tẹo, mà đứng vào đâu là chỗ ấy có chuyện!"],
   "t5.l3": ["deoem", "Dẻo em", "Ta coi đó là lời khen!"],

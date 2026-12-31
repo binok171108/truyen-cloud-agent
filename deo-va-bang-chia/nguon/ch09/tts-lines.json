@@ -355,9 +355,121 @@
    "text": "Chìa khóa tí hon! Nó đúng là cỡ của ta!"
   },
   {
+   "id": "cuuchia-ch09-t6-l1",
+   "goc": "moi09.t6.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong phòng đồng hồ, chín con chim cúc cu nằm lăn quay. Đồng hồ thì đứng im re."
+  },
+  {
+   "id": "cuuchia-ch09-t6-l2",
+   "goc": "moi09.t6.l2",
+   "scene": "s5",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Chim đói đấy! Đủ chín bạn cùng kêu thì đồng hồ mới chịu chạy."
+  },
+  {
+   "id": "cuuchia-ch09-t6-l3",
+   "goc": "moi09.t6.l3",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Ta có chín hạt kê đây. Chín chia chín bằng một. Mỗi bạn một hạt nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l4",
+   "goc": "moi09.t6.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cúc… Cả chín bạn chỉ kêu được một nửa, rồi lại lăn ra. Chưa đủ no!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l5",
+   "goc": "moi09.t6.l5",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Tìm thấy túi năm mươi tư hạt. Năm cộng bốn là chín. Chia được!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l6",
+   "goc": "moi09.t6.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả lắc đung đưa, rắc hạt cho chim. Bé chạm đúng lúc quả lắc tới giữa thì hạt mới rơi đều nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l7",
+   "goc": "moi09.t6.l7",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Năm mươi tư chia chín bằng sáu. Mỗi bạn sáu hạt, má bạn nào cũng phồng lên!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l8",
+   "goc": "moi09.t6.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cúc cu! Đồng hồ giật mình, chạy… ngược. Dẻo đang đi tới, tự dưng đi giật lùi."
+  },
+  {
+   "id": "cuuchia-ch09-t6-l9",
+   "goc": "moi09.t6.l9",
+   "scene": "s5",
+   "voice": "besao",
+   "speaker": "Bé Sao",
+   "text": "Sáu mươi ba hạt nữa nào! Sáu mươi ba chia chín bằng bảy!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l10",
+   "goc": "moi09.t6.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lần này nó chạy nhanh quá! Chân ai cũng quay tít, Vua chạy ba vòng quanh phòng rồi mới biết."
+  },
+  {
+   "id": "cuuchia-ch09-t6-l11",
+   "goc": "moi09.t6.l11",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bảy mươi hai chia chín bằng tám! Ăn đi, ăn cho no, rồi đi chậm lại giùm ta!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l12",
+   "goc": "moi09.t6.l12",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thôi thôi, no quá rồi! Chim tròn như quả bưởi, kẹt cả vào cửa tổ kìa."
+  },
+  {
+   "id": "cuuchia-ch09-t6-l13",
+   "goc": "moi09.t6.l13",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còn chín mươi hạt để dành bữa mai. Bé rắc cho đều vào chín cái bát nhé!"
+  },
+  {
+   "id": "cuuchia-ch09-t6-l14",
+   "goc": "moi09.t6.l14",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp. Chín mươi chia chín bằng mười. Mỗi bát mười hạt. Các bạn chim gật đầu, đúng nhịp tích tắc."
+  },
+  {
    "id": "cuuchia-ch09-t5-l1",
    "goc": "moi09.t5.l1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "besao",
    "speaker": "Bé Sao",
    "text": "Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!"
@@ -365,7 +477,7 @@
   {
    "id": "cuuchia-ch09-t5-l2",
    "goc": "moi09.t5.l2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác."
@@ -373,7 +485,7 @@
   {
    "id": "cuuchia-ch09-t5-l3",
    "goc": "moi09.t5.l3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé."
@@ -381,7 +493,7 @@
   {
    "id": "cuuchia-ch09-t5-l4",
    "goc": "moi09.t5.l4",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "bin",
    "speaker": "Robot Bin",
    "text": "Bíp. Nhắc khẽ: vương miện của Vua đang đội ở chân."
@@ -389,7 +501,7 @@
   {
    "id": "cuuchia-ch09-t5-l5",
    "goc": "moi09.t5.l5",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cổng tháp từ từ mở. Nắng chiều ùa vào, vàng rực cả sàn."
@@ -397,7 +509,7 @@
   {
    "id": "cuuchia-ch09-t5-l6",
    "goc": "moi09.t5.l6",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "com",
    "speaker": "Cốm",
    "text": "Ơ, có ai đứng chờ mình ngoài kia thế nhỉ?"
@@ -405,7 +517,7 @@
   {
    "id": "cuuchia-ch09-q1-cauHoi",
    "goc": "moi09.q1.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cửa nào là cửa thật, số chia hết cho chín?"
@@ -413,7 +525,7 @@
   {
    "id": "cuuchia-ch09-q1-khen",
    "goc": "moi09.q1.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Năm với bốn là chín! Cửa mở rồi."
@@ -421,7 +533,7 @@
   {
    "id": "cuuchia-ch09-q1-goiY",
    "goc": "moi09.q1.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cộng hai chữ số lại, xem số nào được chín."
@@ -429,7 +541,7 @@
   {
    "id": "cuuchia-ch09-q1-lc1",
    "goc": "moi09.q1.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "54"
@@ -437,7 +549,7 @@
   {
    "id": "cuuchia-ch09-q1-lc2",
    "goc": "moi09.q1.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "46"
@@ -445,7 +557,7 @@
   {
    "id": "cuuchia-ch09-q1-lc3",
    "goc": "moi09.q1.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "19"
@@ -453,7 +565,7 @@
   {
    "id": "cuuchia-ch09-q2-cauHoi",
    "goc": "moi09.q2.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số chín lộn ngược thì trông giống số nào?"
@@ -461,7 +573,7 @@
   {
    "id": "cuuchia-ch09-q2-khen",
    "goc": "moi09.q2.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số sáu! Vì thế Vua mới gặp cái chổi hoài."
@@ -469,7 +581,7 @@
   {
    "id": "cuuchia-ch09-q2-goiY",
    "goc": "moi09.q2.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Thử nghiêng đầu như Vua đi bằng tay xem!"
@@ -477,7 +589,7 @@
   {
    "id": "cuuchia-ch09-q2-lc1",
    "goc": "moi09.q2.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số sáu"
@@ -485,7 +597,7 @@
   {
    "id": "cuuchia-ch09-q2-lc2",
    "goc": "moi09.q2.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số tám"
@@ -493,7 +605,7 @@
   {
    "id": "cuuchia-ch09-q2-lc3",
    "goc": "moi09.q2.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số không"
@@ -501,7 +613,7 @@
   {
    "id": "cuuchia-ch09-q3-cauHoi",
    "goc": "moi09.q3.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sáu mươi ba chia chín bằng mấy? 63 : 9 = ?"
@@ -509,7 +621,7 @@
   {
    "id": "cuuchia-ch09-q3-khen",
    "goc": "moi09.q3.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy! Tách một cái là mở."
@@ -517,7 +629,7 @@
   {
    "id": "cuuchia-ch09-q3-goiY",
    "goc": "moi09.q3.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chín nhân mấy thì bằng sáu mươi ba?"
@@ -525,7 +637,7 @@
   {
    "id": "cuuchia-ch09-q3-lc1",
    "goc": "moi09.q3.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "7"
@@ -533,7 +645,7 @@
   {
    "id": "cuuchia-ch09-q3-lc2",
    "goc": "moi09.q3.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "6"
@@ -541,7 +653,7 @@
   {
    "id": "cuuchia-ch09-q3-lc3",
    "goc": "moi09.q3.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "9"
@@ -549,7 +661,7 @@
   {
    "id": "cuuchia-ch09-q4-cauHoi",
    "goc": "moi09.q4.cauHoi",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Ổ khóa còn số bảy đứng trước. Số nào đi cùng để chia hết cho chín?"
@@ -557,7 +669,7 @@
   {
    "id": "cuuchia-ch09-q4-khen",
    "goc": "moi09.q4.khen",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số hai! Bảy mươi hai chia chín bằng tám đấy."
@@ -565,7 +677,7 @@
   {
    "id": "cuuchia-ch09-q4-goiY",
    "goc": "moi09.q4.goiY",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy cộng mấy thì được chín?"
@@ -573,7 +685,7 @@
   {
    "id": "cuuchia-ch09-q4-lc1",
    "goc": "moi09.q4.lc1",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số hai"
@@ -581,7 +693,7 @@
   {
    "id": "cuuchia-ch09-q4-lc2",
    "goc": "moi09.q4.lc2",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số chín"
@@ -589,7 +701,7 @@
   {
    "id": "cuuchia-ch09-q4-lc3",
    "goc": "moi09.q4.lc3",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Số bảy"
@@ -597,7 +709,7 @@
   {
    "id": "cuuchia-ch09-ket",
    "goc": "moi09.ket",
-   "scene": "s5",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Cái chổi đang quét sân, ngẩng lên: Lối ra à? Tôi đi ra đi vào suốt. Sao không ai hỏi tôi?"

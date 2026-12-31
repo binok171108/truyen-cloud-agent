@@ -174,4 +174,80 @@ def f():      # bốn cánh cối xay gió, quay quanh z; gốc ở trục
 @P('nhammat')
 def f():      # mi mắt nhắm của gà con: hai miếng lông vàng và nét cong; gắn vào khớp đầu, gốc giữa hai mắt
     return nhe('nhammat', [([ell((s*.028,0,0), .0155,.0165,.006) for s in (-1,1)], '#ffd45c'), ([tube([(s*.028+x,-.002-.007*(1-(x/.011)**2),.0065) for x in (-.011,-.006,0,.006,.011)], .0022) for s in (-1,1)], '#4a3038')], .5)
+# ═════ trang t6: nhà ong sáu cạnh. Cây cong, que sáp, bó que, phòng ong, phòng ong chúa, ong thợ, ong chúa, va li, chăn, Dẻo gập thành hình sáu cạnh
+RC = .150      # tâm que tới tâm phòng, dùng y hệt trong chapter-script.js
+LG = lambda i, R=RC, z=0: (R*math.cos(math.radians(90-60*i)), R*math.sin(math.radians(90-60*i)), z)      # đỉnh thứ i, từ đỉnh trên cùng, theo chiều kim đồng hồ
+SAP = lambda P, n: mix(mix('#e8a83c', '#ffe08c', ss(n[:,2]*.7+n[:,1]*.4, -.4, .9)), '#fff0b8', ss(nz3(P, 60, 9), .3, .6)*.5)
+def thanh(a, b, d=.062, t=.0112):      # một que sáp dẹt nối a với b, dày theo z
+    a, b = np.array(a, float), np.array(b, float); m = (a+b)/2; v = b-a; L = np.linalg.norm(v); return box(tuple(m), L/2-.001, t, d, .007, (0, 0, math.degrees(math.atan2(v[1], v[0]))))
+@P('que')
+def f(): return nhe('que', [(thanh((0,0,0), (RC,0,0)), SAP)], .7, pivot=(0,0,0))      # que nằm dọc +x, gốc ở đầu que
+@P('bo6')
+def f():      # bó sáu que buộc dải xanh; gốc giữa bó, que nằm ngang theo x
+    return nhe('bo6', [([box((0,y,z), RC*.62, .013, .013, .006) for y, z in ((-.026,-.028),(-.026,0),(-.026,.028),(0,-.014),(0,.014),(.026,0))], SAP), (ring((0,-.004,0), .046, .008, axis='x', n=10), '#4a88a6'), ([ell((.0,.050,s*.016), .008,.012,.016,(s*30,0,0)) for s in (-1,1)], '#4a88a6')], .36)
+def phong_(ten, lung, them=()):
+    o = nhe(ten, [([thanh(LG(i), LG(i+1)) for i in range(6)], SAP), (extr([LG(i, RC-.004)[:2] for i in range(6)][::-1], .012, (0,0,-.050)), lung)], .7); return fuse(ten, [o, nhe('h', list(them), .3)]) if them else o
+@P('pong')
+def f(): return phong_('pong', lambda P, n: mix('#ffb84a', '#fff0a8', ss(-np.hypot(P[:,0],P[:,1]), -.13, -.01)))
+def bonho(x, y, z, c, r=.017): return [([ell((x+r*1.05*math.cos(a), y+r*1.05*math.sin(a), z), r*.72, r*.72, .007) for a in np.linspace(0,6.283,6)[:-1]], c), (ell((x,y,z+.006), r*.55, r*.55, .008), '#ffd45c')]
+@P('pongchua')
+def f():      # phòng ong chúa: hoa ở các góc, rèm hồng nhỏ, vương miện bé dưới đáy phòng
+    h = []
+    for i, c in ((1,'#f29eb6'),(2,'#fff6ea'),(3,'#f29eb6'),(4,'#fff6ea'),(5,'#f29eb6')): h += bonho(*LG(i, RC+.004)[:2], .068, c, .021)
+    rem = [([ell((s*(.060+.022*k), .066-.020*k-.012*(k == 0), .030), .020, .046-.010*k, .010, (0,0,s*14)) for s in (-1,1) for k in range(2)], '#f6b4c6')]
+    return phong_('pong', lambda P, n: mix('#ffb0a0', '#fff2b0', ss(-np.hypot(P[:,0],P[:,1]), -.13, -.01)), h+rem)
+@P('khuon')
+def f():      # nét chấm sáu cạnh cho ngón tay đi theo, mũi tên ở cạnh đầu
+    D_ = [ell(tuple(np.array(LG(i))+(np.array(LG(i+1))-np.array(LG(i)))*t), .0085, .0085, .004) for i in range(6) for t in (.17,.5,.83)]; a, b = np.array(LG(0, RC+.030)), np.array(LG(1, RC+.030)); m, u = a+(b-a)*.44, (b-a)/np.linalg.norm(b-a); v = np.array([-u[1],u[0],0])
+    return nhe('khuon', [(D_, '#fffdf0'), (extr([tuple((m+u*.034)[:2]), tuple((m+v*.022-u*.010)[:2]), tuple((m-v*.022-u*.010)[:2])][::-1], .008), '#f0826c'), (cap(tuple(m-u*.040), tuple(m-u*.008), .007), '#f0826c')], .3)
+def ong_(chua=False):      # ong tròn, đứng, mặt về +z, gốc ở giữa thân; không có ngòi. Nút: than, canh, nham (mi nhắm phủ lên mắt)
+    k = 1.22 if chua else 1.0; V0, V1, N0 = ('#f8b43c','#ffe486','#8a5a3c')
+    def mau(P, n):
+        y = P[:,1]/k; c = mix(V0, V1, ss(n[:,1]*.5+n[:,2]*.6, -.7, .8)); s = ((y < -.012) & (y > -.030)) | ((y < -.045) & (y > -.061)); return np.where(s[:,None], hexrgb(N0), c)
+    than = [(lathe(curve([(0,-.074),(.034,-.069),(.058,-.045),(.066,-.012),(.062,.022),(.045,.052),(.020,.066),(0,.069)], 4), (0,0,0), n=20), mau), ([cap((s*.018,.060,.004), (s*.034,.098,.012), .0042,.0034) for s in (-1,1)]+[ell((s*.036,.102,.013), .0085) for s in (-1,1)], N0), ([ell((s*.038,.004,.049), .0105,.0070,.006,(0,s*32,0)) for s in (-1,1)], '#f6a4a0'), (tube([(x,.006-.006*(1-(x/.010)**2),.0665) for x in (-.010,-.005,0,.005,.010)], .0021), '#7a4438'), ([ell((s*.022,-.076,.012), .013,.008,.017) for s in (-1,1)], N0), ([ell((s*.062,-.014,.018), .009,.015,.010,(0,0,s*-28)) for s in (-1,1)], V1)]
+    if chua: than += [(ring((0,.0,0), .0665, .010, n=20, a0=0), '#f29eb6'), ([ell((0,-.008,.074), .013,.011,.008)], '#e8607c'), (cyl((0,.060,0), (0,.074,0), .024,.026, n=16), VANG), ([cap((.023*math.sin(a),.072,.023*math.cos(a)), (.027*math.sin(a),.090,.027*math.cos(a)), .0065,.002) for a in np.linspace(0,6.283,6)[:-1]], VANG), (ell((0,.070,.026), .005), '#e8604c')]
+    def sc(o):
+        if k != 1.0: setV(o, V(o)*k)
+        return o
+    m = [([ell((s*.0225,.026,.0525), .0118,.0142,.0085,(0,s*22,0)) for s in (-1,1)], '#3a2c34'), ([ell((s*.0225+.0035,.0315,.0605), .0042,.0048,.003) for s in (-1,1)], '#ffffff')]
+    if chua: m += [([cap((s*.032,.033,.052), (s*(.041+.003*j),.040-.007*j,.050), .0020,.0012) for s in (-1,1) for j in range(3)], '#3a2c34')]
+    T_ = sc(fuse('than', [nhe('a', than[:1], .7), nhe('b', than[1:], .34), nhe('c', m, .42)])); C_ = sc(nhe('canh', [([ell((s*.074,.030,-.030), .044,.027,.006,(0,s*18,s*26)) for s in (-1,1)]+[ell((s*.064,-.002,-.032), .028,.018,.005,(0,s*18,s*-8)) for s in (-1,1)], lambda P, n: mix('#bfe4f0', '#ffffff', ss(P[:,1], -.02, .05)))], .4, pivot=(0,.01,-.03)))
+    H_ = sc(nhe('nham', [([ell((s*.0225,.027,.0535), .0145,.0168,.0100,(0,s*22,0)) for s in (-1,1)], '#fbd468'), ([tube([(s*.0225+x,.024-.006*(1-(x/.011)**2),.0650-.0020*s*x/.011) for x in (-.011,-.0055,0,.0055,.011)], .0026) for s in (-1,1)], '#3a2c34')], .3)); return [T_, C_, H_]
+@P('ong')
+def f(): return ong_()
+@P('ongchua')
+def f(): return ong_(True)
+@P('vali')
+def f():      # va li tí hon của ong chúa; gốc giữa quai
+    return nhe('vali', [(box((0,-.062,0), .050,.034,.020,.008), hai('#f0a084', '#c8644c')), ([box((s*.026,-.062,0), .006,.0355,.0215,.003) for s in (-1,1)], '#fff0d0'), (tube([(-.018,-.028,0),(-.016,-.010,0),(.016,-.010,0),(.018,-.028,0)], .0046), '#8a5a3c'), (ell((0,-.040,.021), .006), VANG)], .5)
+@P('chan')
+def f():      # chăn chắp vải của ong, phủ cong lên bụng tròn; gốc giữa chăn
+    def ham(U, V_): x, y = (U-.5)*.215, (V_-.5)*.120; return np.stack([x, y+.006*np.sin(U*14), .030-2.1*x*x-2.0*y*y+.004*np.sin(U*19)], 1)
+    C6 = ['#8cc8c4','#fff2dc','#f29eb6','#ffd46c','#9cc8e8']; col = lambda P, n: np.array([hexrgb(C6[(int((x+.12)/.043)+2*int((y+.07)/.040)) % 5]) for x, y in P[:,:2]]); us, vs = np.linspace(0,1,21), np.linspace(0,1,13)
+    a = grid('a', ham, us, vs, col, jitter=.01, flip=False, wrap=False); b = grid('b', lambda U, V_: ham(U, V_)-np.array([0,0,.004]), us, vs, '#fff2dc', jitter=.01, flip=True, wrap=False); return fuse('chan', [a, b])
+def deo6_(ten, bk, cong, chan2=0):      # sáu cạnh bằng tay chân Dẻo: tay trên, tay dưới, cẳng chân; bk nhân bán kính từng đỉnh, cong độ võng từng cạnh. Gốc giữa hình
+    R6 = .270; Vt = [np.array(LG(i, R6*bk[i])) for i in range(6)]
+    def canh6(i, t):
+        a, b = Vt[i], Vt[(i+1) % 6]; u = b-a; return a+u*t+np.array([-u[1],u[0],0])/np.linalg.norm(u)*cong[i]*math.sin(math.pi*t)
+    tay = [tube([tuple(canh6(i, t)) for t in np.linspace(0, 1, 6 if cong[i] else 2)], .040) for i in range(6)]
+    vien = np.array([canh6(i, t) for i in range(6) for t in (0,.2,.4,.6,.8)]+[Vt[0]]); tam = vien[:-1].mean(0); kv = np.linspace(0, 1, len(vien))
+    def ham(U, V_):      # bụng phồng nhẹ căng giữa sáu cạnh
+        x, y = np.interp(U, kv, vien[:,0]), np.interp(U, kv, vien[:,1]); return np.stack([tam[0]+(x-tam[0])*V_, tam[1]+(y-tam[1])*V_, .024*(1-V_**2)-.016], 1)
+    BUNG = lambda P, n: mix('#4a4656', '#8a8298', ss(-np.hypot(P[:,0]-tam[0], P[:,1]-tam[1]), -.21, -.03))
+    bung_ = grid('bung', ham, kv, np.linspace(.001, 1, 8), BUNG, jitter=.01, flip=False, wrap=False); lung_ = grid('lung', lambda U, V_: ham(U, V_)*np.array([1,1,0])+np.array([0,0,-.03]), kv, np.linspace(.001, 1, 3), D1, jitter=.01, flip=True, wrap=False)
+    soc = [(tam[0]+(.010+.034*k/18)*math.cos(k/18*9.6), tam[1]+(.010+.034*k/18)*math.sin(k/18*9.6), .011) for k in range(19)]
+    g = Vt[3]; na = lambda s: 35 if chan2 and s > 0 else 0
+    Q = [(tay, hai('#565262', D0)), (tube(soc, .0070,.0050), '#c4bcd2'), ([ell(tuple(Vt[i]), .050,.050,.047) for i in (1,5)], hai('#5e5a6a', D0)), ([ell((g[0]+s*.072, g[1]-.055+(chan2 if s > 0 else 0), .042), .064,.015,.084,(0,s*24,na(s))) for s in (-1,1)], '#fff0d8')]
+    P_ = [([ell(tuple(Vt[i]+np.array([0,.006,.012])), .056,.050,.050) for i in (2,4)]+[ell(tuple(Vt[i]+np.array([-.030*(1 if i == 2 else -1),.030-.024*j,.048])), .024,.013,.014) for i in (2,4) for j in range(3)], '#fffaf4'), ([ell((g[0]+s*.070, g[1]-.020+(chan2 if s > 0 else 0), .040), .062,.046,.080,(0,s*24,na(s))) for s in (-1,1)], hai('#ffa04c', '#f07a28'))]
+    return fuse(ten, [nhe('a', Q, .4), nhe('b', P_, .5), bung_, lung_])
+@P('deo6')
+def f(): return [deo6_('thang', (1,1,1,1,1,1), (0,)*6), deo6_('meo', (1,.78,1.26,.92,1.10,1.30), (.05,-.03,.07,.02,-.05,.06), .07)]
+@P('caycong')
+def f():      # cây già cong mình sau bão, chìa một cành ngang; mẩu tổ cũ rách còn dính; gốc ở chân cây
+    r = np.random.default_rng(17); T1 = curve([(0,-.06,0),(-.05,.45,-.02),(.02,.95,-.03),(.02,1.38,-.02),(.22,1.70,.0),(.62,1.80,.04),(1.10,1.79,.05),(1.62,1.86,.04)], 4); n_ = len(T1)-1
+    VO = lambda P, n: mix(mix('#a87850', '#e4bc8c', ss(n[:,2]*.6+n[:,1]*.4-n[:,0]*.2, -.6, .9)), '#8a5c44', ss(np.sin(P[:,1]*34+np.sin(P[:,0]*21)*2)*np.sin(P[:,0]*30+P[:,2]*40), .35, .9)*.5)
+    LA = lambda P, n: mix('#4a9c5c', '#b8dc68', ss(n[:,1]*.7+n[:,2]*.4+nz3(P, 9, 4)*.3, -.6, .9)); than = [cap(tuple(T1[i]), tuple(T1[i+1]), .140-.098*(i/n_)**.75, .140-.098*((i+1)/n_)**.75) for i in range(n_)]+[cap((0,.10,0), (.17*math.cos(a),-.04,.14*math.sin(a)), .075,.045) for a in (.3,1.6,2.9,4.6)]+[cap((.02,1.36,-.02), (-.26,1.78,-.06), .060,.030), cap((.62,1.80,.04), (.74,2.02,.0), .032,.016), cap((1.40,1.83,.04), (1.50,2.00,.02), .024,.012)]
+    la = [ell((x,y,z), a, a*.72, a*.74) for x, y, z, a in ((-.34,1.90,-.06,.24),(-.12,2.06,-.10,.22),(-.50,1.74,-.04,.16),(.78,2.10,-.02,.17),(.98,2.05,-.06,.12),(1.54,2.06,.0,.15),(1.72,1.95,.03,.12))]
+    sap = [ell((x,1.735-.0*k,.045), .045,.030,.040) for k, x in enumerate((.47,.76,1.04,1.33))]+[cap((x,1.74,.045), (x+.01,1.715-.03*(k % 2),.045), .022,.010) for k, x in enumerate((.47,.76,1.04,1.33))]
+    return nhe('caycong', [(than, VO), (la, LA), (sap, SAP), ([ell((.12*math.cos(a),.015,.13*math.sin(a)), .10,.035,.07) for a in (.6,2.2,3.9,5.4)], '#94c45c')], .5)
 P.run()

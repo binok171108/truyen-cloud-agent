@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l9.phepTinh": "14 : 7 = ?", "t2.l10.phepTinh": "14 : 7 = 2", "t3.l3.phepTinh": "21 : 7 = ?", "t3.l4.phepTinh": "21 : 7 = 3", "t3.l9.phepTinh": "42 : 7 = ?", "t3.l10.phepTinh": "42 : 7 = 6", "t5.l3.phepTinh": "28 : 7 = 4", "t5.l4.phepTinh": "7 : 7 = 1"
+  "t2.l9.phepTinh": "14 : 7 = ?", "t2.l10.phepTinh": "14 : 7 = 2", "t3.l3.phepTinh": "21 : 7 = ?", "t3.l4.phepTinh": "21 : 7 = 3", "t3.l9.phepTinh": "42 : 7 = ?", "t3.l10.phepTinh": "42 : 7 = 6", "t6.l2.phepTinh": "35 : 7 = 5", "t6.l6.phepTinh": "49 : 7 = ?", "t6.l7.phepTinh": "49 : 7 = 7", "t6.l8.phepTinh": "56 : 7 = 8", "t6.l10.phepTinh": "63 : 7 = 9", "t6.l12.phepTinh": "70 : 7 = ?", "t6.l13.phepTinh": "70 : 7 = 10", "t5.l3.phepTinh": "28 : 7 = 4", "t5.l4.phepTinh": "7 : 7 = 1"
  },
  "chu": {
   "t1.l1": ["bedeo", "Bé Dẻo", "Nhật ký Trại Sinh Tồn. Ngày đầu tiên: lều gãy cột. Anh Dẻo đứng vào làm cột lều."],
@@ -51,6 +51,21 @@ export const LOI = {
   "t4.l6": ["bedeo", "Bé Dẻo", "Cho công bằng, Vua nợ anh Dẻo sáu tuần làm cột. Bắt đầu từ tối nay ạ."],
   "t4.l7": ["ke", "Dẫn truyện", "Vua nhỏ xíu giơ hai tay lên trời, đứng thật thẳng, đầu gối run run."],
   "t4.l8": ["deo", "Dẻo", "Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho."],
+  "t6.l1": ["ke", "Dẫn truyện", "Lạch cạch, lạch cạch. Bưu tá tới! Bưu tá là một bác ốc sên, kéo theo một túi thư to đùng."],
+  "t6.l2": ["op", "DJ Ộp", "Ộp! Thư này gửi ba mươi lăm ngày trước. Ba mươi lăm chia bảy bằng năm. Đi đường mất năm tuần!"],
+  "t6.l3": ["com", "Cốm", "Của Mẹ chị đấy! Mẹ viết: Bánh vừa ra lò, các con ăn ngay cho nóng nhé."],
+  "t6.l4": ["ke", "Dẫn truyện", "Dẻo gõ thử cái bánh. Cốp! Cứng như đá. Cả nhà bèn dùng luôn làm búa đóng cọc lều."],
+  "t6.l5": ["bedeo", "Bé Dẻo", "Gói này có một hạt đậu, gửi bốn mươi chín ngày rồi. Sao cái gói cứ cựa quậy thế ạ?"],
+  "t6.l6": ["ke", "Dẫn truyện", "Bé xoay vòng lịch nhé, mỗi vòng là một tuần! Xoay hết bốn mươi chín ngày, xem hạt đậu lớn tới đâu!"],
+  "t6.l7": ["op", "DJ Ộp", "Bảy vòng! Bốn mươi chín chia bảy bằng bảy! Ộp, nó mọc xuyên phong bì, đội cả tớ lên rồi!"],
+  "t6.l8": ["mo", "Mơ", "Thư của tớ này… Năm mươi sáu chia bảy bằng tám… Mời Mơ dự tiệc ngủ… tám tuần trước… lỡ mất rồi…"],
+  "t6.l9": ["deo", "Dẻo", "Hộp này gửi sáu mươi ba ngày, ghi là: Tặng Vua một bạn sâu, nhớ mở ngay."],
+  "t6.l10": ["bedeo", "Bé Dẻo", "Sáu mươi ba chia bảy bằng chín. Chín tuần thì bạn sâu lớn lắm rồi. Vua mở khẽ thôi ạ!"],
+  "t6.l11": ["ke", "Dẫn truyện", "Nắp hộp bật ra. Sâu đâu chẳng thấy, chỉ thấy một chú bướm vàng đậu lên mũi Vua."],
+  "t6.l12": ["ke", "Dẫn truyện", "Còn lá cuối cùng, đi tận bảy mươi ngày. Bé vuốt bóc từng con tem, mỗi con tem là một tuần!"],
+  "t6.l13": ["op", "DJ Ộp", "Bảy mươi chia bảy bằng mười. Mười tuần! Người gửi là… tớ? Tớ gửi cho tớ à?"],
+  "t6.l14": ["com", "Cốm", "Trong thư dặn: Ộp nhớ mang ô nhé, trại này hay mưa lắm."],
+  "t6.l15": ["ke", "Dẫn truyện", "Lộp bộp… Ào! Mưa đổ xuống đúng lúc đọc xong. Cả nhà ôm nhau dưới… lá đậu khổng lồ."],
   "t5.l1": ["ke", "Dẫn truyện", "Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò."],
   "t5.l2": ["mo", "Mơ", "Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…"],
   "t5.l3": ["com", "Cốm", "Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé!"],

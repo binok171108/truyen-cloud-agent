@@ -1,5 +1,5 @@
 // Chương 1 · Vua Tí Hon chia cho một.  a: nhà hai gian, phòng Cốm và phòng tiệc (x -12) · b: ga tàu hoàng gia (x 0) · c: cửa hàng hộp quà của Khoai và sân cát (x 12)
-// Bánh nảy đầy phòng, toa tàu kêu "Còn trống!", túi bi rách, trốn tìm một mình; viên bi thứ mười là manh mối đầu tiên của Bé Dư.
+// Bánh nảy đầy phòng, toa tàu kêu "Còn trống!", chồng hành lý lắc lư leo tám bậc rồi bay theo chín quả bóng, túi bi rách, trốn tìm một mình; viên bi thứ mười là manh mối đầu tiên của Bé Dư.
 const A = -12, B = 0, C = 12, RAY = [-2.42, 0.082];      // đường ray: z, y mặt ray
 const khung = (x, y, z, dist, pitch = 6, yaw = 0, up) => ({ target: [x, y, z], yaw, pitch, dist, fov: 40, ...(up ? { up } : {}) });
 const noi = (id, face, pose = 'idle') => ['pose', id, pose, face, true];
@@ -16,6 +16,11 @@ const TOA = (k) => B + 1.99 - 0.9 * (k - 1), TAU = { ga: [B + 3.05, RAY[1], RAY[
 const DUONG = [[-3.90, -1.72], [-3.26, -0.52], [-2.66, -1.66], [-2.04, -0.50], [-1.52, -1.50]].map(([x, z]) => [C + x, z < -1 ? 0.075 : 0.035, z]);
 const BI4 = [[-3.80, -1.30], [-3.44, -1.02], [-3.38, -0.46], [-3.02, -0.86], [-2.86, -1.52], [-2.42, -1.54], [-2.46, -1.04], [-2.02, -0.76], [-1.86, -0.42], [-1.62, -1.10]].map(([x, z]) => [C + x, z]);
 const BI5 = [[2.36, -0.94], [2.50, -0.52], [2.80, -0.78], [2.74, -0.34], [3.10, -0.98], [3.20, -0.50], [3.46, -0.76], [3.62, -0.40], [3.82, -0.96]].map(([x, z]) => [C + x, z]);
+// ── trang t6: thang tám bậc (giống TX0, TW, TH trong world.py), đồ rơi chỗ nào, thứ tự chồng đồ nghiêng (-1 trái, 1 phải)
+const BAC = (k) => (k < 1 ? [B + 3.18, -1.25] : [B + 3.50 + 0.22 * (k - 1) + (k < 8 ? 0.11 : 0.24), -1.25]), V6 = [B + 0.32, -1.12], BEN = [-1, 1, -1, -1, 1, -1, 1, 1], ROI = [C - 3.30, -0.72], CAO = 1.78;
+const VL = ['vali1', 'vali2'], MU = ['mu1', 'mu2', 'mu3', 'mu4', 'mu5'], OO = ['o1', 'o2', 'o3', 'o4'], DAY = [...VL, ...MU, ...OO], HMU = [0.100, 0.078, 0.098, 0.088, 0.156];
+const DAT6 = { vali1: [B - 0.12, 0.30, -0.58, 0, 14, 0], vali2: [B + 0.76, 0.30, -0.62, 0, -18, 0], mu1: [B - 0.62, 0.062, -0.44, 0, 0, 0], mu2: [B + 0.30, 0.062, -0.44, 0, 0, 0], mu3: [B + 1.22, 0.062, -0.70, 0, 0, 0], mu4: [B - 0.52, 0.062, -0.80, 0, 40, 0], mu5: [B + 0.36, 0.062, -0.78, 0, 0, 0],
+  o1: [B - 1.02, 0.10, -0.66, 0, 24, 90], o2: [B + 0.82, 0.10, -0.32, 0, -12, 90], o3: [B - 0.16, 0.10, -0.28, 0, 8, 90], o4: [B + 1.30, 0.10, -0.40, 0, 30, 90] };
 const RBI = 0.068, HANG = [C + 4.76, 0.045, -2.42], DONG = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => `d${i}`);
 const cr = (a, b, c, d, t) => 0.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t * t * t), tren = (u, j) => { const n = DUONG.length - 1, x = u * n, i = Math.min(n - 1, Math.floor(x)), g = (k) => DUONG[Math.max(0, Math.min(n, k))][j]; return cr(g(i - 1), g(i), g(i + 1), g(i + 2), x - i); };
 const GOM = BI4.map(([x, z]) => { let b = 9, u = 0; for (let k = 0; k <= 80; k++) { const d = Math.hypot(tren(k / 80, 0) - x, tren(k / 80, 2) - z); if (d < b) { b = d; u = k / 80; } } return Math.min(0.95, u); });      // túi đi tới đâu thì viên bi nào nhảy vào
@@ -120,11 +125,115 @@ const calls = {
     world.tween(90000, (k) => { if (world.__chop !== me) return; const t = (k * 90) % 2.3, nh = (t > 1.05 && t < 1.17) || (t > 1.33 && t < 1.45); m.enabled = !nh; n.enabled = nh; });
   },
 };
+// ── trang t6: chồng hành lý của vua. Một vòng lặp đặt mọi món mỗi khung hình: nằm đất, bay tới, hay đang được vác (mũ chồng cong theo độ nghiêng, va li lủng lẳng, ô kẹp nách, kẹp cằm, ô nằm ngang trên chóp)
+const GOI = (b) => (b < 0 ? '👈 Sắp đổ bên trái! Vuốt sang trái!' : '👉 Sắp đổ bên phải! Vuốt sang phải!');
+const dinh = () => { const S = window.__story.world.__hl, a = window.__story.cast.actors[V]; return [a.curX + (S?.lean || 0) * 0.004, a.curY + 0.62, a.curZ]; };
+const qe = (x, y, z) => new pc.Quat().setFromEulerAngles(x, y, z), huongtoi = (d) => { const u = pc.Vec3.UP, v = d.clone().normalize(), c = new pc.Vec3().cross(u, v), l = c.length(); return l < 1e-4 ? new pc.Quat() : new pc.Quat().setFromAxisAngle(c.mulScalar(1 / l), Math.atan2(l, u.dot(v)) / D2R); };
+const xoeTay = (a, A, Bb) => { for (const [k, g] of [['armA', A], ['armB', Bb]]) { const b = a.bones[k]; if (!b) continue; const g0 = b.__bq6 ||= b.bq.clone(); b.bq = g ? qe(g[0] || 0, 0, g[2]).mul(g0) : g0.clone(); } };
+const banTay = (a, k) => { const s = a.sockets[k === 'armA' ? 'L' : 'R'] || a.bones[k].e; return s.getPosition().clone(); };
+Object.assign(calls, {
+  don6({ world, cast }) { cast.actors[V].spec.onTop = cast.actors.bedeo.spec.onTop = false; const S = world.__hl; world.__hl = null; const a = cast.actors[V]; if (a.bones?.armA?.__bq6) xoeTay(a, null, null); if (S) for (const k of [...DAY, 'bong9']) { const e = world.props[k]; if (e.enabled || e.parent !== world.root) world.P.reset(k); } },
+  hl0(ctx) {
+    const { world, cast } = ctx; calls.don6(ctx); const S = world.__hl = { it: {}, lean: 0, v: 0, to: 0, che: 0, chex: 0, y: 0, than: false, den: 0, bac: 0, s: [1, 1, 1], sx: [1, 1, 1], t: 0 }; let k0 = 0;
+    world.tween(36e5, (k) => { if (world.__hl !== S) return; const dt = Math.min(0.05, (k - k0) * 3600); k0 = k; S.t += dt; calls.ve6(world, cast, S, dt); });
+  },
+  // chỗ của từng món ngay lúc này: { p, r }
+  cho6(world, cast, S, key, q) {
+    const a = cast.actors[V], w = q.w; if (w === 'dat') { const d = DAT6[key]; return { p: new pc.Vec3(d[0], d[1], d[2]), r: qe(0, d[4], 0).mul(qe(0, 0, d[5])) }; }
+    if (w === 'com') { const c = cast.actors.com, i = OO.indexOf(key), y = c.curYaw * D2R, f = [Math.sin(y), Math.cos(y)]; return { p: new pc.Vec3(c.curX + f[0] * 0.21 + (i - 1.5) * 0.075, c.curY + 0.40 + (i % 3 ? 0.03 : 0), c.curZ + f[1] * 0.21 + (i % 2) * 0.02), r: qe(0, 0, (1.5 - i) * 15) }; }
+    if (w === 'bedeo') { const c = cast.actors.bedeo, h = banTay(c, 'armA'); return { p: h.add(new pc.Vec3(0, 0, 0.03)), r: qe(Math.sin(S.t * 1.3) * 3, 0, -10 + Math.sin(S.t * 1.7) * 4) }; }
+    const T = S.kh, P = T.P; if (key === 'bong9') return { p: banTay(a, 'armA').add(new pc.Vec3(0, 0.01, 0)), r: qe(-3, 0, -7 + Math.sin(S.t * 1.7) * 4 - S.lean * 0.15) };
+    if (T.mu[key]) return T.mu[key]; if (key === 'o4') return T.chop;
+    if (key[0] === 'v') { const sg = key === 'vali1' ? 1 : -1, tay = S.bong ? -1 : sg, h = banTay(a, tay > 0 ? 'armA' : 'armB'), lac = Math.sin(S.t * 3.1 + sg) * (S.bay ? 9 : 2) - S.lean * 0.25; if (S.bong) h.add(new pc.Vec3(sg * 0.07 - 0.03, 0, sg * 0.07)); h.y -= 0.012; const g = world.heightFn(h.x, h.z) + 0.243; if (h.y < g && a.curY + S.y + 0.5 > g - 0.24) h.y = g; return { p: h, r: qe(0, a.curYaw * 0.4 + (S.bong ? 0 : -sg * 28), 0).mul(qe(0, 0, S.bong ? lac + sg * 9 : lac)) }; }
+    if (key === 'o3') return { p: P.mieng.clone().add(T.f.clone().mulScalar(0.058)).add(T.u.clone().mulScalar(-0.074)), r: qe(0, a.curYaw * 0.8, 0).mul(qe(0, 0, 90 - S.lean * 0.4 + Math.sin(S.t * 2.2) * 3)) };
+    const sg = key === 'o1' ? 1 : -1, d = T.x.clone().mulScalar(sg * 0.80).add(T.u.clone().mulScalar(0.34)).add(T.f.clone().mulScalar(0.42)).normalize(); return { p: P.nguc.clone().add(T.x.clone().mulScalar(sg * 0.075)).add(T.u.clone().mulScalar(0.035)).add(d.clone().mulScalar(0.10)), r: huongtoi(d) };
+  },
+  ve6(world, cast, S, dt) {
+    const a = cast.actors[V]; if (!a?.bones?.head) return;
+    S.v += ((S.to - S.lean) * 46 - S.v * 4.6) * dt; S.lean += S.v * dt; S.chex += (S.che - S.chex) * Math.min(1, dt * 7); for (let i = 0; i < 3; i++) S.sx[i] += (S.s[i] - S.sx[i]) * Math.min(1, dt * 14); const nhe = S.cao ? Math.sin(S.t * 2.7) * S.cao : 0, L = S.lean + nhe;
+    if (S.than) dangCung(a, { s: S.sx.slice(), r: [0, 0, S.bay ? Math.sin(S.t * 1.8) * 7 : -L * 0.30], y: S.y + (S.bay ? Math.sin(S.t * 2.1) * 0.05 : 0) });
+    const h = a.bones.head.e, H = h.getPosition().clone(), u = h.up.clone().normalize(), f = a.holder.forward.clone().mulScalar(-1).normalize(), x = a.holder.right.clone().normalize(); S.kh = { u, f, x, mu: {}, P: { mieng: a.bones.mouth.e.getPosition().clone(), nguc: a.bones.spine.e.getPosition().clone() } };
+    let p = H.clone().add(u.clone().mulScalar(0.232 * S.sx[1] - S.chex * 0.082)).add(f.clone().mulScalar(S.chex * 0.030)), r = qe(0, a.curYaw * 0.5, 0); r = qe(0, 0, -L * 0.30).mul(r).mul(qe(S.chex * 9, 0, 0));
+    MU.forEach((k, i) => { r = qe(0, 0, -L * 0.24).mul(r); S.kh.mu[k] = { p: p.clone(), r: r.clone() }; p = p.clone().add(r.transformVector(new pc.Vec3(0, HMU[i], 0))); });
+    S.kh.chop = { p: p.clone().add(new pc.Vec3(0, 0.034, 0)), r: qe(0, 0, 90 - L * 1.05 + Math.sin(S.t * 2.0) * 5) };
+    for (const [key, q] of Object.entries(S.it)) {
+      const e = world.props[key]; if (q.tre > 0) { q.tre -= dt * 1000; if (q.an0) e.enabled = false; if (q.tre > 0) { if (!q.cu) continue; } else { q.t = 0; const g = e.getPosition(); q.f = q.tu ? { p: new pc.Vec3(...q.tu), r: qe(0, 0, 0) } : { p: g.clone(), r: e.getRotation().clone() }; q.cu = null; } }
+      const Q = q.cu || q; let P_, R_; if (q.troi) { q.tt = (q.tt || 0) + dt; const g = q.troi; P_ = new pc.Vec3(g.p.x + q.tt * 0.35, g.p.y + q.tt * q.tt * 1.7 + 0.3 * q.tt, g.p.z); R_ = g.r; if (q.tt > 2.0) { e.enabled = false; delete S.it[key]; continue; } }
+      else { const g = calls.cho6(world, cast, S, key, Q); P_ = g.p; R_ = g.r; if (!q.cu && q.t < 1) { q.t = Math.min(1, q.t + dt * 1000 / q.ms); const n = q.nay ? 0.55 : 1, k = Math.min(1, q.t / n), m = q.nay ? k : smooth(k), y = q.t < n || !q.nay ? Math.sin(Math.PI * k) * q.cao : Math.abs(Math.sin((q.t - n) / (1 - n) * 2 * Math.PI)) * 0.13 * (1 - q.t) / (1 - n) * 1.6; P_ = new pc.Vec3(q.f.p.x + (P_.x - q.f.p.x) * m, q.f.p.y + (P_.y - q.f.p.y) * m + y, q.f.p.z + (P_.z - q.f.p.z) * m); R_ = new pc.Quat().slerp(q.f.r, R_, m); if (k < 1 && q.xoay) R_ = qe(0, 0, -360 * k * q.xoay).mul(R_); if (q.t >= 1 || (q.nay && k >= 1 && !q.dap)) { if (!q.dap) { q.dap = true; q.xong?.(); } } } }
+      const cha = q.troi || q.t < 1 ? world.root : Q.w === 'com' ? cast.actors.com.wrap : Q.w === 'bedeo' ? cast.actors.bedeo.wrap : Q.w === 'mang' ? a.wrap : world.root; if (e.parent !== cha) { e.reparent(cha); e.setLocalScale(1, 1, 1); } e.enabled = true; e.__touched = true; e.setPosition(P_); e.setRotation(R_);
+    }
+  },
+  dua({ world }, key, w, o = {}) { const S = world.__hl, e = world.props[key]; if (!S) return; const c = S.it[key]; if (c && c.w === w && !c.troi) { if (!o.ms) { c.t = 1; c.tre = 0; c.cu = null; } return; } const g = e.getPosition(); S.it[key] = { w, t: o.ms ? 0 : 1, tre: o.tre || 0, cu: o.tre && c ? { w: c.w } : null, ms: o.ms || 1, cao: o.cao ?? 0.3, f: { p: g.clone(), r: e.getRotation().clone() }, ...o }; },
+  // vác thêm: ds = các món, ms = bay bao lâu, cach = cách nhau
+  len(ctx, ds, ms = 0, cach = 0) { const { world, cast, run, now } = ctx, S = world.__hl; if (!S) return; S.than = true; if (S.it.vali1 || ds.includes('vali1')) xoeTay(cast.actors[V], [0, 0, 26], [0, 0, -26]); if (ds.includes('mu5')) S.cao = 5; ds.forEach((k, i) => calls.dua(ctx, k, 'mang', now || !ms ? {} : { ms, tre: i * cach + 1, cao: k[0] === 'm' ? 0.85 - i * 0.08 : k[0] === 'o' ? 0.3 : 0.12, xoay: k[0] === 'm' ? 1 : 0, xong: () => { S.v += (i % 2 ? 1 : -1) * (k[0] === 'm' ? 70 : 30); run(['emit', 'star', k, { n: 4 }]); run(['nhun', V, 0.04, 1, 260]); } })); },
+  // "Nhẹ như không!": người rướn lên, tay dài ngoẵng mà va li vẫn dính đất
+  nhac({ world, run, now }, on = 1) { const S = world.__hl; if (!S) return; if (!on || now) { S.s = [1, 1, 1]; run(['gian', V, { tay: 1.12 }], now); return; } run(['pose', V, 'gasp', [V6[0] + 0.1, 2]]); S.s = [0.86, 1.26, 0.86]; run(['gian', V, { tay: 1.9 }]); run(['emit', 'drops', { at: V, d: [0, 0.16, 0.1] }, { ms: 1900, rate: 5, area: [0.1, 0.02, 0.02] }]); const t = { a: 0 }; world.tween(2600, (k) => { if (world.__hl !== S || t.a) return; const m = k * 2.6; if (m < 1.9) S.s = [0.86 + Math.sin(m * 38) * 0.03, 1.26 + Math.sin(m * 31) * 0.03, 0.86]; else { t.a = 1; S.s = [1, 1, 1]; run(['gian', V, { tay: 1.12 }]); run(['emit', 'dust', { at: V, d: [0, -0.3, 0.1] }, { n: 6 }]); } }); },
+  che({ world, now }, k) { const S = world.__hl; if (!S) return; S.che = k; if (now) S.chex = k; else if (k) S.v += 60; },
+  // mũ sụp xuống mắt: vua quay trái, quay phải, đi về đâu cũng không biết
+  mo({ world, run, now, cast }) { const S = world.__hl, a = cast.actors[V]; if (!S || now) return; world.tween(3600, (k) => { if (world.__hl !== S || !S.che || a.waypoints?.length) return; const t = k * 3.6; a.goalYaw = k >= 1 ? 15 : 15 + Math.sin(t * 1.9) * 78; S.to = k >= 1 ? 0 : Math.sin(t * 3.8) * 13; }); },
+  cam(ctx, on) { const S = ctx.world.__hl; if (!S) return; for (const [i, k] of OO.entries()) if (on || S.it[k]?.w === 'dat' || !S.it[k]) calls.dua(ctx, k, 'com', ctx.now || !on ? {} : { ms: 380, tre: i * 90 + 1, cao: 0.2 }); },
+  choang({ world, now }, v) { const S = world.__hl; if (S && !now) { S.v += v * 7; } },
+  chanthang(ctx) { const { world, run, now } = ctx, S = world.__hl; if (!S) return; S.che = 0; S.den = 0; S.bac = 0; S.leo = false; S.cao = 4; S.to = BEN[0] * 13; run(['walk', V, BAC(0), [BAC(0)[0] + 0.5, 0.6], 2.7], now); calls.gac(); },
+  // bé đỡ đúng một cái: vua leo thêm một bậc. Vuốt nhanh thì các bậc xếp hàng chờ
+  buoc(ctx, i) {
+    const { world, cast, now } = ctx, S = world.__hl; if (!S) return; S.den = Math.max(S.den, i); S.than = true; cast.actors[V].spec.onTop = true;
+    if (now) { S.bac = S.den; S.leo = false; S.y = 0; S.to = S.den < 8 ? BEN[S.den] * 13 : 0; S.lean = S.to; S.v = 0; const g = BAC(S.den); cast.setActorImmediate(V, { x: g[0], z: g[1], yaw: 24, pose: 'idle', ignoreCollisions: true }); return; }
+    const h = document.querySelector('.kb-panel .sort-prompt'); if (h && i < 8) h.textContent = GOI(BEN[i]); if (S.bac < S.den && !S.leo) calls.leo6(ctx);
+  },
+  leo6(ctx) {
+    const { world, cast, run } = ctx, S = world.__hl, a = cast.actors[V]; if (!S || S.bac >= S.den) { if (S) S.leo = false; return; } S.leo = true; const voi = S.den - S.bac > 1, tiep = (ms, fn) => world.tween(ms, (k) => { if (k >= 1 && world.__hl === S) fn(); });
+    if (S.bac === 0 && a.waypoints?.length) { tiep(90, () => calls.leo6(ctx)); return; }
+    const k = S.bac + 1, [x1, z1] = BAC(k), x0 = a.curX, z0 = a.curZ, y0 = world.heightFn(x0, z0), y1 = world.heightFn(x1, z1), ms = voi ? 270 : 460; S.to = -BEN[k - 1] * 5; run(['emit', 'sparkle', { at: V, d: [BEN[k - 1] * 0.25, 0.45, 0.1] }, { n: 8 }]);
+    if (k === 4 || k === 7) run(['focus', k === 4 ? khung(B + 4.25, 0.98, -1.25, 2.65, 6) : khung(B + 4.70, 1.22, -1.25, 2.7, 5)]);
+    world.tween(ms, (u) => { if (world.__hl !== S) return; const x = x0 + (x1 - x0) * u, z = z0 + (z1 - z0) * u; cast.setActorImmediate(V, { x, z, yaw: 34, pose: 'idle', ignoreCollisions: true }); S.y = u >= 1 ? 0 : y0 + (y1 - y0) * u + Math.sin(Math.PI * u) * 0.13 - world.heightFn(x, z); if (u < 1) return;
+      S.bac = k; S.s = [1.12, 0.86, 1.12]; tiep(110, () => { S.s = [1, 1, 1]; }); run(['glow', `thang/b${k}`, 0, 1100, 0.8]); run(['emit', 'dust', [x1, y1 + 0.02, z1 + 0.18], { n: 3 }]); S.to = k < 8 ? BEN[k] * (13 + k * 1.2) : 0; if (k === 8) { S.cao = 2.5; run(['fx', { at: V, d: [0, 0.6, 0] }]); a.goalYaw = 20; } tiep(voi ? 40 : 240, () => calls.leo6(ctx)); });
+  },
+  // tay bé: chỉ cái vuốt về đúng phía đang đổ mới tính; vuốt nhầm thì chồng đồ chao thêm một cái rồi thôi, không đổ
+  gac() {
+    if (typeof window === 'undefined' || window.__gac01) return; window.__gac01 = true; let pad = null, x0 = 0, d0 = 0, di = 0;
+    const tro = () => { const s = window.__story, b = s?.script.scenes[s.getSceneIdx()]?.beats[s.getBeatIdx()]; return b?.interactive?.leo ? s.world.__hl : null; };
+    addEventListener('pointerdown', (e) => { if (!e.isTrusted) return; pad = tro() ? e.target?.closest?.('.kb-swipe') : null; x0 = e.clientX; d0 = di = 0; }, true);
+    addEventListener('pointermove', (e) => { const S = pad && e.isTrusted ? tro() : null; if (!S) return; e.stopImmediatePropagation(); const dx = e.clientX - x0; x0 = e.clientX; if (Math.abs(dx) < 0.5) return; const d = Math.sign(dx); if (d !== d0) { d0 = d; di = 0; } const was = di; di += Math.abs(dx); if (was >= 28 || di < 28 || S.den >= 8) return;
+      if (d !== BEN[S.den]) { S.v += BEN[S.den] * 60; return; } const o = { bubbles: true, cancelable: true, pointerId: e.pointerId, clientY: e.clientY }; pad.dispatchEvent(new PointerEvent('pointerdown', { ...o, clientX: 0 })); pad.dispatchEvent(new PointerEvent('pointermove', { ...o, clientX: d * 40 })); pad.dispatchEvent(new PointerEvent('pointerup', { ...o, clientX: d * 40 })); try { pad.setPointerCapture(e.pointerId); } catch (_) { /* tay đã nhấc */ } }, true);
+    for (const n of ['pointerup', 'pointercancel']) addEventListener(n, (e) => { if (e.isTrusted) pad = null; }, true);
+  },
+  bong(ctx, ai) { const { world, cast, run, now } = ctx, S = world.__hl; if (!S) return; if (ai !== V) { cast.actors.bedeo.spec.onTop = true; calls.dua(ctx, 'bong9', 'bedeo'); return; } S.bong = true; xoeTay(cast.actors[V], [0, 0, 152], [0, 0, -30]); run(['gian', V, { tay: 2.0 }], now); calls.dua(ctx, 'bong9', 'mang', now ? {} : { ms: 520, cao: 0.1 }); if (!now) run(['pose', V, 'idle', [V6[0] + 5.2, 2]]); },
+  // vèo: bóng kéo tay dài ra, chân nhón, rồi cả vua lẫn đống đồ bay lên
+  bay6(ctx, ms = 1500) { const { world, cast, run, now } = ctx, S = world.__hl; if (!S) return; calls.bong({ ...ctx, now: true }, V); if (S.bay && ms) return; S.bay = true; S.cao = 6; const me = S.len = {}; if (now || !ms) { if (now || S.y < 0.2) S.y = CAO; else { const y0 = S.y; world.tween(500, (k) => { if (S.len === me) S.y = y0 + (CAO - y0) * smooth(k); }); } return; } S.s = [0.86, 1.25, 0.86]; run(['pose', V, 'gasp', [V6[0] + 5.2, 2]]); run(['emit', 'dust', { at: V, d: [0, -0.3, 0.1] }, { n: 8 }]);
+    world.tween(ms, (k) => { if (S.len !== me) return; if (k > 0.35) S.s = [1, 1, 1]; S.y = CAO * (k < 0.15 ? 0 : 1 - (1 - (k - 0.15) / 0.85) ** 2.4); }); },
+  xuongthang(ctx) { const a = ctx.cast.actors.bedeo; a.spec.onTop = false; if (Math.abs(a.curZ + 1.2) < 0.1 && a.curX < B + 6.1) calls.nhay(ctx, 'bedeo', [B + 6.95, -0.44], [B + 5.8, 0.6], 400, 0.4); },
+  // vua trôi theo bóng, trên đầu cả nhà đang đi bộ, tới trước cửa hàng
+  treo(ctx) { const { world, cast, run } = ctx; let S = world.__hl; if (S?.den > 7 || S?.bay) { xoeTay(cast.actors[V], [0, 0, 152], [0, 0, -30]); run(['gian', V, { tay: 2.0 }], true); if (S.troi) return; } else { calls.hl0(ctx); S = world.__hl; calls.len({ ...ctx, now: true }, DAY); S.den = S.bac = 8; } calls.bay6({ ...ctx, now: true }); S.den = 8; S.yt = 1.62; S.y = S.yt; cast.setActorImmediate(V, { x: ROI[0], z: ROI[1], yaw: 15, pose: 'idle', ignoreCollisions: true }); },
+  troi(ctx, ms) { const { world, cast } = ctx; if (!world.__hl) return; calls.bay6(ctx, 0); const S = world.__hl, a = cast.actors[V], x0 = a.curX, z0 = a.curZ, y0 = world.heightFn(x0, z0) + (S.y || CAO), me = S.troi = {}; S.len = null; xoeTay(a, [0, 0, 152], [0, 0, -30]);
+    world.tween(ms, (k) => { if (S.troi !== me || world.__hl !== S) return; const m = smooth(k), x = x0 + (ROI[0] - x0) * m, z = z0 + (ROI[1] - z0) * m; cast.setActorImmediate(V, { x, z, yaw: 40 - 25 * k, pose: 'idle', ignoreCollisions: true }); a.gian = { tay: 2.0 }; S.y = y0 + (1.62 - y0) * m - (world.heightFn(x, z) - world.heightFn(...ROI)) * (1 - k); }); },
+  // tuột dây: vua rơi bịch xuống đất, bóng mang cả đống hành lý bay mất
+  roi(ctx, nhanh) {
+    const { world, cast, run, now } = ctx, S = world.__hl, a = cast.actors[V]; if (!S?.bay) return; S.bay = false; S.troi = S.len = null; S.bong = false; a.spec.onTop = false; xoeTay(a, null, null); cast.setActorImmediate(V, { x: ROI[0], z: ROI[1], yaw: 15, pose: 'gasp', ignoreCollisions: false }); run(['gian', V, THU], now || nhanh);
+    if (now || nhanh) { S.than = false; S.y = 0; a.__dang = a.__dangNow = null; a.__deo = true; for (const k of Object.keys(S.it)) { world.props[k].enabled = false; delete S.it[k]; } return; }
+    for (const [k, q] of Object.entries(S.it)) { const e = world.props[k]; q.t = 1; q.tre = 0; q.cu = null; q.troi = { p: e.getPosition().clone(), r: e.getRotation().clone() }; } const y0 = S.y, me = S.len = {}; S.cao = 0;
+    world.tween(2300, (k) => { if (S.len !== me || !S.than) return; const t = k * 2.3; if (t < 0.40) { S.y = y0 * (1 - (t / 0.40) ** 2); S.sx = [0.9, 1.15, 0.9]; S.s = S.sx.slice(); } else { S.y = 0; if (!S.bich) { S.bich = true; S.sx = [1.62, 0.30, 1.62]; S.s = [1.62, 0.30, 1.62]; for (const d of [-0.42, 0.42]) run(['emit', 'dust', [ROI[0] + d, 0.08, ROI[1]], { n: 5 }]); run(['fx', [ROI[0], 0.35, ROI[1]]]); } if (t > 1.45) S.s = [1, 1, 1]; if (k >= 1) { S.than = false; run(['dang', V, null, 0]); run(['pose', V, 'idle', [ROI[0] + 0.2, 2]]); run(['nhun', V, 0.14, 2, 700]); } } });
+  },
+  roi0(ctx) { const S = ctx.world.__hl; if (!S) return; if (S.bay) calls.roi(ctx, true); else if (S.than) { S.len = null; S.than = false; S.y = 0; ctx.run(['dang', V, null, 200]); } },
+  // tàu chạy khuất bên phải, vòng về từ bên trái, phanh kít: hành lý từ các toa bắn ra, vua văng ra sau cùng
+  tauvong(ctx) {
+    const { world, cast, run, now } = ctx, S = world.__hl, e = world.props.tau, a = cast.actors[V], g = TAU.ga; world.__tau = null; if (now || !S) { calls.vong0(ctx); return; } const me = S.vong = {}; S.than = true;
+    world.tween(3300, (k) => { if (S.vong !== me) return; const t = k * 3.3, x = t < 1.7 ? g[0] + 8.2 * (t / 1.7) ** 1.8 : g[0] - 8.0 * Math.max(0, 1 - (t - 1.75) / 1.5) ** 1.9; e.setPosition(x, g[1] + Math.abs(Math.sin(t * 22)) * 0.012, g[2]); const xv = Math.max(B - 5.0, Math.min(B + 6.2, x - 1.06)); cast.setActorImmediate(V, { x: xv, z: RAY[0], yaw: 30, pose: t < 1.7 ? 'idle' : 'gasp', ignoreCollisions: true }); S.y = 0.42 - world.heightFn(xv, RAY[0]);
+      if (k < 1) return; e.setPosition(...g); S.y = 0; run(['emit', 'smoke', { at: 'tau', d: [0.2, 0.1, 0.2] }, { n: 8 }]); run(['rung', 'tau/dau', 500]);
+      DAY.forEach((q, i) => { const d = DAT6[q]; world.props[q].enabled = false; calls.dua(ctx, q, 'dat', { ms: 880, tre: 60 + [0, 5, 2, 7, 9, 4, 10, 1, 8, 3, 6][i] * 125, cao: 0.75, nay: true, an0: true, xoay: 1, tu: [d[0] + 0.25, 0.75, RAY[0] + 0.1], xong: () => run(['emit', 'dust', [d[0], 0.08, d[2]], { n: 3 }]) }); });
+      world.tween(1350, (u) => { if (u < 1 || S.vong !== me) return; S.than = false; a.__dang = a.__dangNow = null; calls.bat6(ctx, 600, () => { run(['dang', V, { s: [1.35, 0.5, 1.35], y: 0 }, 90]); run(['emit', 'dust', [V6[0], 0.1, V6[1] + 0.1], { n: 8 }]); world.tween(420, (z) => { if (z >= 1 && world.__hl === S) run(['dang', V, null, 260]); }); }); }); });
+  },
+  bat6(ctx, ms, xong) {
+    const { world, cast } = ctx, a = cast.actors[V], P = [[a.curX, 0.42, a.curZ], [TOA(3), 0.50, RAY[0]], [V6[0], world.heightFn(...V6), V6[1]]], me = a.__hop = {}; if (a.curX < TOA(3) + 0.5) P.splice(1, 1); a.__lac = null; a.__dang = a.__dangNow = null; const n = P.length - 1; let cu = 0;
+    world.tween(ms * (n > 1 ? 1.7 : 1), (k) => { if (a.__hop !== me) return; const j = Math.min(n - 1, Math.floor(k * n)), u = k * n - j, [p, q] = [P[j], P[j + 1]], x = p[0] + (q[0] - p[0]) * u, z = p[2] + (q[2] - p[2]) * u; if (j !== cu) { cu = j; ctx.run(['rung', 'tau/toa3', 300]); ctx.run(['emit', 'star', [p[0], p[1] + 0.1, p[2] + 0.2], { n: 5 }]); }
+      cast.setActorImmediate(V, { x, z, yaw: j < n - 1 ? -70 : 10, pose: 'gasp', ignoreCollisions: true }); a.holder.setLocalPosition(0, k >= 1 ? 0 : p[1] + (q[1] - p[1]) * u + Math.sin(Math.PI * u) * 0.5 - world.heightFn(x, z), 0); if (k >= 1) { a.goalYaw = 10; a.__hop = null; xong?.(); } });
+  },
+  vong0(ctx) { const { world, cast } = ctx, S = world.__hl; if (!S) return; const a = cast.actors[V], xa = Math.hypot(a.curX - V6[0], a.curZ - V6[1]) > 0.05; S.vong = null; world.props.tau.setPosition(...TAU.ga); for (const k of DAY) if (!S.it[k]) calls.dua(ctx, k, 'dat'); else { const q = S.it[k]; if (q.an0 && q.tre > 0) { q.tre = 0; q.t = 1; } } if (xa && !a.__hop) { S.y = 0; if (Math.abs(a.curZ - RAY[0]) < 0.4 && Math.abs(a.curX - V6[0]) < 2.6 && !ctx.now) { S.than = false; a.__dang = a.__dangNow = null; calls.bat6(ctx, 460); } else cast.setActorImmediate(V, { x: V6[0], z: V6[1], yaw: 10, pose: 'idle' }); } },
+});
 const theoBanh = (b) => { const p = window.__story.world.props[b].getPosition(), S = NAY[b], g = (j) => S.reduce((t, v) => t + v[j], 0) / S.length; return [g(0) * 0.45 + p.x * 0.55, g(1) * 0.45 + p.y * 0.55 + 0.10, g(2) * 0.45 + p.z * 0.55]; };
 const phim = (x, z, d = 1.55) => khung(x, 0.60, z, d, 3);      // khung cận mặt Cốm mỗi khi "Khoan, chị hỏi một câu"
 
 export const CHAPTER_SCRIPT = {
-  n: 1, id: 'cuuchia-ch01', v: 2, icon: '👑', calls,
+  n: 1, id: 'cuuchia-ch01', v: 3, icon: '👑', calls,
   cast: ['nep', 'khoai'],
   props: {
     vo: { zone: 'a', at: [A - 2.45, 0.08, -1.05], rot: [0, 8, 0] },
@@ -135,6 +244,8 @@ export const CHAPTER_SCRIPT = {
     bung: { at: [A + 3.5, 0.2, -1], hidden: true }, kep: { at: [A + 3, 0.5, -1], hidden: true },
     tau: { at: TAU.ga },
     ...Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map((k) => [`bien${k}`, { model: 'bien', zone: 'b', hidden: true, at: [TOA(k), 0.42, RAY[0]] }])),
+    thang: { zone: 'b', at: [B + 3.50, 0, -1.25] },
+    ...Object.fromEntries([...DAY, 'bong9'].map((k) => [k, { at: [B, 0.3, -0.6], hidden: true }])),
     tui: { zone: 'c', at: [C - 2.05, 0.4, -1.9], off: ['rach', 'va'], hold: { socket: 'FRONT', offset: [0, -0.10, 0.22] } },
     bi: { zone: 'c', at: [C, 0, 0], scale: 1.236, off: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => `b${i}`) },
     vet: { zone: 'c', at: [C, 0, 0], hidden: true },
@@ -150,7 +261,7 @@ export const CHAPTER_SCRIPT = {
     { zone: 'a', light: 'morning', title: 'Phòng của Cốm',
       camera: { target: [A - 2.0, 1.16, -1.0], yaw: 0, pitch: 5, dist: 5.5, fov: 41 }, close: { target: [A - 2.2, 0.80, -1.0], yaw: 0, pitch: 7, dist: 3.6, fov: 41 },
       startActors: { com: { x: A - 3.45, z: -0.62, yaw: 50 }, sao: { x: A - 0.75, y: 1.36, z: -1.35, yaw: -25 } },
-      setup: [['call', 'om', 0], ['gian', 'deo', THU], ['gian', V, THU]],
+      setup: [['call', 'don6'], ['call', 'om', 0], ['gian', 'deo', THU], ['gian', V, THU]],
       cham: [],
       beats: [
         { goc: 't1.l1', do: [['rung', 'vo', 1300], ...sau(1700, ['rung', 'vo', 2600]), ...sau(500, im('com', [A - 2.4, -0.2])), ...sau(3900, ['emit', 'paper', { at: 'vo', d: [0, 0.10, 0] }, { n: 10 }], ['emit', 'dust', { at: 'vo', d: [0, 0.06, 0.1] }, { n: 7 }], im('com', [A - 2.4, -0.2], 'gasp'))] },
@@ -174,7 +285,7 @@ export const CHAPTER_SCRIPT = {
     { zone: 'a', light: 'day', title: 'Phòng tiệc của vua', travelMs: 3300,
       camera: { target: [A + 2.05, 1.08, -1.3], yaw: 0, pitch: 5, dist: 5.0, fov: 41 }, close: { target: [A + 2.2, 0.82, -1.6], yaw: 0, pitch: 9, dist: 3.6, fov: 41 },
       startActors: { com: { x: A + 0.52, z: -0.74, yaw: 35 }, nep: { x: A + 1.95, z: -2.44, yaw: 0 }, deo: { x: A + 1.25, z: -0.70, yaw: 60 }, deoem: { x: A + 2.62, z: -1.0, yaw: -10 }, bedeo: { x: A + 3.10, z: -2.44, yaw: 0 }, sao: { x: A + 0.95, y: 1.42, z: -1.9, yaw: 15 } },
-      setup: [DOI, ['hide', 'sotay'], ['show', 'khaylon'], ['hold', 'nep', 'khaylon'], ...[1, 2, 3, 4].map((i) => ['call', 'tungkhay', i])],
+      setup: [['call', 'don6'], DOI, ['hide', 'sotay'], ['show', 'khaylon'], ['hold', 'nep', 'khaylon'], ...[1, 2, 3, 4].map((i) => ['call', 'tungkhay', i])],
       cham: [],
       beats: [
         { goc: 't2.l1', focus: khung(A + 2.10, 0.74, -1.6, 3.7, 6, 0), do: [DOI, noi('nep', [A + 2.3, 1], 'holdShow'), ...[1, 2, 3, 4].map((i) => ['call', 'tungkhay', i]), im(V, [A + 2.5, 0.6], 'cheer'), ...sau(1500, im(V, [A + 2.5, 0.6], 'gasp')), im('com', [A + 1.6, 1.2], 'cheer'), im('deo', [A + 2.2, 0.5])] },
@@ -195,7 +306,7 @@ export const CHAPTER_SCRIPT = {
       camera: { target: [B - 0.45, 1.14, -1.3], yaw: 0, pitch: 7, dist: 6.0, fov: 41 }, close: { target: [B, 0.74, -1.0], yaw: 0, pitch: 9, dist: 4.0, fov: 41 },
       leave: [['call', 'lan', V, 5000, 7]],
       startActors: { com: { x: B - 3.35, z: -0.36, yaw: 30 }, deo: { x: B - 4.05, z: -0.78, yaw: 40 }, bedeo: { x: B + 2.92, z: -0.86, yaw: -25 }, deoem: { x: SAN[0], z: SAN[1], yaw: 0 }, sao: { x: B - 1.75, y: 1.36, z: -1.3, yaw: 20 } },
-      setup: [DOI, ['emit', 'steam', { at: 'tau', d: [0.33, 0.98, 0] }, { loop: true, rate: 3, area: [0.03, 0.02, 0.03] }]],
+      setup: [['call', 'don6'], DOI, ['emit', 'steam', { at: 'tau', d: [0.33, 0.98, 0] }, { loop: true, rate: 3, area: [0.03, 0.02, 0.03] }]],
       cham: [],
       beats: [
         { goc: 't3.l1', do: [DOI, ['show', 'sotay'], ['hold', 'bedeo', 'sotay'], noi('bedeo', [B + 2.2, 1.2], 'holdShow'), ['emit', 'steam', { at: V, d: [0, -0.05, 0.1] }, { ms: 900, rate: 18, area: [0.05, 0.03, 0.03] }], ['call', 'phong', 0, 1100], ['call', 'lac', V, { deg: 12, hz: 4, ms: 1100 }], ['call', 'kepmui', 0], ...[1, 2, 3, 4, 5, 6, 7].flatMap((k) => sau(1300 + k * 260, ['glow', `tau/toa${k}`, 0, 600, 0.45])), ...sau(1400, im(V, [B + 0.4, 1.6], 'cheer')), im('com', [B - 1.6, 1])] },
@@ -210,17 +321,40 @@ export const CHAPTER_SCRIPT = {
         { goc: 't3.l7', focus: khung(B - 1.42, 0.72, -1.5, 4.5, 8, 0), do: [['dang', V, { s: [1.08, 0.86, 1.08], y: 0 }, 200], ['walk', 'deo', [B - 2.56, -0.98], [B - 1.6, 1.2], 1.5, 'pointAt'], ...sau(1000, noi('deo', [B - 1.6, 1.0], 'pointAt')), ...sau(3000, noi('deo', [B - 1.9, 1.4], 'cheer')), ['call', 'trong6'], im('com', [B - 2.2, 0], 'cheer')] },
         { goc: 't3.l8', focus: khung(B + 2.80, 0.54, -0.85, 1.85, 5, 0), do: [['show', 'sotay'], ['hold', 'bedeo', 'sotay'], noi('bedeo', [B + 2.7, 1.6], 'holdShow'), ['size', 'sotay', 1, 300, 0.6], ...sau(2600, noi('bedeo', [B + 2.2, 0.6], 'holdShow')), im('deo', [B - 1.6, 1.2], 'gasp'), im('com', [B - 2.0, 1.2], 'gasp')] },
       ] },
+    // ═════ Trang 6 · hành lý của cả nhà, cầu thang tám bậc
+    { zone: 'b', light: 'day', title: 'Hành lý của cả nhà',
+      camera: { target: [B - 0.05, 0.98, -1.3], yaw: 0, pitch: 8, dist: 4.6, fov: 41 }, close: { target: [B + 0.3, 0.66, -1.1], yaw: 0, pitch: 8, dist: 2.8, fov: 41 },
+      leave: [['call', 'trong6', 0]],
+      startActors: { com: { x: B + 0.98, z: -1.36, yaw: -10 }, deo: { x: B - 0.52, z: -1.30, yaw: 15 }, bedeo: { x: B + 1.66, z: -1.32, yaw: -15 }, deoem: { x: TOA(1), z: RAY[0], yaw: 20 }, sao: { x: B - 1.30, y: 1.42, z: -1.7, yaw: 20 } },
+      setup: [['call', 'hl0'], DOI, ['call', 'trong6', 0], ['hide', 'sotay'], ['gian', V, THU], ['gian', 'deo', THU], ['emit', 'steam', { at: 'tau', d: [0.33, 0.98, 0] }, { loop: true, rate: 3, area: [0.03, 0.02, 0.03] }]],
+      cham: [],
+      beats: [
+        { goc: 't6.l1', focus: khung(B - 0.02, 0.54, -1.10, 3.05, 12, 0), do: [DOI, ['call', 'tauvong'], ...sau(3300, im('com', V6, 'gasp'), im('deo', V6, 'gasp'), im('bedeo', V6, 'gasp'))] },
+        { goc: 't6.l2', focus: khung(B + 1.06, 0.50, -1.05, 2.2, 10, 0), do: [['call', 'vong0'], ['show', 'sotay'], ['hold', 'bedeo', 'sotay'], ['size', 'sotay', 1, 300, 0.6], noi('bedeo', [B + 0.9, 1.2], 'holdShow'), im(V, 'bedeo'), im('com', [B + 0.9, 1.4]), im('deo', [B + 0.4, 0.8]), ...sau(3000, im(V, [B + 0.5, 1.4], 'gasp'))] },
+        { goc: 't6.l3', focus: khung(V6[0], 0.42, V6[1], 1.95, 9, 0), do: [['call', 'vong0'], noi(V, [B + 0.5, 1.8]), ...sau(700, ['call', 'len', VL, 420, 480]), ...sau(3000, ['call', 'nhac']), im('com', V6), im('bedeo', V6, 'holdShow'), im('deo', V6)] },
+        { goc: 't6.l4', focus: khung(B - 0.06, 0.64, -1.15, 2.45, 7, 0), do: [['call', 'len', VL, 0], ['call', 'nhac', 0], noi('deo', [B - 0.3, 1.6], 'pointAt'), im(V, [B + 0.1, 1.2], 'gasp'), ...sau(1700, ['call', 'len', MU, 520, 430]), ...sau(3200, noi('deo', [B - 0.2, 1.4], 'cheer'))] },
+        { goc: 't6.l5', focus: khung(B + 0.52, 0.70, -1.15, 2.6, 5, 0), do: [['call', 'len', [...VL, ...MU], 0], im('deo', V6), im('com', [B + 0.6, 0.6]), ...sau(1500, ['call', 'che', 1], im('com', V, 'gasp')), ...sau(2600, ['call', 'mo']), ...sau(2800, im('com', V, 'clap'))] },
+        { goc: 't6.l6', focus: khung(B + 1.02, 0.62, -1.36, 1.7, 4, 0), do: [['call', 'len', [...VL, ...MU], 0], ['call', 'cam', 1], noi('com', [B + 1.1, 2.0], 'holdShow'), im(V, 'com'), im('bedeo', 'com', 'holdShow'), im('deo', 'com')] },
+        { goc: 't6.l7', focus: khung(V6[0] + 0.02, 0.62, V6[1], 2.15, 5, 0), do: [['call', 'len', [...VL, ...MU], 0], ['call', 'cam', 0], ['call', 'che', 0], noi(V, [B + 0.45, 2.0]), ...['o1', 'o2', 'o3', 'o4'].flatMap((o, i) => sau([1750, 2250, 2950, 3900][i], ['call', 'len', [o], 460, 0])), ...sau(4400, ['call', 'choang', 26], im(V, [B + 0.4, 2.0], 'gasp')), im('com', V)] },
+        { goc: 't6.l8', focus: khung(B + 3.85, 0.72, -1.25, 2.65, 7, 0), do: [['call', 'len', DAY, 0], ['hide', 'sotay'], ['call', 'chanthang'], ['fly', 'sao', [B + 2.5, 1.55, -1.7], [B + 3.6, 1]], ['walk', 'bedeo', [B + 6.95, -0.44], [B + 5.6, 0.4], 3.2], ...sau(1300, ['walk', 'com', [B + 2.52, -1.42], [B + 3.6, -0.6], 1.9, 'gasp'])],
+          interactive: { type: 'swipe', strokes: 8, minStroke: 26, leo: true, hint: GOI(BEN[0]), doneText: '👑 Lên tới đỉnh rồi!', at: () => dinh(), size: 250, focus: khung(B + 3.85, 0.72, -1.25, 2.65, 7, 0),
+            steps: BEN.map((_, i) => ({ at: (i + 0.5) / 8, do: [['call', 'buoc', i + 1]] })) } },
+        { goc: 't6.l9', focus: khung(B + 4.55, 0.98, -1.2, 3.1, 8, 0), do: [['call', 'buoc', 8], ['fly', 'sao', [B + 4.15, 1.22, -0.95], [B + 4.3, 2.4], 2.2], ...sau(1000, noi('sao', [B + 4.3, 2.4], 'cheer')), noi('sao', [B + 4.3, 2.4], 'pointAt'), ...[1, 2, 3, 4, 5, 6, 7, 8].flatMap((k) => sau(500 + k * 260, ['glow', `thang/b${k}`, 0, 900, 0.75])), ['enter', 'com', [B + 2.52, -1.42], [B + 3.6, -0.6]]] },
+        { goc: 't6.l10', focus: khung(B + 5.74, 1.34, -1.2, 2.5, 4, 0), do: [['call', 'buoc', 8], ['call', 'bong', 'bedeo'], ['fly', 'sao', [B + 4.2, 1.95, -1.7], [B + 5, 1], 1.8], ['call', 'nhay', 'bedeo', [B + 5.92, -1.20], [B + 5.8, 1.6], 620, 0.5], ...sau(660, noi('bedeo', [B + 5.8, 2.0], 'wave')), ...sau(2300, noi('bedeo', [B + 5.8, 2.0], 'cheer')), im(V, [B + 5.8, 0.6])] },
+        { goc: 't6.l11', focus: khung(B + 5.40, 1.42, -1.2, 2.9, 4, 0), do: [['call', 'buoc', 8], ['call', 'bong', V], ...sau(900, ['call', 'xuongthang']), ...sau(1900, ['call', 'bay6']), ...sau(2000, im('bedeo', V, 'gasp'), im('com', V, 'gasp')), ...sau(2250, ['focus', khung(B + 5.44, 2.95, -1.2, 3.5, 0, 0)])] },
+        { goc: 't6.l12', focus: khung(B + 5.44, 3.02, -1.2, 2.35, -2, 0), do: [['call', 'bay6', 0], ['call', 'xuongthang'], noi(V, [B + 5.6, 2.2])] },
+      ] },
     // ═════ Trang 4 · cửa hàng đồ chơi của Khoai
     { zone: 'c', light: 'day', title: 'Cửa hàng đồ chơi của Khoai', travelMs: 5400,
       camera: { target: [C - 3.0, 1.18, -1.0], yaw: 0, pitch: 6, dist: 5.8, fov: 41 }, close: { target: [C - 2.6, 0.66, -0.9], yaw: 0, pitch: 10, dist: 3.8, fov: 41 },
-      leave: [['call', 'trong6', 0], ['call', 'tauchay', 8800, [C - 6.15, -1.25], [C - 2.72, -1.95], [C - 2.5, 1]]],
-      startActors: { khoai: { x: C - 2.02, z: -2.10, yaw: -10 }, com: { x: C - 4.72, z: -0.36, yaw: 55 }, deoem: { x: C - 2.72, z: -1.95, yaw: 15 }, deo: { x: C - 0.72, z: -0.40, yaw: -35 }, bedeo: { x: C - 0.02, z: -0.85, yaw: -35 }, sao: { x: C - 0.75, y: 1.42, z: -0.95, yaw: -15 } },
-      setup: [DOI, ['gian', V, THU], ['call', 'tauvao'], ['hide', 'sotay'], ['hold', 'khoai', 'tui']],
+      leave: [['call', 'trong6', 0], ['call', 'tauchay', 8800], ['call', 'troi', 5000]],
+      startActors: { khoai: { x: C - 2.02, z: -2.10, yaw: -10 }, com: { x: C - 4.72, z: -0.36, yaw: 55 }, deoem: { x: ROI[0], z: ROI[1], yaw: 15 }, deo: { x: C - 0.72, z: -0.40, yaw: -35 }, bedeo: { x: C - 0.02, z: -0.85, yaw: -35 }, sao: { x: C - 0.75, y: 1.42, z: -0.95, yaw: -15 } },
+      setup: [DOI, ['gian', V, THU], ['call', 'treo'], ['call', 'tauvao'], ['hide', 'sotay'], ['hold', 'khoai', 'tui']],
       cham: [],
       beats: [
-        { goc: 't4.l1', do: [DOI, ['hold', 'khoai', 'tui'], im('khoai', [C - 2.4, 2], 'holdShow'), im('com', [C - 5.6, -1.6]), im('deo', [C - 5, -1]), im('bedeo', [C - 5, -1]), ['emit', 'steam', { at: 'tau', d: [0.33, 0.98, 0] }, { ms: 5000, rate: 6, area: [0.04, 0.02, 0.04] }], ...sau(3400, im('com', [C - 4.4, 1.2], 'wave'))] },
-        { goc: 't4.l2', focus: khung(C - 2.38, 0.52, -1.95, 2.0, 6, 0), do: [['call', 'tauvao'], noi('khoai', [C - 2.3, 0.6], 'holdShow'), ...sau(1500, ['walk', V, [C - 2.72, -1.95], [C - 2.4, 0.2], 3.8, 'cheer'])] },
-        { goc: 't4.l3', focus: khung(C - 2.62, 0.34, -1.30, 2.95, 21, 0), do: [['walk', V, [C - 2.72, -1.95], [C - 2.3, -1.2], 4.2, 'reachTouch'], ...sau(500, ['hold', V, 'tui', { offset: [0, -0.15, 0.21] }], im(V, [C - 2.6, 1], 'holdShow'), im('khoai', [C - 2.5, 0.4], 'gasp')), ...sau(900, ['call', 'lac', V, { deg: 9, hz: 5, ms: 600 }]), ...sau(1500, ['show', 'tui/rach'], ['hide', 'tui/day'], ['emit', 'paper', 'tui', { n: 7 }], ['call', 'tan', 'shop'], im(V, [C - 2.6, 1], 'gasp')), ...sau(1700, im('com', [C - 3.6, -0.6], 'gasp'), im('deo', [C - 2, -0.8], 'gasp'), im('bedeo', [C - 2, -0.8], 'gasp'))] },
+        { goc: 't4.l1', do: [DOI, ['hold', 'khoai', 'tui'], im('khoai', [C - 2.4, 2], 'holdShow'), im('com', ROI), im('deo', ROI), im('bedeo', ROI), ...sau(2350, ['focus', khung(ROI[0] + 0.25, 0.56, -0.80, 3.0, 9)]), ...sau(2900, ['call', 'roi']), ...sau(3350, im('com', ROI, 'gasp'), im('deo', ROI, 'gasp'), im('bedeo', ROI, 'gasp'), im('khoai', ROI, 'gasp')), ['emit', 'steam', { at: 'tau', d: [0.33, 0.98, 0] }, { ms: 5000, rate: 6, area: [0.04, 0.02, 0.04] }], ...sau(5900, ['focus', null], im('com', [C - 3.9, 0.6]), im('khoai', [C - 2.4, 2], 'holdShow'))] },
+        { goc: 't4.l2', focus: khung(C - 2.38, 0.52, -1.95, 2.0, 6, 0), do: [['call', 'roi0'], DOI, ['call', 'tauvao'], noi('khoai', [C - 2.3, 0.6], 'holdShow'), ...sau(1500, ['walk', V, [C - 2.72, -1.95], [C - 2.4, 0.2], 3.8, 'cheer'])] },
+        { goc: 't4.l3', focus: khung(C - 2.62, 0.34, -1.30, 2.95, 21, 0), do: [['call', 'roi0'], ['walk', V, [C - 2.72, -1.95], [C - 2.3, -1.2], 4.2, 'reachTouch'], ...sau(500, ['hold', V, 'tui', { offset: [0, -0.15, 0.21] }], im(V, [C - 2.6, 1], 'holdShow'), im('khoai', [C - 2.5, 0.4], 'gasp')), ...sau(900, ['call', 'lac', V, { deg: 9, hz: 5, ms: 600 }]), ...sau(1500, ['show', 'tui/rach'], ['hide', 'tui/day'], ['emit', 'paper', 'tui', { n: 7 }], ['call', 'tan', 'shop'], im(V, [C - 2.6, 1], 'gasp')), ...sau(1700, im('com', [C - 3.6, -0.6], 'gasp'), im('deo', [C - 2, -0.8], 'gasp'), im('bedeo', [C - 2, -0.8], 'gasp'))] },
         { goc: 't4.l4', focus: khung(C - 3.95, 0.50, -0.4, 2.35, 9, 0), do: [['show', 'tui/rach'], ['hide', 'tui/day'], ['call', 'tan0'], ['walk', 'com', [C - 4.28, -0.20], [C - 3.7, 0.5], 1.4, 'bendPull'], ...sau(700, noi('com', [C - 3.6, 0.7], 'bendPull')), ...sau(2100, noi('com', [C - 3.9, 1.4], 'holdShow')), im(V, [C - 2.6, 1])] },
         { goc: 't4.l5', focus: khung(C - 1.40, 0.46, -0.35, 2.1, 9, 0), do: [['call', 'tan0'], ['show', 'sotay'], ['hold', 'bedeo', 'sotay'], ['walk', 'bedeo', [C - 1.30, -0.22], [C - 1.35, 1.6], 2.2, 'holdShow'], ...sau(800, noi('bedeo', [C - 1.35, 1.6], 'holdShow')), im('deo', [C - 1.3, 0.4], 'gasp'), im('com', [C - 3.4, 0.4])] },
         { goc: 't4.l6', focus: khung(C - 2.70, 0.22, -1.08, 2.85, 29, 0), do: [['call', 'tan0'], ['show', 'tui/rach'], ['hide', 'tui/day'], ['show', 'tui/va'], ['size', 'tui/va', 1, 400, 0.3], ['walk', 'bedeo', [C - 0.10, -0.95], [C - 1.6, 0], 2.4], ['walk', 'khoai', [C - 2.02, -2.16], [C - 2.4, 1], 1.5], ['walk', V, [DUONG[0][0], DUONG[0][2] - 0.27], [DUONG[0][0], 2], 3.0, 'holdShow'], ...sau(900, ['put', 'tui', DUONG[0], [0, 0, 0], 500, 0.1]), ['show', 'vet'], ['walk', 'com', [C - 5.2, 0.05], [C - 3.6, -0.8], 1.6]],
@@ -238,7 +372,7 @@ export const CHAPTER_SCRIPT = {
       camera: { target: [C + 2.75, 1.14, -1.4], yaw: 0, pitch: 4.5, dist: 5.5, fov: 41 }, close: { target: [C + 2.5, 0.66, -1.1], yaw: 0, pitch: 9, dist: 3.8, fov: 41 },
       leave: [['put', 'tui', { at: 'deo', d: [0, -0.2, 0.2] }, [0, 0, 0], 350, 0.4], ...sau(380, ['hold', 'deo', 'tui'])],
       startActors: { deoem: { x: C + 1.16, z: -0.56, yaw: 15 }, bedeo: { x: C + 0.50, z: -0.44, yaw: 40 }, deo: { x: C + 2.36, z: -0.92, yaw: -25 }, com: { x: C + 4.42, z: -0.82, yaw: -30 }, sao: { x: C + 2.72, y: 1.36, z: -1.7, yaw: 0 }, khoai: { x: C - 1.68, z: -1.18, yaw: 30 } },
-      setup: [DOI, ['call', 'om', 0], ['gian', V, THU], ['gian', 'deo', THU], ['call', 'tauvao'], ['show', 'tui/va'], ['show', 'tui/rach'], ['show', 'tui/day'], ['hide', 'sotay']],
+      setup: [['call', 'don6'], DOI, ['call', 'om', 0], ['gian', V, THU], ['gian', 'deo', THU], ['call', 'tauvao'], ['show', 'tui/va'], ['show', 'tui/rach'], ['show', 'tui/day'], ['hide', 'sotay']],
       cham: [],
       beats: [
         { goc: 't5.l1', focus: khung(C + 2.12, 0.72, -1.0, 3.75, 7, 0), do: [DOI, ['show', 'sotay'], ['hold', 'bedeo', 'sotay'], noi('bedeo', [C + 1.3, 1.4], 'holdShow'), im(V, [C + 1.0, 1.0]), im('com', [C + 3.4, 0.8]), ...sau(1900, ['put', 'tui', [C + 2.14, 0.055, -0.38], [0, 0, 0], 600, 0.2]), im('deo', [C + 1.4, 0.4])] },

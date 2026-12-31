@@ -41,6 +41,22 @@ t4.l5 | op | Ộp? Ai vừa tắt mặt trời đi thế?
 t4.l6 | bedeo | Cho công bằng, Vua nợ anh Dẻo sáu tuần làm cột. Bắt đầu từ tối nay ạ.
 t4.l7 | ke | Vua nhỏ xíu giơ hai tay lên trời, đứng thật thẳng, đầu gối run run.
 t4.l8 | deo | Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho.
+# trang t6: thêm 29/12 cho đủ bảng, diễn ngay sau t4.l8
+t6.l1 | ke | Lạch cạch, lạch cạch. Bưu tá tới! Bưu tá là một bác ốc sên, kéo theo một túi thư to đùng.
+t6.l2 | op | Ộp! Thư này gửi ba mươi lăm ngày trước. Ba mươi lăm chia bảy bằng năm. Đi đường mất năm tuần! | 35 : 7 = 5
+t6.l3 | com | Của Mẹ chị đấy! Mẹ viết: Bánh vừa ra lò, các con ăn ngay cho nóng nhé.
+t6.l4 | ke | Dẻo gõ thử cái bánh. Cốp! Cứng như đá. Cả nhà bèn dùng luôn làm búa đóng cọc lều.
+t6.l5 | bedeo | Gói này có một hạt đậu, gửi bốn mươi chín ngày rồi. Sao cái gói cứ cựa quậy thế ạ?
+t6.l6 | ke | Bé xoay vòng lịch nhé, mỗi vòng là một tuần! Xoay hết bốn mươi chín ngày, xem hạt đậu lớn tới đâu! | 49 : 7 = ?
+t6.l7 | op | Bảy vòng! Bốn mươi chín chia bảy bằng bảy! Ộp, nó mọc xuyên phong bì, đội cả tớ lên rồi! | 49 : 7 = 7
+t6.l8 | mo | Thư của tớ này… Năm mươi sáu chia bảy bằng tám… Mời Mơ dự tiệc ngủ… tám tuần trước… lỡ mất rồi… | 56 : 7 = 8
+t6.l9 | deo | Hộp này gửi sáu mươi ba ngày, ghi là: Tặng Vua một bạn sâu, nhớ mở ngay.
+t6.l10 | bedeo | Sáu mươi ba chia bảy bằng chín. Chín tuần thì bạn sâu lớn lắm rồi. Vua mở khẽ thôi ạ! | 63 : 7 = 9
+t6.l11 | ke | Nắp hộp bật ra. Sâu đâu chẳng thấy, chỉ thấy một chú bướm vàng đậu lên mũi Vua.
+t6.l12 | ke | Còn lá cuối cùng, đi tận bảy mươi ngày. Bé vuốt bóc từng con tem, mỗi con tem là một tuần! | 70 : 7 = ?
+t6.l13 | op | Bảy mươi chia bảy bằng mười. Mười tuần! Người gửi là… tớ? Tớ gửi cho tớ à? | 70 : 7 = 10
+t6.l14 | com | Trong thư dặn: Ộp nhớ mang ô nhé, trại này hay mưa lắm.
+t6.l15 | ke | Lộp bộp… Ào! Mưa đổ xuống đúng lúc đọc xong. Cả nhà ôm nhau dưới… lá đậu khổng lồ.
 t5.l1 | ke | Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò.
 t5.l2 | mo | Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…
 t5.l3 | com | Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé! | 28 : 7 = 4

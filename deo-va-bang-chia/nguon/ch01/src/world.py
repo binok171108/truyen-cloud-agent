@@ -106,15 +106,17 @@ hangpot(W, -4.13, 1.42, -1.72, '#f29eb6'); hangpot(W, 3.73, 1.42, -1.72, '#ffd85
 W.bunting((-4.45,2.12,-1.72), (4.05,2.12,-1.72), 26, .30); W.cyl((-.2,.06,-1.86), .030, 2.24, '#fffaf0', prof='trim') if 0 else None
 # bàn thư kí nhỏ, ống cắm vé
 BX, BZ = 2.20, -.66; W.box((BX,.06+.11,BZ), (.62,.22,.30), '#8cc8c4', 'wood'); W.box((BX,.06+.24,BZ), (.72,.045,.38), CR, 'wood'); W.add(extr([(-.05,0),(-.06,.075),(-.028,.040),(0,.09),(.028,.040),(.06,.075),(.05,0)], .012, (BX,.12,BZ+.152)), YE, res=.4); W.block(BX, BZ, .36, .19); W.clear(BX-.4, BX+.4, BZ-.22, BZ+.22); W.mark('banve', BX, .3225, BZ); W.add(box((BX,.3225+.016,BZ), .30,.016,.050,.004), '#e8a070', res=.4)
-# hành lí, ghế, chậu hoa, đèn
-def vali(x, y, z, w, h, d, c, yaw=0): W.add(box((0,h/2,0), w/2,h/2,d/2,.03), c, at=(x,y,z), yaw=yaw, res=.6); W.add([box((s*w*.28,h/2,0), .018,h/2+.004,d/2+.004,.004) for s in (-1,1)]+[cap((-.07,h+.035,0), (.07,h+.035,0), .012), cap((-.07,h,0), (-.07,h+.035,0), .010), cap((.07,h,0), (.07,h+.035,0), .010)], '#fff2dc', at=(x,y,z), yaw=yaw, res=.35)
-vali(3.72, .06, -1.38, .50, .34, .22, '#f0907c', 8); vali(3.78, .40, -1.38, .36, .24, .20, '#5aa4b8', -6); vali(3.78, .06, -1.00, .30, .26, .18, '#f6c05c', 24); W.block(3.76, -1.28, .30, .22)
-W.bench(-5.70, -1.95, 1.0, '#5aa4b8'); W.lamp(-3.55, -3.12, 1.95, '#4f7a8c'); W.lamp(2.2, -3.12, 1.95, '#4f7a8c'); pt(W, -4.45, -.55, .18, .30, '#f0a878', fl='#ffd85a'); pt(W, 4.05, -.50, .18, .30, '#4a88a6', fl='#f29eb6')
+# ghế, chậu hoa, đèn
+# cầu thang lối ra tám bậc (hình ở src/props.py 'thang'): bảy bậc rộng .22 rồi bậc thứ tám là chiếu nghỉ, hai cái va li trang trí cũ đã bỏ để hành lý trang t6 đếm được đúng hai
+TX0, TW, TH, TZ0, TZ1 = 3.50, .22, .09, -1.58, -.92
+for k in range(1, 9): W.deck(TX0+TW*(k-1), TX0+TW*k if k < 8 else TX0+TW*7+1.00, TZ0, TZ1, round(.06+TH*k, 3))
+W.block(TX0+(TW*7+1.0)/2, (TZ0+TZ1)/2, (TW*7+1.0)/2, .33); W.clear(TX0-.05, TX0+TW*7+1.1, TZ0-.06, TZ1+.06)
+W.bench(-5.70, -1.95, 1.0, '#5aa4b8'); W.lamp(-3.55, -3.12, 1.95, '#4f7a8c'); W.lamp(2.2, -3.12, 1.95, '#4f7a8c'); pt(W, -4.45, -.55, .18, .30, '#f0a878', fl='#ffd85a'); pt(W, 6.42, -1.02, .18, .30, '#4a88a6', fl='#f29eb6')
 # cột tín hiệu, bồn nước, cây sau ga
 W.cyl((3.35,0,-3.25), .05, 2.1, CR, prof='trim'); W.box((3.57,1.86,-3.25), (.52,.13,.04), '#f0826c'); W.box((3.75,1.86,-3.225), (.07,.13,.01), CR); W.add([cyl((3.35,1.55,-3.19), (3.35,1.55,-3.15), .085, n=16)], '#8cd8a8', res=.5); W.ball((3.35,2.14,-3.25), .06, YE)
 TX, TZ = 4.75, -4.4; W.add([cap((TX+sx*.50,0,TZ+sz*.42), (TX+sx*.42,1.45,TZ+sz*.35), .055) for sx in (-1,1) for sz in (-1,1)], WD, 'wood', res=.4); W.add(cyl((TX,1.45,TZ), (TX,2.45,TZ), .66, n=26), lambda P, n: mix('#5aa4b8', '#9cd4d8', ss(np.sin(np.arctan2(P[:,2]-TZ, P[:,0]-P[:,0].mean())*22), -.4, .6)), 'wood', res=.8); W.add(cyl((TX,2.45,TZ), (TX,3.0,TZ), .78, .04, n=26), '#e88a74', 'roof', res=.8); W.add([cyl((TX,y-.022,TZ), (TX,y+.022,TZ), .678, n=22) for y in (1.62,2.28)], YE, res=1)
 W.tree(-4.4, -4.6, 1.2); W.tree(2.3, -5.4, 1.1); W.tree(6.8, -4.6, 1.0); W.tree(-5.6, -3.7, .95); shr(W, 3.9, -3.35, .44, fl='#f8c0d0', n=5); shr(W, 1.95, -3.35, .40, fl='#fff0b0', n=5); shr(W, -3.8, -3.3, .42, fl='#f8c0d0', n=5); shr(W, 6.0, -3.30, .42, fl='#fff0b0', n=5); W.fence(4.9, -3.2, 7.2, -3.2); W.fence(-5.9, -3.15, -4.3, -3.15)
-shr(W, 4.95, -1.45, .40, fl='#f8c0d0', n=5); W.rock(5.05, -.80, .16)
+shr(W, 6.55, -1.62, .38, fl='#f8c0d0', n=5)
 # ═════ c · cửa hàng hộp quà (trái) và sân cát (phải)
 W.zone('c'); SX, SZ, SW, SD, SH_ = -2.70, -1.02, 3.30, 2.05, 2.02
 W.room(SX, SZ, SW, SD, SH_, wall=('plaster', '#fff0dc'), floor=('deck', '#f6dcb8'), rtype='none', posts='#f0826c', beam='#f6c05c', side=.8, fy=.06, oh=.16)

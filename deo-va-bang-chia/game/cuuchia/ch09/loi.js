@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t3.l2.phepTinh": "81 : 9 = 9", "t3.l3.phepTinh": "18 : 9 = 2", "t3.l4.phepTinh": "1 + 8 = 9", "t3.l7.phepTinh": "? : 9 = 3", "t3.l8.phepTinh": "27 : 9 = 3", "t3.l9.phepTinh": "? : 9 = 4", "t3.l10.phepTinh": "36 : 9 = 4", "t4.l3.phepTinh": "? : 9 = 5", "t4.l4.phepTinh": "45 : 9 = 5"
+  "t3.l2.phepTinh": "81 : 9 = 9", "t3.l3.phepTinh": "18 : 9 = 2", "t3.l4.phepTinh": "1 + 8 = 9", "t3.l7.phepTinh": "? : 9 = 3", "t3.l8.phepTinh": "27 : 9 = 3", "t3.l9.phepTinh": "? : 9 = 4", "t3.l10.phepTinh": "36 : 9 = 4", "t4.l3.phepTinh": "? : 9 = 5", "t4.l4.phepTinh": "45 : 9 = 5", "t6.l3.phepTinh": "9 : 9 = 1", "t6.l6.phepTinh": "54 : 9 = ?", "t6.l7.phepTinh": "54 : 9 = 6", "t6.l9.phepTinh": "63 : 9 = 7", "t6.l11.phepTinh": "72 : 9 = 8", "t6.l13.phepTinh": "90 : 9 = ?", "t6.l14.phepTinh": "90 : 9 = 10"
  },
  "chu": {
   "t1.l1": ["bin", "Robot Bin", "Bíp. Tin vui: cả nhà đã vào trong tháp đồng hồ. Tin buồn: cửa vừa sập."],
@@ -54,6 +54,20 @@ export const LOI = {
   "t4.l8": ["deo", "Dẻo", "Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!"],
   "t4.l9": ["ke", "Dẫn truyện", "Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng."],
   "t4.l10": ["deoem", "Dẻo em", "Chìa khóa tí hon! Nó đúng là cỡ của ta!"],
+  "t6.l1": ["ke", "Dẫn truyện", "Trong phòng đồng hồ, chín con chim cúc cu nằm lăn quay. Đồng hồ thì đứng im re."],
+  "t6.l2": ["besao", "Bé Sao", "Chim đói đấy! Đủ chín bạn cùng kêu thì đồng hồ mới chịu chạy."],
+  "t6.l3": ["deoem", "Dẻo em", "Ta có chín hạt kê đây. Chín chia chín bằng một. Mỗi bạn một hạt nhé!"],
+  "t6.l4": ["ke", "Dẫn truyện", "Cúc… Cả chín bạn chỉ kêu được một nửa, rồi lại lăn ra. Chưa đủ no!"],
+  "t6.l5": ["bin", "Robot Bin", "Bíp. Tìm thấy túi năm mươi tư hạt. Năm cộng bốn là chín. Chia được!"],
+  "t6.l6": ["ke", "Dẫn truyện", "Quả lắc đung đưa, rắc hạt cho chim. Bé chạm đúng lúc quả lắc tới giữa thì hạt mới rơi đều nhé!"],
+  "t6.l7": ["bedeo", "Bé Dẻo", "Năm mươi tư chia chín bằng sáu. Mỗi bạn sáu hạt, má bạn nào cũng phồng lên!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Cúc cu! Đồng hồ giật mình, chạy… ngược. Dẻo đang đi tới, tự dưng đi giật lùi."],
+  "t6.l9": ["besao", "Bé Sao", "Sáu mươi ba hạt nữa nào! Sáu mươi ba chia chín bằng bảy!"],
+  "t6.l10": ["ke", "Dẫn truyện", "Lần này nó chạy nhanh quá! Chân ai cũng quay tít, Vua chạy ba vòng quanh phòng rồi mới biết."],
+  "t6.l11": ["deoem", "Dẻo em", "Bảy mươi hai chia chín bằng tám! Ăn đi, ăn cho no, rồi đi chậm lại giùm ta!"],
+  "t6.l12": ["com", "Cốm", "Thôi thôi, no quá rồi! Chim tròn như quả bưởi, kẹt cả vào cửa tổ kìa."],
+  "t6.l13": ["ke", "Dẫn truyện", "Còn chín mươi hạt để dành bữa mai. Bé rắc cho đều vào chín cái bát nhé!"],
+  "t6.l14": ["bin", "Robot Bin", "Bíp. Chín mươi chia chín bằng mười. Mỗi bát mười hạt. Các bạn chim gật đầu, đúng nhịp tích tắc."],
   "t5.l1": ["besao", "Bé Sao", "Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!"],
   "t5.l2": ["ke", "Dẫn truyện", "Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác."],
   "t5.l3": ["deoem", "Dẻo em", "Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé."],

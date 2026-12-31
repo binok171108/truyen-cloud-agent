@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t1.l7.phepTinh": "6 : 6 = ?", "t1.l8.phepTinh": "6 : 6 = 1", "t2.l6.phepTinh": "12 : 6 = ?", "t2.l7.phepTinh": "12 : 6 = 2", "t3.l3.phepTinh": "18 : 6 = ?", "t3.l4.phepTinh": "18 : 6 = 3", "t4.l7.phepTinh": "24 : 6 = ?", "t4.l8.phepTinh": "24 : 6 = 4", "t5.l6.phepTinh": "30 : 6 = 5"
+  "t1.l7.phepTinh": "6 : 6 = ?", "t1.l8.phepTinh": "6 : 6 = 1", "t2.l6.phepTinh": "12 : 6 = ?", "t2.l7.phepTinh": "12 : 6 = 2", "t3.l3.phepTinh": "18 : 6 = ?", "t3.l4.phepTinh": "18 : 6 = 3", "t4.l7.phepTinh": "24 : 6 = ?", "t4.l8.phepTinh": "24 : 6 = 4", "t6.l4.phepTinh": "36 : 6 = 6", "t6.l6.phepTinh": "42 : 6 = ?", "t6.l7.phepTinh": "42 : 6 = 7", "t6.l9.phepTinh": "48 : 6 = 8", "t6.l11.phepTinh": "54 : 6 = 9", "t6.l12.phepTinh": "60 : 6 = ?", "t6.l13.phepTinh": "60 : 6 = 10", "t5.l6.phepTinh": "30 : 6 = 5"
  },
  "chu": {
   "t1.l1": ["ba", "Ba", "Con ơi, có thấy cái mũ của Ba đâu không?"],
@@ -50,6 +50,20 @@ export const LOI = {
   "t4.l7": ["ke", "Dẫn truyện", "Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng!"],
   "t4.l8": ["sao", "Sao Ước", "Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi!"],
   "t4.l9": ["ke", "Dẫn truyện", "Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu."],
+  "t6.l1": ["ke", "Dẫn truyện", "Trên đường về có tiếng vo ve buồn thiu. Bão đã thổi bay mất nhà của đàn ong rồi!"],
+  "t6.l2": ["ba", "Ba", "Đứng xa xa thôi các con, nói nhỏ thôi. Mình giúp từ đây, đừng thò tay vào tổ nhé."],
+  "t6.l3": ["com", "Cốm", "Phòng nào của nhà ong cũng có sáu cạnh. Mỗi phòng ghép đủ sáu que sáp là xong."],
+  "t6.l4": ["bedeo", "Bé Dẻo", "Các bạn kiến khiêng tới ba mươi sáu que. Ba mươi sáu chia sáu bằng sáu. Có sáu phòng rồi!"],
+  "t6.l5": ["deoem", "Dẻo em", "Sáu phòng mà ong đông thế kia, ngủ chồng lên nhau như bánh kếp à?"],
+  "t6.l6": ["ke", "Dẫn truyện", "Kiến khiêng thêm que, giờ có bốn mươi hai que cả thảy. Bé vuốt quanh sáu cạnh, dựng thêm phòng nhé!"],
+  "t6.l7": ["sao", "Sao Ước", "Bốn mươi hai chia sáu bằng bảy. Phòng thứ bảy vừa khít, không hở một kẽ nào!"],
+  "t6.l8": ["deo", "Dẻo", "Tớ cũng làm phòng được này! Tay gập, chân gập, vừa đúng sáu cạnh!"],
+  "t6.l9": ["ke", "Dẫn truyện", "Bốn mươi tám que rồi. Bốn mươi tám chia sáu bằng tám. Vậy mà ong lại thích phòng Dẻo hơn."],
+  "t6.l10": ["deo", "Dẻo", "Hí hí, có ai đang trải chăn trong rốn tớ! Nhột quá, tớ méo mất cạnh rồi!"],
+  "t6.l11": ["bedeo", "Bé Dẻo", "Năm mươi tư chia sáu bằng chín. Chín phòng đủ cả, chỉ thiếu phòng cho ong chúa thôi ạ."],
+  "t6.l12": ["ke", "Dẫn truyện", "Đây là sáu que cuối cùng, tròn sáu mươi que! Bé dựng phòng đẹp nhất cho ong chúa nào!"],
+  "t6.l13": ["sao", "Sao Ước", "Sáu mươi chia sáu bằng mười. Mười phòng sáng lấp lánh như một chùm đèn lồng!"],
+  "t6.l14": ["ke", "Dẫn truyện", "Ong chúa bay ra, đậu lên vương miện của Vua. Hai vua nhìn nhau, rồi cùng cúi chào thật thấp."],
   "t5.l1": ["ke", "Dẫn truyện", "Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!"],
   "t5.l2": ["ke", "Dẫn truyện", "Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!"],
   "t5.l3": ["deoem", "Dẻo em", "Hả? Không phải! Ta là Vua, ta không phải mẹ!"],

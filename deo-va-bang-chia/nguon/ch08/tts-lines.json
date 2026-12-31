@@ -323,9 +323,121 @@
    "text": "Tất biết đi là chuyện thường. Sáng nay ta làm cả đống đồ biết đi cơ mà!"
   },
   {
+   "id": "cuuchia-ch08-t6-l1",
+   "goc": "moi08.t6.l1",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Khăn khô rồi, gấp thôi! Cái khăn này to bằng cái sân, có bốn mươi tám chấm xanh."
+  },
+  {
+   "id": "cuuchia-ch08-t6-l2",
+   "goc": "moi08.t6.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Gấp đôi, gấp đôi, lại gấp đôi. Ba lần gấp là thành tám ô chồng lên nhau đấy."
+  },
+  {
+   "id": "cuuchia-ch08-t6-l3",
+   "goc": "moi08.t6.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé vuốt ba cái để gấp khăn giúp Khoai! Bốn mươi tám chấm, mỗi ô được mấy chấm nhỉ?"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l4",
+   "goc": "moi08.t6.l4",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bốn mươi tám chia tám bằng sáu. Mỗi ô sáu chấm. Ơ, sao cái khăn lại… ngáy?"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l5",
+   "goc": "moi08.t6.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mở ra xem! Dẻo ngủ quên trong khăn, bị gấp làm tám, vuông vức như cái bánh chưng."
+  },
+  {
+   "id": "cuuchia-ch08-t6-l6",
+   "goc": "moi08.t6.l6",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Êm quá… Ai gấp thêm cho tớ một lần nữa đi!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l7",
+   "goc": "moi08.t6.l7",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Khăn sọc năm mươi sáu chấm. Năm mươi sáu chia tám bằng bảy! Gấp thế này mới gọi là gấp chứ!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l8",
+   "goc": "moi08.t6.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còn Vua gấp kiểu của Vua: vo tròn, nhét vào rổ, rồi ngồi lên cho phẳng."
+  },
+  {
+   "id": "cuuchia-ch08-t6-l9",
+   "goc": "moi08.t6.l9",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Để Máy Gấp Khăn của Mít! Sáu mươi tư chấm, cạch cạch cạch! Sáu mươi tư chia tám bằng tám!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l10",
+   "goc": "moi08.t6.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hết khăn, máy gấp luôn cái chậu. Gấp cái ghế. Gấp cả Mít thành một hình vuông có đuôi!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l11",
+   "goc": "moi08.t6.l11",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Tắt… tắt máy giùm tớ! Cái nút ở sau lưng, mà lưng tớ gấp mất rồi!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l12",
+   "goc": "moi08.t6.l12",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phù! Vẫn là gấp tay hay hơn. Khăn này bảy mươi hai chấm, bé vuốt gấp ba lần nhé!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l13",
+   "goc": "moi08.t6.l13",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Bảy mươi hai chia tám bằng chín. Đẹp hơn máy, lại không gấp nhầm ai!"
+  },
+  {
+   "id": "cuuchia-ch08-t6-l14",
+   "goc": "moi08.t6.l14",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Chiếc đẹp nhất, tám mươi chấm vàng. Tám mươi chia tám bằng mười. Tớ tặng Tuộc làm khăn choàng!"
+  },
+  {
    "id": "cuuchia-ch08-t4-l7",
    "goc": "moi08.t4.l7",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tới lúc Tuộc về. Tuộc cảm động quá, lại chìa ra cả tám tay chào Vua."
@@ -333,7 +445,7 @@
   {
    "id": "cuuchia-ch08-t4-l8",
    "goc": "moi08.t4.l8",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "deoem",
    "speaker": "Dẻo em",
    "text": "Thôi thôi thôi! Từ giờ chỉ được… vẫy tay chào từ xa!"
@@ -341,7 +453,7 @@
   {
    "id": "cuuchia-ch08-t4-l9",
    "goc": "moi08.t4.l9",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tuộc vẫy cả tám tay một lúc. Gió nổi lên, thổi Vua ngã ngửa ra cát."
@@ -349,7 +461,7 @@
   {
    "id": "cuuchia-ch08-t4-l10",
    "goc": "moi08.t4.l10",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "deo",
    "speaker": "Dẻo",
    "text": "Để tớ quay cái dây phơi cho mau khô nhé! Một vòng, hai vòng… ơ kìa?"
@@ -357,7 +469,7 @@
   {
    "id": "cuuchia-ch08-t4-l11",
    "goc": "moi08.t4.l11",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tay Dẻo xoắn vào dây phơi, thắt thành cái nơ còn đẹp hơn lúc nãy!"
@@ -365,7 +477,7 @@
   {
    "id": "cuuchia-ch08-t4-l12",
    "goc": "moi08.t4.l12",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "mit",
    "speaker": "Mít",
    "text": "Bốn mươi cốc bọt đây! Bốn mươi chia tám bằng năm, mỗi vòi năm cốc! Ai gọi máy của Mít nào?"
@@ -373,7 +485,7 @@
   {
    "id": "cuuchia-ch08-t4-l13",
    "goc": "moi08.t4.l13",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "deo",
    "speaker": "Dẻo",
    "text": "Đừng gỡ vội! Gió mát quá, cho tớ phơi thêm một lúc."
@@ -381,7 +493,7 @@
   {
    "id": "cuuchia-ch08-q1-cauHoi",
    "goc": "moi08.q1.cauHoi",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười sáu cốc bọt, chia đôi một lần thì mỗi bên mấy cốc?"
@@ -389,7 +501,7 @@
   {
    "id": "cuuchia-ch08-q1-khen",
    "goc": "moi08.q1.khen",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám cốc! Chia đôi hai lần nữa là còn hai."
@@ -397,7 +509,7 @@
   {
    "id": "cuuchia-ch08-q1-goiY",
    "goc": "moi08.q1.goiY",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mới chia đôi một lần thôi nhé, chưa đủ ba lần."
@@ -405,7 +517,7 @@
   {
    "id": "cuuchia-ch08-q1-lc1",
    "goc": "moi08.q1.lc1",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám cốc"
@@ -413,7 +525,7 @@
   {
    "id": "cuuchia-ch08-q1-lc2",
    "goc": "moi08.q1.lc2",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Hai cốc"
@@ -421,7 +533,7 @@
   {
    "id": "cuuchia-ch08-q1-lc3",
    "goc": "moi08.q1.lc3",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Mười sáu cốc"
@@ -429,7 +541,7 @@
   {
    "id": "cuuchia-ch08-q2-cauHoi",
    "goc": "moi08.q2.cauHoi",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Muốn chia cho tám thì chia đôi mấy lần liền?"
@@ -437,7 +549,7 @@
   {
    "id": "cuuchia-ch08-q2-khen",
    "goc": "moi08.q2.khen",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Ba lần! Bé gạt van giỏi hơn cả Mít."
@@ -445,7 +557,7 @@
   {
    "id": "cuuchia-ch08-q2-goiY",
    "goc": "moi08.q2.goiY",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Một thành hai, hai thành bốn, bốn thành tám."
@@ -453,7 +565,7 @@
   {
    "id": "cuuchia-ch08-q2-lc1",
    "goc": "moi08.q2.lc1",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Ba lần"
@@ -461,7 +573,7 @@
   {
    "id": "cuuchia-ch08-q2-lc2",
    "goc": "moi08.q2.lc2",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám lần"
@@ -469,7 +581,7 @@
   {
    "id": "cuuchia-ch08-q2-lc3",
    "goc": "moi08.q2.lc3",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Hai lần"
@@ -477,7 +589,7 @@
   {
    "id": "cuuchia-ch08-q3-cauHoi",
    "goc": "moi08.q3.cauHoi",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bốn mươi tám chia tám bằng mấy? 48 : 8 = ?"
@@ -485,7 +597,7 @@
   {
    "id": "cuuchia-ch08-q3-khen",
    "goc": "moi08.q3.khen",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Sáu! Tuộc giơ cả tám tay khen bé."
@@ -493,7 +605,7 @@
   {
    "id": "cuuchia-ch08-q3-goiY",
    "goc": "moi08.q3.goiY",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Chia đôi dần xem: hai mươi tư, mười hai, rồi tới…"
@@ -501,7 +613,7 @@
   {
    "id": "cuuchia-ch08-q3-lc1",
    "goc": "moi08.q3.lc1",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "6"
@@ -509,7 +621,7 @@
   {
    "id": "cuuchia-ch08-q3-lc2",
    "goc": "moi08.q3.lc2",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "7"
@@ -517,7 +629,7 @@
   {
    "id": "cuuchia-ch08-q3-lc3",
    "goc": "moi08.q3.lc3",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "40"
@@ -525,7 +637,7 @@
   {
    "id": "cuuchia-ch08-q4-cauHoi",
    "goc": "moi08.q4.cauHoi",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Bảy tay có bọt, một tay khô thì cái nơ thế nào?"
@@ -533,7 +645,7 @@
   {
    "id": "cuuchia-ch08-q4-khen",
    "goc": "moi08.q4.khen",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Đúng rồi, thiếu một tay cũng chưa xong!"
@@ -541,7 +653,7 @@
   {
    "id": "cuuchia-ch08-q4-goiY",
    "goc": "moi08.q4.goiY",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tám tay phải trơn như nhau cơ mà."
@@ -549,7 +661,7 @@
   {
    "id": "cuuchia-ch08-q4-lc1",
    "goc": "moi08.q4.lc1",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Vẫn thít ở tay khô"
@@ -557,7 +669,7 @@
   {
    "id": "cuuchia-ch08-q4-lc2",
    "goc": "moi08.q4.lc2",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Tuột ra ngay"
@@ -565,7 +677,7 @@
   {
    "id": "cuuchia-ch08-q4-lc3",
    "goc": "moi08.q4.lc3",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Biến mất"
@@ -573,7 +685,7 @@
   {
    "id": "cuuchia-ch08-ket",
    "goc": "moi08.ket",
-   "scene": "s4",
+   "scene": "s6",
    "voice": "ke",
    "speaker": "Dẫn truyện",
    "text": "Thế là chiều hôm ấy trên dây có tám chiếc găng, một dãy tất, và một bạn Dẻo đang ngủ khì."

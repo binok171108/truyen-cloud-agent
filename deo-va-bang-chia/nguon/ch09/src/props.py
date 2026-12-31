@@ -143,4 +143,17 @@ def f():      # vệt nắng trải từ cổng vào sàn; gốc ở ngưỡng c
     me = bpy.data.meshes.new('glassynang'); V_ = [(-1.0,0,0),(1.0,0,0),(1.75,0,2.35),(-1.55,0,2.35),(-.35,0,2.35),(.55,0,2.35)]; me.from_pydata([B(v) for v in V_], [], [(0,3,4),(0,4,5,1),(1,5,2)]); me.update(); ob = link(bpy.data.objects.new('glassynang', me)); bm = bmesh.new(); bm.from_mesh(me)
     for q in bm.faces: q.normal_update(); (q.normal.z < 0) and q.normal_flip()
     bm.to_mesh(me); bm.free(); paint(ob, '#ffe07a', ao=0, jitter=0); vmat(ob, 'glassynang'); return ob
+# ═════ trang t6: túi hạt kê treo vào quả lắc, chín cái tổ quanh đồng hồ
+@P('tuike')
+def f():      # túi vải hạt kê, gốc ở cổ túi (chỗ buộc), thân thòng xuống .27. nút: than, t54, t63, t72, t90 (số trên túi), cong (5 + 4 = 9)
+    v = nhe('than', [([lathe(curve([(0,-.272),(.070,-.268),(.118,-.215),(.128,-.150),(.098,-.075),(.040,-.022),(.026,0),(.044,.026),(.066,.050),(.050,.046),(0,.020)],3), n=22)], lambda Q, n: mix(mix('#d8a868','#f4d8a0', ss(n[:,1]*.5+n[:,2]*.6, -.5, .8)), '#fff0c8', ss(np.sin(np.arctan2(Q[:,2],Q[:,0])*9), .75, 1)*.35)), ([ring((0,0,0), .032,.011,'y',16)], SAN), ([ell((s*.030,-.004,.034), .026,.014,.010,(0,0,s*24)) for s in (-1,1)], SAN), ([ell((0,-.150,.112), .078,.064,.022)], '#fffaf0')], .7)
+    return [v]+[chu(f't{t}', t, .078, .008, (0,-.178,.134), CHI) for t in ('54','63','72','90')]+[ve('cong', [nhe('cb', [([box((.50,.300,.03), .285,.090,.012,.010)], '#f0a08c'), ([box((.50,.300,.040), .268,.074,.010,.008)], '#fffaf0')], .5), chu('ct', '5 + 4 = 9', .110, .010, (.50,.262,.052), CHI, w_max=.48)], pivot=(.50,.30,.03))]
+TO9 = [(-.71,.50),(-.99,.86),(-.69,1.20),(-.98,1.56),(.69,.50),(1.01,.80),(.69,1.14),(1.03,1.46),(1.37,1.10)]      # tâm cửa tổ, tính từ giữa đồng hồ; khớp TO9 trong kịch bản
+@P('to9')
+def f():      # chín căn nhà chim cúc cu treo tường quanh đồng hồ, mỗi nhà một màu mái. Gốc: giữa đồng hồ, sàn, mặt trước nhà ở z 0
+    M_ = ['#f0826c','#5aa4b8','#f2b84c','#a98ad6','#6cb890','#f29eb6','#4a88a6','#e8925c','#8c78b0']; T_ = ['#fff0d8','#ffe4d4','#e8f2e8']; ps = []
+    for k, (x, y) in enumerate(TO9):
+        ps += [([box((x,y-.01,-.095), .160,.165,.095,.012)], T_[k%3]), ([box((x+s*.098,y+.190,-.085), .122,.015,.125,.006,(0,0,-s*38)) for s in (-1,1)]+[ell((x,y+.262,-.02), .022,.020,.075)], M_[k]), ([extr([(-.150,0),(.150,0),(0,.115)], .020, (x,y+.145,-.012))], T_[k%3]),
+               ([dia((x,y-.005,.004), .126, .010)], '#4c4470'), ([ring((x,y-.005,.008), .130,.014,'z',20)], M_[k]), ([box((x,y-.178,.030), .130,.012,.055,.005)], '#c88860'), ([extr(star(.024,.012,5), .010, (x,y+.186,.004))], VANG)]
+    return nhe('to9', ps, .30)
 P.run()

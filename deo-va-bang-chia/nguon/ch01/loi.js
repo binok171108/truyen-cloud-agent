@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t2.l2.phepTinh": "1 : 1 = 1", "t2.l3.phepTinh": "3 : 1 = ?", "t2.l4.phepTinh": "3 : 1 = 3", "t3.l1.phepTinh": "7 : 1 = ?", "t3.l4.phepTinh": "7 : 1 = ?", "t3.l5.phepTinh": "7 : 1 = 7", "t4.l10.phepTinh": "6 : 1 = 6", "t5.l8.phepTinh": "10 : 1 = 10"
+  "t2.l2.phepTinh": "1 : 1 = 1", "t2.l3.phepTinh": "3 : 1 = ?", "t2.l4.phepTinh": "3 : 1 = 3", "t3.l1.phepTinh": "7 : 1 = ?", "t3.l4.phepTinh": "7 : 1 = ?", "t3.l5.phepTinh": "7 : 1 = 7", "t6.l3.phepTinh": "2 : 1 = 2", "t6.l4.phepTinh": "5 : 1 = 5", "t6.l7.phepTinh": "4 : 1 = 4", "t6.l8.phepTinh": "8 : 1 = ?", "t6.l9.phepTinh": "8 : 1 = 8", "t6.l10.phepTinh": "9 : 1 = 9", "t4.l10.phepTinh": "6 : 1 = 6", "t5.l8.phepTinh": "10 : 1 = 10"
  },
  "chu": {
   "t1.l1": ["ke", "Dẫn truyện", "Trong cuốn vở ô li của Cốm có ba bạn Dẻo. Sáng nay, cuốn vở tự dưng… hắt xì!"],
@@ -37,7 +37,19 @@ export const LOI = {
   "t3.l6": ["deoem", "Dẻo em", "Hộc… hộc… Đi tàu gì mà… mệt hơn đi bộ!"],
   "t3.l7": ["deo", "Dẻo", "Còn tận sáu toa trống kìa. Cho cả nhà lên ngồi hộ với!"],
   "t3.l8": ["bedeo", "Bé Dẻo", "Luật là luật! Vua đi tàu, còn cả nhà… đi bộ."],
-  "t4.l1": ["ke", "Dẫn truyện", "Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng."],
+  "t6.l1": ["ke", "Dẫn truyện", "Tàu chạy một vòng, lại về đúng sân ga. Hành lý của cả nhà rơi lộp bộp xuống đất."],
+  "t6.l2": ["bedeo", "Bé Dẻo", "Hành lý cũng chia cho một người ạ. Mời Vua xách!"],
+  "t6.l3": ["deoem", "Dẻo em", "Hai cái va li thôi chứ gì? Hai chia một bằng hai. Nhẹ như không!"],
+  "t6.l4": ["deo", "Dẻo", "Còn năm cái mũ của anh nữa. Năm chia một bằng năm!"],
+  "t6.l5": ["ke", "Dẫn truyện", "Năm cái mũ chồng lên vương miện. Vua cao hơn cả Cốm, mà chẳng thấy đường đâu."],
+  "t6.l6": ["com", "Cốm", "Khoan, chị hỏi một câu. Bốn cái ô này, Vua cầm bằng tay nào?"],
+  "t6.l7": ["deoem", "Dẻo em", "Bốn chia một bằng bốn. Ta kẹp nách, kẹp cằm, kẹp… hết chỗ kẹp rồi!"],
+  "t6.l8": ["ke", "Dẫn truyện", "Trước mặt là tám bậc thang! Chồng đồ lắc lư. Bé vuốt sang bên nào Vua sắp đổ, đỡ cho Vua leo hết nhé!"],
+  "t6.l9": ["sao", "Sao Ước", "Tám bậc, một mình Vua leo. Tám chia một bằng tám, chẳng bớt được bậc nào!"],
+  "t6.l10": ["bedeo", "Bé Dẻo", "Còn chín quả bóng bay của em nữa ạ. Chín chia một bằng chín!"],
+  "t6.l11": ["ke", "Dẫn truyện", "Vua vừa cầm dây thì… vèo! Chín quả bóng nhấc bổng Vua với cả đống hành lý lên trời."],
+  "t6.l12": ["deoem", "Dẻo em", "Ơ… đi nhờ thế này… cũng được đấy chứ!"],
+  "t4.l1": ["ke", "Dẫn truyện", "Cả nhà đi bộ tới cửa hàng đồ chơi, vừa lúc Vua rơi cái bịch trước cửa. Khoai đã chờ sẵn."],
   "t4.l2": ["khoai", "Khoai", "Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm."],
   "t4.l3": ["ke", "Dẫn truyện", "Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng."],
   "t4.l4": ["com", "Cốm", "Ôi! Để cả nhà nhặt giúp cho nhanh."],

@@ -7,7 +7,7 @@ export const LOI = {
   0
  ],
  "bo": {
-  "t1.l4.phepTinh": "10 : 5 = 2", "t3.l8.phepTinh": "20 : 5 = ?", "t3.l9.phepTinh": "20 : 5 = 4", "t4.l5.phepTinh": "35 : 5 = ?", "t4.l6.phepTinh": "35 : 5 = 7", "t4.l10.phepTinh": "15 : 5 = ?", "t4.l11.phepTinh": "15 : 5 = 3", "t5.l5.phepTinh": "45 : 5 = 9"
+  "t1.l4.phepTinh": "10 : 5 = 2", "t3.l8.phepTinh": "20 : 5 = ?", "t3.l9.phepTinh": "20 : 5 = 4", "t4.l5.phepTinh": "35 : 5 = ?", "t4.l6.phepTinh": "35 : 5 = 7", "t4.l10.phepTinh": "15 : 5 = ?", "t4.l11.phepTinh": "15 : 5 = 3", "t6.l3.phepTinh": "5 : 5 = 1", "t6.l5.phepTinh": "25 : 5 = ?", "t6.l6.phepTinh": "25 : 5 = 5", "t6.l8.phepTinh": "30 : 5 = 6", "t6.l11.phepTinh": "40 : 5 = 8", "t6.l12.phepTinh": "50 : 5 = ?", "t6.l13.phepTinh": "50 : 5 = 10", "t5.l5.phepTinh": "45 : 5 = 9"
  },
  "chu": {
   "t1.l1": ["bedeo", "Bé Dẻo", "Mua gì cũng được! Hỏi gì cũng được! Mặc cả thì không được! Cửa hàng mở rồi đây!"],
@@ -53,10 +53,24 @@ export const LOI = {
   "t4.l9": ["bedeo", "Bé Dẻo", "Còn đúng ba tờ. Kẹo mút mười lăm nghìn, kem hai mươi lăm nghìn, bóng bay bốn mươi lăm nghìn."],
   "t4.l10": ["ke", "Dẫn truyện", "Vua muốn mua quà cảm ơn cả nhà. Bé chạm chọn món vừa đúng ba tờ nhé!"],
   "t4.l11": ["dau", "Đậu", "Gói kẹo mút! Mười lăm chia năm bằng ba. Túi vừa sạch bóng!"],
+  "t6.l1": ["deoem", "Dẻo em", "Ta còn muốn mua quà cho cái cây trụi lủi. Nhưng túi ta… chỉ còn mỗi gió."],
+  "t6.l2": ["dau", "Đậu", "Thế thì đi giao hàng với tớ! Mỗi chuyến, tớ trả một tờ năm nghìn. Vèo!"],
+  "t6.l3": ["bedeo", "Bé Dẻo", "Cái nơ này năm nghìn. Năm chia năm bằng một. Chạy một chuyến là đủ cho cây đeo nơ ạ!"],
+  "t6.l4": ["com", "Cốm", "Cây còn cần bao đất màu cho ấm rễ, giá hai mươi lăm nghìn cơ."],
+  "t6.l5": ["ke", "Dẫn truyện", "Bé lái xe giúp Vua nhé! Mỗi chuyến một tờ năm nghìn, chạy tới khi đủ hai mươi lăm nghìn!"],
+  "t6.l6": ["dau", "Đậu", "Năm chuyến! Hai mươi lăm chia năm bằng năm. Khoan, hộp quà cuối cùng đâu? Vua đâu?"],
+  "t6.l7": ["ke", "Dẫn truyện", "Hộp quà tự mở nắp. Vua đứng dậy, trên trán dán cái nhãn: Hàng dễ vỡ."],
+  "t6.l8": ["deo", "Dẻo", "Bình tưới ba mươi nghìn thì để tớ! Ba mươi chia năm bằng sáu. Sáu nhà, tớ đứng một chỗ giao luôn!"],
+  "t6.l9": ["ke", "Dẫn truyện", "Dẻo đứng giữa chợ, thò tay qua cửa sổ sáu nhà. Nhà thứ sáu tưởng vòi nước, vặn thử một cái."],
+  "t6.l10": ["tanaka", "Bác Tanaka", "Bác gói vải không kịp, cả nhà giúp bác với! Bác trả công bốn mươi nghìn, toàn tờ năm nghìn."],
+  "t6.l11": ["bedeo", "Bé Dẻo", "Để em đếm! Bốn mươi chia năm bằng tám. Đủ tám tờ, thơm phức mùi vải mới!"],
+  "t6.l12": ["ke", "Dẫn truyện", "Cả nhà dốc hết túi ra, được đúng năm mươi nghìn. Bé vuốt xòe xấp tiền, xem có mấy tờ nào!"],
+  "t6.l13": ["dau", "Đậu", "Năm mươi chia năm bằng mười. Mười tờ, vừa khít một cây non! Vèo, tớ chở tới công viên ngay!"],
+  "t6.l14": ["deoem", "Dẻo em", "Không kẹo, không bóng. Ta mua cho cái cây… một người bạn."],
   "t5.l1": ["ke", "Dẫn truyện", "Cả nhà ngồi trong công viên, dưới cái ô, mỗi người một cái kẹo mút."],
   "t5.l2": ["deoem", "Dẻo em", "Cây ơi, ta xin lỗi nhé. Ta tiêu hết tóc của cây rồi."],
   "t5.l3": ["deo", "Dẻo", "Trong lúc chờ lá mọc, để tớ làm cây cho! Ai cần bóng râm, mời vào!"],
-  "t5.l4": ["tanaka", "Bác Tanaka", "Mình vun lá rụng vào gốc, làm cái chăn cho cây. Cây ấm là lại ra lá non thôi."],
+  "t5.l4": ["tanaka", "Bác Tanaka", "Mình trồng cây non ngay bên cạnh, rồi vun lá rụng làm chăn cho cả hai. Cây ấm là lại ra lá thôi."],
   "t5.l5": ["dau", "Đậu", "Thế còn quả bóng bốn mươi lăm nghìn? Phải chín tờ cơ! Bao giờ mua, tớ giao tận nơi!"],
   "t5.l6": ["bedeo", "Bé Dẻo", "Còn cái cúc áo thì vẫn kẹt trong máy. Vua phải đền em đấy ạ."],
   "t5.l7": ["ke", "Dẫn truyện", "Vua lục túi, rồi rụt rè chìa ra… một chiếc lá. Cả công viên nín thở."],

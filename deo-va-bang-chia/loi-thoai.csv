@@ -26,7 +26,19 @@
 1,moi01.t3.l6,deoem,Dẻo em,Hộc… hộc… Đi tàu gì mà… mệt hơn đi bộ!,,câu truyện
 1,moi01.t3.l7,deo,Dẻo,Còn tận sáu toa trống kìa. Cho cả nhà lên ngồi hộ với!,,câu truyện
 1,moi01.t3.l8,bedeo,Bé Dẻo,"Luật là luật! Vua đi tàu, còn cả nhà… đi bộ.",,câu truyện
-1,moi01.t4.l1,ke,Dẫn truyện,"Tàu đi chậm quá, nên cả nhà đi bộ mà tới trước. Khoai đã chờ sẵn ở cửa hàng.",,câu truyện
+1,moi01.t6.l1,ke,Dẫn truyện,"Tàu chạy một vòng, lại về đúng sân ga. Hành lý của cả nhà rơi lộp bộp xuống đất.",,câu truyện
+1,moi01.t6.l2,bedeo,Bé Dẻo,Hành lý cũng chia cho một người ạ. Mời Vua xách!,,câu truyện
+1,moi01.t6.l3,deoem,Dẻo em,Hai cái va li thôi chứ gì? Hai chia một bằng hai. Nhẹ như không!,2 : 1 = 2,câu truyện
+1,moi01.t6.l4,deo,Dẻo,Còn năm cái mũ của anh nữa. Năm chia một bằng năm!,5 : 1 = 5,câu truyện
+1,moi01.t6.l5,ke,Dẫn truyện,"Năm cái mũ chồng lên vương miện. Vua cao hơn cả Cốm, mà chẳng thấy đường đâu.",,câu truyện
+1,moi01.t6.l6,com,Cốm,"Khoan, chị hỏi một câu. Bốn cái ô này, Vua cầm bằng tay nào?",,câu truyện
+1,moi01.t6.l7,deoem,Dẻo em,"Bốn chia một bằng bốn. Ta kẹp nách, kẹp cằm, kẹp… hết chỗ kẹp rồi!",4 : 1 = 4,câu truyện
+1,moi01.t6.l8,ke,Dẫn truyện,"Trước mặt là tám bậc thang! Chồng đồ lắc lư. Bé vuốt sang bên nào Vua sắp đổ, đỡ cho Vua leo hết nhé!",8 : 1 = ?,câu truyện
+1,moi01.t6.l9,sao,Sao Ước,"Tám bậc, một mình Vua leo. Tám chia một bằng tám, chẳng bớt được bậc nào!",8 : 1 = 8,câu truyện
+1,moi01.t6.l10,bedeo,Bé Dẻo,Còn chín quả bóng bay của em nữa ạ. Chín chia một bằng chín!,9 : 1 = 9,câu truyện
+1,moi01.t6.l11,ke,Dẫn truyện,Vua vừa cầm dây thì… vèo! Chín quả bóng nhấc bổng Vua với cả đống hành lý lên trời.,,câu truyện
+1,moi01.t6.l12,deoem,Dẻo em,Ơ… đi nhờ thế này… cũng được đấy chứ!,,câu truyện
+1,moi01.t4.l1,ke,Dẫn truyện,"Cả nhà đi bộ tới cửa hàng đồ chơi, vừa lúc Vua rơi cái bịch trước cửa. Khoai đã chờ sẵn.",,câu truyện
 1,moi01.t4.l2,khoai,Khoai,"Quà của Vua đây, một túi bi ve! Đủ mười viên, tớ đếm kỹ lắm.",,câu truyện
 1,moi01.t4.l3,ke,Dẫn truyện,Vua giật lấy cái túi. Toạc! Bi lăn tứ tung khắp cửa hàng.,,câu truyện
 1,moi01.t4.l4,com,Cốm,Ôi! Để cả nhà nhặt giúp cho nhanh.,,câu truyện
@@ -121,6 +133,20 @@
 2,moi02.t4.l10,deoem,Dẻo em,Mười hai chia hai bằng sáu! Giờ anh chọn đĩa nào ta cũng không tiếc!,12 : 2 = 6,câu truyện
 2,moi02.t4.l11,bedeo,Bé Dẻo,"Đã ghi! Chia đôi là hai phần bằng nhau, không phải cho nhau một đôi. Tòa tan!",,câu truyện
 2,moi02.t4.l12,ke,Dẫn truyện,"Hai anh em ngồi ăn, liếc sang đĩa của nhau. Cộp! Hai cái trán đụng nhau.",,câu truyện
+2,moi02.t6.l1,ke,Dẫn truyện,Tòa vừa tan thì ngoài cửa đã xếp hàng dài dằng dặc. Bạn nào cũng đòi chia đôi!,,câu truyện
+2,moi02.t6.l2,bedeo,Bé Dẻo,Tòa mở cửa lại! Cái bàn đâu rồi ạ?,,câu truyện
+2,moi02.t6.l3,deo,Dẻo,"Bàn đây! Gõ nhẹ thôi nhé, bàn vừa ăn dâu no lắm.",,câu truyện
+2,moi02.t6.l4,bedeo,Bé Dẻo,"Hai chú kiến, hai hạt vừng. Hai chia hai bằng một. Mỗi chú một hạt. Cốc!",2 : 2 = 1,câu truyện
+2,moi02.t6.l5,ke,Dẫn truyện,"Hai chị ốc sên đi kiện từ tuần trước, bây giờ mới bò tới nơi, đội theo bốn lá rau.",,câu truyện
+2,moi02.t6.l6,deoem,Dẻo em,Bốn chia hai bằng hai! Hai chị ăn nhanh kẻo… rau thành dưa muối mất!,4 : 2 = 2,câu truyện
+2,moi02.t6.l7,na,Na,Nguy to! Hai nhà sóc đang giành nhau cả một dãy hạt dẻ dài tới tận cửa kìa!,,câu truyện
+2,moi02.t6.l8,ke,Dẫn truyện,"Mời bé làm thẩm phán! Vuốt một đường thẳng, chẻ đôi dãy mười sáu hạt dẻ cho thật đều nhé!",16 : 2 = ?,câu truyện
+2,moi02.t6.l9,bedeo,Bé Dẻo,Mười sáu chia hai bằng tám. Hai nhà sóc ôm nhau rồi. Cốc!,16 : 2 = 8,câu truyện
+2,moi02.t6.l10,ke,Dẫn truyện,"Cạp cạp! Hai mẹ vịt ùa vào, mười tám chú vịt con chạy lẫn lộn. Bé vuốt tách đàn giúp nhé!",18 : 2 = ?,câu truyện
+2,moi02.t6.l11,deoem,Dẻo em,"Mười tám chia hai bằng chín. Mỗi mẹ chín con! Ơ, sao có chú cứ đi theo ta?",18 : 2 = 9,câu truyện
+2,moi02.t6.l12,deo,Dẻo,"Tòa ơi, còn bàn cũng muốn kiện. Từ sáng tới giờ bàn bị gõ hai mươi cái rồi!",,câu truyện
+2,moi02.t6.l13,bedeo,Bé Dẻo,Hai mươi chia hai bằng mười. Anh chịu mười cái là đủ. Còn mười cái… mời Vua!,20 : 2 = 10,câu truyện
+2,moi02.t6.l14,ke,Dẫn truyện,"Vua nằm xuống làm bàn. Cốc một tiếng, vương miện lại nảy lên một cái, đúng mười lần.",,câu truyện
 2,moi02.ket,ke,Dẫn truyện,"Tối mịt, sân vắng tanh, ông Rùa mới nói xong: …hai con mắt… ăn mất… ô thừa. Ơ… mọi người… về… hết rồi à?",,câu kết
 2,moi02.q1.cauHoi,ke,Dẫn truyện,"Chia đôi tám ô sô-cô-la, Vua cho anh một đôi rồi giữ sáu ô. Đúng chưa?",,câu hỏi
 2,moi02.q1.lc1,ke,Dẫn truyện,"Chưa, phải bằng nhau",,đáp án đúng
@@ -189,6 +215,21 @@
 3,moi03.t4.l8,bedeo,Bé Dẻo,Sửa luật thì phải kí tên ạ.,,câu truyện
 3,moi03.t4.l9,ke,Dẫn truyện,"Vua kí một nét lượn sóng, dài từ đầu trang tới cuối trang.",,câu truyện
 3,moi03.t4.l10,ke,Dẫn truyện,Chuyến cuối vừa chạm bến thì… rột! Nước rút sạch. Thuyền nằm chềnh ềnh trên cát.,,câu truyện
+3,moi03.t6.l1,ke,Dẫn truyện,Trên bãi cát cạn có tiếng gọi tí xíu: Biển đâu rồi? Ai vừa lấy mất biển của chúng tớ?,,câu truyện
+3,moi03.t6.l2,ngo,Ngô,"Các bạn cua mắc cạn! Phải đưa ra chỗ nước sâu ngay, nắng lắm rồi!",,câu truyện
+3,moi03.t6.l3,deo,Dẻo,"Có Dẻo đây! Tớ giăng tay làm cái ná. Mỗi lượt ba bạn, ngồi cho chắc nhé!",,câu truyện
+3,moi03.t6.l4,ke,Dẫn truyện,"Véo… tõm, tõm, tõm! Ba bạn cua bay một vòng, cười khanh khách, rơi đúng chỗ nước sâu.",,câu truyện
+3,moi03.t6.l5,ngo,Ngô,"Mười tám bạn, sáu lượt là xong. Mười tám chia ba bằng sáu!",18 : 3 = 6,câu truyện
+3,moi03.t6.l6,bedeo,Bé Dẻo,"Khoan đã! Mấy bạn ấy bơi vào, xếp hàng lại, còn rủ thêm ba bạn nữa ạ!",,câu truyện
+3,moi03.t6.l7,ke,Dẫn truyện,"Hai mươi mốt bạn, ai cũng đòi bay! Bé kéo tay ná ra sau rồi thả, mỗi lượt ba bạn nhé!",21 : 3 = ?,câu truyện
+3,moi03.t6.l8,ngo,Ngô,"Bảy lượt! Hai mươi mốt chia ba bằng bảy. Ơ, lại rủ thêm nữa kìa!",21 : 3 = 7,câu truyện
+3,moi03.t6.l9,deo,Dẻo,Hai mươi tư chia ba bằng tám. Tám lượt nữa thì… tay tớ dài tới nhà mất!,24 : 3 = 8,câu truyện
+3,moi03.t6.l10,ke,Dẫn truyện,Hai mươi bảy bạn! Có cả một bác sứa đeo kính râm. Hai mươi bảy chia ba bằng chín lượt.,27 : 3 = 9,câu truyện
+3,moi03.t6.l11,com,Cốm,"Lượt cuối nhé các bạn! Ba mươi bạn cả thảy, bay xong là về nhà ăn cơm!",,câu truyện
+3,moi03.t6.l12,ke,Dẫn truyện,"Tay ná mỏi nhừ rồi. Bé kéo thật khéo, đưa cả ba mươi bạn về biển nào!",30 : 3 = ?,câu truyện
+3,moi03.t6.l13,ngo,Ngô,"Ba mươi chia ba bằng mười. Mười lượt, không sót một ai!",30 : 3 = 10,câu truyện
+3,moi03.t6.l14,deoem,Dẻo em,Tới lượt ta! Ta cũng muốn b…,,câu truyện
+3,moi03.t6.l15,ke,Dẫn truyện,"Phựt! Vua bay vèo qua đầu cả nhà, rơi gọn lỏn vào giữa con vịt phao.",,câu truyện
 3,moi03.t5.l1,ke,Dẫn truyện,"Từ ngoài đảo, Cốm và cả đội thong thả đi bộ về. Cát khô ráo, giày chẳng ướt tí nào.",,câu truyện
 3,moi03.t5.l2,com,Cốm,"Ơ, nước rút thì đi bộ được à? Thế Vua đi phao làm gì nhỉ?",,câu truyện
 3,moi03.t5.l3,ke,Dẫn truyện,Vua há hốc miệng. Con vịt phao xì hơi một tiếng dài: phì… ì… ì…,,câu truyện
@@ -270,6 +311,21 @@
 4,moi04.t5.l4,deo,Dẻo,"Thôi, tớ vừa làm bánh xong. Ăn bánh cứ thấy… như ăn họ hàng.",,câu truyện
 4,moi04.t5.l5,bedeo,Bé Dẻo,"Mười sáu cái khăn giấy đây, mỗi bạn bốn cái. Vua lau mặt trước ạ!",16 : 4 = 4,câu truyện
 4,moi04.t5.l6,deoem,Dẻo em,"Anh ơi, há miệng ra. Phần em chia cho anh một nửa. Nấm thôi, không phải họ hàng đâu!",,câu truyện
+4,moi04.t6.l1,ke,Dẫn truyện,"Mùi bánh bay khắp phố. Cả phố hít một hơi, thế là… cả phố kéo tới!",,câu truyện
+4,moi04.t6.l2,ot,Ớt,"Hai mươi tư khách, mỗi khách một miếng! Mau lên, họ cũng đói như tớ đấy!",,câu truyện
+4,moi04.t6.l3,deoem,Dẻo em,"Bánh cắt bốn, thì nướng bốn cái là đủ! Vua đã nói là đúng!",,câu truyện
+4,moi04.t6.l4,ke,Dẫn truyện,"Thiếu bánh rồi! Khách đói quá, xúm vào gặm luôn cái mũ đầu bếp của Vua.",,câu truyện
+4,moi04.t6.l5,nep,Nếp,Mỗi bánh bốn miếng cơ mà! Hai mươi tư chia bốn bằng sáu. Phải sáu cái bánh!,24 : 4 = 6,câu truyện
+4,moi04.t6.l6,ke,Dẫn truyện,"Lại thêm khách, hai mươi tám bạn! Bé vuốt lên để tung đế bánh giúp Nếp, đủ số bánh thì dừng nhé!",28 : 4 = ?,câu truyện
+4,moi04.t6.l7,nep,Nếp,"Bảy cái! Hai mươi tám chia bốn bằng bảy. Đỡ lấy, đỡ lấy, chúng nó rơi xuống đấy!",28 : 4 = 7,câu truyện
+4,moi04.t6.l8,ke,Dẫn truyện,"Phạch! Phạch! Phạch! Đế bánh úp lên đầu từng người. Nhìn quanh, cả bếp toàn… nấm biết đi.",,câu truyện
+4,moi04.t6.l9,deo,Dẻo,"Khoan, bác khách ơi! Bánh này biết nói! Bánh này không bán đâu!",,câu truyện
+4,moi04.t6.l10,ot,Ớt,"Nhà mèo tới, ba mươi hai bạn! Ba mươi hai chia bốn bằng tám cái, toàn vị cá nhé!",32 : 4 = 8,câu truyện
+4,moi04.t6.l11,bedeo,Bé Dẻo,Nhà kiến ba mươi sáu bạn. Ba mươi sáu chia bốn bằng chín. Mà kiến khiêng luôn cả đĩa rồi ạ!,36 : 4 = 9,câu truyện
+4,moi04.t6.l12,com,Cốm,"Vua ơi, bốn mươi bạn cuối cùng đang chờ. Lần này Vua tính giúp chị nhé?",,câu truyện
+4,moi04.t6.l13,ke,Dẫn truyện,"Vua hít một hơi thật sâu. Bé kéo cần lò, chọn đúng số bánh cho bốn mươi bạn nào!",40 : 4 = ?,câu truyện
+4,moi04.t6.l14,deoem,Dẻo em,"Mười cái! Bốn mươi chia bốn bằng mười! Không thiếu một miếng, không ai gặm mũ ta nữa!",40 : 4 = 10,câu truyện
+4,moi04.t6.l15,ke,Dẫn truyện,"Cả phố no căng, vỗ tay rào rào. Mũ đầu bếp chỉ còn mỗi cái vành, Vua vẫn đội rất oai.",,câu truyện
 4,moi04.ket,ke,Dẫn truyện,"Đêm ấy Dẻo ngủ say mà người vẫn xoay tròn trên giường. Bé Dẻo ngồi cạnh, đếm khẽ: vòng một, vòng hai…",,câu kết
 4,moi04.q1.cauHoi,ke,Dẫn truyện,Bánh có bốn phần. Vua rải mười sáu quả ô liu cho đều. Mỗi phần mấy quả?,,câu hỏi
 4,moi04.q1.lc1,ke,Dẫn truyện,Bốn quả,,đáp án đúng
@@ -338,10 +394,24 @@
 5,moi05.t4.l9,bedeo,Bé Dẻo,"Còn đúng ba tờ. Kẹo mút mười lăm nghìn, kem hai mươi lăm nghìn, bóng bay bốn mươi lăm nghìn.",,câu truyện
 5,moi05.t4.l10,ke,Dẫn truyện,Vua muốn mua quà cảm ơn cả nhà. Bé chạm chọn món vừa đúng ba tờ nhé!,15 : 5 = ?,câu truyện
 5,moi05.t4.l11,dau,Đậu,Gói kẹo mút! Mười lăm chia năm bằng ba. Túi vừa sạch bóng!,15 : 5 = 3,câu truyện
+5,moi05.t6.l1,deoem,Dẻo em,Ta còn muốn mua quà cho cái cây trụi lủi. Nhưng túi ta… chỉ còn mỗi gió.,,câu truyện
+5,moi05.t6.l2,dau,Đậu,"Thế thì đi giao hàng với tớ! Mỗi chuyến, tớ trả một tờ năm nghìn. Vèo!",,câu truyện
+5,moi05.t6.l3,bedeo,Bé Dẻo,Cái nơ này năm nghìn. Năm chia năm bằng một. Chạy một chuyến là đủ cho cây đeo nơ ạ!,5 : 5 = 1,câu truyện
+5,moi05.t6.l4,com,Cốm,"Cây còn cần bao đất màu cho ấm rễ, giá hai mươi lăm nghìn cơ.",,câu truyện
+5,moi05.t6.l5,ke,Dẫn truyện,"Bé lái xe giúp Vua nhé! Mỗi chuyến một tờ năm nghìn, chạy tới khi đủ hai mươi lăm nghìn!",25 : 5 = ?,câu truyện
+5,moi05.t6.l6,dau,Đậu,"Năm chuyến! Hai mươi lăm chia năm bằng năm. Khoan, hộp quà cuối cùng đâu? Vua đâu?",25 : 5 = 5,câu truyện
+5,moi05.t6.l7,ke,Dẫn truyện,"Hộp quà tự mở nắp. Vua đứng dậy, trên trán dán cái nhãn: Hàng dễ vỡ.",,câu truyện
+5,moi05.t6.l8,deo,Dẻo,"Bình tưới ba mươi nghìn thì để tớ! Ba mươi chia năm bằng sáu. Sáu nhà, tớ đứng một chỗ giao luôn!",30 : 5 = 6,câu truyện
+5,moi05.t6.l9,ke,Dẫn truyện,"Dẻo đứng giữa chợ, thò tay qua cửa sổ sáu nhà. Nhà thứ sáu tưởng vòi nước, vặn thử một cái.",,câu truyện
+5,moi05.t6.l10,tanaka,Bác Tanaka,"Bác gói vải không kịp, cả nhà giúp bác với! Bác trả công bốn mươi nghìn, toàn tờ năm nghìn.",,câu truyện
+5,moi05.t6.l11,bedeo,Bé Dẻo,"Để em đếm! Bốn mươi chia năm bằng tám. Đủ tám tờ, thơm phức mùi vải mới!",40 : 5 = 8,câu truyện
+5,moi05.t6.l12,ke,Dẫn truyện,"Cả nhà dốc hết túi ra, được đúng năm mươi nghìn. Bé vuốt xòe xấp tiền, xem có mấy tờ nào!",50 : 5 = ?,câu truyện
+5,moi05.t6.l13,dau,Đậu,"Năm mươi chia năm bằng mười. Mười tờ, vừa khít một cây non! Vèo, tớ chở tới công viên ngay!",50 : 5 = 10,câu truyện
+5,moi05.t6.l14,deoem,Dẻo em,"Không kẹo, không bóng. Ta mua cho cái cây… một người bạn.",,câu truyện
 5,moi05.t5.l1,ke,Dẫn truyện,"Cả nhà ngồi trong công viên, dưới cái ô, mỗi người một cái kẹo mút.",,câu truyện
 5,moi05.t5.l2,deoem,Dẻo em,"Cây ơi, ta xin lỗi nhé. Ta tiêu hết tóc của cây rồi.",,câu truyện
 5,moi05.t5.l3,deo,Dẻo,"Trong lúc chờ lá mọc, để tớ làm cây cho! Ai cần bóng râm, mời vào!",,câu truyện
-5,moi05.t5.l4,tanaka,Bác Tanaka,"Mình vun lá rụng vào gốc, làm cái chăn cho cây. Cây ấm là lại ra lá non thôi.",,câu truyện
+5,moi05.t5.l4,tanaka,Bác Tanaka,"Mình trồng cây non ngay bên cạnh, rồi vun lá rụng làm chăn cho cả hai. Cây ấm là lại ra lá thôi.",,câu truyện
 5,moi05.t5.l5,dau,Đậu,"Thế còn quả bóng bốn mươi lăm nghìn? Phải chín tờ cơ! Bao giờ mua, tớ giao tận nơi!",45 : 5 = 9,câu truyện
 5,moi05.t5.l6,bedeo,Bé Dẻo,Còn cái cúc áo thì vẫn kẹt trong máy. Vua phải đền em đấy ạ.,,câu truyện
 5,moi05.t5.l7,ke,Dẫn truyện,"Vua lục túi, rồi rụt rè chìa ra… một chiếc lá. Cả công viên nín thở.",,câu truyện
@@ -411,6 +481,20 @@
 6,moi06.t4.l7,ke,Dẫn truyện,"Dẻo lắc cành chuối, ủng rơi lộp độp. Bé đẩy rổ hứng lấy, đủ sáu chiếc là một bạn kiến có ủng!",24 : 6 = ?,câu truyện
 6,moi06.t4.l8,sao,Sao Ước,Hai mươi tư chia sáu bằng bốn. Cả bốn bạn kiến đều có ủng đi!,24 : 6 = 4,câu truyện
 6,moi06.t4.l9,ke,Dẫn truyện,"Bốn bạn kiến đi đều bước về nhà. Bốn bạn thôi, mà nghe rầm rập như cả đoàn tàu.",,câu truyện
+6,moi06.t6.l1,ke,Dẫn truyện,Trên đường về có tiếng vo ve buồn thiu. Bão đã thổi bay mất nhà của đàn ong rồi!,,câu truyện
+6,moi06.t6.l2,ba,Ba,"Đứng xa xa thôi các con, nói nhỏ thôi. Mình giúp từ đây, đừng thò tay vào tổ nhé.",,câu truyện
+6,moi06.t6.l3,com,Cốm,Phòng nào của nhà ong cũng có sáu cạnh. Mỗi phòng ghép đủ sáu que sáp là xong.,,câu truyện
+6,moi06.t6.l4,bedeo,Bé Dẻo,Các bạn kiến khiêng tới ba mươi sáu que. Ba mươi sáu chia sáu bằng sáu. Có sáu phòng rồi!,36 : 6 = 6,câu truyện
+6,moi06.t6.l5,deoem,Dẻo em,"Sáu phòng mà ong đông thế kia, ngủ chồng lên nhau như bánh kếp à?",,câu truyện
+6,moi06.t6.l6,ke,Dẫn truyện,"Kiến khiêng thêm que, giờ có bốn mươi hai que cả thảy. Bé vuốt quanh sáu cạnh, dựng thêm phòng nhé!",42 : 6 = ?,câu truyện
+6,moi06.t6.l7,sao,Sao Ước,"Bốn mươi hai chia sáu bằng bảy. Phòng thứ bảy vừa khít, không hở một kẽ nào!",42 : 6 = 7,câu truyện
+6,moi06.t6.l8,deo,Dẻo,"Tớ cũng làm phòng được này! Tay gập, chân gập, vừa đúng sáu cạnh!",,câu truyện
+6,moi06.t6.l9,ke,Dẫn truyện,Bốn mươi tám que rồi. Bốn mươi tám chia sáu bằng tám. Vậy mà ong lại thích phòng Dẻo hơn.,48 : 6 = 8,câu truyện
+6,moi06.t6.l10,deo,Dẻo,"Hí hí, có ai đang trải chăn trong rốn tớ! Nhột quá, tớ méo mất cạnh rồi!",,câu truyện
+6,moi06.t6.l11,bedeo,Bé Dẻo,"Năm mươi tư chia sáu bằng chín. Chín phòng đủ cả, chỉ thiếu phòng cho ong chúa thôi ạ.",54 : 6 = 9,câu truyện
+6,moi06.t6.l12,ke,Dẫn truyện,"Đây là sáu que cuối cùng, tròn sáu mươi que! Bé dựng phòng đẹp nhất cho ong chúa nào!",60 : 6 = ?,câu truyện
+6,moi06.t6.l13,sao,Sao Ước,Sáu mươi chia sáu bằng mười. Mười phòng sáng lấp lánh như một chùm đèn lồng!,60 : 6 = 10,câu truyện
+6,moi06.t6.l14,ke,Dẫn truyện,"Ong chúa bay ra, đậu lên vương miện của Vua. Hai vua nhìn nhau, rồi cùng cúi chào thật thấp.",,câu truyện
 6,moi06.t5.l1,ke,Dẫn truyện,"Về tới xưởng, cả nhà nghe tiếng lách tách. Sáu chú gà con vừa chui ra khỏi vỏ!",,câu truyện
 6,moi06.t5.l2,ke,Dẫn truyện,"Sáu chú nhìn quanh, rồi nhìn thẳng vào Vua: Chiếp! Mẹ ơi!",,câu truyện
 6,moi06.t5.l3,deoem,Dẻo em,"Hả? Không phải! Ta là Vua, ta không phải mẹ!",,câu truyện
@@ -484,6 +568,21 @@
 7,moi07.t4.l6,bedeo,Bé Dẻo,"Cho công bằng, Vua nợ anh Dẻo sáu tuần làm cột. Bắt đầu từ tối nay ạ.",,câu truyện
 7,moi07.t4.l7,ke,Dẫn truyện,"Vua nhỏ xíu giơ hai tay lên trời, đứng thật thẳng, đầu gối run run.",,câu truyện
 7,moi07.t4.l8,deo,Dẻo,"Sáu tuần thì nấm mọc kín em mất! Một tối thôi, anh đứng canh cho.",,câu truyện
+7,moi07.t6.l1,ke,Dẫn truyện,"Lạch cạch, lạch cạch. Bưu tá tới! Bưu tá là một bác ốc sên, kéo theo một túi thư to đùng.",,câu truyện
+7,moi07.t6.l2,op,DJ Ộp,Ộp! Thư này gửi ba mươi lăm ngày trước. Ba mươi lăm chia bảy bằng năm. Đi đường mất năm tuần!,35 : 7 = 5,câu truyện
+7,moi07.t6.l3,com,Cốm,"Của Mẹ chị đấy! Mẹ viết: Bánh vừa ra lò, các con ăn ngay cho nóng nhé.",,câu truyện
+7,moi07.t6.l4,ke,Dẫn truyện,Dẻo gõ thử cái bánh. Cốp! Cứng như đá. Cả nhà bèn dùng luôn làm búa đóng cọc lều.,,câu truyện
+7,moi07.t6.l5,bedeo,Bé Dẻo,"Gói này có một hạt đậu, gửi bốn mươi chín ngày rồi. Sao cái gói cứ cựa quậy thế ạ?",,câu truyện
+7,moi07.t6.l6,ke,Dẫn truyện,"Bé xoay vòng lịch nhé, mỗi vòng là một tuần! Xoay hết bốn mươi chín ngày, xem hạt đậu lớn tới đâu!",49 : 7 = ?,câu truyện
+7,moi07.t6.l7,op,DJ Ộp,"Bảy vòng! Bốn mươi chín chia bảy bằng bảy! Ộp, nó mọc xuyên phong bì, đội cả tớ lên rồi!",49 : 7 = 7,câu truyện
+7,moi07.t6.l8,mo,Mơ,Thư của tớ này… Năm mươi sáu chia bảy bằng tám… Mời Mơ dự tiệc ngủ… tám tuần trước… lỡ mất rồi…,56 : 7 = 8,câu truyện
+7,moi07.t6.l9,deo,Dẻo,"Hộp này gửi sáu mươi ba ngày, ghi là: Tặng Vua một bạn sâu, nhớ mở ngay.",,câu truyện
+7,moi07.t6.l10,bedeo,Bé Dẻo,Sáu mươi ba chia bảy bằng chín. Chín tuần thì bạn sâu lớn lắm rồi. Vua mở khẽ thôi ạ!,63 : 7 = 9,câu truyện
+7,moi07.t6.l11,ke,Dẫn truyện,"Nắp hộp bật ra. Sâu đâu chẳng thấy, chỉ thấy một chú bướm vàng đậu lên mũi Vua.",,câu truyện
+7,moi07.t6.l12,ke,Dẫn truyện,"Còn lá cuối cùng, đi tận bảy mươi ngày. Bé vuốt bóc từng con tem, mỗi con tem là một tuần!",70 : 7 = ?,câu truyện
+7,moi07.t6.l13,op,DJ Ộp,Bảy mươi chia bảy bằng mười. Mười tuần! Người gửi là… tớ? Tớ gửi cho tớ à?,70 : 7 = 10,câu truyện
+7,moi07.t6.l14,com,Cốm,"Trong thư dặn: Ộp nhớ mang ô nhé, trại này hay mưa lắm.",,câu truyện
+7,moi07.t6.l15,ke,Dẫn truyện,Lộp bộp… Ào! Mưa đổ xuống đúng lúc đọc xong. Cả nhà ôm nhau dưới… lá đậu khổng lồ.,,câu truyện
 7,moi07.t5.l1,ke,Dẫn truyện,"Lều dựng lại trên đồi. Cột mới cao có nửa mét, nên ai vào lều cũng phải bò.",,câu truyện
 7,moi07.t5.l2,mo,Mơ,Lều này hay quá… Vào tới nơi là… nằm sẵn rồi… khò…,,câu truyện
 7,moi07.t5.l3,com,Cốm,"Còn hai mươi tám cái kẹo cho bảy tối cuối. Mỗi tối bốn cái, cấm ăn dồn nhé!",28 : 7 = 4,câu truyện
@@ -556,6 +655,20 @@
 8,moi08.t4.l4,khoai,Khoai,Tiệm nào mà chẳng thừa một chiếc tất. Từ xưa tới nay vẫn thế!,,câu truyện
 8,moi08.t4.l5,ke,Dẫn truyện,"Cả nhà vừa quay đi, chiếc tất thừa đã lạch bạch đi mất, khuất sau đụn cát.",,câu truyện
 8,moi08.t4.l6,deoem,Dẻo em,Tất biết đi là chuyện thường. Sáng nay ta làm cả đống đồ biết đi cơ mà!,,câu truyện
+8,moi08.t6.l1,khoai,Khoai,"Khăn khô rồi, gấp thôi! Cái khăn này to bằng cái sân, có bốn mươi tám chấm xanh.",,câu truyện
+8,moi08.t6.l2,com,Cốm,"Gấp đôi, gấp đôi, lại gấp đôi. Ba lần gấp là thành tám ô chồng lên nhau đấy.",,câu truyện
+8,moi08.t6.l3,ke,Dẫn truyện,"Bé vuốt ba cái để gấp khăn giúp Khoai! Bốn mươi tám chấm, mỗi ô được mấy chấm nhỉ?",48 : 8 = ?,câu truyện
+8,moi08.t6.l4,bedeo,Bé Dẻo,"Bốn mươi tám chia tám bằng sáu. Mỗi ô sáu chấm. Ơ, sao cái khăn lại… ngáy?",48 : 8 = 6,câu truyện
+8,moi08.t6.l5,ke,Dẫn truyện,"Mở ra xem! Dẻo ngủ quên trong khăn, bị gấp làm tám, vuông vức như cái bánh chưng.",,câu truyện
+8,moi08.t6.l6,deo,Dẻo,Êm quá… Ai gấp thêm cho tớ một lần nữa đi!,,câu truyện
+8,moi08.t6.l7,khoai,Khoai,Khăn sọc năm mươi sáu chấm. Năm mươi sáu chia tám bằng bảy! Gấp thế này mới gọi là gấp chứ!,56 : 8 = 7,câu truyện
+8,moi08.t6.l8,ke,Dẫn truyện,"Còn Vua gấp kiểu của Vua: vo tròn, nhét vào rổ, rồi ngồi lên cho phẳng.",,câu truyện
+8,moi08.t6.l9,mit,Mít,"Để Máy Gấp Khăn của Mít! Sáu mươi tư chấm, cạch cạch cạch! Sáu mươi tư chia tám bằng tám!",64 : 8 = 8,câu truyện
+8,moi08.t6.l10,ke,Dẫn truyện,"Hết khăn, máy gấp luôn cái chậu. Gấp cái ghế. Gấp cả Mít thành một hình vuông có đuôi!",,câu truyện
+8,moi08.t6.l11,mit,Mít,"Tắt… tắt máy giùm tớ! Cái nút ở sau lưng, mà lưng tớ gấp mất rồi!",,câu truyện
+8,moi08.t6.l12,ke,Dẫn truyện,"Phù! Vẫn là gấp tay hay hơn. Khăn này bảy mươi hai chấm, bé vuốt gấp ba lần nhé!",72 : 8 = ?,câu truyện
+8,moi08.t6.l13,bedeo,Bé Dẻo,"Bảy mươi hai chia tám bằng chín. Đẹp hơn máy, lại không gấp nhầm ai!",72 : 8 = 9,câu truyện
+8,moi08.t6.l14,khoai,Khoai,"Chiếc đẹp nhất, tám mươi chấm vàng. Tám mươi chia tám bằng mười. Tớ tặng Tuộc làm khăn choàng!",80 : 8 = 10,câu truyện
 8,moi08.t4.l7,ke,Dẫn truyện,"Tới lúc Tuộc về. Tuộc cảm động quá, lại chìa ra cả tám tay chào Vua.",,câu truyện
 8,moi08.t4.l8,deoem,Dẻo em,Thôi thôi thôi! Từ giờ chỉ được… vẫy tay chào từ xa!,,câu truyện
 8,moi08.t4.l9,ke,Dẫn truyện,"Tuộc vẫy cả tám tay một lúc. Gió nổi lên, thổi Vua ngã ngửa ra cát.",,câu truyện
@@ -632,6 +745,20 @@
 9,moi09.t4.l8,deo,Dẻo,"Anh nắm chân em đây. Sợ thì đạp một cái, anh kéo ra liền!",,câu truyện
 9,moi09.t4.l9,ke,Dẫn truyện,"Vua bò vào. Sột soạt… Leng keng! Hai chân Vua đạp loạn lên, không phải vì sợ, mà vì mừng.",,câu truyện
 9,moi09.t4.l10,deoem,Dẻo em,Chìa khóa tí hon! Nó đúng là cỡ của ta!,,câu truyện
+9,moi09.t6.l1,ke,Dẫn truyện,"Trong phòng đồng hồ, chín con chim cúc cu nằm lăn quay. Đồng hồ thì đứng im re.",,câu truyện
+9,moi09.t6.l2,besao,Bé Sao,Chim đói đấy! Đủ chín bạn cùng kêu thì đồng hồ mới chịu chạy.,,câu truyện
+9,moi09.t6.l3,deoem,Dẻo em,Ta có chín hạt kê đây. Chín chia chín bằng một. Mỗi bạn một hạt nhé!,9 : 9 = 1,câu truyện
+9,moi09.t6.l4,ke,Dẫn truyện,"Cúc… Cả chín bạn chỉ kêu được một nửa, rồi lại lăn ra. Chưa đủ no!",,câu truyện
+9,moi09.t6.l5,bin,Robot Bin,Bíp. Tìm thấy túi năm mươi tư hạt. Năm cộng bốn là chín. Chia được!,,câu truyện
+9,moi09.t6.l6,ke,Dẫn truyện,"Quả lắc đung đưa, rắc hạt cho chim. Bé chạm đúng lúc quả lắc tới giữa thì hạt mới rơi đều nhé!",54 : 9 = ?,câu truyện
+9,moi09.t6.l7,bedeo,Bé Dẻo,"Năm mươi tư chia chín bằng sáu. Mỗi bạn sáu hạt, má bạn nào cũng phồng lên!",54 : 9 = 6,câu truyện
+9,moi09.t6.l8,ke,Dẫn truyện,"Cúc cu! Đồng hồ giật mình, chạy… ngược. Dẻo đang đi tới, tự dưng đi giật lùi.",,câu truyện
+9,moi09.t6.l9,besao,Bé Sao,Sáu mươi ba hạt nữa nào! Sáu mươi ba chia chín bằng bảy!,63 : 9 = 7,câu truyện
+9,moi09.t6.l10,ke,Dẫn truyện,"Lần này nó chạy nhanh quá! Chân ai cũng quay tít, Vua chạy ba vòng quanh phòng rồi mới biết.",,câu truyện
+9,moi09.t6.l11,deoem,Dẻo em,"Bảy mươi hai chia chín bằng tám! Ăn đi, ăn cho no, rồi đi chậm lại giùm ta!",72 : 9 = 8,câu truyện
+9,moi09.t6.l12,com,Cốm,"Thôi thôi, no quá rồi! Chim tròn như quả bưởi, kẹt cả vào cửa tổ kìa.",,câu truyện
+9,moi09.t6.l13,ke,Dẫn truyện,Còn chín mươi hạt để dành bữa mai. Bé rắc cho đều vào chín cái bát nhé!,90 : 9 = ?,câu truyện
+9,moi09.t6.l14,bin,Robot Bin,"Bíp. Chín mươi chia chín bằng mười. Mỗi bát mười hạt. Các bạn chim gật đầu, đúng nhịp tích tắc.",90 : 9 = 10,câu truyện
 9,moi09.t5.l1,besao,Bé Sao,Cắm chìa vào chiếc đồng hồ to kia là cổng tháp mở. Bịt tai vào nhé!,,câu truyện
 9,moi09.t5.l2,ke,Dẫn truyện,"Boong! Boong! Đồng hồ điểm chín tiếng. Mỗi tiếng boong, Dẻo lại rung thành một hình khác.",,câu truyện
 9,moi09.t5.l3,deoem,Dẻo em,Ta hủy lệnh cũ rồi! Từ nay ta đọc sai thì cứ nhắc ta. Nhắc khẽ thôi nhé.,,câu truyện
@@ -704,6 +831,20 @@
 10,moi10.t4.l9,com,Cốm,Chín mươi mà mất số không thì chỉ còn chín. Mình mất gần hết giờ chơi đấy!,90 : 10 = 9,câu truyện
 10,moi10.t4.l10,ke,Dẫn truyện,"Số không hoảng quá, bật khỏi đầu Vua, nảy tưng tưng! Bé đuổi theo bắt lấy, dán vào đồng hồ nhé!",,câu truyện
 10,moi10.t4.l11,deoem,Dẻo em,Trả đồng hồ này! Ta đội cái cũ thôi. Cái cũ không… nhảy lung tung.,,câu truyện
+10,moi10.t6.l1,deoem,Dẻo em,Thi nhảy đi! Trên này nhún một cái là xa tận mười mét!,,câu truyện
+10,moi10.t6.l2,en,Én,Vạch đầu tiên cách đây mười mét. Mười chia mười bằng một. Một cú nhảy là tới!,10 : 10 = 1,câu truyện
+10,moi10.t6.l3,ke,Dẫn truyện,Vua nhún một cái… bay qua vạch… bay qua cả Én… vừa bay vừa vẫy tay chào.,,câu truyện
+10,moi10.t6.l4,dau,Đậu,"Tớ nhảy hai mươi mét! Hai mươi chia mười bằng hai. Hai cú, vèo!",20 : 10 = 2,câu truyện
+10,moi10.t6.l5,ke,Dẫn truyện,Phập! Đậu cắm đầu xuống hố thiên thạch. Chỉ còn hai cái chân ngọ nguậy trên miệng hố.,,câu truyện
+10,moi10.t6.l6,ke,Dẫn truyện,"Cái hố cách đây bốn mươi mét. Bé vuốt lên cho Dẻo nhảy tới cứu Đậu, đúng số cú nhé!",40 : 10 = ?,câu truyện
+10,moi10.t6.l7,deo,Dẻo,"Bốn cú! Bốn mươi chia mười bằng bốn. Đậu ơi, nắm lấy tay tớ!",40 : 10 = 4,câu truyện
+10,moi10.t6.l8,ke,Dẫn truyện,"Bốc! Đậu bật ra như cái nút chai, trên đầu còn đội nguyên một hòn đá Mặt Trăng.",,câu truyện
+10,moi10.t6.l9,bedeo,Bé Dẻo,Em nhảy sáu mươi mét. Sáu mươi chia mười bằng sáu. Em sẽ nhảy thật nghiêm túc ạ.,60 : 10 = 6,câu truyện
+10,moi10.t6.l10,ke,Dẫn truyện,"Váy Bé Dẻo phồng lên như cái dù. Cú thứ sáu, cô bé cứ lơ lửng mãi, mặt vẫn rất nghiêm túc.",,câu truyện
+10,moi10.t6.l11,com,Cốm,"Vua đâu rồi nhỉ? Trời ơi, trôi ra tận bảy mươi mét rồi kìa!",,câu truyện
+10,moi10.t6.l12,ke,Dẫn truyện,"Bé giúp Vua nhảy về nhé! Bảy mươi mét, thiếu một cú là chưa tới nhà đâu!",70 : 10 = ?,câu truyện
+10,moi10.t6.l13,deoem,Dẻo em,Bảy mươi chia mười bằng bảy! Ta về đích rồi! Về… bằng mông!,70 : 10 = 7,câu truyện
+10,moi10.t6.l14,en,Én,"Giải nhảy xa nhất: Vua Tí Hon! Giải nhảy đúng chỗ nhất: để dành, chưa ai nhận được.",,câu truyện
 10,moi10.t5.l1,com,Cốm,"Số không đứng một mình thì chẳng là gì. Đứng sau số chín, nó làm nên cả một buổi chơi!",,câu truyện
 10,moi10.t5.l2,deo,Dẻo,"Giống Dẻo em nhỉ? Bé tí tẹo, mà đứng vào đâu là chỗ ấy có chuyện!",,câu truyện
 10,moi10.t5.l3,deoem,Dẻo em,Ta coi đó là lời khen!,,câu truyện
@@ -1133,6 +1274,17 @@
 16,moi16.t3.l7,deoem,Dẻo em,Hai mươi mốt chia ba bằng bảy! Bảy mươi chia mười cũng ra bảy! Em không cần chuông!,21 : 3 = 7,câu truyện
 16,moi16.t3.l8,ke,Dẫn truyện,"Dẻo cũng nối: tay này nắm tấm thẻ, tay kia nắm… cái đuôi sao chổi. Vèo!",,câu truyện
 16,moi16.t3.l9,deo,Dẻo,"Nhầm rồi! Cho tớ xuống với! Cốm ơi, mười phút nữa tớ bay về tới nơi nhé!",,câu truyện
+16,moi16.t6.l1,deo,Dẻo,"Cốm ơi, cái sao chổi này không có phanh!",,câu truyện
+16,moi16.t6.l2,bin,Robot Bin,Bíp. Sao chổi háu ăn. Phải cho nó ăn đúng thẻ thì nó mới bay chậm lại.,,câu truyện
+16,moi16.t6.l3,besao,Bé Sao,Đuôi nó đang sáng số chín kìa! Nó thèm thẻ nào có đáp án là chín!,,câu truyện
+16,moi16.t6.l4,ke,Dẫn truyện,Thẻ bay vèo vèo quanh Dẻo. Bé chạm hết những thẻ có đáp án là chín cho sao chổi ăn nhé!,,câu truyện
+16,moi16.t6.l5,com,Cốm,"Tám mươi mốt chia chín bằng chín, chín mươi chia mười cũng ra chín. Nó nuốt ực một cái!",81 : 9 = 9,câu truyện
+16,moi16.t6.l6,ke,Dẫn truyện,Sao chổi ợ ra một đám khói hình số tám. Hóa ra nó đổi món rồi!,,câu truyện
+16,moi16.t6.l7,ke,Dẫn truyện,"Lần này là thẻ có đáp án bằng tám. Nhìn cho kĩ nhé bé, có thẻ giả vờ đấy!",,câu truyện
+16,moi16.t6.l8,bedeo,Bé Dẻo,"Năm mươi sáu chia bảy bằng tám, sáu mươi tư chia tám cũng ra tám. Nó no căng rồi ạ!",56 : 7 = 8,câu truyện
+16,moi16.t6.l9,deoem,Dẻo em,"Để ta cho ăn thêm! Sáu chia một bằng sáu, há miệng ra nào!",6 : 1 = 6,câu truyện
+16,moi16.t6.l10,ke,Dẫn truyện,"Phụt! Sao chổi no quá, phun luôn cả Dẻo ra, nhẹ như nhả hạt dưa.",,câu truyện
+16,moi16.t6.l11,deo,Dẻo,"Tớ về rồi đây! Vừa đúng mười phút nhé! Ơ, sao tóc tớ dựng đứng cả lên thế này?",,câu truyện
 16,moi16.t4.l1,bin,Robot Bin,"Bíp. Vòng chung kết! Bảy tấm thẻ, thẻ nào cũng khó.",,câu truyện
 16,moi16.t4.l2,ke,Dẫn truyện,"Bé nối ba cặp cùng đáp án nhé! Coi chừng, có thẻ trông giống nhau mà đáp án khác hẳn đấy.",,câu truyện
 16,moi16.t4.l3,bedeo,Bé Dẻo,"Hai mươi bảy chia chín bằng ba, sáu chia hai cũng ra ba. Khó mà dễ!",27 : 9 = 3,câu truyện

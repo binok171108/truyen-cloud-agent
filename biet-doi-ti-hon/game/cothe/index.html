@@ -38,7 +38,7 @@ svg{width:46px;height:46px;fill:none;stroke:var(--khoa);stroke-width:3;stroke-li
 </style>
 </head>
 <body>
-<header><img src="shared/cover.webp" alt="Cốm, Sao Ước và Lịch Nhỏ tới thăm Minh trên hiên nhà" /></header>
+<header><img src="shared/cover.webp?b=7572432d" alt="Cốm, Sao Ước và Lịch Nhỏ tới thăm Minh trên hiên nhà" /></header>
 <main><div><h1>Cốm và Biệt Đội Tí Hon</h1><p id="s">Đang mở mục lục</p></div><ol id="l"></ol></main>
 <script>
 {
@@ -51,7 +51,7 @@ function draw() {
   const done = new Set([...read(), ...seen]), n = book.chapters.filter((c) => c.ready).length;
   $('s').textContent = n === book.chapters.length ? `Đủ ${n} chương, chạm vào một chương để mở` : `Đã xong ${n} trên ${book.chapters.length} chương. Chương mờ đang được dựng, chưa mở được`;
   list.innerHTML = book.chapters.map((c) => c.ready
-    ? `<li><a class="c" href="#chuong-${c.n}"><i><img loading="lazy" src="${esc(c.dir)}/textures/poster.webp" alt="" /><b>${c.n}</b>${done.has(c.n) ? '<em>Đã đọc</em>' : ''}</i><span><strong>${esc(c.title)}</strong><small>${esc(c.topic || 'Chạm để mở')}</small></span></a></li>`
+    ? `<li><a class="c" href="#chuong-${c.n}"><i><img loading="lazy" src="${esc(c.dir)}/textures/poster.webp?b=3e9b953b" alt="" /><b>${c.n}</b>${done.has(c.n) ? '<em>Đã đọc</em>' : ''}</i><span><strong>${esc(c.title)}</strong><small>${esc(c.topic || 'Chạm để mở')}</small></span></a></li>`
     : `<li><div class="c" aria-disabled="true"><i>${LOCK}<b>${c.n}</b></i><span><strong>${esc(c.title)}</strong><small>Đang dựng, chưa mở được</small></span></div></li>`).join('');
 }
 function route() {   // #chuong-3 opens chapter 3; anything else, a chapter that is not finished included, shows the contents
@@ -59,9 +59,9 @@ function route() {   // #chuong-3 opens chapter 3; anything else, a chapter that
   if (!c) { if (m) location.hash = 'muc-luc'; close(); return; }
   if (frame?.dataset.n === String(c.n)) return;
   close(true); top0 = top0 || scrollY;
-  frame = document.createElement('iframe'); frame.id = 'f'; frame.name = 'cothe-chapter'; frame.title = `Chương ${c.n}: ${c.title}`; frame.dataset.n = c.n; frame.allow = 'autoplay; fullscreen'; frame.src = `${c.dir}/index.html`;
+  frame = document.createElement('iframe'); frame.id = 'f'; frame.name = 'cothe-chapter'; frame.title = `Chương ${c.n}: ${c.title}`; frame.dataset.n = c.n; frame.allow = 'autoplay; fullscreen'; frame.src = `${c.dir}/index.html?b=3e9b953b`;
   // if this browser refuses the chapter inside the page, open the chapter's own page instead
-  const f = frame; f.addEventListener('load', () => { f.focus(); setTimeout(() => { if (frame === f && !f.dataset.on) location.href = `${c.dir}/index.html`; }, 9000); }); document.body.append(frame); document.body.classList.add('open');
+  const f = frame; f.addEventListener('load', () => { f.focus(); setTimeout(() => { if (frame === f && !f.dataset.on) location.href = `${c.dir}/index.html?b=3e9b953b`; }, 9000); }); document.body.append(frame); document.body.classList.add('open');
 }
 function close(keep) { if (!frame) return; frame.src = 'about:blank'; frame.remove(); frame = null; if (keep) return; document.body.classList.remove('open'); draw(); scrollTo(0, top0); top0 = 0; }
 addEventListener('message', (e) => {

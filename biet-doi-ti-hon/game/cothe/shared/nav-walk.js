@@ -1,7 +1,7 @@
 // Puts the way-finder (nav.js) under cast.walkTo, for every chapter: walks, runs, exits and scene journeys all go round walls, tables, trees
 // and the big things that stand on the floor just now, in one unbroken run. obstacles() = the chapter's solid things, soft = boxes only the way-finder knows, props() = the chapter's movable things
-import { createNav } from './nav.js?v=2';
-import { installCrowd } from './crowd.js?v=2';
+import { createNav } from './nav.js?b=f82386dc';
+import { installCrowd } from './crowd.js?b=e99fd57b';
 // What of a tall wide thing (a parasol, a tree in a pot, a balloon on a string) stands in the way of a child: the part between knee and chest, not the crown above. Worked out once for each place it stands at
 const LOW = .3, HIGH = .85, foot = new WeakMap();
 function footprint(mi) {

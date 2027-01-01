@@ -2,10 +2,10 @@
 // Enforces: WebGPU-first + native WGSL fallback, parallel stage+cast loading,
 // 1 static-baked sun (0 dynamic omni/fill lights), per-zone culling, zero-overlap Safari 844x340 UI.
 
-import { loadStoryCast } from './cast-rig.js';
-import { applyStorybookShader } from './storybook-shader.js';
-import { remapActorPalette } from './character-palette.js';
-import { fixContainerForWebgpu } from './world-helpers-v9.js';
+import { loadStoryCast } from './cast-rig.js?b=9e127df2';
+import { applyStorybookShader } from './storybook-shader.js?b=8a1757d7';
+import { remapActorPalette } from './character-palette.js?b=8225fef3';
+import { fixContainerForWebgpu } from './world-helpers-v9.js?b=d2330ba2';
 
 export async function bootSeamlessStoryV9({ script, buildWorldStage, createActions }) {
   const appShell = document.getElementById('app-shell');

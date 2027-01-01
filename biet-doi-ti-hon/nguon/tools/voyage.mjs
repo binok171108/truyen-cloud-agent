@@ -16,9 +16,13 @@ for(let n=2;n<=30;n++){
  const guests=[...new Set([1,2,3,4,5].flatMap(speakers))]
  if(n===27)guests.push('ba')
  const cast=['lichnho',...guests.map(v=>newIds.includes(v)?[v,roles[v],.73,{shared:true}]:v)]
- const props={},scenes=[],S={n,id:'cothe-'+dir,v:3,icon,cast,props,dress:[],scenes}
+ const props={},scenes=[],S={n,id:'cothe-'+dir,v:4,icon,cast,props,dress:[],scenes}
  const add=(key,model,zone,at,scale=1,rot=[0,0,0],hidden=true)=>{props[key]={model,zone,at,scale,rot,hidden};return key}
- const centres=[-12,-1.85,1.85,12,-12]
+ // Chapter 4 revisits one junction, then returns to Minh at the picnic by the lake.
+ const junction=n===4?JSON.parse(fs.readFileSync(dir+'/src/junction.json')):null
+ const centres=junction?[-12,0,0,0,12]:[-12,-1.85,1.85,12,-12]
+ const hinge=junction?.air.map((v,i)=>v+junction.hingeOffset[i])
+ if(junction)add('nap','napLa','b',hinge,1,[0,0,junction.openAngle],false)
  // Place small moving details at their physical sources, clear of the actors.
  const living=(model,x,y,z,k,tilt=0)=>add('set'+Object.keys(props).length,model,x<6?'b':'c',[x,y,z],k,[0,0,tilt],false)
  if(n===2||n===26)for(const x of [-.87,.35,1.46])living('bot',12+x,1.95+.14*x,-2.79,.46)
@@ -35,11 +39,16 @@ for(let n=2;n<=30;n++){
  const jump=(id,to,h=.26)=>['hop',id,to,2,1080,null,h]
  const pulse=id=>[['size',id,1.16,210,1],['delay',212,['size',id,1,320,1.16]]]
  for(let t=1;t<=5;t++){
-  const j=t-2,x=centres[t-1],inside=t>1&&t<5,zone=inside?(t===4?'c':'b'):'a',way=[1,-1,1][j]||1
+  const j=t-2,x=centres[t-1],inside=t>1&&t<5,zone=junction?'abbbc'[t-1]:inside?(t===4?'c':'b'):'a',way=[1,-1,1][j]||1
   const at=(u,y,z=-.63)=>[x+u,y,z]
   const shot=(u,y,d,yaw=0,pitch=7,z=-.53)=>cam(x+u,y,d,z,yaw,pitch)
   const actors={},actor=(id,dx,z,yaw,y=0)=>actors[id]={x:x+dx,z,yaw,y}
-  if(inside){
+  if(inside&&junction){
+   actor('com',[-1.9,-1.52,-1.81][j],[-.14,.13,-.08][j],46)
+   actor('lichnho',[-2.78,-2.43,-2.68][j],-.52,58)
+   actor('sao',2.16,-.92,-42,1.54)
+   actor('may',2.14,-.12,-55)
+  }else if(inside){
    actor('com',[-1.12,-.71,-1.38][j],[-.12,.25,-.28][j],48)
    actor('lichnho',[-1.98,-1.71,-2.23][j],[-.72,-.49,.14][j],56)
    actor('sao',[.14,-.47,1.14][j],-.76,-24,1.22)
@@ -49,8 +58,9 @@ for(let n=2;n<=30;n++){
    const crowd=[...new Set(['minh',...speakers(t),...(n===27&&t===1?['ba']:[])])].filter(a=>guests.includes(a))
    crowd.forEach((id,i)=>actor(id,[1.04,1.91,2.72,-2.7,3.45][i],i%2?-.78:-.08,-45))
   }
-  const camera=inside?shot(.02,1.04,[6.08,5.84,6.16][j],[6,-9,7][j],[6,7,6][j]):shot(.01,1.07,6.07,-5,6)
+  const camera=junction&&inside?shot([0,-.16,.05][j],1.1,[6.18,5.85,6.1][j],[-4,9,-8][j],8,-.86):inside?shot(.02,1.04,[6.08,5.84,6.16][j],[6,-9,7][j],[6,7,6][j]):shot(.01,1.07,6.07,-5,6)
   const sc={zone,title:titles[code+'.t'+t+'.noi']||index[code].noi[t-1],light:n===24?'dusk':t===5?'golden':t===1?'morning':'day',travelMs:t===5?6000:t===3?2320:5300,camera,close:{...camera,dist:Math.min(5.12,camera.dist)},auto:false,startActors:actors,setup:[],cham:[],beats:[]}
+  if(junction)sc.travelMs=[0,5300,2060,2250,5300][t-1]||5300
   scenes.push(sc)
   const key='event'+t
   const make=(k,m,pt,size=1,rot=[0,0,0],visible=true)=>{add(k,m,zone,pt,size,rot);if(visible)sc.setup.push(show(k));return k}
@@ -110,17 +120,26 @@ for(let n=2;n<=30;n++){
   }else{
    const pt=at(.56,.38,-.72)
    const landing=[-1.76,-1.91,-1.73][j]
-   if(t===2&&n!==30||t===4&&n===2){
-    make(ship,'tau',at(-2.5,1.56,-1.28),.91)
-    act(0,put(ship,at(landing,1.57,-1.54),1450,.34))
-    act(2,put(ship,at(2.79,1.63,-1.44),1940,.19))
+   if(junction){
+    act(1,['face','com',[.22,-1.6]],['fly','sao',at(2.36,1.82,-.92),[0,1],1.02])
+    act(2,['face','may',[.4,-1.21]])
+    if(t===2){
+     make(ship,'tau',at(-2.64,1.48,-1.25),.85)
+     act(1,put(ship,at(-3.43,1.91,-2.28),1300,.19))
+    }
+   }else{
+    if(t===2&&n!==30||t===4&&n===2){
+     make(ship,'tau',at(-2.5,1.56,-1.28),.91)
+     act(0,put(ship,at(landing,1.57,-1.54),1450,.34))
+     act(2,put(ship,at(2.79,1.63,-1.44),1940,.19))
+    }
+    act(1,walk('com',x-(j===0?.83:j===1?.43:.61),j===1?.41:.04,x+.93),['fly','sao',at(j===1?-.13:.61,1.31,-.76),[x+.7,2],1.12])
+    act(2,['fly','sao',at(.92,1.09,-.67),[x,2],1.34])
+    if(t===3&&local.length&&n!==2)act(1,walk(local[0],x+1.37,.21,x-.33))
+    if(t===4&&n!==2)act(beats.length-1,walk('com',x+.34,.43,x+1.83))
+    if([6,11,21,24,29].includes(n))act(3,['fly','sao',at(1.84,1.56,-.72),[x-.3,2],1.6])
+    if(beats.length>=4)act(3,walk('lichnho',x-1.29,-.41,x+.86),['face','com',[x+.62,-.64]])
    }
-   act(1,walk('com',x-(j===0?.83:j===1?.43:.61),j===1?.41:.04,x+.93),['fly','sao',at(j===1?-.13:.61,1.31,-.76),[x+.7,2],1.12])
-   act(2,['fly','sao',at(.92,1.09,-.67),[x,2],1.34])
-   if(t===3&&local.length&&n!==2)act(1,walk(local[0],x+1.37,.21,x-.33))
-   if(t===4&&n!==2)act(beats.length-1,walk('com',x+.34,.43,x+1.83))
-   if([6,11,21,24,29].includes(n))act(3,['fly','sao',at(1.84,1.56,-.72),[x-.3,2],1.6])
-   if(beats.length>=4)act(3,walk('lichnho',x-1.29,-.41,x+.86),['face','com',[x+.62,-.64]])
    if(t===4)pick()
    const focus=(m,size=1.35,point=pt,rot)=>make(key,m,point,size,rot)
    const hero=()=>act(1,spark(pt))
@@ -176,12 +195,45 @@ for(let n=2;n<=30;n++){
      tap(2,'Chạm cho giọt nước bọt rơi lên bánh.','Miếng bánh mềm rồi!',[{at:key,size:82}],[put(key,at(.54,.15,-.51),580),['size',key,.03,820],['size','crumb',[1.3,.51,1],840],spark(pt)])
     }else path(n===3?'tao':'mam',1.18)
    }else if(n===4){
-    make('gate'+t,'archway',at(.64,.65,-1.61),2.62)
-    focus('banh',.83,at(.53,.92,-.71))
-    const lid=make('flap'+t,'mam',at(.36,.37,-.71),1.46,[0,0,42])
-    if(t===2)tap(3,'Khép cửa đường thở để bánh đi đúng đường!','Qua cửa rồi!',[{at:lid,size:104}],[phase(lid,-79),put(key,at(1.12,.05,-1.55),1200,.14),hide(lid)])
-    if(t===3){act(1,put(key,at(.42,.35,-.64),603));act(2,put(key,at(-1.8,2.73,-.72),825,.78),spark(pt))}
-    if(t===4)act(3,phase(lid,-80),put(key,at(1.94,.17,-.93),1740,.18))
+    const {air,food,fork,openAngle,hingeOffset}=junction
+    const angle=openAngle*Math.PI/180, radius=-hingeOffset[0]
+    // The tap pad sits on the blade, not on the axis at the base of the stalk.
+    const leafCentre=[hinge[0]+radius*Math.cos(angle),hinge[1]+radius*Math.sin(angle),hinge[2]+.075]
+    const open=[0,0,0],closed=[0,0,-openAngle]
+    const closeLid=ms=>['turn','nap',closed,ms,open]
+    const breathe=['turn','nap',open,690,closed]
+    const bite=[fork[0],fork[1]+.226,fork[2]]
+    const swallow=()=>[
+     put(key,[food[0],food[1]-.24,food[2]+.03],860,.035),
+     ['delay',860,put(key,[food[0],food[1]-.33,food[2]-1.38],470,0)],
+     ['delay',1340,hide(key)]
+    ]
+    sc.setup.push(['turn','nap',open,0])
+    focus('banh',.8,bite)
+    if(t===2){
+     aim(1,.02,1.14,4.52,6,9,-1.63)
+     aim(2,.12,1.12,5.12,-7,9,-1.33)
+     aim(3,-.22,1.26,4.94,-2,7,-1.54)
+     aim(4,.14,1.08,4.38,-5,10,-1.55)
+     tap(3,'Chạm chiếc lá để khép ống thở!','Nắp đã khép, lối vào thực quản vẫn mở!',[{at:leafCentre,size:106,do:[closeLid(640)]}],[closeLid(0)])
+     act(4,...swallow())
+     act(5,hide(key),breathe)
+    }else if(t===3){
+     aim(1,-.37,1.14,4.24,8,8,-1.34)
+     aim(2,-.85,1.25,5.12,-2,9,-1.13)
+     act(1,put(key,[air[0],air[1]-.19,air[2]+.19],780,.03))
+     act(2,put(key,at(-2.49,1.93,-.37),830,.43),spark(air))
+     act(3,hide(key))
+    }else{
+     sc.setup.push(hide(key))
+     aim(1,-.23,1.06,5.07,-9,9,-1.22)
+     aim(2,.03,1.08,5.12,4,10,-1.56)
+     aim(3,-.09,1.2,4.6,2,8,-1.62)
+     aim(4,.11,1.15,4.46,0,8,-1.54)
+     act(2,put(key,[fork[0],1.75,fork[2]],0),put(key,bite,930,.05))
+     act(4,closeLid(660),...swallow().map(cmd=>['delay',660,cmd]))
+     act(5,hide(key),breathe)
+    }
    }else if(n===5){
     if(t===2){path('bot',1.48);for(let i=0;i<4;i++){const id=make('burp'+i,'bot',at(.16+i*.34,.18,-.9),.63);act(i,put(id,at(i*.42,2.4,-1),1800,.33))}}
     if(t===3){

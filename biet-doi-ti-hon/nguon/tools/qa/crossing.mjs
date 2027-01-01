@@ -52,7 +52,8 @@ for(const n of process.argv.slice(2)){
  })
  if(process.env.POSTERS){
   const view=Number("0013111111133110111111131110330"[+n])
-  for(const s of (process.env.VIEW||String(view)).split('').map(Number)){
+  const views=process.env.VIEW==='auto'?(n==='01'?'034':n==='04'?'014':'013'):process.env.VIEW||String(view)
+  for(const s of views.split('').map(Number)){
    const jpg=await p.evaluate(s=>{
     __story.goToScene(s,{instant:true,targetBeat:0});runPath(2400)
     const a=pc.Application.getApplication();a.render()

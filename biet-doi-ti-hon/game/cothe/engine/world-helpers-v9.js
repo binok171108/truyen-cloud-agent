@@ -1,5 +1,5 @@
 // Story Kit v9 — Locked A Day Out 3D World Helpers (WebGPU-safe + Zone Culling + Mesh Merging)
-import { applyStorybookShader } from './storybook-shader.js';
+import { applyStorybookShader } from './storybook-shader.js?b=8a1757d7';
 
 export async function loadPalettePreset(paletteUrl, presetOverride = null) {
   const doc = await fetch(paletteUrl).then((r) => {

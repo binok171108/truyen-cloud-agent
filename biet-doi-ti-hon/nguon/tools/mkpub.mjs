@@ -29,7 +29,11 @@ const guests = {}; Object.assign(globalThis, { innerWidth: 844, innerHeight: 390
   const { CHAPTER_SCRIPT: S } = await import(path.resolve(c.dir, 'chapter-script.js')), l = [...new Set([...JSON.stringify(S).matchAll(/"\.\.\/(ch\d\d\/models\/props\/\w+)"/g)].map((m) => m[1] + '.glb'))];
   for (const x of l) { if (!fs.existsSync(x)) throw new Error(`${c.dir}: no file ${x}`); (packs[`${c.dir}/late-props`] ||= new Set()).add(x); home[x] ||= x; } if (l.length) { guests[c.dir] = l; console.log(c.dir, 'shows', l.length, 'props of other chapters'); }
 }
-let plain = 0, packed = 0; for (const [p, l] of Object.entries(packs)) { fs.mkdirSync(path.dirname(`${O}/${p}`), { recursive: true }); const r = makePack(`${O}/${p}${EXT}`, [...l], (f) => f); plain += r.plain; packed += r.packed; }
+// The chapter page can outlive its previous model pack in a phone cache.
+const packVersion = {};
+let plain = 0, packed = 0; for (const [p, l] of Object.entries(packs)) { fs.mkdirSync(path.dirname(`${O}/${p}`), { recursive: true }); const r = makePack(`${O}/${p}${EXT}`, [...l], (f) => f); plain += r.plain; packed += r.packed;
+  if (GAME) packVersion[p] = '?b=' + crypto.createHash('sha256').update(fs.readFileSync(`${O}/${p}${EXT}`)).digest('hex').slice(0, 12);
+}
 for (const f of files) {
   if (f.endsWith('.glb') || (f.endsWith('.woff2') && !GAME)) continue;
   if (f.endsWith('.html')) {
@@ -39,21 +43,32 @@ for (const f of files) {
       const d = f.split('/')[0], need = {}, own = true, rel = (x) => (x.startsWith(d + '/') ? './' + x.slice(d.length + 1) : '../' + x);
       for (const x of glb) if (x.startsWith(d + '/') || (own && x.startsWith('shared/'))) (need[where(home[x])] ||= []).push(`${rel(x)}=${home[x]}`);
       for (const x of guests[d] || []) (need[`${d}/late-props`] ||= []).push(`${rel(x)}=${x}`);
-      const lazy = (p) => p.includes('/late-') || (p.startsWith('shared/ban-') && ![...show[d]].some((x) => where(home[x]) === p)), P = Object.entries(need).map(([p, l]) => `${p.includes('/ban-') && lazy(p) ? '~' : ''}${rel(p)}${EXT}|${l}`).join(' '), eager = Object.keys(need).filter((p) => !lazy(p)), v = 'v=p3';
+      const lazy = (p) => p.includes('/late-') || (p.startsWith('shared/ban-') && ![...show[d]].some((x) => where(home[x]) === p)), P = Object.entries(need).map(([p, l]) => `${p.includes('/ban-') && lazy(p) ? '~' : ''}${rel(p)}${EXT}${packVersion[p] || ''}|${l}`).join(' '), eager = Object.keys(need).filter((p) => !lazy(p)), v = 'v=p3';
       s = s.replace(/ *<link rel="preload" as="fetch"[^>]*\.glb[^>]*>\n?/g, '').replace(/<script src="\.\.\/vendor\/playcanvas\.min\.js[^"]*"><\/script>/, (m) => `${GAME ? m : '<script src="https://cdn.jsdelivr.net/npm/playcanvas@2.23.3/build/playcanvas.min.js"></script>'}\n  <script src="../shared/pack.js?${v}" data-packs="${P}"></script>`);
       s = s.replace('data-expect-kb="0"', `data-expect-kb="${kb(eager.map((p) => `${O}/${p}${EXT}`))}"`); if (!s.includes('data-packs')) throw new Error(f + ': no place for the packs');
     }
     W(f, s);
   } else W(f, fs.readFileSync(f));
 }
-// preview only: every script, style and pack address carries a number made from that file and all it uses, so phones never mix old and new files
-if (!GAME) {
+// Version the complete import chain in both editions, including the hand controller.
+{
   const IMP = /((?:from|import)\s*\(?\s*['"])(\.{1,2}\/[^'"?]+\.js)(\?[^'"]*)?(['"])/g, md = (b) => crypto.createHash('md5').update(b).digest('hex').slice(0, 8), raw = new Map(walk(O).map((f) => [f, fs.readFileSync(f)])), memo = {};
   const deps = (f, seen = new Set()) => { if (seen.has(f) || !raw.has(f)) return seen; seen.add(f); if (f.endsWith('.js')) for (const m of raw.get(f).toString().matchAll(IMP)) deps(path.resolve(path.dirname(f), m[2]), seen); return seen; };
   const num = (from, rel) => { const f = path.resolve(path.dirname(from), rel); if (!raw.has(f)) throw new Error(`${from}: no file ${rel}`); return (memo[f] ||= md([...deps(f)].sort().map((x) => md(raw.get(x))).join(''))); };
   for (const [f, b] of raw) {
     if (!/\.(js|html)$/.test(f)) continue; let s = b.toString(); s = s.replace(IMP, (_, a, r, q, z) => `${a}${r}?b=${num(f, r)}${z}`);
     if (f.endsWith('.html')) s = s.replace(/((?:src|href)=")(\.{1,2}\/[^"?]+\.(?:js|css))(\?[^"]*)?"/g, (_, a, r) => `${a}${r}?b=${num(f, r)}"`).replace(/((?:\.{1,2}\/)[^\s"|]+\.json)\|/g, (_, r) => `${r}?b=${num(f, r)}|`);
+    if (f.endsWith('.html')) {
+      // Chapter cards in the contents are generated dynamically, all from the same set.
+      if (f === path.join(O, 'index.html')) {
+        const revision = md(ready.map(c=>num(f, c.dir+'/textures/poster.webp')).join(''))
+        s = s.replace('shared/cover.webp"', 'shared/cover.webp?b='+num(f,'shared/cover.webp')+'"')
+             .replaceAll('/textures/poster.webp"', '/textures/poster.webp?b='+revision+'"')
+             .replaceAll('/index.html`', '/index.html?b='+revision+'`')
+      } else if (s.includes('data-poster="')) {
+        s = s.replace('./textures/poster.webp"', './textures/poster.webp?b='+num(f,'./textures/poster.webp')+'"')
+      }
+    }
     fs.writeFileSync(f, s);
   }
 }

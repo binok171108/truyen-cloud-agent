@@ -40,6 +40,5 @@ Mặc định chạy WebGPU, máy không có thì tự chuyển sang WebGL2. Đ�
 - `map`, `minigame`, `reward` trong `book-index.json` để trống vì game đã có sẵn cho truyện này. Mã thật do game điền.
 - Biên lai của Story Kit v9 cần WebKit nên chưa có. Chạy trên máy bạn với gói nguồn: `node qa/pack-release.mjs`.
 
-## 6. Phạm vi chương mẫu
-Bản này mở chương 1, “Lệnh Thu Nhỏ”. Mục lục giữ tên cả 30 chương. Các chương 2 đến 30 chưa mở.
-Bản mẫu có chữ và tương tác. Kho nguồn không kèm ghi âm. Chưa kiểm trên iPhone thật.
+## 6. Phạm vi bản chơi
+Mục lục mở đủ 30 chương. Bản chơi có lời thoại bằng chữ và tương tác. Kho nguồn chưa kèm ghi âm. Đã kiểm tra tự động bằng Chromium, chưa thử trên iPhone thật.

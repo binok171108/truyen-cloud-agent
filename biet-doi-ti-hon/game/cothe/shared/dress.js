@@ -1,7 +1,7 @@
 // Set dressing for every chapter: painted flower pots, bushes, animals, strings of flags (shared/models/set/*.glb), butterflies, and soft contact
 // shadows under the furniture and houses of world.glb.   chapter-script.js:  dress: [['tulip', x, z, yaw, scale, y?], …]   (world coordinates; y defaults to the ground)
-import { placeSet, softDot, discs, flatMat } from '../engine/book-dressing.js?v=1';
-import { applyStorybookShader } from '../engine/storybook-shader.js';
+import { placeSet, softDot, discs, flatMat } from '../engine/book-dressing.js?b=73642ece';
+import { applyStorybookShader } from '../engine/storybook-shader.js?b=8a1757d7';
 const IN = { summer: ['chauHoa', 'huongDuong', 'chauOaiHuong', 'haiAu', 'tho', 'dayCo'], garden: ['tulip', 'camTuCau', 'namDo', 'duongXi', 'gioTao', 'binhTuoi', 'meo', 'vit', 'xuongRong', 'biNgo'], winter: ['nguoituyet', 'cayThong', 'buiQuaDo', 'denLong', 'xeTruot', 'cuiTuyet', 'chimNho'] };
 const FILE = {}; for (const [f, l] of Object.entries(IN)) for (const n of l) FILE[n] = f;
 const SHADOW = { chauHoa: 0.16, chauOaiHuong: 0.17, huongDuong: 0.17, tho: 0.12, tulip: 0.15, camTuCau: 0.27, namDo: 0.13, duongXi: 0.2, gioTao: 0.18, binhTuoi: 0.13, meo: 0.13, vit: 0.11, xuongRong: 0.12, biNgo: 0.26, nguoituyet: 0.3, cayThong: 0.5, buiQuaDo: 0.3, denLong: 0.16, xeTruot: 0.4, cuiTuyet: 0.3, haiAu: 0.09 };

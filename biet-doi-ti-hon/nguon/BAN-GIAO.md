@@ -4,19 +4,20 @@ Mở bản chơi trong `game/cothe` qua HTTP. Xem `README-TICH-HOP.md` để tí
 
 ## Nguồn
 
-Giữ nguyên Cốm từ bản mẫu. Mã Blender của nhân vật mới nằm ở `tools/blender`, từng cảnh có nguồn tại `chNN/src`. Chương 1 có kịch bản riêng. Lệnh `node tools/voyage.mjs` ghi lại kịch bản chương 2 đến 30. Lưu các chỉnh sửa riêng trước khi chạy.
+Cả 30 chương dùng Cốm mặc hanbok cao 0,95 m, lấy từ `huong-dan/nhan-vat/com-hanbok` trên nhánh `main`. Chương 27 dùng Ba và Mẹ từ `huong-dan/nhan-vat/ba-me`. Tệp `shared/tay.js` đi cùng ba mẫu này. Mã Blender của nhân vật mới nằm ở `tools/blender`, từng cảnh có nguồn tại `chNN/src`. Chương 1 có kịch bản riêng. Lệnh `node tools/voyage.mjs` ghi lại kịch bản chương 2 đến 30. Lưu các chỉnh sửa riêng trước khi chạy.
 
 ## Kiểm tra từ thư mục nguon
 
 ```bash
 node tools/kiem-loi.mjs loi/khoa-loi.json . loi/loi-moi.json
 node tools/qa/walks.mjs
+node tools/qa/doc-het.mjs {01..30}
 node tools/mkpub.mjs ../game/cothe game
 node tools/qa/nang-chuong.mjs ../game/cothe
 node tools/qa/sokhop.mjs ../game/cothe .
 ```
 
-Kiểm tra tự động trên Chromium gồm diễn tiến cảnh và đường đi. Thử mở, bấm chuyển lời và về mục lục trên một số chương. Chưa chơi thủ công từng trò hoặc thử trên iPhone thật.
+`doc-het.mjs` chạy từng chương đến thẻ kết trên Chromium bằng đồng hồ mô phỏng. Bài thử chạm chuyển lời, dùng nút Giúp bé cho các trò có trợ giúp và chọn đáp án câu hỏi. Mã theo dõi tay và khoảng cách giữa các nhân vật nằm trong `quan-sat.mjs`, dùng chung với `tay-soat.mjs` và `pairs.mjs`. Bài thử riêng của chương 4 nhấn trực tiếp vào lá. Chưa chơi thủ công từng trò hoặc thử trên iPhone thật.
 
 ## Bản kể mới
 
@@ -33,7 +34,7 @@ Dựng lại học cụ với `blender -b -t 2 --python-exit-code 1 -P tools/ble
 
 ## Kiểm tra đường đi trong cùng một thế giới
 
-Chương 1 dùng thế giới riêng đã có. Chương 2 đến 30 dùng chung mã dựng trong `tools/blender/places.py`. Mỗi chương xuất một địa hình riêng với tâm ba khu ở −12, 0 và 12 m. Đường đi, cổng và các bờ nằm cố định. Địa hình, sàn, nhà cửa, cây cối và núi xa được xuất cùng nhau trong `models/world.glb`. Mỗi chương có bản đồ ánh sáng do Cycles dựng và dùng các vật liệu lát sàn, mái ngói, gỗ trong `shared/tex`. Không đổi nền theo tọa độ máy quay. Lượt về từ C tới A chạy qua B.
+Chương 1 dùng thế giới riêng đã có. Chương 2 đến 30 dùng chung mã dựng trong `tools/blender/places.py`. Mỗi chương xuất một địa hình riêng với tâm ba khu ở −12, 0 và 12 m. Đường đi, cổng và các bờ nằm cố định. Địa hình, sàn, nhà cửa, cây cối và núi xa được xuất cùng nhau trong `models/world.glb`. Mỗi chương có bản đồ ánh sáng do Cycles dựng và dùng các vật liệu lát sàn, mái ngói, gỗ trong `shared/tex`. Không đổi nền theo tọa độ máy quay. Lượt về từ C tới A chạy qua B. Riêng chương 4 đi từ A đến ngã ba ở B, giữ nguyên hai ống trong các cảnh 2, 3 và 4 rồi đi tiếp đến chỗ dã ngoại ở C.
 
 Từ thư mục nguồn, dựng lại các thế giới và kiểm tra trên Chromium bằng Bash.
 
@@ -56,11 +57,25 @@ Dựng riêng chương 2 từ thư mục nguồn bằng `blender -b -t 2 --pytho
 Chụp ba khu của từng chương bằng Chromium và lưu ảnh sạch từ WebGL. Dãy số trong VIEW đếm từ 0. Có thể thêm 2 để chụp góc nhìn thứ hai của khu B.
 
 ```bash
-SHOTS=/tmp/canh POSTERS=1 VIEW=013 node tools/qa/crossing.mjs {02..30}
-bash tools/qa/posters.sh {02..30}
+node tools/qa/bia.mjs
+SHOTS=/tmp/canh POSTERS=1 VIEW=auto node tools/qa/crossing.mjs {01..30}
+bash tools/qa/posters.sh {01..30}
 node tools/qa/gallery.mjs /tmp/canh /tmp/canh.html
 node tools/qa/sets.mjs 02 03 09
 node tools/qa/thu.mjs 03 844x390 tro
 ```
 
 `sets.mjs` lưu cả giao diện trò chơi vào `/tmp/booksets`. Với chương 3, đối chiếu vị trí đĩa với chỗ phát sáng và thử chạm lần lượt cả năm món. Biển hiệu, cửa và dây cờ cần được nhìn ở cả góc rộng và lúc chạy qua.
+
+## Nắp thanh quản ở chương 4
+
+Kích thước miệng ống, phiến lá, tâm xoay và góc mở nằm trong `ch04/src/junction.json`. Blender và kịch bản cùng đọc tệp này. Dựng lại và kiểm tra cả lần bé chạm lá ở cảnh 2 lẫn lần Minh nuốt ở cảnh 4 bằng các lệnh sau.
+
+```bash
+blender -b -t 2 --python-exit-code 1 -P tools/blender/leaf_lid.py
+blender -b -t 2 --python-exit-code 1 -P ch04/src/world.py
+node tools/voyage.mjs
+node tools/qa/nap-la.mjs
+```
+
+Ảnh kiểm tra nằm trong `/tmp/nap-la`. Khi lá khép, viền xanh vẫn lộ quanh lá, miệng ống cam còn mở và miếng bánh trượt vào đó. Khi bánh đi qua, lá mở trở lại.

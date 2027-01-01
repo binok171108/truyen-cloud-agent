@@ -47,7 +47,7 @@ homes.forEach((x,i)=>props['nha'+i]=prop('tebao','c',[C+x,.06,-2.37],i===1?1.35:
 for(let i=0;i<8;i++)props['pho'+i]=prop('tebao','c',[C-4.8+i*1.36,.77,-4.25],.85+.3*(i%2))
 const land=[...setShip([A,.24,-.77]),['appear','com',[A-1.4,0,-.23],[A,3]],['appear','lichnho',[A+1.41,0,-.2],[A,3]],['appear','sao',[A+.7,1.34,-.57],[A,3]],['appear','minh',[A+2.19,0,-.54],[A,2]],['light','golden',1],['hide','bongem']]
 export const CHAPTER_SCRIPT={
- n:1,id:'cothe-ch01',v:2,icon:'🌱',cast:['minh','lichnho'],props,dress:[],
+ n:1,id:'cothe-ch01',v:4,icon:'🌱',cast:['minh','lichnho'],props,dress:[],
  moods:{night:{sky:['#566ba7','#7a92ca','#a3b3de','#c4c8ec','#fad5d8'],ambient:[.39,.42,.56],tint:[.84,.87,1],k:1.05,fog:'#b8bada'}},
  calls:{
   sizeCrew({world,cast,now},from,to){

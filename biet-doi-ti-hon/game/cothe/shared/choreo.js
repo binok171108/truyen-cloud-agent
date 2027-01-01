@@ -1,10 +1,10 @@
 // Choreography: runs each beat's `do` commands, scene journeys (camera glide + friends running over) and jumps (previous button / QA).
-import { ease } from './stage.js';
-import { attachInteractive } from './interact.js?v=6';
-import { attachTouchLines } from './cham.js?v=1';
-import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js?v=3';
-import { createStepGate } from '../engine/book-steps.js?v=2';
+import { ease } from './stage.js?b=84801e38';
+import { attachInteractive } from './interact.js?b=84801e38';
+import { attachTouchLines } from './cham.js?b=b4f612b1';
+import { say } from './tts.js?b=c27456d6';
+import { installNavWalk } from './nav-walk.js?b=ade18606';
+import { createStepGate } from '../engine/book-steps.js?b=68a02fa4';
 
 export function createChoreo({ app, world, cast, script }) {
   const P = world.P, holds = {}; for (const [k, d] of Object.entries(world.defs)) holds[k] = d.hold || {};

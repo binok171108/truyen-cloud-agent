@@ -1,5 +1,5 @@
 // Scene 5 of every chapter (put the word in its blank, the seed into the Old Book, a new leaf on the tree), built from one pattern.
-//   import { trang5, dov5 } from '../shared/khuon.js';  import { SACH } from ch's own sach.js;
+//   import { trang5, dov5 } from '../shared/khuon.js?b=794d43f9';  import { SACH } from ch's own sach.js;
 //   props: { …yours, ...dov5(SACH, { zone: 'c' }) }      scenes: [ …, trang5(SACH, { zone: 'c', x: 12 + 1.05, light: 'dusk', title: '…' }) ]
 // x = world x of the book stand (zone centre + the GX given to gia_sach in world.py), z = its GZ (default -1.55), guong = true: the tree and Bác Cú left, Cốm right.
 // ban = more friends who stay and watch: { ti: { x, z, yaw } } (offsets from x, mirrored for you); troi: 0.2 = more sky in the opening picture; extra: { l2: [cmds], ket: [cmds], … } = your own additions to a line

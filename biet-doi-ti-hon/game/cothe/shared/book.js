@@ -1,5 +1,5 @@
 // Book frame around every chapter: contents button, voice switch, end card (next chapter / read again / contents), quiz voice lines.
-import { say, setMuted, isMuted, stopVoice, emitGame } from './tts.js';
+import { say, setMuted, isMuted, stopVoice, emitGame } from './tts.js?b=c27456d6';
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
 export async function installBook(script) {
   const shell = document.getElementById('app-shell'), n = script.n, idx = await fetch('../book-index.json').then((r) => r.json()).catch(() => null), next = idx?.chapters?.find((c) => c.ready && c.n === n + 1), me = idx?.chapters?.find((c) => c.n === n);

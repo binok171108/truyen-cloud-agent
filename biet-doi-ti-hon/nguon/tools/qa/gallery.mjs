@@ -6,7 +6,7 @@ const chapters=JSON.parse(fs.readFileSync('book-index.json')).chapters
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const rows=[]
 for(const {dir,n,title} of chapters){
- const ids=n===1?[0,3,4]:[0,1,3]
+ const ids=n===1?[0,3,4]:n===4?[0,1,4]:[0,1,3]
  const files=ids.map(s=>path.join(folder,dir.slice(2)+'-'+s+'.jpg'))
  if(!files.every(f=>fs.existsSync(f)))continue
  const {CHAPTER_SCRIPT}=await import(path.resolve(dir,'chapter-script.js'))

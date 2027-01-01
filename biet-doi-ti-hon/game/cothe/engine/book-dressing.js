@@ -1,7 +1,7 @@
 // cothe shared set dressing (NOT part of the hash-locked kit v9 files; safe to edit). See build9/SHARED-FIXES.md, section 4.
 // placeSet()  puts the nodes of one small sculpted GLB (models/set/*.glb, one painted texture) around a scene, with soft contact shadows
 // discs()     soft flat discs merged into one mesh = one draw call (contact shadows, lamp halos, light pools)
-import { applyStorybookShader } from './storybook-shader.js';
+import { applyStorybookShader } from './storybook-shader.js?b=8a1757d7';
 
 export function softDot(app, stops) {
   const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 63);

@@ -1,8 +1,8 @@
 // Nobody runs into or through somebody else: in every step each walking friend looks a good second ahead, sees where the others stand and go, and picks the nearest free direction and pace
 // (never towards a wall or a table). Everything stays one unbroken run: directions and paces only, no jumps. Sits round cast.update, so all chapters have it
-import { clearance } from './nav.js?v=2';
-import { resolveCollisions } from '../engine/nav-avoid.js';
-import { grownUps } from './nguoilon.js'; import { giaDinhDeo } from './deo.js';
+import { clearance } from './nav.js?b=f82386dc';
+import { resolveCollisions } from '../engine/nav-avoid.js?b=45709536';
+import { grownUps } from './nguoilon.js?b=66ad9bdf'; import { giaDinhDeo } from './deo.js?b=1d23cc03';
 const R = .62, AHEAD = 1.1, ANG = [0, .22, -.22, .45, -.45, .75, -.75, 1.1, -1.1, 1.5, -1.5, 2.1, -2.1], PACE = [1, .72, .42, .12];   // R = room two bodies need, middle to middle
 export function installCrowd({ cast, nav, obstacles, things }) {
   const step0 = cast.update, was = {}, on = (a) => a.waypoints?.length > 0, seen = (a) => a.wrap.enabled && a.visible !== false && !a.spec.hover;

@@ -1,21 +1,11 @@
 // node tools/qa/pairs.mjs NN [calm|fast] — nobody runs into or through somebody else. The story plays by itself on the page's own clock, run forward in even steps (60 pictures a second like a phone, much faster than real time):
 // every pair of friends is measured in every single step: "INSIDE" = middles nearer than 46 cm (bodies are 50 to 60 cm wide). Also: walls and things (watch.mjs), and jumps (somebody moving faster than a run can be)
 // calm = every walk is let finish; fast = a child in a hurry goes on to the next line half a second later
+import { watchPairs } from './quan-sat.mjs';
 import { open } from './lib.mjs'; import { watch, report } from './watch.mjs';
 const [, , n, mode = 'calm'] = process.argv, { p, errs, close } = await open(n, { clock: true });
 await p.clock.pauseAt(new Date(Date.now() + 60000)); await watch(p);
-await p.evaluate(() => {
-  const st = window.__story, app = pc.Application.getApplication(), last = {}, open = {}; window.__pairs = []; window.__jumps = []; window.__gait = {}; let t = 0;
-  app.on('update', (dt) => { t += dt; const key = `s${st.getSceneIdx() + 1}b${st.getBeatIdx() + 1}`, L = Object.values(st.cast.actors).filter((a) => a.wrap.enabled && a.visible !== false);
-    for (const a of L) { const q = last[a.spec.id]; if (q && !a.spec.hover && q.t > t - dt * 1.5 && !a.__put) { const v = Math.hypot(a.curX - q.x, a.curZ - q.z); if (v > 7.4 * Math.min(dt, .05) + .02) window.__jumps.push(`${key} ${a.spec.id} ${v.toFixed(2)} m in one step`); } a.__put = false;
-      // how the walk looks: seconds nearly standing still while under way, sharp turns (more than 50 degrees from one step to the next), length of the walk
-      if (q && !a.spec.hover && a.waypoints?.length && q.on) { const G = window.__gait[key + ' ' + a.spec.id] ||= { slow: 0, turns: 0, time: 0 }, vx = a.curX - q.x, vz = a.curZ - q.z, v = Math.hypot(vx, vz); G.time += dt; if (v < .35 * dt) G.slow += dt; const y = Math.atan2(vx, vz); if (v > .3 * dt) { if (q.y !== undefined && Math.abs(Math.atan2(Math.sin(y - q.y), Math.cos(y - q.y))) > .87) { G.turns++; (G.log ||= []).push(`${t.toFixed(2)} at ${a.curX.toFixed(2)},${a.curZ.toFixed(2)} pace ${(v / dt).toFixed(1)} way ${(y * 57.3).toFixed(0)} wait ${(a.crowdWait || 0).toFixed(1)} to ${a.waypoints.slice(0, 2).map((w) => w.slice(0, 2).map((c) => c.toFixed(2))).join(' ')} near ${L.filter((b) => b !== a && !b.spec.hover && Math.hypot(b.curX - a.curX, b.curZ - a.curZ) < 1.1).map((b) => `${b.spec.id} ${Math.hypot(b.curX - a.curX, b.curZ - a.curZ).toFixed(2)}`)}`); } a.__y = y; } } else a.__y = undefined;
-      last[a.spec.id] = { x: a.curX, z: a.curZ, t, on: a.waypoints?.length > 0, y: a.__y }; }
-    for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i], b = L[j], d = a.spec.hover || b.spec.hover ? Math.hypot(a.curX - b.curX, a.curZ - b.curZ, Math.max(0, Math.max(a.curY - b.curY - (b.spec.height || .9), b.curY - a.curY - (a.spec.height || .9)))) + (Math.abs(a.curY - b.curY) > (b.spec.hover ? a.spec.height : b.spec.height) ? .46 : 0) : Math.hypot(a.curX - b.curX, a.curZ - b.curZ), k = [a.spec.id, b.spec.id].sort().join('+');
-      if (!a.spec.hover && !b.spec.hover && d < .56) window.__tight = (window.__tight || 0) + dt;
-      if (d < .46) { const o = open[k] ||= { key, k, m: 9, t0: t }; o.t1 = t; if (d < o.m) { o.m = d; o.at = [a.curX.toFixed(1), a.curZ.toFixed(1)]; o.how = `${a.waypoints?.length ? 'run' : 'stand'}/${b.waypoints?.length ? 'run' : 'stand'}`; } } else if (open[k]) { window.__pairs.push(open[k]); delete open[k]; } } });
-  const s0 = st.cast.setActorImmediate; st.cast.setActorImmediate = (id, o) => { s0(id, o); if (st.cast.actors[id]) st.cast.actors[id].__put = true; }; window.__openPairs = open;
-});
+await watchPairs(p);
 const run = (ms) => p.clock.runFor(Math.round(ms)), busy = () => p.evaluate(() => Object.values(window.__story.cast.actors).some((a) => a.wrap.enabled && a.waypoints?.length) || window.__story.world.traveling), calm = async (cap) => { for (let t = 0; t < cap && await busy(); t += 250) await run(250); };
 const N = await p.evaluate(() => window.__story.script.scenes.map((s) => s.beats.length)); const fast = mode === 'fast';
 for (let s = 0; s < N.length; s++) for (let b = 0; b < N[s]; b++) {

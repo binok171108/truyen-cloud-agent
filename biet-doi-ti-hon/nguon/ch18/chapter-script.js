@@ -2,7 +2,7 @@
 export const CHAPTER_SCRIPT = {
  "n": 18,
  "id": "cothe-ch18",
- "v": 3,
+ "v": 4,
  "icon": "👂",
  "cast": [
   "lichnho",

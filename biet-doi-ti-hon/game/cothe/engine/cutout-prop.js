@@ -2,7 +2,7 @@
 // ALLOWED ONLY for non-moving peripheral foliage (role: 'static-foliage') or flat prints physically
 // mounted onto a real 3D easel/board (role: 'mounted-print'). Untagged cutouts (role: null) FAIL QA!
 // Loads PNG (native alpha) or JPG (auto flood-fill strips near-white border background cleanly).
-import { buildMesh } from './mesh-builder.js';
+import { buildMesh } from './mesh-builder.js?b=1d6a76b9';
 
 function createDoubleSidedQuad(device, w, h, pivotY = 0) {
   const hw = w * 0.5;

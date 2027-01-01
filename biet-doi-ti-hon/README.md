@@ -1,6 +1,6 @@
 # Cốm và Biệt Đội Tí Hon
 
-Mở đủ 30 chương. Cốm giữ nguyên tạo hình của chương mẫu.
+Mở đủ 30 chương. Cốm mặc hanbok trong cả 30 chương. Trong chương 4, chạm chiếc lá để khép cửa ống thở và xem miếng bánh trượt vào thực quản.
 
 Giải nén bản chơi, mở terminal tại thư mục chứa `game` rồi chạy `python3 -m http.server 8000 --directory game/cothe`. Truy cập http://localhost:8000/ để chọn chương.
 

@@ -10,7 +10,7 @@ import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine
 import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=7';
 import { createSky, MOODS } from './sky.js';
 import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js?v=7';
+import { createChoreo } from './choreo.js?v=8';
 import { createDressing } from './dress.js';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };

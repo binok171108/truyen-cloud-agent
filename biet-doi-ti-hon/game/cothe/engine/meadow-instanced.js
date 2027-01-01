@@ -4,7 +4,7 @@
 //   Milk-White Daisies, Sunny Buttercups, Sky Forget-Me-Nots) swaying in synchronized wind (5 draw calls!)
 // Total = 6 GPU-instanced draw calls, 0 KB GLB, 0 dynamic lights!
 
-import { applyStorybookShader } from './storybook-shader.js';
+import { applyStorybookShader } from './storybook-shader.js?b=8a1757d7';
 
 function mulberry32(seed) {
   let a = seed >>> 0;

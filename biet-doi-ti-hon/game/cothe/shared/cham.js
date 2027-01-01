@@ -1,6 +1,6 @@
 // Touch lines: while a line is on screen, some friends and things carry a small round button. A tap shows what they say in a bubble (and speaks it);
 // the story does not move on.   scene.cham: [{ goc: 't1.c1', at: <place>, d?: [dx,dy,dz], tu?: first beat, den?: last beat }]
-import { say } from './tts.js';
+import { say } from './tts.js?b=c27456d6';
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
 const DOT = '<svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 7.500c8.300 0 15 5.400 15 12.200s-6.700 12.200-15 12.200c-1.500 0-3-.2-4.400-.5L9.600 36l1.700-7.300C8.600 26.500 7 23.300 7 19.700 7 12.900 13.700 7.500 22 7.500z"/><circle cx="15.500" cy="19.800" r="2.200"/><circle cx="22" cy="19.800" r="2.200"/><circle cx="28.500" cy="19.800" r="2.200"/></svg>';
 export function attachTouchLines(api) {

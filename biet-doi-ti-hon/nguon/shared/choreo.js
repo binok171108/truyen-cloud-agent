@@ -3,7 +3,7 @@ import { ease } from './stage.js';
 import { attachInteractive } from './interact.js?v=6';
 import { attachTouchLines } from './cham.js?v=1';
 import { say } from './tts.js';
-import { installNavWalk } from './nav-walk.js?v=3';
+import { installNavWalk } from './nav-walk.js?v=4';
 import { createStepGate } from '../engine/book-steps.js?v=2';
 
 export function createChoreo({ app, world, cast, script }) {

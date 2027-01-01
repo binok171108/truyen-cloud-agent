@@ -1,17 +1,17 @@
-import {atlas} from "./atlas.js"
+import {atlas} from "./atlas.js?b=51a12817"
 // Kho Báu Chữ Nghĩa — shared, data-driven stage for every chapter (Story Kit v9 shell, engine files untouched).
 // A chapter only supplies data: chapter-script.js (cast, props, scenes) + models/world.glb + world.json (made by tools/blender/worldlib.py).
 // See GUIDE.md for the full command list.
-import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
-import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
-import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
-import { bootMark } from '../engine/book-fixes.js';
-import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js';
-import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?v=7';
-import { createSky, MOODS } from './sky.js';
-import { createEmitters } from './emitters.js';
-import { createChoreo } from './choreo.js?v=7';
-import { createDressing } from './dress.js';
+import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js?b=8a1757d7';
+import { buildInstancedMeadow } from '../engine/meadow-instanced.js?b=6fcba35a';
+import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js?b=6f36174f';
+import { bootMark } from '../engine/book-fixes.js?b=5218c43c';
+import { loadPalettePreset, loadGlbContainer, startPerfMonitor } from '../engine/world-helpers-v9.js?b=d2330ba2';
+import { installGpuWatchdog, loadContainer, loadTexture, createCamera, createStarFx } from './chapter-kit.js?b=b6d903af';
+import { createSky, MOODS } from './sky.js?b=6462b2d9';
+import { createEmitters } from './emitters.js?b=ceaf6d9e';
+import { createChoreo } from './choreo.js?b=84801e38';
+import { createDressing } from './dress.js?b=e7b01b41';
 
 const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
 const mixN = (a, b, e) => a + (b - a) * e;

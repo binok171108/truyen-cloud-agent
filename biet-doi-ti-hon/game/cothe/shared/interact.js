@@ -9,8 +9,8 @@
 //   swipe: `strokes: 12` counts rubs back and forth (`each: [cmds]` at every rub) instead of a distance;   any step: `next: { type, … }` = another step right after it
 //   A drag item with `sai: true` is a wrong piece: it hops back to where it lay.   `goc: 't3.v1'` = the old story's own words for the step
 //   (start / wrong / hint / done), shown in the panel and spoken by the same friend as before
-import { ease } from './stage.js';
-import { say } from './tts.js';
+import { ease } from './stage.js?b=84801e38';
+import { say } from './tts.js?b=c27456d6';
 const TAP = 'Chạm màn hình để tiếp tục';
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
 

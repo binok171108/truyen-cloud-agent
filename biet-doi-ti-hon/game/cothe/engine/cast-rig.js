@@ -1,6 +1,6 @@
 // Universal Story Cast Loader — Pipeline v5: 100% Sculpted .glb Characters Only (no cutout25d or JS primitives!)
-import { computeSafePath, resolveCollisions, measureOverlaps } from './nav-avoid.js';
-import { createCutoutProp } from './cutout-prop.js';
+import { computeSafePath, resolveCollisions, measureOverlaps } from './nav-avoid.js?b=45709536';
+import { createCutoutProp } from './cutout-prop.js?b=599436f4';
 
 const flatGround = () => 0;
 

@@ -302,7 +302,9 @@ def route(W,n,c,d):
  W.zone('b')
  if n==2:return enamel(W)
  if n==3:harbour(W,c,'Bến Năm Vị')
- elif n==4:junction(W,c,d)
+ elif n==4:
+  from throat import fork_of_slides
+  fork_of_slides(W)
  elif n==5:
   mill(W,-1.54,-4.75,rose,d,'Xưởng nhào trộn')
   for j in range(3):
@@ -342,8 +344,12 @@ def route(W,n,c,d):
   W.water(-5.22,2.32,-16,-3.24,shore=.82)
   basketboat(W,-2.39,-4.55,-.13,.92)
   if n==4:
-   W.add(ell((.07,2.07,-4.01),2.32,.22,.71,(0,0,24)),'#9fc872')
-   W.cyl((-1.97,0,-4.04),.124,1.34,teal)
+   # After swallowing, the friends rejoin Minh in the lakeside picnic area.
+   W.paving(-3.53,3.37,-3.29,-.86,'paving','#faf1da')
+   shade(W,-1.39,-3.04,c,1.68)
+   feast(W,-1.12,-2.11)
+   W.bench(1.74,-2.19,1.83,d)
+   W.fence(-4.54,-3.15,-2.18,-3.15,col=milk)
   elif n==8:
    W.add(lathe([(.23,.36),(.86,.91),(.92,1.73),(.42,2.4),(.29,2.87)],(.32,0,-4.46),n=26),mint)
    pipe(W,[(.32,2.84,-4.46),(.32,3.17,-4.46),(1.77,3.17,-4.46),(1.77,.12,-4.46)],.13,teal)

@@ -2,7 +2,7 @@
 export const CHAPTER_SCRIPT = {
  "n": 4,
  "id": "cothe-ch04",
- "v": 3,
+ "v": 4,
  "icon": "🥖",
  "cast": [
   "lichnho",
@@ -10,6 +10,22 @@ export const CHAPTER_SCRIPT = {
   "minh"
  ],
  "props": {
+  "nap": {
+   "model": "napLa",
+   "zone": "b",
+   "at": [
+    -1.3199999999999998,
+    0.93,
+    -1.98
+   ],
+   "scale": 1,
+   "rot": [
+    0,
+    0,
+    103
+   ],
+   "hidden": false
+  },
   "event1": {
    "model": "banh",
    "zone": "a",
@@ -46,27 +62,11 @@ export const CHAPTER_SCRIPT = {
    "model": "tau",
    "zone": "b",
    "at": [
-    -4.35,
-    1.56,
-    -1.28
+    -2.64,
+    1.48,
+    -1.25
    ],
-   "scale": 0.91,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": true
-  },
-  "gate2": {
-   "model": "archway",
-   "zone": "b",
-   "at": [
-    -1.21,
-    0.65,
-    -1.61
-   ],
-   "scale": 2.62,
+   "scale": 0.85,
    "rot": [
     0,
     0,
@@ -78,43 +78,11 @@ export const CHAPTER_SCRIPT = {
    "model": "banh",
    "zone": "b",
    "at": [
-    -1.32,
-    0.92,
-    -0.71
+    0.29,
+    0.976,
+    -0.83
    ],
-   "scale": 0.83,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": true
-  },
-  "flap2": {
-   "model": "mam",
-   "zone": "b",
-   "at": [
-    -1.4900000000000002,
-    0.37,
-    -0.71
-   ],
-   "scale": 1.46,
-   "rot": [
-    0,
-    0,
-    42
-   ],
-   "hidden": true
-  },
-  "gate3": {
-   "model": "archway",
-   "zone": "b",
-   "at": [
-    2.49,
-    0.65,
-    -1.61
-   ],
-   "scale": 2.62,
+   "scale": 0.8,
    "rot": [
     0,
     0,
@@ -126,43 +94,11 @@ export const CHAPTER_SCRIPT = {
    "model": "banh",
    "zone": "b",
    "at": [
-    2.38,
-    0.92,
-    -0.71
+    0.29,
+    0.976,
+    -0.83
    ],
-   "scale": 0.83,
-   "rot": [
-    0,
-    0,
-    0
-   ],
-   "hidden": true
-  },
-  "flap3": {
-   "model": "mam",
-   "zone": "b",
-   "at": [
-    2.21,
-    0.37,
-    -0.71
-   ],
-   "scale": 1.46,
-   "rot": [
-    0,
-    0,
-    42
-   ],
-   "hidden": true
-  },
-  "gate4": {
-   "model": "archway",
-   "zone": "c",
-   "at": [
-    12.64,
-    0.65,
-    -1.61
-   ],
-   "scale": 2.62,
+   "scale": 0.8,
    "rot": [
     0,
     0,
@@ -172,13 +108,13 @@ export const CHAPTER_SCRIPT = {
   },
   "event4": {
    "model": "banh",
-   "zone": "c",
+   "zone": "b",
    "at": [
-    12.53,
-    0.92,
-    -0.71
+    0.29,
+    0.976,
+    -0.83
    ],
-   "scale": 0.83,
+   "scale": 0.8,
    "rot": [
     0,
     0,
@@ -186,27 +122,11 @@ export const CHAPTER_SCRIPT = {
    ],
    "hidden": true
   },
-  "flap4": {
-   "model": "mam",
-   "zone": "c",
-   "at": [
-    12.36,
-    0.37,
-    -0.71
-   ],
-   "scale": 1.46,
-   "rot": [
-    0,
-    0,
-    42
-   ],
-   "hidden": true
-  },
   "event5": {
    "model": "sohon",
-   "zone": "a",
+   "zone": "c",
    "at": [
-    -11.96,
+    12.04,
     0.4,
     -0.66
    ],
@@ -220,9 +140,9 @@ export const CHAPTER_SCRIPT = {
   },
   "ship5": {
    "model": "tau",
-   "zone": "a",
+   "zone": "c",
    "at": [
-    -9.73,
+    14.27,
     1.8,
     -1.08
    ],
@@ -312,19 +232,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -332,19 +240,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -606,19 +502,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -626,19 +510,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -657,49 +529,49 @@ export const CHAPTER_SCRIPT = {
    "travelMs": 5300,
    "camera": {
     "target": [
-     -1.83,
-     1.04,
-     -0.53
+     0,
+     1.1,
+     -0.86
     ],
-    "dist": 6.08,
-    "yaw": 6,
-    "pitch": 6,
+    "dist": 6.18,
+    "yaw": -4,
+    "pitch": 8,
     "fov": 41
    },
    "close": {
     "target": [
-     -1.83,
-     1.04,
-     -0.53
+     0,
+     1.1,
+     -0.86
     ],
     "dist": 5.12,
-    "yaw": 6,
-    "pitch": 6,
+    "yaw": -4,
+    "pitch": 8,
     "fov": 41
    },
    "auto": false,
    "startActors": {
     "com": {
-     "x": -2.97,
-     "z": -0.12,
-     "yaw": 48,
+     "x": -1.9,
+     "z": -0.14,
+     "yaw": 46,
      "y": 0
     },
     "lichnho": {
-     "x": -3.83,
-     "z": -0.72,
-     "yaw": 56,
+     "x": -2.78,
+     "z": -0.52,
+     "yaw": 58,
      "y": 0
     },
     "sao": {
-     "x": -1.71,
-     "z": -0.76,
-     "yaw": -24,
-     "y": 1.22
+     "x": 2.16,
+     "z": -0.92,
+     "yaw": -42,
+     "y": 1.54
     },
     "may": {
-     "x": -0.19000000000000017,
-     "z": 0.02,
+     "x": 2.14,
+     "z": -0.12,
      "yaw": -55,
      "y": 0
     }
@@ -719,19 +591,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -739,19 +599,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -766,16 +614,18 @@ export const CHAPTER_SCRIPT = {
      "ship2"
     ],
     [
-     "show",
-     "gate2"
+     "turn",
+     "nap",
+     [
+      0,
+      0,
+      0
+     ],
+     0
     ],
     [
      "show",
      "event2"
-    ],
-    [
-     "show",
-     "flap2"
     ]
    ],
    "cham": [
@@ -810,20 +660,7 @@ export const CHAPTER_SCRIPT = {
    "beats": [
     {
      "goc": "t2.l1",
-     "do": [
-      [
-       "put",
-       "ship2",
-       [
-        -3.6100000000000003,
-        1.57,
-        -1.54
-       ],
-       null,
-       1450,
-       0.34
-      ]
-     ]
+     "do": []
     },
     {
      "goc": "t2.l2",
@@ -833,49 +670,55 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "holdShow",
        [
-        -2.49,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "walk",
+       "face",
        "com",
        [
-        -2.68,
-        0.04
-       ],
-       [
-        -0.92,
-        1.8
-       ],
-       1.38,
-       "pointAt"
+        0.22,
+        -1.6
+       ]
       ],
       [
        "fly",
        "sao",
        [
-        -1.2400000000000002,
-        1.31,
-        -0.76
+        2.36,
+        1.82,
+        -0.92
        ],
        [
-        -1.1500000000000001,
-        2
+        0,
+        1
        ],
-       1.12
+       1.02
+      ],
+      [
+       "put",
+       "ship2",
+       [
+        -3.43,
+        1.91,
+        -2.28
+       ],
+       null,
+       1300,
+       0.19
       ]
      ],
      "focus": {
       "target": [
-       -1.7200000000000002,
-       0.85,
-       -0.53
+       0.02,
+       1.14,
+       -1.63
       ],
       "dist": 4.52,
-      "yaw": -14,
-      "pitch": 11,
+      "yaw": 6,
+      "pitch": 9,
       "fov": 41
      }
     },
@@ -887,47 +730,29 @@ export const CHAPTER_SCRIPT = {
        "sao",
        "gasp",
        [
-        -2.49,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "put",
-       "ship2",
+       "face",
+       "may",
        [
-        0.94,
-        1.63,
-        -1.44
-       ],
-       null,
-       1940,
-       0.19
-      ],
-      [
-       "fly",
-       "sao",
-       [
-        -0.93,
-        1.09,
-        -0.67
-       ],
-       [
-        -1.85,
-        2
-       ],
-       1.34
+        0.4,
+        -1.21
+       ]
       ]
      ],
      "focus": {
       "target": [
-       -1.7562,
-       1,
-       -0.86
+       0.12,
+       1.12,
+       -1.33
       ],
-      "dist": 3.17,
-      "yaw": 7,
-      "pitch": 8,
+      "dist": 5.12,
+      "yaw": -7,
+      "pitch": 9,
       "fov": 41
      }
     },
@@ -939,78 +764,77 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "wave",
        [
-        -2.49,
+        -0.64,
         0.86
        ],
        true
-      ],
-      [
-       "walk",
-       "lichnho",
-       [
-        -3.14,
-        -0.41
-       ],
-       [
-        -0.9900000000000001,
-        1.8
-       ],
-       1.38,
-       "pointAt"
-      ],
-      [
-       "face",
-       "com",
-       [
-        -1.23,
-        -0.64
-       ]
       ]
      ],
+     "focus": {
+      "target": [
+       -0.22,
+       1.26,
+       -1.54
+      ],
+      "dist": 4.94,
+      "yaw": -2,
+      "pitch": 7,
+      "fov": 41
+     },
      "interactive": {
       "type": "tap",
-      "hint": "Khép cửa đường thở để bánh đi đúng đường!",
-      "doneText": "Qua cửa rồi!",
+      "hint": "Chạm chiếc lá để khép ống thở!",
+      "doneText": "Nắp đã khép, lối vào thực quản vẫn mở!",
       "targets": [
        {
-        "at": "flap2",
-        "size": 104
+        "at": [
+         -1.504459864561969,
+         1.728983453123893,
+         -1.905
+        ],
+        "size": 106,
+        "do": [
+         [
+          "turn",
+          "nap",
+          [
+           0,
+           0,
+           -103
+          ],
+          640,
+          [
+           0,
+           0,
+           0
+          ]
+         ]
+        ]
        }
       ],
       "seq": false,
       "onDone": [
        [
         "turn",
-        "flap2",
+        "nap",
         [
          0,
          0,
-         -79
+         -103
         ],
-        580
-       ],
-       [
-        "put",
-        "event2",
+        0,
         [
-         -0.73,
-         0.05,
-         -1.55
-        ],
-        null,
-        1200,
-        0.14
-       ],
-       [
-        "hide",
-        "flap2"
+         0,
+         0,
+         0
+        ]
        ],
        [
         "pose",
         "com",
         "cheer",
         [
-         -1.85,
+         0,
          2
         ],
         true
@@ -1026,21 +850,57 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "pointAt",
        [
-        -2.49,
+        -0.64,
         0.86
        ],
        true
+      ],
+      [
+       "put",
+       "event2",
+       [
+        1.42,
+        0.6900000000000001,
+        -2.93
+       ],
+       null,
+       860,
+       0.035
+      ],
+      [
+       "delay",
+       860,
+       [
+        "put",
+        "event2",
+        [
+         1.42,
+         0.6000000000000001,
+         -4.34
+        ],
+        null,
+        470,
+        0
+       ]
+      ],
+      [
+       "delay",
+       1340,
+       [
+        "hide",
+        "event2"
+       ]
       ]
      ],
      "focus": {
       "target": [
-       -3.1766,
-       0.72,
-       -0.82
+       0.14,
+       1.08,
+       -1.55
       ],
-      "dist": 3.17,
-      "yaw": 7,
-      "pitch": 8,
+      "dist": 4.38,
+      "yaw": -5,
+      "pitch": 10,
       "fov": 41
      }
     },
@@ -1052,10 +912,29 @@ export const CHAPTER_SCRIPT = {
        "may",
        "holdShow",
        [
-        -2.49,
+        -0.64,
         0.86
        ],
        true
+      ],
+      [
+       "hide",
+       "event2"
+      ],
+      [
+       "turn",
+       "nap",
+       [
+        0,
+        0,
+        0
+       ],
+       690,
+       [
+        0,
+        0,
+        -103
+       ]
       ]
      ],
      "focus": null
@@ -1076,19 +955,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -1096,19 +963,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -1124,52 +979,52 @@ export const CHAPTER_SCRIPT = {
    "zone": "b",
    "title": "Vì sao bị sặc",
    "light": "day",
-   "travelMs": 2320,
+   "travelMs": 2060,
    "camera": {
     "target": [
-     1.87,
-     1.04,
-     -0.53
+     -0.16,
+     1.1,
+     -0.86
     ],
-    "dist": 5.84,
-    "yaw": -9,
-    "pitch": 7,
+    "dist": 5.85,
+    "yaw": 9,
+    "pitch": 8,
     "fov": 41
    },
    "close": {
     "target": [
-     1.87,
-     1.04,
-     -0.53
+     -0.16,
+     1.1,
+     -0.86
     ],
     "dist": 5.12,
-    "yaw": -9,
-    "pitch": 7,
+    "yaw": 9,
+    "pitch": 8,
     "fov": 41
    },
    "auto": false,
    "startActors": {
     "com": {
-     "x": 1.1400000000000001,
-     "z": 0.25,
-     "yaw": 48,
+     "x": -1.52,
+     "z": 0.13,
+     "yaw": 46,
      "y": 0
     },
     "lichnho": {
-     "x": 0.14000000000000012,
-     "z": -0.49,
-     "yaw": 56,
+     "x": -2.43,
+     "z": -0.52,
+     "yaw": 58,
      "y": 0
     },
     "sao": {
-     "x": 1.3800000000000001,
-     "z": -0.76,
-     "yaw": -24,
-     "y": 1.22
+     "x": 2.16,
+     "z": -0.92,
+     "yaw": -42,
+     "y": 1.54
     },
     "may": {
-     "x": 3.51,
-     "z": 0.02,
+     "x": 2.14,
+     "z": -0.12,
      "yaw": -55,
      "y": 0
     }
@@ -1189,19 +1044,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -1209,19 +1052,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -1232,16 +1063,18 @@ export const CHAPTER_SCRIPT = {
      "ship5"
     ],
     [
-     "show",
-     "gate3"
+     "turn",
+     "nap",
+     [
+      0,
+      0,
+      0
+     ],
+     0
     ],
     [
      "show",
      "event3"
-    ],
-    [
-     "show",
-     "flap3"
     ]
    ],
    "cham": [
@@ -1282,7 +1115,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "gasp",
        [
-        2.84,
+        0.99,
         0.86
        ],
        true
@@ -1297,75 +1130,55 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "holdShow",
        [
-        1.21,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "walk",
+       "face",
        "com",
        [
-        1.4200000000000002,
-        0.41
-       ],
-       [
-        2.7800000000000002,
-        1.8
-       ],
-       1.38,
-       "pointAt"
+        0.22,
+        -1.6
+       ]
       ],
       [
        "fly",
        "sao",
        [
-        1.7200000000000002,
-        1.31,
-        -0.76
+        2.36,
+        1.82,
+        -0.92
        ],
        [
-        2.55,
-        2
+        0,
+        1
        ],
-       1.12
-      ],
-      [
-       "walk",
-       "may",
-       [
-        3.22,
-        0.21
-       ],
-       [
-        1.52,
-        1.8
-       ],
-       1.38,
-       "pointAt"
+       1.02
       ],
       [
        "put",
        "event3",
        [
-        2.27,
-        0.35,
-        -0.64
+        -0.5,
+        0.74,
+        -1.9300000000000002
        ],
        null,
-       603,
-       0
+       780,
+       0.03
       ]
      ],
      "focus": {
       "target": [
-       2.39,
-       0.61,
-       -0.53
+       -0.37,
+       1.14,
+       -1.34
       ],
-      "dist": 2.98,
-      "yaw": 17,
-      "pitch": 10,
+      "dist": 4.24,
+      "yaw": 8,
+      "pitch": 8,
       "fov": 41
      }
     },
@@ -1377,44 +1190,38 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "wave",
        [
-        1.21,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "fly",
-       "sao",
+       "face",
+       "may",
        [
-        2.77,
-        1.09,
-        -0.67
-       ],
-       [
-        1.85,
-        2
-       ],
-       1.34
+        0.4,
+        -1.21
+       ]
       ],
       [
        "put",
        "event3",
        [
-        0.050000000000000044,
-        2.73,
-        -0.72
+        -2.49,
+        1.93,
+        -0.37
        ],
        null,
-       825,
-       0.78
+       830,
+       0.43
       ],
       [
        "emit",
        "sparkle",
        [
-        2.41,
-        0.38,
-        -0.72
+        -0.5,
+        0.93,
+        -2.12
        ],
        {
         "n": 16,
@@ -1428,13 +1235,13 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       0.7043000000000001,
-       0.72,
-       -0.59
+       -0.85,
+       1.25,
+       -1.13
       ],
-      "dist": 3.17,
-      "yaw": 7,
-      "pitch": 8,
+      "dist": 5.12,
+      "yaw": -2,
+      "pitch": 9,
       "fov": 41
      }
     },
@@ -1446,32 +1253,14 @@ export const CHAPTER_SCRIPT = {
        "may",
        "wave",
        [
-        1.21,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "walk",
-       "lichnho",
-       [
-        0.56,
-        -0.41
-       ],
-       [
-        2.71,
-        1.8
-       ],
-       1.38,
-       "pointAt"
-      ],
-      [
-       "face",
-       "com",
-       [
-        2.47,
-        -0.64
-       ]
+       "hide",
+       "event3"
       ]
      ]
     },
@@ -1483,7 +1272,7 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "wave",
        [
-        1.21,
+        -0.64,
         0.86
        ],
        true
@@ -1491,9 +1280,9 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       0.7043000000000001,
+       -1.6281,
        0.72,
-       -0.59
+       -0.62
       ],
       "dist": 3.17,
       "yaw": 7,
@@ -1509,7 +1298,7 @@ export const CHAPTER_SCRIPT = {
        "sao",
        "wave",
        [
-        1.21,
+        -0.64,
         0.86
        ],
        true
@@ -1533,19 +1322,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -1553,19 +1330,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -1578,55 +1343,55 @@ export const CHAPTER_SCRIPT = {
    ]
   },
   {
-   "zone": "c",
+   "zone": "b",
    "title": "Gác cửa nắp lá",
    "light": "day",
-   "travelMs": 5300,
+   "travelMs": 2250,
    "camera": {
     "target": [
-     12.02,
-     1.04,
-     -0.53
+     0.05,
+     1.1,
+     -0.86
     ],
-    "dist": 6.16,
-    "yaw": 7,
-    "pitch": 6,
+    "dist": 6.1,
+    "yaw": -8,
+    "pitch": 8,
     "fov": 41
    },
    "close": {
     "target": [
-     12.02,
-     1.04,
-     -0.53
+     0.05,
+     1.1,
+     -0.86
     ],
     "dist": 5.12,
-    "yaw": 7,
-    "pitch": 6,
+    "yaw": -8,
+    "pitch": 8,
     "fov": 41
    },
    "auto": false,
    "startActors": {
     "com": {
-     "x": 10.620000000000001,
-     "z": -0.28,
-     "yaw": 48,
+     "x": -1.81,
+     "z": -0.08,
+     "yaw": 46,
      "y": 0
     },
     "lichnho": {
-     "x": 9.77,
-     "z": 0.14,
-     "yaw": 56,
+     "x": -2.68,
+     "z": -0.52,
+     "yaw": 58,
      "y": 0
     },
     "sao": {
-     "x": 13.14,
-     "z": -0.76,
-     "yaw": -24,
-     "y": 1.22
+     "x": 2.16,
+     "z": -0.92,
+     "yaw": -42,
+     "y": 1.54
     },
     "may": {
-     "x": 13.66,
-     "z": 0.02,
+     "x": 2.14,
+     "z": -0.12,
      "yaw": -55,
      "y": 0
     }
@@ -1646,19 +1411,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -1666,19 +1419,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -1689,16 +1430,22 @@ export const CHAPTER_SCRIPT = {
      "ship5"
     ],
     [
-     "show",
-     "gate4"
+     "turn",
+     "nap",
+     [
+      0,
+      0,
+      0
+     ],
+     0
     ],
     [
      "show",
      "event4"
     ],
     [
-     "show",
-     "flap4"
+     "hide",
+     "event4"
     ]
    ],
    "cham": [
@@ -1739,7 +1486,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "wave",
        [
-        12.99,
+        0.99,
         0.86
        ],
        true
@@ -1750,43 +1497,37 @@ export const CHAPTER_SCRIPT = {
      "goc": "t4.l2",
      "do": [
       [
-       "walk",
+       "face",
        "com",
        [
-        11.39,
-        0.04
-       ],
-       [
-        12.93,
-        1.8
-       ],
-       1.38,
-       "pointAt"
+        0.22,
+        -1.6
+       ]
       ],
       [
        "fly",
        "sao",
        [
-        12.61,
-        1.31,
-        -0.76
+        2.36,
+        1.82,
+        -0.92
        ],
        [
-        12.7,
-        2
+        0,
+        1
        ],
-       1.12
+       1.02
       ]
      ],
      "focus": {
       "target": [
-       12.65,
-       0.82,
-       -0.53
+       -0.23,
+       1.06,
+       -1.22
       ],
-      "dist": 4.13,
-      "yaw": -19,
-      "pitch": 19,
+      "dist": 5.07,
+      "yaw": -9,
+      "pitch": 9,
       "fov": 41
      }
     },
@@ -1794,18 +1535,36 @@ export const CHAPTER_SCRIPT = {
      "goc": "t4.l3",
      "do": [
       [
-       "fly",
-       "sao",
+       "face",
+       "may",
        [
-        12.92,
-        1.09,
-        -0.67
-       ],
+        0.4,
+        -1.21
+       ]
+      ],
+      [
+       "put",
+       "event4",
        [
-        12,
-        2
+        0.29,
+        1.75,
+        -0.83
        ],
-       1.34
+       null,
+       0,
+       0
+      ],
+      [
+       "put",
+       "event4",
+       [
+        0.29,
+        0.976,
+        -0.83
+       ],
+       null,
+       930,
+       0.05
       ]
      ],
      "interactive": {
@@ -1823,12 +1582,23 @@ export const CHAPTER_SCRIPT = {
         "com",
         "cheer",
         [
-         12,
+         0,
          2
         ],
         true
        ]
       ]
+     },
+     "focus": {
+      "target": [
+       0.03,
+       1.08,
+       -1.56
+      ],
+      "dist": 5.12,
+      "yaw": 4,
+      "pitch": 10,
+      "fov": 41
      }
     },
     {
@@ -1839,60 +1609,102 @@ export const CHAPTER_SCRIPT = {
        "sao",
        "gasp",
        [
-        11.36,
+        -0.64,
         0.86
        ],
        true
-      ],
-      [
-       "walk",
-       "lichnho",
-       [
-        10.71,
-        -0.41
-       ],
-       [
-        12.86,
-        1.8
-       ],
-       1.38,
-       "pointAt"
-      ],
-      [
-       "face",
-       "com",
-       [
-        12.62,
-        -0.64
-       ]
-      ],
-      [
-       "turn",
-       "flap4",
-       [
-        0,
-        0,
-        -80
-       ],
-       580
-      ],
-      [
-       "put",
-       "event4",
-       [
-        13.94,
-        0.17,
-        -0.93
-       ],
-       null,
-       1740,
-       0.18
       ]
-     ]
+     ],
+     "focus": {
+      "target": [
+       -0.09,
+       1.2,
+       -1.62
+      ],
+      "dist": 4.6,
+      "yaw": 2,
+      "pitch": 8,
+      "fov": 41
+     }
     },
     {
      "goc": "t4.l5",
-     "do": []
+     "do": [
+      [
+       "turn",
+       "nap",
+       [
+        0,
+        0,
+        -103
+       ],
+       660,
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      [
+       "delay",
+       660,
+       [
+        "put",
+        "event4",
+        [
+         1.42,
+         0.6900000000000001,
+         -2.93
+        ],
+        null,
+        860,
+        0.035
+       ]
+      ],
+      [
+       "delay",
+       660,
+       [
+        "delay",
+        860,
+        [
+         "put",
+         "event4",
+         [
+          1.42,
+          0.6000000000000001,
+          -4.34
+         ],
+         null,
+         470,
+         0
+        ]
+       ]
+      ],
+      [
+       "delay",
+       660,
+       [
+        "delay",
+        1340,
+        [
+         "hide",
+         "event4"
+        ]
+       ]
+      ]
+     ],
+     "focus": {
+      "target": [
+       0.11,
+       1.15,
+       -1.54
+      ],
+      "dist": 4.46,
+      "yaw": 0,
+      "pitch": 8,
+      "fov": 41
+     }
     },
     {
      "goc": "t4.l6",
@@ -1902,24 +1714,29 @@ export const CHAPTER_SCRIPT = {
        "may",
        "wave",
        [
-        11.36,
+        -0.64,
         0.86
        ],
        true
       ],
       [
-       "walk",
-       "com",
+       "hide",
+       "event4"
+      ],
+      [
+       "turn",
+       "nap",
        [
-        12.34,
-        0.43
+        0,
+        0,
+        0
        ],
+       690,
        [
-        13.83,
-        1.8
-       ],
-       1.38,
-       "pointAt"
+        0,
+        0,
+        -103
+       ]
       ]
      ],
      "focus": null
@@ -1940,19 +1757,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -1960,19 +1765,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -1985,13 +1778,13 @@ export const CHAPTER_SCRIPT = {
    ]
   },
   {
-   "zone": "a",
+   "zone": "c",
    "title": "Đường trượt mềm",
    "light": "golden",
-   "travelMs": 6000,
+   "travelMs": 5300,
    "camera": {
     "target": [
-     -11.99,
+     12.01,
      1.07,
      -0.53
     ],
@@ -2002,7 +1795,7 @@ export const CHAPTER_SCRIPT = {
    },
    "close": {
     "target": [
-     -11.99,
+     12.01,
      1.07,
      -0.53
     ],
@@ -2014,25 +1807,25 @@ export const CHAPTER_SCRIPT = {
    "auto": false,
    "startActors": {
     "com": {
-     "x": -12.94,
+     "x": 11.06,
      "z": 0.09,
      "yaw": 44,
      "y": 0
     },
     "lichnho": {
-     "x": -13.82,
+     "x": 10.18,
      "z": -0.52,
      "yaw": 49,
      "y": 0
     },
     "sao": {
-     "x": -12.46,
+     "x": 11.54,
      "z": -0.58,
      "yaw": 19,
      "y": 1.35
     },
     "minh": {
-     "x": -10.96,
+     "x": 13.04,
      "z": -0.08,
      "yaw": -45,
      "y": 0
@@ -2053,19 +1846,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -2073,19 +1854,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -2153,7 +1922,7 @@ export const CHAPTER_SCRIPT = {
        "put",
        "ship5",
        [
-        -13.52,
+        10.48,
         0.31,
         -1.07
        ],
@@ -2171,7 +1940,7 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "holdShow",
        [
-        -12.64,
+        11.36,
         0.86
        ],
        true
@@ -2180,14 +1949,14 @@ export const CHAPTER_SCRIPT = {
        "face",
        "com",
        [
-        -11,
+        13,
         0
        ]
       ]
      ],
      "focus": {
       "target": [
-       -11.92,
+       12.08,
        0.71,
        -0.53
       ],
@@ -2205,7 +1974,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "wave",
        [
-        -11.01,
+        12.99,
         0.86
        ],
        true
@@ -2213,7 +1982,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -12.6298,
+       11.3702,
        0.72,
        -0.010000000000000009
       ],
@@ -2235,7 +2004,7 @@ export const CHAPTER_SCRIPT = {
        "minh",
        "gasp",
        [
-        -12.64,
+        11.36,
         0.86
        ],
        true
@@ -2243,7 +2012,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -11.3032,
+       12.6968,
        0.72,
        -0.18
       ],
@@ -2261,7 +2030,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "wave",
        [
-        -11.01,
+        12.99,
         0.86
        ],
        true
@@ -2277,7 +2046,7 @@ export const CHAPTER_SCRIPT = {
        "emit",
        "sparkle",
        [
-        -11.96,
+        12.04,
         0.65,
         -0.63
        ],
@@ -2293,7 +2062,7 @@ export const CHAPTER_SCRIPT = {
      ],
      "focus": {
       "target": [
-       -12.6298,
+       11.3702,
        0.72,
        -0.010000000000000009
       ],
@@ -2310,7 +2079,7 @@ export const CHAPTER_SCRIPT = {
        "emit",
        "star",
        [
-        -11.9,
+        12.1,
         1.14,
         -0.63
        ],
@@ -2340,7 +2109,7 @@ export const CHAPTER_SCRIPT = {
        "com",
        "cheer",
        [
-        -12,
+        12,
         2
        ],
        true
@@ -2350,7 +2119,7 @@ export const CHAPTER_SCRIPT = {
        "lichnho",
        "wave",
        [
-        -12,
+        12,
         2
        ],
        true
@@ -2359,7 +2128,7 @@ export const CHAPTER_SCRIPT = {
        "emit",
        "confetti",
        [
-        -11.88,
+        12.12,
         1.66,
         -0.63
        ],
@@ -2385,19 +2154,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "gate2"
-    ],
-    [
-     "hide",
      "event2"
-    ],
-    [
-     "hide",
-     "flap2"
-    ],
-    [
-     "hide",
-     "gate3"
     ],
     [
      "hide",
@@ -2405,19 +2162,7 @@ export const CHAPTER_SCRIPT = {
     ],
     [
      "hide",
-     "flap3"
-    ],
-    [
-     "hide",
-     "gate4"
-    ],
-    [
-     "hide",
      "event4"
-    ],
-    [
-     "hide",
-     "flap4"
     ],
     [
      "hide",
@@ -2431,10 +2176,9 @@ export const CHAPTER_SCRIPT = {
   }
  ],
  "sharedProps": [
+  "napLa",
   "banh",
   "tau",
-  "archway",
-  "mam",
   "sohon"
  ]
 }

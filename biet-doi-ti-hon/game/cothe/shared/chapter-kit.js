@@ -8,11 +8,11 @@
 //   createPageBook   a notebook page painted on a canvas, erased through a mask (swipe) on the 3D page itself
 //   createStarFx     little star sparkle
 //   createChoreography  runs the script's `do` commands, scene journeys, jumps (previous button / QA) and buttons
-import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js';
-import { buildInstancedMeadow } from '../engine/meadow-instanced.js';
-import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js';
-import { installSubtitleSafeFrame } from '../engine/book-fixes.js?v=1';
-import { loadPalettePreset, loadGlbContainer } from '../engine/world-helpers-v9.js';
+import { applyStorybookShader, setStorybookTime } from '../engine/storybook-shader.js?b=8a1757d7';
+import { buildInstancedMeadow } from '../engine/meadow-instanced.js?b=6fcba35a';
+import { buildWatercolorTreeBillboards } from '../engine/tree-billboards.js?b=6f36174f';
+import { installSubtitleSafeFrame } from '../engine/book-fixes.js?b=5218c43c';
+import { loadPalettePreset, loadGlbContainer } from '../engine/world-helpers-v9.js?b=d2330ba2';
 
 export { setStorybookTime };
 
@@ -44,7 +44,7 @@ function makeUnlit(mi) {
   return m;
 }
 
-export { installGpuWatchdog } from './gpu-watch.js?v=6';
+export { installGpuWatchdog } from './gpu-watch.js?b=945e500a';
 
 // ───────────────────────── the world ─────────────────────────
 // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }

@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch30",
+ "title": "Chương 30: Chào Ngày Mới Khoẻ Mạnh",
+ "lines": [
+  {
+   "id": "cothe-ch30-t1-l1",
+   "goc": "ct30.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biển Mỹ Khê vừa hé sáng. Lần đầu tiên, Minh thức dậy trước cả tiếng “ục” quen thuộc."
+  },
+  {
+   "id": "cothe-ch30-t1-l2",
+   "goc": "ct30.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biển Đà Nẵng nhìn về hướng đông. Mặt trời đỏ cam từ từ nhô lên khỏi mặt nước."
+  },
+  {
+   "id": "cothe-ch30-t1-l3",
+   "goc": "ct30.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, đẹp quá! Trước đây giờ này tớ còn ngủ say."
+  },
+  {
+   "id": "cothe-ch30-t1-l4",
+   "goc": "ct30.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, cậu ngủ sớm nên mới dậy sớm được đấy!"
+  },
+  {
+   "id": "cothe-ch30-t1-l5",
+   "goc": "ct30.t1.l5",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả nhóm ơi, hôm nay không cần thu nhỏ nữa. Mình ngắm ngày mới bằng cỡ thật!"
+  },
+  {
+   "id": "cothe-ch30-t1-l6",
+   "goc": "ct30.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tụi mình đã đi khắp cơ thể Minh rồi. Giờ đến lượt Minh tự chăm nhé!"
+  },
+  {
+   "id": "cothe-ch30-t1-c1",
+   "goc": "ct30.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chào ông mặt trời!"
+  },
+  {
+   "id": "cothe-ch30-t1-c2",
+   "goc": "ct30.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Dậy sớm sướng ghê!"
+  },
+  {
+   "id": "cothe-ch30-t1-c3",
+   "goc": "ct30.t1.c3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Biển sáng lấp lánh kìa!"
+  },
+  {
+   "id": "cothe-ch30-t2-l1",
+   "goc": "ct30.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp và Nhím tới bãi biển. Minh đánh dấu ngày đầu thực hiện lời hứa. Bé chạm ngôi sao trên lịch giúp bạn nhé!"
+  },
+  {
+   "id": "cothe-ch30-t2-l2",
+   "goc": "ct30.t2.l2",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Các cậu ơi, đây là năm thói quen vàng của tớ!"
+  },
+  {
+   "id": "cothe-ch30-t2-l3",
+   "goc": "ct30.t2.l3",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đánh răng sáng tối. Ăn đủ các nhóm chất, uống nước lọc."
+  },
+  {
+   "id": "cothe-ch30-t2-l4",
+   "goc": "ct30.t2.l4",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Vận động mỗi ngày. Rửa tay bằng xà phòng. Ngủ sớm cho đủ giấc."
+  },
+  {
+   "id": "cothe-ch30-t2-l5",
+   "goc": "ct30.t2.l5",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Minh ơi, tớ từng uống nhiều nước có ga lắm. Giờ tớ đổi sang nước lọc rồi!"
+  },
+  {
+   "id": "cothe-ch30-t2-l6",
+   "goc": "ct30.t2.l6",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Còn tớ lo phần vận động! Cả nhóm tập thể dục với tớ nào!"
+  },
+  {
+   "id": "cothe-ch30-t2-c1",
+   "goc": "ct30.t2.c1",
+   "scene": "s2",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Thói quen vàng của tớ đó!"
+  },
+  {
+   "id": "cothe-ch30-t2-c2",
+   "goc": "ct30.t2.c2",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Nước lọc mát lắm!"
+  },
+  {
+   "id": "cothe-ch30-t2-c3",
+   "goc": "ct30.t2.c3",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tập với tớ nào!"
+  },
+  {
+   "id": "cothe-ch30-t3-l1",
+   "goc": "ct30.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả bóng nảy trên cát. Bắp biến buổi tập thành trò đuổi bóng. Ai cười trước phải hô nhịp!"
+  },
+  {
+   "id": "cothe-ch30-t3-l2",
+   "goc": "ct30.t3.l2",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Vươn vai thật cao! Nhảy tại chỗ! Các cậu theo tớ nào!"
+  },
+  {
+   "id": "cothe-ch30-t3-l3",
+   "goc": "ct30.t3.l3",
+   "scene": "s3",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tim tớ đập nhanh hơn rồi! Tay chân tớ ấm hết cả!"
+  },
+  {
+   "id": "cothe-ch30-t3-l4",
+   "goc": "ct30.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đúng rồi, Minh! Chạy nhảy giúp tim và cơ khoẻ lên đó!"
+  },
+  {
+   "id": "cothe-ch30-t3-l5",
+   "goc": "ct30.t3.l5",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Phù, mệt quá! Bắp ơi, tớ nghỉ một chút, uống nước lọc đã."
+  },
+  {
+   "id": "cothe-ch30-t3-l6",
+   "goc": "ct30.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Các cậu ơi, hít vào bằng mũi, thở ra thật chậm. Phổi vui lắm kìa!"
+  },
+  {
+   "id": "cothe-ch30-t3-c1",
+   "goc": "ct30.t3.c1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Nhảy cao nữa nào!"
+  },
+  {
+   "id": "cothe-ch30-t3-c2",
+   "goc": "ct30.t3.c2",
+   "scene": "s3",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ khoẻ re!"
+  },
+  {
+   "id": "cothe-ch30-t3-c3",
+   "goc": "ct30.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ xoay vòng tập cùng!"
+  },
+  {
+   "id": "cothe-ch30-t4-l1",
+   "goc": "ct30.t4.l1",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lịch Nhỏ ơi, tớ muốn xếp lịch cho cả ngày. Cậu giúp tớ nhé!"
+  },
+  {
+   "id": "cothe-ch30-t4-l2",
+   "goc": "ct30.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Được thôi, Minh! Sáng đánh răng, ăn sáng. Chiều chạy nhảy. Tối rửa tay, tắm rồi ngủ sớm."
+  },
+  {
+   "id": "cothe-ch30-t4-l3",
+   "goc": "ct30.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử xếp nhé! Việc nào làm buổi sáng, việc nào làm buổi tối?"
+  },
+  {
+   "id": "cothe-ch30-t4-l4",
+   "goc": "ct30.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ cất Đèn Mầm Tí Hon vào Hộp Ngày Mai. Chuyến phiêu lưu tí hon đã xong."
+  },
+  {
+   "id": "cothe-ch30-t4-l5",
+   "goc": "ct30.t4.l5",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cốm ơi, trang cuối đây rồi! Tớ gắn vào Sổ Tí Hon nhé."
+  },
+  {
+   "id": "cothe-ch30-t4-l6",
+   "goc": "ct30.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon đầy những câu ghi nhớ, trang nào cũng sáng lấp lánh."
+  },
+  {
+   "id": "cothe-ch30-t4-c1",
+   "goc": "ct30.t4.c1",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Sổ đủ trang rồi!"
+  },
+  {
+   "id": "cothe-ch30-t4-c2",
+   "goc": "ct30.t4.c2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hộp Ngày Mai cất kỹ rồi!"
+  },
+  {
+   "id": "cothe-ch30-t4-c3",
+   "goc": "ct30.t4.c3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lịch của tớ đẹp chưa?"
+  },
+  {
+   "id": "cothe-ch30-t5-l1",
+   "goc": "ct30.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, tớ tặng cậu một chiếc đèn mầm y hệt. Cậu giữ để chơi nhé!"
+  },
+  {
+   "id": "cothe-ch30-t5-l2",
+   "goc": "ct30.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cảm ơn Cốm, Lịch Nhỏ, Sao Ước! Nhờ các cậu, tớ hiểu cơ thể mình hơn."
+  },
+  {
+   "id": "cothe-ch30-t5-l3",
+   "goc": "ct30.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếu mai bụng cậu gõ cửa, nhớ mở nhé. Tụi mình cùng ăn sáng rồi ra biển đi bộ!"
+  },
+  {
+   "id": "cothe-ch30-t5-l4",
+   "goc": "ct30.t5.l4",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Minh ơi, mai mình lại dậy sớm ngắm bình minh nhé! Tớ hát nhỏ thôi!"
+  },
+  {
+   "id": "cothe-ch30-t5-l5",
+   "goc": "ct30.t5.l5",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cơ thể mình là ngôi nhà quý nhất. Mình chăm nó mỗi ngày nhé!"
+  },
+  {
+   "id": "cothe-ch30-t5-l6",
+   "goc": "ct30.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ục! Lần này cả đội cùng đáp “Biết rồi, ăn sáng thôi!” Trang cuối khép lại trong tiếng cười."
+  },
+  {
+   "id": "cothe-ch30-q1-cauHoi",
+   "goc": "ct30.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thói quen nào giữ sức khoẻ?"
+  },
+  {
+   "id": "cothe-ch30-q1-khen",
+   "goc": "ct30.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ngủ sớm, dậy sớm."
+  },
+  {
+   "id": "cothe-ch30-q1-goiY",
+   "goc": "ct30.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh dậy sớm ngắm bình minh."
+  },
+  {
+   "id": "cothe-ch30-q1-lc1",
+   "goc": "ct30.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ sớm đủ giấc"
+  },
+  {
+   "id": "cothe-ch30-q1-lc2",
+   "goc": "ct30.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thức thật khuya"
+  },
+  {
+   "id": "cothe-ch30-q1-lc3",
+   "goc": "ct30.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ bữa sáng"
+  },
+  {
+   "id": "cothe-ch30-q2-cauHoi",
+   "goc": "ct30.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng thức dậy, em làm gì trước?"
+  },
+  {
+   "id": "cothe-ch30-q2-khen",
+   "goc": "ct30.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đánh răng sáng tối."
+  },
+  {
+   "id": "cothe-ch30-q2-goiY",
+   "goc": "ct30.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thói quen vàng đầu tiên."
+  },
+  {
+   "id": "cothe-ch30-q2-lc1",
+   "goc": "ct30.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đánh răng"
+  },
+  {
+   "id": "cothe-ch30-q2-lc2",
+   "goc": "ct30.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn kẹo"
+  },
+  {
+   "id": "cothe-ch30-q2-lc3",
+   "goc": "ct30.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xem tivi"
+  },
+  {
+   "id": "cothe-ch30-ket",
+   "goc": "ct30.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngày mới khoẻ mạnh!"
+  },
+  {
+   "id": "cothe-ch30-t5-c1",
+   "goc": "ct30.t5.c1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sổ Tí Hon đầy ắp rồi!"
+  },
+  {
+   "id": "cothe-ch30-t5-c2",
+   "goc": "ct30.t5.c2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ hát nhỏ mà vẫn hay!"
+  },
+  {
+   "id": "cothe-ch30-t5-c3",
+   "goc": "ct30.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chăm cơ thể mỗi ngày nhé!"
+  }
+ ]
+}

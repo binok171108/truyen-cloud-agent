@@ -1,0 +1,478 @@
+{
+ "chapter": "cothe-ch26",
+ "title": "Chương 26: Chiến Dịch Rửa Tay 6 Bước",
+ "lines": [
+  {
+   "id": "cothe-ch26-t1-l1",
+   "goc": "ct26.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở Đảo Bong Bóng, có người định mời cả đám vi khuẩn ăn bánh quy. Ai mà hào phóng thế?"
+  },
+  {
+   "id": "cothe-ch26-t1-l2",
+   "goc": "ct26.t1.l2",
+   "scene": "s1",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Lấp lánh quá! Cốm ơi, Minh ơi, ra xem bong bóng của tớ đi!"
+  },
+  {
+   "id": "cothe-ch26-t1-l3",
+   "goc": "ct26.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh vừa đào đất trồng cây xong. Bạn ấy chạy tới, định bốc ngay một chiếc bánh quy."
+  },
+  {
+   "id": "cothe-ch26-t1-l4",
+   "goc": "ct26.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bọt ơi, tớ phủi hết đất rồi, tay sạch rồi mà!"
+  },
+  {
+   "id": "cothe-ch26-t1-l5",
+   "goc": "ct26.t1.l5",
+   "scene": "s1",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Khoan đã, Minh! Tay trông sạch chưa chắc đã sạch đâu."
+  },
+  {
+   "id": "cothe-ch26-t1-l6",
+   "goc": "ct26.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình thu nhỏ xuống đầu ngón tay Minh xem nhé! Bọt đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch26-t1-l7",
+   "goc": "ct26.t1.l7",
+   "scene": "s1",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Đi chứ! Tớ mang theo cả bọt xà phòng lấp lánh!"
+  },
+  {
+   "id": "cothe-ch26-t1-c1",
+   "goc": "ct26.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bánh quy thơm quá!"
+  },
+  {
+   "id": "cothe-ch26-t1-c2",
+   "goc": "ct26.t1.c2",
+   "scene": "s1",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Lấp lánh quá!"
+  },
+  {
+   "id": "cothe-ch26-t1-c3",
+   "goc": "ct26.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bọt xà phòng óng ánh!"
+  },
+  {
+   "id": "cothe-ch26-t2-l1",
+   "goc": "ct26.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đáp xuống tay Minh. Kẻ trốn vé bám theo mùi bánh đang lẩn trong đường vân tay."
+  },
+  {
+   "id": "cothe-ch26-t2-l2",
+   "goc": "ct26.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ôi, toàn đồi với rãnh cong cong! Đây là đâu hả Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch26-t2-l3",
+   "goc": "ct26.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là vân tay, Sao Ước. Nhìn kỹ trong rãnh kìa, vi khuẩn đang bám đầy."
+  },
+  {
+   "id": "cothe-ch26-t2-l4",
+   "goc": "ct26.t2.l4",
+   "scene": "s2",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Ơ, chúng còn nhăn mặt với tớ kìa! Sao tay trông sạch mà nhiều vi khuẩn thế?"
+  },
+  {
+   "id": "cothe-ch26-t2-l5",
+   "goc": "ct26.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vi khuẩn nhỏ lắm, mắt thường không thấy được. Chúng bám vào tay khi mình chơi đất, sờ đồ vật."
+  },
+  {
+   "id": "cothe-ch26-t2-l6",
+   "goc": "ct26.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nếu bốc bánh ăn ngay, vi khuẩn theo bánh vào bụng, dễ làm đau bụng đấy."
+  },
+  {
+   "id": "cothe-ch26-t2-c1",
+   "goc": "ct26.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vi khuẩn trốn trong rãnh!"
+  },
+  {
+   "id": "cothe-ch26-t2-c2",
+   "goc": "ct26.t2.c2",
+   "scene": "s2",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Vân tay như đồi cát!"
+  },
+  {
+   "id": "cothe-ch26-t2-c3",
+   "goc": "ct26.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu trên đầu ngón tay."
+  },
+  {
+   "id": "cothe-ch26-t3-l1",
+   "goc": "ct26.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ào! Nước tràn qua, vị khách trốn vé ôm chặt mép đường vân tay, chẳng chịu rời đi."
+  },
+  {
+   "id": "cothe-ch26-t3-l2",
+   "goc": "ct26.t3.l2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, vi khuẩn vẫn bám chặt trong rãnh! Nước không thì chưa sạch sao?"
+  },
+  {
+   "id": "cothe-ch26-t3-l3",
+   "goc": "ct26.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Sao Ước. Nước không thì chưa đủ, phải có xà phòng nữa."
+  },
+  {
+   "id": "cothe-ch26-t3-l4",
+   "goc": "ct26.t3.l4",
+   "scene": "s3",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Bọt xà phòng của tớ đây! Bọt ôm lấy vi khuẩn, rồi nước cuốn trôi đi!"
+  },
+  {
+   "id": "cothe-ch26-t3-l5",
+   "goc": "ct26.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Rửa tay có sáu bước: lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay."
+  },
+  {
+   "id": "cothe-ch26-t3-l6",
+   "goc": "ct26.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chà ít nhất 30 giây. Rửa trước khi ăn và sau khi đi vệ sinh nhé!"
+  },
+  {
+   "id": "cothe-ch26-t3-c1",
+   "goc": "ct26.t3.c1",
+   "scene": "s3",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Bọt ôm vi khuẩn đi!"
+  },
+  {
+   "id": "cothe-ch26-t3-c2",
+   "goc": "ct26.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước không chưa đủ!"
+  },
+  {
+   "id": "cothe-ch26-t3-c3",
+   "goc": "ct26.t3.c3",
+   "scene": "s3",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Lấp lánh quá!"
+  },
+  {
+   "id": "cothe-ch26-t4-l1",
+   "goc": "ct26.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu rửa tay bằng xà phòng nhé! Bọt đọc từng bước cho cậu."
+  },
+  {
+   "id": "cothe-ch26-t4-l2",
+   "goc": "ct26.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ xoa xà phòng rồi, bọt trắng xoá cả tay đây."
+  },
+  {
+   "id": "cothe-ch26-t4-l3",
+   "goc": "ct26.t4.l3",
+   "scene": "s4",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Minh ơi, lòng bàn tay, mu bàn tay, kẽ ngón, mu ngón, ngón cái, đầu ngón tay. Chà mãi, chà mãi!"
+  },
+  {
+   "id": "cothe-ch26-t4-l4",
+   "goc": "ct26.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bọt lấp lánh tràn qua rãnh vân tay. Phì! Phì! Vi khuẩn xì hơi, trôi theo dòng nước."
+  },
+  {
+   "id": "cothe-ch26-t4-l5",
+   "goc": "ct26.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tàu nổi trên bọt như chiếc thuyền nhỏ! Vui quá đi!"
+  },
+  {
+   "id": "cothe-ch26-t4-l6",
+   "goc": "ct26.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đầu ngón tay sạch bong rồi! Giờ Minh ăn bánh được rồi đấy."
+  },
+  {
+   "id": "cothe-ch26-t4-c1",
+   "goc": "ct26.t4.c1",
+   "scene": "s4",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Sáu bước, chà mãi!"
+  },
+  {
+   "id": "cothe-ch26-t4-c2",
+   "goc": "ct26.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bọt trắng xoá cả tay!"
+  },
+  {
+   "id": "cothe-ch26-t4-c3",
+   "goc": "ct26.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Phì! Xì hơi rồi!"
+  },
+  {
+   "id": "cothe-ch26-t5-l1",
+   "goc": "ct26.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu rời đầu ngón tay, bay vút lên cao."
+  },
+  {
+   "id": "cothe-ch26-t5-l2",
+   "goc": "ct26.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đáp xuống mép bồn tắm rộng. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại."
+  },
+  {
+   "id": "cothe-ch26-t5-l3",
+   "goc": "ct26.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tay tớ thơm phức rồi! Giờ tớ ăn bánh quy nhé!"
+  },
+  {
+   "id": "cothe-ch26-t5-l4",
+   "goc": "ct26.t5.l4",
+   "scene": "s5",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Lấp lánh quá! Minh ơi, lần sau cậu nhớ rửa đủ sáu bước nhé!"
+  },
+  {
+   "id": "cothe-ch26-t5-l5",
+   "goc": "ct26.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sáu bước rửa tay với xà phòng. Xin lỗi vi khuẩn nhé, bánh quy hết chỗ ngồi rồi!"
+  },
+  {
+   "id": "cothe-ch26-t5-l6",
+   "goc": "ct26.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Phòng ba mẹ Cốm."
+  },
+  {
+   "id": "cothe-ch26-q1-cauHoi",
+   "goc": "ct26.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rửa tay bằng gì là sạch?"
+  },
+  {
+   "id": "cothe-ch26-q1-khen",
+   "goc": "ct26.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Xà phòng và nước cuốn vi khuẩn đi."
+  },
+  {
+   "id": "cothe-ch26-q1-goiY",
+   "goc": "ct26.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bọt xà phòng của Bọt."
+  },
+  {
+   "id": "cothe-ch26-q1-lc1",
+   "goc": "ct26.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xà phòng và nước"
+  },
+  {
+   "id": "cothe-ch26-q1-lc2",
+   "goc": "ct26.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ lau áo"
+  },
+  {
+   "id": "cothe-ch26-q1-lc3",
+   "goc": "ct26.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thổi phù phù"
+  },
+  {
+   "id": "cothe-ch26-q2-cauHoi",
+   "goc": "ct26.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi nào cần rửa tay?"
+  },
+  {
+   "id": "cothe-ch26-q2-khen",
+   "goc": "ct26.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Rửa tay trước khi ăn nhé."
+  },
+  {
+   "id": "cothe-ch26-q2-goiY",
+   "goc": "ct26.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh định bốc bánh."
+  },
+  {
+   "id": "cothe-ch26-q2-lc1",
+   "goc": "ct26.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước khi ăn"
+  },
+  {
+   "id": "cothe-ch26-q2-lc2",
+   "goc": "ct26.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ khi tắm"
+  },
+  {
+   "id": "cothe-ch26-q2-lc3",
+   "goc": "ct26.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không bao giờ"
+  },
+  {
+   "id": "cothe-ch26-ket",
+   "goc": "ct26.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đầu ngón tay!"
+  },
+  {
+   "id": "cothe-ch26-t5-c1",
+   "goc": "ct26.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Giờ ăn bánh được rồi!"
+  },
+  {
+   "id": "cothe-ch26-t5-c2",
+   "goc": "ct26.t5.c2",
+   "scene": "s5",
+   "voice": "bot",
+   "speaker": "Bọt",
+   "text": "Lấp lánh quá!"
+  },
+  {
+   "id": "cothe-ch26-t5-c3",
+   "goc": "ct26.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tay sạch, bụng vui!"
+  }
+ ]
+}

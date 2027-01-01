@@ -1,0 +1,462 @@
+{
+ "chapter": "cothe-ch21",
+ "title": "Chương 21: Trung Tâm Chỉ Huy Não",
+ "lines": [
+  {
+   "id": "cothe-ch21-t1-l1",
+   "goc": "ct21.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc hộp câu đố trên Đảo Khởi Đầu nhất định không mở. Minh thử cả mật khẩu “Làm ơn đi mà!”"
+  },
+  {
+   "id": "cothe-ch21-t1-l2",
+   "goc": "ct21.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh xoay hộp câu đố mãi mà không mở được. Bạn ấy gãi đầu, thở dài."
+  },
+  {
+   "id": "cothe-ch21-t1-l3",
+   "goc": "ct21.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mây ơi, hình như cái hộp này không hiểu tiếng người!"
+  },
+  {
+   "id": "cothe-ch21-t1-l4",
+   "goc": "ct21.t1.l4",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, đừng nản! Mình thử từng bước, tớ ghi lại giúp cậu nhé."
+  },
+  {
+   "id": "cothe-ch21-t1-l5",
+   "goc": "ct21.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem bộ não của Minh làm việc nhé! Mây đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch21-t1-l6",
+   "goc": "ct21.t1.l6",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đi chứ! Tớ mang sổ theo để ghi chép."
+  },
+  {
+   "id": "cothe-ch21-t1-c1",
+   "goc": "ct21.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mặt này xoay sang đâu nhỉ?"
+  },
+  {
+   "id": "cothe-ch21-t1-c2",
+   "goc": "ct21.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi từng bước nhé!"
+  },
+  {
+   "id": "cothe-ch21-t1-c3",
+   "goc": "ct21.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ thử đoán mật khẩu nhé!"
+  },
+  {
+   "id": "cothe-ch21-t2-l1",
+   "goc": "ct21.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp câu đố vẫn khóa. Cốm đi tìm một ý tưởng trong não Minh. Nó vừa lóe lên thì chạy trốn!"
+  },
+  {
+   "id": "cothe-ch21-t2-l2",
+   "goc": "ct21.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ôi, đẹp quá! Có phải mình lạc lên bầu trời đầy sao không?"
+  },
+  {
+   "id": "cothe-ch21-t2-l3",
+   "goc": "ct21.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là não, nơi chỉ huy cơ thể. Chạm hai đốm sáng để nối đường cho ý tưởng kia nhé!"
+  },
+  {
+   "id": "cothe-ch21-t2-l4",
+   "goc": "ct21.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não có hàng tỉ tế bào thần kinh. Chúng nhấp nháy, nhắn tin cho nhau suốt ngày đêm."
+  },
+  {
+   "id": "cothe-ch21-t2-l5",
+   "goc": "ct21.t2.l5",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nhiều tin nhắn thế! Tớ ghi không kịp mất!"
+  },
+  {
+   "id": "cothe-ch21-t2-c1",
+   "goc": "ct21.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tế bào nhắn tin cho nhau!"
+  },
+  {
+   "id": "cothe-ch21-t2-c2",
+   "goc": "ct21.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ vẽ lại chòm sao này!"
+  },
+  {
+   "id": "cothe-ch21-t2-c3",
+   "goc": "ct21.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ sáng như một tế bào!"
+  },
+  {
+   "id": "cothe-ch21-t3-l1",
+   "goc": "ct21.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ý tưởng cuối cùng đã chịu ra khỏi chỗ nấp. Nó bảo thử xoay hộp theo hướng ngược lại."
+  },
+  {
+   "id": "cothe-ch21-t3-l2",
+   "goc": "ct21.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não chỉ huy mọi việc: nhìn, nghe, chạy nhảy, cả lúc mình suy nghĩ nữa."
+  },
+  {
+   "id": "cothe-ch21-t3-l3",
+   "goc": "ct21.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh muốn xoay hộp, não liền nhắn tin xuống tay. Thế là tay xoay."
+  },
+  {
+   "id": "cothe-ch21-t3-l4",
+   "goc": "ct21.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, vậy lúc giải câu đố, não làm gì?"
+  },
+  {
+   "id": "cothe-ch21-t3-l5",
+   "goc": "ct21.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não nghĩ, thử, rồi nhớ cách làm, Cốm ạ. Não rất thích học điều mới. Học điều mới, tế bào lại nối thêm đường."
+  },
+  {
+   "id": "cothe-ch21-t3-l6",
+   "goc": "ct21.t3.l6",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Giống đường mòn trên đồi! Đi nhiều lần, đường càng rõ!"
+  },
+  {
+   "id": "cothe-ch21-t3-c1",
+   "goc": "ct21.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Não chỉ huy mọi việc!"
+  },
+  {
+   "id": "cothe-ch21-t3-c2",
+   "goc": "ct21.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi: não thích học!"
+  },
+  {
+   "id": "cothe-ch21-t3-c3",
+   "goc": "ct21.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vùng nào cũng sáng đẹp!"
+  },
+  {
+   "id": "cothe-ch21-t4-l1",
+   "goc": "ct21.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, các đốm sáng nhấp nháy lung tung! Minh đang rối quá!"
+  },
+  {
+   "id": "cothe-ch21-t4-l2",
+   "goc": "ct21.t4.l2",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, cậu hít thở chậm, rồi thử lại từng bước nhé. Tớ đọc to từng bước cho cậu."
+  },
+  {
+   "id": "cothe-ch21-t4-l3",
+   "goc": "ct21.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Mây! Tớ thở chậm rồi. Tớ nghe cậu đây."
+  },
+  {
+   "id": "cothe-ch21-t4-l4",
+   "goc": "ct21.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh nhìn kỹ hình trên hộp, nghe Mây đọc từng bước. Các đốm sáng bớt rối, nhấp nháy nhịp nhàng."
+  },
+  {
+   "id": "cothe-ch21-t4-l5",
+   "goc": "ct21.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thử bước một, bước hai, bước ba… Một đường sáng mới nối liền, sáng rực."
+  },
+  {
+   "id": "cothe-ch21-t4-l6",
+   "goc": "ct21.t4.l6",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cạch! Hộp mở rồi! Tớ giải được rồi, Mây ơi!"
+  },
+  {
+   "id": "cothe-ch21-t4-c1",
+   "goc": "ct21.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đốm sáng hết rối rồi!"
+  },
+  {
+   "id": "cothe-ch21-t4-c2",
+   "goc": "ct21.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Hít thở chậm, nghĩ từng bước!"
+  },
+  {
+   "id": "cothe-ch21-t4-c3",
+   "goc": "ct21.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đường sáng mới vừa nối xong!"
+  },
+  {
+   "id": "cothe-ch21-t5-l1",
+   "goc": "ct21.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam, cả đội to trở lại trên đồi."
+  },
+  {
+   "id": "cothe-ch21-t5-l2",
+   "goc": "ct21.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Hoá ra đầu tớ không chịu thua đâu! Nó chỉ cần thử từng bước thôi."
+  },
+  {
+   "id": "cothe-ch21-t5-l3",
+   "goc": "ct21.t5.l3",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi hết các bước rồi. Mai mình giải hộp khó hơn nhé!"
+  },
+  {
+   "id": "cothe-ch21-t5-l4",
+   "goc": "ct21.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh ơi, gặp bài khó thì thở chậm, thử từng bước. Não thích được thử điều mới lắm."
+  },
+  {
+   "id": "cothe-ch21-t5-l5",
+   "goc": "ct21.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mật khẩu hay nhất là thử từng bước. Cảm ơn bộ não đã nghĩ cách cùng tụi mình!"
+  },
+  {
+   "id": "cothe-ch21-t5-l6",
+   "goc": "ct21.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía nhà sách nhỏ."
+  },
+  {
+   "id": "cothe-ch21-q1-cauHoi",
+   "goc": "ct21.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai chỉ huy cơ thể?"
+  },
+  {
+   "id": "cothe-ch21-q1-khen",
+   "goc": "ct21.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Não chỉ huy mọi việc."
+  },
+  {
+   "id": "cothe-ch21-q1-goiY",
+   "goc": "ct21.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trung tâm chỉ huy trong đầu."
+  },
+  {
+   "id": "cothe-ch21-q1-lc1",
+   "goc": "ct21.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Não"
+  },
+  {
+   "id": "cothe-ch21-q1-lc2",
+   "goc": "ct21.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dạ dày"
+  },
+  {
+   "id": "cothe-ch21-q1-lc3",
+   "goc": "ct21.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đầu gối"
+  },
+  {
+   "id": "cothe-ch21-q2-cauHoi",
+   "goc": "ct21.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gặp bài khó, em làm gì?"
+  },
+  {
+   "id": "cothe-ch21-q2-khen",
+   "goc": "ct21.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Thử từng bước nhé."
+  },
+  {
+   "id": "cothe-ch21-q2-goiY",
+   "goc": "ct21.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây nhắc Minh."
+  },
+  {
+   "id": "cothe-ch21-q2-lc1",
+   "goc": "ct21.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thở chậm, thử từng bước"
+  },
+  {
+   "id": "cothe-ch21-q2-lc2",
+   "goc": "ct21.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ cuộc luôn"
+  },
+  {
+   "id": "cothe-ch21-q2-lc3",
+   "goc": "ct21.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khóc thật to"
+  },
+  {
+   "id": "cothe-ch21-ket",
+   "goc": "ct21.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trung tâm chỉ huy!"
+  },
+  {
+   "id": "cothe-ch21-t5-c1",
+   "goc": "ct21.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Hộp mở rồi, có ngôi sao!"
+  },
+  {
+   "id": "cothe-ch21-t5-c2",
+   "goc": "ct21.t5.c2",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mai mình giải tiếp nhé!"
+  },
+  {
+   "id": "cothe-ch21-t5-c3",
+   "goc": "ct21.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đồi Máy Sao lấp lánh quá!"
+  }
+ ]
+}

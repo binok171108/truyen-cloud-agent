@@ -1,0 +1,462 @@
+{
+ "chapter": "cothe-ch24",
+ "title": "Chương 24: Nhà Máy Giấc Ngủ",
+ "lines": [
+  {
+   "id": "cothe-ch24-t1-l1",
+   "goc": "ct24.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đêm nay Minh xin chơi thêm đúng một phút. Khổ nỗi, phút này có rất nhiều em sinh đôi."
+  },
+  {
+   "id": "cothe-ch24-t1-l2",
+   "goc": "ct24.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh chơi máy tính bảng đến khuya. Hết một phút, bạn lại xin thêm… một phút nữa."
+  },
+  {
+   "id": "cothe-ch24-t1-l3",
+   "goc": "ct24.t1.l3",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… Minh ơi, khuya lắm rồi. Cậu tắt máy đi ngủ nhé?"
+  },
+  {
+   "id": "cothe-ch24-t1-l4",
+   "goc": "ct24.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bông ơi, mắt tớ vẫn tỉnh queo. Tớ chẳng buồn ngủ chút nào!"
+  },
+  {
+   "id": "cothe-ch24-t1-l5",
+   "goc": "ct24.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem nhà máy giấc ngủ trong não Minh nhé! Bông đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch24-t1-l6",
+   "goc": "ct24.t1.l6",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… đi chứ! Tớ sẽ đi thật khẽ."
+  },
+  {
+   "id": "cothe-ch24-t1-c1",
+   "goc": "ct24.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Thêm một ván nữa thôi!"
+  },
+  {
+   "id": "cothe-ch24-t1-c2",
+   "goc": "ct24.t1.c2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… khuya rồi đó!"
+  },
+  {
+   "id": "cothe-ch24-t1-c3",
+   "goc": "ct24.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đảo này toàn mây bông!"
+  },
+  {
+   "id": "cothe-ch24-t2-l1",
+   "goc": "ct24.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có tiếng ngáy từ một đám mây. Cốm vén mây lên. Một ngôi sao đang giả vờ ngủ, còn hé mắt nhìn trộm!"
+  },
+  {
+   "id": "cothe-ch24-t2-l2",
+   "goc": "ct24.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ở xứ sở giấc ngủ, mỗi sao ngủ là một lời nhắn của não lúc trời tối. Cậu thử ru bạn ấy nhé!"
+  },
+  {
+   "id": "cothe-ch24-t2-l3",
+   "goc": "ct24.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao ngủ bay khắp đầu thì mắt díp lại, người thấy buồn ngủ."
+  },
+  {
+   "id": "cothe-ch24-t2-l4",
+   "goc": "ct24.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhưng sao ngủ ít quá! Mấy ngôi còn nấp tít trong góc kìa!"
+  },
+  {
+   "id": "cothe-ch24-t2-l5",
+   "goc": "ct24.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… Sao Ước ơi, bụng tớ cũng sáng dịu như sao ngủ đó!"
+  },
+  {
+   "id": "cothe-ch24-t2-c1",
+   "goc": "ct24.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao ngủ làm mình buồn ngủ!"
+  },
+  {
+   "id": "cothe-ch24-t2-c2",
+   "goc": "ct24.t2.c2",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… đi nhẹ thôi nhé!"
+  },
+  {
+   "id": "cothe-ch24-t2-c3",
+   "goc": "ct24.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sao ngủ dễ thương ghê!"
+  },
+  {
+   "id": "cothe-ch24-t3-l1",
+   "goc": "ct24.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Màn hình lại bật sáng. Sao ngủ giật nảy lên, kéo cả gối mây chạy trốn."
+  },
+  {
+   "id": "cothe-ch24-t3-l2",
+   "goc": "ct24.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ánh sáng màn hình làm não tưởng trời còn sáng. Thế là sao ngủ đến muộn."
+  },
+  {
+   "id": "cothe-ch24-t3-l3",
+   "goc": "ct24.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, ngủ muộn một chút thì có sao đâu?"
+  },
+  {
+   "id": "cothe-ch24-t3-l4",
+   "goc": "ct24.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có đấy, Cốm. Lúc ngủ say, cơ thể làm chất giúp mình lớn và sửa chỗ mệt."
+  },
+  {
+   "id": "cothe-ch24-t3-l5",
+   "goc": "ct24.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạn nhỏ cỡ tuổi Minh cần ngủ khoảng chín đến mười hai tiếng mỗi ngày."
+  },
+  {
+   "id": "cothe-ch24-t3-l6",
+   "goc": "ct24.t3.l6",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… ngủ đủ thì sáng mai Minh mới khoẻ, mới vui!"
+  },
+  {
+   "id": "cothe-ch24-t3-c1",
+   "goc": "ct24.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ánh xanh chói mắt quá!"
+  },
+  {
+   "id": "cothe-ch24-t3-c2",
+   "goc": "ct24.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao ngủ đang trốn đó!"
+  },
+  {
+   "id": "cothe-ch24-t3-c3",
+   "goc": "ct24.t3.c3",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… ngủ đủ mới lớn!"
+  },
+  {
+   "id": "cothe-ch24-t4-l1",
+   "goc": "ct24.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối! Ánh sáng xanh vẫn chiếu vào chói quá, sao ngủ chẳng dám ra!"
+  },
+  {
+   "id": "cothe-ch24-t4-l2",
+   "goc": "ct24.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu tắt máy tính bảng, tắt cả đèn to nhé! Chỉ để đèn ngủ thôi."
+  },
+  {
+   "id": "cothe-ch24-t4-l3",
+   "goc": "ct24.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ tắt máy rồi, đèn to cũng tắt rồi."
+  },
+  {
+   "id": "cothe-ch24-t4-l4",
+   "goc": "ct24.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từng ô sáng xanh tắt phụt. Sao ngủ ùa ra, bay khắp vòm như đàn đom đóm."
+  },
+  {
+   "id": "cothe-ch24-t4-l5",
+   "goc": "ct24.t4.l5",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… Minh ơi, nhắm mắt, thở chậm thôi nhé. Sao ngủ tới rồi."
+  },
+  {
+   "id": "cothe-ch24-t4-l6",
+   "goc": "ct24.t4.l6",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ… Bông ơi… tớ buồn ngủ quá rồi…"
+  },
+  {
+   "id": "cothe-ch24-t4-c1",
+   "goc": "ct24.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tắt hết rồi, tối dịu ghê!"
+  },
+  {
+   "id": "cothe-ch24-t4-c2",
+   "goc": "ct24.t4.c2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao ngủ bay ra rồi!"
+  },
+  {
+   "id": "cothe-ch24-t4-c3",
+   "goc": "ct24.t4.c3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ ngáp rồi đây…"
+  },
+  {
+   "id": "cothe-ch24-t5-l1",
+   "goc": "ct24.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống chiếc gối rộng."
+  },
+  {
+   "id": "cothe-ch24-t5-l2",
+   "goc": "ct24.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam thật khẽ. Cả đội to trở lại bên giường êm."
+  },
+  {
+   "id": "cothe-ch24-t5-l3",
+   "goc": "ct24.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chúc cả nhà ngủ ngon nhé… Mai tớ dậy sớm chơi với cậu, Bông…"
+  },
+  {
+   "id": "cothe-ch24-t5-l4",
+   "goc": "ct24.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một phút cuối cùng đã chịu đi ngủ rồi! Tắt màn hình, đến lượt mình thôi."
+  },
+  {
+   "id": "cothe-ch24-t5-l5",
+   "goc": "ct24.t5.l5",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… Các cậu ơi! Ngủ ngon là lớn nhanh!"
+  },
+  {
+   "id": "cothe-ch24-t5-l6",
+   "goc": "ct24.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Ngon Miệng."
+  },
+  {
+   "id": "cothe-ch24-q1-cauHoi",
+   "goc": "ct24.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước giờ ngủ nên làm gì?"
+  },
+  {
+   "id": "cothe-ch24-q1-khen",
+   "goc": "ct24.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tắt màn hình, đi ngủ sớm."
+  },
+  {
+   "id": "cothe-ch24-q1-goiY",
+   "goc": "ct24.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch24-q1-lc1",
+   "goc": "ct24.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tắt màn hình"
+  },
+  {
+   "id": "cothe-ch24-q1-lc2",
+   "goc": "ct24.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xem phim tiếp"
+  },
+  {
+   "id": "cothe-ch24-q1-lc3",
+   "goc": "ct24.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Uống nước ngọt"
+  },
+  {
+   "id": "cothe-ch24-q2-cauHoi",
+   "goc": "ct24.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lúc ngủ say, cơ thể làm gì?"
+  },
+  {
+   "id": "cothe-ch24-q2-khen",
+   "goc": "ct24.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Ngủ ngon là lớn nhanh."
+  },
+  {
+   "id": "cothe-ch24-q2-goiY",
+   "goc": "ct24.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ ngon là… lớn nhanh!"
+  },
+  {
+   "id": "cothe-ch24-q2-lc1",
+   "goc": "ct24.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lớn và sửa mệt"
+  },
+  {
+   "id": "cothe-ch24-q2-lc2",
+   "goc": "ct24.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy nhảy"
+  },
+  {
+   "id": "cothe-ch24-q2-lc3",
+   "goc": "ct24.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn bánh"
+  },
+  {
+   "id": "cothe-ch24-ket",
+   "goc": "ct24.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhà máy giấc ngủ!"
+  },
+  {
+   "id": "cothe-ch24-t5-c1",
+   "goc": "ct24.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Máy cất đi, ngủ thôi…"
+  },
+  {
+   "id": "cothe-ch24-t5-c2",
+   "goc": "ct24.t5.c2",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Suỵt… ngủ ngon nhé!"
+  },
+  {
+   "id": "cothe-ch24-t5-c3",
+   "goc": "ct24.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sao ngủ bay khắp đảo!"
+  }
+ ]
+}

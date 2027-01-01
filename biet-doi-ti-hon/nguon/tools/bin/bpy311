@@ -1,0 +1,5 @@
+#!/bin/bash
+case "$1" in 
+*/qa/*.py|*/sheet.py) exec python3 "$@";;
+*) exec blender -b -t 2 --python-exit-code 1 --python-expr "import sys,os,runpy;sys.argv=sys.argv[sys.argv.index('--')+1:];sys.path.insert(0,os.path.dirname(os.path.abspath(sys.argv[0])));runpy.run_path(sys.argv[0],run_name='__main__')" -- "$@";;
+esac

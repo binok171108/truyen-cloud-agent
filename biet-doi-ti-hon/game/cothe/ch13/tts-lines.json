@@ -1,0 +1,454 @@
+{
+ "chapter": "cothe-ch13",
+ "title": "Chương 13: Trận Chiến Bạch Cầu",
+ "lines": [
+  {
+   "id": "cothe-ch13-t1-l1",
+   "goc": "ct13.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ting! Đảo Trò Chơi vừa có người phá kỷ lục. Một vị khách tí hon cũng định lẻn qua cửa."
+  },
+  {
+   "id": "cothe-ch13-t1-l2",
+   "goc": "ct13.t1.l2",
+   "scene": "s1",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting! Chào Cốm! Minh vừa phá kỉ lục của tớ đó!"
+  },
+  {
+   "id": "cothe-ch13-t1-l3",
+   "goc": "ct13.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh chơi xong, tay còn bám bụi cần điều khiển. Bạn ấy đưa tay gãi chỗ trầy ở đầu gối."
+  },
+  {
+   "id": "cothe-ch13-t1-l4",
+   "goc": "ct13.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ báo người lớn rồi. Chỗ trầy hơi đỏ và ấm, tớ phải làm gì bây giờ?"
+  },
+  {
+   "id": "cothe-ch13-t1-l5",
+   "goc": "ct13.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem nhé! Nút đi cùng tụi tớ không? Bé Lợi Khuẩn cũng đi!"
+  },
+  {
+   "id": "cothe-ch13-t1-l6",
+   "goc": "ct13.t1.l6",
+   "scene": "s1",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting! Có trận đấu thật à? Tớ đi ngay!"
+  },
+  {
+   "id": "cothe-ch13-t1-c1",
+   "goc": "ct13.t1.c1",
+   "scene": "s1",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Máy game của tớ kêu tít tít!"
+  },
+  {
+   "id": "cothe-ch13-t1-c2",
+   "goc": "ct13.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ phá kỉ lục rồi nhé!"
+  },
+  {
+   "id": "cothe-ch13-t1-c3",
+   "goc": "ct13.t1.c3",
+   "scene": "s1",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting! Phản xạ nhanh!"
+  },
+  {
+   "id": "cothe-ch13-t2-l1",
+   "goc": "ct13.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngay cạnh vết trầy có dấu chân lạ. Cứ hai dấu tròn lại có một dấu… trượt mông!"
+  },
+  {
+   "id": "cothe-ch13-t2-l2",
+   "goc": "ct13.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là vi khuẩn lạ, đi theo bụi bẩn từ ngón tay. Chúng muốn ở lại đây làm ổ."
+  },
+  {
+   "id": "cothe-ch13-t2-l3",
+   "goc": "ct13.t2.l3",
+   "scene": "s2",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí… mấy bạn đó không phải họ hàng tớ đâu! Tớ là vi khuẩn tốt mà!"
+  },
+  {
+   "id": "cothe-ch13-t2-l4",
+   "goc": "ct13.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỗ này đỏ hồng và ấm lên kìa! Có phải đang cháy không?"
+  },
+  {
+   "id": "cothe-ch13-t2-l5",
+   "goc": "ct13.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó có thể là phản ứng bảo vệ. Nếu đỏ lan, đau hơn hoặc sốt, cần báo người lớn ngay để đi khám."
+  },
+  {
+   "id": "cothe-ch13-t2-c1",
+   "goc": "ct13.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vi khuẩn lạ đi theo bụi bẩn."
+  },
+  {
+   "id": "cothe-ch13-t2-c2",
+   "goc": "ct13.t2.c2",
+   "scene": "s2",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Tớ là vi khuẩn tốt nha!"
+  },
+  {
+   "id": "cothe-ch13-t2-c3",
+   "goc": "ct13.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hơi ấm là đội bảo vệ đang làm việc!"
+  },
+  {
+   "id": "cothe-ch13-t3-l1",
+   "goc": "ct13.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một bạn trắng như bánh bao lăn tới. Vi khuẩn chạy sang trái, bạn ấy cũng lăn sang trái."
+  },
+  {
+   "id": "cothe-ch13-t3-l2",
+   "goc": "ct13.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là bạch cầu, đội bảo vệ của cơ thể. Bạch cầu đi tuần khắp nơi, tìm kẻ lạ."
+  },
+  {
+   "id": "cothe-ch13-t3-l3",
+   "goc": "ct13.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phụp! Bạch cầu đuổi kịp, ôm trọn vi khuẩn. Nút giơ tay định bấm nút chơi lại. Chẳng có nút nào cả!"
+  },
+  {
+   "id": "cothe-ch13-t3-l4",
+   "goc": "ct13.t3.l4",
+   "scene": "s3",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting! Một điểm cho đội bảo vệ! Bạch cầu bắt nhanh hơn cả tớ!"
+  },
+  {
+   "id": "cothe-ch13-t3-l5",
+   "goc": "ct13.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, bạch cầu có bắt nhầm Bé Lợi Khuẩn không?"
+  },
+  {
+   "id": "cothe-ch13-t3-l6",
+   "goc": "ct13.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không đâu, Cốm. Bạch cầu nhận mặt được bạn tốt và kẻ lạ."
+  },
+  {
+   "id": "cothe-ch13-t3-c1",
+   "goc": "ct13.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạch cầu ôm trọn kẻ lạ!"
+  },
+  {
+   "id": "cothe-ch13-t3-c2",
+   "goc": "ct13.t3.c2",
+   "scene": "s3",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Một điểm cho đội bảo vệ!"
+  },
+  {
+   "id": "cothe-ch13-t3-c3",
+   "goc": "ct13.t3.c3",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Bạch cầu là bạn của tớ!"
+  },
+  {
+   "id": "cothe-ch13-t4-l1",
+   "goc": "ct13.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu rửa tay bằng xà phòng đi! Đừng gãi chỗ trầy nữa nhé."
+  },
+  {
+   "id": "cothe-ch13-t4-l2",
+   "goc": "ct13.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ rửa tay sạch rồi, nhờ mẹ rửa lại chỗ trầy luôn."
+  },
+  {
+   "id": "cothe-ch13-t4-l3",
+   "goc": "ct13.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không còn vi khuẩn lạ mới chui vào. Bạch cầu bắt nốt những bạn còn lại. Phì! Phì!"
+  },
+  {
+   "id": "cothe-ch13-t4-l4",
+   "goc": "ct13.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ đỏ nhạt dần, nguội dần."
+  },
+  {
+   "id": "cothe-ch13-t4-l5",
+   "goc": "ct13.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nếu chỗ trầy sưng to, đau nhiều hay bị sốt, phải báo người lớn để đi khám nhé."
+  },
+  {
+   "id": "cothe-ch13-t4-l6",
+   "goc": "ct13.t4.l6",
+   "scene": "s4",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting ting! Đội bảo vệ thắng rồi!"
+  },
+  {
+   "id": "cothe-ch13-t4-c1",
+   "goc": "ct13.t4.c1",
+   "scene": "s4",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Bạch cầu vô địch!"
+  },
+  {
+   "id": "cothe-ch13-t4-c2",
+   "goc": "ct13.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tay tớ sạch thơm rồi!"
+  },
+  {
+   "id": "cothe-ch13-t4-c3",
+   "goc": "ct13.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Phì! Xì hơi bay mất!"
+  },
+  {
+   "id": "cothe-ch13-t5-l1",
+   "goc": "ct13.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh tủ máy game."
+  },
+  {
+   "id": "cothe-ch13-t5-l2",
+   "goc": "ct13.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chỗ trầy hết ngứa rồi! Cảm ơn bạch cầu, cảm ơn Nút!"
+  },
+  {
+   "id": "cothe-ch13-t5-l3",
+   "goc": "ct13.t5.l3",
+   "scene": "s5",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ting ting! Rửa tay xong rồi mình chơi ván nữa nhé!"
+  },
+  {
+   "id": "cothe-ch13-t5-l4",
+   "goc": "ct13.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạch cầu gác cửa, mình giúp một tay nhé. À, rửa sạch cả hai tay, đừng gãi chỗ trầy!"
+  },
+  {
+   "id": "cothe-ch13-t5-l5",
+   "goc": "ct13.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về đồng hoa trên Đảo Đồng Hồ."
+  },
+  {
+   "id": "cothe-ch13-q1-cauHoi",
+   "goc": "ct13.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai bắt vi khuẩn lạ?"
+  },
+  {
+   "id": "cothe-ch13-q1-khen",
+   "goc": "ct13.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bạch cầu là đội bảo vệ."
+  },
+  {
+   "id": "cothe-ch13-q1-goiY",
+   "goc": "ct13.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đội bảo vệ áo trắng."
+  },
+  {
+   "id": "cothe-ch13-q1-lc1",
+   "goc": "ct13.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạch cầu"
+  },
+  {
+   "id": "cothe-ch13-q1-lc2",
+   "goc": "ct13.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hồng cầu"
+  },
+  {
+   "id": "cothe-ch13-q1-lc3",
+   "goc": "ct13.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Răng hàm"
+  },
+  {
+   "id": "cothe-ch13-q2-cauHoi",
+   "goc": "ct13.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn chỗ trầy mau lành, em làm gì?"
+  },
+  {
+   "id": "cothe-ch13-q2-khen",
+   "goc": "ct13.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Tay sạch giúp da mau lành."
+  },
+  {
+   "id": "cothe-ch13-q2-goiY",
+   "goc": "ct13.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch13-q2-lc1",
+   "goc": "ct13.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tay sạch, không gãi"
+  },
+  {
+   "id": "cothe-ch13-q2-lc2",
+   "goc": "ct13.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gãi thật mạnh"
+  },
+  {
+   "id": "cothe-ch13-q2-lc3",
+   "goc": "ct13.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bôi bùn lên"
+  },
+  {
+   "id": "cothe-ch13-ket",
+   "goc": "ct13.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đội bảo vệ!"
+  },
+  {
+   "id": "cothe-ch13-t5-c1",
+   "goc": "ct13.t5.c1",
+   "scene": "s5",
+   "voice": "nut",
+   "speaker": "Nút",
+   "text": "Ván mới bắt đầu nào!"
+  },
+  {
+   "id": "cothe-ch13-t5-c2",
+   "goc": "ct13.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Rửa tay rồi mới chơi!"
+  },
+  {
+   "id": "cothe-ch13-t5-c3",
+   "goc": "ct13.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đội bảo vệ giỏi nhất!"
+  }
+ ]
+}

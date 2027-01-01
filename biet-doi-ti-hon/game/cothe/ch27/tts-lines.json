@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch27",
+ "title": "Chương 27: Nhiệt Kế Cơn Sốt",
+ "lines": [
+  {
+   "id": "cothe-ch27-t1-l1",
+   "goc": "ct27.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hôm nay Minh chẳng buồn chơi. Đến trò bạn thích nhất là chọc Én cười cũng phải hoãn."
+  },
+  {
+   "id": "cothe-ch27-t1-l2",
+   "goc": "ct27.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh đang chơi ở xưởng của Én thì bỗng thấy mệt, người nóng ran."
+  },
+  {
+   "id": "cothe-ch27-t1-l3",
+   "goc": "ct27.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Én ơi, tớ mỏi người quá, đầu cũng nặng nữa. Tớ chẳng muốn chơi gì cả."
+  },
+  {
+   "id": "cothe-ch27-t1-l4",
+   "goc": "ct27.t1.l4",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Minh ơi, trán cậu nóng quá! Mình báo người lớn ngay nhé!"
+  },
+  {
+   "id": "cothe-ch27-t1-l5",
+   "goc": "ct27.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm đi làm chưa về. Ba Cốm đo nhiệt độ: Minh sốt khoảng 38 độ. Ba gọi báo Mẹ Minh ngay."
+  },
+  {
+   "id": "cothe-ch27-t1-l6",
+   "goc": "ct27.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem cơ thể Minh đang làm gì nhé!"
+  },
+  {
+   "id": "cothe-ch27-t1-l7",
+   "goc": "ct27.t1.l7",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ừ, Cốm! Tớ ở lại rót nước cho Minh nhé."
+  },
+  {
+   "id": "cothe-ch27-t1-c1",
+   "goc": "ct27.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ba Cốm đo cho Minh rồi!"
+  },
+  {
+   "id": "cothe-ch27-t1-c2",
+   "goc": "ct27.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ nóng ran cả người!"
+  },
+  {
+   "id": "cothe-ch27-t1-c3",
+   "goc": "ct27.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Phải báo người lớn ngay!"
+  },
+  {
+   "id": "cothe-ch27-t2-l1",
+   "goc": "ct27.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thành phố nóng hơn hẳn mọi hôm. Đội tuần tra nhờ Cốm tìm một kẻ có gai đang nhảy qua các con phố."
+  },
+  {
+   "id": "cothe-ch27-t2-l2",
+   "goc": "ct27.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối, ấm quá! Lịch Nhỏ ơi, có phải cơ thể Minh bị hỏng rồi không?"
+  },
+  {
+   "id": "cothe-ch27-t2-l3",
+   "goc": "ct27.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không hỏng đâu, Sao Ước. Nhìn kìa, virus cúm đang lẻn vào đây."
+  },
+  {
+   "id": "cothe-ch27-t2-l4",
+   "goc": "ct27.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Virus có những chiếc gai nhỏ. Nó định lẻn vào tế bào thì Sao Ước phát hiện ra."
+  },
+  {
+   "id": "cothe-ch27-t2-l5",
+   "goc": "ct27.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ thể nóng lên để giúp chống mầm bệnh. Sốt là cơ thể đang chiến đấu đấy!"
+  },
+  {
+   "id": "cothe-ch27-t2-l6",
+   "goc": "ct27.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cố lên, các bạn bạch cầu ơi! Tụi tớ cổ vũ các cậu!"
+  },
+  {
+   "id": "cothe-ch27-t2-c1",
+   "goc": "ct27.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Virus cúm gai mềm đấy!"
+  },
+  {
+   "id": "cothe-ch27-t2-c2",
+   "goc": "ct27.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạch cầu ơi, cố lên!"
+  },
+  {
+   "id": "cothe-ch27-t2-c3",
+   "goc": "ct27.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dòng máu ấm sực!"
+  },
+  {
+   "id": "cothe-ch27-t3-l1",
+   "goc": "ct27.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, con là Cốm đây ạ! Minh bị sốt, con nhắc bạn ấy thế nào ạ?"
+  },
+  {
+   "id": "cothe-ch27-t3-l2",
+   "goc": "ct27.t3.l2",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ Cốm",
+   "text": "Cốm ơi, mẹ nghe rồi. Minh báo người lớn ngay là giỏi lắm."
+  },
+  {
+   "id": "cothe-ch27-t3-l3",
+   "goc": "ct27.t3.l3",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ Cốm",
+   "text": "Các con nhắc Minh uống nhiều nước, nằm nghỉ, mặc áo mỏng thoáng mát nhé."
+  },
+  {
+   "id": "cothe-ch27-t3-l4",
+   "goc": "ct27.t3.l4",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ Cốm",
+   "text": "Chườm khăn ấm lên trán, không chườm đá lạnh. Thuốc thì chỉ người lớn hoặc bác sĩ cho thôi."
+  },
+  {
+   "id": "cothe-ch27-t3-l5",
+   "goc": "ct27.t3.l5",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ Cốm",
+   "text": "Nếu Minh khó thở hay mệt lả, phải đi khám bác sĩ ngay. Các con nhớ nhé!"
+  },
+  {
+   "id": "cothe-ch27-t3-l6",
+   "goc": "ct27.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, con nhớ rồi ạ! Con cảm ơn mẹ!"
+  },
+  {
+   "id": "cothe-ch27-t3-c1",
+   "goc": "ct27.t3.c1",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ Cốm",
+   "text": "Uống nhiều nước nhé, các con!"
+  },
+  {
+   "id": "cothe-ch27-t3-c2",
+   "goc": "ct27.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạch cầu đang làm việc!"
+  },
+  {
+   "id": "cothe-ch27-t3-c3",
+   "goc": "ct27.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khăn ấm, không đá lạnh!"
+  },
+  {
+   "id": "cothe-ch27-t4-l1",
+   "goc": "ct27.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối, virus cúm kéo tới đông quá! Bạch cầu cần thêm sức!"
+  },
+  {
+   "id": "cothe-ch27-t4-l2",
+   "goc": "ct27.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu uống nước, nằm nghỉ, đắp khăn ấm nhé! Đừng trùm chăn dày nha!"
+  },
+  {
+   "id": "cothe-ch27-t4-l3",
+   "goc": "ct27.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ uống hết cốc nước rồi, giờ tớ nằm nghỉ đây."
+  },
+  {
+   "id": "cothe-ch27-t4-l4",
+   "goc": "ct27.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạch cầu lăn tới, ôm trọn từng virus cúm. Phì! Virus xì hơi, bay mất."
+  },
+  {
+   "id": "cothe-ch27-t4-l5",
+   "goc": "ct27.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nghỉ ngơi và uống nước giúp bạch cầu khoẻ. Cơ thể Minh đang thắng rồi!"
+  },
+  {
+   "id": "cothe-ch27-t4-c1",
+   "goc": "ct27.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạch cầu ôm virus rồi!"
+  },
+  {
+   "id": "cothe-ch27-t4-c2",
+   "goc": "ct27.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nước mát dễ chịu quá!"
+  },
+  {
+   "id": "cothe-ch27-t4-c3",
+   "goc": "ct27.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Virus xì hơi rồi!"
+  },
+  {
+   "id": "cothe-ch27-t5-l1",
+   "goc": "ct27.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Minh."
+  },
+  {
+   "id": "cothe-ch27-t5-l2",
+   "goc": "ct27.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đáp xuống mặt tủ đầu giường rộng. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại."
+  },
+  {
+   "id": "cothe-ch27-t5-l3",
+   "goc": "ct27.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tớ đắp khăn ấm, uống nước rồi. Tớ thấy dễ chịu hơn nhiều."
+  },
+  {
+   "id": "cothe-ch27-t5-l4",
+   "goc": "ct27.t5.l4",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Minh ơi, mẹ cậu tới đón rồi kìa! Về nhà nghỉ cho thật khoẻ nhé!"
+  },
+  {
+   "id": "cothe-ch27-t5-l5",
+   "goc": "ct27.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khi sốt, báo người lớn và nghỉ ngơi. Chuyện cười tớ cất hộ, khỏe rồi mình kể!"
+  },
+  {
+   "id": "cothe-ch27-t5-l6",
+   "goc": "ct27.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Tháp thông báo."
+  },
+  {
+   "id": "cothe-ch27-q1-cauHoi",
+   "goc": "ct27.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bị sốt, việc đầu tiên là gì?"
+  },
+  {
+   "id": "cothe-ch27-q1-khen",
+   "goc": "ct27.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Báo người lớn ngay nhé."
+  },
+  {
+   "id": "cothe-ch27-q1-goiY",
+   "goc": "ct27.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én rủ Minh làm gì?"
+  },
+  {
+   "id": "cothe-ch27-q1-lc1",
+   "goc": "ct27.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Báo người lớn"
+  },
+  {
+   "id": "cothe-ch27-q1-lc2",
+   "goc": "ct27.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chơi tiếp"
+  },
+  {
+   "id": "cothe-ch27-q1-lc3",
+   "goc": "ct27.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự uống thuốc"
+  },
+  {
+   "id": "cothe-ch27-q2-cauHoi",
+   "goc": "ct27.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai được cho bé uống thuốc?"
+  },
+  {
+   "id": "cothe-ch27-q2-khen",
+   "goc": "ct27.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Thuốc do người lớn cho."
+  },
+  {
+   "id": "cothe-ch27-q2-goiY",
+   "goc": "ct27.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm dặn kỹ điều này."
+  },
+  {
+   "id": "cothe-ch27-q2-lc1",
+   "goc": "ct27.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lớn, bác sĩ"
+  },
+  {
+   "id": "cothe-ch27-q2-lc2",
+   "goc": "ct27.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn cùng lớp"
+  },
+  {
+   "id": "cothe-ch27-q2-lc3",
+   "goc": "ct27.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé tự lấy"
+  },
+  {
+   "id": "cothe-ch27-ket",
+   "goc": "ct27.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trận chiến cơn sốt!"
+  },
+  {
+   "id": "cothe-ch27-t5-c1",
+   "goc": "ct27.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Khăn ấm dễ chịu ghê!"
+  },
+  {
+   "id": "cothe-ch27-t5-c2",
+   "goc": "ct27.t5.c2",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Khoẻ rồi lại chơi nhé!"
+  },
+  {
+   "id": "cothe-ch27-t5-c3",
+   "goc": "ct27.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghỉ ngơi là giỏi nhất!"
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch22",
+ "title": "Chương 22: Thư Viện Ký Ức",
+ "lines": [
+  {
+   "id": "cothe-ch22-t1-l1",
+   "goc": "ct22.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở nhà sách, Minh ngáp to đến nỗi Dẻo em suýt ngáp theo. Bé có lỡ ngáp không?"
+  },
+  {
+   "id": "cothe-ch22-t1-l2",
+   "goc": "ct22.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay lớp Minh kiểm tra bảng cửu chương. Minh ôm chồng vở, ngáp một cái thật dài."
+  },
+  {
+   "id": "cothe-ch22-t1-l3",
+   "goc": "ct22.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Dẻo em ơi, tối qua tớ học dồn tới khuya. Thế mà sáng nay tớ quên sạch!"
+  },
+  {
+   "id": "cothe-ch22-t1-l4",
+   "goc": "ct22.t1.l4",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn tớ, ngày nào tớ cũng ôn một chút, tối đi ngủ sớm. Tớ nhớ lâu lắm!"
+  },
+  {
+   "id": "cothe-ch22-t1-l5",
+   "goc": "ct22.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem não Minh cất bài ở đâu nhé! Dẻo em đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch22-t1-l6",
+   "goc": "ct22.t1.l6",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Đi chứ! Thế còn bài cửu chương tối qua, tớ muốn tìm xem nó nằm đâu!"
+  },
+  {
+   "id": "cothe-ch22-t1-c1",
+   "goc": "ct22.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ thử học từng thẻ một nhé!"
+  },
+  {
+   "id": "cothe-ch22-t1-c2",
+   "goc": "ct22.t1.c2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ ôn mỗi ngày một chút!"
+  },
+  {
+   "id": "cothe-ch22-t1-c3",
+   "goc": "ct22.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhà sách nhỏ ấm ghê!"
+  },
+  {
+   "id": "cothe-ch22-t2-l1",
+   "goc": "ct22.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu ghé Thư Viện Ký Ức. Một chiếc thẻ ngôi sao mắc ở cửa. Trên thẻ ghi “Xin trả tôi về đúng chỗ!”"
+  },
+  {
+   "id": "cothe-ch22-t2-l2",
+   "goc": "ct22.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lịch Nhỏ ơi, kìa có một tủ sách sáng ấm giữa trời sao!"
+  },
+  {
+   "id": "cothe-ch22-t2-l3",
+   "goc": "ct22.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sao Ước ơi, đó là tủ nhớ lâu, cửa vào Thư Viện Ký Ức của não."
+  },
+  {
+   "id": "cothe-ch22-t2-l4",
+   "goc": "ct22.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Điều gì Minh nhớ thật lâu đều được xếp gọn lên kệ ở đây."
+  },
+  {
+   "id": "cothe-ch22-t2-l5",
+   "goc": "ct22.t2.l5",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn bài cửu chương tối qua? Sao kệ trên cùng lại trống trơn vậy?"
+  },
+  {
+   "id": "cothe-ch22-t2-c1",
+   "goc": "ct22.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhớ lâu thì lên kệ này!"
+  },
+  {
+   "id": "cothe-ch22-t2-c2",
+   "goc": "ct22.t2.c2",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn kệ trên cùng?"
+  },
+  {
+   "id": "cothe-ch22-t2-c3",
+   "goc": "ct22.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sách cũng biết phát sáng!"
+  },
+  {
+   "id": "cothe-ch22-t3-l1",
+   "goc": "ct22.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa phòng có chiếc bàn. Trên bàn là tấm thẻ, còn ngôi sao thì… rơi ra ngoài!"
+  },
+  {
+   "id": "cothe-ch22-t3-l2",
+   "goc": "ct22.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ban ngày, điều mới học được đặt tạm trên bàn này. Tối ngủ, não mới xếp dần vào tủ."
+  },
+  {
+   "id": "cothe-ch22-t3-l3",
+   "goc": "ct22.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Minh thức quá khuya, chưa kịp cất bài vào trí nhớ. Bé ghép ngôi sao vào thẻ trước nhé!"
+  },
+  {
+   "id": "cothe-ch22-t3-l4",
+   "goc": "ct22.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thảo nào sáng nay Minh quên sạch! Giấy để trên bàn dễ bay mất lắm."
+  },
+  {
+   "id": "cothe-ch22-t3-l5",
+   "goc": "ct22.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy, Sao Ước. Ngủ đủ giấc giúp não cất bài, nên mình nhớ bài lâu."
+  },
+  {
+   "id": "cothe-ch22-t3-l6",
+   "goc": "ct22.t3.l6",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ ôn mỗi ngày một ít, tối ngủ đủ. Bài cửu chương của tớ nằm gọn trên kệ rồi!"
+  },
+  {
+   "id": "cothe-ch22-t3-l7",
+   "goc": "ct22.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Học ít mỗi ngày dễ nhớ hơn học dồn một đêm. Tớ hiểu rồi!"
+  },
+  {
+   "id": "cothe-ch22-t3-c1",
+   "goc": "ct22.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giấy chất cao chênh vênh!"
+  },
+  {
+   "id": "cothe-ch22-t3-c2",
+   "goc": "ct22.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ngủ đủ, sách lên kệ!"
+  },
+  {
+   "id": "cothe-ch22-t3-c3",
+   "goc": "ct22.t3.c3",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Kệ của tớ gọn gàng lắm!"
+  },
+  {
+   "id": "cothe-ch22-t4-l1",
+   "goc": "ct22.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối, Minh lại ngáp! Giấy trên bàn bay lả tả mất rồi!"
+  },
+  {
+   "id": "cothe-ch22-t4-l2",
+   "goc": "ct22.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, đừng lo! Bài học của các chuyến trước vẫn cất kỹ trên bảng thẻ này."
+  },
+  {
+   "id": "cothe-ch22-t4-l3",
+   "goc": "ct22.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu thử nhớ xem: tim làm việc gì, phổi làm việc gì?"
+  },
+  {
+   "id": "cothe-ch22-t4-l4",
+   "goc": "ct22.t4.l4",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tớ nhớ chứ! Tim bơm máu, phổi giúp mình thở!"
+  },
+  {
+   "id": "cothe-ch22-t4-l5",
+   "goc": "ct22.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi lần Minh nhớ ra, hai tấm thẻ lật lên, ghép thành một cặp sáng lấp lánh."
+  },
+  {
+   "id": "cothe-ch22-t4-l6",
+   "goc": "ct22.t4.l6",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Minh ơi, thấy chưa! Mỗi ngày học một chút, ngủ đủ giấc, là nhớ lâu thế đấy!"
+  },
+  {
+   "id": "cothe-ch22-t4-c1",
+   "goc": "ct22.t4.c1",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tim với bơm máu là một cặp!"
+  },
+  {
+   "id": "cothe-ch22-t4-c2",
+   "goc": "ct22.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ nhớ ra rồi!"
+  },
+  {
+   "id": "cothe-ch22-t4-c3",
+   "goc": "ct22.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giấy học dồn bay mất rồi!"
+  },
+  {
+   "id": "cothe-ch22-t5-l1",
+   "goc": "ct22.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống mặt bàn đọc rộng."
+  },
+  {
+   "id": "cothe-ch22-t5-l2",
+   "goc": "ct22.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh kệ thấp."
+  },
+  {
+   "id": "cothe-ch22-t5-l3",
+   "goc": "ct22.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Dẻo em ơi, từ nay ngày nào tớ cũng ôn một chút với cậu nhé. Tối nay tớ ngủ sớm!"
+  },
+  {
+   "id": "cothe-ch22-t5-l4",
+   "goc": "ct22.t5.l4",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thế còn bây giờ? Mình đọc lại bảng cửu chương một lượt, thật chậm nhé!"
+  },
+  {
+   "id": "cothe-ch22-t5-l5",
+   "goc": "ct22.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chia bài ra học mỗi ngày, ngủ cho đủ. Đừng để phép nhân cũng phải ngáp theo!"
+  },
+  {
+   "id": "cothe-ch22-t5-l6",
+   "goc": "ct22.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Nghỉ Ngơi."
+  },
+  {
+   "id": "cothe-ch22-q1-cauHoi",
+   "goc": "ct22.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ đủ giúp não làm gì?"
+  },
+  {
+   "id": "cothe-ch22-q1-khen",
+   "goc": "ct22.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ngủ đủ giúp não cất bài."
+  },
+  {
+   "id": "cothe-ch22-q1-goiY",
+   "goc": "ct22.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thư Viện Ký Ức làm gì đêm?"
+  },
+  {
+   "id": "cothe-ch22-q1-lc1",
+   "goc": "ct22.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xếp bài vào tủ"
+  },
+  {
+   "id": "cothe-ch22-q1-lc2",
+   "goc": "ct22.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quên hết bài"
+  },
+  {
+   "id": "cothe-ch22-q1-lc3",
+   "goc": "ct22.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đau bụng"
+  },
+  {
+   "id": "cothe-ch22-q2-cauHoi",
+   "goc": "ct22.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cách học nào dễ nhớ hơn?"
+  },
+  {
+   "id": "cothe-ch22-q2-khen",
+   "goc": "ct22.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Ôn mỗi ngày, nhớ thật lâu."
+  },
+  {
+   "id": "cothe-ch22-q2-goiY",
+   "goc": "ct22.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em ôn thế nào?"
+  },
+  {
+   "id": "cothe-ch22-q2-lc1",
+   "goc": "ct22.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi ngày một ít"
+  },
+  {
+   "id": "cothe-ch22-q2-lc2",
+   "goc": "ct22.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dồn một đêm"
+  },
+  {
+   "id": "cothe-ch22-q2-lc3",
+   "goc": "ct22.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không học"
+  },
+  {
+   "id": "cothe-ch22-ket",
+   "goc": "ct22.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thư viện ký ức!"
+  },
+  {
+   "id": "cothe-ch22-t5-c1",
+   "goc": "ct22.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mỗi ngày ôn một trang!"
+  },
+  {
+   "id": "cothe-ch22-t5-c2",
+   "goc": "ct22.t5.c2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tối nay ngủ sớm nhé!"
+  },
+  {
+   "id": "cothe-ch22-t5-c3",
+   "goc": "ct22.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhà sách thơm mùi giấy!"
+  }
+ ]
+}

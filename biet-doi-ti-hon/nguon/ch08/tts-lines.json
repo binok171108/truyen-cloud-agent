@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch08",
+ "title": "Chương 8: Pháo Đài Gan",
+ "lines": [
+  {
+   "id": "cothe-ch08-t1-l1",
+   "goc": "ct08.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đảo Thủ Công mở cuộc thi phân loại. Có một thứ cả đội sẽ nhất quyết không bỏ vào… bụng."
+  },
+  {
+   "id": "cothe-ch08-t1-l2",
+   "goc": "ct08.t1.l2",
+   "scene": "s1",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Ú òa! Chào các bạn! Tớ đang phân loại giấy, nhựa và lon đây."
+  },
+  {
+   "id": "cothe-ch08-t1-l3",
+   "goc": "ct08.t1.l3",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Minh ơi, có bạn lạ cho tớ gói kẹo màu tím này. Không có nhãn, nhưng đẹp chưa!"
+  },
+  {
+   "id": "cothe-ch08-t1-l4",
+   "goc": "ct08.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh suýt cho kẹo vào miệng. Nhím kịp ngăn lại. Cả hai mang gói kẹo đi hỏi người lớn."
+  },
+  {
+   "id": "cothe-ch08-t1-l5",
+   "goc": "ct08.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nếu lỡ ăn phải thứ lạ, bộ phận nào trong người giúp xử lý nhỉ?"
+  },
+  {
+   "id": "cothe-ch08-t1-l6",
+   "goc": "ct08.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, cho tớ xem gan làm việc nhé! Giấy đi cùng không?"
+  },
+  {
+   "id": "cothe-ch08-t1-l7",
+   "goc": "ct08.t1.l7",
+   "scene": "s1",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Ú òa! Tớ đi! Minh ơi, há miệng nào!"
+  },
+  {
+   "id": "cothe-ch08-t1-c1",
+   "goc": "ct08.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Kẹo không nhãn, tớ không biết làm từ gì."
+  },
+  {
+   "id": "cothe-ch08-t1-c2",
+   "goc": "ct08.t1.c2",
+   "scene": "s1",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Giấy một thùng, nhựa một thùng!"
+  },
+  {
+   "id": "cothe-ch08-t1-c3",
+   "goc": "ct08.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đảo Thủ Công nhiều hộp quá!"
+  },
+  {
+   "id": "cothe-ch08-t2-l1",
+   "goc": "ct08.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu tới thành Gan. Giữa lối vào có hai vị khách, một tròn vàng, một tím đầy gai. Cả hai đều muốn đi trước!"
+  },
+  {
+   "id": "cothe-ch08-t2-l2",
+   "goc": "ct08.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Gan là cơ quan lớn nhất trong bụng. Gan nằm ở bên phải, ngay dưới xương sườn."
+  },
+  {
+   "id": "cothe-ch08-t2-l3",
+   "goc": "ct08.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gan to như một pháo đài! Pháo đài này canh gác gì vậy?"
+  },
+  {
+   "id": "cothe-ch08-t2-l4",
+   "goc": "ct08.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Máu từ ruột đưa nhiều chất đến gan. Gan xử lý và dự trữ chất dinh dưỡng, giúp xử lý cả một số chất có hại."
+  },
+  {
+   "id": "cothe-ch08-t2-l5",
+   "goc": "ct08.t2.l5",
+   "scene": "s2",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Ú òa! Gan cũng phân loại giống tớ!"
+  },
+  {
+   "id": "cothe-ch08-t2-c1",
+   "goc": "ct08.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Màn lọc của gan như tổ ong!"
+  },
+  {
+   "id": "cothe-ch08-t2-c2",
+   "goc": "ct08.t2.c2",
+   "scene": "s2",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Phân loại là việc của tớ!"
+  },
+  {
+   "id": "cothe-ch08-t2-c3",
+   "goc": "ct08.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Pháo đài gan ở bên phải bụng."
+  },
+  {
+   "id": "cothe-ch08-t3-l1",
+   "goc": "ct08.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấy chạy ra đón. Hạt tròn lăn qua rất nhanh. Hạt gai mắc lại, xoay tít như chong chóng."
+  },
+  {
+   "id": "cothe-ch08-t3-l2",
+   "goc": "ct08.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hạt vàng tượng trưng cho chất bổ. Hạt tím tượng trưng cho chất có hại mà gan cần xử lý."
+  },
+  {
+   "id": "cothe-ch08-t3-l3",
+   "goc": "ct08.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong trò chơi này, hạt vàng được đi tiếp, còn hạt tím cần xử lý riêng."
+  },
+  {
+   "id": "cothe-ch08-t3-l4",
+   "goc": "ct08.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Gan biến hạt tím thành chất ít hại hơn, rồi đưa ra ngoài, đúng không Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch08-t3-l5",
+   "goc": "ct08.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Cốm! Nhưng gặp nhiều hạt tím quá, gan phải làm việc rất vất vả."
+  },
+  {
+   "id": "cothe-ch08-t3-l6",
+   "goc": "ct08.t3.l6",
+   "scene": "s3",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Hạt tím nhiều quá, tớ phụ gan một tay!"
+  },
+  {
+   "id": "cothe-ch08-t3-c1",
+   "goc": "ct08.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vàng đi tiếp, tím ở lại!"
+  },
+  {
+   "id": "cothe-ch08-t3-c2",
+   "goc": "ct08.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cửa lọc mở, đóng thật nhanh!"
+  },
+  {
+   "id": "cothe-ch08-t3-c3",
+   "goc": "ct08.t3.c3",
+   "scene": "s3",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Phân loại nhanh như chớp!"
+  },
+  {
+   "id": "cothe-ch08-t4-l1",
+   "goc": "ct08.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, gan làm nhiều việc lắm, nhưng không thể xử lý hết mọi chất độc đâu nhé!"
+  },
+  {
+   "id": "cothe-ch08-t4-l2",
+   "goc": "ct08.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, may mà tụi mình đã hỏi người lớn trước!"
+  },
+  {
+   "id": "cothe-ch08-t4-l3",
+   "goc": "ct08.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấy vừa tiễn hạt cuối thì nghe tiếng ọc ọc dưới chân thành. Một túi nhỏ màu xanh khẽ đung đưa."
+  },
+  {
+   "id": "cothe-ch08-t4-l4",
+   "goc": "ct08.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, cái túi nhỏ xanh lá cạnh gan là gì thế?"
+  },
+  {
+   "id": "cothe-ch08-t4-l5",
+   "goc": "ct08.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là túi mật. Gan làm ra mật, cất vào túi. Mật giúp ruột tiêu hoá đồ ăn béo."
+  },
+  {
+   "id": "cothe-ch08-t4-l6",
+   "goc": "ct08.t4.l6",
+   "scene": "s4",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Ú òa! Gan vừa lọc, vừa làm mật. Gan giỏi quá!"
+  },
+  {
+   "id": "cothe-ch08-t4-c1",
+   "goc": "ct08.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mật nhỏ giọt giúp tiêu hoá đồ béo."
+  },
+  {
+   "id": "cothe-ch08-t4-c2",
+   "goc": "ct08.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Kẹo lạ thì phải hỏi người lớn!"
+  },
+  {
+   "id": "cothe-ch08-t4-c3",
+   "goc": "ct08.t4.c3",
+   "scene": "s4",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Xếp xong hết rồi!"
+  },
+  {
+   "id": "cothe-ch08-t5-l1",
+   "goc": "ct08.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại trên Đảo Thủ Công."
+  },
+  {
+   "id": "cothe-ch08-t5-l2",
+   "goc": "ct08.t5.l2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "May mà tớ chưa ăn. Lỡ ăn đồ lạ, mình phải báo người lớn ngay nhé!"
+  },
+  {
+   "id": "cothe-ch08-t5-l3",
+   "goc": "ct08.t5.l3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi. Lần sau ai cho đồ ăn lạ, tớ sẽ hỏi người lớn trước."
+  },
+  {
+   "id": "cothe-ch08-t5-l4",
+   "goc": "ct08.t5.l4",
+   "scene": "s5",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Gói kẹo không nhãn này, mình đưa cho người lớn xem nhé!"
+  },
+  {
+   "id": "cothe-ch08-t5-l5",
+   "goc": "ct08.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kẹo lạ phải hỏi người lớn. Cái bụng đâu phải thùng để thử đồ!"
+  },
+  {
+   "id": "cothe-ch08-t5-l6",
+   "goc": "ct08.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt về phía Khu tốc độ."
+  },
+  {
+   "id": "cothe-ch08-q1-cauHoi",
+   "goc": "ct08.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gan nằm ở bên nào?"
+  },
+  {
+   "id": "cothe-ch08-q1-khen",
+   "goc": "ct08.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Gan ở bên phải bụng."
+  },
+  {
+   "id": "cothe-ch08-q1-goiY",
+   "goc": "ct08.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngay dưới xương sườn."
+  },
+  {
+   "id": "cothe-ch08-q1-lc1",
+   "goc": "ct08.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên phải bụng"
+  },
+  {
+   "id": "cothe-ch08-q1-lc2",
+   "goc": "ct08.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên đỉnh đầu"
+  },
+  {
+   "id": "cothe-ch08-q1-lc3",
+   "goc": "ct08.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong bàn chân"
+  },
+  {
+   "id": "cothe-ch08-q2-cauHoi",
+   "goc": "ct08.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có đồ ăn lạ, em làm gì?"
+  },
+  {
+   "id": "cothe-ch08-q2-khen",
+   "goc": "ct08.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Luôn hỏi người lớn trước."
+  },
+  {
+   "id": "cothe-ch08-q2-goiY",
+   "goc": "ct08.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch08-q2-lc1",
+   "goc": "ct08.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi người lớn"
+  },
+  {
+   "id": "cothe-ch08-q2-lc2",
+   "goc": "ct08.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn thử ngay"
+  },
+  {
+   "id": "cothe-ch08-q2-lc3",
+   "goc": "ct08.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu đi ăn"
+  },
+  {
+   "id": "cothe-ch08-ket",
+   "goc": "ct08.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lá gan!"
+  },
+  {
+   "id": "cothe-ch08-t5-c1",
+   "goc": "ct08.t5.c1",
+   "scene": "s5",
+   "voice": "giay",
+   "speaker": "Giấy",
+   "text": "Đưa người lớn xem trước đã!"
+  },
+  {
+   "id": "cothe-ch08-t5-c2",
+   "goc": "ct08.t5.c2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ biết lỗi rồi mà!"
+  },
+  {
+   "id": "cothe-ch08-t5-c3",
+   "goc": "ct08.t5.c3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Gan ơi, cảm ơn nhé!"
+  }
+ ]
+}

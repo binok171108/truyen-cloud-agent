@@ -1,0 +1,454 @@
+{
+ "chapter": "cothe-ch15",
+ "title": "Chương 15: Phòng Tập Cơ Bắp",
+ "lines": [
+  {
+   "id": "cothe-ch15-t1-l1",
+   "goc": "ct15.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa sân bóng, Bé Dẻo xoay một vòng. Minh định xoay theo, nhưng cánh tay lại xin nghỉ phép."
+  },
+  {
+   "id": "cothe-ch15-t1-l2",
+   "goc": "ct15.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả tuần Minh chỉ ngồi xem tivi. Hôm nay bạn ấy cầm gậy vung thật mạnh, không khởi động gì cả."
+  },
+  {
+   "id": "cothe-ch15-t1-l3",
+   "goc": "ct15.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ xin giơ tay phát biểu… Ồ, tay tớ mỏi quá, cứ muốn cụp xuống!"
+  },
+  {
+   "id": "cothe-ch15-t1-l4",
+   "goc": "ct15.t1.l4",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Minh ơi, phải khởi động trước chứ! Tớ múa xong vẫn dẻo dai nè!"
+  },
+  {
+   "id": "cothe-ch15-t1-l5",
+   "goc": "ct15.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem cơ bắp tay của Minh nhé! Bé Dẻo đi cùng không?"
+  },
+  {
+   "id": "cothe-ch15-t1-l6",
+   "goc": "ct15.t1.l6",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đi chứ! Tớ muốn biết vì sao tớ dẻo dai thế!"
+  },
+  {
+   "id": "cothe-ch15-t1-c1",
+   "goc": "ct15.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Gậy nặng hơn tớ tưởng!"
+  },
+  {
+   "id": "cothe-ch15-t1-c2",
+   "goc": "ct15.t1.c2",
+   "scene": "s1",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Xoay một vòng, dẻo dai ghê!"
+  },
+  {
+   "id": "cothe-ch15-t1-c3",
+   "goc": "ct15.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sân bóng rộng thênh thang!"
+  },
+  {
+   "id": "cothe-ch15-t2-l1",
+   "goc": "ct15.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả bóng lăn vào sân tập của cơ bắp. Cốm cúi xuống nhặt. Lạ thật, sàn sân cũng nhấc lên theo!"
+  },
+  {
+   "id": "cothe-ch15-t2-l2",
+   "goc": "ct15.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là cơ bắp tay. Cơ thể có hơn sáu trăm cơ, giúp mình chạy, nhảy, cười và nhai."
+  },
+  {
+   "id": "cothe-ch15-t2-l3",
+   "goc": "ct15.t2.l3",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Hơn sáu trăm cơ! Thảo nào tớ múa được nhiều động tác thế!"
+  },
+  {
+   "id": "cothe-ch15-t2-l4",
+   "goc": "ct15.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cơ bắp làm sao cho tay cử động được, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch15-t2-l5",
+   "goc": "ct15.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ co ngắn lại, kéo xương đi theo. Thế là tay cử động được, Sao Ước ạ."
+  },
+  {
+   "id": "cothe-ch15-t2-c1",
+   "goc": "ct15.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ co lại, kéo xương lên!"
+  },
+  {
+   "id": "cothe-ch15-t2-c2",
+   "goc": "ct15.t2.c2",
+   "scene": "s2",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Sáu trăm cơ cùng múa!"
+  },
+  {
+   "id": "cothe-ch15-t2-c3",
+   "goc": "ct15.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phòng tập toàn dây chun hồng."
+  },
+  {
+   "id": "cothe-ch15-t3-l1",
+   "goc": "ct15.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Quả bóng nặng quá! Khi Minh gập tay, ai kéo giúp bạn ấy nhỉ?"
+  },
+  {
+   "id": "cothe-ch15-t3-l2",
+   "goc": "ct15.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ phía trước bắp tay co ngắn và phồng lên. Bé kéo thử xem có nâng được bóng không!"
+  },
+  {
+   "id": "cothe-ch15-t3-l3",
+   "goc": "ct15.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc nghỉ, cơ thả lỏng, mềm ra như sợi dây chun chùng."
+  },
+  {
+   "id": "cothe-ch15-t3-l4",
+   "goc": "ct15.t3.l4",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Co lại, thả lỏng! Lúc múa, cơ của tớ cũng làm thế!"
+  },
+  {
+   "id": "cothe-ch15-t3-l5",
+   "goc": "ct15.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hôm nay cơ tay của Minh mệt lả rồi, vì phải làm việc mạnh đột ngột quá."
+  },
+  {
+   "id": "cothe-ch15-t3-c1",
+   "goc": "ct15.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ co lại, kéo tay gập lên!"
+  },
+  {
+   "id": "cothe-ch15-t3-c2",
+   "goc": "ct15.t3.c2",
+   "scene": "s3",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Gập, duỗi, gập, duỗi!"
+  },
+  {
+   "id": "cothe-ch15-t3-c3",
+   "goc": "ct15.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Co lại rồi thả lỏng!"
+  },
+  {
+   "id": "cothe-ch15-t4-l1",
+   "goc": "ct15.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trước khi chơi, mình khởi động cho cơ ấm lên. Sau khi chơi, nghỉ và uống nước."
+  },
+  {
+   "id": "cothe-ch15-t4-l2",
+   "goc": "ct15.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu nghỉ tay một lúc, uống nước nhé. Rồi khởi động cùng Bé Dẻo!"
+  },
+  {
+   "id": "cothe-ch15-t4-l3",
+   "goc": "ct15.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ xoay cổ tay, xoay vai, vươn người đây. Một, hai, ba…"
+  },
+  {
+   "id": "cothe-ch15-t4-l4",
+   "goc": "ct15.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Những sợi cơ ấm dần lên, co duỗi nhịp nhàng, dẻo hơn hẳn."
+  },
+  {
+   "id": "cothe-ch15-t4-l5",
+   "goc": "ct15.t4.l5",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Đó! Tập đều mỗi ngày, cơ sẽ khoẻ và dẻo dai như tớ!"
+  },
+  {
+   "id": "cothe-ch15-t4-l6",
+   "goc": "ct15.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trái tim cũng là một cơ đấy. Chạy nhảy đều đặn, tim cũng khoẻ theo."
+  },
+  {
+   "id": "cothe-ch15-t4-c1",
+   "goc": "ct15.t4.c1",
+   "scene": "s4",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Quả tạ bông nhẹ tênh!"
+  },
+  {
+   "id": "cothe-ch15-t4-c2",
+   "goc": "ct15.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Xoay vai, vươn người!"
+  },
+  {
+   "id": "cothe-ch15-t4-c3",
+   "goc": "ct15.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ ấm lên rồi!"
+  },
+  {
+   "id": "cothe-ch15-t5-l1",
+   "goc": "ct15.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại trên sân bóng."
+  },
+  {
+   "id": "cothe-ch15-t5-l2",
+   "goc": "ct15.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Dẻo dạy Minh xoay vai, nghiêng người, kiễng chân. Minh làm theo, cười tít mắt."
+  },
+  {
+   "id": "cothe-ch15-t5-l3",
+   "goc": "ct15.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tay tớ đỡ mỏi rồi! Mai tớ khởi động trước rồi mới đánh bóng."
+  },
+  {
+   "id": "cothe-ch15-t5-l4",
+   "goc": "ct15.t5.l4",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Cậu sẽ dẻo dai như tớ cho xem! Mai mình tập tiếp nhé!"
+  },
+  {
+   "id": "cothe-ch15-t5-l5",
+   "goc": "ct15.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đơn xin nghỉ của tay được duyệt! Mai mình khởi động rồi tập từ từ nhé."
+  },
+  {
+   "id": "cothe-ch15-t5-l6",
+   "goc": "ct15.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía quán mì của Bác Tanaka."
+  },
+  {
+   "id": "cothe-ch15-q1-cauHoi",
+   "goc": "ct15.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơ làm gì để tay cử động?"
+  },
+  {
+   "id": "cothe-ch15-q1-khen",
+   "goc": "ct15.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cơ co lại, kéo xương."
+  },
+  {
+   "id": "cothe-ch15-q1-goiY",
+   "goc": "ct15.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như dây chun co lại."
+  },
+  {
+   "id": "cothe-ch15-q1-lc1",
+   "goc": "ct15.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Co lại, kéo xương"
+  },
+  {
+   "id": "cothe-ch15-q1-lc2",
+   "goc": "ct15.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phát sáng"
+  },
+  {
+   "id": "cothe-ch15-q1-lc3",
+   "goc": "ct15.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ say"
+  },
+  {
+   "id": "cothe-ch15-q2-cauHoi",
+   "goc": "ct15.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước khi chơi thể thao, em làm gì?"
+  },
+  {
+   "id": "cothe-ch15-q2-khen",
+   "goc": "ct15.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Khởi động cho cơ ấm lên."
+  },
+  {
+   "id": "cothe-ch15-q2-goiY",
+   "goc": "ct15.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bé Dẻo dạy Minh."
+  },
+  {
+   "id": "cothe-ch15-q2-lc1",
+   "goc": "ct15.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khởi động"
+  },
+  {
+   "id": "cothe-ch15-q2-lc2",
+   "goc": "ct15.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ trưa"
+  },
+  {
+   "id": "cothe-ch15-q2-lc3",
+   "goc": "ct15.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn thật no"
+  },
+  {
+   "id": "cothe-ch15-ket",
+   "goc": "ct15.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơ bắp!"
+  },
+  {
+   "id": "cothe-ch15-t5-c1",
+   "goc": "ct15.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Khởi động xong mới vung gậy!"
+  },
+  {
+   "id": "cothe-ch15-t5-c2",
+   "goc": "ct15.t5.c2",
+   "scene": "s5",
+   "voice": "bedeo",
+   "speaker": "Bé Dẻo",
+   "text": "Dẻo dai, dẻo dai!"
+  },
+  {
+   "id": "cothe-ch15-t5-c3",
+   "goc": "ct15.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng xoay vòng nè!"
+  }
+ ]
+}

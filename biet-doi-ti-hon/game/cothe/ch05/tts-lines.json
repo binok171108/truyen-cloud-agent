@@ -1,0 +1,486 @@
+{
+ "chapter": "cothe-ch05",
+ "title": "Chương 5: Vương Quốc Dạ Dày",
+ "lines": [
+  {
+   "id": "cothe-ch05-t1-l1",
+   "goc": "ct05.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quầy nước siêu thị có tiếng “xì…”. Một lon nước đang thì thầm với Nhím chăng?"
+  },
+  {
+   "id": "cothe-ch05-t1-l2",
+   "goc": "ct05.t1.l2",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Minh ơi, xem này! Nước có ga vị mới, nhà tớ mua cả thùng!"
+  },
+  {
+   "id": "cothe-ch05-t1-l3",
+   "goc": "ct05.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh vừa ăn trưa no căng, lại uống liền ba lon. Rồi bạn ấy chạy nhảy khắp quầy."
+  },
+  {
+   "id": "cothe-ch05-t1-l4",
+   "goc": "ct05.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ợ! Ôi, bụng tớ căng như quả bóng, khó chịu quá!"
+  },
+  {
+   "id": "cothe-ch05-t1-l5",
+   "goc": "ct05.t1.l5",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tại tớ rủ cậu uống nhiều quá. Tớ xin lỗi nhé, Minh."
+  },
+  {
+   "id": "cothe-ch05-t1-l6",
+   "goc": "ct05.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào dạ dày Minh xem nhé! Nhím đi cùng không?"
+  },
+  {
+   "id": "cothe-ch05-t1-l7",
+   "goc": "ct05.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi. Tớ ngồi nghỉ, há miệng đây."
+  },
+  {
+   "id": "cothe-ch05-t1-c1",
+   "goc": "ct05.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Lon nào cũng sủi bọt xèo xèo!"
+  },
+  {
+   "id": "cothe-ch05-t1-c2",
+   "goc": "ct05.t1.c2",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Lần sau tớ chia cho mọi người cùng uống!"
+  },
+  {
+   "id": "cothe-ch05-t1-c3",
+   "goc": "ct05.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Siêu thị nhiều đồ quá!"
+  },
+  {
+   "id": "cothe-ch05-t2-l1",
+   "goc": "ct05.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bộp! Tàu rơi xuống dạ dày đúng lúc cuộc thi ợ hơi sắp bắt đầu. Thí sinh số một là… một đám bọt!"
+  },
+  {
+   "id": "cothe-ch05-t2-l2",
+   "goc": "ct05.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối, tớ vừa chào bức tường. Sao nó cúi chào lại, còn đẩy tớ ra xa nữa?"
+  },
+  {
+   "id": "cothe-ch05-t2-l3",
+   "goc": "ct05.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Dạ dày co bóp để trộn thức ăn, giống cái máy xay sinh tố."
+  },
+  {
+   "id": "cothe-ch05-t2-l4",
+   "goc": "ct05.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Dạ dày còn tiết ra nước dạ dày, rất chua. Nước chua làm thức ăn nhỏ ra, nhuyễn như cháo."
+  },
+  {
+   "id": "cothe-ch05-t2-l5",
+   "goc": "ct05.t2.l5",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Chua thế thì dạ dày có bị đau không, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch05-t2-l6",
+   "goc": "ct05.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không đâu, Nhím! Vách dạ dày có một lớp nhầy che chở, như áo mưa vậy."
+  },
+  {
+   "id": "cothe-ch05-t2-c1",
+   "goc": "ct05.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Co bóp, co bóp, trộn đều thức ăn!"
+  },
+  {
+   "id": "cothe-ch05-t2-c2",
+   "goc": "ct05.t2.c2",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Dạ dày có áo mưa, hay ghê!"
+  },
+  {
+   "id": "cothe-ch05-t2-c3",
+   "goc": "ct05.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bong bóng giữ tàu thật êm."
+  },
+  {
+   "id": "cothe-ch05-t3-l1",
+   "goc": "ct05.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vách túi sắp khép lại mà miếng bánh vẫn nằm chắn đường. Thuyền của Cốm mắc kẹt rồi!"
+  },
+  {
+   "id": "cothe-ch05-t3-l2",
+   "goc": "ct05.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bọt ga làm bụng căng. Giờ bánh lại chắn lối. Mình qua kiểu gì đây?"
+  },
+  {
+   "id": "cothe-ch05-t3-l3",
+   "goc": "ct05.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Kéo giúp tớ một nhịp co bóp nhé! Bánh nhuyễn ra là thuyền lách qua được."
+  },
+  {
+   "id": "cothe-ch05-t3-l4",
+   "goc": "ct05.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ăn no rồi còn chạy nhảy mạnh, dạ dày bị lắc nhiều, nên càng khó chịu."
+  },
+  {
+   "id": "cothe-ch05-t3-l5",
+   "goc": "ct05.t3.l5",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Vậy là do tớ khoe nước, Minh mới uống nhiều. Lần sau tớ sẽ rủ bạn uống nước lọc!"
+  },
+  {
+   "id": "cothe-ch05-t3-l6",
+   "goc": "ct05.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhím biết nhận lỗi, giỏi ghê!"
+  },
+  {
+   "id": "cothe-ch05-t3-c1",
+   "goc": "ct05.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bọt ga to tròn nổi lên!"
+  },
+  {
+   "id": "cothe-ch05-t3-c2",
+   "goc": "ct05.t3.c2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ba lon một lúc là nhiều quá!"
+  },
+  {
+   "id": "cothe-ch05-t3-c3",
+   "goc": "ct05.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ợ! Tớ cũng ợ theo nè, hì hì!"
+  },
+  {
+   "id": "cothe-ch05-t4-l1",
+   "goc": "ct05.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu ngồi nghỉ một lúc nhé. Đừng chạy nhảy ngay."
+  },
+  {
+   "id": "cothe-ch05-t4-l2",
+   "goc": "ct05.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm. Tớ ngồi yên rồi. Giờ tớ khát nước, uống gì đây?"
+  },
+  {
+   "id": "cothe-ch05-t4-l3",
+   "goc": "ct05.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Nhím cùng chọn đồ ăn uống dễ cho bụng đang mệt."
+  },
+  {
+   "id": "cothe-ch05-t4-l4",
+   "goc": "ct05.t4.l4",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Minh ơi, uống từng ngụm nước lọc ấm thôi! Nước có ga để hôm khác."
+  },
+  {
+   "id": "cothe-ch05-t4-l5",
+   "goc": "ct05.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dạ dày co bóp nhẹ nhàng trở lại. Bọt ga nhỏ dần, nhỏ dần."
+  },
+  {
+   "id": "cothe-ch05-t4-l6",
+   "goc": "ct05.t4.l6",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bụng tớ dễ chịu hơn rồi! Cảm ơn Nhím và Cốm nhé!"
+  },
+  {
+   "id": "cothe-ch05-t4-c1",
+   "goc": "ct05.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháo, chuối, cơm mềm, nước lọc!"
+  },
+  {
+   "id": "cothe-ch05-t4-c2",
+   "goc": "ct05.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ ngồi nghỉ ngoan rồi đây!"
+  },
+  {
+   "id": "cothe-ch05-t4-c3",
+   "goc": "ct05.t4.c3",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Nước lọc ấm là tốt nhất!"
+  },
+  {
+   "id": "cothe-ch05-t5-l1",
+   "goc": "ct05.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thấy no rồi thì dừng ăn nhé. Ăn xong nghỉ một chút rồi hãy chạy chơi."
+  },
+  {
+   "id": "cothe-ch05-t5-l2",
+   "goc": "ct05.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ hiểu rồi! Dạ dày cũng cần nghỉ để làm việc."
+  },
+  {
+   "id": "cothe-ch05-t5-l3",
+   "goc": "ct05.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu vừa cập bến, một tiếng ợ nho nhỏ vọng ra. Hóa ra thí sinh số một vẫn còn ở đây!"
+  },
+  {
+   "id": "cothe-ch05-t5-l4",
+   "goc": "ct05.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa Siêu thị."
+  },
+  {
+   "id": "cothe-ch05-t5-l5",
+   "goc": "ct05.t5.l5",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ hết đau bụng rồi! Nhím ơi, mình đi mua chuối nhé!"
+  },
+  {
+   "id": "cothe-ch05-t5-l6",
+   "goc": "ct05.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hôm nay lon nước kêu xì, Minh kêu ợ. Mai cho nước lọc lên sân khấu nhé!"
+  },
+  {
+   "id": "cothe-ch05-t5-l7",
+   "goc": "ct05.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt về phía trường học."
+  },
+  {
+   "id": "cothe-ch05-q1-cauHoi",
+   "goc": "ct05.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dạ dày làm gì với thức ăn?"
+  },
+  {
+   "id": "cothe-ch05-q1-khen",
+   "goc": "ct05.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Dạ dày co bóp, trộn đều."
+  },
+  {
+   "id": "cothe-ch05-q1-goiY",
+   "goc": "ct05.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giống cái máy xay sinh tố."
+  },
+  {
+   "id": "cothe-ch05-q1-lc1",
+   "goc": "ct05.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Co bóp, trộn đều"
+  },
+  {
+   "id": "cothe-ch05-q1-lc2",
+   "goc": "ct05.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đóng băng lại"
+  },
+  {
+   "id": "cothe-ch05-q1-lc3",
+   "goc": "ct05.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thổi bay đi"
+  },
+  {
+   "id": "cothe-ch05-q2-cauHoi",
+   "goc": "ct05.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao dạ dày không bị đau?"
+  },
+  {
+   "id": "cothe-ch05-q2-khen",
+   "goc": "ct05.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Lớp nhầy che chở dạ dày."
+  },
+  {
+   "id": "cothe-ch05-q2-goiY",
+   "goc": "ct05.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như chiếc áo mưa."
+  },
+  {
+   "id": "cothe-ch05-q2-lc1",
+   "goc": "ct05.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có lớp nhầy"
+  },
+  {
+   "id": "cothe-ch05-q2-lc2",
+   "goc": "ct05.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có lông mềm"
+  },
+  {
+   "id": "cothe-ch05-q2-lc3",
+   "goc": "ct05.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có răng"
+  },
+  {
+   "id": "cothe-ch05-ket",
+   "goc": "ct05.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dạ dày!"
+  },
+  {
+   "id": "cothe-ch05-t5-c1",
+   "goc": "ct05.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Dạ dày làm việc nhẹ nhàng rồi!"
+  },
+  {
+   "id": "cothe-ch05-t5-c2",
+   "goc": "ct05.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hết một giờ rồi!"
+  },
+  {
+   "id": "cothe-ch05-t5-c3",
+   "goc": "ct05.t5.c3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ sẽ không khoe nữa đâu!"
+  }
+ ]
+}

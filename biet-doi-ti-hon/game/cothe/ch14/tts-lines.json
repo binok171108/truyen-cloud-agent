@@ -1,0 +1,454 @@
+{
+ "chapter": "cothe-ch14",
+ "title": "Chương 14: Rừng Xương",
+ "lines": [
+  {
+   "id": "cothe-ch14-t1-l1",
+   "goc": "ct14.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên đồng hoa, Én rủ Minh thi nhảy. Minh hỏi có môn nào thi nằm dài không."
+  },
+  {
+   "id": "cothe-ch14-t1-l2",
+   "goc": "ct14.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Minh ơi, ra nhảy dây với tụi tớ đi! Nắng sớm dễ chịu lắm!"
+  },
+  {
+   "id": "cothe-ch14-t1-l3",
+   "goc": "ct14.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ chỉ thích nằm xem phim thôi. Mà sao tớ mãi không cao lên nhỉ?"
+  },
+  {
+   "id": "cothe-ch14-t1-l4",
+   "goc": "ct14.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ cũng chẳng thích uống sữa nữa."
+  },
+  {
+   "id": "cothe-ch14-t1-l5",
+   "goc": "ct14.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem xương của Minh nhé! Én đi cùng không?"
+  },
+  {
+   "id": "cothe-ch14-t1-l6",
+   "goc": "ct14.t1.l6",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Có chứ! Tớ muốn xem bên trong cơ thể nhảy dây thế nào!"
+  },
+  {
+   "id": "cothe-ch14-t1-c1",
+   "goc": "ct14.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nắng sớm ấm áp ghê!"
+  },
+  {
+   "id": "cothe-ch14-t1-c2",
+   "goc": "ct14.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ muốn cao như Bắp!"
+  },
+  {
+   "id": "cothe-ch14-t1-c3",
+   "goc": "ct14.t1.c3",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhảy dây một, hai, ba!"
+  },
+  {
+   "id": "cothe-ch14-t2-l1",
+   "goc": "ct14.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đường cụt! Một chiếc xương bắc qua khe sâu. Sao Ước nhận thử cầu trước, rồi nhớ ra mình biết bay."
+  },
+  {
+   "id": "cothe-ch14-t2-l2",
+   "goc": "ct14.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bé kiểm tra hai đầu cầu giúp Cốm nhé! Xương nâng đỡ cơ thể như khung nhà đỡ mái."
+  },
+  {
+   "id": "cothe-ch14-t2-l3",
+   "goc": "ct14.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ thể mình có hơn hai trăm chiếc xương, to nhỏ đủ cỡ."
+  },
+  {
+   "id": "cothe-ch14-t2-l4",
+   "goc": "ct14.t2.l4",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhiều xương thế! Chiếc nào cũng cứng cáp ghê!"
+  },
+  {
+   "id": "cothe-ch14-t2-l5",
+   "goc": "ct14.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xương còn làm gì nữa không, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch14-t2-c1",
+   "goc": "ct14.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bộ khung giúp mình đứng thẳng!"
+  },
+  {
+   "id": "cothe-ch14-t2-c2",
+   "goc": "ct14.t2.c2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Xương của tớ nhiều ghê!"
+  },
+  {
+   "id": "cothe-ch14-t2-c3",
+   "goc": "ct14.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xương ơi, cậu cứng thật đấy!"
+  },
+  {
+   "id": "cothe-ch14-t3-l1",
+   "goc": "ct14.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có một chiếc mũ mà Minh đội cả lúc ngủ. Đố cậu là gì? Xương sọ đấy, nó che chở cho não!"
+  },
+  {
+   "id": "cothe-ch14-t3-l2",
+   "goc": "ct14.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Xương sườn là chiếc lồng chắn, bảo vệ tim và phổi."
+  },
+  {
+   "id": "cothe-ch14-t3-l3",
+   "goc": "ct14.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy lúc ngã, xương sọ che não, xương sườn che tim và phổi, đúng không Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch14-t3-l4",
+   "goc": "ct14.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi! Vì thế đạp xe phải đội mũ bảo hiểm, che thêm cho đầu."
+  },
+  {
+   "id": "cothe-ch14-t3-l5",
+   "goc": "ct14.t3.l5",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bộ khung vừa giữ dáng, vừa che chở. Xương giỏi ghê!"
+  },
+  {
+   "id": "cothe-ch14-t3-c1",
+   "goc": "ct14.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Xương sọ là mũ cứng bảo vệ não!"
+  },
+  {
+   "id": "cothe-ch14-t3-c2",
+   "goc": "ct14.t3.c2",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Xương giữ dáng và che chở!"
+  },
+  {
+   "id": "cothe-ch14-t3-c3",
+   "goc": "ct14.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lồng xương sườn chắc ghê!"
+  },
+  {
+   "id": "cothe-ch14-t4-l1",
+   "goc": "ct14.t4.l1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Lịch Nhỏ ơi, làm sao để xương Minh chắc khoẻ?"
+  },
+  {
+   "id": "cothe-ch14-t4-l2",
+   "goc": "ct14.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Xương cần canxi, chất làm xương cứng. Canxi có trong sữa, sữa chua, đậu phụ và cá nhỏ ăn cả xương."
+  },
+  {
+   "id": "cothe-ch14-t4-l3",
+   "goc": "ct14.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chơi dưới nắng sớm và chạy nhảy cũng giúp xương chắc hơn."
+  },
+  {
+   "id": "cothe-ch14-t4-l4",
+   "goc": "ct14.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu uống sữa hoặc ăn sữa chua mỗi ngày nhé! Rồi ra nắng sớm nhảy dây với Én."
+  },
+  {
+   "id": "cothe-ch14-t4-l5",
+   "goc": "ct14.t4.l5",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ thích sữa chua hơn sữa. Tớ ra nhảy dây ngay đây!"
+  },
+  {
+   "id": "cothe-ch14-t4-l6",
+   "goc": "ct14.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ngủ đủ giấc nữa nhé! Lúc ngủ, cơ thể lớn lên nhiều lắm!"
+  },
+  {
+   "id": "cothe-ch14-t4-c1",
+   "goc": "ct14.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sữa, sữa chua, đậu phụ, cá nhỏ!"
+  },
+  {
+   "id": "cothe-ch14-t4-c2",
+   "goc": "ct14.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Sữa chua ngon tuyệt!"
+  },
+  {
+   "id": "cothe-ch14-t4-c3",
+   "goc": "ct14.t4.c3",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhảy dây giúp xương chắc!"
+  },
+  {
+   "id": "cothe-ch14-t5-l1",
+   "goc": "ct14.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại giữa đồng hoa."
+  },
+  {
+   "id": "cothe-ch14-t5-l2",
+   "goc": "ct14.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh cầm dây, nhảy cùng Én dưới nắng sớm. Một, hai, ba, bốn…"
+  },
+  {
+   "id": "cothe-ch14-t5-l3",
+   "goc": "ct14.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Vui quá! Từ mai sáng nào tớ cũng ra đây nhảy dây!"
+  },
+  {
+   "id": "cothe-ch14-t5-l4",
+   "goc": "ct14.t5.l4",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ chờ cậu nhé! Mang theo hộp sữa chua nữa!"
+  },
+  {
+   "id": "cothe-ch14-t5-l5",
+   "goc": "ct14.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xương thích vận động. Huy chương nằm dài xin để dành cho… giờ ngủ!"
+  },
+  {
+   "id": "cothe-ch14-t5-l6",
+   "goc": "ct14.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía sân bóng chày."
+  },
+  {
+   "id": "cothe-ch14-q1-cauHoi",
+   "goc": "ct14.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xương sọ bảo vệ gì?"
+  },
+  {
+   "id": "cothe-ch14-q1-khen",
+   "goc": "ct14.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Xương sọ bảo vệ não."
+  },
+  {
+   "id": "cothe-ch14-q1-goiY",
+   "goc": "ct14.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như chiếc mũ cứng."
+  },
+  {
+   "id": "cothe-ch14-q1-lc1",
+   "goc": "ct14.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Não"
+  },
+  {
+   "id": "cothe-ch14-q1-lc2",
+   "goc": "ct14.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bàn chân"
+  },
+  {
+   "id": "cothe-ch14-q1-lc3",
+   "goc": "ct14.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đầu gối"
+  },
+  {
+   "id": "cothe-ch14-q2-cauHoi",
+   "goc": "ct14.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xương cần gì để chắc khoẻ?"
+  },
+  {
+   "id": "cothe-ch14-q2-khen",
+   "goc": "ct14.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Xương thích sữa và vận động."
+  },
+  {
+   "id": "cothe-ch14-q2-goiY",
+   "goc": "ct14.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch14-q2-lc1",
+   "goc": "ct14.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sữa, nắng, vận động"
+  },
+  {
+   "id": "cothe-ch14-q2-lc2",
+   "goc": "ct14.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo và bim bim"
+  },
+  {
+   "id": "cothe-ch14-q2-lc3",
+   "goc": "ct14.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nằm cả ngày"
+  },
+  {
+   "id": "cothe-ch14-ket",
+   "goc": "ct14.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bộ xương!"
+  },
+  {
+   "id": "cothe-ch14-t5-c1",
+   "goc": "ct14.t5.c1",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nắng sớm giúp xương khoẻ!"
+  },
+  {
+   "id": "cothe-ch14-t5-c2",
+   "goc": "ct14.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Một, hai, ba, nhảy!"
+  },
+  {
+   "id": "cothe-ch14-t5-c3",
+   "goc": "ct14.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ nhảy cùng các cậu!"
+  }
+ ]
+}

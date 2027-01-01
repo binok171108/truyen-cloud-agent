@@ -1,0 +1,454 @@
+{
+ "chapter": "cothe-ch25",
+ "title": "Chương 25: Bữa Ăn Cầu Vồng",
+ "lines": [
+  {
+   "id": "cothe-ch25-t1-l1",
+   "goc": "ct25.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe đồ ăn của Kem có một ô trống. Một vị khách thà để nó trống còn hơn mời rau vào."
+  },
+  {
+   "id": "cothe-ch25-t1-l2",
+   "goc": "ct25.t1.l2",
+   "scene": "s1",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Ngon quá đi! Chào Cốm! Hôm nay tớ bày đủ món cho cả nhóm nè!"
+  },
+  {
+   "id": "cothe-ch25-t1-l3",
+   "goc": "ct25.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đĩa Minh có cơm, xúc xích và lạc. Ô trên cùng vẫn trống."
+  },
+  {
+   "id": "cothe-ch25-t1-l4",
+   "goc": "ct25.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đã lấy cơm, xúc xích với lạc rồi. Rau… để lần sau được không?"
+  },
+  {
+   "id": "cothe-ch25-t1-l5",
+   "goc": "ct25.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem món ăn đi đâu trong người Minh nhé! Kem đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch25-t1-l6",
+   "goc": "ct25.t1.l6",
+   "scene": "s1",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Đi chứ! Tớ muốn biết món nào giúp các bạn khoẻ!"
+  },
+  {
+   "id": "cothe-ch25-t1-c1",
+   "goc": "ct25.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cơm, xúc xích, lạc. Thiếu món gì nhỉ?"
+  },
+  {
+   "id": "cothe-ch25-t1-c2",
+   "goc": "ct25.t1.c2",
+   "scene": "s1",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Ngon quá đi!"
+  },
+  {
+   "id": "cothe-ch25-t1-c3",
+   "goc": "ct25.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xe đồ ăn thơm phức!"
+  },
+  {
+   "id": "cothe-ch25-t2-l1",
+   "goc": "ct25.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe thức ăn vừa đỗ ở bến ruột non thì một mầm rau nhảy xuống. Hóa ra chiếc đĩa của Minh đi tìm món còn thiếu!"
+  },
+  {
+   "id": "cothe-ch25-t2-l2",
+   "goc": "ct25.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruột non đang hấp thu chất bổ. Mầm rau hỏi Cốm liệu trên đĩa còn chỗ cho mình không."
+  },
+  {
+   "id": "cothe-ch25-t2-l3",
+   "goc": "ct25.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thức ăn có bốn nhóm chất. Mỗi nhóm làm một việc riêng cho cơ thể."
+  },
+  {
+   "id": "cothe-ch25-t2-l4",
+   "goc": "ct25.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bột đường trong cơm, bánh mì như xăng cho xe chạy. Đạm trong thịt, cá, trứng, đậu như gạch xây nhà."
+  },
+  {
+   "id": "cothe-ch25-t2-l5",
+   "goc": "ct25.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn chất béo thì sao hả Lịch Nhỏ? Chất béo có xấu không?"
+  },
+  {
+   "id": "cothe-ch25-t2-l6",
+   "goc": "ct25.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không xấu đâu, Sao Ước. Dầu, lạc cho mình chất béo, nhưng chỉ cần một ít thôi."
+  },
+  {
+   "id": "cothe-ch25-t2-c1",
+   "goc": "ct25.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bốn nhóm, bốn việc riêng!"
+  },
+  {
+   "id": "cothe-ch25-t2-c2",
+   "goc": "ct25.t2.c2",
+   "scene": "s2",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Món nào tớ cũng mê!"
+  },
+  {
+   "id": "cothe-ch25-t2-c3",
+   "goc": "ct25.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ruột non đang hút chất bổ."
+  },
+  {
+   "id": "cothe-ch25-t3-l1",
+   "goc": "ct25.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cùng đếm nhé! Bốn ô, ba ô có món. Ô trống nằm trên, dưới hay bên cạnh?"
+  },
+  {
+   "id": "cothe-ch25-t3-l2",
+   "goc": "ct25.t3.l2",
+   "scene": "s3",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Ơ, ô này trống trơn kìa! Thiếu món gì vậy Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch25-t3-l3",
+   "goc": "ct25.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ô vitamin và khoáng đó, Kem. Rau và trái cây mang chúng tới, như những thợ sửa nhỏ."
+  },
+  {
+   "id": "cothe-ch25-t3-l4",
+   "goc": "ct25.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thợ sửa giúp cơ thể khoẻ mạnh. Rau quả càng nhiều màu, thợ sửa càng nhiều loại."
+  },
+  {
+   "id": "cothe-ch25-t3-l5",
+   "goc": "ct25.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cà rốt cam, cà chua đỏ, rau cải xanh, bắp vàng… Giống cầu vồng ghê!"
+  },
+  {
+   "id": "cothe-ch25-t3-c1",
+   "goc": "ct25.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ô này trống trơn!"
+  },
+  {
+   "id": "cothe-ch25-t3-c2",
+   "goc": "ct25.t3.c2",
+   "scene": "s3",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Rau quả là thợ sửa!"
+  },
+  {
+   "id": "cothe-ch25-t3-c3",
+   "goc": "ct25.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cầu vồng ăn được!"
+  },
+  {
+   "id": "cothe-ch25-t4-l1",
+   "goc": "ct25.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, ô trên cùng còn trống. Cậu chọn món nào cho ô ấy?"
+  },
+  {
+   "id": "cothe-ch25-t4-l2",
+   "goc": "ct25.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ mời rau xanh với cà chua đỏ. Hai bạn ngồi chung ô trên cùng nhé!"
+  },
+  {
+   "id": "cothe-ch25-t4-l3",
+   "goc": "ct25.t4.l3",
+   "scene": "s4",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Chỗ ấy vừa khít luôn! Hết bữa mình ăn thêm trái cây nhé."
+  },
+  {
+   "id": "cothe-ch25-t4-l4",
+   "goc": "ct25.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh đếm lại. Một, hai, ba, bốn. Lần này chẳng còn ô nào trống!"
+  },
+  {
+   "id": "cothe-ch25-t4-l5",
+   "goc": "ct25.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đĩa đủ bốn nhóm, nhiều màu rau quả, là đĩa cầu vồng đó, Minh!"
+  },
+  {
+   "id": "cothe-ch25-t4-c1",
+   "goc": "ct25.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mời rau vào ô trên cùng nhé!"
+  },
+  {
+   "id": "cothe-ch25-t4-c2",
+   "goc": "ct25.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Rau xanh giòn rụm!"
+  },
+  {
+   "id": "cothe-ch25-t4-c3",
+   "goc": "ct25.t4.c3",
+   "scene": "s4",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Tớ thích cà chua đỏ!"
+  },
+  {
+   "id": "cothe-ch25-t5-l1",
+   "goc": "ct25.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra khỏi người Minh."
+  },
+  {
+   "id": "cothe-ch25-t5-l2",
+   "goc": "ct25.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tàu đáp xuống bãi cỏ rộng. Lịch Nhỏ chiếu đầu cam, cả đội to trở lại cạnh xe đồ ăn."
+  },
+  {
+   "id": "cothe-ch25-t5-l3",
+   "goc": "ct25.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, rau cải cũng ngon ghê! Từ nay tớ ăn đủ màu mỗi bữa."
+  },
+  {
+   "id": "cothe-ch25-t5-l4",
+   "goc": "ct25.t5.l4",
+   "scene": "s5",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Ngon quá đi! Mai tớ làm kem trái cây cầu vồng cho cả nhóm nhé!"
+  },
+  {
+   "id": "cothe-ch25-t5-l5",
+   "goc": "ct25.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ô trống tìm được bạn rồi! Đủ bốn nhóm chất, chẳng cần để dành chỗ cho… không khí."
+  },
+  {
+   "id": "cothe-ch25-t5-l6",
+   "goc": "ct25.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Bong Bóng."
+  },
+  {
+   "id": "cothe-ch25-q1-cauHoi",
+   "goc": "ct25.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rau quả cho mình chất gì?"
+  },
+  {
+   "id": "cothe-ch25-q1-khen",
+   "goc": "ct25.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Rau quả nhiều vitamin."
+  },
+  {
+   "id": "cothe-ch25-q1-goiY",
+   "goc": "ct25.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Những thợ sửa nhỏ."
+  },
+  {
+   "id": "cothe-ch25-q1-lc1",
+   "goc": "ct25.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vitamin"
+  },
+  {
+   "id": "cothe-ch25-q1-lc2",
+   "goc": "ct25.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ có nước"
+  },
+  {
+   "id": "cothe-ch25-q1-lc3",
+   "goc": "ct25.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đường"
+  },
+  {
+   "id": "cothe-ch25-q2-cauHoi",
+   "goc": "ct25.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đĩa cầu vồng là đĩa thế nào?"
+  },
+  {
+   "id": "cothe-ch25-q2-khen",
+   "goc": "ct25.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Mỗi màu một vitamin."
+  },
+  {
+   "id": "cothe-ch25-q2-goiY",
+   "goc": "ct25.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cà rốt cam, cà chua đỏ…"
+  },
+  {
+   "id": "cothe-ch25-q2-lc1",
+   "goc": "ct25.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều màu rau quả"
+  },
+  {
+   "id": "cothe-ch25-q2-lc2",
+   "goc": "ct25.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ một màu"
+  },
+  {
+   "id": "cothe-ch25-q2-lc3",
+   "goc": "ct25.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Toàn kẹo ngọt"
+  },
+  {
+   "id": "cothe-ch25-ket",
+   "goc": "ct25.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kho năng lượng!"
+  },
+  {
+   "id": "cothe-ch25-t5-c1",
+   "goc": "ct25.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đĩa của tớ đủ màu!"
+  },
+  {
+   "id": "cothe-ch25-t5-c2",
+   "goc": "ct25.t5.c2",
+   "scene": "s5",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Kem trái cây nhé!"
+  },
+  {
+   "id": "cothe-ch25-t5-c3",
+   "goc": "ct25.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ăn đủ chất, khoẻ re!"
+  }
+ ]
+}

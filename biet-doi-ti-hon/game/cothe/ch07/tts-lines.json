@@ -1,0 +1,486 @@
+{
+ "chapter": "cothe-ch07",
+ "title": "Chương 7: Nhà Máy Ruột Già",
+ "lines": [
+  {
+   "id": "cothe-ch07-t1-l1",
+   "goc": "ct07.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở trang trại, Ngô có một bí quyết giúp chuyến tàu trong bụng bớt kẹt đường."
+  },
+  {
+   "id": "cothe-ch07-t1-l2",
+   "goc": "ct07.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngô đang nhổ củ khoai lang. Minh ngồi bệt bên bờ ruộng, mặt nhăn nhó."
+  },
+  {
+   "id": "cothe-ch07-t1-l3",
+   "goc": "ct07.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, hai hôm rồi tớ chưa đi vệ sinh được. Bụng tớ nặng trĩu."
+  },
+  {
+   "id": "cothe-ch07-t1-l4",
+   "goc": "ct07.t1.l4",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Rau! Ngon lắm! Ăn đi!"
+  },
+  {
+   "id": "cothe-ch07-t1-l5",
+   "goc": "ct07.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ không thích rau lắm, Ngô ạ. Tớ cũng quên uống nước nữa."
+  },
+  {
+   "id": "cothe-ch07-t1-l6",
+   "goc": "ct07.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem nhé! Ngô đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch07-t1-l7",
+   "goc": "ct07.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi. Tớ ngáp một cái đây. Oáp…"
+  },
+  {
+   "id": "cothe-ch07-t1-c1",
+   "goc": "ct07.t1.c1",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Rau cải! Khoai lang! Ngon!"
+  },
+  {
+   "id": "cothe-ch07-t1-c2",
+   "goc": "ct07.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Bụng tớ nặng như cục đá."
+  },
+  {
+   "id": "cothe-ch07-t1-c3",
+   "goc": "ct07.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ruộng rau xanh mướt!"
+  },
+  {
+   "id": "cothe-ch07-t2-l1",
+   "goc": "ct07.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rầm rập… khựng! Một đoàn tàu nâu đỗ chắn ngang ruột già. Ngô ghé sát tìm bác lái tàu."
+  },
+  {
+   "id": "cothe-ch07-t2-l2",
+   "goc": "ct07.t2.l2",
+   "scene": "s2",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! Đây là nhà máy ruột già. Họ hàng nhà tớ sống ở đây đông lắm!"
+  },
+  {
+   "id": "cothe-ch07-t2-l3",
+   "goc": "ct07.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ruột già hút bớt nước từ phần thức ăn còn lại. Hứng giọt nước kẻo ướt vé tàu nào!"
+  },
+  {
+   "id": "cothe-ch07-t2-l4",
+   "goc": "ct07.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thế phần còn lại sẽ đi đâu nhỉ? Có đón tàu về nhà không?"
+  },
+  {
+   "id": "cothe-ch07-t2-l5",
+   "goc": "ct07.t2.l5",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Tàu! Tàu đi chậm!"
+  },
+  {
+   "id": "cothe-ch07-t2-c1",
+   "goc": "ct07.t2.c1",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Vé đi tàu đâu nhỉ?"
+  },
+  {
+   "id": "cothe-ch07-t2-c2",
+   "goc": "ct07.t2.c2",
+   "scene": "s2",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Nhà máy này của họ hàng tớ!"
+  },
+  {
+   "id": "cothe-ch07-t2-c3",
+   "goc": "ct07.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ruột già to hơn ruột non."
+  },
+  {
+   "id": "cothe-ch07-t3-l1",
+   "goc": "ct07.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Còi tàu kêu “tu tu” mà bánh chẳng lăn. Mấy toa phân khô cứng mắc vào nhau rồi."
+  },
+  {
+   "id": "cothe-ch07-t3-l2",
+   "goc": "ct07.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, sao đoàn tàu bị kẹt vậy?"
+  },
+  {
+   "id": "cothe-ch07-t3-l3",
+   "goc": "ct07.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vì Minh uống ít nước, lại ăn ít rau. Toa tàu khô và cứng, nên khó đi."
+  },
+  {
+   "id": "cothe-ch07-t3-l4",
+   "goc": "ct07.t3.l4",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Tớ cũng đói lắm! Tớ thích ăn chất xơ trong rau mà Minh không ăn."
+  },
+  {
+   "id": "cothe-ch07-t3-l5",
+   "goc": "ct07.t3.l5",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Rau! Cần rau!"
+  },
+  {
+   "id": "cothe-ch07-t3-l6",
+   "goc": "ct07.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ngô nói đúng rồi! Mình gọi Minh thôi!"
+  },
+  {
+   "id": "cothe-ch07-t3-c1",
+   "goc": "ct07.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Toa khô quá nên bị kẹt."
+  },
+  {
+   "id": "cothe-ch07-t3-c2",
+   "goc": "ct07.t3.c2",
+   "scene": "s3",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Bụng tớ đói meo rồi!"
+  },
+  {
+   "id": "cothe-ch07-t3-c3",
+   "goc": "ct07.t3.c3",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Rau! Rau!"
+  },
+  {
+   "id": "cothe-ch07-t4-l1",
+   "goc": "ct07.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu uống một cốc nước to, rồi ăn rau và khoai lang với Ngô nhé!"
+  },
+  {
+   "id": "cothe-ch07-t4-l2",
+   "goc": "ct07.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ uống nước đây. Ơ, khoai lang luộc ngọt ghê!"
+  },
+  {
+   "id": "cothe-ch07-t4-l3",
+   "goc": "ct07.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một mầm rau nhỏ hiện lên. Cốm tưởng tượng chất xơ trong rau như chiếc chổi mềm."
+  },
+  {
+   "id": "cothe-ch07-t4-l4",
+   "goc": "ct07.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là chất xơ trong rau và khoai. Chất xơ với nước làm toa tàu mềm ra, đi dễ hơn."
+  },
+  {
+   "id": "cothe-ch07-t4-l5",
+   "goc": "ct07.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mãi sau, đoàn tàu mới nhúc nhích. Đến lượt toa cuối nhúc nhích thì cả đội reo to!"
+  },
+  {
+   "id": "cothe-ch07-t4-l6",
+   "goc": "ct07.t4.l6",
+   "scene": "s4",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Hí hí! No rồi! Giờ tớ làm việc chăm chỉ đây!"
+  },
+  {
+   "id": "cothe-ch07-t4-l7",
+   "goc": "ct07.t4.l7",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Tàu chạy rồi! Hoan hô!"
+  },
+  {
+   "id": "cothe-ch07-t4-c1",
+   "goc": "ct07.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chổi chất xơ quét nhẹ nhàng!"
+  },
+  {
+   "id": "cothe-ch07-t4-c2",
+   "goc": "ct07.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ uống hết cốc nước rồi!"
+  },
+  {
+   "id": "cothe-ch07-t4-c3",
+   "goc": "ct07.t4.c3",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Hoan hô! Hoan hô!"
+  },
+  {
+   "id": "cothe-ch07-t5-l1",
+   "goc": "ct07.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mỗi ngày nhớ uống đủ nước, ăn rau và trái cây. Muốn đi vệ sinh thì đi ngay, đừng nhịn."
+  },
+  {
+   "id": "cothe-ch07-t5-l2",
+   "goc": "ct07.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ nhớ rồi! Nước và rau là bạn của ruột già."
+  },
+  {
+   "id": "cothe-ch07-t5-l3",
+   "goc": "ct07.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe tiếng còi “tu tu” từ bụng, Minh đứng dậy. Lần này bạn biết ngay phải đến ga nào."
+  },
+  {
+   "id": "cothe-ch07-t5-l4",
+   "goc": "ct07.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh vào nhà vệ sinh. Ngô ở ngoài chờ, miệng huýt sáo bắt chước tiếng tàu."
+  },
+  {
+   "id": "cothe-ch07-t5-l5",
+   "goc": "ct07.t5.l5",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nhẹ cả bụng rồi! Cảm ơn Ngô! Mai tớ lại sang ăn khoai lang nhé!"
+  },
+  {
+   "id": "cothe-ch07-t5-l6",
+   "goc": "ct07.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mời rau lên tàu, cho nước đi cùng! Nhớ đi vệ sinh khi buồn nhé."
+  },
+  {
+   "id": "cothe-ch07-t5-l7",
+   "goc": "ct07.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt lên thang máy Nhà Gió."
+  },
+  {
+   "id": "cothe-ch07-q1-cauHoi",
+   "goc": "ct07.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruột già hút gì?"
+  },
+  {
+   "id": "cothe-ch07-q1-khen",
+   "goc": "ct07.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ruột già hút bớt nước."
+  },
+  {
+   "id": "cothe-ch07-q1-goiY",
+   "goc": "ct07.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hút từ phần thức ăn còn thừa."
+  },
+  {
+   "id": "cothe-ch07-q1-lc1",
+   "goc": "ct07.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước"
+  },
+  {
+   "id": "cothe-ch07-q1-lc2",
+   "goc": "ct07.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không khí"
+  },
+  {
+   "id": "cothe-ch07-q1-lc3",
+   "goc": "ct07.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ánh sáng"
+  },
+  {
+   "id": "cothe-ch07-q2-cauHoi",
+   "goc": "ct07.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn đi vệ sinh dễ, em làm gì?"
+  },
+  {
+   "id": "cothe-ch07-q2-khen",
+   "goc": "ct07.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nước và rau giúp ruột già."
+  },
+  {
+   "id": "cothe-ch07-q2-goiY",
+   "goc": "ct07.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chổi chất xơ cần thêm nước."
+  },
+  {
+   "id": "cothe-ch07-q2-lc1",
+   "goc": "ct07.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Uống nước, ăn rau"
+  },
+  {
+   "id": "cothe-ch07-q2-lc2",
+   "goc": "ct07.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhịn đi vệ sinh"
+  },
+  {
+   "id": "cothe-ch07-q2-lc3",
+   "goc": "ct07.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn nhiều kẹo"
+  },
+  {
+   "id": "cothe-ch07-ket",
+   "goc": "ct07.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruột già!"
+  },
+  {
+   "id": "cothe-ch07-t5-c1",
+   "goc": "ct07.t5.c1",
+   "scene": "s5",
+   "voice": "loikhuan",
+   "speaker": "Bé Lợi Khuẩn",
+   "text": "Họ hàng tớ cảm ơn cậu đó!"
+  },
+  {
+   "id": "cothe-ch07-t5-c2",
+   "goc": "ct07.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hết giờ rồi!"
+  },
+  {
+   "id": "cothe-ch07-t5-c3",
+   "goc": "ct07.t5.c3",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Mai! Khoai lang!"
+  }
+ ]
+}

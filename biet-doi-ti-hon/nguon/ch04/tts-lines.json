@@ -1,0 +1,486 @@
+{
+ "chapter": "cothe-ch04",
+ "title": "Chương 4: Đường Trượt Thực Quản",
+ "lines": [
+  {
+   "id": "cothe-ch04-t1-l1",
+   "goc": "ct04.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở công viên, Minh đố Mây bánh mì sợ con gì nhất. Mây chưa kịp đoán thì…"
+  },
+  {
+   "id": "cothe-ch04-t1-l2",
+   "goc": "ct04.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh vừa nhai bánh mì vừa kể chuyện cười. Bạn ấy cười to quá, rồi ho sặc sụa."
+  },
+  {
+   "id": "cothe-ch04-t1-l3",
+   "goc": "ct04.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Minh ơi, cậu có sao không? Cậu ho mạnh ra nào!"
+  },
+  {
+   "id": "cothe-ch04-t1-l4",
+   "goc": "ct04.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Khụ khụ… tớ ổn rồi, Mây. Miếng bánh đi lạc đường!"
+  },
+  {
+   "id": "cothe-ch04-t1-l5",
+   "goc": "ct04.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi lạc đường là sao nhỉ? Lịch Nhỏ ơi, mình vào xem cổ họng Minh nhé!"
+  },
+  {
+   "id": "cothe-ch04-t1-l6",
+   "goc": "ct04.t1.l6",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cho tớ đi cùng với! Tớ muốn ghi lại để nhắc Minh."
+  },
+  {
+   "id": "cothe-ch04-t1-l7",
+   "goc": "ct04.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi. Tớ há miệng đây!"
+  },
+  {
+   "id": "cothe-ch04-t1-c1",
+   "goc": "ct04.t1.c1",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đừng vừa nhai vừa đố nhé!"
+  },
+  {
+   "id": "cothe-ch04-t1-c2",
+   "goc": "ct04.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lần sau tớ nuốt xong mới cười!"
+  },
+  {
+   "id": "cothe-ch04-t1-c3",
+   "goc": "ct04.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ăn dã ngoại vui quá!"
+  },
+  {
+   "id": "cothe-ch04-t2-l1",
+   "goc": "ct04.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một mẩu bánh lăn tới ngã ba. Hai lối đều rộng, mà trên bánh chẳng ghi địa chỉ!"
+  },
+  {
+   "id": "cothe-ch04-t2-l2",
+   "goc": "ct04.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cửa phía trước là ống thở, dẫn xuống phổi. Cửa phía sau là thực quản, dẫn xuống dạ dày."
+  },
+  {
+   "id": "cothe-ch04-t2-l3",
+   "goc": "ct04.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai cửa sát nhau thế này, lỡ miếng ăn đi nhầm thì sao?"
+  },
+  {
+   "id": "cothe-ch04-t2-l4",
+   "goc": "ct04.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đã có người gác cửa rồi! Đó là nắp thanh quản, như một chiếc nắp lá."
+  },
+  {
+   "id": "cothe-ch04-t2-l5",
+   "goc": "ct04.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc mình nuốt, nắp đóng ống thở lại. Miếng ăn trượt sang thực quản."
+  },
+  {
+   "id": "cothe-ch04-t2-l6",
+   "goc": "ct04.t2.l6",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi lại nhé: nuốt thì nắp đóng, thở thì nắp mở."
+  },
+  {
+   "id": "cothe-ch04-t2-c1",
+   "goc": "ct04.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nắp thanh quản gác cửa ống thở!"
+  },
+  {
+   "id": "cothe-ch04-t2-c2",
+   "goc": "ct04.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi chép thật cẩn thận!"
+  },
+  {
+   "id": "cothe-ch04-t2-c3",
+   "goc": "ct04.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngã ba có hai cửa hang!"
+  },
+  {
+   "id": "cothe-ch04-t3-l1",
+   "goc": "ct04.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẩu bánh vừa rẽ nhầm! Sao Minh lại ho to thế?"
+  },
+  {
+   "id": "cothe-ch04-t3-l2",
+   "goc": "ct04.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vì Minh vừa nuốt vừa cười. Lúc cười, mình phải thở, nên nắp mở ra."
+  },
+  {
+   "id": "cothe-ch04-t3-l3",
+   "goc": "ct04.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Một vụn bánh lạc vào lối thở. KHỤ! Cơn ho tống nó ra nhanh đến nỗi nó bay ngược qua đầu tớ!"
+  },
+  {
+   "id": "cothe-ch04-t3-l4",
+   "goc": "ct04.t3.l4",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Vậy ho là cơ thể đang tự bảo vệ mình!"
+  },
+  {
+   "id": "cothe-ch04-t3-l5",
+   "goc": "ct04.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Mây! Nhưng nếu ho mãi không hết hoặc khó thở, phải gọi người lớn ngay."
+  },
+  {
+   "id": "cothe-ch04-t3-l6",
+   "goc": "ct04.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ nhớ rồi: nhai xong, nuốt xong, rồi mới nói cười!"
+  },
+  {
+   "id": "cothe-ch04-t3-c1",
+   "goc": "ct04.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụn bánh suýt đi nhầm cửa!"
+  },
+  {
+   "id": "cothe-ch04-t3-c2",
+   "goc": "ct04.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thở thì nắp mở, nuốt thì nắp đóng."
+  },
+  {
+   "id": "cothe-ch04-t3-c3",
+   "goc": "ct04.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ho là cơ thể tự bảo vệ đó!"
+  },
+  {
+   "id": "cothe-ch04-t4-l1",
+   "goc": "ct04.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu ăn tiếp đi. Nhai xong, nuốt hết rồi hãy kể chuyện nhé!"
+  },
+  {
+   "id": "cothe-ch04-t4-l2",
+   "goc": "ct04.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ ngậm miệng nhai đây, không nói nữa."
+  },
+  {
+   "id": "cothe-ch04-t4-l3",
+   "goc": "ct04.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một miếng bánh mềm trượt tới ngã ba. Cốm nhìn chằm chằm vào nắp lá."
+  },
+  {
+   "id": "cothe-ch04-t4-l4",
+   "goc": "ct04.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, miếng bánh tới rồi! Nắp đóng chưa?"
+  },
+  {
+   "id": "cothe-ch04-t4-l5",
+   "goc": "ct04.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cạch! Nắp thanh quản đóng đúng lúc. Miếng bánh trượt êm vào thực quản."
+  },
+  {
+   "id": "cothe-ch04-t4-l6",
+   "goc": "ct04.t4.l6",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hoan hô! Lần này không đi lạc nữa rồi!"
+  },
+  {
+   "id": "cothe-ch04-t4-c1",
+   "goc": "ct04.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cạch! Nắp đóng đúng lúc!"
+  },
+  {
+   "id": "cothe-ch04-t4-c2",
+   "goc": "ct04.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đang nhai, không nói đâu!"
+  },
+  {
+   "id": "cothe-ch04-t4-c3",
+   "goc": "ct04.t4.c3",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hoan hô Minh!"
+  },
+  {
+   "id": "cothe-ch04-t5-l1",
+   "goc": "ct04.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Về đến công viên, Cốm vẫn nhớ cú trượt của miếng bánh trong thực quản, chiếc ống mềm dẫn đến dạ dày."
+  },
+  {
+   "id": "cothe-ch04-t5-l2",
+   "goc": "ct04.t5.l2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thành thực quản bóp lại từng đoạn, đẩy miếng ăn xuống dạ dày. Giống mình bóp tuýp kem đánh răng vậy."
+  },
+  {
+   "id": "cothe-ch04-t5-l3",
+   "goc": "ct04.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thực quản đẩy giỏi ghê! Miếng bánh không cần rơi mà vẫn đi xuống."
+  },
+  {
+   "id": "cothe-ch04-t5-l4",
+   "goc": "ct04.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh vừa nuốt xong miếng cuối. Cả đội hồi hộp đợi nghe đáp án câu đố."
+  },
+  {
+   "id": "cothe-ch04-t5-l5",
+   "goc": "ct04.t5.l5",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ ăn xong mới kể chuyện. Cậu đoán ra bánh mì sợ gì chưa?"
+  },
+  {
+   "id": "cothe-ch04-t5-l6",
+   "goc": "ct04.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bánh mì sợ nhất là… bị sặc! Nhai kỹ, nuốt xong rồi mình hãy kể tiếp chuyện cười."
+  },
+  {
+   "id": "cothe-ch04-t5-l7",
+   "goc": "ct04.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Siêu thị."
+  },
+  {
+   "id": "cothe-ch04-q1-cauHoi",
+   "goc": "ct04.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi nuốt, nắp thanh quản làm gì?"
+  },
+  {
+   "id": "cothe-ch04-q1-khen",
+   "goc": "ct04.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nắp đóng, miếng ăn đi đúng đường."
+  },
+  {
+   "id": "cothe-ch04-q1-goiY",
+   "goc": "ct04.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nó gác cửa ống thở."
+  },
+  {
+   "id": "cothe-ch04-q1-lc1",
+   "goc": "ct04.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậy ống thở"
+  },
+  {
+   "id": "cothe-ch04-q1-lc2",
+   "goc": "ct04.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mở toang ra"
+  },
+  {
+   "id": "cothe-ch04-q1-lc3",
+   "goc": "ct04.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rơi xuống bụng"
+  },
+  {
+   "id": "cothe-ch04-q2-cauHoi",
+   "goc": "ct04.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đang nhai, em nên làm gì?"
+  },
+  {
+   "id": "cothe-ch04-q2-khen",
+   "goc": "ct04.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nuốt xong rồi mới nói cười."
+  },
+  {
+   "id": "cothe-ch04-q2-goiY",
+   "goc": "ct04.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Tí Hon ghi gì?"
+  },
+  {
+   "id": "cothe-ch04-q2-lc1",
+   "goc": "ct04.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nuốt xong mới nói"
+  },
+  {
+   "id": "cothe-ch04-q2-lc2",
+   "goc": "ct04.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa nhai vừa cười"
+  },
+  {
+   "id": "cothe-ch04-q2-lc3",
+   "goc": "ct04.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy nhảy"
+  },
+  {
+   "id": "cothe-ch04-ket",
+   "goc": "ct04.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thực quản!"
+  },
+  {
+   "id": "cothe-ch04-t5-c1",
+   "goc": "ct04.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bóp từng đoạn, như tuýp kem!"
+  },
+  {
+   "id": "cothe-ch04-t5-c2",
+   "goc": "ct04.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hết giờ rồi, mình ra thôi!"
+  },
+  {
+   "id": "cothe-ch04-t5-c3",
+   "goc": "ct04.t5.c3",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ ghi đủ rồi nè!"
+  }
+ ]
+}

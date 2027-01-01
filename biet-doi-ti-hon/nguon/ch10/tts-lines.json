@@ -1,0 +1,462 @@
+{
+ "chapter": "cothe-ch10",
+ "title": "Chương 10: Cao Tốc Hồng Cầu",
+ "lines": [
+  {
+   "id": "cothe-ch10-t1-l1",
+   "goc": "ct10.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên đường lên Ngũ Hành Sơn, đôi chân Minh đặt gấp một chuyến giao hàng. Hàng gì nhỉ?"
+  },
+  {
+   "id": "cothe-ch10-t1-l2",
+   "goc": "ct10.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo leo bậc đá thoăn thoắt, người co giãn như sợi dây chun. Minh leo được mấy bậc đã phải ngồi xuống."
+  },
+  {
+   "id": "cothe-ch10-t1-l3",
+   "goc": "ct10.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Phù… Dẻo ơi, đợi tớ với! Mấy hôm nay tớ hay mệt, lại lười ăn nữa."
+  },
+  {
+   "id": "cothe-ch10-t1-l4",
+   "goc": "ct10.t1.l4",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cậu ăn gì mà mệt thế? Tớ sáng nào cũng ăn trứng với rau đấy!"
+  },
+  {
+   "id": "cothe-ch10-t1-l5",
+   "goc": "ct10.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ chỉ thích ăn bim bim thôi, bỏ cả thịt lẫn rau."
+  },
+  {
+   "id": "cothe-ch10-t1-l6",
+   "goc": "ct10.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem máu của Minh nhé! Dẻo đi cùng không?"
+  },
+  {
+   "id": "cothe-ch10-t1-l7",
+   "goc": "ct10.t1.l7",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Đi chứ! Tớ thích phiêu lưu nhất!"
+  },
+  {
+   "id": "cothe-ch10-t1-c1",
+   "goc": "ct10.t1.c1",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ba lô có thể tự leo núi không nhỉ?"
+  },
+  {
+   "id": "cothe-ch10-t1-c2",
+   "goc": "ct10.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chân tớ mỏi rã rời!"
+  },
+  {
+   "id": "cothe-ch10-t1-c3",
+   "goc": "ct10.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Núi đá đẹp quá!"
+  },
+  {
+   "id": "cothe-ch10-t2-l1",
+   "goc": "ct10.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một chiếc đĩa đỏ tấp vào lề đường máu. Trên xe có một chỗ lõm vừa khít chân Cốm."
+  },
+  {
+   "id": "cothe-ch10-t2-l2",
+   "goc": "ct10.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mạch máu giống đường cao tốc, chạy khắp cơ thể. Tim bơm máu chạy trên đường này."
+  },
+  {
+   "id": "cothe-ch10-t2-l3",
+   "goc": "ct10.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, những chiếc bánh rán màu đỏ đang chạy kìa!"
+  },
+  {
+   "id": "cothe-ch10-t2-l4",
+   "goc": "ct10.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là hồng cầu. Giữa lõm xuống như chiếc đĩa, để chở hàng cho dễ."
+  },
+  {
+   "id": "cothe-ch10-t2-l5",
+   "goc": "ct10.t2.l5",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Hồng cầu cũng dẻo như tớ, chui qua đường hẹp được luôn!"
+  },
+  {
+   "id": "cothe-ch10-t2-c1",
+   "goc": "ct10.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hồng cầu lăn bánh trên cao tốc!"
+  },
+  {
+   "id": "cothe-ch10-t2-c2",
+   "goc": "ct10.t2.c2",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ co giãn giỏi nhất nhà!"
+  },
+  {
+   "id": "cothe-ch10-t2-c3",
+   "goc": "ct10.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu chạy cùng dòng máu."
+  },
+  {
+   "id": "cothe-ch10-t3-l1",
+   "goc": "ct10.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, xe tớ còn chỗ trống! Có ai gửi đồ cho đôi chân Minh không?"
+  },
+  {
+   "id": "cothe-ch10-t3-l2",
+   "goc": "ct10.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có đơn ôxi từ phổi đây! Nhẹ như bóng bay, lỡ buông tay là nó tuột mất đấy."
+  },
+  {
+   "id": "cothe-ch10-t3-l3",
+   "goc": "ct10.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đặt bóng xanh lên xe hồng cầu, mình giao tận chân Minh nào!"
+  },
+  {
+   "id": "cothe-ch10-t3-l4",
+   "goc": "ct10.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếu có quá ít hồng cầu thì sao? Xe chở ôxi có giao đủ hàng không?"
+  },
+  {
+   "id": "cothe-ch10-t3-l5",
+   "goc": "ct10.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Khi thiếu máu, mình dễ mệt. Nhưng chỉ nhìn Minh leo dốc thì chưa biết bạn có thiếu máu đâu!"
+  },
+  {
+   "id": "cothe-ch10-t3-l6",
+   "goc": "ct10.t3.l6",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Thế làm sao có thêm hồng cầu hả Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch10-t3-c1",
+   "goc": "ct10.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bóng ôxi xanh nhẹ tênh!"
+  },
+  {
+   "id": "cothe-ch10-t3-c2",
+   "goc": "ct10.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hồng cầu chở ôxi đi khắp nơi!"
+  },
+  {
+   "id": "cothe-ch10-t3-c3",
+   "goc": "ct10.t3.c3",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ muốn chở bóng ôxi!"
+  },
+  {
+   "id": "cothe-ch10-t4-l1",
+   "goc": "ct10.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cơ thể cần sắt để làm hồng cầu. Sắt có trong thịt, trứng, rau xanh đậm và các loại đậu."
+  },
+  {
+   "id": "cothe-ch10-t4-l2",
+   "goc": "ct10.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, tối nay cậu ăn cả thịt, trứng và rau muống nhé! Bim bim để hôm khác."
+  },
+  {
+   "id": "cothe-ch10-t4-l3",
+   "goc": "ct10.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ sẽ ăn đủ món mẹ nấu. Tớ muốn leo nhanh như Dẻo!"
+  },
+  {
+   "id": "cothe-ch10-t4-l4",
+   "goc": "ct10.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ăn đủ món mỗi ngày, cơ thể làm thêm hồng cầu mới. Nhưng phải đợi nhiều ngày đấy."
+  },
+  {
+   "id": "cothe-ch10-t4-l5",
+   "goc": "ct10.t4.l5",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Tớ thích trứng lắm! Còn leo dốc thì mình cứ từ từ, mệt là nghỉ nhé!"
+  },
+  {
+   "id": "cothe-ch10-t4-l6",
+   "goc": "ct10.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếu cứ thấy mệt, Minh nhớ kể với bố mẹ để đi khám nhé!"
+  },
+  {
+   "id": "cothe-ch10-t4-c1",
+   "goc": "ct10.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thịt, trứng, rau muống, đậu!"
+  },
+  {
+   "id": "cothe-ch10-t4-c2",
+   "goc": "ct10.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tối nay tớ ăn đủ món!"
+  },
+  {
+   "id": "cothe-ch10-t4-c3",
+   "goc": "ct10.t4.c3",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Trứng là món tớ thích nhất!"
+  },
+  {
+   "id": "cothe-ch10-t5-l1",
+   "goc": "ct10.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại trên bậc đá."
+  },
+  {
+   "id": "cothe-ch10-t5-l2",
+   "goc": "ct10.t5.l2",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Minh ơi, hôm nay mình leo chậm thôi, mỗi lần mười bậc rồi nghỉ!"
+  },
+  {
+   "id": "cothe-ch10-t5-l3",
+   "goc": "ct10.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Được! Từ mai tớ ăn đủ món, rồi sẽ leo lên tận đỉnh với cậu."
+  },
+  {
+   "id": "cothe-ch10-t5-l4",
+   "goc": "ct10.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đơn ôxi đã giao tận… ngón chân! Cảm ơn các bác tài hồng cầu."
+  },
+  {
+   "id": "cothe-ch10-t5-l5",
+   "goc": "ct10.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt vào rừng Sơn Trà."
+  },
+  {
+   "id": "cothe-ch10-q1-cauHoi",
+   "goc": "ct10.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hồng cầu chở gì?"
+  },
+  {
+   "id": "cothe-ch10-q1-khen",
+   "goc": "ct10.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hồng cầu chở ôxi đi khắp nơi."
+  },
+  {
+   "id": "cothe-ch10-q1-goiY",
+   "goc": "ct10.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Như những quả bóng xanh nhỏ."
+  },
+  {
+   "id": "cothe-ch10-q1-lc1",
+   "goc": "ct10.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ôxi"
+  },
+  {
+   "id": "cothe-ch10-q1-lc2",
+   "goc": "ct10.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát"
+  },
+  {
+   "id": "cothe-ch10-q1-lc3",
+   "goc": "ct10.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước ngọt"
+  },
+  {
+   "id": "cothe-ch10-q2-cauHoi",
+   "goc": "ct10.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Món nào có nhiều sắt?"
+  },
+  {
+   "id": "cothe-ch10-q2-khen",
+   "goc": "ct10.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Sắt giúp làm hồng cầu."
+  },
+  {
+   "id": "cothe-ch10-q2-goiY",
+   "goc": "ct10.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo ăn trứng mỗi sáng."
+  },
+  {
+   "id": "cothe-ch10-q2-lc1",
+   "goc": "ct10.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thịt, trứng, rau"
+  },
+  {
+   "id": "cothe-ch10-q2-lc2",
+   "goc": "ct10.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bim bim"
+  },
+  {
+   "id": "cothe-ch10-q2-lc3",
+   "goc": "ct10.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo mút"
+  },
+  {
+   "id": "cothe-ch10-ket",
+   "goc": "ct10.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mạch máu!"
+  },
+  {
+   "id": "cothe-ch10-t5-c1",
+   "goc": "ct10.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Mười bậc, nghỉ. Mười bậc, nghỉ!"
+  },
+  {
+   "id": "cothe-ch10-t5-c2",
+   "goc": "ct10.t5.c2",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Lên đỉnh núi thôi nào!"
+  },
+  {
+   "id": "cothe-ch10-t5-c3",
+   "goc": "ct10.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đỉnh núi gió mát lắm!"
+  }
+ ]
+}

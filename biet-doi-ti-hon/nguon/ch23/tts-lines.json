@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch23",
+ "title": "Chương 23: Phản Xạ Chớp Nhoáng",
+ "lines": [
+  {
+   "id": "cothe-ch23-t1-l1",
+   "goc": "ct23.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên Đảo Nghỉ Ngơi, tay Minh sắp thắng một cuộc đua mà chính Minh cũng chẳng biết mình tham gia."
+  },
+  {
+   "id": "cothe-ch23-t1-l2",
+   "goc": "ct23.t1.l2",
+   "scene": "s1",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Minh ơi, ngồi nghỉ với tớ nhé! Cẩn thận, trà vừa rót còn nóng đấy."
+  },
+  {
+   "id": "cothe-ch23-t1-l3",
+   "goc": "ct23.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốc trà nóng đặt sát mép bàn. Minh với tay lấy bánh, ngón tay chạm vào cốc."
+  },
+  {
+   "id": "cothe-ch23-t1-l4",
+   "goc": "ct23.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vụt! Minh rụt tay lại ngay, nhanh hơn cả lúc kịp nghĩ."
+  },
+  {
+   "id": "cothe-ch23-t1-l5",
+   "goc": "ct23.t1.l5",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ối, nóng! Trà ơi, sao tay tớ tự rụt lại nhanh thế nhỉ?"
+  },
+  {
+   "id": "cothe-ch23-t1-l6",
+   "goc": "ct23.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem tin “Nóng!” chạy đường nào nhé! Trà đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch23-t1-l7",
+   "goc": "ct23.t1.l7",
+   "scene": "s1",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… đi chứ! Tớ cũng muốn biết lắm."
+  },
+  {
+   "id": "cothe-ch23-t1-c1",
+   "goc": "ct23.t1.c1",
+   "scene": "s1",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hơi nóng bốc lên đó!"
+  },
+  {
+   "id": "cothe-ch23-t1-c2",
+   "goc": "ct23.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tay tớ rụt nhanh ghê!"
+  },
+  {
+   "id": "cothe-ch23-t1-c3",
+   "goc": "ct23.t1.c3",
+   "scene": "s1",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… ngồi nghỉ nhé!"
+  },
+  {
+   "id": "cothe-ch23-t2-l1",
+   "goc": "ct23.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tin “Nóng!” phóng đi trước. Tàu Hạt Đậu đuổi theo đến đường tủy sống thì hụt hơi."
+  },
+  {
+   "id": "cothe-ch23-t2-l2",
+   "goc": "ct23.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, có một tia sáng cam chạy vụt qua kìa!"
+  },
+  {
+   "id": "cothe-ch23-t2-l3",
+   "goc": "ct23.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chuyền tin qua các trạm nhé. Tay phải rụt lại trước khi Cốm kịp đếm đến hai!"
+  },
+  {
+   "id": "cothe-ch23-t2-l4",
+   "goc": "ct23.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tủy sống ra lệnh ngay: “Rụt tay!”. Thế là tay rụt lại liền."
+  },
+  {
+   "id": "cothe-ch23-t2-l5",
+   "goc": "ct23.t2.l5",
+   "scene": "s2",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… nhanh hơn cả lúc Minh kịp nghĩ hả Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch23-t2-l6",
+   "goc": "ct23.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Trà. Việc cơ thể tự làm thật nhanh như thế gọi là phản xạ."
+  },
+  {
+   "id": "cothe-ch23-t2-c1",
+   "goc": "ct23.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tin Nóng chạy vụt qua!"
+  },
+  {
+   "id": "cothe-ch23-t2-c2",
+   "goc": "ct23.t2.c2",
+   "scene": "s2",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… nhanh quá trời!"
+  },
+  {
+   "id": "cothe-ch23-t2-c3",
+   "goc": "ct23.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhanh như tia chớp!"
+  },
+  {
+   "id": "cothe-ch23-t3-l1",
+   "goc": "ct23.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một! Tay Minh đã rụt về. Tới tận bây giờ Cốm mới nói được tiếng “hai”."
+  },
+  {
+   "id": "cothe-ch23-t3-l2",
+   "goc": "ct23.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, phản xạ giúp mình tránh nguy hiểm trong tích tắc."
+  },
+  {
+   "id": "cothe-ch23-t3-l3",
+   "goc": "ct23.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bụi bay tới thì mắt tự chớp. Sặc nước thì cổ tự ho."
+  },
+  {
+   "id": "cothe-ch23-t3-l4",
+   "goc": "ct23.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thế hôm trước Minh hắt hơi cũng là phản xạ hả, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch23-t3-l5",
+   "goc": "ct23.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy, Sao Ước! Cơ thể tự bảo vệ mình rất nhanh."
+  },
+  {
+   "id": "cothe-ch23-t3-l6",
+   "goc": "ct23.t3.l6",
+   "scene": "s3",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… phản xạ giống chú chó canh cửa, chủ chưa kịp gọi đã sủa báo rồi!"
+  },
+  {
+   "id": "cothe-ch23-t3-c1",
+   "goc": "ct23.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tủy sống ra lệnh ngay!"
+  },
+  {
+   "id": "cothe-ch23-t3-c2",
+   "goc": "ct23.t3.c2",
+   "scene": "s3",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Gâu! Sủa báo trước nè!"
+  },
+  {
+   "id": "cothe-ch23-t3-c3",
+   "goc": "ct23.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chớp mắt cũng là phản xạ!"
+  },
+  {
+   "id": "cothe-ch23-t4-l1",
+   "goc": "ct23.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối! Minh lại với tay lấy bánh. Ấm trà nóng đang ở sát mép bàn!"
+  },
+  {
+   "id": "cothe-ch23-t4-l2",
+   "goc": "ct23.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, lùi lại nhé! Nhờ người lớn chuyển ấm và cốc vào giữa bàn đi."
+  },
+  {
+   "id": "cothe-ch23-t4-l3",
+   "goc": "ct23.t4.l3",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ gọi người lớn rồi. Bây giờ cả ấm và cốc đều ở xa mép bàn."
+  },
+  {
+   "id": "cothe-ch23-t4-l4",
+   "goc": "ct23.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả đội thở phào. Có phản xạ nhanh vẫn phải cẩn thận với đồ nóng."
+  },
+  {
+   "id": "cothe-ch23-t4-l5",
+   "goc": "ct23.t4.l5",
+   "scene": "s4",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Hì hì… Minh ơi, lần sau muốn rót nước nóng, mình nhờ người lớn nhé!"
+  },
+  {
+   "id": "cothe-ch23-t4-l6",
+   "goc": "ct23.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nếu bị bỏng, báo người lớn ngay. Dùng nước sạch mát chảy nhẹ lên chỗ bỏng trong 20 phút. Đừng chườm đá nhé!"
+  },
+  {
+   "id": "cothe-ch23-t4-c1",
+   "goc": "ct23.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bỏng tay thì gọi người lớn ngay!"
+  },
+  {
+   "id": "cothe-ch23-t4-c2",
+   "goc": "ct23.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đồ nóng vào giữa bàn rồi!"
+  },
+  {
+   "id": "cothe-ch23-t4-c3",
+   "goc": "ct23.t4.c3",
+   "scene": "s4",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Nhờ người lớn rót nhé!"
+  },
+  {
+   "id": "cothe-ch23-t5-l1",
+   "goc": "ct23.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, đáp xuống tấm thảm rộng."
+  },
+  {
+   "id": "cothe-ch23-t5-l2",
+   "goc": "ct23.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại cạnh bàn trà."
+  },
+  {
+   "id": "cothe-ch23-t5-l3",
+   "goc": "ct23.t5.l3",
+   "scene": "s5",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Minh ơi, từ nay tớ đặt cốc nóng vào giữa bàn. Hì hì… mình ngồi nghỉ thôi!"
+  },
+  {
+   "id": "cothe-ch23-t5-l4",
+   "goc": "ct23.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tay rụt lại trước khi kịp kêu “ối”. Phản xạ nhanh thật, nhưng đừng thử chạm đồ nóng nhé!"
+  },
+  {
+   "id": "cothe-ch23-t5-l5",
+   "goc": "ct23.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Giấc Mơ Ngọt Ngào."
+  },
+  {
+   "id": "cothe-ch23-q1-cauHoi",
+   "goc": "ct23.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạm cốc nóng, tay làm gì?"
+  },
+  {
+   "id": "cothe-ch23-q1-khen",
+   "goc": "ct23.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Phản xạ rụt tay ngay."
+  },
+  {
+   "id": "cothe-ch23-q1-goiY",
+   "goc": "ct23.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vụt! Nhanh hơn cả nghĩ."
+  },
+  {
+   "id": "cothe-ch23-q1-lc1",
+   "goc": "ct23.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rụt lại ngay"
+  },
+  {
+   "id": "cothe-ch23-q1-lc2",
+   "goc": "ct23.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cầm thật chặt"
+  },
+  {
+   "id": "cothe-ch23-q1-lc3",
+   "goc": "ct23.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đợi thật lâu"
+  },
+  {
+   "id": "cothe-ch23-q2-cauHoi",
+   "goc": "ct23.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ nóng nên để ở đâu?"
+  },
+  {
+   "id": "cothe-ch23-q2-khen",
+   "goc": "ct23.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đồ nóng xa mép bàn."
+  },
+  {
+   "id": "cothe-ch23-q2-goiY",
+   "goc": "ct23.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh đẩy ấm trà vào đâu?"
+  },
+  {
+   "id": "cothe-ch23-q2-lc1",
+   "goc": "ct23.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa bàn"
+  },
+  {
+   "id": "cothe-ch23-q2-lc2",
+   "goc": "ct23.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sát mép bàn"
+  },
+  {
+   "id": "cothe-ch23-q2-lc3",
+   "goc": "ct23.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới sàn"
+  },
+  {
+   "id": "cothe-ch23-ket",
+   "goc": "ct23.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phản xạ chớp nhoáng!"
+  },
+  {
+   "id": "cothe-ch23-t5-c1",
+   "goc": "ct23.t5.c1",
+   "scene": "s5",
+   "voice": "tra",
+   "speaker": "Trà",
+   "text": "Cốc nóng ở giữa bàn rồi!"
+  },
+  {
+   "id": "cothe-ch23-t5-c2",
+   "goc": "ct23.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ thổi nguội rồi mới uống!"
+  },
+  {
+   "id": "cothe-ch23-t5-c3",
+   "goc": "ct23.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đảo Nghỉ Ngơi ấm áp quá!"
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "chapter": "cothe-ch03",
+ "title": "Chương 3: Dòng Sông Nước Bọt",
+ "lines": [
+  {
+   "id": "cothe-ch03-t1-l1",
+   "goc": "ct03.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp mở quán trong bếp nhà Én. Quán có năm đĩa mà chỉ có đúng một vị khách."
+  },
+  {
+   "id": "cothe-ch03-t1-l2",
+   "goc": "ct03.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng trên có chuối, muối vừng, chanh. Hàng dưới là mướp đắng và nước dùng."
+  },
+  {
+   "id": "cothe-ch03-t1-l3",
+   "goc": "ct03.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vị khách tên Minh. Vừa chớp mắt một cái, cậu đã nếm xong cả năm món!"
+  },
+  {
+   "id": "cothe-ch03-t1-l4",
+   "goc": "ct03.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nếp ơi, sao tớ chỉ kịp nếm được mỗi vị… vội?"
+  },
+  {
+   "id": "cothe-ch03-t1-l5",
+   "goc": "ct03.t1.l5",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Quán tớ đâu có nấu món “vội”! Hay là lưỡi cậu chưa kịp chào món ăn?"
+  },
+  {
+   "id": "cothe-ch03-t1-l6",
+   "goc": "ct03.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình vào xem lưỡi Minh đi! Nếp đi cùng nhé?"
+  },
+  {
+   "id": "cothe-ch03-t1-l7",
+   "goc": "ct03.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi! Tớ há miệng đây. A…"
+  },
+  {
+   "id": "cothe-ch03-t1-c1",
+   "goc": "ct03.t1.c1",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Năm đĩa, năm vị khác nhau đó!"
+  },
+  {
+   "id": "cothe-ch03-t1-c2",
+   "goc": "ct03.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chanh ơi, đừng làm tớ nhăn mặt nhé!"
+  },
+  {
+   "id": "cothe-ch03-t1-c3",
+   "goc": "ct03.t1.c3",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ mê nấu ăn nhất trên đời!"
+  },
+  {
+   "id": "cothe-ch03-t2-l1",
+   "goc": "ct03.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tõm! Cốm nhảy lên thuyền con. Một giọt nước trong veo sắp rơi trúng miếng bánh khô."
+  },
+  {
+   "id": "cothe-ch03-t2-l2",
+   "goc": "ct03.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ kìa, ai mở vòi nước? Minh còn chưa uống ngụm nào mà!"
+  },
+  {
+   "id": "cothe-ch03-t2-l3",
+   "goc": "ct03.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là nước bọt, Sao Ước ạ. Nước bọt làm thức ăn mềm ra, dễ nuốt hơn."
+  },
+  {
+   "id": "cothe-ch03-t2-l4",
+   "goc": "ct03.t2.l4",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Ơ, trên lưỡi có những cụm nhỏ xíu như cây nấm kìa!"
+  },
+  {
+   "id": "cothe-ch03-t2-l5",
+   "goc": "ct03.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là gai lưỡi. Nhiều gai có nụ vị giác. Nước bọt hòa tan các chất trong món ăn để ta cảm nhận vị."
+  },
+  {
+   "id": "cothe-ch03-t2-l6",
+   "goc": "ct03.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ra thế! Minh nuốt vội đến mức bạn nước bọt còn chưa kịp bắt tay món ăn."
+  },
+  {
+   "id": "cothe-ch03-t2-c1",
+   "goc": "ct03.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nụ vị giác nhỏ xíu, nếm được vị!"
+  },
+  {
+   "id": "cothe-ch03-t2-c2",
+   "goc": "ct03.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu êm trên mặt lưỡi."
+  },
+  {
+   "id": "cothe-ch03-t2-c3",
+   "goc": "ct03.t2.c3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Nước bọt giúp món ăn mềm ra!"
+  },
+  {
+   "id": "cothe-ch03-t3-l1",
+   "goc": "ct03.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Quán Nếp mở chi nhánh trên bè rồi! Ba đĩa trên là chuối ngọt, muối vừng mặn, chanh chua."
+  },
+  {
+   "id": "cothe-ch03-t3-l2",
+   "goc": "ct03.t3.l2",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Hai đĩa dưới là mướp đắng và nước dùng có vị ngọt thịt. Bé gọi đủ năm món giúp tớ nhé!"
+  },
+  {
+   "id": "cothe-ch03-t3-l3",
+   "goc": "ct03.t3.l3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếu chỉ đầu lưỡi nếm được vị ngọt, tớ giấu mướp đắng ở đó được không?"
+  },
+  {
+   "id": "cothe-ch03-t3-l4",
+   "goc": "ct03.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bị phát hiện ngay! Nhiều vùng trên lưỡi đều cảm nhận được cả năm vị."
+  },
+  {
+   "id": "cothe-ch03-t3-l5",
+   "goc": "ct03.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy đừng giấu món nào cả. Cho lưỡi thời gian nếm là được!"
+  },
+  {
+   "id": "cothe-ch03-t3-l6",
+   "goc": "ct03.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp bật cười. Đầu bếp đang nghĩ ra một món mới để thử tài Minh."
+  },
+  {
+   "id": "cothe-ch03-t3-c1",
+   "goc": "ct03.t3.c1",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Ngọt, mặn, chua, đắng, ngọt thịt!"
+  },
+  {
+   "id": "cothe-ch03-t3-c2",
+   "goc": "ct03.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả lưỡi đều nếm được năm vị!"
+  },
+  {
+   "id": "cothe-ch03-t3-c3",
+   "goc": "ct03.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ nhầm rồi, hì hì!"
+  },
+  {
+   "id": "cothe-ch03-t4-l1",
+   "goc": "ct03.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, quán có món bí mật. Đố cậu một miếng táo có thể chào lưỡi mấy lần!"
+  },
+  {
+   "id": "cothe-ch03-t4-l2",
+   "goc": "ct03.t4.l2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Rôm rốp… Lần này tớ chờ xem lưỡi chào món táo thế nào!"
+  },
+  {
+   "id": "cothe-ch03-t4-l3",
+   "goc": "ct03.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Táo vỡ giòn tan. Lần này Minh nhai thong thả để nước bọt kịp hòa vào từng miếng."
+  },
+  {
+   "id": "cothe-ch03-t4-l4",
+   "goc": "ct03.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một vị vừa chào xong, một vị khác đã ló đầu ra!"
+  },
+  {
+   "id": "cothe-ch03-t4-l5",
+   "goc": "ct03.t4.l5",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ôi, táo ngọt quá! Lại hơi chua chua nữa!"
+  },
+  {
+   "id": "cothe-ch03-t4-l6",
+   "goc": "ct03.t4.l6",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Đó, tớ nói rồi mà! Món ngon phải nhai chậm mới thấy."
+  },
+  {
+   "id": "cothe-ch03-t4-c1",
+   "goc": "ct03.t4.c1",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Táo vừa ngọt vừa chua đó!"
+  },
+  {
+   "id": "cothe-ch03-t4-c2",
+   "goc": "ct03.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Lần này tớ nhai thật kỹ!"
+  },
+  {
+   "id": "cothe-ch03-t4-c3",
+   "goc": "ct03.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nụ vị giác sáng lấp lánh!"
+  },
+  {
+   "id": "cothe-ch03-t5-l1",
+   "goc": "ct03.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Còn một bí mật nữa: cái mũi cũng giúp mình nếm. Mùi thơm bay lên mũi khi mình nhai."
+  },
+  {
+   "id": "cothe-ch03-t5-l2",
+   "goc": "ct03.t5.l2",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hèn gì lúc nghẹt mũi, ăn gì cũng thấy nhạt!"
+  },
+  {
+   "id": "cothe-ch03-t5-l3",
+   "goc": "ct03.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quán trên bè đóng cửa. Nếp ngoái nhìn, đếm lại đủ năm đĩa rồi mới chịu lên tàu."
+  },
+  {
+   "id": "cothe-ch03-t5-l4",
+   "goc": "ct03.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại, đứng giữa bếp nhà Én."
+  },
+  {
+   "id": "cothe-ch03-t5-l5",
+   "goc": "ct03.t5.l5",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Chào táo ngọt! Chào cả vị chua! Nếp ơi, cho tớ đặt bàn lần nữa. Lần này tớ ở lâu đấy!"
+  },
+  {
+   "id": "cothe-ch03-t5-l6",
+   "goc": "ct03.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Tí Hon nhé: Nhai chậm, lưỡi nếm đủ năm vị."
+  },
+  {
+   "id": "cothe-ch03-t5-l7",
+   "goc": "ct03.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt ra công viên."
+  },
+  {
+   "id": "cothe-ch03-q1-cauHoi",
+   "goc": "ct03.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lưỡi nếm được mấy vị?"
+  },
+  {
+   "id": "cothe-ch03-q1-khen",
+   "goc": "ct03.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Lưỡi nếm được năm vị."
+  },
+  {
+   "id": "cothe-ch03-q1-goiY",
+   "goc": "ct03.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngọt, mặn, chua, đắng và…"
+  },
+  {
+   "id": "cothe-ch03-q1-lc1",
+   "goc": "ct03.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm vị"
+  },
+  {
+   "id": "cothe-ch03-q1-lc2",
+   "goc": "ct03.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một vị"
+  },
+  {
+   "id": "cothe-ch03-q1-lc3",
+   "goc": "ct03.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mười vị"
+  },
+  {
+   "id": "cothe-ch03-q2-cauHoi",
+   "goc": "ct03.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn thấy món ăn ngon, em làm gì?"
+  },
+  {
+   "id": "cothe-ch03-q2-khen",
+   "goc": "ct03.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nhai chậm thì nếm kỹ."
+  },
+  {
+   "id": "cothe-ch03-q2-goiY",
+   "goc": "ct03.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cứ từ từ để lưỡi kịp nếm nhé."
+  },
+  {
+   "id": "cothe-ch03-q2-lc1",
+   "goc": "ct03.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhai thật chậm"
+  },
+  {
+   "id": "cothe-ch03-q2-lc2",
+   "goc": "ct03.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nuốt thật nhanh"
+  },
+  {
+   "id": "cothe-ch03-q2-lc3",
+   "goc": "ct03.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Uống nước ngọt"
+  },
+  {
+   "id": "cothe-ch03-ket",
+   "goc": "ct03.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái lưỡi!"
+  },
+  {
+   "id": "cothe-ch03-t5-c1",
+   "goc": "ct03.t5.c1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hết một giờ rồi, mình ra thôi!"
+  },
+  {
+   "id": "cothe-ch03-t5-c2",
+   "goc": "ct03.t5.c2",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lần sau tớ nấu cho cả đội nhé!"
+  },
+  {
+   "id": "cothe-ch03-t5-c3",
+   "goc": "ct03.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mũi ngửi mùi, lưỡi nếm vị. Đúng là một đội!"
+  }
+ ]
+}

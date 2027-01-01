@@ -1,0 +1,510 @@
+{
+ "chapter": "cothe-ch28",
+ "title": "Chương 28: Giọt Mồ Hôi Mát Rượi",
+ "lines": [
+  {
+   "id": "cothe-ch28-t1-l1",
+   "goc": "ct28.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới chân tháp, Minh bỗng gặp một cơn mưa lạ. Trời nắng mà mưa chỉ rơi trên trán!"
+  },
+  {
+   "id": "cothe-ch28-t1-l2",
+   "goc": "ct28.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh và Gió vừa chơi đuổi bắt quanh tháp. Áo Minh ướt đẫm, mặt đỏ bừng."
+  },
+  {
+   "id": "cothe-ch28-t1-l3",
+   "goc": "ct28.t1.l3",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Gió ơi, trên trán tớ có vòi nước à? Sao cứ nhỏ giọt thế này?"
+  },
+  {
+   "id": "cothe-ch28-t1-l4",
+   "goc": "ct28.t1.l4",
+   "scene": "s1",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Tớ cũng nóng! Các bạn cún nhà tớ nóng thì lè lưỡi thở hà hà là đỡ ngay!"
+  },
+  {
+   "id": "cothe-ch28-t1-l5",
+   "goc": "ct28.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, mình thu nhỏ xuống da tay Minh xem nhé! Gió đi cùng tụi tớ không?"
+  },
+  {
+   "id": "cothe-ch28-t1-l6",
+   "goc": "ct28.t1.l6",
+   "scene": "s1",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Đi chứ! Tớ muốn biết cơ thể mình làm mát kiểu gì!"
+  },
+  {
+   "id": "cothe-ch28-t1-c1",
+   "goc": "ct28.t1.c1",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Áo tớ ướt đẫm rồi!"
+  },
+  {
+   "id": "cothe-ch28-t1-c2",
+   "goc": "ct28.t1.c2",
+   "scene": "s1",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Tớ quạt tay cho mát!"
+  },
+  {
+   "id": "cothe-ch28-t1-c3",
+   "goc": "ct28.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nắng trưa chói chang quá!"
+  },
+  {
+   "id": "cothe-ch28-t2-l1",
+   "goc": "ct28.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một giọt mồ hôi lăn trên da Minh. Cốm chạy theo hỏi “Cậu đi đâu đấy?”. Giọt nước chẳng trả lời."
+  },
+  {
+   "id": "cothe-ch28-t2-l2",
+   "goc": "ct28.t2.l2",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ôi, mặt đất có những cái lỗ tí xíu! Nước trong veo đang trào lên kìa!"
+  },
+  {
+   "id": "cothe-ch28-t2-l3",
+   "goc": "ct28.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là mồ hôi thoát ra từ tuyến mồ hôi qua lỗ nhỏ trên da. Nó đang tìm một cơn gió!"
+  },
+  {
+   "id": "cothe-ch28-t2-l4",
+   "goc": "ct28.t2.l4",
+   "scene": "s2",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Vì sao người mình lại ra mồ hôi hả Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch28-t2-l5",
+   "goc": "ct28.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chạy nhảy, trời nắng thì người nóng lên. Người nóng, da liền ra mồ hôi."
+  },
+  {
+   "id": "cothe-ch28-t2-c1",
+   "goc": "ct28.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mồ hôi trào lên lỗ chân lông!"
+  },
+  {
+   "id": "cothe-ch28-t2-c2",
+   "goc": "ct28.t2.c2",
+   "scene": "s2",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Ôi! Mặt đất ướt ướt!"
+  },
+  {
+   "id": "cothe-ch28-t2-c3",
+   "goc": "ct28.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu trên da tay."
+  },
+  {
+   "id": "cothe-ch28-t3-l1",
+   "goc": "ct28.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió tới rồi! Bé giúp giọt mồ hôi bay hơi xem. Nó sẽ đi đâu mà chẳng để lại dấu chân?"
+  },
+  {
+   "id": "cothe-ch28-t3-l2",
+   "goc": "ct28.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mồ hôi bay hơi đi, mang bớt hơi nóng theo. Thế là da mát dần, Cốm ạ."
+  },
+  {
+   "id": "cothe-ch28-t3-l3",
+   "goc": "ct28.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giống lúc tớ ra khỏi bể bơi, gió thổi qua thấy mát rượi!"
+  },
+  {
+   "id": "cothe-ch28-t3-l4",
+   "goc": "ct28.t3.l4",
+   "scene": "s3",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Còn các bạn cún nhà tớ chỉ ra chút mồ hôi ở gan bàn chân thôi."
+  },
+  {
+   "id": "cothe-ch28-t3-l5",
+   "goc": "ct28.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Gió. Cún lè lưỡi, thở hà hà, hơi nước bay ra từ lưỡi giúp cún mát."
+  },
+  {
+   "id": "cothe-ch28-t3-l6",
+   "goc": "ct28.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Người thì ra mồ hôi, cún thì lè lưỡi. Ai cũng có cách làm mát!"
+  },
+  {
+   "id": "cothe-ch28-t3-c1",
+   "goc": "ct28.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giọt mồ hôi bay đi rồi!"
+  },
+  {
+   "id": "cothe-ch28-t3-c2",
+   "goc": "ct28.t3.c2",
+   "scene": "s3",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Hà, mát ghê!"
+  },
+  {
+   "id": "cothe-ch28-t3-c3",
+   "goc": "ct28.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ai cũng có cách làm mát!"
+  },
+  {
+   "id": "cothe-ch28-t4-l1",
+   "goc": "ct28.t4.l1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối! Mồ hôi ra nhiều quá, mặt đất ướt sũng rồi!"
+  },
+  {
+   "id": "cothe-ch28-t4-l2",
+   "goc": "ct28.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ra nhiều mồ hôi là cơ thể mất nhiều nước, Cốm ạ. Phải uống nước bù lại."
+  },
+  {
+   "id": "cothe-ch28-t4-l3",
+   "goc": "ct28.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, cậu vào bóng cây nghỉ, uống nước, lấy khăn lau mồ hôi nhé!"
+  },
+  {
+   "id": "cothe-ch28-t4-l4",
+   "goc": "ct28.t4.l4",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ ngồi dưới bóng cây, uống hết bình nước rồi. Mát ghê!"
+  },
+  {
+   "id": "cothe-ch28-t4-l5",
+   "goc": "ct28.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Da mát dần. Mồ hôi ra ít lại, chỉ còn vài giọt nhỏ long lanh."
+  },
+  {
+   "id": "cothe-ch28-t4-l6",
+   "goc": "ct28.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, nóng quá mà chóng mặt, đau đầu hay mệt lả thì phải vào chỗ mát, báo người lớn ngay."
+  },
+  {
+   "id": "cothe-ch28-t4-c1",
+   "goc": "ct28.t4.c1",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Nước mát ngon quá!"
+  },
+  {
+   "id": "cothe-ch28-t4-c2",
+   "goc": "ct28.t4.c2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Da mát dần rồi!"
+  },
+  {
+   "id": "cothe-ch28-t4-c3",
+   "goc": "ct28.t4.c3",
+   "scene": "s4",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Nghỉ dưới bóng cây nhé!"
+  },
+  {
+   "id": "cothe-ch28-t5-l1",
+   "goc": "ct28.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu rời cánh tay Minh, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại."
+  },
+  {
+   "id": "cothe-ch28-t5-l2",
+   "goc": "ct28.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều hôm đó, cả nhóm về hiên nhà Minh. Minh vừa tắm xong, mặc bộ quần áo sạch thơm."
+  },
+  {
+   "id": "cothe-ch28-t5-l3",
+   "goc": "ct28.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Gió ơi, áo ướt mồ hôi để lâu là có mùi. Tắm xong, thay đồ, tớ thơm tho rồi!"
+  },
+  {
+   "id": "cothe-ch28-t5-l4",
+   "goc": "ct28.t5.l4",
+   "scene": "s5",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Minh ơi, mai mình chơi tiếp, nhớ mang bình nước nhé!"
+  },
+  {
+   "id": "cothe-ch28-t5-l5",
+   "goc": "ct28.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mưa trên trán là mồ hôi giúp làm mát. Nghỉ chỗ mát, uống nước, tắm và thay đồ sạch nhé!"
+  },
+  {
+   "id": "cothe-ch28-t5-l6",
+   "goc": "ct28.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Hồ sao ước."
+  },
+  {
+   "id": "cothe-ch28-q1-cauHoi",
+   "goc": "ct28.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người nóng thì da làm gì?"
+  },
+  {
+   "id": "cothe-ch28-q1-khen",
+   "goc": "ct28.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Mồ hôi giúp mình mát."
+  },
+  {
+   "id": "cothe-ch28-q1-goiY",
+   "goc": "ct28.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước trào lên lỗ chân lông."
+  },
+  {
+   "id": "cothe-ch28-q1-lc1",
+   "goc": "ct28.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ra mồ hôi"
+  },
+  {
+   "id": "cothe-ch28-q1-lc2",
+   "goc": "ct28.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đổi màu xanh"
+  },
+  {
+   "id": "cothe-ch28-q1-lc3",
+   "goc": "ct28.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mọc lông dài"
+  },
+  {
+   "id": "cothe-ch28-q2-cauHoi",
+   "goc": "ct28.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ra nhiều mồ hôi, em làm gì?"
+  },
+  {
+   "id": "cothe-ch28-q2-khen",
+   "goc": "ct28.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Uống nước bù lại nhé."
+  },
+  {
+   "id": "cothe-ch28-q2-goiY",
+   "goc": "ct28.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh ngồi dưới bóng cây."
+  },
+  {
+   "id": "cothe-ch28-q2-lc1",
+   "goc": "ct28.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Uống nước"
+  },
+  {
+   "id": "cothe-ch28-q2-lc2",
+   "goc": "ct28.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy tiếp ngoài nắng"
+  },
+  {
+   "id": "cothe-ch28-q2-lc3",
+   "goc": "ct28.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn bim bim"
+  },
+  {
+   "id": "cothe-ch28-q3-cauHoi",
+   "goc": "ct28.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi xong ướt mồ hôi, em làm gì?"
+  },
+  {
+   "id": "cothe-ch28-q3-khen",
+   "goc": "ct28.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Sạch sẽ, thơm tho."
+  },
+  {
+   "id": "cothe-ch28-q3-goiY",
+   "goc": "ct28.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Minh về hiên nhà."
+  },
+  {
+   "id": "cothe-ch28-q3-lc1",
+   "goc": "ct28.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tắm, thay đồ sạch"
+  },
+  {
+   "id": "cothe-ch28-q3-lc2",
+   "goc": "ct28.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mặc áo ướt mãi"
+  },
+  {
+   "id": "cothe-ch28-q3-lc3",
+   "goc": "ct28.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi ngủ luôn"
+  },
+  {
+   "id": "cothe-ch28-ket",
+   "goc": "ct28.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giọt mồ hôi!"
+  },
+  {
+   "id": "cothe-ch28-t5-c1",
+   "goc": "ct28.t5.c1",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Đồ sạch thơm tho!"
+  },
+  {
+   "id": "cothe-ch28-t5-c2",
+   "goc": "ct28.t5.c2",
+   "scene": "s5",
+   "voice": "gio",
+   "speaker": "Gió",
+   "text": "Nhớ mang bình nước nhé!"
+  },
+  {
+   "id": "cothe-ch28-t5-c3",
+   "goc": "ct28.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tắm xong mát rượi!"
+  }
+ ]
+}

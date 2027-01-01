@@ -1,0 +1,470 @@
+{
+ "chapter": "cothe-ch09",
+ "title": "Chương 9: Trạm Bơm Trái Tim",
+ "lines": [
+  {
+   "id": "cothe-ch09-t1-l1",
+   "goc": "ct09.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở vạch xuất phát, có một vận động viên đã chạy trước cả tiếng còi. Đố bé là ai?"
+  },
+  {
+   "id": "cothe-ch09-t1-l2",
+   "goc": "ct09.t1.l2",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Minh ơi, chạy thi một vòng với tớ không? Một, hai, ba, chạy!"
+  },
+  {
+   "id": "cothe-ch09-t1-l3",
+   "goc": "ct09.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn chạy hết một vòng. Minh về đích, thở hổn hển, tay đặt lên ngực."
+  },
+  {
+   "id": "cothe-ch09-t1-l4",
+   "goc": "ct09.t1.l4",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Cốm ơi, tim tớ đập thình thịch, nhanh quá! Có phải tim tớ hỏng rồi không?"
+  },
+  {
+   "id": "cothe-ch09-t1-l5",
+   "goc": "ct09.t1.l5",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tim tớ cũng đập nhanh mà! Mình vào xem tim Minh đi!"
+  },
+  {
+   "id": "cothe-ch09-t1-l6",
+   "goc": "ct09.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, cho Đậu đi cùng nhé! Minh ngồi nghỉ, há miệng nào."
+  },
+  {
+   "id": "cothe-ch09-t1-l7",
+   "goc": "ct09.t1.l7",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, các cậu vào đi. Tớ ngồi nghỉ đây."
+  },
+  {
+   "id": "cothe-ch09-t1-c1",
+   "goc": "ct09.t1.c1",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Vạch xuất phát đây! Sẵn sàng chưa?"
+  },
+  {
+   "id": "cothe-ch09-t1-c2",
+   "goc": "ct09.t1.c2",
+   "scene": "s1",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Phù, phù! Mệt mà vui!"
+  },
+  {
+   "id": "cothe-ch09-t1-c3",
+   "goc": "ct09.t1.c3",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ là tay đua nhanh nhất!"
+  },
+  {
+   "id": "cothe-ch09-t2-l1",
+   "goc": "ct09.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bến tim đông nghẹt! Ba xe máu chờ xuất phát. Cốm nhảy lên một xe, suýt ngồi nhầm vào chỗ để ôxi."
+  },
+  {
+   "id": "cothe-ch09-t2-l2",
+   "goc": "ct09.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trạm bơm tim chỉ cỡ nắm tay Minh. Bé gõ ba nhịp để ba xe lần lượt qua cổng nhé!"
+  },
+  {
+   "id": "cothe-ch09-t2-l3",
+   "goc": "ct09.t2.l3",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Nhỏ thế mà đập khoẻ thế! Tim làm việc gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch09-t2-l4",
+   "goc": "ct09.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tim là trạm bơm. Mỗi lần co lại, tim đẩy máu đi khắp cơ thể, từ đầu tới ngón chân."
+  },
+  {
+   "id": "cothe-ch09-t2-l5",
+   "goc": "ct09.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tim bơm cả ngày lẫn đêm, không nghỉ chút nào luôn sao?"
+  },
+  {
+   "id": "cothe-ch09-t2-l6",
+   "goc": "ct09.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi! Cả lúc Minh ngủ, tim vẫn đập đều đều."
+  },
+  {
+   "id": "cothe-ch09-t2-c1",
+   "goc": "ct09.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thình, thịch! Tim bơm máu đi khắp nơi!"
+  },
+  {
+   "id": "cothe-ch09-t2-c2",
+   "goc": "ct09.t2.c2",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tim nhỏ mà khoẻ ghê!"
+  },
+  {
+   "id": "cothe-ch09-t2-c3",
+   "goc": "ct09.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ nhảy theo nhịp tim nè!"
+  },
+  {
+   "id": "cothe-ch09-t3-l1",
+   "goc": "ct09.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tim có bốn ngăn. Tớ đếm bốn cổng trong vương quốc này rồi, nhưng sao chẳng thấy lối quay đầu?"
+  },
+  {
+   "id": "cothe-ch09-t3-l2",
+   "goc": "ct09.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cạch! Van tim vừa khép lại sau xe cuối. Một xe định đi ngược đành đứng khựng."
+  },
+  {
+   "id": "cothe-ch09-t3-l3",
+   "goc": "ct09.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cửa chỉ mở một chiều, để máu không chảy ngược lại, đúng không Lịch Nhỏ?"
+  },
+  {
+   "id": "cothe-ch09-t3-l4",
+   "goc": "ct09.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, Cốm! Tiếng thình thịch chính là tiếng cửa van đóng lại đó."
+  },
+  {
+   "id": "cothe-ch09-t3-l5",
+   "goc": "ct09.t3.l5",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Như cửa xoay ở vạch đích, chỉ cho đi một chiều thôi!"
+  },
+  {
+   "id": "cothe-ch09-t3-c1",
+   "goc": "ct09.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cạch, cạch! Cửa van đóng lại!"
+  },
+  {
+   "id": "cothe-ch09-t3-c2",
+   "goc": "ct09.t3.c2",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Một chiều thôi, không đi ngược!"
+  },
+  {
+   "id": "cothe-ch09-t3-c3",
+   "goc": "ct09.t3.c3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tàu đậu cạnh cửa van."
+  },
+  {
+   "id": "cothe-ch09-t4-l1",
+   "goc": "ct09.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc chạy, cơ bắp cần nhiều máu hơn. Tim đập nhanh để đưa máu tới kịp."
+  },
+  {
+   "id": "cothe-ch09-t4-l2",
+   "goc": "ct09.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy tim Minh đập nhanh là vì bạn ấy vừa chạy, không phải bị hỏng!"
+  },
+  {
+   "id": "cothe-ch09-t4-l3",
+   "goc": "ct09.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Minh ơi, mình đi chậm lại rồi nghỉ nhé. Tớ muốn nghe các xe qua cổng lúc cậu nghỉ."
+  },
+  {
+   "id": "cothe-ch09-t4-l4",
+   "goc": "ct09.t4.l4",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Ừ, Cốm! Tớ hít vào… thở ra… Ơ, tim tớ chậm lại rồi!"
+  },
+  {
+   "id": "cothe-ch09-t4-l5",
+   "goc": "ct09.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoảng cách giữa hai tiếng thình thịch dài dần. Cốm hết phải nói nhanh như đọc líu lưỡi."
+  },
+  {
+   "id": "cothe-ch09-t4-l6",
+   "goc": "ct09.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhưng nếu đau ngực hay chóng mặt, phải dừng lại và báo người lớn ngay nhé."
+  },
+  {
+   "id": "cothe-ch09-t4-c1",
+   "goc": "ct09.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chạy thì nhanh, nghỉ thì chậm!"
+  },
+  {
+   "id": "cothe-ch09-t4-c2",
+   "goc": "ct09.t4.c2",
+   "scene": "s4",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tớ đang hít thở thật chậm đây!"
+  },
+  {
+   "id": "cothe-ch09-t4-c3",
+   "goc": "ct09.t4.c3",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tim tớ cũng chậm lại rồi!"
+  },
+  {
+   "id": "cothe-ch09-t5-l1",
+   "goc": "ct09.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát trong Đồng Hồ Cát Tí Hon chảy hết. Tàu bay ra, Lịch Nhỏ chiếu đầu cam. Cả đội to trở lại bên vạch xuất phát."
+  },
+  {
+   "id": "cothe-ch09-t5-l2",
+   "goc": "ct09.t5.l2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chạy nhảy mỗi ngày giúp tim khoẻ hơn. Tim cũng giống cơ bắp, càng tập càng khoẻ."
+  },
+  {
+   "id": "cothe-ch09-t5-l3",
+   "goc": "ct09.t5.l3",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Hay quá! Vậy mai tớ lại chạy với Đậu, nhưng chạy chậm hơn chút."
+  },
+  {
+   "id": "cothe-ch09-t5-l4",
+   "goc": "ct09.t5.l4",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Được! Mình chạy vừa sức, mệt thì nghỉ nhé, Minh!"
+  },
+  {
+   "id": "cothe-ch09-t5-l5",
+   "goc": "ct09.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ra là tim! Kể cả lúc Minh về đích nằm nghỉ, cậu ấy vẫn thình thịch làm việc."
+  },
+  {
+   "id": "cothe-ch09-t5-l6",
+   "goc": "ct09.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay xa tít về phía Đà Nẵng."
+  },
+  {
+   "id": "cothe-ch09-q1-cauHoi",
+   "goc": "ct09.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tim to bằng gì?"
+  },
+  {
+   "id": "cothe-ch09-q1-khen",
+   "goc": "ct09.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tim cỡ nắm tay."
+  },
+  {
+   "id": "cothe-ch09-q1-goiY",
+   "goc": "ct09.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nắm tay của chính em đó."
+  },
+  {
+   "id": "cothe-ch09-q1-lc1",
+   "goc": "ct09.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nắm tay"
+  },
+  {
+   "id": "cothe-ch09-q1-lc2",
+   "goc": "ct09.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả dưa hấu"
+  },
+  {
+   "id": "cothe-ch09-q1-lc3",
+   "goc": "ct09.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt đậu"
+  },
+  {
+   "id": "cothe-ch09-q2-cauHoi",
+   "goc": "ct09.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao chạy thì tim đập nhanh?"
+  },
+  {
+   "id": "cothe-ch09-q2-khen",
+   "goc": "ct09.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Tim đập nhanh để đưa máu kịp."
+  },
+  {
+   "id": "cothe-ch09-q2-goiY",
+   "goc": "ct09.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cơ bắp cần nhiều máu hơn."
+  },
+  {
+   "id": "cothe-ch09-q2-lc1",
+   "goc": "ct09.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để đưa máu kịp"
+  },
+  {
+   "id": "cothe-ch09-q2-lc2",
+   "goc": "ct09.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì tim bị hỏng"
+  },
+  {
+   "id": "cothe-ch09-q2-lc3",
+   "goc": "ct09.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì tim buồn ngủ"
+  },
+  {
+   "id": "cothe-ch09-ket",
+   "goc": "ct09.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trái tim!"
+  },
+  {
+   "id": "cothe-ch09-t5-c1",
+   "goc": "ct09.t5.c1",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mai mình chạy tiếp nhé!"
+  },
+  {
+   "id": "cothe-ch09-t5-c2",
+   "goc": "ct09.t5.c2",
+   "scene": "s5",
+   "voice": "minh",
+   "speaker": "Minh",
+   "text": "Tim ơi, cố lên!"
+  },
+  {
+   "id": "cothe-ch09-t5-c3",
+   "goc": "ct09.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tim khoẻ thì chạy xa!"
+  }
+ ]
+}

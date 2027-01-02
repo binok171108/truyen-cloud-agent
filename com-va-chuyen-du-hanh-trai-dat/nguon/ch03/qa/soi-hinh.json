@@ -1,0 +1,66 @@
+{
+ "ma": "c2e419675c49c302e0c5757de0b9a680",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch03/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất phía sau là vòm đá tím và ba quả núi lửa bốc khói. Lớp gần có máy thời gian xanh lam bên trái, hồ dung nham cam có bọt đá bên phải. Cả bốn bạn thấy rõ mặt, chân đặt trên đá."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch03/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Ngọn núi lửa lớn chiếm giữa khung, còn nguội. Lớp gần là tảng đá tròn bên suối dung nham và cụm cột đá xanh tím hai bên. Bong bóng ôm cả nhóm, Sao Ước bay bên trong, không ai bị che."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch03/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Ba núi lửa xa và chồng đá dẹt là thứ to nhất phía sau. Gần là miệng hố có vành bên phải và khe nứt cam dưới chân. Ba bạn đứng trong bong bóng, đủ mặt, không ai chìm đất."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch03/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Trở lại bên vòm đá tím, lần này trời sáng dịu hơn. Gần có máy thời gian và vũng dung nham với bọt vàng. Cốm nghiêng mặt nhìn hồ, Tí và Lịch Nhỏ rõ mặt, máy không che ai."
+  },
+  {
+   "cho": "s1b3",
+   "hoi": "Đặt /tmp/soi/ch03/s1b3-truoc.jpg cạnh s1b3-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước chỉ có vòng nét đứt quanh nhóm, sau khi vuốt thì bong bóng trong suốt phồng to ôm cả nhóm, Cốm giơ tay mừng. Bé hiểu mình vừa thổi bong bóng bảo vệ."
+  },
+  {
+   "cho": "s1b8",
+   "hoi": "Đặt /tmp/soi/ch03/s1b8-truoc.jpg cạnh s1b8-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Các bọt đá lúc đầu nhỏ, có cái mới nhú. Sau khi chạm cả bốn bọt phồng to gấp đôi, có vành sóng loang quanh. Bé thấy bọt lớn lên sau ngón tay."
+  },
+  {
+   "cho": "s2b1",
+   "hoi": "Đặt /tmp/soi/ch03/s2b1-truoc.jpg cạnh s2b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước là núi tối, sau khi kéo thì miệng núi vàng rực và bốn dòng dung nham chảy tới chân núi. Đây là thay đổi lớn và dễ hiểu nhất chương."
+  },
+  {
+   "cho": "s3b8",
+   "hoi": "Đặt /tmp/soi/ch03/s3b8-truoc.jpg cạnh s3b8-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Quả cầu nhỏ trên đế xanh hứng mảnh đá rơi, sau năm mảnh thì to hơn rõ rệt và nhiều vết nứt sáng. Bé hiểu đá rơi làm Trái Đất lớn thêm."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/03.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s1b4 Lịch Nhỏ đang nói mà không có trong khung (khung chỉ vào đồng hồ của máy), s1b1 cả nhóm còn nhỏ vì đang bước ra cổng, s3b6 Tí quay lưng. Không sửa, vì chủ truyện đã duyệt chương này."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch03/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 1 có cổng vòm hoa và hàng cây tròn, bìa chương 2 là lan can và vòng cung sao giữa trời, còn chương 3 là nón núi lửa với cột đá đứng. Bỏ màu vẫn khác hẳn."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu nào. Chữ duy nhất là số trên mặt đồng hồ của máy thời gian và vở của Tí, đều là nét vẽ trang trí."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: dong.glb: 7136 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. dong.glb là bốn dòng dung nham uốn theo sườn núi, hiện to gần nửa màn hình ở cảnh 2 nên cần nhiều tam giác để mép chảy mềm."
+  }
+ ]
+}

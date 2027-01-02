@@ -1,0 +1,76 @@
+{
+ "ma": "b674e3ccd495c6bc48d7f161fff078a8",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch06/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Dãy hòn đá tròn khổng lồ màu hồng và cam là thứ to nhất phía sau. Lớp gần có chùm tinh thể tím hồng và đá cuội trên cát có vệt nắng. Ba bạn vừa bước ra cổng, máy thời gian đang đáp xuống từ góc trên, không ai bị che mặt."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch06/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Màn kính tròn viền vàng cao hơn hai lần các bạn, đứng giữa hai chồng đá. Gần là kính hiển vi xanh và tinh thể tím. Tí cúi nhìn kính đúng như lời, thanh kéo chạm mép trên của màn nhưng không che hình bên trong."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch06/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vẫn là màn tròn, nay chỉ còn một vi khuẩn màu cam ở giữa. Gần có kính hiển vi và sỏi. Tí, Cốm nghiêng mặt nhìn lên màn, Lịch Nhỏ quay ra, chân ai cũng đặt trên cát."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch06/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vách đá nhiều lớp như bánh kem chiếm nửa phải khung hình, rất khác hai khu trước. Gần có chồng đá dẹt bên trái và sỏi màu dưới chân vách. Cả nhóm trong bong bóng, không ai lơ lửng ngoài Sao Ước vốn biết bay."
+  },
+  {
+   "cho": "s2b1",
+   "hoi": "Đặt /tmp/soi/ch06/s2b1-truoc.jpg cạnh s2b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Lúc đầu chỉ là các chấm nhỏ nhạt, kéo xong thì chấm to lên thành đàn vi khuẩn có mắt, đuôi, nhiều màu. Bé hiểu mình vừa chỉnh kính cho rõ."
+  },
+  {
+   "cho": "s3b3",
+   "hoi": "Đặt /tmp/soi/ch06/s3b3-truoc.jpg cạnh s3b3-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Bốn mẩu chất bổ vàng biến mất sau khi kéo vào, bạn vi khuẩn cam dài ra gần gấp rưỡi. Rõ là ăn vào thì lớn."
+  },
+  {
+   "cho": "s3b5",
+   "hoi": "Đặt /tmp/soi/ch06/s3b5-truoc.jpg cạnh s3b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Một vi khuẩn dài thành tám bạn nhỏ xếp khắp màn. Bé nhìn số lượng tăng là hiểu chia đôi nhiều lần."
+  },
+  {
+   "cho": "s4b5",
+   "hoi": "Đặt /tmp/soi/ch06/s4b5-truoc.jpg cạnh s4b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Vách đá tối chỉ có một quầng đèn, sau khi soi thì sáng lại và hiện ba dấu vết: vòm vân nâu, chuỗi hạt cam và đám que hồng. Ba hình khác nhau nên dễ nhận."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/06.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s2b3 màn tròn bị cắt mép phải, s3b4 màn cũng bị cắt vì khung ôm ba bạn, s1b2 Tí ra ngoài khung để nhìn đồng hồ của máy. Người đang nói đều thấy mặt, nên giữ, không sửa câu nào."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch06/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 4 là quả cầu nứt treo sau lan can, chương 5 là tháp đá chồng trên đường chân trời biển, chương 6 là màn tròn lớn giữa hai cột đá cuội dưới nước. Ba bóng khác hẳn nhau."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Chương này không dựng biển hiệu. Chỉ có mặt số trên núm đỏ của màn kính và nét chữ giả trong vở của Tí."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: man.glb: 6120 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Màn tròn là vật chủ đạo, có lúc chiếm nửa màn hình nên viền cần mịn, và chỉ có một cái trong cả chương."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: tebao.glb: 5580 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Đây là vi khuẩn trong suốt phóng to ở s2b7 và s2b8, nhìn rất gần nên vỏ và sợi vàng bên trong phải tròn mịn."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s1b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Nhìn ảnh s1b1 thì bàn chân cả ba bạn vẫn hở trên thanh phụ đề khoảng một gót chân, chỉ sát chứ không bị che."
+  }
+ ]
+}

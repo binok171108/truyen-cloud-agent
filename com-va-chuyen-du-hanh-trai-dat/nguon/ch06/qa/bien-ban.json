@@ -1,0 +1,18 @@
+{
+ "chuong": "06",
+ "dat": true,
+ "ma": "b674e3ccd495c6bc48d7f161fff078a8",
+ "ban": "2027-01-02",
+ "luc": "2027-01-02T09:38:17.881Z",
+ "tro": [
+  "s2b1 slider",
+  "s3b3 drag",
+  "s3b5 tap",
+  "s4b5 denpin"
+ ],
+ "nhac": [
+  "man.glb: 6120 tam giác",
+  "tebao.glb: 5580 tam giác",
+  "phụ đề che chân ở khung mở cảnh s1b1"
+ ]
+}

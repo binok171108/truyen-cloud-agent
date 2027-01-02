@@ -1,0 +1,1311 @@
+{
+ "_doc": "Điền đủ mọi chương TRƯỚC khi dựng hình rồi chạy: node tools/kiem-chuong.mjs bang. matBang chọn trong danh sách _matBang. vatChuDao: vật to nhất, nhìn bóng cũng nhận ra, không chương nào trùng. mark: tên W.mark(…) đặt tại vật đó trong world.py. quayLai: chỉ điền khi lời truyện thật sự trở lại nơi cũ: { \"chuong\": \"03\", \"lyDo\": \"…\", \"khacGi\": \"…\" }. tuLam: cây hay đồ kho không có, phải tự nặn: { \"ten\": \"lý do\" }",
+ "_matBang": [
+  "nhà mở mặt trước",
+  "phòng kín trong nhà",
+  "sân rộng có vật giữa",
+  "phố hai lớp nhà",
+  "chợ sạp so le",
+  "bờ nước",
+  "cầu bắc qua nước",
+  "bậc thang, sườn dốc",
+  "vườn luống, ruộng",
+  "rừng, lối giữa cây",
+  "hang, vòm, đường hầm",
+  "đồi trống một vật khổng lồ",
+  "bến tàu, nhà ga",
+  "lâu đài, đền, tháp",
+  "dưới nước",
+  "trên không, mái nhà",
+  "trong cơ thể",
+  "công trường, xưởng",
+  "sân khấu, sân chơi",
+  "băng tuyết, sa mạc"
+ ],
+ "chuong": {
+  "01": {
+   "diaDiem": "nhà Tí, từ phòng học ra hiên rồi tới cuối vườn",
+   "a": {
+    "noi": "phòng học có ngăn kéo bí mật",
+    "matBang": "phòng kín trong nhà",
+    "vatChuDao": "bàn học ngăn kéo",
+    "mark": "ban"
+   },
+   "b": {
+    "noi": "hiên sau có bồn hoa đồng hồ",
+    "matBang": "sân rộng có vật giữa",
+    "vatChuDao": "đồng hồ hoa 24 giờ",
+    "mark": "dongho"
+   },
+   "c": {
+    "noi": "bãi cất cánh trên đồi cỏ",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "cổng vòm thời gian",
+    "mark": "cong"
+   },
+   "anhSang": [
+    "morning",
+    "golden",
+    "day",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "kéo ngăn kéo",
+     "vat": "ngăn kéo",
+     "doiGi": "mở ra, ánh sáng trào lên, đĩa bay phồng to"
+    },
+    {
+     "viec": "quay kim đồng hồ",
+     "vat": "kim đồng hồ hoa",
+     "doiGi": "kim quay, khủng long gỗ mọc lên"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "dongho": "đồng hồ hoa 24 giờ to như bồn hoa theo lời trang 4, không phải đồng hồ đứng",
+    "anhdao": "anh đào tròn hồng nhạt đã duyệt ở chương 1, tán thấp hơn cây đào của kho để không che mái nhà",
+    "vonghoa": "vòng hoa treo trên cánh cửa hiên sau, kho không có",
+    "bauhoa": "bồn hoa trước cửa sổ tròn, lá phải vừa khung cửa, kho không có",
+    "mathoa": "mặt lá của đồng hồ hoa, phải nằm đúng vòng số 24 giờ",
+    "lavom": "dây lá quấn quanh vòm cổng thời gian, kho không có dây leo cong theo vòm",
+    "giantim": "giàn hoa tím rủ dưới mái hiên, kho không có dây hoa rủ",
+    "goco": "gò cỏ tròn nâng cổng thời gian, là nền đất chứ không phải cây"
+   }
+  },
+  "02": {
+   "diaDiem": "cầu kính giữa vũ trụ khi chưa có Mặt Trời",
+   "a": {
+    "noi": "cầu kính đường ray sao",
+    "matBang": "trên không, mái nhà",
+    "vatChuDao": "cổng đường ray sao",
+    "mark": "raysao"
+   },
+   "b": {
+    "noi": "đài nhìn tinh vân",
+    "matBang": "trên không, mái nhà",
+    "vatChuDao": "đám mây xoáy khổng lồ",
+    "mark": "mayxoay"
+   },
+   "c": {
+    "noi": "vành bụi quanh Mặt Trời non",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "quả cầu đá đang vón",
+    "mark": "caudda"
+   },
+   "anhSang": [
+    "vũ trụ lam",
+    "vũ trụ hồng",
+    "nắng mới",
+    "golden"
+   ],
+   "tro": [
+    {
+     "viec": "xoáy đám mây",
+     "vat": "đám mây tinh vân",
+     "doiGi": "quay nhanh dần, tay xoắn thu vào giữa"
+    },
+    {
+     "viec": "kéo đá bám vào nhau",
+     "vat": "các hạt đá",
+     "doiGi": "dính thành sỏi rồi thành quả cầu lớn"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "dia": "đĩa bụi quay quanh Mặt Trời non, không phải cái đĩa"
+   }
+  },
+  "03": {
+   "diaDiem": "cánh đồng đá nóng của Trái Đất mới sinh",
+   "a": {
+    "noi": "bờ hồ dung nham",
+    "matBang": "bờ nước",
+    "vatChuDao": "cụm cột đá nghiêng bên hồ lửa",
+    "mark": "holua"
+   },
+   "b": {
+    "noi": "chân núi lửa",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "ngọn núi lửa lớn",
+    "mark": "nui"
+   },
+   "c": {
+    "noi": "cao nguyên lỗ chỗ hố",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "hố va chạm có vành",
+    "mark": "holon"
+   },
+   "anhSang": [
+    "lửa cam",
+    "lửa đỏ",
+    "chạng vạng",
+    "bình minh"
+   ],
+   "tro": [
+    {
+     "viec": "kéo đá nóng dâng lên",
+     "vat": "núi lửa",
+     "doiGi": "miệng sáng, phun cột lửa, dung nham chảy thành dòng"
+    },
+    {
+     "viec": "hứng đá trời rơi",
+     "vat": "quả cầu Trái Đất",
+     "doiGi": "mỗi mảnh rơi vào thì quả cầu to thêm"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "da_": "hàm màu đá cháy, nặn riêng vì cảnh thời xưa hoặc dưới nước, kho chung chỉ có cây và đá ngày nay"
+   }
+  },
+  "04": {
+   "diaDiem": "đài kính trên cao rồi mặt đất cam thời Mặt Trăng ra đời",
+   "a": {
+    "noi": "ban công kính có gọng vòm",
+    "matBang": "trên không, mái nhà",
+    "vatChuDao": "nửa quả cầu Trái Đất nứt đỏ",
+    "mark": "traidatdo"
+   },
+   "b": {
+    "noi": "đài tròn giữa vành mảnh vỡ",
+    "matBang": "trên không, mái nhà",
+    "vatChuDao": "quả cầu ba vành lồng nhau",
+    "mark": "cauvong"
+   },
+   "c": {
+    "noi": "mặt đất cam nhìn Mặt Trăng",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "chồng đá tròn cao",
+    "mark": "chongda"
+   },
+   "anhSang": [
+    "vũ trụ",
+    "dusk",
+    "night"
+   ],
+   "tro": [
+    {
+     "viec": "kéo quả cầu đá lao tới",
+     "vat": "quả cầu đá",
+     "doiGi": "va vào Trái Đất, mảnh bắn ra thành vành"
+    },
+    {
+     "viec": "xoay vành mảnh vỡ",
+     "vat": "vành mảnh vỡ",
+     "doiGi": "các mảnh dính dần thành Mặt Trăng tròn"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "05": {
+   "diaDiem": "vùng đá nguội trong cơn mưa dài nghìn năm",
+   "a": {
+    "noi": "đồng đá xám nứt nẻ",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "miệng khe phun hơi nước",
+    "mark": "khe1"
+   },
+   "b": {
+    "noi": "sườn đá có máng nước",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "thác đá bậc thang",
+    "mark": "thacda"
+   },
+   "c": {
+    "noi": "mỏm đá nhìn ra đại dương đầu tiên",
+    "matBang": "bờ nước",
+    "vatChuDao": "tháp muối trắng",
+    "mark": "thapmuoi"
+   },
+   "anhSang": [
+    "dawn",
+    "mưa",
+    "day",
+    "morning"
+   ],
+   "tro": [
+    {
+     "viec": "chạm khe đất",
+     "vat": "ba khe đất",
+     "doiGi": "hơi bốc lên đọng thành ba đám mây"
+    },
+    {
+     "viec": "dẫn dòng nước",
+     "vat": "dòng suối",
+     "doiGi": "nước chảy xuống bậc đá, lòng chảo đầy dần"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "da_": "hàm màu đá nguội, nặn riêng vì cảnh thời xưa hoặc dưới nước, kho chung chỉ có cây và đá ngày nay"
+   }
+  },
+  "06": {
+   "diaDiem": "đáy biển nông nơi có sự sống đầu tiên",
+   "a": {
+    "noi": "đáy cát giữa hòn đá tròn",
+    "matBang": "dưới nước",
+    "vatChuDao": "cụm ống khói đáy biển",
+    "mark": "suoi_a"
+   },
+   "b": {
+    "noi": "màn tròn giữa hai trụ đá",
+    "matBang": "dưới nước",
+    "vatChuDao": "màn kính tròn lớn",
+    "mark": "mantron"
+   },
+   "c": {
+    "noi": "vách đá nhiều lớp",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "vách đá bánh kem",
+    "mark": "vachda"
+   },
+   "anhSang": [
+    "bien",
+    "biensau",
+    "bienchieu"
+   ],
+   "tro": [
+    {
+     "viec": "vặn kính cho rõ",
+     "vat": "màn kính tròn",
+     "doiGi": "chấm mờ rõ dần thành đàn vi khuẩn bơi"
+    },
+    {
+     "viec": "chạm vi khuẩn",
+     "vat": "các vi khuẩn",
+     "doiGi": "một tách thành hai, bốn, tám"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "07": {
+   "diaDiem": "vịnh nước nông, đồng băng và bờ biển nước Úc",
+   "a": {
+    "noi": "vịnh đá phủ thảm xanh",
+    "matBang": "bờ nước",
+    "vatChuDao": "bè mây trên tảng đá phẳng",
+    "mark": "bemay"
+   },
+   "b": {
+    "noi": "đồng băng trắng có núi lửa xa",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "núi lửa phủ băng",
+    "mark": "mieng"
+   },
+   "c": {
+    "noi": "bờ biển Úc ngày nay",
+    "matBang": "bờ nước",
+    "vatChuDao": "đá nấm xtrô-ma-tô-lít",
+    "mark": "danam"
+   },
+   "anhSang": [
+    "morning",
+    "day",
+    "bang",
+    "nang"
+   ],
+   "tro": [
+    {
+     "viec": "gạt mây cho nắng xuống",
+     "vat": "đám mây",
+     "doiGi": "tản ra, chuỗi hạt xanh sáng từng hạt"
+    },
+    {
+     "viec": "cho núi lửa phun khí",
+     "vat": "quả địa cầu trắng",
+     "doiGi": "băng tan dần thành xanh"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "da_a": "hàm màu đá phủ thảm vi khuẩn, nặn riêng vì cảnh thời xưa hoặc dưới nước, kho chung chỉ có cây và đá ngày nay",
+    "chan": "chiếc chăn khí mỏng giữ ấm quanh địa cầu, kho chung không có món này",
+    "nam": "đá nấm xtrô-ma-tô-lít, không phải cây nấm",
+    "co": "cỏ bụi khô bờ biển Úc, kho không có",
+    "bui": "bụi muối bờ biển Úc, kho không có"
+   }
+  },
+  "08": {
+   "diaDiem": "đất đỏ gỉ sắt, bàn nước lục địa và biển tảo",
+   "a": {
+    "noi": "đồi đất đỏ bậc thang",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "đinh sắt gỉ khổng lồ",
+    "mark": "dinhsat"
+   },
+   "b": {
+    "noi": "khoảng sân quanh bàn nước tròn",
+    "matBang": "sân rộng có vật giữa",
+    "vatChuDao": "bàn nước bản đồ lục địa",
+    "mark": "bannuoc"
+   },
+   "c": {
+    "noi": "vườn đá tím dưới biển",
+    "matBang": "dưới nước",
+    "vatChuDao": "màn tế bào hồng",
+    "mark": "mantebao"
+   },
+   "anhSang": [
+    "golden",
+    "dusk",
+    "day",
+    "biensau"
+   ],
+   "tro": [
+    {
+     "viec": "kéo vệt sáng lao xuống",
+     "vat": "mặt đất đỏ",
+     "doiGi": "hố tròn mở ra, bụi tung lên"
+    },
+    {
+     "viec": "kéo bốn mảnh đất",
+     "vat": "bốn mảnh lục địa",
+     "doiGi": "trôi lại dính thành siêu lục địa"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {
+    "da_": "nặn riêng vì cảnh thời xưa hoặc dưới nước, kho chung chỉ có cây và đá ngày nay",
+    "to": "tổ hợp tế bào tảo nối sợi, không phải hũ kẹo"
+   }
+  },
+  "09": {
+   "diaDiem": "Trái Đất cầu tuyết rồi khu vườn biển đầu tiên",
+   "a": {
+    "noi": "bờ đá đen trong mưa",
+    "matBang": "bờ nước",
+    "vatChuDao": "địa cầu lớn đóng băng",
+    "mark": "diacau"
+   },
+   "b": {
+    "noi": "khe băng xanh ngọc",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "vòm băng xanh",
+    "mark": "vombang"
+   },
+   "c": {
+    "noi": "vườn lá biển mềm",
+    "matBang": "dưới nước",
+    "vatChuDao": "lá Charnia cao",
+    "mark": "charnia"
+   },
+   "anhSang": [
+    "cloudy",
+    "bang",
+    "bien",
+    "biensau"
+   ],
+   "tro": [
+    {
+     "viec": "quay địa cầu",
+     "vat": "quả địa cầu",
+     "doiGi": "băng lan từ hai cực tới xích đạo"
+    },
+    {
+     "viec": "kéo cho khí dày lên",
+     "vat": "quả địa cầu băng",
+     "doiGi": "băng tan, biển xanh hiện ra"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "10": {
+   "diaDiem": "biển Cam-bri đông vui",
+   "a": {
+    "noi": "rạn hải miên ống",
+    "matBang": "dưới nước",
+    "vatChuDao": "cụm ống hải miên vàng",
+    "mark": "haimien"
+   },
+   "b": {
+    "noi": "vòm đá và vườn sứa",
+    "matBang": "dưới nước",
+    "vatChuDao": "vòm đá san hô",
+    "mark": "vomda"
+   },
+   "c": {
+    "noi": "bờ đá cát trống trơn",
+    "matBang": "bờ nước",
+    "vatChuDao": "mỏm đá cát hình lưỡi",
+    "mark": "momcat"
+   },
+   "anhSang": [
+    "bien",
+    "biensau",
+    "bien",
+    "nang"
+   ],
+   "tro": [
+    {
+     "viec": "ghép ba dải vỏ",
+     "vat": "bọ ba thuỳ",
+     "doiGi": "ba dải khớp lại, bọ bò đi"
+    },
+    {
+     "viec": "chạm năm con mắt",
+     "vat": "con Ô-pa-bi-ni-a",
+     "doiGi": "năm mắt mở lần lượt"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "11": {
+   "diaDiem": "rạn san hô Ô-đô-vích và bờ rêu đầu tiên",
+   "a": {
+    "noi": "vườn san hô nhiều màu",
+    "matBang": "dưới nước",
+    "vatChuDao": "tháp san hô và ốc vỏ thẳng",
+    "mark": "thapsanho"
+   },
+   "b": {
+    "noi": "bờ đá ướt có vũng thuỷ triều",
+    "matBang": "bờ nước",
+    "vatChuDao": "tảng đá rêu",
+    "mark": "tangreu"
+   },
+   "c": {
+    "noi": "vịnh cực nam lộ bãi cạn",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "vách băng cao",
+    "mark": "vachbang"
+   },
+   "anhSang": [
+    "bien",
+    "day",
+    "golden",
+    "bang"
+   ],
+   "tro": [
+    {
+     "viec": "đưa sóng táp vào đá",
+     "vat": "tảng đá",
+     "doiGi": "rêu loang dần thành thảm"
+    },
+    {
+     "viec": "cho băng dày lên",
+     "vat": "mực nước biển",
+     "doiGi": "nước hạ xuống, bãi cạn trơ ra"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "12": {
+   "diaDiem": "biển Đê-vôn, thời của các loài cá",
+   "a": {
+    "noi": "đồi cát dưới nước xanh thẫm",
+    "matBang": "dưới nước",
+    "vatChuDao": "đồi cát lượn sóng",
+    "mark": "doicat"
+   },
+   "b": {
+    "noi": "rạn đá lớn nhiều bậc",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "đầu cá giáp khổng lồ",
+    "mark": "cagiap"
+   },
+   "c": {
+    "noi": "bờ bùn nông có nắng",
+    "matBang": "bờ nước",
+    "vatChuDao": "khúc cây trôi bên bờ bùn",
+    "mark": "bobun"
+   },
+   "anhSang": [
+    "biensau",
+    "bien",
+    "bienchieu"
+   ],
+   "tro": [
+    {
+     "viec": "kéo cho hàm mở",
+     "vat": "cá giáp đầu",
+     "doiGi": "hàm há ra rồi ngoạm lại"
+    },
+    {
+     "viec": "dẫn giọt ôxy",
+     "vat": "khe mang cá",
+     "doiGi": "mang đỏ hồng lên, cá quẫy đuôi"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "13": {
+   "diaDiem": "rừng đầm lầy than đá",
+   "a": {
+    "noi": "rừng cây thân vảy cao vút",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "thân cây vảy khổng lồ",
+    "mark": "thanvay"
+   },
+   "b": {
+    "noi": "hồ đầm của chuồn chuồn lớn",
+    "matBang": "bờ nước",
+    "vatChuDao": "gốc cây đổ giữa hồ",
+    "mark": "caydo"
+   },
+   "c": {
+    "noi": "hố đất cắt lát",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "vách đất ba lớp có than",
+    "mark": "vachthan"
+   },
+   "anhSang": [
+    "rung",
+    "morning",
+    "golden"
+   ],
+   "tro": [
+    {
+     "viec": "gắn vảy hình thoi",
+     "vat": "thân cây",
+     "doiGi": "vảy phủ kín dần lên thân"
+    },
+    {
+     "viec": "ép từng lớp bùn",
+     "vat": "lớp cây xanh",
+     "doiGi": "dẹt xuống, sẫm lại thành than đen"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "14": {
+   "diaDiem": "siêu lục địa Pan-gê-a khô nóng rồi tách ra",
+   "a": {
+    "noi": "bãi đá đỏ khô",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "vách đá đỏ hình cánh buồm",
+    "mark": "vachdo"
+   },
+   "b": {
+    "noi": "đồng đất nứt lửa",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "khe lửa dài bốc khói",
+    "mark": "khelua"
+   },
+   "c": {
+    "noi": "góc mô hình mảng lục địa",
+    "matBang": "công trường, xưởng",
+    "vatChuDao": "bàn mô hình lớn",
+    "mark": "banmohinh"
+   },
+   "d": {
+    "noi": "dãy núi giữa đại dương",
+    "matBang": "dưới nước",
+    "vatChuDao": "sống núi có khe đá nóng",
+    "mark": "songnui"
+   },
+   "anhSang": [
+    "nang",
+    "golden",
+    "khói đỏ",
+    "day",
+    "biendem",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "ghép các mảnh bản đồ",
+     "vat": "mảnh lục địa",
+     "doiGi": "khớp lại thành một, biển vây quanh"
+    },
+    {
+     "viec": "kéo hai mảng húc nhau",
+     "vat": "hai mảng đất",
+     "doiGi": "đội lên thành dãy núi"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "15": {
+   "diaDiem": "vùng đất đỏ kỷ Tam Điệp",
+   "a": {
+    "noi": "chân vách đá ba tầng",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "vách đá ba tầng màu",
+    "mark": "vachbatang"
+   },
+   "b": {
+    "noi": "trảng cát làm đường chạy",
+    "matBang": "sân rộng có vật giữa",
+    "vatChuDao": "cây tuế cổ thân to",
+    "mark": "caytue"
+   },
+   "c": {
+    "noi": "gò đất bên vũng nước chiều",
+    "matBang": "bờ nước",
+    "vatChuDao": "gò đất cao",
+    "mark": "godat"
+   },
+   "anhSang": [
+    "nang",
+    "morning",
+    "day",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "xếp ba lớp đá",
+     "vat": "ba phiến đá",
+     "doiGi": "chồng lên nhau đúng thứ tự"
+    },
+    {
+     "viec": "nối chân với con vật",
+     "vat": "thẻ hình bốn cái chân",
+     "doiGi": "dây nối sáng lên, con vật đứng vào chỗ"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "16": {
+   "diaDiem": "rừng thông kỷ Giu-ra",
+   "a": {
+    "noi": "rừng thông ẩm của khủng long cổ dài",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "khủng long cổ dài vượt tán",
+    "mark": "codai"
+   },
+   "b": {
+    "noi": "trảng dương xỉ có cây cổ thụ",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "cây cổ thụ của chim cổ",
+    "mark": "caycothu"
+   },
+   "c": {
+    "noi": "hồ lớn hoàng hôn",
+    "matBang": "bờ nước",
+    "vatChuDao": "khúc gỗ lớn nghiêng bên hồ",
+    "mark": "khucgolon"
+   },
+   "anhSang": [
+    "rung",
+    "day",
+    "golden",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "nâng cổ khủng long",
+     "vat": "cổ Bra-chi-ô-sau-rút",
+     "doiGi": "vươn lên tới ngọn, nhai lá"
+    },
+    {
+     "viec": "dựng tấm lưng",
+     "vat": "tấm lưng Stê-gô-sau-rút",
+     "doiGi": "dựng lên từng tấm"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "17": {
+   "diaDiem": "đồi hoa đầu tiên kỷ Phấn Trắng",
+   "a": {
+    "noi": "đồi dương xỉ có hoa nở",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "bụi mộc lan khổng lồ",
+    "mark": "moclan"
+   },
+   "b": {
+    "noi": "bờ sông có tổ trứng",
+    "matBang": "bờ nước",
+    "vatChuDao": "tổ trứng bằng đất",
+    "mark": "totrung"
+   },
+   "c": {
+    "noi": "đồng thoáng dưới sườn đồi",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "sườn đồi của khủng long bạo chúa",
+    "mark": "suondoi"
+   },
+   "anhSang": [
+    "morning",
+    "day",
+    "golden",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "dẫn ong mang phấn",
+     "vat": "hoa mộc lan",
+     "doiGi": "bông thứ hai, thứ ba nở ra"
+    },
+    {
+     "viec": "chạm trứng",
+     "vat": "ba quả trứng",
+     "doiGi": "nứt vỏ, khủng long con chui ra"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "18": {
+   "diaDiem": "đồng bằng cuối kỷ Phấn Trắng, trước và sau bụi",
+   "a": {
+    "noi": "đồng cọ quạt",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "cọ quạt lớn tán xoè",
+    "mark": "coquat"
+   },
+   "b": {
+    "noi": "hang trú dưới vách đất",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "cửa hang có rễ cây",
+    "mark": "cuahang"
+   },
+   "c": {
+    "noi": "đồng xanh trở lại",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "cây non trên gò",
+    "mark": "caynon"
+   },
+   "anhSang": [
+    "morning",
+    "golden",
+    "tối bụi",
+    "morning"
+   ],
+   "tro": [
+    {
+     "viec": "kéo cho bụi che trời",
+     "vat": "bầu trời và lá cây",
+     "doiGi": "trời tối dần, lá rũ xuống"
+    },
+    {
+     "viec": "lau bụi trên trời",
+     "vat": "lớp bụi",
+     "doiGi": "tan đi, nắng xuống, cỏ mọc"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "19": {
+   "diaDiem": "ven rừng của các loài thú đầu tiên",
+   "a": {
+    "noi": "hang thú dưới rễ cây đêm trăng",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "gốc cây rễ to có hang",
+    "mark": "reto"
+   },
+   "b": {
+    "noi": "rừng ấm của ngựa tí hon",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "thước gỗ đo ngựa cao",
+    "mark": "thuocngua"
+   },
+   "c": {
+    "noi": "cửa sông ra biển",
+    "matBang": "bờ nước",
+    "vatChuDao": "doi cát hình lưỡi cong",
+    "mark": "doicatcong"
+   },
+   "anhSang": [
+    "night",
+    "dawn",
+    "rung",
+    "day",
+    "golden"
+   ],
+   "tro": [
+    {
+     "viec": "kéo năm tháng",
+     "vat": "chú ngựa tí hon",
+     "doiGi": "cao lớn dần cạnh Tí"
+    },
+    {
+     "viec": "kéo cho chân thành vây",
+     "vat": "tổ tiên cá voi",
+     "doiGi": "chân thành vây rồi bơi ra biển"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "20": {
+   "diaDiem": "Nam Cực hoá băng, đồng cỏ lan và biển megalodon",
+   "a": {
+    "noi": "cực nam từ rừng thành băng",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "vách sông băng nam cực",
+    "mark": "songbang"
+   },
+   "b": {
+    "noi": "rừng thưa thành đồng cỏ",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "bệ gỗ hai chiếc răng",
+    "mark": "berang"
+   },
+   "c": {
+    "noi": "mặt biển có bè quan sát",
+    "matBang": "bờ nước",
+    "vatChuDao": "cá mập megalodon",
+    "mark": "megalodon"
+   },
+   "anhSang": [
+    "day",
+    "bang",
+    "rung",
+    "golden",
+    "cloudy"
+   ],
+   "tro": [
+    {
+     "viec": "quay dòng nước",
+     "vat": "vòng nước quanh Nam Cực",
+     "doiGi": "xoáy quanh và đổi sang màu lạnh"
+    },
+    {
+     "viec": "mài hai chiếc răng",
+     "vat": "hai chiếc răng",
+     "doiGi": "răng thấp mòn hết, răng cao còn lại"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "21": {
+   "diaDiem": "đồng cỏ châu Phi của người cổ",
+   "a": {
+    "noi": "đồng cỏ cao quá đầu",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "cây keo dù đơn độc",
+    "mark": "keodu"
+   },
+   "b": {
+    "noi": "cánh đồng tro ướt Laetoli",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "núi lửa phun tro Laetoli",
+    "mark": "nuitro"
+   },
+   "c": {
+    "noi": "mái đá có bảng xương",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "bảng xương Lucy",
+    "mark": "bangxuong"
+   },
+   "anhSang": [
+    "nang",
+    "golden",
+    "cloudy",
+    "day",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "bước theo nhịp",
+     "vat": "mặt tro ướt",
+     "doiGi": "từng dấu chân in xuống thành hàng"
+    },
+    {
+     "viec": "kéo xương vào bảng",
+     "vat": "các mảnh xương",
+     "doiGi": "gắn đúng chỗ thành bộ xương"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "22": {
+   "diaDiem": "kỷ Băng hà từ đồng tuyết tới hang tranh",
+   "a": {
+    "noi": "đồng tuyết của ma mút",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "vách băng có thước đo",
+    "mark": "vachthuoc"
+   },
+   "b": {
+    "noi": "thảo nguyên quanh bếp lửa",
+    "matBang": "sân rộng có vật giữa",
+    "vatChuDao": "bếp lửa vòng đá",
+    "mark": "beplua"
+   },
+   "c": {
+    "noi": "hang có tranh cổ",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "vách tranh bàn tay",
+    "mark": "vachtay"
+   },
+   "anhSang": [
+    "bang",
+    "cloudy",
+    "day",
+    "golden",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "dùng ngà gạt tuyết",
+     "vat": "lớp tuyết",
+     "doiGi": "dạt sang bên, cỏ lộ ra"
+    },
+    {
+     "viec": "thổi đất đỏ lên tay",
+     "vat": "vách hang",
+     "doiGi": "hình bàn tay in lại"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "23": {
+   "diaDiem": "băng tan, Sa-ha-ra xanh và đảo ma mút cuối",
+   "a": {
+    "noi": "vịnh phía bắc nước dâng",
+    "matBang": "bờ nước",
+    "vatChuDao": "thước phao đỏ cao",
+    "mark": "thuocphao"
+   },
+   "b": {
+    "noi": "Sa-ha-ra có vách tranh",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "vách tranh thú Sa-ha-ra",
+    "mark": "vachthu"
+   },
+   "c": {
+    "noi": "đảo Wrangel lạnh",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "gò cỏ lạnh của ma mút",
+    "mark": "gocolanh"
+   },
+   "anhSang": [
+    "morning",
+    "day",
+    "nang",
+    "golden",
+    "bang"
+   ],
+   "tro": [
+    {
+     "viec": "kéo cho băng tan",
+     "vat": "phao đỏ",
+     "doiGi": "suối chảy, phao nhích lên theo nước"
+    },
+    {
+     "viec": "quay đồng hồ ngược",
+     "vat": "bãi cát",
+     "doiGi": "hoá thành hồ xanh, cây mọc lên"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "24": {
+   "diaDiem": "những cánh đồng và ngôi làng đầu tiên",
+   "a": {
+    "noi": "đồng lúa mì Lưỡng Hà",
+    "matBang": "vườn luống, ruộng",
+    "vatChuDao": "chuồng cọc gỗ bên đồng lúa",
+    "mark": "chuongcoc"
+   },
+   "b": {
+    "noi": "ruộng nước ven sông Dương Tử",
+    "matBang": "bờ nước",
+    "vatChuDao": "nhà sàn mái rơm",
+    "mark": "nhasan"
+   },
+   "c": {
+    "noi": "làng nhà gạch đất cửa trên mái",
+    "matBang": "phố hai lớp nhà",
+    "vatChuDao": "khối nhà chồng bậc",
+    "mark": "khoinha"
+   },
+   "anhSang": [
+    "golden",
+    "day",
+    "morning",
+    "nang",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "gieo hạt",
+     "vat": "luống đất",
+     "doiGi": "hạt rơi xuống, cây non mọc lên"
+    },
+    {
+     "viec": "nặn đất sét",
+     "vat": "khối đất sét",
+     "doiGi": "cao dần thành cái chum"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "25": {
+   "diaDiem": "từ hồ cạn Sa-ha-ra tới sông Nin và kim tự tháp",
+   "a": {
+    "noi": "hồ cạn giữa cát",
+    "matBang": "băng tuyết, sa mạc",
+    "vatChuDao": "lòng hồ cạn hình mắt",
+    "mark": "hocan"
+   },
+   "b": {
+    "noi": "bến thuyền cói sông Nin",
+    "matBang": "bến tàu, nhà ga",
+    "vatChuDao": "thuyền cói hai đầu cong",
+    "mark": "thuyencoi"
+   },
+   "c": {
+    "noi": "phố Uruk và góc thợ khắc chữ",
+    "matBang": "phố hai lớp nhà",
+    "vatChuDao": "đền bậc thang Uruk",
+    "mark": "denuruk"
+   },
+   "d": {
+    "noi": "công trường đá Giza",
+    "matBang": "lâu đài, đền, tháp",
+    "vatChuDao": "kim tự tháp lớn",
+    "mark": "kimtuthap"
+   },
+   "anhSang": [
+    "nang",
+    "morning",
+    "golden",
+    "day",
+    "dusk"
+   ],
+   "tro": [
+    {
+     "viec": "cho nước tràn rồi rút",
+     "vat": "cánh đồng ven sông",
+     "doiGi": "phủ bùn đen, lúa mọc"
+    },
+    {
+     "viec": "quay bánh xe",
+     "vat": "cỗ xe chở chum",
+     "doiGi": "lăn qua phố"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "26": {
+   "diaDiem": "xưởng rèn, bìa rừng và Con đường Tơ lụa",
+   "a": {
+    "noi": "ruộng nứt và xưởng rèn",
+    "matBang": "công trường, xưởng",
+    "vatChuDao": "lò rèn ống khói",
+    "mark": "loren"
+   },
+   "b": {
+    "noi": "ruộng mới mở bên rừng",
+    "matBang": "vườn luống, ruộng",
+    "vatChuDao": "luống đất dài có lưỡi cày",
+    "mark": "luongdat"
+   },
+   "c": {
+    "noi": "trạm dừng của đoàn lạc đà",
+    "matBang": "bến tàu, nhà ga",
+    "vatChuDao": "cổng trạm Tơ lụa",
+    "mark": "congtram"
+   },
+   "anhSang": [
+    "nang",
+    "dusk",
+    "morning",
+    "golden",
+    "cloudy"
+   ],
+   "tro": [
+    {
+     "viec": "kéo ống bễ",
+     "vat": "lò than",
+     "doiGi": "than hồng lên, sắt đỏ rực"
+    },
+    {
+     "viec": "gõ búa theo nhịp",
+     "vat": "thanh sắt đỏ",
+     "doiGi": "dẹt dần thành lưỡi cày"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "27": {
+   "diaDiem": "thời Tiểu Băng hà ở châu Âu và năm không có mùa hè",
+   "a": {
+    "noi": "sông Thames đóng băng",
+    "matBang": "cầu bắc qua nước",
+    "vatChuDao": "cầu đá nhiều vòm",
+    "mark": "cauthames"
+   },
+   "b": {
+    "noi": "làng dưới chân sông băng",
+    "matBang": "bậc thang, sườn dốc",
+    "vatChuDao": "sông băng Alps",
+    "mark": "bangalps"
+   },
+   "c": {
+    "noi": "bờ biển nhìn núi lửa",
+    "matBang": "bờ nước",
+    "vatChuDao": "núi Tam-bô-ra",
+    "mark": "tambora"
+   },
+   "d": {
+    "noi": "đồng lúa Mỹ trong tuyết tháng sáu",
+    "matBang": "vườn luống, ruộng",
+    "vatChuDao": "kho thóc đỏ bên đồng",
+    "mark": "khothoc"
+   },
+   "anhSang": [
+    "bang",
+    "cloudy",
+    "morning",
+    "dusk",
+    "bang"
+   ],
+   "tro": [
+    {
+     "viec": "thổi gió lạnh",
+     "vat": "mặt sông",
+     "doiGi": "đóng băng trắng, lều hội chợ mọc lên"
+    },
+    {
+     "viec": "kéo cho núi phun",
+     "vat": "núi Tam-bô-ra",
+     "doiGi": "phun tro che kín trời"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "28": {
+   "diaDiem": "thời máy hơi nước và nhà kính",
+   "a": {
+    "noi": "xưởng gạch và ga tàu",
+    "matBang": "công trường, xưởng",
+    "vatChuDao": "máy hơi nước bánh đà",
+    "mark": "maydua"
+   },
+   "b": {
+    "noi": "rừng than đá cổ",
+    "matBang": "rừng, lối giữa cây",
+    "vatChuDao": "hố than nhiều lớp",
+    "mark": "hothan"
+   },
+   "c": {
+    "noi": "đài khí có mái vòm kính",
+    "matBang": "sân rộng có vật giữa",
+    "vatChuDao": "hai cột khí xanh đỏ",
+    "mark": "cotkhi"
+   },
+   "anhSang": [
+    "morning",
+    "day",
+    "rung",
+    "golden",
+    "bang"
+   ],
+   "tro": [
+    {
+     "viec": "xúc than",
+     "vat": "nồi hơi",
+     "doiGi": "nước sôi, pít-tông chạy, bánh đà quay"
+    },
+    {
+     "viec": "kéo vùi cây",
+     "vat": "lớp cây xanh",
+     "doiGi": "ép xuống thành than đen"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "29": {
+   "diaDiem": "nhà Cốm và ngôi làng xanh ngày nay",
+   "a": {
+    "noi": "nhà Cốm có giàn mướp",
+    "matBang": "nhà mở mặt trước",
+    "vatChuDao": "giàn mướp trước nhà",
+    "mark": "gianmuop"
+   },
+   "b": {
+    "noi": "đường làng và công viên",
+    "matBang": "phố hai lớp nhà",
+    "vatChuDao": "ba thùng phân loại",
+    "mark": "bathung"
+   },
+   "c": {
+    "noi": "cánh đồng điện gió",
+    "matBang": "đồi trống một vật khổng lồ",
+    "vatChuDao": "cột điện gió cao",
+    "mark": "cotgio"
+   },
+   "anhSang": [
+    "morning",
+    "day",
+    "golden"
+   ],
+   "tro": [
+    {
+     "viec": "tưới cây non",
+     "vat": "cây non",
+     "doiGi": "lớn lên, ra thêm lá"
+    },
+    {
+     "viec": "kéo ba món vào thùng",
+     "vat": "giấy, vỏ chuối, chai nhựa",
+     "doiGi": "mỗi món vào đúng thùng"
+    }
+   ],
+   "quayLai": null,
+   "tuLam": {}
+  },
+  "30": {
+   "diaDiem": "đường về nhà Tí khi trời tối",
+   "a": {
+    "noi": "đường hầm thời gian sáng xanh",
+    "matBang": "hang, vòm, đường hầm",
+    "vatChuDao": "tháp xoắn thời gian",
+    "mark": "thapxoan"
+   },
+   "b": {
+    "noi": "phòng Tí lúc bốn giờ chiều",
+    "matBang": "phòng kín trong nhà",
+    "vatChuDao": "cửa sổ tròn nắng chiều",
+    "mark": "cuasotron"
+   },
+   "c": {
+    "noi": "trước cổng nhà Tí tối trăng",
+    "matBang": "phố hai lớp nhà",
+    "vatChuDao": "cổng nhà và trăng lưỡi liềm",
+    "mark": "congnha"
+   },
+   "anhSang": [
+    "vũ trụ",
+    "night",
+    "golden",
+    "dusk",
+    "night"
+   ],
+   "tro": [
+    {
+     "viec": "gắn sáu mốc",
+     "vat": "tháp xoắn",
+     "doiGi": "các mốc gắn lên đúng thứ tự, sáng dần"
+    },
+    {
+     "viec": "tưới cây non",
+     "vat": "cây non trước cổng",
+     "doiGi": "vươn cao, xoè lá"
+    }
+   ],
+   "quayLai": {
+    "chuong": "01",
+    "lyDo": "lời chương cuối kể cả nhóm về lại đúng phòng của Tí, đồng hồ tường chỉ bốn giờ chiều như lúc đi",
+    "khacGi": "nhìn từ phía cửa sổ, nắng chiều thay nắng sáng, thêm vở và quả địa cầu trên bàn"
+   },
+   "tuLam": {}
+  }
+ }
+}

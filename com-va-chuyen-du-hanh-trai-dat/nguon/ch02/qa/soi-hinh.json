@@ -1,0 +1,101 @@
+{
+ "ma": "8408d77e41342c3ff6b5bb79d6515537",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch02/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Dải đường ray sao uốn cong giữa trời là vật to nhất. Gần có cổng xoáy xanh và lan can viền vàng. Cốm và Tí vừa bước ra đủ mặt, Lịch Nhỏ đang xoay nên chỉ thấy cạnh bên, sang câu s1b2 đã quay ra."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch02/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vòm cung xanh gắn sao ôm cả sân tròn, đám mây xoáy hồng xanh hiện bên phải trên cao. Gần có kính viễn vọng vàng xanh ở mép lan can. Ba bạn đứng trái, chân hở trên phụ đề."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch02/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Đám mây hồng đã sáng trắng ở lõi, treo giữa vòm cung. Gần có kính viễn vọng và cột đèn sao. Vòng chạm bao quanh đúng lõi mây, không che mặt bạn nào."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch02/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mặt Trời vàng viền lửa là vật to nhất, quanh nó đầy đá vụn bay. Gần có cụm tinh thể hồng bên phải, tinh thể xanh bên trái. Sao Ước bay trước Mặt Trời nhưng vẫn nhận ra nhờ viền đậm."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch02/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mặt Trời ở giữa với các quỹ đạo và hành tinh xung quanh, có cả hành tinh đeo vành. Gần có cột đèn sao và tinh thể hồng. Ba bạn đứng trái, không ai bị che."
+  },
+  {
+   "cho": "s2b4",
+   "hoi": "Đặt /tmp/soi/ch02/s2b4-truoc.jpg cạnh s2b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Đám mây đang xoè hai cánh dài, xoay xong thì cuộn lại thành một khối tròn dày, lõi sáng hơn. Bé thấy mây dồn lại."
+  },
+  {
+   "cho": "s3b1",
+   "hoi": "Đặt /tmp/soi/ch02/s3b1-truoc.jpg cạnh s3b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Mây hồng co lại, biến thành quầng sáng chói với Mặt Trời nhỏ nhô ra ở giữa. Rất rõ là vừa sinh ra một ngôi sao."
+  },
+  {
+   "cho": "s4b3",
+   "hoi": "Đặt /tmp/soi/ch02/s4b3-truoc.jpg cạnh s4b3-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ba cụm bụi và sỏi rời rạc dính thành một khối đá lớn ba cục ở giữa trời. Bé hiểu nhỏ gộp thành to."
+  },
+  {
+   "cho": "s5b1",
+   "hoi": "Đặt /tmp/soi/ch02/s5b1-truoc.jpg cạnh s5b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trái Đất màu nâu đỏ đi trọn một vòng quanh Mặt Trời rồi dừng gần chỗ cũ, vòng chạm mất đi. Hai ảnh gần giống nhau, bé hiểu nhờ chính tay dắt đi chứ không nhờ ảnh cuối."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/02.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s2b7 Cốm quay lưng và Lịch Nhỏ nghiêng, s1b4 cả Tí lẫn Cốm quay lưng, s3b5 Sao Ước quay lưng. Người đang nói ở s2b7 và s1b4 đều thấy mặt, các bạn kia đang nhìn theo điều được kể nên giữ."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch02/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 1 là góc ban công có kệ và cửa kính, chương 2 là vòng cung sao lớn giữa vũ trụ có đám mây xoáy, chương 3 là nón núi lửa. Ba bóng khác nhau."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Chương này không có biển hiệu. Chỉ có mặt đồng hồ trên máy thời gian và hình xoáy trên cuộn bản đồ."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: dia.glb: 11616 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Đĩa mây bụi có hàng trăm cục mây tròn, là nhân vật chính của trang 2, bớt đi sẽ hiện góc cạnh ngay ở viền."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: hetinh.glb: 6076 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Hệ hành tinh gồm nhiều quả cầu cùng vành đai trong một tệp, chia ra mỗi quả chỉ vài trăm tam giác."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: mattroi.glb: 4600 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Mặt Trời lớn nhất trang 4 và 5, cần viền lửa răng cưa và mặt cầu mịn."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: may.glb: 12120 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Đám mây lúc ban đầu có hai cánh xoáy dài, nhiều cục mây, chỉ hiện ở trang 1 và 2."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: qua.glb: 5018 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Quả hành tinh non hiện khá to cạnh Mặt Trời ở s4b7, s4b8, bề mặt cần tròn."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s1b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Trong ảnh s1b1 chân Tí và Lịch Nhỏ cách mép trên phụ đề một khoảng nhỏ, nhìn thấy đủ cả giày."
+  },
+  {
+   "cho": "nhac7",
+   "hoi": "Lệnh kiểm nhắc: người đang nói quay lưng ở s2b5 com, s3b4 sao. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Ở s2b5 ảnh chụp cho thấy Cốm đang quay thẳng mặt ra; s3b4 Sao Ước cũng thấy đủ mắt miệng. Máy bắt đúng lúc đang xoay người."
+  }
+ ]
+}

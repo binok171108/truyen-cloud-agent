@@ -1,3 +1,5 @@
+> **Từ 02/01/2027, đọc `AGENTS.md` trước file này.** Trong `world.py` viết `from kho import *` rồi `mo(W)` thay cho `worldlib, lite, deco, wild, kitchen, track(W), small(W)`; cây và đồ đặt bằng `dat(W, tên, x, z)`, tên và ảnh ở `huong-dan/kho/KHO.md`. Chương xong khi `node tools/kiem-chuong.mjs NN soi` in `ĐẠT`.
+
 > Bộ này là **Cốm và Chuyến Du Hành Trái Đất**. Muốn làm hay sửa một chương thì đọc `MOT-CHUONG.md` trước. Tài liệu dưới đây là phần tra cứu của bộ dựng, viết cho một truyện khác: bỏ qua những chỗ nhắc Gấu Trúc, cuốn sổ, `erase`, `facts`, `pages.py`, `people2`.
 
 # GUIDE: building one chapter (story book "Kho Báu Phát Minh Của Gấu Trúc Mơ Màng")

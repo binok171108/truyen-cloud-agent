@@ -19,7 +19,7 @@ class The(World):
         m = ss(-y, .12, .5)*(z < -1.5)*(x > 5); c = mix(c, mix('#b4daec', mix('#f2dcc0', '#9fd0e2', ss(a+.4*b, -.3, .5)), ss(-y, .6, 1.7)), m)
         self._col(self.terr, dam(c))
 W = The('/home/user/book/ch05', zones=dict(a=A, b=B_, c=C), theme='desert', seed=57, path=None, ground=D.dat, theme_over=dict(density=0.0, flowers={}, hill=.7, ground=['#8fb3d0', '#b4d0e2', '#739cc4'], far=['#8fb0c6', '#b6cddb'], leaf=['#6c8aa8', '#90aac0', '#b4c8d6', '#dce6ea'], grass=['#bccdd6', '#9db4c6', '#839fb8', '#6c8aa8'], mount=['#8fb0d0', '#b4cce0', '#e4eef4'], edge='#c8d4da', beach=0, waterCol=['#5cb8e0', '#8ed6f0', '#3e9cd2', '#f2fcff']))
-track(W); small(W, 1.0)
+import kho; kho.mo(W, 1.0)
 r = np.random.default_rng(57)
 def da_(c0='#4f7cab', c1='#8fb4d2', c2='#e2edf0', am='#efcfb4'): return lambda P, n: mix(mix(mix(c0, c1, ss(n[:,1]+nz3(P, 2.6)*.5, -.7, .6)), am, ss(nz3(P, 1.7, 4), .08, .5)*.62), c2, ss(n[:,1]+nz3(P, 2.2)*.3, .5, 1.1)*.8)
 DA = da_(); DM = da_('#84add2', '#d2e4f0', '#ffffff', '#fbd8cc')      # DM: đá phủ muối trắng
@@ -137,4 +137,4 @@ for x in np.arange(-24, 24.1, .62):
 for x, z, s in ((-6.3,-1.3,.3), (-19.0,-2.2,.5), (-20.5,-1.6,.34), (18.9,-1.6,.42), (20.4,-1.9,.6), (-22.5,-2.6,.7)): khoi(x, z, s, DM if x > 6 else DA)
 vach(-20.6,-5.2,1.6,3.0,1.2,5,seed=41); vach(21.6,-4.4,1.5,2.6,1.1,4,LM,43,y=-1.2)
 ria(-78, 1.5, -40, 11, 1.3); ria(-62, -4, -52, 15, 2.6, ('#a4c2e2', '#bed6ec', '#eef5fb'), 2.2)
-W.finish(bake='nobake' not in sys.argv); report()
+W.zone('b'); W.mark('thacda', 0,2,-6); W.zone('c'); W.mark('thapmuoi', 6.5,1.6,-2.3); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv); report()

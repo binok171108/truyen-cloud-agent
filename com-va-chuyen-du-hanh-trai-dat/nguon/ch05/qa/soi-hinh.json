@@ -1,0 +1,76 @@
+{
+ "ma": "4b32a00a0e2e615c98fcf96b02a03c61",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch05/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là tháp đá xanh nhiều tầng bên phải, sau máy thời gian. Gần có ba miệng khe viền kem đang bốc hơi trắng và các phiến đá nứt. Ba bạn vừa ra khỏi cổng, chân vẫn hở trên phụ đề, không ai bị che."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch05/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Các cột hơi nước trắng nối lên tầng mây là thứ to nhất. Lớp gần có máy thời gian bên phải và vết nứt cam trên đất. Cốm, Lịch Nhỏ, Tí đứng trong bong bóng, rõ cả ba mặt."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch05/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Sườn đá bậc thang có nước chảy chiếm cả nền phía sau. Gần là lòng chảo trũng bên trái và đá cuội ở mép. Mưa rơi chéo, nhóm đứng lệch phải, không ai chìm vào đất."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch05/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Các cột đá chồng đứng trên vùng trũng chưa đầy nước là vật to nhất. Gần có tháp muối hồng trắng hai bên và hạt muối vuông ở mép bờ. Nhóm đứng bên trái, mặt rõ."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch05/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Biển xanh đầy, phía sau có cột đá và hai dòng thác đổ. Gần có tảng đá phủ hạt muối bên trái và nền đá lục giác. Ba bạn đứng bên phải, không ai lơ lửng ngoài Sao Ước."
+  },
+  {
+   "cho": "s1b7",
+   "hoi": "Đặt /tmp/soi/ch05/s1b7-truoc.jpg cạnh s1b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước chỉ có làn hơi thấp ở ba miệng khe, chạm xong thì ba cột hơi vươn cao và gom thành ba đám mây trắng trên đầu. Bé hiểu hơi nước hoá thành mây."
+  },
+  {
+   "cho": "s2b7",
+   "hoi": "Đặt /tmp/soi/ch05/s2b7-truoc.jpg cạnh s2b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ban đầu chỉ có mây tím che trời, gõ xong mưa rơi khắp cảnh, giọt đọng trên vỏ bong bóng, Cốm giơ tay vui. Thay đổi đọc được ngay."
+  },
+  {
+   "cho": "s3b6",
+   "hoi": "Đặt /tmp/soi/ch05/s3b6-truoc.jpg cạnh s3b6-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Giọt nước đi từ đỉnh xuống, sau đó dòng suối trắng xanh hiện trên bậc đá và lòng chảo có vũng nước với vành sóng. Bé hiểu nước chảy về chỗ trũng."
+  },
+  {
+   "cho": "s5b2",
+   "hoi": "Đặt /tmp/soi/ch05/s5b2-truoc.jpg cạnh s5b2-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Năm khối muối trên tảng đá biến mất khi kéo xuống nước, mặt biển đậm màu hơn và có vành sóng. Tảng đá trống trơn nên bé thấy muối đã ra biển."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/05.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Câu kém nhất là s3b6: phụ đề che nửa người ba bạn, đã sửa bằng cách lùi máy quay và hạ tâm nhìn, nay thấy trọn chân. Hai câu kém kế tiếp là s1b2 Tí bị cắt ở mép trái và s5b2 Lịch Nhỏ chạm mép phải, giữ vì khung đang cho xem đồng hồ và tảng muối."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch05/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 3 là nón núi lửa nhọn, chương 4 là quả cầu tròn treo giữa trời sau lan can, chương 5 là đường chân trời biển phẳng với các cột đá dẹt chồng nhau."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Không có biển hiệu nào trong chương. Mặt đồng hồ trên máy và trang vở của Tí chỉ có nét vẽ, không có chữ để đọc."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: damuoi.glb: 4200 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Tảng đá muối hiện rất gần ở trò kéo muối, chiếm khoảng một phần ba bề ngang, mép cần mịn và cả chương chỉ dùng một tảng."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s1b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Trong ảnh s1b1 chân Tí và Lịch Nhỏ nằm ngay trên mép phụ đề, vẫn nhìn thấy giày, không bị cắt."
+  }
+ ]
+}

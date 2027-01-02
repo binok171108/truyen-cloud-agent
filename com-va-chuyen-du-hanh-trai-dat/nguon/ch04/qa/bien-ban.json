@@ -1,0 +1,22 @@
+{
+ "chuong": "04",
+ "dat": true,
+ "ma": "d8b09ef09f4a6924c5b6af84dc6ea6e5",
+ "ban": "2027-01-02",
+ "luc": "2027-01-02T09:47:27.350Z",
+ "tro": [
+  "s2b1 slider",
+  "s3b2 quay",
+  "s4b5 path",
+  "s5b2 slider"
+ ],
+ "nhac": [
+  "bang.glb: 7480 tam giác",
+  "mohinh.glb: 4100 tam giác",
+  "theia.glb: 5120 tam giác",
+  "traidat.glb: 12429 tam giác",
+  "trangnon.glb: 7720 tam giác",
+  "trangto.glb: 13000 tam giác",
+  "vanh.glb: 12074 tam giác"
+ ]
+}

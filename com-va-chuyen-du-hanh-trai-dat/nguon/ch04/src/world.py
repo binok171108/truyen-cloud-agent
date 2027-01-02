@@ -5,7 +5,7 @@ from worldlib import *
 from lite import *
 A, B_, C = -12, 0, 12
 W = World('/home/user/book/ch04', zones=dict(a=A, b=B_, c=C), theme='desert', seed=44, path=None, theme_over=dict(density=0.0, flowers={}, hill=.5, ground=['#dc8c58', '#f0b47c', '#b8684c'], far=['#c87c64', '#e0a080'], leaf=['#8c5868', '#b47c78', '#dca48c', '#f4d0b0'], grass=['#e8a878', '#d08c64', '#b87058', '#94586c'], mount=['#7c6cac', '#b084b0', '#f0b0a0'], edge='#f8cc9c', beach=0))
-W.zones['nen'] = 0; track(W); small(W, 1.0)
+W.zones['nen'] = 0; import kho; kho.mo(W, 1.0)
 r = np.random.default_rng(44); rad = math.radians
 def dat_(self=W):      # mặt đất cam, chỉ khu c dùng; bên trái thấp xuống một chút để không chạm sàn kính
     xs = np.r_[np.arange(-52, -4, 4.0), np.arange(-4, 30, .8), np.arange(30, 76, 4.0)]; zs = np.r_[np.arange(-72, -16, 4.0), np.arange(-16, 6.4, .8)]; self.x0 = 0; n = len(xs); ha = lambda x: -.42*float(ss(7.5-x, 0, 1.6))
@@ -164,4 +164,4 @@ def nut(pts, w=.04, y=.02):
 def ngoan(x0, z0, x1, z1, n=6, amp=.16): return [(x0+(x1-x0)*t+r.uniform(-amp,amp)*(0<i<n), z0+(z1-z0)*t+r.uniform(-amp,amp)*(0<i<n)) for i, t in enumerate(np.linspace(0,1,n+1))]
 for q in ((-5.2,-1.0,-3.6,-1.3), (2.2,-1.6,3.6,-1.9), (-2.4,1.45,-.6,1.6), (1.8,1.4,3.6,1.55), (4.6,-.8,6.0,-1.1)): nut(ngoan(*q), .032)
 for x in np.arange(-3.6, 9, .66): z = .55+r.uniform(-.5,.5); a, b = r.uniform(.15,.28), 0; W.add([cyl((float(x),-.03,z), (float(x),.020,z), a, a*.92, n=8)], ['#f8d0a4', '#f0bc90', '#fcdcb4', '#e4a884'][int(r.integers(4))], 'stone', smooth_=15)
-W.zone('all', 0); W.mountains('soft', z=-74, amp=.26); W.finish(bake='nobake' not in sys.argv)
+W.zone('all', 0); W.mountains('soft', z=-74, amp=.26); W.zone('a'); W.mark('traidatdo', 0,2,-9); W.zone('b'); W.mark('cauvong', -3.6,1.55,-2.35); W.zone('c'); W.mark('chongda', 5.1,1,-3.0); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv)

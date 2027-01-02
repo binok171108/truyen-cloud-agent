@@ -1,0 +1,101 @@
+{
+ "ma": "d8b09ef09f4a6924c5b6af84dc6ea6e5",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch04/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Nửa quả cầu Trái Đất đỏ nứt vàng khổng lồ nhô sau lan can là vật to nhất. Gần có máy thời gian đang đáp bên trái và chậu kính quan sát xanh bên phải. Ba bạn bước ra cổng, đủ mặt, đứng trên sàn sao."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch04/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vẫn là nửa Trái Đất nứt, thêm quả cầu đá xanh lơ bay ở góc phải trên. Gần có máy thời gian và ghế dài hồng. Ba bạn đứng trong bong bóng, không ai bị che; thanh kéo lấp một phần đỉnh quả cầu đá nhưng vẫn thấy rõ nó."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch04/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Quả cầu Trái Đất tròn có vành mảnh vỡ như nhẫn lửa là vật to nhất. Gần có quả cầu ba vành vàng bên trái và dãy đèn nụ sen. Các bạn đứng lệch trái, chân ngay trên phụ đề, không chìm sàn."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch04/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mặt Trăng vàng nhạt rất to trên đồi cam. Gần có chồng đá tím tròn bên phải và máy thời gian bên trái. Cả nhóm trong bong bóng, mặt rõ, không ai lơ lửng trừ Sao Ước biết bay."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch04/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mặt Trăng to lúc chạng vạng tím, phía sau vòm đá cam. Gần có chồng đá cao bên phải và máy thời gian bị Tí đứng trước che một phần. Mặt ba bạn đều trông thấy rõ."
+  },
+  {
+   "cho": "s2b1",
+   "hoi": "Đặt /tmp/soi/ch04/s2b1-truoc.jpg cạnh s2b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Quả cầu đá xanh lơ đang ở xa, kéo xong thì nó đâm vào sườn Trái Đất, bung ra chùm lửa vàng cam lớn. Bé thấy ngay cú va."
+  },
+  {
+   "cho": "s3b2",
+   "hoi": "Đặt /tmp/soi/ch04/s3b2-truoc.jpg cạnh s3b2-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước có vành mảnh vỡ quay quanh Trái Đất, sau khi xoay thì vành biến mất, các mảnh gom thành một cụm đá hồng ở bên phải. Hiểu là các mảnh dính lại."
+  },
+  {
+   "cho": "s4b5",
+   "hoi": "Đặt /tmp/soi/ch04/s4b5-truoc.jpg cạnh s4b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Viên Mặt Trăng nhỏ chạy trọn vòng trên quỹ đạo quanh quả cầu đỏ của mô hình, lúc xong nó nằm bên trái thay vì bên phải. Thay đổi nhỏ nhưng bé tự tay dắt nên vẫn hiểu."
+  },
+  {
+   "cho": "s5b2",
+   "hoi": "Đặt /tmp/soi/ch04/s5b2-truoc.jpg cạnh s5b2-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Mặt Trăng từ to gần bằng quả đồi co lại thành quả nhỏ trên cao. Nhìn hai ảnh là thấy nó lùi xa."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/04.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s1b5 Tí quay lưng và sát mép trái, s5b9 Cốm với Lịch Nhỏ đều nghiêng mặt đi, s4b6 mô hình nhỏ hơn mong muốn. Người đang nói vẫn trong khung ở cả ba, không món nào bị phụ đề che nên giữ nguyên."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch04/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 2 là vòng cung sao với đám mây xoáy, chương 3 là nón núi lửa, chương 4 là quả cầu nứt tròn treo sau lan can và quả cầu hồng nhỏ bên cạnh. Bóng dáng khác nhau rõ."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Chỉ có bảng đo ở trang cuối ghi các số 0, 1, 2, 3, 4 trên thước vàng, đọc được ở cảnh gần s5b4. Không có biển hiệu nào khác."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: bang.glb: 7480 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bảng đo có thước, bàn tay nhỏ và hai quả cầu, được đưa lại gần ở s5b4 nên cần rõ số."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: mohinh.glb: 4100 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Mô hình Trái Đất và Mặt Trăng trên chân đế là món bé cầm dắt ở s4b5, mặt cầu cần tròn."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: theia.glb: 5120 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Quả cầu đá xanh lơ phải có hố lõm nhìn rõ khi bay lại gần, mức này vừa đủ."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: traidat.glb: 12429 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ sau khi đã giảm từ 19.935. Quả cầu chiếm nửa màn hình ở ba trang, nhìn ảnh s3b1 các khe nứt vẫn sắc và viền vẫn tròn."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: trangnon.glb: 7720 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Mặt Trăng non gồm hai hình: cụm mảnh đang dính và quả cầu hồng đã tròn, mỗi lúc chỉ hiện một hình."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: trangto.glb: 13000 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Mặt Trăng lớn gần kín nửa trời ở trang 4, cần đủ lưới cho các hố tròn không bị gãy cạnh. Vừa đúng mức trần."
+  },
+  {
+   "cho": "nhac7",
+   "hoi": "Lệnh kiểm nhắc: vanh.glb: 12074 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Vành lửa là hàng trăm mảnh đá nhỏ rời nhau, bớt đi thì vành thưa và hết giống nhẫn như lời kể."
+  }
+ ]
+}

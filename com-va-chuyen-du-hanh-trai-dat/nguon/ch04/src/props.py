@@ -2,7 +2,14 @@
 import sys, os; sys.path.insert(0, '/home/user/book/tools/blender'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from claylib import *
 import claylib as CL
-from scipy.spatial import SphericalVoronoi
+class SphericalVoronoi:      # ô Voronoi trên mặt cầu, suy từ bao lồi của các hạt
+    def __init__(self, S, *_):
+        bm = bmesh.new(); vs = [bm.verts.new(tuple(p)) for p in S]; bm.verts.index_update(); bmesh.ops.convex_hull(bm, input=vs); bmesh.ops.triangulate(bm, faces=bm.faces[:]); bm.faces.index_update(); T = []
+        for f in bm.faces:
+            a, b, c = (S[v.index] for v in f.verts); n = np.cross(b-a, c-a); n /= np.linalg.norm(n); T.append(n if n@a > 0 else -n)
+        self.vertices = np.array(T); self.regions = [[l.face.index for l in v.link_loops] for v in sorted(bm.verts, key=lambda v: v.index)]; self.S = S; bm.free()
+    def sort_vertices_of_regions(self):
+        for s, g in zip(self.S, self.regions): u = np.cross(s, (.3, .9, .2)); u /= np.linalg.norm(u); w = np.cross(s, u); g.sort(key=lambda i: math.atan2(self.vertices[i]@w, self.vertices[i]@u))
 P = Props('/home/user/book/ch04/src/_raw/props')
 TAU = 2*math.pi
 def chuan(v): v = np.asarray(v, float); return v/np.linalg.norm(v, axis=-1, keepdims=True)
@@ -36,7 +43,7 @@ def khe(seed=3, bo=.16):
         for a, b in zip(r_, r_[1:]+r_[:1]): E.add((min(a,b), max(a,b)))
     for a, b in sorted(E):
         if q.random() < bo: continue
-        p0, p1 = SV.vertices[a], SV.vertices[b]; n = max(3, int(np.linalg.norm(p0-p1)/.045)); L = chuan(np.array([p0+(p1-p0)*t for t in np.linspace(0,1,n+1)]))
+        p0, p1 = SV.vertices[a], SV.vertices[b]; n = max(3, int(np.linalg.norm(p0-p1)/.075)); L = chuan(np.array([p0+(p1-p0)*t for t in np.linspace(0,1,n+1)]))
         for _ in range(3): L2 = chuan(L-0*L); g = chuan(L2); L = chuan(chuan(np.array([p0+(p1-p0)*t for t in np.linspace(0,1,n+1)]))-lech(g))
         D.append((L, q.uniform(.6, 1.35)))
     return D
@@ -49,7 +56,7 @@ def f():      # Trái Đất mới sinh: cau (mảng đá đỏ gập ghềnh), 
         q = chuan(P_); dd, oo = toikhe(q); k = nz3(q, 2.6, 5); w = nz3(q, 8, 11, 2); a = (np.sin(oo*12.9898)*43758.5)%1
         c = mix(mix('#a84458', '#d8604c', ss(k+.5*(a-.5), -.4, .5)), '#f08a58', ss(w+.4*k, .1, .6)*.8); c = mix(c, '#8c4470', ss(-w-.3*k, .2, .6)*.55)
         return mix(c, '#ff8a3c', ss(.040-dd+.008*w, 0, .034)*.95)
-    cau = luoi('cau', V_*R[:,None], F_, col); decimate(cau, 12500/max(1, CL.tris(cau))); shade_smooth(cau)
+    cau = luoi('cau', V_*R[:,None], F_, col); decimate(cau, 7200/max(1, CL.tris(cau))); shade_smooth(cau)
     D = khe(); k1 = bang(D, .0125, 1.0035, '#ff9a34', 'a'); k2 = bang(D, .0060, 1.0055, '#ffec94', 'b'); kh = fuse('sangKhe', [k1, k2], pivot=(0,0,0))
     # vết đâm: mảng loang hình sao trên mặt cầu
     t1 = chuan(np.cross(U0, [0,1,0])); t2 = np.cross(U0, t1); n = 48; VV, FF = [U0*1.02], []; RR = [.05,.11,.17,.24]
@@ -63,7 +70,7 @@ def f():      # Trái Đất mới sinh: cau (mảng đá đỏ gập ghềnh), 
     for lop, (m, r0, ng, dai) in enumerate(((17, .17, .85, .26), (13, .11, .45, .40), (7, .05, .18, .50))):
         for i in range(m):
             a = TAU*i/m+q.uniform(-.12,.12); e = math.cos(a)*t1+math.sin(a)*t2; p0 = U0*.985+e*r0; hg = chuan(U0+e*ng); ln = dai*q.uniform(.65,1.15); p1 = p0+hg*ln*.55; p2 = p1+chuan(U0+e*ng*1.7)*ln*.45; L += [cap(tuple(p0), tuple(p1), .034, .019), cap(tuple(p1), tuple(p2), .019, .009), ball(tuple(p2), q.uniform(.014,.024)), ball(tuple(p2+hg*q.uniform(.05,.11)), q.uniform(.008,.015)), ell(tuple(p0+hg*.01), .045, .04, .045)]
-    bung = sculpt('sangBung', [(L, lambda P_, nn: mix(mix(mix('#ffeea0', '#ffb040', ss(np.linalg.norm(P_, axis=1), 1.0, 1.16)), '#ff6c40', ss(np.linalg.norm(P_, axis=1), 1.14, 1.42)), '#d8485c', ss(-nn[:,1]-nn[:,2]*.4+nn[:,0]*.4, .05, 1.0)*.62))], .0115, tris_max=3000, clay_amp=0, pivot=tuple(U0))
+    bung = sculpt('sangBung', [(L, lambda P_, nn: mix(mix(mix('#ffeea0', '#ffb040', ss(np.linalg.norm(P_, axis=1), 1.0, 1.16)), '#ff6c40', ss(np.linalg.norm(P_, axis=1), 1.14, 1.42)), '#d8485c', ss(-nn[:,1]-nn[:,2]*.4+nn[:,0]*.4, .05, 1.0)*.62))], .0115, tris_max=2300, clay_amp=0, pivot=tuple(U0))
     return [cau, kh, seo, bung]
 def holom(V_, seed, n, w0, w1, sau):      # hố tròn trên quả cầu: trả độ cao và (độ sâu lòng, vành)
     q = np.random.default_rng(seed); C = chuan(q.normal(0, 1, (n,3))); C[:n//2, 2] = np.abs(C[:n//2, 2]); W_ = w0+(w1-w0)*q.random(n)**2.2; h = np.zeros(len(V_)); lg = np.zeros(len(V_)); vn = np.zeros(len(V_))

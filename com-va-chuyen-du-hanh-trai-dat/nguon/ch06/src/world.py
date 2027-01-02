@@ -6,7 +6,7 @@ from worldlib import *
 from lite import *
 import vach
 W = World('/home/user/book/ch06', zones=dict(a=-12, b=0, c=12), theme='reef', seed=66, path=None, theme_over=dict(density=0.0, flowers={}, hill=.28, ground=['#f2d6a0', '#fdeac0', '#dcb488'], far=['#a8c4c8', '#c8d8cc'], leaf=['#a08cb0', '#c4a8b8', '#e0c0b0', '#f4dcc0'], grass=['#f2d6a0', '#e8c894', '#dcb488', '#d0a880'], mount=['#6cb4d0', '#8cccdc', '#b4e4e8'], edge='#fdeac0'))
-track(W); small(W, 1.0); r = np.random.default_rng(66); G = W.h
+import kho; kho.mo(W, 1.0); r = np.random.default_rng(66); G = W.h
 W.zone('all', 0); W.sea(-60, 60, sand=('#f2d4a0', '#ffedc8', '#d8ac88'))
 # ── đá cuội khổng lồ: một quả trứng đất sét, vằn khoáng chạy ngang
 PAL = {'dao': ('#8878b0', '#e8a488', '#ffe4bc', '#c8644c'), 'mat': ('#8a74a8', '#f0c07c', '#fff0c8', '#d88a4c'), 'lam': ('#3a6aa8', '#7cc0c8', '#d8f4e4', '#f0b07c'), 'tim': ('#6c68ac', '#b49cd4', '#f4dcec', '#f2a48c'), 'hong': ('#8c6ca4', '#f0a4a4', '#ffe4d4', '#ffd48c'), 'xa': ('#5c94c0', '#88c0d4', '#b8e4e4', '#88c0d4')}
@@ -117,4 +117,4 @@ for x, z, s, p in ((-6.1,-2.9,.9,'mat'), (-6.0,-5.9,1.5,'lam'), (6.2,-6.6,1.3,'d
 for x, z, a, b in ((-30,-25,7,4.2), (-21,-30,8,4.6), (-15,-20,3.4,3.0), (-8,-28,7,4.4), (-3.5,-19,2.6,3.5), (1.5,-27,6,4.5), (8.5,-21,3.6,3.3), (14,-29,8,4.6), (19,-20,3.2,3.4), (25,-27,7,4.3), (33,-24,6,4)): cuoi(x, z, a, b, a*.7, 'xa', y=-1.0, n=20, m=9, chan=False, van=.5)
 xs, zs = np.arange(-44, 44.1, 1.05), np.r_[np.arange(-4.5, -20, -.85), np.arange(-20, -56, -2.4)]; nx = len(xs)      # trần nước lung linh nhìn từ dưới lên
 W.mesh([(float(x), 5.5+.10*math.sin(x*1.1+z*.6)+.08*math.sin(z*1.7-x*.5), float(z)) for z in zs for x in xs], [(j*nx+i, j*nx+i+1, (j+1)*nx+i+1, (j+1)*nx+i) for j in range(len(zs)-1) for i in range(nx-1)], lambda P, n: mix(mix('#8ce4f0', '#b8f4f4', ss(nz3(P*np.array([1,1,.6]), .35), -.4, .4)), '#ffffff', ss(-np.abs(nz3(P*np.array([1,1,.7]), .75, 4)), -.16, -.02)*.95), 'glow', flip_to=(0,-1,0), bake=False, smooth_=True)
-W.mountains('low', amp=.35); report() if 'LIST' in os.environ else None; W.finish(bake='nobake' not in sys.argv)
+W.mountains('low', amp=.35); report() if 'LIST' in os.environ else None; W.zone('b'); W.mark('mantron', 1.69,1.62,-2.3); W.zone('c'); W.mark('vachda', 2.78,1.2,-2.3); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv)

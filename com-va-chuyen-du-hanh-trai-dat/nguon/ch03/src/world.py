@@ -6,7 +6,7 @@ from lite import *
 from nui import *
 A, B_, C = -12, 0, 12
 W = World('/home/user/book/ch03', zones=dict(a=A, b=B_, c=C), theme='desert', seed=33, path=None, theme_over=dict(density=0.0, flowers={}, hill=.75, ground=['#c4929a', '#e4b4a8', '#a07c9c'], far=['#b890a8', '#dcb0b0'], leaf=['#7c6890', '#a084a4', '#c4a0b0', '#e0c0c0'], grass=['#d4a8b0', '#b890a4', '#9c7c98', '#806890'], mount=['#a89ccc', '#ccb0d0', '#f6d0c4'], edge='#ecc4b0', beach=0, waterCol=['#ff8a3c', '#ffb64c', '#f0643a', '#fff0a0']))
-track(W); small(W, 1.0)
+import kho; kho.mo(W, 1.0)
 r = np.random.default_rng(33)
 def da_(c0='#665888', c1='#ac90a8', c2='#f0ccbc'): return lambda P, n: mix(mix(c0, c1, ss(n[:,1]+nz3(P, 3)*.5, -.7, .6)), c2, ss(n[:,1]+nz3(P, 2.2)*.3, .55, 1.15)*.75)
 DA = da_()
@@ -85,4 +85,4 @@ for x in np.arange(-24, 24.1, .62):
     z = PZ+r.uniform(-.5,.5); a, b = r.uniform(.15,.30), r.uniform(.10,.18); W.add([cyl((float(x),-.03,z), (float(x),.022,z), a, a*.92, n=8)], ['#dcbcb8', '#ccacb4', '#e8ccc0', '#bfa0b0'][int(r.integers(4))], 'stone', smooth_=15)
 for x, z, s in ((-6.0,-1.6,.32), (-5.7,-3.9,.6), (6.0,-1.7,.32), (5.8,-7.6,.8), (-18.6,-2.2,.5), (-19.5,-4.5,.8), (18.8,-2.0,.5), (19.8,-4.2,.8), (-22,-2.5,.7), (22.5,-2.6,.7), (-17,-6.5,.7)): tang_(x, z, s, 3)
 cotda(-21, -5.5, 8, 2.4, .38, 31); cotda(21.5, -5.8, 8, 2.6, .38, 33)
-W.mountains('alps', amp=.62); W.finish(bake='nobake' not in sys.argv)
+W.mountains('alps', amp=.62); W.zone('a'); W.mark('holua', -5.1,1.2,-3.5); W.zone('c'); W.mark('holon', 3.7,.3,-3.1); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv)

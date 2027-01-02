@@ -5,7 +5,7 @@ from worldlib import *
 from lite import *
 A, B_, C = -12, 0, 12
 W = World('/home/user/book/ch02', zones=dict(a=A, b=B_, c=C), theme='desert', seed=22, path=None, ground=lambda x, z, y: -60.0, theme_over=dict(density=0.0, flowers={}, hill=.1, ground=['#6c78c0', '#7c88cc', '#5f6cb4'], far=['#6c78c0', '#7c88cc'], leaf=['#6c78c0', '#8c94d4', '#a8acdc', '#c8c8ec'], grass=['#8c94d4', '#7c88cc', '#6c78c0', '#5f6cb4'], mount=['#8c94d4', '#a8acdc', '#c8c8ec'], edge='#7c88cc', beach=0))
-track(W); small(W, 1.0)
+import kho; kho.mo(W, 1.0)
 def dat_(self=W):      # mặt đất chỉ còn một tấm nhỏ dưới sâu (kit cần có Terrain_World)
     ob = self.mesh([(-20,-60,-20), (20,-60,-20), (20,-60,10), (-20,-60,10)], [(0,1,2,3)], '#6c78c0', 'terrain', flip_to=(0,1,0), bake=False, zone='all'); self.B.pop(('all','terrain','none',False)); ob.name = 'Terrain_World'; self.terr = ob
 W._terrain = dat_
@@ -171,4 +171,4 @@ for x, y, z, s, i in ((5.8,1.9,-6.5,.42,1),): tangda(x, y, z, s, DC[i], 300)
 W.zone('all', 0)
 for x in (-24, -19.2, 19.2, 24): densao(x, ZB-.02)
 for x, y, z, s, c in ((-22,-1,-7,1.3,M1), (-20,3,-12,1.3,M3), (22,-1,-7,1.3,M2), (21,4,-13,1.4,M4)): maybui(x, y, z, s, 6, c)
-print('BO', BO); W.finish(bake='nobake' not in sys.argv)
+print('BO', BO); W.zone('a'); W.mark('raysao', 0,1.2,-5); W.zone('b'); W.mark('mayxoay', 0,2.2,-4.75); W.zone('c'); W.mark('caudda', 1.4,1.16,-2.35); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv)

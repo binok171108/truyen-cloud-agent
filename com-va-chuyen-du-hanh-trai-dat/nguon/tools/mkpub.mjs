@@ -3,6 +3,8 @@
 //   node tools/mkpub.mjs OUT game    game copy: packs as .bin, PlayCanvas from ../vendor, nothing else differs
 // Only chapters marked ready in book-index.json are copied. Sources, tests and pictures of the making stay out.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { makePack } from './pack.mjs';
+// cửa: chương chưa có biên bản hợp lệ của tools/kiem-chuong.mjs thì không đóng gói
+{ const { spawnSync } = await import('node:child_process'), L = JSON.parse(fs.readFileSync('book-index.json')).chapters.filter((c) => c.ready).map((c) => c.dir.slice(2)); if (spawnSync(process.execPath, ['tools/kiem-chuong.mjs', 'xet', ...L], { stdio: 'inherit' }).status !== 0) { console.error('KHÔNG ĐÓNG GÓI. Chạy: node tools/kiem-chuong.mjs NN cho từng chương ở trên'); process.exit(1); } }
 const O = path.resolve(process.argv[2]), GAME = process.argv[3] === 'game', EXT = GAME ? '.bin' : '.json';
 fs.rmSync(O, { recursive: true, force: true }); const idx = JSON.parse(fs.readFileSync('book-index.json')), W = (f, d) => { fs.mkdirSync(path.dirname(`${O}/${f}`), { recursive: true }); fs.writeFileSync(`${O}/${f}`, d); };
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));

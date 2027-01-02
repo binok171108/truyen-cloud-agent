@@ -1,3 +1,5 @@
+> **Từ 02/01/2027, đọc `AGENTS.md` trước file này.** Trong `world.py` viết `from kho import *` rồi `mo(W)` thay cho `worldlib, lite, deco, wild, kitchen, track(W), small(W)`; cây và đồ đặt bằng `dat(W, tên, x, z)`, tên và ảnh ở `huong-dan/kho/KHO.md`. Chương xong khi `node tools/kiem-chuong.mjs NN soi` in `ĐẠT`.
+
 # Universal Story Kit v9 — Phong Cách *A Day Out* 3D Liền Mạch · WebGPU Gốc · Hook QA Chống Bỏ Qua
 
 Bộ kit v9 thay thế hoàn toàn kiến trúc nền 2.5D cũ của v8 bằng **1 Thế Giới 3D Liền Mạch** chuẩn thẩm mỹ *A Day Out* (đã duyệt trên `ch02-vuon-nguoc-3d` v13, ảnh mẫu tại `docs/a-day-out-golden-reference.png`) và **khóa cứng kiểm định chất lượng ở tầng Hook + Biên lai mật mã**, **không phụ thuộc việc LLM có nhớ hay thích chạy QA hay không**.

@@ -1,11 +1,11 @@
 # Cốm và Chuyến Du Hành Trái Đất (mã `traidat`): đang làm
 
-Bản làm lại kiểu 3D mới của `truyen-cu/03-du-hanh-trai-dat/`, lời giữ đúng từng ký tự. Dừng ngày 02/01/2027, **mới có 12 trên 30 chương đạt lệnh kiểm mới, chưa đưa vào game được**.
+Bản làm lại kiểu 3D mới của `truyen-cu/03-du-hanh-trai-dat/`, lời giữ đúng từng ký tự. Dừng ngày 02/01/2027, **mới có 13 trên 30 chương đạt lệnh kiểm mới, chưa đưa vào game được**.
 
 | Chương | Tình trạng | Còn thiếu |
 |---|---|---|
-| 1 đến 12 | Xong, `ĐẠT` theo lệnh kiểm mới, có biên bản | Chạy thử trên iPhone thật |
-| 13 đến 30 | Đang dựng hoặc chưa dựng | Mới có file lời `loi.js` và dòng kế hoạch |
+| 1 đến 13 | Xong, `ĐẠT` theo lệnh kiểm mới, có biên bản | Chạy thử trên iPhone thật |
+| 14 đến 30 | Đang dựng hoặc chưa dựng | Mới có file lời `loi.js` và dòng kế hoạch |
 
 Cả truyện chưa có bản đóng gói cho game. Mục lục `nguon/book-index.json` đang mở các chương đã có biên bản.
 

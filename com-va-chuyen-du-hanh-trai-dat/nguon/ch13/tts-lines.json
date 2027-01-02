@@ -1,0 +1,662 @@
+{
+ "chapter": "traidat-ch13",
+ "title": "Chương 13: Khu rừng than đá",
+ "lines": [
+  {
+   "id": "traidat-ch13-t1-l1",
+   "goc": "td13.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cỗ máy thời gian đáp xuống bìa một khu rừng ẩm ướt. Đồng hồ chỉ: cách đây khoảng ba trăm hai mươi triệu năm."
+  },
+  {
+   "id": "traidat-ch13-t1-l2",
+   "goc": "td13.t1.l2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lịch Nhỏ ơi, ở đây ẩm và nóng như cái nồi hấp vậy!"
+  },
+  {
+   "id": "traidat-ch13-t1-l3",
+   "goc": "td13.t1.l3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đừng lo, nhờ có bong bóng bảo vệ nên cậu không thấy nóng đâu."
+  },
+  {
+   "id": "traidat-ch13-t1-l4",
+   "goc": "td13.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhớ nhé, mình chỉ nhìn, không chạm, không mang gì về."
+  },
+  {
+   "id": "traidat-ch13-t1-l5",
+   "goc": "td13.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cây dương xỉ này cao hơn cả nhà tớ luôn!"
+  },
+  {
+   "id": "traidat-ch13-t1-l6",
+   "goc": "td13.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, nhìn kìa! Cái cây kia có vảy như da rắn nè! Leng keng!"
+  },
+  {
+   "id": "traidat-ch13-t1-l7",
+   "goc": "td13.t1.l7",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là cây thân vảy. Thời này gọi là kỷ Than đá."
+  },
+  {
+   "id": "traidat-ch13-t1-l8",
+   "goc": "td13.t1.l8",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc ấy, đất liền rất ẩm và ấm."
+  },
+  {
+   "id": "traidat-ch13-t1-l9",
+   "goc": "td13.t1.l9",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lịch Nhỏ ơi, tớ chẳng thấy bông hoa nào cả."
+  },
+  {
+   "id": "traidat-ch13-t1-l10",
+   "goc": "td13.t1.l10",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc này chưa có hoa đâu, Tí. Hoa đầu tiên còn lâu lắm mới nở."
+  },
+  {
+   "id": "traidat-ch13-t1-c1",
+   "goc": "td13.t1.c1",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Máy thời gian của tớ bền lắm đó!"
+  },
+  {
+   "id": "traidat-ch13-t1-c2",
+   "goc": "td13.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lá dương xỉ cong như một chiếc ô!"
+  },
+  {
+   "id": "traidat-ch13-t1-c3",
+   "goc": "td13.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Ở đây xanh mướt luôn!"
+  },
+  {
+   "id": "traidat-ch13-t2-l1",
+   "goc": "td13.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm đi giữa rừng cây cao vút. Nắng len qua những tán lá xanh."
+  },
+  {
+   "id": "traidat-ch13-t2-l2",
+   "goc": "td13.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ngước cổ mỏi luôn mà vẫn chưa thấy ngọn cây!"
+  },
+  {
+   "id": "traidat-ch13-t2-l3",
+   "goc": "td13.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cây thân vảy cao tới mấy chục mét đó, Cốm."
+  },
+  {
+   "id": "traidat-ch13-t2-l4",
+   "goc": "td13.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Những hình thoi trên thân là dấu của lá cũ đã rụng."
+  },
+  {
+   "id": "traidat-ch13-t2-l5",
+   "goc": "td13.t2.l5",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hình thoi nhiều quá, mà xếp đều tăm tắp nữa!"
+  },
+  {
+   "id": "traidat-ch13-t2-l6",
+   "goc": "td13.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thân cây nhìn như chiếc áo len đan hoa văn vậy! Leng keng!"
+  },
+  {
+   "id": "traidat-ch13-t2-l7",
+   "goc": "td13.t2.l7",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả khu rừng này mọc trong đầm lầy, nơi đất lúc nào cũng ẩm nước."
+  },
+  {
+   "id": "traidat-ch13-t2-l8",
+   "goc": "td13.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dương xỉ với mộc tặc mọc chen nhau, nhìn vui ghê!"
+  },
+  {
+   "id": "traidat-ch13-t2-l9",
+   "goc": "td13.t2.l9",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Rừng này chưa có hoa, cũng chưa có chim. Chỉ có xanh, xanh và xanh!"
+  },
+  {
+   "id": "traidat-ch13-t2-l10",
+   "goc": "td13.t2.l10",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng có tiếng vo vo thật to vang lên từ phía mặt hồ."
+  },
+  {
+   "id": "traidat-ch13-t2-c1",
+   "goc": "td13.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cây thân vảy mọc thẳng như cột nhà."
+  },
+  {
+   "id": "traidat-ch13-t2-c2",
+   "goc": "td13.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lá dương xỉ mềm như lông chim."
+  },
+  {
+   "id": "traidat-ch13-t2-c3",
+   "goc": "td13.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mộc tặc có đốt như cây tre nhỏ!"
+  },
+  {
+   "id": "traidat-ch13-t2-c4",
+   "goc": "td13.t2.c4",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ đếm hoài không hết các hình thoi!"
+  },
+  {
+   "id": "traidat-ch13-t3-l1",
+   "goc": "td13.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vo vo vo! Một con chuồn chuồn khổng lồ bay lượn trên mặt hồ."
+  },
+  {
+   "id": "traidat-ch13-t3-l2",
+   "goc": "td13.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Oa, to quá! Cánh nó dài gần bằng cánh tay tớ!"
+  },
+  {
+   "id": "traidat-ch13-t3-l3",
+   "goc": "td13.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nó tên là Meganeura, đọc là Mê-ga-neu-ra."
+  },
+  {
+   "id": "traidat-ch13-t3-l4",
+   "goc": "td13.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hai cánh dang ra khoảng bảy mươi xăng-ti-mét, to như một chú chim bồ câu."
+  },
+  {
+   "id": "traidat-ch13-t3-l5",
+   "goc": "td13.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chuồn chuồn bây giờ bé xíu mà. Sao hồi xưa nó to thế?"
+  },
+  {
+   "id": "traidat-ch13-t3-l6",
+   "goc": "td13.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Rừng cây rất nhiều, nên không khí lúc ấy có nhiều ôxy hơn bây giờ."
+  },
+  {
+   "id": "traidat-ch13-t3-l7",
+   "goc": "td13.t3.l7",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các nhà khoa học nghĩ nhờ vậy mà côn trùng lớn được như thế."
+  },
+  {
+   "id": "traidat-ch13-t3-l8",
+   "goc": "td13.t3.l8",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nó bay nhanh quá, mắt tớ xoay tròn luôn!"
+  },
+  {
+   "id": "traidat-ch13-t3-l9",
+   "goc": "td13.t3.l9",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nó bắt côn trùng nhỏ để ăn, không để ý đến mình đâu."
+  },
+  {
+   "id": "traidat-ch13-t3-l10",
+   "goc": "td13.t3.l10",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào bạn chuồn chuồn nhé! Tớ vẫy tay chào bạn nè!"
+  },
+  {
+   "id": "traidat-ch13-t3-c1",
+   "goc": "td13.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Meganeura bay lượn để bắt côn trùng nhỏ."
+  },
+  {
+   "id": "traidat-ch13-t3-c2",
+   "goc": "td13.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cánh nó trong suốt như giấy bóng kính!"
+  },
+  {
+   "id": "traidat-ch13-t3-c3",
+   "goc": "td13.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Tớ cũng biết bay nè!"
+  },
+  {
+   "id": "traidat-ch13-t4-l1",
+   "goc": "td13.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm đi tới bờ đầm. Bùn nâu sền sệt, và có thứ gì đó đang cựa quậy."
+  },
+  {
+   "id": "traidat-ch13-t4-l2",
+   "goc": "td13.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Có con vật bò ra khỏi nước kìa!"
+  },
+  {
+   "id": "traidat-ch13-t4-l3",
+   "goc": "td13.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là một loài lưỡng cư. Chúng sống được cả dưới nước lẫn trên cạn."
+  },
+  {
+   "id": "traidat-ch13-t4-l4",
+   "goc": "td13.t4.l4",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Giống con sa giông trong sách của tớ ghê."
+  },
+  {
+   "id": "traidat-ch13-t4-l5",
+   "goc": "td13.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chúng là con cháu của những chú cá vây khoẻ mà mình gặp ở chuyến trước."
+  },
+  {
+   "id": "traidat-ch13-t4-l6",
+   "goc": "td13.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chúng đã học được cách bò trên đất."
+  },
+  {
+   "id": "traidat-ch13-t4-l7",
+   "goc": "td13.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Da bạn ấy ướt nhẹp luôn nè!"
+  },
+  {
+   "id": "traidat-ch13-t4-l8",
+   "goc": "td13.t4.l8",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi, da lưỡng cư lúc nào cũng ẩm. Chúng còn đẻ trứng trong nước nữa."
+  },
+  {
+   "id": "traidat-ch13-t4-l9",
+   "goc": "td13.t4.l9",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn lưỡng cư ơi, bò chậm thôi, kẻo trượt bùn đó nha!"
+  },
+  {
+   "id": "traidat-ch13-t4-c1",
+   "goc": "td13.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bạn ấy bò từng bước chậm rì!"
+  },
+  {
+   "id": "traidat-ch13-t4-c2",
+   "goc": "td13.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mắt bạn ấy lồi trên đầu kìa!"
+  },
+  {
+   "id": "traidat-ch13-t4-c3",
+   "goc": "td13.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ muốn bò thử trên bùn quá!"
+  },
+  {
+   "id": "traidat-ch13-t5-l1",
+   "goc": "td13.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rừng than đá sống rất lâu. Rồi những cây già ngã xuống, chìm vào bùn nước."
+  },
+  {
+   "id": "traidat-ch13-t5-l2",
+   "goc": "td13.t5.l2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cây ngã xuống rồi thì sao hả Lịch Nhỏ? Chúng cứ nằm đó mãi à?"
+  },
+  {
+   "id": "traidat-ch13-t5-l3",
+   "goc": "td13.t5.l3",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Xem này, Tí. Tớ có mô hình lát cắt của đất."
+  },
+  {
+   "id": "traidat-ch13-t5-l4",
+   "goc": "td13.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bùn đất phủ lên cây, dày dần. Hàng triệu năm sau, cây bị ép chặt thành than đá."
+  },
+  {
+   "id": "traidat-ch13-t5-l5",
+   "goc": "td13.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy than đá được làm từ cây thật sao?"
+  },
+  {
+   "id": "traidat-ch13-t5-l6",
+   "goc": "td13.t5.l6",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy! Ngày nay con người đào than lên rồi đốt để lấy năng lượng."
+  },
+  {
+   "id": "traidat-ch13-t5-l7",
+   "goc": "td13.t5.l7",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhưng khói than làm bẩn không khí. Mình dùng thêm gió và nắng để làm điện nữa nhé, Lịch Nhỏ!"
+  },
+  {
+   "id": "traidat-ch13-t5-l8",
+   "goc": "td13.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Cây cổ xưa chết, bị chôn dưới đất rất lâu thì thành than đá."
+  },
+  {
+   "id": "traidat-ch13-q1-cauHoi",
+   "goc": "td13.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Than đá được tạo thành từ gì?"
+  },
+  {
+   "id": "traidat-ch13-q1-khen",
+   "goc": "td13.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Than đá được tạo từ cây cổ xưa."
+  },
+  {
+   "id": "traidat-ch13-q1-goiY",
+   "goc": "td13.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ cho xem lát cắt đất. Thân cây bị chôn rất lâu."
+  },
+  {
+   "id": "traidat-ch13-q1-lc1",
+   "goc": "td13.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây cổ xưa"
+  },
+  {
+   "id": "traidat-ch13-q1-lc2",
+   "goc": "td13.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đá cuội"
+  },
+  {
+   "id": "traidat-ch13-q1-lc3",
+   "goc": "td13.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước biển"
+  },
+  {
+   "id": "traidat-ch13-q2-cauHoi",
+   "goc": "td13.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây thân vảy mọc ở đâu?"
+  },
+  {
+   "id": "traidat-ch13-q2-khen",
+   "goc": "td13.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Rừng than đá mọc trong đầm lầy ẩm."
+  },
+  {
+   "id": "traidat-ch13-q2-goiY",
+   "goc": "td13.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đất ở đó lúc nào cũng ẩm nước."
+  },
+  {
+   "id": "traidat-ch13-q2-lc1",
+   "goc": "td13.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong đầm lầy"
+  },
+  {
+   "id": "traidat-ch13-q2-lc2",
+   "goc": "td13.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên sa mạc"
+  },
+  {
+   "id": "traidat-ch13-q2-lc3",
+   "goc": "td13.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên băng"
+  },
+  {
+   "id": "traidat-ch13-q3-cauHoi",
+   "goc": "td13.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con người đốt than để lấy gì?"
+  },
+  {
+   "id": "traidat-ch13-q3-khen",
+   "goc": "td13.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Đốt than lấy năng lượng."
+  },
+  {
+   "id": "traidat-ch13-q3-goiY",
+   "goc": "td13.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đốt than thì nóng lên và cho điện, cho nhiệt."
+  },
+  {
+   "id": "traidat-ch13-q3-lc1",
+   "goc": "td13.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năng lượng"
+  },
+  {
+   "id": "traidat-ch13-q3-lc2",
+   "goc": "td13.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hoa quả"
+  },
+  {
+   "id": "traidat-ch13-q3-lc3",
+   "goc": "td13.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước uống"
+  },
+  {
+   "id": "traidat-ch13-ket",
+   "goc": "td13.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Rừng than đá!"
+  },
+  {
+   "id": "traidat-ch13-t5-c1",
+   "goc": "td13.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lớp than đen nằm sâu dưới đất."
+  },
+  {
+   "id": "traidat-ch13-t5-c2",
+   "goc": "td13.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Than đá đen bóng và rất cứng!"
+  },
+  {
+   "id": "traidat-ch13-t5-c3",
+   "goc": "td13.t5.c3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ ghi bài đầy đủ nè!"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "ma": "015c5e51c6099f33fdce9c966e99e401",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch13/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vật to nhất là hàng thân cây vảy cao quá khung. Lớp gần có khúc gỗ mọc nấm và khóm dương xỉ cạnh vũng nước. Ảnh này chụp lệch nhịp nên chưa thấy cỗ máy; chụp lại chín lần cách nhau một giây thì máy bay vào, đáp đúng chỗ và đứng yên. Không ai che mặt hay chìm đất, Sao bay là đúng."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch13/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Cây thân vảy lớn bên phải, lá cũ vàng rủ quanh thân, to hơn mọi thứ. Lớp gần là rễ cây tỏa ra và khóm mộc tặc bên trái. Ba bạn đứng trên đất trong bong bóng, thấy đủ mặt; mép trái còn ló nửa cỗ máy."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch13/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Cây cổ đổ ngang giữa hồ, có bánh rễ dựng lên, là vật to nhất; sau nó là vách rừng. Lớp gần có vũng bùn và khúc gỗ bên phải. Tí quay nghiêng nhìn ra hồ, vẫn thấy mặt. Chuồn chuồn màu nhạt, hơi lẫn vào thân cây phía sau."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch13/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vẫn cây đổ ngang hồ, thêm sườn đất có vỉa than ở mép phải. Lớp gần là bờ bùn nâu và khúc gỗ có nấm. Lưỡng cư vàng nằm dưới nước có vòng sóng. Không ai lơ lửng, bánh rễ sau bong bóng nhìn hơi phẳng."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch13/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vách đất cắt lát ba tầng với vỉa than đen chạy suốt khung là vật to nhất. Lớp gần có vũng bùn nước và cây già sắp ngã bên phải, thêm mấy khối than lăn. Ba bạn hơi nhỏ vì là khung rộng, chân chạm đất, mặt không bị che."
+  },
+  {
+   "cho": "s2b4",
+   "hoi": "Đặt /tmp/soi/ch13/s2b4-truoc.jpg cạnh s2b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: thân cây phủ kín lá khô vàng rủ xuống. Sau: lá rụng hết, bảy hàng vảy hình thoi sáng màu hiện kín thân. Khác nhau rất rõ, bé thấy ngay là mình vuốt cho lá rụng nên lộ ra dấu hình thoi."
+  },
+  {
+   "cho": "s3b3",
+   "hoi": "Đặt /tmp/soi/ch13/s3b3-truoc.jpg cạnh s3b3-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: chuồn chuồn ở mép phải hồ, có vòng vàng bao quanh và vòng xanh chỉ lối. Sau: nó đã sang giữa khung, quay lưng xòe đủ bốn cánh. Bé hiểu là mình đã dẫn nó bay qua hồ tới gần các bạn."
+  },
+  {
+   "cho": "s4b6",
+   "hoi": "Đặt /tmp/soi/ch13/s4b6-truoc.jpg cạnh s4b6-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: lưỡng cư còn nằm dưới nước sát bờ, khá nhỏ. Sau: nó đã bò hẳn lên bãi bùn cạnh Lịch Nhỏ, nhìn nghiêng thấy đầu, bốn chân và đuôi. Bé thấy mỗi nhịp gõ đưa bạn ấy tiến lên bờ."
+  },
+  {
+   "cho": "s5b4",
+   "hoi": "Đặt /tmp/soi/ch13/s5b4-truoc.jpg cạnh s5b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: trong hộp là đống thân cây xanh có lá. Sau: ba lớp đất nâu, vàng, đỏ đè lên trên, phần cây dẹt lại thành lớp than đen mỏng. Đọc được chuyện cây bị ép thành than, dù lớp than khá mỏng."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/13.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s2b2 và s2b3 nút chạm che mặt Cốm, đã dời nút sang khóm mộc tặc bên phải; s4b4 lưỡng cư bị cắt ở mép, đã lùi máy quay. Cũng đã lùi s1b4 vì Sao mất đầu. Còn s5b8 và s5b9 hộp lát cắt bị mép phải cắt, s5b7 khói che cánh quạt gió lúc đầu, để lại vì không che người."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch13/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 13 toàn nét đứng: các thân cây cao chạy hết khung, cắt bởi một thân đổ nằm ngang. Bìa 11 là những tháp san hô xếp tầng tròn bè; bìa 12 là gò cát cong thấp với huệ biển mảnh. Bỏ màu vẫn phân biệt được."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu chữ nào. Thước gỗ chỉ có vạch, không có số; vở của Tí và tờ lịch vẽ cá chỉ có nét gợn. Chữ duy nhất là khung lời và bảng trò của bộ chạy, đọc rõ, không thấy sai chính tả."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: chuon.glb: 6584 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ chuon.glb: bốn cánh có gân riêng, bụng ba đốt và sáu chân đều cử động, lại được quay gần ở s3b4 và s3b10. Bớt tam giác thì mất gân cánh, là thứ làm nó giống chuồn chuồn thật."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: latcat.glb: 9708 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ latcat.glb: một hộp chứa ba giai đoạn của cây và bốn lớp đất, mỗi lúc chỉ hiện một giai đoạn nên số vẽ thật thấp hơn. Cả trang 5 dựa vào món này, cảnh vẫn nhẹ."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: luongcu.glb: 5138 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ luongcu.glb: con vật có da liền và khớp ở đầu, hàm, ba đoạn đuôi, bốn chân có ngón. Trang 4 nhìn nó gần ở s4b7 đến s4b9, giảm lưới thì ngón chân và mắt bị gãy góc."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: thuoc.glb: 4760 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ thuoc.glb: bảy nấc tách rời để hiện lần lượt, mỗi nấc có chín vạch nhỏ nên tốn tam giác. Món chỉ hiện ở hai câu s3b4, s3b5, không làm nặng các cảnh khác."
+  }
+ ]
+}

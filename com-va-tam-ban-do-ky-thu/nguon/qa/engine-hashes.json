@@ -1,0 +1,29 @@
+{
+  "version": "v9",
+  "files": {
+    ".claude/settings.json": "905bcb30bbc39d486231913334d87a5d209bf28aa54ed9ba5440e0b4ee8598ad",
+    "engine/cast-rig.js": "8d17028d208926763fda68772773e005af16466e0694b473e7eb08a6e6cfa77a",
+    "engine/character-palette.js": "f572bde1f5260dbf32a253a5ef366b164e8ac73155920e791f06f9d149cfda3e",
+    "engine/meadow-instanced.js": "f4fdab62cde936d4d709f104b70f42e7a48d71404bd43fdf00c2e36a88827bb0",
+    "engine/mesh-builder.js": "fcdeef64e436772da4c0e8ad9e5ee6b8e2209ccfb533da9f9300449be920fd2c",
+    "engine/nav-avoid.js": "8fa4f6b61cc5cb6ebf42599462c72a4bc85549aa31364ee9c0938eadde8aeb9e",
+    "engine/palette-lock.json": "dddb5653337839c07df4a1cd516fcb8d8e836697fde3c6c3da350f3843fa6f2e",
+    "engine/prop-textures.js": "86c86d08aa8fc7f54900353ac42b1483a3f3adfa7137de248404f2142b297f92",
+    "engine/story-shell-v9.js": "ec1a4e877f942314d2880ae0cad6a4e1d0ea959f73a7ff01e79f32a3b4e005c6",
+    "engine/story-ui.css": "e576725df91d52db6dc2c26ef922ad7f5f7550f443e818383e8b964d32c4c0fd",
+    "engine/storybook-shader.js": "186d7c1558655740b083ba4cee9764668b134b2872af4a6697a943aeeb345caf",
+    "engine/tree-billboards.js": "72a04a98242e65091d4afa73aacd81b573ac2d8b978c01b153cce8ff47f4fbe7",
+    "engine/world-helpers-v9.js": "60aa9b748b2d9dc1673edc9b1dedf67681763a09a8e52f06104791075111db40",
+    "hooks/claude-pretool-guard.mjs": "27d53e70cf0f6e7d67a9c4e0d3c55da9ba53432fd2132001bd320f5e665519c8",
+    "hooks/claude-stop-gate.mjs": "dd38a969ecf3f5dfe38db645701b91b4a2d14e0d781c63082d65ce8c801bb21d",
+    "hooks/git-gate-hook.mjs": "a499ecce7dd57fdd06645ad9409fae90c4b3221cd858132f0570352761483078",
+    "hooks/install-hooks.mjs": "4cead5b000dec216096b336ce6906ef9732690ee483a9655a294536a6c3d27e1",
+    "qa/capture-interactions.mjs": "357525ae0006febbb2279cb3d17bfcf09d6135b941c62755f39b85f08e7e59bc",
+    "qa/glb-mesh-qa.mjs": "4afcaeb85e7215a4c512dede726284232623d00c54cb409a2c0e4c64ae3c7724",
+    "qa/pack-release.mjs": "1836ba95279169e158380a6bca41348b23733dbfd72085fd921526125ea66b46",
+    "qa/qa-palette-check.mjs": "491c8f726387a1d9ae9f2995bdc2ec893432c9ad1078212c1963e5d98f682f31",
+    "qa/v9-common.mjs": "0f30644bc8d5ef6bec9055c09346418cf6879c8e3fbeff997f445fc6d7ec7bc6",
+    "qa/v9-gate.mjs": "27d88af4db3e0833517da49a7b7928d96551a234ca0eec134556e4e2b81ee92d",
+    "qa/verify-receipt.mjs": "5d34bf985b9a1345299923bf51df745cd1a19005515cc64d0864bc83eb942db1"
+  }
+}

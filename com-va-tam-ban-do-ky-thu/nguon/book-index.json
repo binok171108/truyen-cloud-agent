@@ -1,0 +1,108 @@
+{
+ "book": "com",
+ "title": "Cốm và Tấm Bản Đồ Kỳ Thú",
+ "count": 10,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "ch01",
+   "title": "Tấm bản đồ trắng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "ch02",
+   "title": "Chiếc thìa biến mất",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "ch03",
+   "title": "Mơ sợ bóng tối",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "ch04",
+   "title": "Đậu và con dốc lớn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "ch05",
+   "title": "Chong chóng mắc trên cây",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "ch06",
+   "title": "Bát mì của Bác Tanaka",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "ch07",
+   "title": "Bay lên trang trại",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "ch08",
+   "title": "Đường hầm dưới biển",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "ch09",
+   "title": "Robot Bin bị lạc lệnh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "ch10",
+   "title": "Bác Cú và bức vẽ cuối cùng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  }
+ ]
+}

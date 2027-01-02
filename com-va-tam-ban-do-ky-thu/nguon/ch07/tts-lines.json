@@ -1,0 +1,718 @@
+{
+ "chapter": "com-ch07",
+ "title": "Chương 7: Bay lên trang trại",
+ "lines": [
+  {
+   "id": "com-ch07-t1-l1",
+   "goc": "ch07.t1.l1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cốm ơi, mình đi khinh khí cầu đi!"
+  },
+  {
+   "id": "com-ch07-t1-l2",
+   "goc": "ch07.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bay á? Thích quá! Ba đi cùng con nhé?"
+  },
+  {
+   "id": "com-ch07-t1-l3",
+   "goc": "ch07.t1.l3",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ừ. Ba giữ lửa, các con đứng vững trong giỏ."
+  },
+  {
+   "id": "com-ch07-t1-l4",
+   "goc": "ch07.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bật lửa. Phù… phù… quả bóng phồng to."
+  },
+  {
+   "id": "com-ch07-t1-l5",
+   "goc": "ch07.t1.l5",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Lửa làm không khí trong bóng nóng lên."
+  },
+  {
+   "id": "com-ch07-t1-l6",
+   "goc": "ch07.t1.l6",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Khí nóng nhẹ hơn, nên bóng bay lên!"
+  },
+  {
+   "id": "com-ch07-t1-l7",
+   "goc": "ch07.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏ rời mặt đất, nhẹ nhàng bay lên."
+  },
+  {
+   "id": "com-ch07-t1-l8",
+   "goc": "ch07.t1.l8",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi thôi! Lên mây nào!"
+  },
+  {
+   "id": "com-ch07-t1-c1",
+   "goc": "ch07.t1.c1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Lửa sưởi nóng khí trong bóng."
+  },
+  {
+   "id": "com-ch07-t1-c2",
+   "goc": "ch07.t1.c2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bóng có đủ bảy màu cầu vồng!"
+  },
+  {
+   "id": "com-ch07-t1-c3",
+   "goc": "ch07.t1.c3",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bám chắc thành giỏ nhé con."
+  },
+  {
+   "id": "com-ch07-t1-c4",
+   "goc": "ch07.t1.c4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hình như dưới khăn có cái đuôi…"
+  },
+  {
+   "id": "com-ch07-t2-l1",
+   "goc": "ch07.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khinh khí cầu bay lơ lửng giữa trời xanh."
+  },
+  {
+   "id": "com-ch07-t2-l2",
+   "goc": "ch07.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhìn kìa! Nhà cửa bé như đồ chơi!"
+  },
+  {
+   "id": "com-ch07-t2-l3",
+   "goc": "ch07.t2.l3",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Chim gì mà đeo kính nhỉ?"
+  },
+  {
+   "id": "com-ch07-t2-l4",
+   "goc": "ch07.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đâu đâu? Bay mất rồi!"
+  },
+  {
+   "id": "com-ch07-t2-l5",
+   "goc": "ch07.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hi hi… chắc chim ấy mắt kém đó!"
+  },
+  {
+   "id": "com-ch07-t2-l6",
+   "goc": "ch07.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió đưa khinh khí cầu về phía trang trại."
+  },
+  {
+   "id": "com-ch07-t2-l7",
+   "goc": "ch07.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng có tiếng khóc vọng lên từ dưới ruộng."
+  },
+  {
+   "id": "com-ch07-t2-l8",
+   "goc": "ch07.t2.l8",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Là Ngô! Bạn ấy đang khóc kìa."
+  },
+  {
+   "id": "com-ch07-t2-l9",
+   "goc": "ch07.t2.l9",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba tắt lửa cho khí nguội, bóng hạ dần."
+  },
+  {
+   "id": "com-ch07-t2-c1",
+   "goc": "ch07.t2.c1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mây mềm như bông!"
+  },
+  {
+   "id": "com-ch07-t2-c2",
+   "goc": "ch07.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lông chim trên mây? Ai bay cao thế?"
+  },
+  {
+   "id": "com-ch07-t2-c3",
+   "goc": "ch07.t2.c3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vút! Bóng chim đeo kính bay qua."
+  },
+  {
+   "id": "com-ch07-t2-c4",
+   "goc": "ch07.t2.c4",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Kia là trang trại của Na!"
+  },
+  {
+   "id": "com-ch07-t3-l1",
+   "goc": "ch07.t3.l1",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Hu hu… khủng long của em mất rồi!"
+  },
+  {
+   "id": "com-ch07-t3-l2",
+   "goc": "ch07.t3.l2",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Em ấy làm rơi giữa ruộng rau."
+  },
+  {
+   "id": "com-ch07-t3-l3",
+   "goc": "ch07.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng trong giỏ có tiếng hắt xì!"
+  },
+  {
+   "id": "com-ch07-t3-l4",
+   "goc": "ch07.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tấm khăn tung ra. Ớt ló đầu lên!"
+  },
+  {
+   "id": "com-ch07-t3-l5",
+   "goc": "ch07.t3.l5",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Không phải tớ đâu nhé! À… đúng là tớ."
+  },
+  {
+   "id": "com-ch07-t3-l6",
+   "goc": "ch07.t3.l6",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ trốn theo vì muốn bay. Tớ xin lỗi."
+  },
+  {
+   "id": "com-ch07-t3-l7",
+   "goc": "ch07.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lần sau nhớ hỏi trước nhé, Ớt."
+  },
+  {
+   "id": "com-ch07-t3-l8",
+   "goc": "ch07.t3.l8",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ hứa! Để tớ giúp: mũi tớ thính lắm!"
+  },
+  {
+   "id": "com-ch07-t3-c1",
+   "goc": "ch07.t3.c1",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khủng long xanh, đuôi dài cơ!"
+  },
+  {
+   "id": "com-ch07-t3-c2",
+   "goc": "ch07.t3.c2",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Hít hít… tớ ngửi thấy rồi!"
+  },
+  {
+   "id": "com-ch07-t3-c3",
+   "goc": "ch07.t3.c3",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Chào các bạn! Chào mừng đến trang trại!"
+  },
+  {
+   "id": "com-ch07-t3-c4",
+   "goc": "ch07.t3.c4",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Chuồng nhà tớ màu đỏ đó!"
+  },
+  {
+   "id": "com-ch07-t4-l1",
+   "goc": "ch07.t4.l1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ruộng rộng quá! Tìm từ đâu bây giờ?"
+  },
+  {
+   "id": "com-ch07-t4-l2",
+   "goc": "ch07.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình tìm theo từng hàng, không bỏ sót."
+  },
+  {
+   "id": "com-ch07-t4-l3",
+   "goc": "ch07.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xem la bàn: hàng phía Bắc trước nhé!"
+  },
+  {
+   "id": "com-ch07-t4-l4",
+   "goc": "ch07.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng phía Bắc: chỉ có bắp cải tròn."
+  },
+  {
+   "id": "com-ch07-t4-l5",
+   "goc": "ch07.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hàng ở giữa: chỉ có cà rốt cam."
+  },
+  {
+   "id": "com-ch07-t4-l6",
+   "goc": "ch07.t4.l6",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Hít hít… mùi đồ chơi! Ở hàng phía Nam!"
+  },
+  {
+   "id": "com-ch07-t4-l7",
+   "goc": "ch07.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lật tán lá cuối cùng…"
+  },
+  {
+   "id": "com-ch07-t4-c1",
+   "goc": "ch07.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kim đỏ chỉ Bắc. Hàng Bắc ở xa nhất."
+  },
+  {
+   "id": "com-ch07-t4-c2",
+   "goc": "ch07.t4.c2",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Mũi tớ đánh hơi giỏi lắm!"
+  },
+  {
+   "id": "com-ch07-t4-c3",
+   "goc": "ch07.t4.c3",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Bắp cải tròn như quả bóng!"
+  },
+  {
+   "id": "com-ch07-t4-c4",
+   "goc": "ch07.t4.c4",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Cà rốt! Cà rốt!"
+  },
+  {
+   "id": "com-ch07-t5-l1",
+   "goc": "ch07.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chú khủng long xanh nằm dưới lá rau!"
+  },
+  {
+   "id": "com-ch07-t5-l2",
+   "goc": "ch07.t5.l2",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khủng long của em! Cảm ơn các anh chị!"
+  },
+  {
+   "id": "com-ch07-t5-l3",
+   "goc": "ch07.t5.l3",
+   "scene": "s5",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tiếng Anh, khủng long là dinosaur."
+  },
+  {
+   "id": "com-ch07-t5-l4",
+   "goc": "ch07.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dinosaur! Đúng chưa?"
+  },
+  {
+   "id": "com-ch07-t5-l5",
+   "goc": "ch07.t5.l5",
+   "scene": "s5",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Đúng rồi! Cậu giỏi quá!"
+  },
+  {
+   "id": "com-ch07-t5-l6",
+   "goc": "ch07.t5.l6",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Dinosaur! Gừm… gừm!"
+  },
+  {
+   "id": "com-ch07-t5-l7",
+   "goc": "ch07.t5.l7",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tìm từng hàng một, thế là chẳng sót chỗ nào."
+  },
+  {
+   "id": "com-ch07-t5-l8",
+   "goc": "ch07.t5.l8",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Và nhờ cả cái mũi của tớ nữa!"
+  },
+  {
+   "id": "com-ch07-t5-c1",
+   "goc": "ch07.t5.c1",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Dinosaur!"
+  },
+  {
+   "id": "com-ch07-t5-c2",
+   "goc": "ch07.t5.c2",
+   "scene": "s5",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Dinosaur nghĩa là khủng long."
+  },
+  {
+   "id": "com-ch07-t5-c3",
+   "goc": "ch07.t5.c3",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Hắt xì! Lá rau làm tớ ngứa mũi."
+  },
+  {
+   "id": "com-ch07-t6-l1",
+   "goc": "ch07.t6.l1",
+   "scene": "s6",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Ăn mừng nào! Mình nhảy vũng bùn đi!"
+  },
+  {
+   "id": "com-ch07-t6-l2",
+   "goc": "ch07.t6.l2",
+   "scene": "s6",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Nhớ đi ủng vào, xong thì rửa tay nhé!"
+  },
+  {
+   "id": "com-ch07-t6-l3",
+   "goc": "ch07.t6.l3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bõm! Bõm! Bùn bắn tung toé khắp nơi."
+  },
+  {
+   "id": "com-ch07-t6-l4",
+   "goc": "ch07.t6.l4",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vui quá! Nhảy cùng các bạn là vui nhất!"
+  },
+  {
+   "id": "com-ch07-t6-l5",
+   "goc": "ch07.t6.l5",
+   "scene": "s6",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ lấm lem hết rồi, hi hi!"
+  },
+  {
+   "id": "com-ch07-t6-l6",
+   "goc": "ch07.t6.l6",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ sáng lên, vẽ khinh khí cầu và trang trại nhỏ."
+  },
+  {
+   "id": "com-ch07-t6-l7",
+   "goc": "ch07.t6.l7",
+   "scene": "s6",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Hai nơi mới trên bản đồ luôn!"
+  },
+  {
+   "id": "com-ch07-q1-cauHoi",
+   "goc": "ch07.q1.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao khinh khí cầu bay lên được?"
+  },
+  {
+   "id": "com-ch07-q1-khen",
+   "goc": "ch07.q1.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Khí nóng nhẹ hơn nên bay lên."
+  },
+  {
+   "id": "com-ch07-q1-goiY",
+   "goc": "ch07.q1.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bật lửa để làm gì nhỉ?"
+  },
+  {
+   "id": "com-ch07-q1-lc1",
+   "goc": "ch07.q1.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khí nóng nhẹ hơn"
+  },
+  {
+   "id": "com-ch07-q1-lc2",
+   "goc": "ch07.q1.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì có cánh vỗ"
+  },
+  {
+   "id": "com-ch07-q1-lc3",
+   "goc": "ch07.q1.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì giỏ rất nhẹ"
+  },
+  {
+   "id": "com-ch07-q2-cauHoi",
+   "goc": "ch07.q2.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ruộng rộng quá, cả nhóm tìm cách nào?"
+  },
+  {
+   "id": "com-ch07-q2-khen",
+   "goc": "ch07.q2.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Từng hàng một, không sót."
+  },
+  {
+   "id": "com-ch07-q2-goiY",
+   "goc": "ch07.q2.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm dùng la bàn chọn hàng nào trước?"
+  },
+  {
+   "id": "com-ch07-q2-lc1",
+   "goc": "ch07.q2.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tìm theo từng hàng"
+  },
+  {
+   "id": "com-ch07-q2-lc2",
+   "goc": "ch07.q2.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy lung tung"
+  },
+  {
+   "id": "com-ch07-q2-lc3",
+   "goc": "ch07.q2.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi chờ"
+  },
+  {
+   "id": "com-ch07-q3-cauHoi",
+   "goc": "ch07.q3.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khủng long tiếng Anh là gì?"
+  },
+  {
+   "id": "com-ch07-q3-khen",
+   "goc": "ch07.q3.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Dinosaur là khủng long."
+  },
+  {
+   "id": "com-ch07-q3-goiY",
+   "goc": "ch07.q3.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na đã dạy từ gì nhỉ?"
+  },
+  {
+   "id": "com-ch07-q3-lc1",
+   "goc": "ch07.q3.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dinosaur"
+  },
+  {
+   "id": "com-ch07-q3-lc2",
+   "goc": "ch07.q3.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cat"
+  },
+  {
+   "id": "com-ch07-q3-lc3",
+   "goc": "ch07.q3.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Fish"
+  },
+  {
+   "id": "com-ch07-ket",
+   "goc": "ch07.ket",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thêm Vườn khinh khí cầu và Trang trại của Na!"
+  },
+  {
+   "id": "com-ch07-t6-c1",
+   "goc": "ch07.t6.c1",
+   "scene": "s6",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Bõm! Nhảy thật mạnh nào!"
+  },
+  {
+   "id": "com-ch07-t6-c2",
+   "goc": "ch07.t6.c2",
+   "scene": "s6",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đi ủng thì chân không bị lấm."
+  },
+  {
+   "id": "com-ch07-t6-c3",
+   "goc": "ch07.t6.c3",
+   "scene": "s6",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Dinosaur cũng nhảy bùn!"
+  },
+  {
+   "id": "com-ch07-t6-c4",
+   "goc": "ch07.t6.c4",
+   "scene": "s6",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ bay cao, không dính bùn đâu!"
+  }
+ ]
+}

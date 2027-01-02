@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Cốm và Tấm Bản Đồ Kỳ Thú · Chương 9: Robot Bin bị lạc lệnh</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24'%3E%F0%9F%93%96%3C/text%3E%3C/svg%3E" />
+  <link rel="modulepreload" href="../shared/stage.js?v=11" />
+  <link rel="preload" as="fetch" crossorigin href="./world.json?v=1.3" />
+  <link rel="stylesheet" href="../engine/story-ui.css?v=v9" />
+  <link rel="stylesheet" href="../shared/chapter.css?v=2" />
+</head>
+<body>
+  <div id="app-shell">
+    <canvas id="pc-canvas"></canvas>
+    <div id="mode-badge">Chương 9 · Robot Bin bị lạc lệnh</div>
+    <div id="perf-pill">Đang đo hiệu năng...</div>
+    <div id="loader" data-expect-kb="1564"><div class="loader-badge">🤖</div><div class="loader-text">Đang mở chương 9: Robot Bin bị lạc lệnh</div></div>
+    <script src="../engine/boot-progress.js?v=1"></script>
+    <div id="action-zone" class="action-zone"></div>
+    <div id="quiz-overlay" class="quiz-overlay hidden" role="dialog" aria-label="Câu hỏi ôn tập"><div id="quiz-q" class="quiz-q"></div><div id="quiz-choices" class="quiz-choices"></div><div id="quiz-feedback" class="quiz-feedback"></div></div>
+    <footer class="subtitle-dock" aria-label="Lời dẫn và thoại truyện">
+      <button id="btn-prev" class="nav-btn" type="button" aria-label="Câu trước">‹</button>
+      <p class="sub-line"><span id="speaker-badge" class="speaker-badge">Dẫn truyện</span><span id="subtitle-text" class="subtitle-text">Đang tải...</span></p>
+      <div class="sub-right" aria-hidden="true"><span id="beat-counter" class="beat-counter"></span><span id="tap-hint" class="tap-hint">▸</span></div>
+    </footer>
+  </div>
+  <script src="../shared/gpu-guard.js?v=6"></script>
+  <script src="../vendor/playcanvas.min.js?v=v9"></script>
+  <script src="../shared/pack.js?v=p3" data-packs="~../shared/ban-ba.bin|../shared/models/cast/v2/ba.glb=shared/models/cast/v2/ba.glb ~../shared/ban-baccu.bin|../shared/models/cast/v2/baccu.glb=shared/models/cast/v2/baccu.glb ~../shared/ban-bap.bin|../shared/models/cast/v2/bap.glb=shared/models/cast/v2/bap.glb ../shared/ban-besao.bin|../shared/models/cast/v2/besao.glb=shared/models/cast/v2/besao.glb ../shared/ban-bin.bin|../shared/models/cast/v2/bin.glb=shared/models/cast/v2/bin.glb ../shared/pack.bin|../shared/models/cast/v2/com.glb=shared/models/cast/v2/com.glb,../shared/models/cast/v2/sao.glb=shared/models/cast/v2/sao.glb,../shared/models/props/bando.glb=shared/models/props/bando.glb,../shared/models/props/longchim.glb=shared/models/props/longchim.glb ~../shared/ban-covi.bin|../shared/models/cast/v2/covi.glb=shared/models/cast/v2/covi.glb ~../shared/ban-dau.bin|../shared/models/cast/v2/dau.glb=shared/models/cast/v2/dau.glb ~../shared/ban-en.bin|../shared/models/cast/v2/en.glb=shared/models/cast/v2/en.glb ~../shared/ban-khoai.bin|../shared/models/cast/v2/khoai.glb=shared/models/cast/v2/khoai.glb ~../shared/ban-lichnho.bin|../shared/models/cast/v2/lichnho.glb=shared/models/cast/v2/lichnho.glb ~../shared/ban-may.bin|../shared/models/cast/v2/may.glb=shared/models/cast/v2/may.glb ~../shared/ban-me.bin|../shared/models/cast/v2/me.glb=shared/models/cast/v2/me.glb ~../shared/ban-mit.bin|../shared/models/cast/v2/mit.glb=shared/models/cast/v2/mit.glb ~../shared/ban-mo.bin|../shared/models/cast/v2/mo.glb=shared/models/cast/v2/mo.glb ~../shared/ban-na.bin|../shared/models/cast/v2/na.glb=shared/models/cast/v2/na.glb ~../shared/ban-nep.bin|../shared/models/cast/v2/nep.glb=shared/models/cast/v2/nep.glb ~../shared/ban-ngo.bin|../shared/models/cast/v2/ngo.glb=shared/models/cast/v2/ngo.glb ~../shared/ban-nhim.bin|../shared/models/cast/v2/nhim.glb=shared/models/cast/v2/nhim.glb ../shared/ban-ongrua.bin|../shared/models/cast/v2/ongrua.glb=shared/models/cast/v2/ongrua.glb ~../shared/ban-op.bin|../shared/models/cast/v2/op.glb=shared/models/cast/v2/op.glb ~../shared/ban-ot.bin|../shared/models/cast/v2/ot.glb=shared/models/cast/v2/ot.glb ~../shared/ban-tanaka.bin|../shared/models/cast/v2/tanaka.glb=shared/models/cast/v2/tanaka.glb ~../shared/ban-ti.bin|../shared/models/cast/v2/ti.glb=shared/models/cast/v2/ti.glb ~../shared/ban-tien.bin|../shared/models/cast/v2/tien.glb=shared/models/cast/v2/tien.glb ~../shared/ban-chimcu.bin|../shared/models/props/chimcu.glb=shared/models/props/chimcu.glb ~../shared/ban-densao.bin|../shared/models/props/densao.glb=shared/models/props/densao.glb ../shared/ban-haidang.bin|../shared/models/props/haidang.glb=shared/models/props/haidang.glb ~../shared/ban-khunglong.bin|../shared/models/props/khunglong.glb=shared/models/props/khunglong.glb ../shared/ban-laban.bin|../shared/models/props/laban.glb=shared/models/props/laban.glb ~../shared/ban-matcu.bin|../shared/models/props/matcu.glb=shared/models/props/matcu.glb ~../shared/ban-thiavang.bin|../shared/models/props/thiavang.glb=shared/models/props/thiavang.glb ~../shared/ban-xedau.bin|../shared/models/props/xedau.glb=shared/models/props/xedau.glb ../shared/late-set-garden.bin|../shared/models/set/garden.glb=shared/models/set/garden.glb ../shared/late-set-summer.bin|../shared/models/set/summer.glb=shared/models/set/summer.glb ../shared/late-set-winter.bin|../shared/models/set/winter.glb=shared/models/set/winter.glb ./late-props.bin|./models/props/aophao.glb=ch09/models/props/aophao.glb,./models/props/aorua.glb=ch09/models/props/aorua.glb,./models/props/banglenh.glb=ch09/models/props/banglenh.glb,./models/props/cachuon.glb=ch09/models/props/cachuon.glb,./models/props/canhgio.glb=ch09/models/props/canhgio.glb,./models/props/choang.glb=ch09/models/props/choang.glb,./models/props/cua.glb=ch09/models/props/cua.glb,./models/props/haiau.glb=ch09/models/props/haiau.glb,./models/props/haiaudau.glb=ch09/models/props/haiaudau.glb,./models/props/muire.glb=ch09/models/props/muire.glb,./models/props/nutchay.glb=ch09/models/props/nutchay.glb,./models/props/o1.glb=ch09/models/props/o1.glb,./models/props/o2.glb=ch09/models/props/o2.glb,./models/props/phaonoi.glb=ch09/models/props/phaonoi.glb,./models/props/rang1.glb=ch09/models/props/rang1.glb,./models/props/rang2.glb=ch09/models/props/rang2.glb,./models/props/rang3.glb=ch09/models/props/rang3.glb,./models/props/rangle.glb=ch09/models/props/rangle.glb,./models/props/saothuong.glb=ch09/models/props/saothuong.glb,./models/props/there.glb=ch09/models/props/there.glb,./models/props/thesao.glb=ch09/models/props/thesao.glb,./models/props/thetien.glb=ch09/models/props/thetien.glb,./models/props/thung.glb=ch09/models/props/thung.glb,./models/props/thuyen.glb=ch09/models/props/thuyen.glb ./pack.bin|./models/world.glb=ch09/models/world.glb"></script>
+  <script type="module">
+    import { bootSeamlessStoryV9 } from '../engine/story-shell-v9.js?v=6';
+    import { CHAPTER_SCRIPT } from './chapter-script.js?v=1.3';
+    import { buildWorldStage, createChapterActions } from './world-stage.js?v=1.9';
+    import { LOI } from './loi.js?v=1.1';
+    import { setup } from '../shared/setup.js?v=4';
+    import { installBook } from '../shared/book.js';
+    if (/[?&]debug/.test(location.search)) document.documentElement.classList.add('debug');
+    installBook(setup(CHAPTER_SCRIPT, LOI));
+    bootSeamlessStoryV9({ script: CHAPTER_SCRIPT, buildWorldStage, createActions: createChapterActions }).catch((err) => {
+      console.error('Story v9 boot error:', err); const m = document.querySelector('.loader-text'); if (m) m.textContent = 'Lỗi tải truyện: ' + err.message;
+    });
+  </script>
+</body>
+</html>

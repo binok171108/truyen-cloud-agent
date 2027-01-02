@@ -1,0 +1,718 @@
+{
+ "chapter": "com-ch02",
+ "title": "Chương 2: Chiếc thìa biến mất",
+ "lines": [
+  {
+   "id": "com-ch02-t1-l1",
+   "goc": "ch02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đi theo hướng Đông, đúng như Ba chỉ."
+  },
+  {
+   "id": "com-ch02-t1-l2",
+   "goc": "ch02.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kim đỏ chỉ Bắc. Vậy Đông ở bên phải!"
+  },
+  {
+   "id": "com-ch02-t1-l3",
+   "goc": "ch02.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kìa! Ngôi nhà có mái tai mèo hiện ra."
+  },
+  {
+   "id": "com-ch02-t1-l4",
+   "goc": "ch02.t1.l4",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cốm ơi! Vào đây, vào đây!"
+  },
+  {
+   "id": "com-ch02-t1-l5",
+   "goc": "ch02.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào Én! Tớ đến chơi nè!"
+  },
+  {
+   "id": "com-ch02-t1-l6",
+   "goc": "ch02.t1.l6",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nếp đang làm bánh mời cả nhà đấy."
+  },
+  {
+   "id": "com-ch02-t1-l7",
+   "goc": "ch02.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bánh á? Tớ thích bánh nhất!"
+  },
+  {
+   "id": "com-ch02-t1-l8",
+   "goc": "ch02.t1.l8",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi thôi! Vào bếp nào!"
+  },
+  {
+   "id": "com-ch02-t1-c1",
+   "goc": "ch02.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "La bàn của Ba dẫn tớ tới đây."
+  },
+  {
+   "id": "com-ch02-t1-c2",
+   "goc": "ch02.t1.c2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nhà tớ có tai mèo đó!"
+  },
+  {
+   "id": "com-ch02-t1-c3",
+   "goc": "ch02.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Leng keng!"
+  },
+  {
+   "id": "com-ch02-t1-c4",
+   "goc": "ch02.t1.c4",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cổng nhà tớ mở rồi nè!"
+  },
+  {
+   "id": "com-ch02-t2-l1",
+   "goc": "ch02.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong bếp thơm phức mùi bánh nướng."
+  },
+  {
+   "id": "com-ch02-t2-l2",
+   "goc": "ch02.t2.l2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Ôi không! Chiếc thìa vàng đâu mất rồi?"
+  },
+  {
+   "id": "com-ch02-t2-l3",
+   "goc": "ch02.t2.l3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thiếu thìa, tớ không phết kem được."
+  },
+  {
+   "id": "com-ch02-t2-l4",
+   "goc": "ch02.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếp đừng lo. Tụi mình tìm giúp nhé!"
+  },
+  {
+   "id": "com-ch02-t2-l5",
+   "goc": "ch02.t2.l5",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Lúc nãy thìa còn trong ngăn kéo mà."
+  },
+  {
+   "id": "com-ch02-t2-l6",
+   "goc": "ch02.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngăn kéo trống trơn. Chỉ còn vệt kem nhỏ."
+  },
+  {
+   "id": "com-ch02-t2-l7",
+   "goc": "ch02.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hình như có ai liếm kem rồi!"
+  },
+  {
+   "id": "com-ch02-t2-l8",
+   "goc": "ch02.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phải tìm Khoai! Bạn ấy giỏi làm thám tử."
+  },
+  {
+   "id": "com-ch02-t2-c1",
+   "goc": "ch02.t2.c1",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bánh sắp nguội rồi, nhanh lên nào!"
+  },
+  {
+   "id": "com-ch02-t2-c2",
+   "goc": "ch02.t2.c2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Lò còn nóng, đừng chạm nhé!"
+  },
+  {
+   "id": "com-ch02-t2-c3",
+   "goc": "ch02.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kem dâu còn dính đây này!"
+  },
+  {
+   "id": "com-ch02-t2-c4",
+   "goc": "ch02.t2.c4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ô cửa sổ cao loé sáng một cái."
+  },
+  {
+   "id": "com-ch02-t3-l1",
+   "goc": "ch02.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai đeo kính lúp, bước ra sảnh."
+  },
+  {
+   "id": "com-ch02-t3-l2",
+   "goc": "ch02.t3.l2",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Thám tử Khoai đây! Có vụ gì nào?"
+  },
+  {
+   "id": "com-ch02-t3-l3",
+   "goc": "ch02.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chiếc thìa vàng của Nếp bị mất!"
+  },
+  {
+   "id": "com-ch02-t3-l4",
+   "goc": "ch02.t3.l4",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Để tớ soi thử xem nào."
+  },
+  {
+   "id": "com-ch02-t3-l5",
+   "goc": "ch02.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới kính lúp, hiện ra những dấu chân nhỏ."
+  },
+  {
+   "id": "com-ch02-t3-l6",
+   "goc": "ch02.t3.l6",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Dấu chân dính kem! Nó đi về phía rèm."
+  },
+  {
+   "id": "com-ch02-t3-l7",
+   "goc": "ch02.t3.l7",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Bé xíu, có móng, lại có vệt đuôi…"
+  },
+  {
+   "id": "com-ch02-t3-l8",
+   "goc": "ch02.t3.l8",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đếm nhé: một, hai, ba, bốn, năm!"
+  },
+  {
+   "id": "com-ch02-t3-l9",
+   "goc": "ch02.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn rón rén đi theo dấu chân."
+  },
+  {
+   "id": "com-ch02-t3-c1",
+   "goc": "ch02.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một, hai, ba, bốn, năm dấu chân!"
+  },
+  {
+   "id": "com-ch02-t3-c2",
+   "goc": "ch02.t3.c2",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Kính lúp làm vật nhỏ trông to hơn."
+  },
+  {
+   "id": "com-ch02-t3-c3",
+   "goc": "ch02.t3.c3",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Suỵt! Thám tử đang làm việc."
+  },
+  {
+   "id": "com-ch02-t3-c4",
+   "goc": "ch02.t3.c4",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ghế này có tai mèo đó!"
+  },
+  {
+   "id": "com-ch02-t4-l1",
+   "goc": "ch02.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau tấm rèm có tiếng chóp chép, chóp chép."
+  },
+  {
+   "id": "com-ch02-t4-l2",
+   "goc": "ch02.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai ở trong đó thế? Bọn tớ mở nhé!"
+  },
+  {
+   "id": "com-ch02-t4-l3",
+   "goc": "ch02.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rèm kéo ra. Ớt đang ôm chiếc thìa vàng!"
+  },
+  {
+   "id": "com-ch02-t4-l4",
+   "goc": "ch02.t4.l4",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Không phải tớ đâu nhé!"
+  },
+  {
+   "id": "com-ch02-t4-l5",
+   "goc": "ch02.t4.l5",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Mép cậu còn dính kem kìa."
+  },
+  {
+   "id": "com-ch02-t4-l6",
+   "goc": "ch02.t4.l6",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Ơ… tớ chỉ mượn múc chút kem thôi."
+  },
+  {
+   "id": "com-ch02-t4-l7",
+   "goc": "ch02.t4.l7",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nếp đang tìm thìa khắp nơi đấy."
+  },
+  {
+   "id": "com-ch02-t4-l8",
+   "goc": "ch02.t4.l8",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ớt ơi, cậu trả thìa cho Nếp nhé?"
+  },
+  {
+   "id": "com-ch02-t4-l9",
+   "goc": "ch02.t4.l9",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Ừ… nhưng tớ ngại lắm."
+  },
+  {
+   "id": "com-ch02-t4-l10",
+   "goc": "ch02.t4.l10",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ đi cùng cậu. Mình nói lời xin lỗi nhé."
+  },
+  {
+   "id": "com-ch02-t4-c1",
+   "goc": "ch02.t4.c1",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Kem dâu ngon lắm đó!"
+  },
+  {
+   "id": "com-ch02-t4-c2",
+   "goc": "ch02.t4.c2",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Thìa vàng của Nếp đây rồi!"
+  },
+  {
+   "id": "com-ch02-t4-c3",
+   "goc": "ch02.t4.c3",
+   "scene": "s4",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Hết sạch kem rồi, hi hi."
+  },
+  {
+   "id": "com-ch02-t5-l1",
+   "goc": "ch02.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ớt cúi đầu, hai tay đưa chiếc thìa."
+  },
+  {
+   "id": "com-ch02-t5-l2",
+   "goc": "ch02.t5.l2",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Nếp ơi, tớ xin lỗi. Tớ lấy mà không hỏi."
+  },
+  {
+   "id": "com-ch02-t5-l3",
+   "goc": "ch02.t5.l3",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Cảm ơn cậu đã trả lại."
+  },
+  {
+   "id": "com-ch02-t5-l4",
+   "goc": "ch02.t5.l4",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lần sau muốn mượn, cậu hỏi tớ nhé."
+  },
+  {
+   "id": "com-ch02-t5-l5",
+   "goc": "ch02.t5.l5",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ hứa! Lần sau tớ sẽ hỏi trước."
+  },
+  {
+   "id": "com-ch02-t5-l6",
+   "goc": "ch02.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp cầm thìa vàng, phết kem thật nhanh."
+  },
+  {
+   "id": "com-ch02-t5-l7",
+   "goc": "ch02.t5.l7",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bánh dâu kem xong rồi! Ra bàn tiệc nào!"
+  },
+  {
+   "id": "com-ch02-t5-l8",
+   "goc": "ch02.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hỏi lễ phép thì ai cũng vui hơn."
+  },
+  {
+   "id": "com-ch02-t5-c1",
+   "goc": "ch02.t5.c1",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thìa vàng phết kem mịn nhất!"
+  },
+  {
+   "id": "com-ch02-t5-c2",
+   "goc": "ch02.t5.c2",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Phết kem đều tay nhé!"
+  },
+  {
+   "id": "com-ch02-t5-c3",
+   "goc": "ch02.t5.c3",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Xin lỗi xong, tớ thấy nhẹ cả người!"
+  },
+  {
+   "id": "com-ch02-t6-l1",
+   "goc": "ch02.t6.l1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc bánh được cắt thành tám miếng."
+  },
+  {
+   "id": "com-ch02-t6-l2",
+   "goc": "ch02.t6.l2",
+   "scene": "s6",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Có bốn bạn ăn. Chia sao cho đều nhỉ?"
+  },
+  {
+   "id": "com-ch02-t6-l3",
+   "goc": "ch02.t6.l3",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi bạn một miếng, rồi thêm một miếng nữa!"
+  },
+  {
+   "id": "com-ch02-t6-l4",
+   "goc": "ch02.t6.l4",
+   "scene": "s6",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Vậy mỗi bạn được hai miếng!"
+  },
+  {
+   "id": "com-ch02-t6-l5",
+   "goc": "ch02.t6.l5",
+   "scene": "s6",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tám miếng chia bốn bạn, mỗi bạn hai miếng."
+  },
+  {
+   "id": "com-ch02-t6-l6",
+   "goc": "ch02.t6.l6",
+   "scene": "s6",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Đều nhau hết! Không ai bị thiếu."
+  },
+  {
+   "id": "com-ch02-t6-l7",
+   "goc": "ch02.t6.l7",
+   "scene": "s6",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn tớ? Tớ chỉ cần một vụn bánh thôi!"
+  },
+  {
+   "id": "com-ch02-t6-l8",
+   "goc": "ch02.t6.l8",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhà cùng ăn, cười vang cả bếp."
+  },
+  {
+   "id": "com-ch02-t6-l9",
+   "goc": "ch02.t6.l9",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tấm bản đồ lại sáng lên lấp lánh!"
+  },
+  {
+   "id": "com-ch02-t6-l10",
+   "goc": "ch02.t6.l10",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nét mực vẽ ngôi nhà có tai mèo."
+  },
+  {
+   "id": "com-ch02-t6-l11",
+   "goc": "ch02.t6.l11",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhà Én lên bản đồ rồi!"
+  },
+  {
+   "id": "com-ch02-q1-cauHoi",
+   "goc": "ch02.q1.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn mượn đồ của bạn, mình cần làm gì?"
+  },
+  {
+   "id": "com-ch02-q1-khen",
+   "goc": "ch02.q1.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Muốn mượn thì hỏi trước."
+  },
+  {
+   "id": "com-ch02-q1-goiY",
+   "goc": "ch02.q1.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp dặn Ớt lần sau phải làm gì?"
+  },
+  {
+   "id": "com-ch02-q1-lc1",
+   "goc": "ch02.q1.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi bạn trước"
+  },
+  {
+   "id": "com-ch02-q1-lc2",
+   "goc": "ch02.q1.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lấy luôn"
+  },
+  {
+   "id": "com-ch02-q1-lc3",
+   "goc": "ch02.q1.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu đi"
+  },
+  {
+   "id": "com-ch02-q2-cauHoi",
+   "goc": "ch02.q2.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tám miếng bánh chia đều bốn bạn. Mỗi bạn mấy miếng?"
+  },
+  {
+   "id": "com-ch02-q2-khen",
+   "goc": "ch02.q2.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Mỗi bạn hai miếng."
+  },
+  {
+   "id": "com-ch02-q2-goiY",
+   "goc": "ch02.q2.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi bạn lấy một miếng, rồi thêm một lượt nữa."
+  },
+  {
+   "id": "com-ch02-q2-lc1",
+   "goc": "ch02.q2.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai miếng"
+  },
+  {
+   "id": "com-ch02-q2-lc2",
+   "goc": "ch02.q2.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bốn miếng"
+  },
+  {
+   "id": "com-ch02-q2-lc3",
+   "goc": "ch02.q2.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một miếng"
+  },
+  {
+   "id": "com-ch02-ket",
+   "goc": "ch02.ket",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Nhà Én!"
+  },
+  {
+   "id": "com-ch02-t6-c1",
+   "goc": "ch02.t6.c1",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một, hai, ba… tám miếng bánh!"
+  },
+  {
+   "id": "com-ch02-t6-c2",
+   "goc": "ch02.t6.c2",
+   "scene": "s6",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Lông này không phải của tớ đâu nhé!"
+  },
+  {
+   "id": "com-ch02-t6-c3",
+   "goc": "ch02.t6.c3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai vòng kính tròn loé sáng rồi biến mất."
+  },
+  {
+   "id": "com-ch02-t6-c4",
+   "goc": "ch02.t6.c4",
+   "scene": "s6",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bánh ngon là nhờ thìa vàng đó!"
+  }
+ ]
+}

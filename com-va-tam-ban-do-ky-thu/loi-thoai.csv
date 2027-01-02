@@ -1,0 +1,776 @@
+﻿chương,mã câu,vai,tên hiển thị,chữ,khác bản cũ,loại
+1,ch01.t1.l1,ke,Dẫn truyện,Sáng Chủ nhật. Nắng tràn qua rèm cửa.,,chinh
+1,ch01.t1.l2,ke,Dẫn truyện,"Cộc, cộc, cộc! Ai gõ cửa sổ thế nhỉ?",,chinh
+1,ch01.t1.l3,sao,Sao Ước,"Cốm ơi, dậy đi! Tớ có quà này!",,chinh
+1,ch01.t1.l4,com,Cốm,"Sao Ước! Quà gì thế, cho tớ xem với!",,chinh
+1,ch01.t1.l5,sao,Sao Ước,Một bác bạn già nhờ tớ mang đến.,,chinh
+1,ch01.t1.l6,com,Cốm,Bác nào thế?,,chinh
+1,ch01.t1.l7,sao,Sao Ước,Bí mật! Bác dặn tớ không được kể.,,chinh
+1,ch01.t1.c1,com,Cốm,"Giường êm quá, tớ muốn nhảy lên!",,cham
+1,ch01.t1.c2,com,Cốm,"Gấu bông ơi, chào buổi sáng!",,cham
+1,ch01.t1.c3,sao,Sao Ước,Bóng bay hồng đung đưa nè!,,cham
+1,ch01.t1.c4,com,Cốm,"Ơ, lông chim của ai nhỉ?",,cham
+1,ch01.t2.l1,ke,Dẫn truyện,Cốm cởi nơ. Cuộn giấy từ từ trải ra…,,chinh
+1,ch01.t2.l2,com,Cốm,"Ơ, bản đồ trắng tinh, chẳng có gì cả!",,chinh
+1,ch01.t2.l3,sao,Sao Ước,Đây là Bản Đồ Kỳ Thú đấy.,,chinh
+1,ch01.t2.l4,sao,Sao Ước,"Cậu đến đâu giúp bạn, bản đồ vẽ nơi đó.",,chinh
+1,ch01.t2.l5,com,Cốm,Thật á? Tớ muốn bản đồ kín hết!,,chinh
+1,ch01.t2.l6,com,Cốm,Nhưng đi đâu trước? Tớ chưa biết đường.,,chinh
+1,ch01.t2.l7,sao,Sao Ước,Hỏi ba cậu thử xem!,,chinh
+1,ch01.t2.c1,com,Cốm,Gấu bông cũng muốn đi cùng!,,cham
+1,ch01.t2.c2,sao,Sao Ước,Bóng bay tím bay lơ lửng!,,cham
+1,ch01.t2.c3,com,Cốm,Sách của tớ toàn truyện hay!,,cham
+1,ch01.t3.l1,ke,Dẫn truyện,"Cốm ôm bản đồ, chạy ào xuống bếp.",,chinh
+1,ch01.t3.l2,com,Cốm,"Ba ơi, đường nào tới nhà các bạn ạ?",,chinh
+1,ch01.t3.l3,ba,Ba,Con xem chiếc la bàn của ba này.,,chinh
+1,ch01.t3.l4,ba,Ba,Kim đỏ luôn chỉ hướng Bắc.,,chinh
+1,ch01.t3.l5,ba,Ba,"Bắc ở trên, Nam ở dưới.",,chinh
+1,ch01.t3.l6,ba,Ba,"Đông bên phải, Tây bên trái.",,chinh
+1,ch01.t3.l7,ba,Ba,Nhà Én ở hướng Đông đấy.,đổi tên bạn,chinh
+1,ch01.t3.l8,com,Cốm,Hướng Đông! Con đi ngay đây!,,chinh
+1,ch01.t3.l9,ke,Dẫn truyện,"Vèo! Cốm chạy vụt ra cửa, quên chào mẹ.",,chinh
+1,ch01.t3.c1,me,Mẹ,"Ấm nóng đấy, con đừng chạm nhé!",,cham
+1,ch01.t3.c2,com,Cốm,"Một, hai, ba quả ngon!",,cham
+1,ch01.t3.c3,ba,Ba,Tủ lạnh có sữa cho con đấy.,,cham
+1,ch01.t4.l1,ke,Dẫn truyện,"Ra tới cổng, Cốm nghe tiếng mẹ gọi.",,chinh
+1,ch01.t4.l2,me,Mẹ,"Cốm ơi, con đi đâu thế?",,chinh
+1,ch01.t4.l3,sao,Sao Ước,"Ơ, cậu chưa báo mẹ à?",,chinh
+1,ch01.t4.l4,com,Cốm,"Ôi, con quên mất! Con xin lỗi mẹ.",,chinh
+1,ch01.t4.l5,com,Cốm,"Con sang nhà Én chơi, được không mẹ?",đổi tên bạn,chinh
+1,ch01.t4.l6,me,Mẹ,Được con. Đi đâu cũng nhớ báo mẹ nhé.,,chinh
+1,ch01.t4.l7,com,Cốm,"Dạ, con nhớ rồi ạ!",,chinh
+1,ch01.t4.l8,ke,Dẫn truyện,"Mẹ ôm Cốm thật chặt, rồi vẫy tay chào.",,chinh
+1,ch01.t4.l9,ke,Dẫn truyện,Bỗng tấm bản đồ sáng lên lấp lánh!,,chinh
+1,ch01.t4.l10,ke,Dẫn truyện,Nét mực tự vẽ ngôi nhà nhỏ của Cốm.,,chinh
+1,ch01.t4.l11,sao,Sao Ước,Nơi đầu tiên là nhà cậu đó!,,chinh
+1,ch01.t4.l12,com,Cốm,Đi thôi! Sang nhà Én nào!,đổi tên bạn,chinh
+1,ch01.t4.c1,me,Mẹ,"Nhà mình đây, đi nhớ về nhé!",,cham
+1,ch01.t4.c2,com,Cốm,Cây xanh rì rào trong gió!,,cham
+1,ch01.t4.c3,sao,Sao Ước,"Lá cây xào xạc, nghe vui tai!",,cham
+1,ch01.q1.cauHoi,ke,Dẫn truyện,"Trước khi đi chơi, Cốm cần làm gì?",,cauhoi
+1,ch01.q1.goiY,ke,Dẫn truyện,Mẹ dặn Cốm điều gì nhỉ?,,cauhoi
+1,ch01.q1.khen,ke,Dẫn truyện,Đúng rồi! Đi đâu cũng báo mẹ.,,cauhoi
+1,ch01.q1.lc1,ke,Dẫn truyện,Báo cho ba mẹ biết,,cauhoi
+1,ch01.q1.lc2,ke,Dẫn truyện,Chạy đi thật nhanh,,cauhoi
+1,ch01.q1.lc3,ke,Dẫn truyện,Đợi trời tối,,cauhoi
+1,ch01.q2.cauHoi,ke,Dẫn truyện,Kim đỏ của la bàn chỉ hướng nào?,,cauhoi
+1,ch01.q2.goiY,ke,Dẫn truyện,Ba bảo kim đỏ luôn chỉ hướng gì?,,cauhoi
+1,ch01.q2.khen,ke,Dẫn truyện,Giỏi quá! Kim đỏ chỉ hướng Bắc.,,cauhoi
+1,ch01.q2.lc1,ke,Dẫn truyện,Bắc,,cauhoi
+1,ch01.q2.lc2,ke,Dẫn truyện,Nam,,cauhoi
+1,ch01.q2.lc3,ke,Dẫn truyện,Đông,,cauhoi
+1,ch01.ket,ke,Dẫn truyện,Nơi đầu tiên trên bản đồ: Nhà Cốm!,,ket
+2,ch02.t1.l1,ke,Dẫn truyện,"Cốm đi theo hướng Đông, đúng như Ba chỉ.",,chinh
+2,ch02.t1.l2,com,Cốm,Kim đỏ chỉ Bắc. Vậy Đông ở bên phải!,,chinh
+2,ch02.t1.l3,ke,Dẫn truyện,Kìa! Ngôi nhà có mái tai mèo hiện ra.,,chinh
+2,ch02.t1.l4,en,Én,"Cốm ơi! Vào đây, vào đây!",,chinh
+2,ch02.t1.l5,com,Cốm,Chào Én! Tớ đến chơi nè!,đổi tên bạn,chinh
+2,ch02.t1.l6,en,Én,Nếp đang làm bánh mời cả nhà đấy.,đổi tên bạn,chinh
+2,ch02.t1.l7,sao,Sao Ước,Bánh á? Tớ thích bánh nhất!,,chinh
+2,ch02.t1.l8,com,Cốm,Đi thôi! Vào bếp nào!,,chinh
+2,ch02.t1.c1,com,Cốm,La bàn của Ba dẫn tớ tới đây.,,cham
+2,ch02.t1.c2,en,Én,Nhà tớ có tai mèo đó!,,cham
+2,ch02.t1.c3,sao,Sao Ước,Leng keng! Leng keng!,,cham
+2,ch02.t1.c4,en,Én,Cổng nhà tớ mở rồi nè!,,cham
+2,ch02.t2.l1,ke,Dẫn truyện,Trong bếp thơm phức mùi bánh nướng.,,chinh
+2,ch02.t2.l2,nep,Nếp,Ôi không! Chiếc thìa vàng đâu mất rồi?,,chinh
+2,ch02.t2.l3,nep,Nếp,"Thiếu thìa, tớ không phết kem được.",,chinh
+2,ch02.t2.l4,com,Cốm,Nếp đừng lo. Tụi mình tìm giúp nhé!,đổi tên bạn,chinh
+2,ch02.t2.l5,en,Én,Lúc nãy thìa còn trong ngăn kéo mà.,,chinh
+2,ch02.t2.l6,ke,Dẫn truyện,Ngăn kéo trống trơn. Chỉ còn vệt kem nhỏ.,,chinh
+2,ch02.t2.l7,sao,Sao Ước,Hình như có ai liếm kem rồi!,,chinh
+2,ch02.t2.l8,com,Cốm,Phải tìm Khoai! Bạn ấy giỏi làm thám tử.,đổi tên bạn,chinh
+2,ch02.t2.c1,nep,Nếp,"Bánh sắp nguội rồi, nhanh lên nào!",,cham
+2,ch02.t2.c2,en,Én,"Lò còn nóng, đừng chạm nhé!",,cham
+2,ch02.t2.c3,com,Cốm,Kem dâu còn dính đây này!,,cham
+2,ch02.t2.c4,ke,Dẫn truyện,Ô cửa sổ cao loé sáng một cái.,,cham
+2,ch02.t3.l1,ke,Dẫn truyện,"Khoai đeo kính lúp, bước ra sảnh.",đổi tên bạn,chinh
+2,ch02.t3.l2,khoai,Khoai,Thám tử Khoai đây! Có vụ gì nào?,đổi tên bạn,chinh
+2,ch02.t3.l3,com,Cốm,Chiếc thìa vàng của Nếp bị mất!,đổi tên bạn,chinh
+2,ch02.t3.l4,khoai,Khoai,Để tớ soi thử xem nào.,,chinh
+2,ch02.t3.l5,ke,Dẫn truyện,"Dưới kính lúp, hiện ra những dấu chân nhỏ.",,chinh
+2,ch02.t3.l6,en,Én,Dấu chân dính kem! Nó đi về phía rèm.,,chinh
+2,ch02.t3.l7,khoai,Khoai,"Bé xíu, có móng, lại có vệt đuôi…",,chinh
+2,ch02.t3.l8,com,Cốm,"Mình đếm nhé: một, hai, ba, bốn, năm!",,chinh
+2,ch02.t3.l9,ke,Dẫn truyện,Ba bạn rón rén đi theo dấu chân.,,chinh
+2,ch02.t3.c1,com,Cốm,"Một, hai, ba, bốn, năm dấu chân!",,cham
+2,ch02.t3.c2,khoai,Khoai,Kính lúp làm vật nhỏ trông to hơn.,,cham
+2,ch02.t3.c3,khoai,Khoai,Suỵt! Thám tử đang làm việc.,,cham
+2,ch02.t3.c4,en,Én,Ghế này có tai mèo đó!,,cham
+2,ch02.t4.l1,ke,Dẫn truyện,"Sau tấm rèm có tiếng chóp chép, chóp chép.",,chinh
+2,ch02.t4.l2,com,Cốm,Ai ở trong đó thế? Bọn tớ mở nhé!,,chinh
+2,ch02.t4.l3,ke,Dẫn truyện,Rèm kéo ra. Ớt đang ôm chiếc thìa vàng!,đổi tên bạn,chinh
+2,ch02.t4.l4,ot,Ớt,Không phải tớ đâu nhé!,,chinh
+2,ch02.t4.l5,khoai,Khoai,Mép cậu còn dính kem kìa.,,chinh
+2,ch02.t4.l6,ot,Ớt,Ơ… tớ chỉ mượn múc chút kem thôi.,,chinh
+2,ch02.t4.l7,en,Én,Nếp đang tìm thìa khắp nơi đấy.,đổi tên bạn,chinh
+2,ch02.t4.l8,com,Cốm,"Ớt ơi, cậu trả thìa cho Nếp nhé?",đổi tên bạn,chinh
+2,ch02.t4.l9,ot,Ớt,Ừ… nhưng tớ ngại lắm.,,chinh
+2,ch02.t4.l10,com,Cốm,Tớ đi cùng cậu. Mình nói lời xin lỗi nhé.,,chinh
+2,ch02.t4.c1,ot,Ớt,Kem dâu ngon lắm đó!,,cham
+2,ch02.t4.c2,en,Én,Thìa vàng của Nếp đây rồi!,đổi tên bạn,cham
+2,ch02.t4.c3,ot,Ớt,"Hết sạch kem rồi, hi hi.",,cham
+2,ch02.t5.l1,ke,Dẫn truyện,"Ớt cúi đầu, hai tay đưa chiếc thìa.",đổi tên bạn,chinh
+2,ch02.t5.l2,ot,Ớt,"Nếp ơi, tớ xin lỗi. Tớ lấy mà không hỏi.",đổi tên bạn,chinh
+2,ch02.t5.l3,nep,Nếp,Cảm ơn cậu đã trả lại.,,chinh
+2,ch02.t5.l4,nep,Nếp,"Lần sau muốn mượn, cậu hỏi tớ nhé.",,chinh
+2,ch02.t5.l5,ot,Ớt,Tớ hứa! Lần sau tớ sẽ hỏi trước.,,chinh
+2,ch02.t5.l6,ke,Dẫn truyện,"Nếp cầm thìa vàng, phết kem thật nhanh.",đổi tên bạn,chinh
+2,ch02.t5.l7,en,Én,Bánh dâu kem xong rồi! Ra bàn tiệc nào!,,chinh
+2,ch02.t5.l8,com,Cốm,Hỏi lễ phép thì ai cũng vui hơn.,,chinh
+2,ch02.t5.c1,nep,Nếp,Thìa vàng phết kem mịn nhất!,,cham
+2,ch02.t5.c2,nep,Nếp,Phết kem đều tay nhé!,,cham
+2,ch02.t5.c3,ot,Ớt,"Xin lỗi xong, tớ thấy nhẹ cả người!",,cham
+2,ch02.t6.l1,ke,Dẫn truyện,Chiếc bánh được cắt thành tám miếng.,,chinh
+2,ch02.t6.l2,nep,Nếp,Có bốn bạn ăn. Chia sao cho đều nhỉ?,,chinh
+2,ch02.t6.l3,com,Cốm,"Mỗi bạn một miếng, rồi thêm một miếng nữa!",,chinh
+2,ch02.t6.l4,khoai,Khoai,Vậy mỗi bạn được hai miếng!,,chinh
+2,ch02.t6.l5,en,Én,"Tám miếng chia bốn bạn, mỗi bạn hai miếng.",,chinh
+2,ch02.t6.l6,ot,Ớt,Đều nhau hết! Không ai bị thiếu.,,chinh
+2,ch02.t6.l7,sao,Sao Ước,Còn tớ? Tớ chỉ cần một vụn bánh thôi!,,chinh
+2,ch02.t6.l8,ke,Dẫn truyện,"Cả nhà cùng ăn, cười vang cả bếp.",,chinh
+2,ch02.t6.l9,ke,Dẫn truyện,Tấm bản đồ lại sáng lên lấp lánh!,,chinh
+2,ch02.t6.l10,ke,Dẫn truyện,Nét mực vẽ ngôi nhà có tai mèo.,,chinh
+2,ch02.t6.l11,com,Cốm,Nhà Én lên bản đồ rồi!,đổi tên bạn,chinh
+2,ch02.t6.c1,com,Cốm,"Một, hai, ba… tám miếng bánh!",,cham
+2,ch02.t6.c2,ot,Ớt,Lông này không phải của tớ đâu nhé!,,cham
+2,ch02.t6.c3,ke,Dẫn truyện,Hai vòng kính tròn loé sáng rồi biến mất.,,cham
+2,ch02.t6.c4,nep,Nếp,Bánh ngon là nhờ thìa vàng đó!,,cham
+2,ch02.q1.cauHoi,ke,Dẫn truyện,"Muốn mượn đồ của bạn, mình cần làm gì?",,cauhoi
+2,ch02.q1.goiY,ke,Dẫn truyện,Nếp dặn Ớt lần sau phải làm gì?,đổi tên bạn,cauhoi
+2,ch02.q1.khen,ke,Dẫn truyện,Đúng rồi! Muốn mượn thì hỏi trước.,,cauhoi
+2,ch02.q1.lc1,ke,Dẫn truyện,Hỏi bạn trước,,cauhoi
+2,ch02.q1.lc2,ke,Dẫn truyện,Lấy luôn,,cauhoi
+2,ch02.q1.lc3,ke,Dẫn truyện,Giấu đi,,cauhoi
+2,ch02.q2.cauHoi,ke,Dẫn truyện,Tám miếng bánh chia đều bốn bạn. Mỗi bạn mấy miếng?,,cauhoi
+2,ch02.q2.goiY,ke,Dẫn truyện,"Mỗi bạn lấy một miếng, rồi thêm một lượt nữa.",,cauhoi
+2,ch02.q2.khen,ke,Dẫn truyện,Giỏi quá! Mỗi bạn hai miếng.,,cauhoi
+2,ch02.q2.lc1,ke,Dẫn truyện,Hai miếng,,cauhoi
+2,ch02.q2.lc2,ke,Dẫn truyện,Bốn miếng,,cauhoi
+2,ch02.q2.lc3,ke,Dẫn truyện,Một miếng,,cauhoi
+2,ch02.ket,ke,Dẫn truyện,Bản đồ có thêm Nhà Én!,đổi tên bạn,ket
+3,ch03.t1.l1,ke,Dẫn truyện,"Tối thứ Bảy, Cốm được mẹ cho ngủ lại.",,chinh
+3,ch03.t1.l2,ke,Dẫn truyện,"Phòng Mơ tối om, chỉ có ánh trăng.",đổi tên bạn,chinh
+3,ch03.t1.l3,mo,Mơ,"Oáp… tớ buồn ngủ, mà không dám nhắm mắt.",,chinh
+3,ch03.t1.l4,com,Cốm,"Sao thế, Mơ?",đổi tên bạn,chinh
+3,ch03.t1.l5,mo,Mơ,Phòng tối quá. Tớ sợ lắm.,,chinh
+3,ch03.t1.l6,ke,Dẫn truyện,Bỗng ngoài cửa sổ hiện hai con mắt tròn!,,chinh
+3,ch03.t1.l7,mo,Mơ,Á! Có ai nhìn tớ kìa!,,chinh
+3,ch03.t1.l8,sao,Sao Ước,"Đừng sợ, đừng sợ! Có tụi tớ ở đây.",,chinh
+3,ch03.t1.l9,com,Cốm,Tớ ở cạnh cậu. Mình nghĩ cách nhé.,,chinh
+3,ch03.t1.c1,com,Cốm,Nếp gửi bánh ngủ ngon cho cậu nè!,đổi tên bạn,cham
+3,ch03.t1.c2,mo,Mơ,"Đèn ngủ bé xíu, sáng yếu quá.",,cham
+3,ch03.t1.c3,ke,Dẫn truyện,Hai con mắt tròn chớp chớp.,,cham
+3,ch03.t1.c4,mo,Mơ,Oáp… buồn ngủ quá…,,cham
+3,ch03.t2.l1,ke,Dẫn truyện,Cả nhóm sang phòng thủ công tìm Mít.,đổi tên bạn,chinh
+3,ch03.t2.l2,mit,Mít,Muốn hết sợ tối hả? Mình gấp đèn sao nhé!,,chinh
+3,ch03.t2.l3,com,Cốm,Gấp sao bằng giấy á? Tớ muốn thử!,,chinh
+3,ch03.t2.l4,mit,Mít,"Gấp đôi tờ giấy, miết thật phẳng nào.",,chinh
+3,ch03.t2.l5,mit,Mít,"Gấp tiếp năm cánh, rồi mở nhẹ ra.",,chinh
+3,ch03.t2.l6,ke,Dẫn truyện,Một ngôi sao giấy vàng nở bung ra!,,chinh
+3,ch03.t2.l7,mo,Mơ,Đẹp quá! Nhưng ngôi sao này đâu có sáng.,,chinh
+3,ch03.t2.l8,mit,Mít,"Đặt sao trước đèn ngủ, sẽ thấy điều thú vị!",,chinh
+3,ch03.t2.l9,com,Cốm,Mình mang ngôi sao về phòng nhé!,,chinh
+3,ch03.t2.c1,mit,Mít,"Gấp đôi, miết phẳng, rồi gấp tiếp.",,cham
+3,ch03.t2.c2,mit,Mít,Gấp giấy cần kiên nhẫn đó!,,cham
+3,ch03.t2.c3,com,Cốm,Ngôi sao có năm cánh!,,cham
+3,ch03.t2.c4,com,Cốm,"Ơ, lông chim ở bàn gấp giấy?",,cham
+3,ch03.t3.l1,ke,Dẫn truyện,"Cô Tiên bay vào, đôi cánh lấp lánh.",đổi tên bạn,chinh
+3,ch03.t3.l2,tien,Cô Tiên,Tớ rắc hạt sáng cho đèn ngủ nhé!,,chinh
+3,ch03.t3.l3,ke,Dẫn truyện,"Đèn ngủ sáng hơn, ấm như nắng chiều.",,chinh
+3,ch03.t3.l4,mo,Mơ,Nhưng hai con mắt kia vẫn còn đó…,,chinh
+3,ch03.t3.l5,tien,Cô Tiên,"À, bạn ấy không đáng sợ đâu.",,chinh
+3,ch03.t3.l6,tien,Cô Tiên,Bạn ấy thức đêm canh cho mình đó.,,chinh
+3,ch03.t3.l7,com,Cốm,Canh cho mình á? Bạn ấy là ai thế?,,chinh
+3,ch03.t3.l8,sao,Sao Ước,Bí mật! Rồi cậu sẽ biết.,,chinh
+3,ch03.t3.l9,ke,Dẫn truyện,"Hai con mắt tròn chớp chớp, rồi biến mất.",,chinh
+3,ch03.t3.c1,tien,Cô Tiên,Hạt sáng bé xíu mà ấm lắm!,,cham
+3,ch03.t3.c2,tien,Cô Tiên,Ánh sáng làm bóng tối lùi lại!,,cham
+3,ch03.t3.c3,mo,Mơ,"Đèn sáng rồi, tớ đỡ sợ hơn.",,cham
+3,ch03.t3.c4,ke,Dẫn truyện,Đôi mắt tròn như hai cái kính.,,cham
+3,ch03.t4.l1,ke,Dẫn truyện,DJ Ộp ôm cây đàn nhỏ ghé qua.,đổi tên bạn,chinh
+3,ch03.t4.l2,op,DJ Ộp,"Ngủ thì phải có bài ru, đúng không nào?",,chinh
+3,ch03.t4.l3,ke,Dẫn truyện,"Tính tang, tính tang… tiếng đàn thật êm.",,chinh
+3,ch03.t4.l4,op,DJ Ộp,"Đàn nhỏ thôi, cho tai được nghỉ.",,chinh
+3,ch03.t4.l5,mo,Mơ,Oáp… êm quá. Mắt tớ díp lại rồi.,,chinh
+3,ch03.t4.l6,com,Cốm,Giờ mình đặt ngôi sao trước đèn nhé.,,chinh
+3,ch03.t4.c1,op,DJ Ộp,"Phím bên trái trầm, phím bên phải cao.",,cham
+3,ch03.t4.c2,op,DJ Ộp,Nhạc êm giúp mình dễ ngủ.,,cham
+3,ch03.t4.c3,com,Cốm,Nốt nhạc bay lên như bong bóng!,,cham
+3,ch03.t5.l1,ke,Dẫn truyện,Cốm đặt ngôi sao giấy trước đèn ngủ.,,chinh
+3,ch03.t5.l2,ke,Dẫn truyện,Trên tường hiện ra một bóng sao thật to!,,chinh
+3,ch03.t5.l3,mo,Mơ,Ôi! Sao lại có bóng ngôi sao?,,chinh
+3,ch03.t5.l4,mit,Mít,"Ngôi sao chắn ánh đèn, nên sau nó có bóng.",,chinh
+3,ch03.t5.l5,com,Cốm,"Đưa sao lại gần đèn, bóng to hơn kìa!",,chinh
+3,ch03.t5.l6,mo,Mơ,Phòng mình không còn đáng sợ nữa.,,chinh
+3,ch03.t5.l7,ke,Dẫn truyện,"Mơ ôm gối, ngủ khò khò.",đổi tên bạn,chinh
+3,ch03.t5.l8,tien,Cô Tiên,Suỵt! Bạn ấy ngủ rồi.,,chinh
+3,ch03.t5.l9,ke,Dẫn truyện,"Tấm bản đồ khẽ sáng, vẽ thêm vầng trăng nhỏ.",,chinh
+3,ch03.t5.l10,mit,Mít,Cốm mang một đèn sao về nhà nhé.,,chinh
+3,ch03.t5.l11,com,Cốm,Cảm ơn Mít! Tớ sẽ giữ thật kỹ.,đổi tên bạn,chinh
+3,ch03.t5.c1,mit,Mít,"Gần đèn thì bóng to, xa đèn thì bóng nhỏ.",,cham
+3,ch03.t5.c2,com,Cốm,Bóng có hình giống vật chắn sáng.,,cham
+3,ch03.t5.c3,mo,Mơ,Khò… khò…,,cham
+3,ch03.t5.c4,tien,Cô Tiên,Không có đèn thì không có bóng đâu.,,cham
+3,ch03.q1.cauHoi,ke,Dẫn truyện,Vì sao trên tường có bóng ngôi sao?,,cauhoi
+3,ch03.q1.goiY,ke,Dẫn truyện,Ngôi sao đứng giữa đèn và bức tường đó.,,cauhoi
+3,ch03.q1.khen,ke,Dẫn truyện,Đúng rồi! Vật chắn sáng thì có bóng.,,cauhoi
+3,ch03.q1.lc1,ke,Dẫn truyện,Ngôi sao chắn ánh đèn,,cauhoi
+3,ch03.q1.lc2,ke,Dẫn truyện,Vì trời mưa,,cauhoi
+3,ch03.q1.lc3,ke,Dẫn truyện,Vì Cốm vẽ lên,,cauhoi
+3,ch03.q2.cauHoi,ke,Dẫn truyện,"Khi bạn sợ, mình nên làm gì?",,cauhoi
+3,ch03.q2.goiY,ke,Dẫn truyện,Cốm đã làm gì khi Mơ sợ?,đổi tên bạn,cauhoi
+3,ch03.q2.khen,ke,Dẫn truyện,Giỏi quá! Bạn sợ thì mình ở cạnh.,,cauhoi
+3,ch03.q2.lc1,ke,Dẫn truyện,Ở cạnh và giúp bạn,,cauhoi
+3,ch03.q2.lc2,ke,Dẫn truyện,Cười bạn,,cauhoi
+3,ch03.q2.lc3,ke,Dẫn truyện,Bỏ đi chỗ khác,,cauhoi
+3,ch03.ket,ke,Dẫn truyện,Bản đồ có thêm Phòng Mơ!,đổi tên bạn,ket
+4,ch04.t1.l1,ke,Dẫn truyện,Khu tốc độ vừa mở đường đua mới tinh.,,chinh
+4,ch04.t1.l2,ke,Dẫn truyện,Giữa đường có một con dốc thật lớn.,,chinh
+4,ch04.t1.l3,com,Cốm,"Đậu ơi, chiều nay cậu đua phải không?",đổi tên bạn,chinh
+4,ch04.t1.l4,dau,Đậu,Ừ… nhưng con dốc kia cao quá.,,chinh
+4,ch04.t1.l5,dau,Đậu,"Tớ sợ lao xuống nhanh quá, không dừng được.",,chinh
+4,ch04.t1.l6,dau,Đậu,Hay là… tớ không đua nữa.,,chinh
+4,ch04.t1.l7,com,Cốm,Đừng bỏ vội! Mình tìm hiểu con dốc đã.,,chinh
+4,ch04.t1.l8,sao,Sao Ước,Tớ biết chỗ có hai cái dốc gỗ!,,chinh
+4,ch04.t1.c1,com,Cốm,Dốc lớn nhất khu tốc độ!,,cham
+4,ch04.t1.c2,dau,Đậu,Bíp bíp… tớ hơi run.,,cham
+4,ch04.t1.c3,sao,Sao Ước,Cờ caro là vạch đích đó!,,cham
+4,ch04.t2.l1,ke,Dẫn truyện,"Cốm dựng hai dốc gỗ: một thấp, một cao.",,chinh
+4,ch04.t2.l2,com,Cốm,"Mình thả hai xe cùng lúc nhé. Một, hai, ba!",,chinh
+4,ch04.t2.l3,ke,Dẫn truyện,Hai chiếc xe đồ chơi lăn xuống dốc.,,chinh
+4,ch04.t2.l4,sao,Sao Ước,"Xe ở dốc cao chạy nhanh hơn, xa hơn!",,chinh
+4,ch04.t2.l5,com,Cốm,"Dốc càng cao, xe lăn xuống càng nhanh.",,chinh
+4,ch04.t2.l6,dau,Đậu,Vậy dốc lớn sẽ làm tớ chạy rất nhanh…,,chinh
+4,ch04.t2.l7,com,Cốm,Đúng. Nên cậu cần đi chậm mà chắc.,,chinh
+4,ch04.t2.l8,com,Cốm,"Phanh nhẹ, nhìn thẳng, giữ chắc tay lái.",,chinh
+4,ch04.t2.l9,dau,Đậu,Tớ… tớ sẽ thử xem.,,chinh
+4,ch04.t2.c1,com,Cốm,Dốc thấp: xe lăn chậm hơn.,,cham
+4,ch04.t2.c2,com,Cốm,Dốc cao: xe lăn nhanh hơn.,,cham
+4,ch04.t2.c3,dau,Đậu,"Xe xanh bé xíu, dễ thương ghê.",,cham
+4,ch04.t2.c4,sao,Sao Ước,Vèo! Xe đỏ chạy xa quá!,,cham
+4,ch04.t3.l1,ke,Dẫn truyện,Các xe đua xếp hàng ở vạch xuất phát.,,chinh
+4,ch04.t3.l2,ke,Dẫn truyện,"Khán đài đông vui, cờ màu bay phấp phới.",,chinh
+4,ch04.t3.l3,en,Én,Cố lên Đậu! Bọn tớ cổ vũ cậu!,đổi tên bạn,chinh
+4,ch04.t3.l4,dau,Đậu,Bánh xe tớ run quá…,,chinh
+4,ch04.t3.l5,com,Cốm,Hít thật sâu nào. Thở ra từ từ.,,chinh
+4,ch04.t3.l6,dau,Đậu,Hít vào… thở ra… tớ thấy đỡ hơn rồi.,,chinh
+4,ch04.t3.l7,ke,Dẫn truyện,Đèn đỏ. Đèn vàng. Đèn xanh!,,chinh
+4,ch04.t3.l8,ke,Dẫn truyện,Brừm! Các xe vụt đi. Đậu lăn bánh theo.,đổi tên bạn,chinh
+4,ch04.t3.c1,com,Cốm,Đỏ: chờ. Vàng: sẵn sàng. Xanh: đi!,,cham
+4,ch04.t3.c2,com,Cốm,Lông chim bay theo gió từ khán đài!,,cham
+4,ch04.t3.c3,ke,Dẫn truyện,Sột soạt… có ai đang vẽ trên khán đài.,,cham
+4,ch04.t3.c4,en,Én,Đậu cố lên! Cố lên!,đổi tên bạn,cham
+4,ch04.t4.l1,ke,Dẫn truyện,Đậu leo lên đỉnh con dốc lớn.,đổi tên bạn,chinh
+4,ch04.t4.l2,dau,Đậu,Cao quá! Tớ thấy cả khán đài bé xíu.,,chinh
+4,ch04.t4.l3,com,Cốm,Đi chậm mà chắc! Phanh nhẹ thôi!,,chinh
+4,ch04.t4.l4,ke,Dẫn truyện,"Đậu phanh nhẹ, từ từ xuống dốc.",đổi tên bạn,chinh
+4,ch04.t4.l5,ke,Dẫn truyện,"Các xe khác vèo qua, nhưng Đậu không vội.",đổi tên bạn,chinh
+4,ch04.t4.l6,dau,Đậu,Mình làm được! Mình đang xuống dốc thật!,,chinh
+4,ch04.t4.l7,sao,Sao Ước,Giỏi lắm! Dũng cảm quá đi!,,chinh
+4,ch04.t4.c1,dau,Đậu,"Tớ vẫn sợ, nhưng tớ vẫn đi.",,cham
+4,ch04.t4.c2,com,Cốm,Phanh nhẹ thì xuống dốc an toàn.,,cham
+4,ch04.t4.c3,sao,Sao Ước,Vèo vèo! Nhanh như gió!,,cham
+4,ch04.t5.l1,ke,Dẫn truyện,Đậu về đích sau cùng.,đổi tên bạn,chinh
+4,ch04.t5.l2,dau,Đậu,Tớ về cuối mất rồi…,,chinh
+4,ch04.t5.l3,ke,Dẫn truyện,Nhưng cả khán đài đứng dậy vỗ tay!,,chinh
+4,ch04.t5.l4,en,Én,Cậu dám xuống dốc lớn! Thật đáng khen!,,chinh
+4,ch04.t5.l5,com,Cốm,Cố gắng còn quý hơn về nhất đấy.,,chinh
+4,ch04.t5.l6,dau,Đậu,"Lần sau, tớ sẽ thử nhanh hơn một chút!",,chinh
+4,ch04.t5.l7,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ lá cờ caro nhỏ.",,chinh
+4,ch04.t5.l8,com,Cốm,Khu tốc độ lên bản đồ rồi!,,chinh
+4,ch04.t5.l9,sao,Sao Ước,Đậu là người can đảm nhất hôm nay!,đổi tên bạn,chinh
+4,ch04.t5.c1,en,Én,Vỗ tay to lên nào!,,cham
+4,ch04.t5.c2,dau,Đậu,Tớ đã qua dốc lớn rồi!,,cham
+4,ch04.t5.c3,com,Cốm,Ai về đích cũng giỏi!,,cham
+4,ch04.q1.cauHoi,ke,Dẫn truyện,Xe ở dốc nào chạy nhanh hơn?,,cauhoi
+4,ch04.q1.goiY,ke,Dẫn truyện,Nhớ hai chiếc xe đồ chơi trên dốc gỗ.,,cauhoi
+4,ch04.q1.khen,ke,Dẫn truyện,"Đúng rồi! Dốc càng cao, xe càng nhanh.",,cauhoi
+4,ch04.q1.lc1,ke,Dẫn truyện,Dốc cao,,cauhoi
+4,ch04.q1.lc2,ke,Dẫn truyện,Dốc thấp,,cauhoi
+4,ch04.q1.lc3,ke,Dẫn truyện,Nhanh như nhau,,cauhoi
+4,ch04.q2.cauHoi,ke,Dẫn truyện,Đậu về cuối. Vì sao ai cũng vỗ tay?,đổi tên bạn,cauhoi
+4,ch04.q2.goiY,ke,Dẫn truyện,Đậu đã dám làm điều gì?,đổi tên bạn,cauhoi
+4,ch04.q2.khen,ke,Dẫn truyện,Đúng! Cố gắng quý hơn thắng.,,cauhoi
+4,ch04.q2.lc1,ke,Dẫn truyện,Vì Đậu đã cố gắng,đổi tên bạn,cauhoi
+4,ch04.q2.lc2,ke,Dẫn truyện,Vì Đậu về nhất,đổi tên bạn,cauhoi
+4,ch04.q2.lc3,ke,Dẫn truyện,Vì trời đẹp,,cauhoi
+4,ch04.ket,ke,Dẫn truyện,Bản đồ có thêm Khu tốc độ!,,ket
+5,ch05.t1.l1,ke,Dẫn truyện,Gió thổi vi vu trên phố Lịch Nhỏ.,đổi tên bạn,chinh
+5,ch05.t1.l2,ti,Tí,Xem nè! Chong chóng của tớ quay nhanh chưa!,,chinh
+5,ch05.t1.l3,com,Cốm,Đẹp quá! Cho tớ chạy cùng với!,,chinh
+5,ch05.t1.l4,lichnho,Lịch Nhỏ,"Tí, chạy chậm thôi, coi chừng vấp!",đổi tên bạn,chinh
+5,ch05.t1.l5,ti,Tí,Ơ… ơ… á!,,chinh
+5,ch05.t1.l6,ke,Dẫn truyện,"Tí vấp chân, chong chóng tuột khỏi tay.",đổi tên bạn,chinh
+5,ch05.t1.l7,ke,Dẫn truyện,Gió cuốn chong chóng bay vèo lên cao.,,chinh
+5,ch05.t1.c1,com,Cốm,Gió thổi vào cánh làm chong chóng quay.,,cham
+5,ch05.t1.c2,ti,Tí,Ơ… tớ lại vấp rồi.,,cham
+5,ch05.t1.c3,lichnho,Lịch Nhỏ,Trường của Tí ở cuối phố đó.,đổi tên bạn,cham
+5,ch05.t2.l1,ke,Dẫn truyện,Chong chóng mắc trên cành cây cao nhất.,,chinh
+5,ch05.t2.l2,ti,Tí,Hu hu… chong chóng của tớ!,,chinh
+5,ch05.t2.l3,may,Mây,Cao quá. Mình không với tới được.,,chinh
+5,ch05.t2.l4,com,Cốm,Cành ấy còn cao hơn mái trường!,,chinh
+5,ch05.t2.l5,may,Mây,"Ơ, hình như có ai vừa bay đi.",,chinh
+5,ch05.t2.l6,lichnho,Lịch Nhỏ,"Đừng buồn, Tí. Ta cùng nghĩ cách.",đổi tên bạn,chinh
+5,ch05.t2.c1,lichnho,Lịch Nhỏ,"Cây cao lắm, không được trèo đâu.",,cham
+5,ch05.t2.c2,ti,Tí,"Chong chóng ơi, xuống đây!",,cham
+5,ch05.t2.c3,com,Cốm,Một chiếc lông chim cạnh chong chóng!,,cham
+5,ch05.t2.c4,may,Mây,Mình phải cẩn thận nhé.,,cham
+5,ch05.t3.l1,ke,Dẫn truyện,Bắp và Nhím chạy tới.,đổi tên bạn,chinh
+5,ch05.t3.l2,bap,Bắp,Dễ ợt! Để tớ trèo lên lấy cho!,,chinh
+5,ch05.t3.l3,nhim,Nhím,Trèo làm gì? Tớ mua cái mới cho!,,chinh
+5,ch05.t3.l4,bap,Bắp,Trèo nhanh hơn chứ!,,chinh
+5,ch05.t3.l5,nhim,Nhím,Mua thì đỡ phải trèo!,,chinh
+5,ch05.t3.l6,ke,Dẫn truyện,"Hai bạn cãi nhau to, Tí càng mếu.",đổi tên bạn,chinh
+5,ch05.t3.l7,may,Mây,Dừng lại! Trèo cây cao dễ ngã lắm.,,chinh
+5,ch05.t3.l8,may,Mây,Mình cùng nghĩ một cách thật an toàn nhé.,,chinh
+5,ch05.t3.l9,com,Cốm,Đậu dạy tớ: đi chậm mà chắc là giỏi!,đổi tên bạn,chinh
+5,ch05.t3.l10,lichnho,Lịch Nhỏ,Đúng vậy. Tớ chia việc cho từng bạn nhé.,,chinh
+5,ch05.t3.c1,bap,Bắp,Tớ khoẻ nhất xóm đấy!,,cham
+5,ch05.t3.c2,nhim,Nhím,Nhà tớ có nhiều đồ chơi lắm!,,cham
+5,ch05.t3.c3,may,Mây,An toàn là trên hết.,,cham
+5,ch05.t3.c4,ti,Tí,Ơ… các cậu đừng cãi nữa.,,cham
+5,ch05.t4.l1,lichnho,Lịch Nhỏ,Mây và Cốm đi mời cô giáo nhé.,đổi tên bạn,chinh
+5,ch05.t4.l2,lichnho,Lịch Nhỏ,"Bắp khiêng thang, Nhím mang sào của trường.",đổi tên bạn,chinh
+5,ch05.t4.l3,lichnho,Lịch Nhỏ,Tí chỉ chỗ chong chóng cho cô nhé.,đổi tên bạn,chinh
+5,ch05.t4.l4,ke,Dẫn truyện,"Mỗi bạn một việc, chẳng ai cãi nữa.",,chinh
+5,ch05.t4.l5,ti,Tí,"Nó ở cành cao nhất, bên trái ạ!",,chinh
+5,ch05.t4.l6,covi,Cô giáo,Các con đứng xa gốc cây nhé. Để cô.,,chinh
+5,ch05.t4.l7,ke,Dẫn truyện,Lịch Nhỏ giữ chặt chân thang cho cô.,đổi tên bạn,chinh
+5,ch05.t4.l8,ke,Dẫn truyện,"Cô bước lên thang thấp, cầm sào thật chắc.",,chinh
+5,ch05.t4.l9,ke,Dẫn truyện,"Cô khều nhẹ. Chong chóng rơi xuống, xoay tròn!",,chinh
+5,ch05.t4.l10,com,Cốm,"Bắt được rồi! Tí ơi, của cậu này!",đổi tên bạn,chinh
+5,ch05.t4.c1,covi,Cô giáo,Đứng thang phải có người giữ chân thang.,,cham
+5,ch05.t4.c2,covi,Cô giáo,"Có việc khó, các con nhờ người lớn nhé.",,cham
+5,ch05.t4.c3,ti,Tí,Chong chóng sắp xuống rồi!,,cham
+5,ch05.t5.l1,ti,Tí,Cảm ơn mọi người! Con cảm ơn cô ạ!,,chinh
+5,ch05.t5.l2,bap,Bắp,"Hì, không trèo mà vẫn lấy được.",,chinh
+5,ch05.t5.l3,nhim,Nhím,Cũng chẳng cần mua cái mới!,,chinh
+5,ch05.t5.l4,may,Mây,"Mỗi bạn một việc, việc khó thành dễ.",,chinh
+5,ch05.t5.l5,ke,Dẫn truyện,Gió lại thổi. Chong chóng quay tít.,,chinh
+5,ch05.t5.l6,ke,Dẫn truyện,"Cả nhóm nắm tay nhau, nhảy vòng tròn.",,chinh
+5,ch05.t5.l7,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ chiếc chong chóng nhỏ.",,chinh
+5,ch05.t5.l8,com,Cốm,Phố Lịch Nhỏ lên bản đồ rồi! Đi thôi!,đổi tên bạn,chinh
+5,ch05.t5.c1,ti,Tí,"Quay tít, quay tít!",,cham
+5,ch05.t5.c2,lichnho,Lịch Nhỏ,Làm cùng nhau vui hơn nhiều!,,cham
+5,ch05.t5.c3,covi,Cô giáo,Các con giỏi lắm!,,cham
+5,ch05.q1.cauHoi,ke,Dẫn truyện,"Đồ chơi mắc trên cây cao, mình nên làm gì?",,cauhoi
+5,ch05.q1.goiY,ke,Dẫn truyện,Ai đã lấy chong chóng xuống giúp các bạn?,,cauhoi
+5,ch05.q1.khen,ke,Dẫn truyện,Đúng rồi! Không trèo cây cao nhé.,,cauhoi
+5,ch05.q1.lc1,ke,Dẫn truyện,Nhờ người lớn giúp,,cauhoi
+5,ch05.q1.lc2,ke,Dẫn truyện,Tự trèo lên,,cauhoi
+5,ch05.q1.lc3,ke,Dẫn truyện,Ném đá lên,,cauhoi
+5,ch05.q2.cauHoi,ke,Dẫn truyện,Lịch Nhỏ giúp cả nhóm bằng cách nào?,đổi tên bạn,cauhoi
+5,ch05.q2.goiY,ke,Dẫn truyện,Mỗi bạn được làm một việc đó.,,cauhoi
+5,ch05.q2.khen,ke,Dẫn truyện,Giỏi quá! Mỗi bạn một việc.,,cauhoi
+5,ch05.q2.lc1,ke,Dẫn truyện,Chia việc cho từng bạn,,cauhoi
+5,ch05.q2.lc2,ke,Dẫn truyện,Tự làm hết,,cauhoi
+5,ch05.q2.lc3,ke,Dẫn truyện,Mua cái mới,,cauhoi
+5,ch05.ket,ke,Dẫn truyện,Bản đồ có thêm Phố Lịch Nhỏ!,đổi tên bạn,ket
+6,ch06.t1.l1,ke,Dẫn truyện,"Sáng nay, đèn sao vẫn nằm trên bàn Cốm.",,chinh
+6,ch06.t1.l2,sao,Sao Ước,Cốm ơi! Nếp gửi cậu một gói quà.,đổi tên bạn,chinh
+6,ch06.t1.l3,com,Cốm,"Ơ, chiếc thìa vàng! Có cả giấy nhắn nữa.",,chinh
+6,ch06.t1.l4,sao,Sao Ước,Nếp nhờ cậu mang tặng Bác Tanaka đó.,đổi tên bạn,chinh
+6,ch06.t1.l5,com,Cốm,"Mẹ ơi, con ra quán ramen nhé?",,chinh
+6,ch06.t1.l6,me,Mẹ,"Ừ, nhớ đi trên vỉa hè, về trước bữa trưa.",,chinh
+6,ch06.t1.l7,com,Cốm,Dạ! Con chào mẹ ạ!,,chinh
+6,ch06.t1.c1,com,Cốm,Đèn sao Mít tặng tớ đó!,đổi tên bạn,cham
+6,ch06.t1.c2,ke,Dẫn truyện,Giấy nhắn: Tặng Bác Tanaka. Nếp.,đổi tên bạn,cham
+6,ch06.t1.c3,me,Mẹ,Đi cẩn thận nhé con!,,cham
+6,ch06.t1.c4,com,Cốm,Thìa vàng của Nếp!,đổi tên bạn,cham
+6,ch06.t2.l1,ke,Dẫn truyện,Quán ramen hôm nay đông nghịt khách.,,chinh
+6,ch06.t2.l2,tanaka,Bác Tanaka,"Chào cháu! Hôm nay đông quá, bác bận tíu tít.",,chinh
+6,ch06.t2.l3,ti,Tí,Cháu giúp bác! Cháu bưng bát nhé!,,chinh
+6,ch06.t2.l4,ke,Dẫn truyện,"Loảng xoảng! Tí vội quá, đổ cả chồng bát.",đổi tên bạn,chinh
+6,ch06.t2.l5,ti,Tí,Ơ… tớ lại hậu đậu rồi.,,chinh
+6,ch06.t2.l6,tanaka,Bác Tanaka,"Không sao. Bát nhựa, không vỡ đâu cháu.",,chinh
+6,ch06.t2.l7,com,Cốm,"Mình giúp việc vừa sức thôi, Tí ạ.",đổi tên bạn,chinh
+6,ch06.t2.l8,tanaka,Bác Tanaka,"Muốn giúp bác, trước hết rửa tay nhé.",,chinh
+6,ch06.t2.l9,ke,Dẫn truyện,"Hai bạn xoa xà phòng, rửa kỹ từng ngón tay.",,chinh
+6,ch06.t2.c1,tanaka,Bác Tanaka,"Xoa lòng bàn tay, kẽ ngón, mu bàn tay.",,cham
+6,ch06.t2.c2,com,Cốm,Bọt xà phòng cuốn trôi vi khuẩn!,,cham
+6,ch06.t2.c3,tanaka,Bác Tanaka,"Mời vào, mời vào!",,cham
+6,ch06.t2.c4,ti,Tí,"Bát nhựa, may quá!",,cham
+6,ch06.t3.l1,tanaka,Bác Tanaka,Bác cần mười bát cho mười vị khách.,,chinh
+6,ch06.t3.l2,com,Cốm,"Mình đếm nhé: một, hai, ba, bốn, năm…",,chinh
+6,ch06.t3.l3,ti,Tí,"Sáu, bảy, tám, chín, mười! Đủ rồi!",,chinh
+6,ch06.t3.l4,tanaka,Bác Tanaka,Mỗi bát cần một đôi đũa nữa nhé.,,chinh
+6,ch06.t3.l5,com,Cốm,Mười bát thì cần mười đôi đũa.,,chinh
+6,ch06.t3.l6,ti,Tí,"Tớ xếp chậm thôi, không đổ nữa đâu.",,chinh
+6,ch06.t3.l7,tanaka,Bác Tanaka,"Giỏi lắm! Xếp ngay ngắn, đẹp quá.",,chinh
+6,ch06.t3.c1,com,Cốm,"Một, hai, ba… mười cái bát!",,cham
+6,ch06.t3.c2,tanaka,Bác Tanaka,Hai chiếc đũa là một đôi.,,cham
+6,ch06.t3.c3,ti,Tí,"Chậm mà chắc, giống Đậu!",đổi tên bạn,cham
+6,ch06.t4.l1,ke,Dẫn truyện,"Nồi nước dùng sôi sùng sục, hơi bốc nghi ngút.",,chinh
+6,ch06.t4.l2,tanaka,Bác Tanaka,Nồi rất nóng. Các cháu đứng xa ra nhé.,,chinh
+6,ch06.t4.l3,ke,Dẫn truyện,Tí ghé lại gần. Kính bỗng mờ trắng!,đổi tên bạn,chinh
+6,ch06.t4.l4,ti,Tí,Ơ! Tớ không nhìn thấy gì cả!,,chinh
+6,ch06.t4.l5,tanaka,Bác Tanaka,"Hơi nước gặp mặt kính lạnh hơn, đọng thành giọt.",,chinh
+6,ch06.t4.l6,com,Cốm,Giống gương nhà tắm mờ đi khi tắm nước nóng!,,chinh
+6,ch06.t4.l7,ke,Dẫn truyện,"Tí lùi lại, lau kính. Lại thấy rõ rồi.",đổi tên bạn,chinh
+6,ch06.t4.c1,tanaka,Bác Tanaka,"Hơi nước bay lên, gặp lạnh thành giọt nhỏ.",,cham
+6,ch06.t4.c2,tanaka,Bác Tanaka,Nóng lắm! Đừng chạm nhé.,,cham
+6,ch06.t4.c3,ti,Tí,Kính tớ lại trong rồi!,,cham
+6,ch06.t4.c4,com,Cốm,Lau nhẹ là kính hết mờ.,,cham
+6,ch06.t5.l1,ke,Dẫn truyện,Khách về hết. Quán yên tĩnh trở lại.,,chinh
+6,ch06.t5.l2,tanaka,Bác Tanaka,Cảm ơn hai cháu. Bác mời bát mì nhỏ!,,chinh
+6,ch06.t5.l3,com,Cốm,Cháu cảm ơn bác! Nếp gửi bác cái này ạ.,đổi tên bạn,chinh
+6,ch06.t5.l4,tanaka,Bác Tanaka,Thìa vàng đẹp quá! Bác sẽ giữ thật kỹ.,,chinh
+6,ch06.t5.l5,tanaka,Bác Tanaka,Sáng nay có vị khách lạ để lại tranh vẽ quán.,,chinh
+6,ch06.t5.l6,ti,Tí,Mì ngon quá! Lần sau cháu lại giúp bác.,,chinh
+6,ch06.t5.l7,ke,Dẫn truyện,Bác Tanaka cúi chào. Hai bạn cúi chào lại.,,chinh
+6,ch06.t5.l8,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ bát mì bốc khói.",,chinh
+6,ch06.t5.l9,sao,Sao Ước,Quán ramen lên bản đồ rồi! Thơm quá!,,chinh
+6,ch06.t5.c1,com,Cốm,Góc tranh có ngôi sao bút chì bé xíu!,,cham
+6,ch06.t5.c2,tanaka,Bác Tanaka,"Ồ, lông chim ở quầy của bác?",,cham
+6,ch06.t5.c3,ti,Tí,Thổi phù phù cho bớt nóng đã!,,cham
+6,ch06.t5.c4,tanaka,Bác Tanaka,Cảm ơn các cháu nhiều lắm.,,cham
+6,ch06.q1.cauHoi,ke,Dẫn truyện,"Trước khi giúp làm đồ ăn, mình cần làm gì?",,cauhoi
+6,ch06.q1.goiY,ke,Dẫn truyện,Bác Tanaka dặn hai bạn làm gì đầu tiên?,,cauhoi
+6,ch06.q1.khen,ke,Dẫn truyện,Đúng rồi! Rửa tay sạch trước đã.,,cauhoi
+6,ch06.q1.lc1,ke,Dẫn truyện,Rửa tay sạch,,cauhoi
+6,ch06.q1.lc2,ke,Dẫn truyện,Chạy thật nhanh,,cauhoi
+6,ch06.q1.lc3,ke,Dẫn truyện,Nếm thử trước,,cauhoi
+6,ch06.q2.cauHoi,ke,Dẫn truyện,Vì sao kính Tí bị mờ?,đổi tên bạn,cauhoi
+6,ch06.q2.goiY,ke,Dẫn truyện,Nhớ nồi nước dùng bốc hơi nghi ngút.,,cauhoi
+6,ch06.q2.khen,ke,Dẫn truyện,Giỏi quá! Hơi nước đọng trên kính.,,cauhoi
+6,ch06.q2.lc1,ke,Dẫn truyện,Hơi nước đọng thành giọt,,cauhoi
+6,ch06.q2.lc2,ke,Dẫn truyện,Kính dính mực,,cauhoi
+6,ch06.q2.lc3,ke,Dẫn truyện,Trời tối,,cauhoi
+6,ch06.ket,ke,Dẫn truyện,Bản đồ có thêm Quán ramen!,,ket
+7,ch07.t1.l1,en,Én,"Cốm ơi, mình đi khinh khí cầu đi!",,chinh
+7,ch07.t1.l2,com,Cốm,Bay á? Thích quá! Ba đi cùng con nhé?,,chinh
+7,ch07.t1.l3,ba,Ba,"Ừ. Ba giữ lửa, các con đứng vững trong giỏ.",,chinh
+7,ch07.t1.l4,ke,Dẫn truyện,Ba bật lửa. Phù… phù… quả bóng phồng to.,,chinh
+7,ch07.t1.l5,en,Én,Lửa làm không khí trong bóng nóng lên.,,chinh
+7,ch07.t1.l6,en,Én,"Khí nóng nhẹ hơn, nên bóng bay lên!",,chinh
+7,ch07.t1.l7,ke,Dẫn truyện,"Giỏ rời mặt đất, nhẹ nhàng bay lên.",,chinh
+7,ch07.t1.l8,com,Cốm,Đi thôi! Lên mây nào!,,chinh
+7,ch07.t1.c1,ba,Ba,Lửa sưởi nóng khí trong bóng.,,cham
+7,ch07.t1.c2,en,Én,Bóng có đủ bảy màu cầu vồng!,,cham
+7,ch07.t1.c3,ba,Ba,Bám chắc thành giỏ nhé con.,,cham
+7,ch07.t1.c4,ke,Dẫn truyện,Hình như dưới khăn có cái đuôi…,,cham
+7,ch07.t2.l1,ke,Dẫn truyện,Khinh khí cầu bay lơ lửng giữa trời xanh.,,chinh
+7,ch07.t2.l2,com,Cốm,Nhìn kìa! Nhà cửa bé như đồ chơi!,,chinh
+7,ch07.t2.l3,en,Én,Chim gì mà đeo kính nhỉ?,,chinh
+7,ch07.t2.l4,com,Cốm,Đâu đâu? Bay mất rồi!,,chinh
+7,ch07.t2.l5,sao,Sao Ước,Hi hi… chắc chim ấy mắt kém đó!,,chinh
+7,ch07.t2.l6,ke,Dẫn truyện,Gió đưa khinh khí cầu về phía trang trại.,,chinh
+7,ch07.t2.l7,ke,Dẫn truyện,Bỗng có tiếng khóc vọng lên từ dưới ruộng.,,chinh
+7,ch07.t2.l8,en,Én,Là Ngô! Bạn ấy đang khóc kìa.,đổi tên bạn,chinh
+7,ch07.t2.l9,ba,Ba,"Ba tắt lửa cho khí nguội, bóng hạ dần.",,chinh
+7,ch07.t2.c1,com,Cốm,Mây mềm như bông!,,cham
+7,ch07.t2.c2,com,Cốm,Lông chim trên mây? Ai bay cao thế?,,cham
+7,ch07.t2.c3,ke,Dẫn truyện,Vút! Bóng chim đeo kính bay qua.,,cham
+7,ch07.t2.c4,en,Én,Kia là trang trại của Na!,đổi tên bạn,cham
+7,ch07.t3.l1,ngo,Ngô,Hu hu… khủng long của em mất rồi!,,chinh
+7,ch07.t3.l2,na,Na,Em ấy làm rơi giữa ruộng rau.,,chinh
+7,ch07.t3.l3,ke,Dẫn truyện,Bỗng trong giỏ có tiếng hắt xì!,,chinh
+7,ch07.t3.l4,ke,Dẫn truyện,Tấm khăn tung ra. Ớt ló đầu lên!,đổi tên bạn,chinh
+7,ch07.t3.l5,ot,Ớt,Không phải tớ đâu nhé! À… đúng là tớ.,,chinh
+7,ch07.t3.l6,ot,Ớt,Tớ trốn theo vì muốn bay. Tớ xin lỗi.,,chinh
+7,ch07.t3.l7,com,Cốm,"Lần sau nhớ hỏi trước nhé, Ớt.",đổi tên bạn,chinh
+7,ch07.t3.l8,ot,Ớt,Tớ hứa! Để tớ giúp: mũi tớ thính lắm!,,chinh
+7,ch07.t3.c1,ngo,Ngô,"Khủng long xanh, đuôi dài cơ!",,cham
+7,ch07.t3.c2,ot,Ớt,Hít hít… tớ ngửi thấy rồi!,,cham
+7,ch07.t3.c3,na,Na,Chào các bạn! Chào mừng đến trang trại!,,cham
+7,ch07.t3.c4,na,Na,Chuồng nhà tớ màu đỏ đó!,,cham
+7,ch07.t4.l1,en,Én,Ruộng rộng quá! Tìm từ đâu bây giờ?,,chinh
+7,ch07.t4.l2,com,Cốm,"Mình tìm theo từng hàng, không bỏ sót.",,chinh
+7,ch07.t4.l3,com,Cốm,Xem la bàn: hàng phía Bắc trước nhé!,,chinh
+7,ch07.t4.l4,ke,Dẫn truyện,Hàng phía Bắc: chỉ có bắp cải tròn.,,chinh
+7,ch07.t4.l5,ke,Dẫn truyện,Hàng ở giữa: chỉ có cà rốt cam.,,chinh
+7,ch07.t4.l6,ot,Ớt,Hít hít… mùi đồ chơi! Ở hàng phía Nam!,,chinh
+7,ch07.t4.l7,ke,Dẫn truyện,Cốm lật tán lá cuối cùng…,,chinh
+7,ch07.t4.c1,com,Cốm,Kim đỏ chỉ Bắc. Hàng Bắc ở xa nhất.,,cham
+7,ch07.t4.c2,ot,Ớt,Mũi tớ đánh hơi giỏi lắm!,,cham
+7,ch07.t4.c3,na,Na,Bắp cải tròn như quả bóng!,,cham
+7,ch07.t4.c4,ngo,Ngô,Cà rốt! Cà rốt!,,cham
+7,ch07.t5.l1,ke,Dẫn truyện,Chú khủng long xanh nằm dưới lá rau!,,chinh
+7,ch07.t5.l2,ngo,Ngô,Khủng long của em! Cảm ơn các anh chị!,,chinh
+7,ch07.t5.l3,na,Na,"Tiếng Anh, khủng long là dinosaur.",,chinh
+7,ch07.t5.l4,com,Cốm,Dinosaur! Đúng chưa?,,chinh
+7,ch07.t5.l5,na,Na,Đúng rồi! Cậu giỏi quá!,,chinh
+7,ch07.t5.l6,ngo,Ngô,Dinosaur! Gừm… gừm!,,chinh
+7,ch07.t5.l7,en,Én,"Tìm từng hàng một, thế là chẳng sót chỗ nào.",,chinh
+7,ch07.t5.l8,ot,Ớt,Và nhờ cả cái mũi của tớ nữa!,,chinh
+7,ch07.t5.c1,ngo,Ngô,Dinosaur!,,cham
+7,ch07.t5.c2,na,Na,Dinosaur nghĩa là khủng long.,,cham
+7,ch07.t5.c3,ot,Ớt,Hắt xì! Lá rau làm tớ ngứa mũi.,,cham
+7,ch07.t6.l1,na,Na,Ăn mừng nào! Mình nhảy vũng bùn đi!,,chinh
+7,ch07.t6.l2,ba,Ba,"Nhớ đi ủng vào, xong thì rửa tay nhé!",,chinh
+7,ch07.t6.l3,ke,Dẫn truyện,Bõm! Bõm! Bùn bắn tung toé khắp nơi.,,chinh
+7,ch07.t6.l4,com,Cốm,Vui quá! Nhảy cùng các bạn là vui nhất!,,chinh
+7,ch07.t6.l5,ot,Ớt,"Tớ lấm lem hết rồi, hi hi!",,chinh
+7,ch07.t6.l6,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ khinh khí cầu và trang trại nhỏ.",,chinh
+7,ch07.t6.l7,en,Én,Hai nơi mới trên bản đồ luôn!,,chinh
+7,ch07.t6.c1,na,Na,Bõm! Nhảy thật mạnh nào!,,cham
+7,ch07.t6.c2,ba,Ba,Đi ủng thì chân không bị lấm.,,cham
+7,ch07.t6.c3,ngo,Ngô,Dinosaur cũng nhảy bùn!,,cham
+7,ch07.t6.c4,sao,Sao Ước,"Tớ bay cao, không dính bùn đâu!",,cham
+7,ch07.q1.cauHoi,ke,Dẫn truyện,Vì sao khinh khí cầu bay lên được?,,cauhoi
+7,ch07.q1.goiY,ke,Dẫn truyện,Ba bật lửa để làm gì nhỉ?,,cauhoi
+7,ch07.q1.khen,ke,Dẫn truyện,Đúng rồi! Khí nóng nhẹ hơn nên bay lên.,,cauhoi
+7,ch07.q1.lc1,ke,Dẫn truyện,Khí nóng nhẹ hơn,,cauhoi
+7,ch07.q1.lc2,ke,Dẫn truyện,Vì có cánh vỗ,,cauhoi
+7,ch07.q1.lc3,ke,Dẫn truyện,Vì giỏ rất nhẹ,,cauhoi
+7,ch07.q2.cauHoi,ke,Dẫn truyện,"Ruộng rộng quá, cả nhóm tìm cách nào?",,cauhoi
+7,ch07.q2.goiY,ke,Dẫn truyện,Cốm dùng la bàn chọn hàng nào trước?,,cauhoi
+7,ch07.q2.khen,ke,Dẫn truyện,"Giỏi quá! Từng hàng một, không sót.",,cauhoi
+7,ch07.q2.lc1,ke,Dẫn truyện,Tìm theo từng hàng,,cauhoi
+7,ch07.q2.lc2,ke,Dẫn truyện,Chạy lung tung,,cauhoi
+7,ch07.q2.lc3,ke,Dẫn truyện,Ngồi chờ,,cauhoi
+7,ch07.q3.cauHoi,ke,Dẫn truyện,Khủng long tiếng Anh là gì?,,cauhoi
+7,ch07.q3.goiY,ke,Dẫn truyện,Na đã dạy từ gì nhỉ?,đổi tên bạn,cauhoi
+7,ch07.q3.khen,ke,Dẫn truyện,Đúng rồi! Dinosaur là khủng long.,,cauhoi
+7,ch07.q3.lc1,ke,Dẫn truyện,Dinosaur,,cauhoi
+7,ch07.q3.lc2,ke,Dẫn truyện,Cat,,cauhoi
+7,ch07.q3.lc3,ke,Dẫn truyện,Fish,,cauhoi
+7,ch07.ket,ke,Dẫn truyện,Thêm Vườn khinh khí cầu và Trang trại của Na!,đổi tên bạn,ket
+8,ch08.t1.l1,ke,Dẫn truyện,Ở Trạm của Đậu có lối xuống Hầm Kính Đại Dương.,đổi tên bạn,chinh
+8,ch08.t1.l2,com,Cốm,Tớ muốn xem cá dưới đáy biển quá!,,chinh
+8,ch08.t1.l3,dau,Đậu,Tớ chở cậu đi! Nhưng hầm sâu lắm đấy.,,chinh
+8,ch08.t1.l4,com,Cốm,Khoan đã! Tớ phải báo mẹ trước.,,chinh
+8,ch08.t1.l5,com,Cốm,"Mẹ ơi, con đi xem cá với Đậu nhé?",đổi tên bạn,chinh
+8,ch08.t1.l6,me,Mẹ,"Được con. Ngồi vững, đi theo Đậu nhé.",đổi tên bạn,chinh
+8,ch08.t1.l7,com,Cốm,Dạ! Con nhớ lời mẹ dặn rồi ạ.,,chinh
+8,ch08.t1.l8,sao,Sao Ước,Cậu nhớ mang đèn sao chưa?,,chinh
+8,ch08.t1.l9,com,Cốm,Có rồi! Đèn sao ở trong ba lô.,,chinh
+8,ch08.t1.c1,ke,Dẫn truyện,"Tờ giấy viết: Đi chậm thôi, cá đẹp lắm.",,cham
+8,ch08.t1.c2,com,Cốm,Lông chim cạnh tờ giấy ghim này!,,cham
+8,ch08.t1.c3,com,Cốm,Đi đâu cũng báo mẹ!,,cham
+8,ch08.t1.c4,dau,Đậu,Bíp bíp! Lên xe nào!,,cham
+8,ch08.t2.l1,ke,Dẫn truyện,Đậu lăn bánh vào đường hầm.,đổi tên bạn,chinh
+8,ch08.t2.l2,ke,Dẫn truyện,"Càng xuống sâu, quanh hầm càng tối.",,chinh
+8,ch08.t2.l3,com,Cốm,"Tối quá… tớ hơi sợ, Đậu ạ.",đổi tên bạn,chinh
+8,ch08.t2.l4,dau,Đậu,Tớ cũng từng sợ con dốc lớn mà.,,chinh
+8,ch08.t2.l5,dau,Đậu,Tớ đã qua dốc lớn rồi mà! Cậu cũng làm được.,,chinh
+8,ch08.t2.l6,com,Cốm,"À, tớ có mang đèn sao theo!",,chinh
+8,ch08.t2.l7,ke,Dẫn truyện,"Đèn sao sáng lên, toả ánh vàng ấm áp.",,chinh
+8,ch08.t2.l8,com,Cốm,"Sợ thì vẫn sợ, nhưng tớ đi tiếp!",,chinh
+8,ch08.t2.l9,dau,Đậu,Mình đi chậm thôi nhé.,,chinh
+8,ch08.t2.c1,com,Cốm,Đèn sao từ phòng Mơ đấy!,đổi tên bạn,cham
+8,ch08.t2.c2,dau,Đậu,Tớ đi chậm mà chắc!,,cham
+8,ch08.t2.c3,ke,Dẫn truyện,"Ngoài kính, nước biển xanh thẫm.",,cham
+8,ch08.t3.l1,ke,Dẫn truyện,"Qua vách kính, một bầy cá bơi tới!",,chinh
+8,ch08.t3.l2,com,Cốm,"Mình đếm nhé: một, hai, ba, bốn…",,chinh
+8,ch08.t3.l3,dau,Đậu,"Năm, sáu, bảy! Có bảy con cá!",,chinh
+8,ch08.t3.l4,com,Cốm,"Hai bên đầu cá cứ mở ra, khép vào kìa.",,chinh
+8,ch08.t3.l5,dau,Đậu,Đó là mang. Cá thở bằng mang đấy.,,chinh
+8,ch08.t3.l6,dau,Đậu,"Mang lấy khí từ nước, nên cá ở mãi dưới nước.",,chinh
+8,ch08.t3.l7,sao,Sao Ước,Cá không cần ngoi lên thở như mình!,,chinh
+8,ch08.t3.c1,com,Cốm,"Một, hai, ba… bảy con cá!",,cham
+8,ch08.t3.c2,sao,Sao Ước,Rong biển đung đưa theo sóng.,,cham
+8,ch08.t3.c3,dau,Đậu,"Kính rất dày, nước không vào được.",,cham
+8,ch08.t4.l1,ke,Dẫn truyện,Một bạn rùa biển bơi chầm chậm ngang qua.,,chinh
+8,ch08.t4.l2,com,Cốm,"Ơ, rùa bơi lên cao, đi đâu thế?",,chinh
+8,ch08.t4.l3,dau,Đậu,"Rùa biển thở bằng phổi, giống chúng mình.",,chinh
+8,ch08.t4.l4,dau,Đậu,Nên rùa phải ngoi lên mặt nước để thở.,,chinh
+8,ch08.t4.l5,ke,Dẫn truyện,"Rùa ló mũi lên mặt nước, hít một hơi dài.",,chinh
+8,ch08.t4.l6,ke,Dẫn truyện,"Rồi rùa lặn xuống, vẫy vây chào hai bạn.",,chinh
+8,ch08.t4.l7,com,Cốm,Chào rùa! Bơi chậm mà đẹp quá!,,chinh
+8,ch08.t4.c1,dau,Đậu,"Cá thở bằng mang, rùa thở bằng phổi.",,cham
+8,ch08.t4.c2,com,Cốm,Mặt nước lấp lánh ánh nắng!,,cham
+8,ch08.t4.c3,com,Cốm,"Bong bóng nổi lên, lục bục!",,cham
+8,ch08.t5.l1,ke,Dẫn truyện,Cuối hầm là Vòm Ngắm tròn bằng kính.,,chinh
+8,ch08.t5.l2,ke,Dẫn truyện,Xung quanh toàn san hô đỏ và cá đủ màu.,,chinh
+8,ch08.t5.l3,com,Cốm,Đẹp quá! Tớ quên cả sợ luôn rồi!,,chinh
+8,ch08.t5.l4,dau,Đậu,Thấy chưa? Dũng cảm là sợ mà vẫn bước tiếp.,,chinh
+8,ch08.t5.l5,sao,Sao Ước,Hôm nay hai cậu đều dũng cảm!,,chinh
+8,ch08.t5.l6,com,Cốm,Cảm ơn Đậu đã chở tớ đi chậm.,đổi tên bạn,chinh
+8,ch08.t5.l7,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ con cá nhỏ dưới sóng.",,chinh
+8,ch08.t5.l8,com,Cốm,Hầm Kính Đại Dương lên bản đồ rồi!,,chinh
+8,ch08.t5.c1,sao,Sao Ước,"Cá đỏ, cá vàng, cá xanh!",,cham
+8,ch08.t5.c2,dau,Đậu,San hô là nhà của nhiều bạn cá.,,cham
+8,ch08.t5.c3,com,Cốm,Như đang đứng giữa lòng biển!,,cham
+8,ch08.q1.cauHoi,ke,Dẫn truyện,Cá thở bằng gì?,,cauhoi
+8,ch08.q1.goiY,ke,Dẫn truyện,"Nhớ hai bên đầu cá cứ mở ra, khép vào.",,cauhoi
+8,ch08.q1.khen,ke,Dẫn truyện,Đúng rồi! Cá thở bằng mang.,,cauhoi
+8,ch08.q1.lc1,ke,Dẫn truyện,Bằng mang,,cauhoi
+8,ch08.q1.lc2,ke,Dẫn truyện,Bằng mũi,,cauhoi
+8,ch08.q1.lc3,ke,Dẫn truyện,Bằng vây,,cauhoi
+8,ch08.q2.cauHoi,ke,Dẫn truyện,Vì sao rùa biển phải ngoi lên mặt nước?,,cauhoi
+8,ch08.q2.goiY,ke,Dẫn truyện,Rùa biển thở giống chúng mình đó.,,cauhoi
+8,ch08.q2.khen,ke,Dẫn truyện,Giỏi quá! Rùa thở bằng phổi.,,cauhoi
+8,ch08.q2.lc1,ke,Dẫn truyện,Để thở bằng phổi,,cauhoi
+8,ch08.q2.lc2,ke,Dẫn truyện,Để ăn mây,,cauhoi
+8,ch08.q2.lc3,ke,Dẫn truyện,Để ngủ,,cauhoi
+8,ch08.q3.cauHoi,ke,Dẫn truyện,"Trước khi xuống hầm, Cốm làm gì?",,cauhoi
+8,ch08.q3.goiY,ke,Dẫn truyện,Lời dặn của mẹ từ chương đầu tiên!,,cauhoi
+8,ch08.q3.khen,ke,Dẫn truyện,Đúng rồi! Đi đâu cũng báo mẹ.,,cauhoi
+8,ch08.q3.lc1,ke,Dẫn truyện,Gọi báo mẹ,,cauhoi
+8,ch08.q3.lc2,ke,Dẫn truyện,Ăn kem,,cauhoi
+8,ch08.q3.lc3,ke,Dẫn truyện,Đi ngủ,,cauhoi
+8,ch08.ket,ke,Dẫn truyện,Bản đồ có thêm Hầm Kính Đại Dương!,,ket
+9,ch09.t1.l1,ke,Dẫn truyện,"Ở Bến Cảng, Thuyền Cầu Vồng đã chờ sẵn.",,chinh
+9,ch09.t1.l2,ongrua,Ông Rùa,Chào… cháu… Cốm. Hôm nay ta chở cháu ra đảo.,,chinh
+9,ch09.t1.l3,com,Cốm,"Ông Rùa ơi, mình đi Đảo Khởi Đầu ạ?",,chinh
+9,ch09.t1.l4,ongrua,Ông Rùa,Ừ. Robot Bin ở Xưởng Tí Hon đang cần giúp.,,chinh
+9,ch09.t1.l5,com,Cốm,Cháu đã báo mẹ rồi ạ. Đi thôi!,,chinh
+9,ch09.t1.l6,ongrua,Ông Rùa,Từ… từ… thôi cháu. Mặc áo phao đã.,,chinh
+9,ch09.t1.l7,ke,Dẫn truyện,"Cốm mặc áo phao, rồi bước lên thuyền.",,chinh
+9,ch09.t1.c1,sao,Sao Ước,Thuyền có đủ bảy màu cầu vồng!,,cham
+9,ch09.t1.c2,ongrua,Ông Rùa,Đi thuyền phải mặc áo phao.,,cham
+9,ch09.t1.c3,ongrua,Ông Rùa,Chậm… mà… chắc… cháu ạ.,,cham
+9,ch09.t2.l1,ke,Dẫn truyện,Thuyền lướt qua từng lớp sóng xanh.,,chinh
+9,ch09.t2.l2,com,Cốm,"Sóng nhấp nhô, thuyền cũng nhấp nhô!",,chinh
+9,ch09.t2.l3,sao,Sao Ước,Ú oà! Cá chuồn nhảy qua sóng kìa!,,chinh
+9,ch09.t2.l4,ke,Dẫn truyện,"Ông Rùa nhìn chiếc lông ở mũi thuyền, mỉm cười.",,chinh
+9,ch09.t2.l5,ongrua,Ông Rùa,Ông bạn già của ta gửi lời hỏi thăm.,,chinh
+9,ch09.t2.l6,com,Cốm,Ông bạn nào thế ạ?,,chinh
+9,ch09.t2.l7,sao,Sao Ước,Bí mật! Bí mật!,,chinh
+9,ch09.t2.l8,ke,Dẫn truyện,Đảo Khởi Đầu hiện ra phía trước.,,chinh
+9,ch09.t2.c1,com,Cốm,Lông chim đậu ở mũi thuyền!,,cham
+9,ch09.t2.c2,com,Cốm,"Sóng gần to, sóng xa nhỏ.",,cham
+9,ch09.t2.c3,sao,Sao Ước,Cá chuồn nhảy khỏi mặt nước một lúc!,,cham
+9,ch09.t2.c4,ongrua,Ông Rùa,Biển hôm nay hiền lắm.,,cham
+9,ch09.t3.l1,ke,Dẫn truyện,"Trong Xưởng Tí Hon, Robot Bin đi vòng vòng.",,chinh
+9,ch09.t3.l2,bin,Robot Bin,"Bíp! Bin muốn nhặt sao, mà cứ quay vòng!",,chinh
+9,ch09.t3.l3,besao,Bé Sao,Thẻ lệnh của Bin bị xếp lộn xộn rồi.,,chinh
+9,ch09.t3.l4,bin,Robot Bin,Bíp! Phát hiện lông chim lạ.,,chinh
+9,ch09.t3.l5,com,Cốm,"Lông chim nào? Thôi, sửa lệnh cho Bin đã!",,chinh
+9,ch09.t3.l6,besao,Bé Sao,Mình xếp lại thẻ lệnh cho đúng thứ tự.,,chinh
+9,ch09.t3.l7,ke,Dẫn truyện,"Lần đầu, hai bạn xếp: rẽ phải, tiến 2 bước.",,chinh
+9,ch09.t3.l8,ke,Dẫn truyện,"Bin rẽ phải, tiến hai bước… cộp! Đâm vào thùng!",,chinh
+9,ch09.t3.l9,bin,Robot Bin,Bíp… bíp… Bin bị cộc đầu.,,chinh
+9,ch09.t3.l10,com,Cốm,Sai rồi thì sửa. Mình không nản!,,chinh
+9,ch09.t3.c1,bin,Robot Bin,Bíp! Bíp!,,cham
+9,ch09.t3.c2,besao,Bé Sao,Ngôi sao ở trên kệ bên phải.,,cham
+9,ch09.t3.c3,bin,Robot Bin,Bíp! Thùng cứng quá!,,cham
+9,ch09.t3.c4,com,Cốm,Mỗi ô là một bước của Bin.,,cham
+9,ch09.t4.l1,besao,Bé Sao,Bin đang nhìn về phía Bắc. Sao ở đâu nhỉ?,,chinh
+9,ch09.t4.l2,com,Cốm,"Sao ở trên kệ, bên phải ô thứ hai.",,chinh
+9,ch09.t4.l3,com,Cốm,Thẻ một: tiến 2 bước.,,chinh
+9,ch09.t4.l4,com,Cốm,"Thẻ hai: rẽ phải. Như la bàn, phải là hướng Đông!",,chinh
+9,ch09.t4.l5,besao,Bé Sao,Thẻ ba: nhặt sao trên kệ!,,chinh
+9,ch09.t4.l6,ke,Dẫn truyện,"Bin chạy lại: tiến, tiến, rẽ phải… nhặt!",,chinh
+9,ch09.t4.l7,bin,Robot Bin,Bíp bíp! Bin nhặt được sao rồi!,,chinh
+9,ch09.t4.l8,com,Cốm,Đúng thứ tự thì Bin đi đúng!,,chinh
+9,ch09.t4.c1,com,Cốm,"Mặt hướng Bắc, rẽ phải là sang Đông.",,cham
+9,ch09.t4.c2,besao,Bé Sao,Tiến 2 bước: đi thẳng hai ô.,,cham
+9,ch09.t4.c3,besao,Bé Sao,Rẽ phải: Bin quay sang bên phải.,,cham
+9,ch09.t4.c4,besao,Bé Sao,Nhặt sao: Bin với tay lấy sao.,,cham
+9,ch09.t5.l1,ke,Dẫn truyện,"Chiều xuống, cả nhóm ra Mũi Hải Đăng.",,chinh
+9,ch09.t5.l2,bin,Robot Bin,Bíp! Tặng Cốm ngọn hải đăng tí hon.,,chinh
+9,ch09.t5.l3,ke,Dẫn truyện,Ngọn hải đăng tí hon nháy đèn xoay tròn.,,chinh
+9,ch09.t5.l4,com,Cốm,Cảm ơn Bin! Tớ sẽ đặt nó lên bàn học.,,chinh
+9,ch09.t5.l5,besao,Bé Sao,"Làm từng bước một, việc khó cũng xong.",,chinh
+9,ch09.t5.l6,ongrua,Ông Rùa,Sai thì sửa. Ông đi chậm cả đời vẫn tới nơi.,,chinh
+9,ch09.t5.l7,ke,Dẫn truyện,"Bản đồ sáng lên, vẽ hòn đảo có hải đăng.",,chinh
+9,ch09.t5.l8,com,Cốm,Đảo Khởi Đầu lên bản đồ rồi!,,chinh
+9,ch09.t5.c1,bin,Robot Bin,"Bíp! Đèn quay, đèn sáng!",,cham
+9,ch09.t5.c2,ongrua,Ông Rùa,Hải đăng soi đường cho thuyền ban đêm.,,cham
+9,ch09.t5.c3,bin,Robot Bin,Bíp! Cảm ơn Cốm và Bé Sao!,,cham
+9,ch09.q1.cauHoi,ke,Dẫn truyện,Thẻ lệnh của Robot Bin cần xếp thế nào?,,cauhoi
+9,ch09.q1.goiY,ke,Dẫn truyện,Thẻ nào Bin phải làm trước tiên?,,cauhoi
+9,ch09.q1.khen,ke,Dẫn truyện,Đúng rồi! Từng bước theo thứ tự.,,cauhoi
+9,ch09.q1.lc1,ke,Dẫn truyện,Đúng thứ tự từng bước,,cauhoi
+9,ch09.q1.lc2,ke,Dẫn truyện,Lộn xộn,,cauhoi
+9,ch09.q1.lc3,ke,Dẫn truyện,Úp hết xuống,,cauhoi
+9,ch09.q2.cauHoi,ke,Dẫn truyện,"Đang nhìn hướng Bắc, rẽ phải là hướng nào?",,cauhoi
+9,ch09.q2.goiY,ke,Dẫn truyện,Nhớ la bàn của Ba: Đông bên phải.,,cauhoi
+9,ch09.q2.khen,ke,Dẫn truyện,Giỏi quá! Rẽ phải là sang Đông.,,cauhoi
+9,ch09.q2.lc1,ke,Dẫn truyện,Hướng Đông,,cauhoi
+9,ch09.q2.lc2,ke,Dẫn truyện,Hướng Tây,,cauhoi
+9,ch09.q2.lc3,ke,Dẫn truyện,Hướng Nam,,cauhoi
+9,ch09.ket,ke,Dẫn truyện,Bản đồ có thêm Đảo Khởi Đầu!,,ket
+10,ch10.t1.l1,ke,Dẫn truyện,Thuyền cập Bến Kỳ Quan. Cờ hội đã treo đầy.,,chinh
+10,ch10.t1.l2,ke,Dẫn truyện,"Nhưng giữa bến, các khối đá đổ ngổn ngang.",,chinh
+10,ch10.t1.l3,baccu,Bác Cú,Hu hú… mô hình Kim tự tháp của bác đổ rồi.,,chinh
+10,ch10.t1.l4,baccu,Bác Cú,Mai là hội rồi. Mà cánh bác mỏi quá…,,chinh
+10,ch10.t1.l5,com,Cốm,Bác Cú đừng lo! Cháu xếp giúp bác!,,chinh
+10,ch10.t1.l6,ke,Dẫn truyện,Cốm bê một khối… hai khối… mệt phờ.,,chinh
+10,ch10.t1.l7,com,Cốm,Nhiều khối quá. Một mình cháu không kịp.,,chinh
+10,ch10.t1.l8,sao,Sao Ước,Gọi các bạn đi! Tớ bay đi báo tin!,,chinh
+10,ch10.t1.c1,baccu,Bác Cú,"Kính bác hơi mờ rồi, cháu ạ.",,cham
+10,ch10.t1.c2,com,Cốm,"Khối to, khối nhỏ lẫn lộn hết.",,cham
+10,ch10.t1.c3,sao,Sao Ước,Mai là hội Đảo Kỳ Quan đó!,,cham
+10,ch10.t2.l1,ke,Dẫn truyện,"Chẳng bao lâu, các bạn từ khắp nơi kéo tới!",,chinh
+10,ch10.t2.l2,dau,Đậu,Brừm! Tớ chở khối to cho!,,chinh
+10,ch10.t2.l3,ot,Ớt,Tớ nhặt khối nhỏ. Lần này tớ hỏi trước nhé!,,chinh
+10,ch10.t2.l4,bin,Robot Bin,"Bíp! Bin xếp lệnh, đúng thứ tự.",,chinh
+10,ch10.t2.l5,en,Én,Tớ mang bánh cho cả nhóm ăn lấy sức!,,chinh
+10,ch10.t2.l6,lichnho,Lịch Nhỏ,Để tớ chia việc cho mọi người nhé.,,chinh
+10,ch10.t2.l7,baccu,Bác Cú,Ôi… các cháu đến đông thế này sao?,,chinh
+10,ch10.t2.l8,com,Cốm,"Bạn bè mà, bác! Đi thôi!",,chinh
+10,ch10.t2.c1,dau,Đậu,Tớ chở chậm mà chắc!,,cham
+10,ch10.t2.c2,ot,Ớt,Cho tớ mượn khối nhỏ nhé?,,cham
+10,ch10.t2.c3,bin,Robot Bin,Bíp! Sẵn sàng!,,cham
+10,ch10.t2.c4,lichnho,Lịch Nhỏ,Mỗi bạn một việc nào!,,cham
+10,ch10.t2.c5,en,Én,Bánh dâu kem của Nếp đó!,đổi tên bạn,cham
+10,ch10.t3.l1,lichnho,Lịch Nhỏ,Khối to nhất đặt dưới cùng nhé.,,chinh
+10,ch10.t3.l2,com,Cốm,"Tầng một: bốn khối to, thật vững.",,chinh
+10,ch10.t3.l3,dau,Đậu,Tầng hai: ba khối nhỏ hơn đây!,,chinh
+10,ch10.t3.l4,bin,Robot Bin,Bíp! Tầng ba: hai khối.,,chinh
+10,ch10.t3.l5,ot,Ớt,Tầng bốn: một khối bé xíu trên đỉnh!,,chinh
+10,ch10.t3.l6,baccu,Bác Cú,"Khối to ở dưới, khối nhỏ ở trên.",,chinh
+10,ch10.t3.l7,baccu,Bác Cú,Thế nên kim tự tháp đứng vững hàng nghìn năm.,,chinh
+10,ch10.t3.l8,ke,Dẫn truyện,Kim tự tháp đứng sừng sững. Ai cũng reo hò!,,chinh
+10,ch10.t3.c1,lichnho,Lịch Nhỏ,"Bốn, ba, hai, một: mười khối tất cả!",,cham
+10,ch10.t3.c2,baccu,Bác Cú,Hu hú! Đẹp quá các cháu ơi!,,cham
+10,ch10.t3.c3,com,Cốm,Bốn khối to làm móng.,,cham
+10,ch10.t3.c4,ot,Ớt,Khối bé nhất ở trên đỉnh!,,cham
+10,ch10.t4.l1,baccu,Bác Cú,Cảm ơn các cháu. Bác vui lắm.,,chinh
+10,ch10.t4.l2,ke,Dẫn truyện,Bác Cú dang cánh. Cốm bỗng thấy một chỗ trống.,,chinh
+10,ch10.t4.l3,com,Cốm,"Bác ơi, cánh bác thiếu đúng một chiếc lông.",,chinh
+10,ch10.t4.l4,ke,Dẫn truyện,Sau tai bác giắt một cây bút chì.,,chinh
+10,ch10.t4.l5,com,Cốm,Lông chim nâu xám… bút chì… ngôi sao bé xíu…,,chinh
+10,ch10.t4.l6,com,Cốm,Bác chính là người vẽ Tấm Bản Đồ Kỳ Thú!,,chinh
+10,ch10.t4.l7,baccu,Bác Cú,Hu hú… cháu đoán đúng rồi.,,chinh
+10,ch10.t4.l8,baccu,Bác Cú,"Bác già rồi, không tự đi khắp nơi được.",,chinh
+10,ch10.t4.l9,baccu,Bác Cú,Nên bác nhờ Sao Ước mang bản đồ cho cháu.,,chinh
+10,ch10.t4.l10,baccu,Bác Cú,"Mỗi lần cháu giúp bạn, bác lặng lẽ bay theo vẽ.",,chinh
+10,ch10.t4.l11,baccu,Bác Cú,Bức nào bác cũng ký một ngôi sao bút chì.,,chinh
+10,ch10.t4.l12,sao,Sao Ước,Bí mật hết rồi nhé!,,chinh
+10,ch10.t4.c1,com,Cốm,Chiếc lông này vừa khít cánh bác!,,cham
+10,ch10.t4.c2,baccu,Bác Cú,Bút chì của người vẽ bản đồ đây.,,cham
+10,ch10.t4.c3,baccu,Bác Cú,Hu hú! Bác vui lắm.,,cham
+10,ch10.t4.c4,sao,Sao Ước,Tớ giữ bí mật giỏi chưa?,,cham
+10,ch10.t5.l1,baccu,Bác Cú,Còn một ô trống ở giữa bản đồ.,,chinh
+10,ch10.t5.l2,baccu,Bác Cú,Bác để dành cho bức vẽ quan trọng nhất.,,chinh
+10,ch10.t5.l3,com,Cốm,Bức vẽ gì thế bác?,,chinh
+10,ch10.t5.l4,baccu,Bác Cú,Mọi người đứng lại gần nhau nào!,,chinh
+10,ch10.t5.l5,ke,Dẫn truyện,"Các bạn chen nhau, cười toe toét.",,chinh
+10,ch10.t5.l6,khoai,Khoai,Thám tử Khoai đứng cạnh Cốm nhé!,đổi tên bạn,chinh
+10,ch10.t5.l7,ot,Ớt,Tớ đứng hàng đầu! À… tớ hỏi trước đã.,,chinh
+10,ch10.t5.l8,ke,Dẫn truyện,Bút chì của Bác Cú lướt đi sột soạt.,,chinh
+10,ch10.t5.l9,ke,Dẫn truyện,Ô giữa bản đồ hiện ra: tất cả các bạn!,,chinh
+10,ch10.t5.l10,com,Cốm,Điều quý nhất trên đường đi là bạn bè!,,chinh
+10,ch10.t5.l11,sao,Sao Ước,Và Bác Cú cũng là bạn của tụi mình!,,chinh
+10,ch10.t5.l12,ke,Dẫn truyện,Bản đồ vẽ thêm Đảo Kỳ Quan lấp lánh.,,chinh
+10,ch10.t5.c1,ti,Tí,Ơ… tớ có lọt vào tranh không?,,cham
+10,ch10.t5.c2,ngo,Ngô,Dinosaur cũng muốn vào tranh!,,cham
+10,ch10.t6.l1,ke,Dẫn truyện,"Tối hôm ấy, Cốm về lại phòng mình.",,chinh
+10,ch10.t6.l2,ke,Dẫn truyện,Đèn sao sáng dịu. Hải đăng tí hon nháy đèn.,,chinh
+10,ch10.t6.l3,com,Cốm,"Ba mẹ ơi, nhìn bản đồ của con này!",,chinh
+10,ch10.t6.l4,ba,Ba,Kín cả rồi! Con đi được xa thật đấy.,,chinh
+10,ch10.t6.l5,me,Mẹ,Đi đâu con cũng nhớ báo mẹ. Giỏi lắm.,,chinh
+10,ch10.t6.l6,com,Cốm,"Lần sau, mình vẽ thêm nơi mới nhé, Sao Ước?",,chinh
+10,ch10.t6.l7,sao,Sao Ước,"Bí mật! Ngủ ngon nhé, Cốm.",,chinh
+10,ch10.t6.l8,ke,Dẫn truyện,Cốm kẹp chiếc lông chim vào sách làm dấu.,,chinh
+10,ch10.t6.l9,ke,Dẫn truyện,"Ngoài cửa sổ, Bác Cú khẽ vẫy cánh chào.",,chinh
+10,ch10.t6.l10,ke,Dẫn truyện,"Ngủ ngon, Cốm. Hẹn gặp lại ở chuyến đi sau!",,chinh
+10,ch10.t6.c1,com,Cốm,"Mười nơi, và cả nhóm ở giữa!",,cham
+10,ch10.t6.c2,com,Cốm,Đèn sao của đêm sợ tối.,,cham
+10,ch10.t6.c3,com,Cốm,Quà của Robot Bin đó!,,cham
+10,ch10.t6.c4,ke,Dẫn truyện,Hu hú… chúc Cốm ngủ ngon.,,cham
+10,ch10.t6.c5,me,Mẹ,Mai con đọc tiếp nhé.,,cham
+10,ch10.q1.cauHoi,ke,Dẫn truyện,"Xây kim tự tháp, khối nào đặt dưới cùng?",,cauhoi
+10,ch10.q1.goiY,ke,Dẫn truyện,Kim tự tháp phải đứng thật vững đấy.,,cauhoi
+10,ch10.q1.khen,ke,Dẫn truyện,Đúng rồi! Khối to ở dưới cùng.,,cauhoi
+10,ch10.q1.lc1,ke,Dẫn truyện,Khối to nhất,,cauhoi
+10,ch10.q1.lc2,ke,Dẫn truyện,Khối nhỏ nhất,,cauhoi
+10,ch10.q1.lc3,ke,Dẫn truyện,Khối nào cũng được,,cauhoi
+10,ch10.q2.cauHoi,ke,Dẫn truyện,Ai đã vẽ Tấm Bản Đồ Kỳ Thú?,,cauhoi
+10,ch10.q2.goiY,ke,Dẫn truyện,Ai giắt bút chì sau tai nhỉ?,,cauhoi
+10,ch10.q2.khen,ke,Dẫn truyện,Đúng rồi! Bác Cú vẽ bản đồ.,,cauhoi
+10,ch10.q2.lc1,ke,Dẫn truyện,Bác Cú,,cauhoi
+10,ch10.q2.lc2,ke,Dẫn truyện,Robot Bin,,cauhoi
+10,ch10.q2.lc3,ke,Dẫn truyện,Ớt,đổi tên bạn,cauhoi
+10,ch10.q3.cauHoi,ke,Dẫn truyện,Điều quý nhất trên hành trình là gì?,,cauhoi
+10,ch10.q3.goiY,ke,Dẫn truyện,Ai đã kéo tới giúp Cốm và Bác Cú?,,cauhoi
+10,ch10.q3.khen,ke,Dẫn truyện,Đúng rồi! Bạn bè là quý nhất.,,cauhoi
+10,ch10.q3.lc1,ke,Dẫn truyện,Bạn bè,,cauhoi
+10,ch10.q3.lc2,ke,Dẫn truyện,Bánh ngọt,,cauhoi
+10,ch10.q3.lc3,ke,Dẫn truyện,Đồ chơi,,cauhoi
+10,ch10.ket,ke,Dẫn truyện,Thêm Đảo Kỳ Quan và cả nhóm ở giữa!,,ket

@@ -1,0 +1,574 @@
+{
+ "chapter": "com-ch06",
+ "title": "Chương 6: Bát mì của Bác Tanaka",
+ "lines": [
+  {
+   "id": "com-ch06-t1-l1",
+   "goc": "ch06.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay, đèn sao vẫn nằm trên bàn Cốm."
+  },
+  {
+   "id": "com-ch06-t1-l2",
+   "goc": "ch06.t1.l2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi! Nếp gửi cậu một gói quà."
+  },
+  {
+   "id": "com-ch06-t1-l3",
+   "goc": "ch06.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, chiếc thìa vàng! Có cả giấy nhắn nữa."
+  },
+  {
+   "id": "com-ch06-t1-l4",
+   "goc": "ch06.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếp nhờ cậu mang tặng Bác Tanaka đó."
+  },
+  {
+   "id": "com-ch06-t1-l5",
+   "goc": "ch06.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, con ra quán ramen nhé?"
+  },
+  {
+   "id": "com-ch06-t1-l6",
+   "goc": "ch06.t1.l6",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Ừ, nhớ đi trên vỉa hè, về trước bữa trưa."
+  },
+  {
+   "id": "com-ch06-t1-l7",
+   "goc": "ch06.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ! Con chào mẹ ạ!"
+  },
+  {
+   "id": "com-ch06-t1-c1",
+   "goc": "ch06.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đèn sao Mít tặng tớ đó!"
+  },
+  {
+   "id": "com-ch06-t1-c2",
+   "goc": "ch06.t1.c2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấy nhắn: Tặng Bác Tanaka. Nếp."
+  },
+  {
+   "id": "com-ch06-t1-c3",
+   "goc": "ch06.t1.c3",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Đi cẩn thận nhé con!"
+  },
+  {
+   "id": "com-ch06-t1-c4",
+   "goc": "ch06.t1.c4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thìa vàng của Nếp!"
+  },
+  {
+   "id": "com-ch06-t2-l1",
+   "goc": "ch06.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quán ramen hôm nay đông nghịt khách."
+  },
+  {
+   "id": "com-ch06-t2-l2",
+   "goc": "ch06.t2.l2",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Chào cháu! Hôm nay đông quá, bác bận tíu tít."
+  },
+  {
+   "id": "com-ch06-t2-l3",
+   "goc": "ch06.t2.l3",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cháu giúp bác! Cháu bưng bát nhé!"
+  },
+  {
+   "id": "com-ch06-t2-l4",
+   "goc": "ch06.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Loảng xoảng! Tí vội quá, đổ cả chồng bát."
+  },
+  {
+   "id": "com-ch06-t2-l5",
+   "goc": "ch06.t2.l5",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ… tớ lại hậu đậu rồi."
+  },
+  {
+   "id": "com-ch06-t2-l6",
+   "goc": "ch06.t2.l6",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Không sao. Bát nhựa, không vỡ đâu cháu."
+  },
+  {
+   "id": "com-ch06-t2-l7",
+   "goc": "ch06.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình giúp việc vừa sức thôi, Tí ạ."
+  },
+  {
+   "id": "com-ch06-t2-l8",
+   "goc": "ch06.t2.l8",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Muốn giúp bác, trước hết rửa tay nhé."
+  },
+  {
+   "id": "com-ch06-t2-l9",
+   "goc": "ch06.t2.l9",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn xoa xà phòng, rửa kỹ từng ngón tay."
+  },
+  {
+   "id": "com-ch06-t2-c1",
+   "goc": "ch06.t2.c1",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Xoa lòng bàn tay, kẽ ngón, mu bàn tay."
+  },
+  {
+   "id": "com-ch06-t2-c3",
+   "goc": "ch06.t2.c3",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mời vào, mời vào!"
+  },
+  {
+   "id": "com-ch06-t2-c4",
+   "goc": "ch06.t2.c4",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bát nhựa, may quá!"
+  },
+  {
+   "id": "com-ch06-t3-l1",
+   "goc": "ch06.t3.l1",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác cần mười bát cho mười vị khách."
+  },
+  {
+   "id": "com-ch06-t3-l2",
+   "goc": "ch06.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đếm nhé: một, hai, ba, bốn, năm…"
+  },
+  {
+   "id": "com-ch06-t3-l3",
+   "goc": "ch06.t3.l3",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Sáu, bảy, tám, chín, mười! Đủ rồi!"
+  },
+  {
+   "id": "com-ch06-t3-l4",
+   "goc": "ch06.t3.l4",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mỗi bát cần một đôi đũa nữa nhé."
+  },
+  {
+   "id": "com-ch06-t3-l5",
+   "goc": "ch06.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mười bát thì cần mười đôi đũa."
+  },
+  {
+   "id": "com-ch06-t3-l6",
+   "goc": "ch06.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ xếp chậm thôi, không đổ nữa đâu."
+  },
+  {
+   "id": "com-ch06-t3-l7",
+   "goc": "ch06.t3.l7",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Giỏi lắm! Xếp ngay ngắn, đẹp quá."
+  },
+  {
+   "id": "com-ch06-t2-c2",
+   "goc": "ch06.t2.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bọt xà phòng cuốn trôi vi khuẩn!"
+  },
+  {
+   "id": "com-ch06-t3-c1",
+   "goc": "ch06.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một, hai, ba… mười cái bát!"
+  },
+  {
+   "id": "com-ch06-t3-c2",
+   "goc": "ch06.t3.c2",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Hai chiếc đũa là một đôi."
+  },
+  {
+   "id": "com-ch06-t3-c3",
+   "goc": "ch06.t3.c3",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chậm mà chắc, giống Đậu!"
+  },
+  {
+   "id": "com-ch06-t4-l1",
+   "goc": "ch06.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nồi nước dùng sôi sùng sục, hơi bốc nghi ngút."
+  },
+  {
+   "id": "com-ch06-t4-l2",
+   "goc": "ch06.t4.l2",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Nồi rất nóng. Các cháu đứng xa ra nhé."
+  },
+  {
+   "id": "com-ch06-t4-l3",
+   "goc": "ch06.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghé lại gần. Kính bỗng mờ trắng!"
+  },
+  {
+   "id": "com-ch06-t4-l4",
+   "goc": "ch06.t4.l4",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ! Tớ không nhìn thấy gì cả!"
+  },
+  {
+   "id": "com-ch06-t4-l5",
+   "goc": "ch06.t4.l5",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Hơi nước gặp mặt kính lạnh hơn, đọng thành giọt."
+  },
+  {
+   "id": "com-ch06-t4-l6",
+   "goc": "ch06.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giống gương nhà tắm mờ đi khi tắm nước nóng!"
+  },
+  {
+   "id": "com-ch06-t4-l7",
+   "goc": "ch06.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí lùi lại, lau kính. Lại thấy rõ rồi."
+  },
+  {
+   "id": "com-ch06-t4-c1",
+   "goc": "ch06.t4.c1",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Hơi nước bay lên, gặp lạnh thành giọt nhỏ."
+  },
+  {
+   "id": "com-ch06-t4-c2",
+   "goc": "ch06.t4.c2",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Nóng lắm! Đừng chạm nhé."
+  },
+  {
+   "id": "com-ch06-t4-c4",
+   "goc": "ch06.t4.c4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lau nhẹ là kính hết mờ."
+  },
+  {
+   "id": "com-ch06-t5-l1",
+   "goc": "ch06.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khách về hết. Quán yên tĩnh trở lại."
+  },
+  {
+   "id": "com-ch06-t5-l2",
+   "goc": "ch06.t5.l2",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cảm ơn hai cháu. Bác mời bát mì nhỏ!"
+  },
+  {
+   "id": "com-ch06-t5-l3",
+   "goc": "ch06.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu cảm ơn bác! Nếp gửi bác cái này ạ."
+  },
+  {
+   "id": "com-ch06-t5-l4",
+   "goc": "ch06.t5.l4",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Thìa vàng đẹp quá! Bác sẽ giữ thật kỹ."
+  },
+  {
+   "id": "com-ch06-t5-l5",
+   "goc": "ch06.t5.l5",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Sáng nay có vị khách lạ để lại tranh vẽ quán."
+  },
+  {
+   "id": "com-ch06-t5-l6",
+   "goc": "ch06.t5.l6",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mì ngon quá! Lần sau cháu lại giúp bác."
+  },
+  {
+   "id": "com-ch06-t5-l7",
+   "goc": "ch06.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Tanaka cúi chào. Hai bạn cúi chào lại."
+  },
+  {
+   "id": "com-ch06-t5-l8",
+   "goc": "ch06.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ sáng lên, vẽ bát mì bốc khói."
+  },
+  {
+   "id": "com-ch06-t5-l9",
+   "goc": "ch06.t5.l9",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quán ramen lên bản đồ rồi! Thơm quá!"
+  },
+  {
+   "id": "com-ch06-q1-cauHoi",
+   "goc": "ch06.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước khi giúp làm đồ ăn, mình cần làm gì?"
+  },
+  {
+   "id": "com-ch06-q1-khen",
+   "goc": "ch06.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Rửa tay sạch trước đã."
+  },
+  {
+   "id": "com-ch06-q1-goiY",
+   "goc": "ch06.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Tanaka dặn hai bạn làm gì đầu tiên?"
+  },
+  {
+   "id": "com-ch06-q1-lc1",
+   "goc": "ch06.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rửa tay sạch"
+  },
+  {
+   "id": "com-ch06-q1-lc2",
+   "goc": "ch06.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy thật nhanh"
+  },
+  {
+   "id": "com-ch06-q1-lc3",
+   "goc": "ch06.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếm thử trước"
+  },
+  {
+   "id": "com-ch06-q2-cauHoi",
+   "goc": "ch06.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao kính Tí bị mờ?"
+  },
+  {
+   "id": "com-ch06-q2-khen",
+   "goc": "ch06.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hơi nước đọng trên kính."
+  },
+  {
+   "id": "com-ch06-q2-goiY",
+   "goc": "ch06.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ nồi nước dùng bốc hơi nghi ngút."
+  },
+  {
+   "id": "com-ch06-q2-lc1",
+   "goc": "ch06.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hơi nước đọng thành giọt"
+  },
+  {
+   "id": "com-ch06-q2-lc2",
+   "goc": "ch06.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính dính mực"
+  },
+  {
+   "id": "com-ch06-q2-lc3",
+   "goc": "ch06.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trời tối"
+  },
+  {
+   "id": "com-ch06-ket",
+   "goc": "ch06.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Quán ramen!"
+  },
+  {
+   "id": "com-ch06-t4-c3",
+   "goc": "ch06.t4.c3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Kính tớ lại trong rồi!"
+  },
+  {
+   "id": "com-ch06-t5-c1",
+   "goc": "ch06.t5.c1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Góc tranh có ngôi sao bút chì bé xíu!"
+  },
+  {
+   "id": "com-ch06-t5-c2",
+   "goc": "ch06.t5.c2",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Ồ, lông chim ở quầy của bác?"
+  },
+  {
+   "id": "com-ch06-t5-c3",
+   "goc": "ch06.t5.c3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Thổi phù phù cho bớt nóng đã!"
+  },
+  {
+   "id": "com-ch06-t5-c4",
+   "goc": "ch06.t5.c4",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cảm ơn các cháu nhiều lắm."
+  }
+ ]
+}

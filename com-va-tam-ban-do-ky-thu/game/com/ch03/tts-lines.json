@@ -1,0 +1,614 @@
+{
+ "chapter": "com-ch03",
+ "title": "Chương 3: Mơ sợ bóng tối",
+ "lines": [
+  {
+   "id": "com-ch03-t1-l1",
+   "goc": "ch03.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối thứ Bảy, Cốm được mẹ cho ngủ lại."
+  },
+  {
+   "id": "com-ch03-t1-l2",
+   "goc": "ch03.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phòng Mơ tối om, chỉ có ánh trăng."
+  },
+  {
+   "id": "com-ch03-t1-l3",
+   "goc": "ch03.t1.l3",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Oáp… tớ buồn ngủ, mà không dám nhắm mắt."
+  },
+  {
+   "id": "com-ch03-t1-l4",
+   "goc": "ch03.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sao thế, Mơ?"
+  },
+  {
+   "id": "com-ch03-t1-l5",
+   "goc": "ch03.t1.l5",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Phòng tối quá. Tớ sợ lắm."
+  },
+  {
+   "id": "com-ch03-t1-l6",
+   "goc": "ch03.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng ngoài cửa sổ hiện hai con mắt tròn!"
+  },
+  {
+   "id": "com-ch03-t1-l7",
+   "goc": "ch03.t1.l7",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Á! Có ai nhìn tớ kìa!"
+  },
+  {
+   "id": "com-ch03-t1-l8",
+   "goc": "ch03.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đừng sợ, đừng sợ! Có tụi tớ ở đây."
+  },
+  {
+   "id": "com-ch03-t1-l9",
+   "goc": "ch03.t1.l9",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ở cạnh cậu. Mình nghĩ cách nhé."
+  },
+  {
+   "id": "com-ch03-t1-c1",
+   "goc": "ch03.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếp gửi bánh ngủ ngon cho cậu nè!"
+  },
+  {
+   "id": "com-ch03-t1-c2",
+   "goc": "ch03.t1.c2",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Đèn ngủ bé xíu, sáng yếu quá."
+  },
+  {
+   "id": "com-ch03-t1-c3",
+   "goc": "ch03.t1.c3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai con mắt tròn chớp chớp."
+  },
+  {
+   "id": "com-ch03-t1-c4",
+   "goc": "ch03.t1.c4",
+   "scene": "s1",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Oáp… buồn ngủ quá…"
+  },
+  {
+   "id": "com-ch03-t2-l1",
+   "goc": "ch03.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm sang phòng thủ công tìm Mít."
+  },
+  {
+   "id": "com-ch03-t2-l2",
+   "goc": "ch03.t2.l2",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Muốn hết sợ tối hả? Mình gấp đèn sao nhé!"
+  },
+  {
+   "id": "com-ch03-t2-l3",
+   "goc": "ch03.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Gấp sao bằng giấy á? Tớ muốn thử!"
+  },
+  {
+   "id": "com-ch03-t2-l4",
+   "goc": "ch03.t2.l4",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Gấp đôi tờ giấy, miết thật phẳng nào."
+  },
+  {
+   "id": "com-ch03-t2-l5",
+   "goc": "ch03.t2.l5",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Gấp tiếp năm cánh, rồi mở nhẹ ra."
+  },
+  {
+   "id": "com-ch03-t2-l6",
+   "goc": "ch03.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một ngôi sao giấy vàng nở bung ra!"
+  },
+  {
+   "id": "com-ch03-t2-l7",
+   "goc": "ch03.t2.l7",
+   "scene": "s2",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Đẹp quá! Nhưng ngôi sao này đâu có sáng."
+  },
+  {
+   "id": "com-ch03-t2-l8",
+   "goc": "ch03.t2.l8",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Đặt sao trước đèn ngủ, sẽ thấy điều thú vị!"
+  },
+  {
+   "id": "com-ch03-t2-l9",
+   "goc": "ch03.t2.l9",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình mang ngôi sao về phòng nhé!"
+  },
+  {
+   "id": "com-ch03-t2-c1",
+   "goc": "ch03.t2.c1",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Gấp đôi, miết phẳng, rồi gấp tiếp."
+  },
+  {
+   "id": "com-ch03-t2-c2",
+   "goc": "ch03.t2.c2",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Gấp giấy cần kiên nhẫn đó!"
+  },
+  {
+   "id": "com-ch03-t2-c3",
+   "goc": "ch03.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngôi sao có năm cánh!"
+  },
+  {
+   "id": "com-ch03-t2-c4",
+   "goc": "ch03.t2.c4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, lông chim ở bàn gấp giấy?"
+  },
+  {
+   "id": "com-ch03-t3-l1",
+   "goc": "ch03.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cô Tiên bay vào, đôi cánh lấp lánh."
+  },
+  {
+   "id": "com-ch03-t3-l2",
+   "goc": "ch03.t3.l2",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Tớ rắc hạt sáng cho đèn ngủ nhé!"
+  },
+  {
+   "id": "com-ch03-t3-l3",
+   "goc": "ch03.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn ngủ sáng hơn, ấm như nắng chiều."
+  },
+  {
+   "id": "com-ch03-t3-l4",
+   "goc": "ch03.t3.l4",
+   "scene": "s3",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Nhưng hai con mắt kia vẫn còn đó…"
+  },
+  {
+   "id": "com-ch03-t3-l5",
+   "goc": "ch03.t3.l5",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "À, bạn ấy không đáng sợ đâu."
+  },
+  {
+   "id": "com-ch03-t3-l6",
+   "goc": "ch03.t3.l6",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Bạn ấy thức đêm canh cho mình đó."
+  },
+  {
+   "id": "com-ch03-t3-l7",
+   "goc": "ch03.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Canh cho mình á? Bạn ấy là ai thế?"
+  },
+  {
+   "id": "com-ch03-t3-l8",
+   "goc": "ch03.t3.l8",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bí mật! Rồi cậu sẽ biết."
+  },
+  {
+   "id": "com-ch03-t3-l9",
+   "goc": "ch03.t3.l9",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai con mắt tròn chớp chớp, rồi biến mất."
+  },
+  {
+   "id": "com-ch03-t3-c1",
+   "goc": "ch03.t3.c1",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Hạt sáng bé xíu mà ấm lắm!"
+  },
+  {
+   "id": "com-ch03-t3-c2",
+   "goc": "ch03.t3.c2",
+   "scene": "s3",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Ánh sáng làm bóng tối lùi lại!"
+  },
+  {
+   "id": "com-ch03-t3-c3",
+   "goc": "ch03.t3.c3",
+   "scene": "s3",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Đèn sáng rồi, tớ đỡ sợ hơn."
+  },
+  {
+   "id": "com-ch03-t3-c4",
+   "goc": "ch03.t3.c4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đôi mắt tròn như hai cái kính."
+  },
+  {
+   "id": "com-ch03-t4-l1",
+   "goc": "ch03.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "DJ Ộp ôm cây đàn nhỏ ghé qua."
+  },
+  {
+   "id": "com-ch03-t4-l2",
+   "goc": "ch03.t4.l2",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Ngủ thì phải có bài ru, đúng không nào?"
+  },
+  {
+   "id": "com-ch03-t4-l3",
+   "goc": "ch03.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tính tang, tính tang… tiếng đàn thật êm."
+  },
+  {
+   "id": "com-ch03-t4-l4",
+   "goc": "ch03.t4.l4",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Đàn nhỏ thôi, cho tai được nghỉ."
+  },
+  {
+   "id": "com-ch03-t4-l5",
+   "goc": "ch03.t4.l5",
+   "scene": "s4",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Oáp… êm quá. Mắt tớ díp lại rồi."
+  },
+  {
+   "id": "com-ch03-t4-l6",
+   "goc": "ch03.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giờ mình đặt ngôi sao trước đèn nhé."
+  },
+  {
+   "id": "com-ch03-t4-c1",
+   "goc": "ch03.t4.c1",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Phím bên trái trầm, phím bên phải cao."
+  },
+  {
+   "id": "com-ch03-t4-c2",
+   "goc": "ch03.t4.c2",
+   "scene": "s4",
+   "voice": "op",
+   "speaker": "DJ Ộp",
+   "text": "Nhạc êm giúp mình dễ ngủ."
+  },
+  {
+   "id": "com-ch03-t4-c3",
+   "goc": "ch03.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nốt nhạc bay lên như bong bóng!"
+  },
+  {
+   "id": "com-ch03-t5-l1",
+   "goc": "ch03.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đặt ngôi sao giấy trước đèn ngủ."
+  },
+  {
+   "id": "com-ch03-t5-l2",
+   "goc": "ch03.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên tường hiện ra một bóng sao thật to!"
+  },
+  {
+   "id": "com-ch03-t5-l3",
+   "goc": "ch03.t5.l3",
+   "scene": "s5",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Ôi! Sao lại có bóng ngôi sao?"
+  },
+  {
+   "id": "com-ch03-t5-l4",
+   "goc": "ch03.t5.l4",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Ngôi sao chắn ánh đèn, nên sau nó có bóng."
+  },
+  {
+   "id": "com-ch03-t5-l5",
+   "goc": "ch03.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đưa sao lại gần đèn, bóng to hơn kìa!"
+  },
+  {
+   "id": "com-ch03-t5-l6",
+   "goc": "ch03.t5.l6",
+   "scene": "s5",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Phòng mình không còn đáng sợ nữa."
+  },
+  {
+   "id": "com-ch03-t5-l7",
+   "goc": "ch03.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mơ ôm gối, ngủ khò khò."
+  },
+  {
+   "id": "com-ch03-t5-l8",
+   "goc": "ch03.t5.l8",
+   "scene": "s5",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Suỵt! Bạn ấy ngủ rồi."
+  },
+  {
+   "id": "com-ch03-t5-l9",
+   "goc": "ch03.t5.l9",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tấm bản đồ khẽ sáng, vẽ thêm vầng trăng nhỏ."
+  },
+  {
+   "id": "com-ch03-t5-l10",
+   "goc": "ch03.t5.l10",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Cốm mang một đèn sao về nhà nhé."
+  },
+  {
+   "id": "com-ch03-t5-l11",
+   "goc": "ch03.t5.l11",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cảm ơn Mít! Tớ sẽ giữ thật kỹ."
+  },
+  {
+   "id": "com-ch03-q1-cauHoi",
+   "goc": "ch03.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao trên tường có bóng ngôi sao?"
+  },
+  {
+   "id": "com-ch03-q1-khen",
+   "goc": "ch03.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Vật chắn sáng thì có bóng."
+  },
+  {
+   "id": "com-ch03-q1-goiY",
+   "goc": "ch03.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngôi sao đứng giữa đèn và bức tường đó."
+  },
+  {
+   "id": "com-ch03-q1-lc1",
+   "goc": "ch03.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngôi sao chắn ánh đèn"
+  },
+  {
+   "id": "com-ch03-q1-lc2",
+   "goc": "ch03.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì trời mưa"
+  },
+  {
+   "id": "com-ch03-q1-lc3",
+   "goc": "ch03.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Cốm vẽ lên"
+  },
+  {
+   "id": "com-ch03-q2-cauHoi",
+   "goc": "ch03.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi bạn sợ, mình nên làm gì?"
+  },
+  {
+   "id": "com-ch03-q2-khen",
+   "goc": "ch03.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Bạn sợ thì mình ở cạnh."
+  },
+  {
+   "id": "com-ch03-q2-goiY",
+   "goc": "ch03.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã làm gì khi Mơ sợ?"
+  },
+  {
+   "id": "com-ch03-q2-lc1",
+   "goc": "ch03.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở cạnh và giúp bạn"
+  },
+  {
+   "id": "com-ch03-q2-lc2",
+   "goc": "ch03.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cười bạn"
+  },
+  {
+   "id": "com-ch03-q2-lc3",
+   "goc": "ch03.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi chỗ khác"
+  },
+  {
+   "id": "com-ch03-ket",
+   "goc": "ch03.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Phòng Mơ!"
+  },
+  {
+   "id": "com-ch03-t5-c1",
+   "goc": "ch03.t5.c1",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Gần đèn thì bóng to, xa đèn thì bóng nhỏ."
+  },
+  {
+   "id": "com-ch03-t5-c2",
+   "goc": "ch03.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bóng có hình giống vật chắn sáng."
+  },
+  {
+   "id": "com-ch03-t5-c3",
+   "goc": "ch03.t5.c3",
+   "scene": "s5",
+   "voice": "mo",
+   "speaker": "Mơ",
+   "text": "Khò… khò…"
+  },
+  {
+   "id": "com-ch03-t5-c4",
+   "goc": "ch03.t5.c4",
+   "scene": "s5",
+   "voice": "tien",
+   "speaker": "Cô Tiên",
+   "text": "Không có đèn thì không có bóng đâu."
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "chapter": "com-ch05",
+ "title": "Chương 5: Chong chóng mắc trên cây",
+ "lines": [
+  {
+   "id": "com-ch05-t1-l1",
+   "goc": "ch05.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió thổi vi vu trên phố Lịch Nhỏ."
+  },
+  {
+   "id": "com-ch05-t1-l2",
+   "goc": "ch05.t1.l2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Xem nè! Chong chóng của tớ quay nhanh chưa!"
+  },
+  {
+   "id": "com-ch05-t1-l3",
+   "goc": "ch05.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đẹp quá! Cho tớ chạy cùng với!"
+  },
+  {
+   "id": "com-ch05-t1-l4",
+   "goc": "ch05.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tí, chạy chậm thôi, coi chừng vấp!"
+  },
+  {
+   "id": "com-ch05-t1-l5",
+   "goc": "ch05.t1.l5",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ… ơ… á!"
+  },
+  {
+   "id": "com-ch05-t1-l6",
+   "goc": "ch05.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí vấp chân, chong chóng tuột khỏi tay."
+  },
+  {
+   "id": "com-ch05-t1-l7",
+   "goc": "ch05.t1.l7",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió cuốn chong chóng bay vèo lên cao."
+  },
+  {
+   "id": "com-ch05-t1-c1",
+   "goc": "ch05.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Gió thổi vào cánh làm chong chóng quay."
+  },
+  {
+   "id": "com-ch05-t1-c2",
+   "goc": "ch05.t1.c2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ… tớ lại vấp rồi."
+  },
+  {
+   "id": "com-ch05-t1-c3",
+   "goc": "ch05.t1.c3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trường của Tí ở cuối phố đó."
+  },
+  {
+   "id": "com-ch05-t2-l1",
+   "goc": "ch05.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chong chóng mắc trên cành cây cao nhất."
+  },
+  {
+   "id": "com-ch05-t2-l2",
+   "goc": "ch05.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hu hu… chong chóng của tớ!"
+  },
+  {
+   "id": "com-ch05-t2-l3",
+   "goc": "ch05.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cao quá. Mình không với tới được."
+  },
+  {
+   "id": "com-ch05-t2-l4",
+   "goc": "ch05.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cành ấy còn cao hơn mái trường!"
+  },
+  {
+   "id": "com-ch05-t2-l5",
+   "goc": "ch05.t2.l5",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Ơ, hình như có ai vừa bay đi."
+  },
+  {
+   "id": "com-ch05-t2-l6",
+   "goc": "ch05.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đừng buồn, Tí. Ta cùng nghĩ cách."
+  },
+  {
+   "id": "com-ch05-t2-c1",
+   "goc": "ch05.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cây cao lắm, không được trèo đâu."
+  },
+  {
+   "id": "com-ch05-t2-c2",
+   "goc": "ch05.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chong chóng ơi, xuống đây!"
+  },
+  {
+   "id": "com-ch05-t2-c3",
+   "goc": "ch05.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một chiếc lông chim cạnh chong chóng!"
+  },
+  {
+   "id": "com-ch05-t2-c4",
+   "goc": "ch05.t2.c4",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình phải cẩn thận nhé."
+  },
+  {
+   "id": "com-ch05-t3-l1",
+   "goc": "ch05.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp và Nhím chạy tới."
+  },
+  {
+   "id": "com-ch05-t3-l2",
+   "goc": "ch05.t3.l2",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Dễ ợt! Để tớ trèo lên lấy cho!"
+  },
+  {
+   "id": "com-ch05-t3-l3",
+   "goc": "ch05.t3.l3",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Trèo làm gì? Tớ mua cái mới cho!"
+  },
+  {
+   "id": "com-ch05-t3-l4",
+   "goc": "ch05.t3.l4",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Trèo nhanh hơn chứ!"
+  },
+  {
+   "id": "com-ch05-t3-l5",
+   "goc": "ch05.t3.l5",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Mua thì đỡ phải trèo!"
+  },
+  {
+   "id": "com-ch05-t3-l6",
+   "goc": "ch05.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cãi nhau to, Tí càng mếu."
+  },
+  {
+   "id": "com-ch05-t3-l7",
+   "goc": "ch05.t3.l7",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Dừng lại! Trèo cây cao dễ ngã lắm."
+  },
+  {
+   "id": "com-ch05-t3-l8",
+   "goc": "ch05.t3.l8",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình cùng nghĩ một cách thật an toàn nhé."
+  },
+  {
+   "id": "com-ch05-t3-l9",
+   "goc": "ch05.t3.l9",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đậu dạy tớ: đi chậm mà chắc là giỏi!"
+  },
+  {
+   "id": "com-ch05-t3-l10",
+   "goc": "ch05.t3.l10",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy. Tớ chia việc cho từng bạn nhé."
+  },
+  {
+   "id": "com-ch05-t3-c1",
+   "goc": "ch05.t3.c1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ khoẻ nhất xóm đấy!"
+  },
+  {
+   "id": "com-ch05-t3-c2",
+   "goc": "ch05.t3.c2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Nhà tớ có nhiều đồ chơi lắm!"
+  },
+  {
+   "id": "com-ch05-t3-c3",
+   "goc": "ch05.t3.c3",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "An toàn là trên hết."
+  },
+  {
+   "id": "com-ch05-t3-c4",
+   "goc": "ch05.t3.c4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ… các cậu đừng cãi nữa."
+  },
+  {
+   "id": "com-ch05-t4-l1",
+   "goc": "ch05.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mây và Cốm đi mời cô giáo nhé."
+  },
+  {
+   "id": "com-ch05-t4-l2",
+   "goc": "ch05.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bắp khiêng thang, Nhím mang sào của trường."
+  },
+  {
+   "id": "com-ch05-t4-l3",
+   "goc": "ch05.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tí chỉ chỗ chong chóng cho cô nhé."
+  },
+  {
+   "id": "com-ch05-t4-l4",
+   "goc": "ch05.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi bạn một việc, chẳng ai cãi nữa."
+  },
+  {
+   "id": "com-ch05-t4-l5",
+   "goc": "ch05.t4.l5",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nó ở cành cao nhất, bên trái ạ!"
+  },
+  {
+   "id": "com-ch05-t4-l6",
+   "goc": "ch05.t4.l6",
+   "scene": "s4",
+   "voice": "covi",
+   "speaker": "Cô giáo",
+   "text": "Các con đứng xa gốc cây nhé. Để cô."
+  },
+  {
+   "id": "com-ch05-t4-l7",
+   "goc": "ch05.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ giữ chặt chân thang cho cô."
+  },
+  {
+   "id": "com-ch05-t4-l8",
+   "goc": "ch05.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cô bước lên thang thấp, cầm sào thật chắc."
+  },
+  {
+   "id": "com-ch05-t4-l9",
+   "goc": "ch05.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cô khều nhẹ. Chong chóng rơi xuống, xoay tròn!"
+  },
+  {
+   "id": "com-ch05-t4-l10",
+   "goc": "ch05.t4.l10",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bắt được rồi! Tí ơi, của cậu này!"
+  },
+  {
+   "id": "com-ch05-t4-c1",
+   "goc": "ch05.t4.c1",
+   "scene": "s4",
+   "voice": "covi",
+   "speaker": "Cô giáo",
+   "text": "Đứng thang phải có người giữ chân thang."
+  },
+  {
+   "id": "com-ch05-t4-c2",
+   "goc": "ch05.t4.c2",
+   "scene": "s4",
+   "voice": "covi",
+   "speaker": "Cô giáo",
+   "text": "Có việc khó, các con nhờ người lớn nhé."
+  },
+  {
+   "id": "com-ch05-t4-c3",
+   "goc": "ch05.t4.c3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chong chóng sắp xuống rồi!"
+  },
+  {
+   "id": "com-ch05-t5-l1",
+   "goc": "ch05.t5.l1",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cảm ơn mọi người! Con cảm ơn cô ạ!"
+  },
+  {
+   "id": "com-ch05-t5-l2",
+   "goc": "ch05.t5.l2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Hì, không trèo mà vẫn lấy được."
+  },
+  {
+   "id": "com-ch05-t5-l3",
+   "goc": "ch05.t5.l3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cũng chẳng cần mua cái mới!"
+  },
+  {
+   "id": "com-ch05-t5-l4",
+   "goc": "ch05.t5.l4",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mỗi bạn một việc, việc khó thành dễ."
+  },
+  {
+   "id": "com-ch05-t5-l5",
+   "goc": "ch05.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió lại thổi. Chong chóng quay tít."
+  },
+  {
+   "id": "com-ch05-t5-l6",
+   "goc": "ch05.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm nắm tay nhau, nhảy vòng tròn."
+  },
+  {
+   "id": "com-ch05-t5-l7",
+   "goc": "ch05.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ sáng lên, vẽ chiếc chong chóng nhỏ."
+  },
+  {
+   "id": "com-ch05-t5-l8",
+   "goc": "ch05.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phố Lịch Nhỏ lên bản đồ rồi! Đi thôi!"
+  },
+  {
+   "id": "com-ch05-q1-cauHoi",
+   "goc": "ch05.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ chơi mắc trên cây cao, mình nên làm gì?"
+  },
+  {
+   "id": "com-ch05-q1-khen",
+   "goc": "ch05.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Không trèo cây cao nhé."
+  },
+  {
+   "id": "com-ch05-q1-goiY",
+   "goc": "ch05.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai đã lấy chong chóng xuống giúp các bạn?"
+  },
+  {
+   "id": "com-ch05-q1-lc1",
+   "goc": "ch05.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ người lớn giúp"
+  },
+  {
+   "id": "com-ch05-q1-lc2",
+   "goc": "ch05.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự trèo lên"
+  },
+  {
+   "id": "com-ch05-q1-lc3",
+   "goc": "ch05.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ném đá lên"
+  },
+  {
+   "id": "com-ch05-q2-cauHoi",
+   "goc": "ch05.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ giúp cả nhóm bằng cách nào?"
+  },
+  {
+   "id": "com-ch05-q2-khen",
+   "goc": "ch05.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Mỗi bạn một việc."
+  },
+  {
+   "id": "com-ch05-q2-goiY",
+   "goc": "ch05.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mỗi bạn được làm một việc đó."
+  },
+  {
+   "id": "com-ch05-q2-lc1",
+   "goc": "ch05.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia việc cho từng bạn"
+  },
+  {
+   "id": "com-ch05-q2-lc2",
+   "goc": "ch05.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự làm hết"
+  },
+  {
+   "id": "com-ch05-q2-lc3",
+   "goc": "ch05.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mua cái mới"
+  },
+  {
+   "id": "com-ch05-ket",
+   "goc": "ch05.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Phố Lịch Nhỏ!"
+  },
+  {
+   "id": "com-ch05-t5-c1",
+   "goc": "ch05.t5.c1",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Quay tít, quay tít!"
+  },
+  {
+   "id": "com-ch05-t5-c2",
+   "goc": "ch05.t5.c2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Làm cùng nhau vui hơn nhiều!"
+  },
+  {
+   "id": "com-ch05-t5-c3",
+   "goc": "ch05.t5.c3",
+   "scene": "s5",
+   "voice": "covi",
+   "speaker": "Cô giáo",
+   "text": "Các con giỏi lắm!"
+  }
+ ]
+}

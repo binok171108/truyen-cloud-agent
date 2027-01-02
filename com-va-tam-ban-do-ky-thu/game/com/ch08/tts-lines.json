@@ -1,0 +1,606 @@
+{
+ "chapter": "com-ch08",
+ "title": "Chương 8: Đường hầm dưới biển",
+ "lines": [
+  {
+   "id": "com-ch08-t1-l1",
+   "goc": "ch08.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở Trạm của Đậu có lối xuống Hầm Kính Đại Dương."
+  },
+  {
+   "id": "com-ch08-t1-l2",
+   "goc": "ch08.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ muốn xem cá dưới đáy biển quá!"
+  },
+  {
+   "id": "com-ch08-t1-l3",
+   "goc": "ch08.t1.l3",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ chở cậu đi! Nhưng hầm sâu lắm đấy."
+  },
+  {
+   "id": "com-ch08-t1-l4",
+   "goc": "ch08.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã! Tớ phải báo mẹ trước."
+  },
+  {
+   "id": "com-ch08-t1-l5",
+   "goc": "ch08.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, con đi xem cá với Đậu nhé?"
+  },
+  {
+   "id": "com-ch08-t1-l6",
+   "goc": "ch08.t1.l6",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Được con. Ngồi vững, đi theo Đậu nhé."
+  },
+  {
+   "id": "com-ch08-t1-l7",
+   "goc": "ch08.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ! Con nhớ lời mẹ dặn rồi ạ."
+  },
+  {
+   "id": "com-ch08-t1-l8",
+   "goc": "ch08.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu nhớ mang đèn sao chưa?"
+  },
+  {
+   "id": "com-ch08-t1-l9",
+   "goc": "ch08.t1.l9",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Có rồi! Đèn sao ở trong ba lô."
+  },
+  {
+   "id": "com-ch08-t1-c1",
+   "goc": "ch08.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tờ giấy viết: Đi chậm thôi, cá đẹp lắm."
+  },
+  {
+   "id": "com-ch08-t1-c2",
+   "goc": "ch08.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lông chim cạnh tờ giấy ghim này!"
+  },
+  {
+   "id": "com-ch08-t1-c3",
+   "goc": "ch08.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi đâu cũng báo mẹ!"
+  },
+  {
+   "id": "com-ch08-t1-c4",
+   "goc": "ch08.t1.c4",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bíp bíp! Lên xe nào!"
+  },
+  {
+   "id": "com-ch08-t2-l1",
+   "goc": "ch08.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu lăn bánh vào đường hầm."
+  },
+  {
+   "id": "com-ch08-t2-l2",
+   "goc": "ch08.t2.l2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Càng xuống sâu, quanh hầm càng tối."
+  },
+  {
+   "id": "com-ch08-t2-l3",
+   "goc": "ch08.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tối quá… tớ hơi sợ, Đậu ạ."
+  },
+  {
+   "id": "com-ch08-t2-l4",
+   "goc": "ch08.t2.l4",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ cũng từng sợ con dốc lớn mà."
+  },
+  {
+   "id": "com-ch08-t2-l5",
+   "goc": "ch08.t2.l5",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ đã qua dốc lớn rồi mà! Cậu cũng làm được."
+  },
+  {
+   "id": "com-ch08-t2-l6",
+   "goc": "ch08.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "À, tớ có mang đèn sao theo!"
+  },
+  {
+   "id": "com-ch08-t2-l7",
+   "goc": "ch08.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn sao sáng lên, toả ánh vàng ấm áp."
+  },
+  {
+   "id": "com-ch08-t2-l8",
+   "goc": "ch08.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sợ thì vẫn sợ, nhưng tớ đi tiếp!"
+  },
+  {
+   "id": "com-ch08-t2-l9",
+   "goc": "ch08.t2.l9",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mình đi chậm thôi nhé."
+  },
+  {
+   "id": "com-ch08-t2-c1",
+   "goc": "ch08.t2.c1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đèn sao từ phòng Mơ đấy!"
+  },
+  {
+   "id": "com-ch08-t2-c2",
+   "goc": "ch08.t2.c2",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ đi chậm mà chắc!"
+  },
+  {
+   "id": "com-ch08-t2-c3",
+   "goc": "ch08.t2.c3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài kính, nước biển xanh thẫm."
+  },
+  {
+   "id": "com-ch08-t3-l1",
+   "goc": "ch08.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Qua vách kính, một bầy cá bơi tới!"
+  },
+  {
+   "id": "com-ch08-t3-l2",
+   "goc": "ch08.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đếm nhé: một, hai, ba, bốn…"
+  },
+  {
+   "id": "com-ch08-t3-l3",
+   "goc": "ch08.t3.l3",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Năm, sáu, bảy! Có bảy con cá!"
+  },
+  {
+   "id": "com-ch08-t3-l4",
+   "goc": "ch08.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai bên đầu cá cứ mở ra, khép vào kìa."
+  },
+  {
+   "id": "com-ch08-t3-l5",
+   "goc": "ch08.t3.l5",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Đó là mang. Cá thở bằng mang đấy."
+  },
+  {
+   "id": "com-ch08-t3-l6",
+   "goc": "ch08.t3.l6",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mang lấy khí từ nước, nên cá ở mãi dưới nước."
+  },
+  {
+   "id": "com-ch08-t3-l7",
+   "goc": "ch08.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cá không cần ngoi lên thở như mình!"
+  },
+  {
+   "id": "com-ch08-t3-c1",
+   "goc": "ch08.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Một, hai, ba… bảy con cá!"
+  },
+  {
+   "id": "com-ch08-t3-c2",
+   "goc": "ch08.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Rong biển đung đưa theo sóng."
+  },
+  {
+   "id": "com-ch08-t3-c3",
+   "goc": "ch08.t3.c3",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Kính rất dày, nước không vào được."
+  },
+  {
+   "id": "com-ch08-t4-l1",
+   "goc": "ch08.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một bạn rùa biển bơi chầm chậm ngang qua."
+  },
+  {
+   "id": "com-ch08-t4-l2",
+   "goc": "ch08.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, rùa bơi lên cao, đi đâu thế?"
+  },
+  {
+   "id": "com-ch08-t4-l3",
+   "goc": "ch08.t4.l3",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Rùa biển thở bằng phổi, giống chúng mình."
+  },
+  {
+   "id": "com-ch08-t4-l4",
+   "goc": "ch08.t4.l4",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Nên rùa phải ngoi lên mặt nước để thở."
+  },
+  {
+   "id": "com-ch08-t4-l5",
+   "goc": "ch08.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rùa ló mũi lên mặt nước, hít một hơi dài."
+  },
+  {
+   "id": "com-ch08-t4-l6",
+   "goc": "ch08.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi rùa lặn xuống, vẫy vây chào hai bạn."
+  },
+  {
+   "id": "com-ch08-t4-l7",
+   "goc": "ch08.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào rùa! Bơi chậm mà đẹp quá!"
+  },
+  {
+   "id": "com-ch08-t4-c1",
+   "goc": "ch08.t4.c1",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Cá thở bằng mang, rùa thở bằng phổi."
+  },
+  {
+   "id": "com-ch08-t4-c2",
+   "goc": "ch08.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mặt nước lấp lánh ánh nắng!"
+  },
+  {
+   "id": "com-ch08-t4-c3",
+   "goc": "ch08.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bong bóng nổi lên, lục bục!"
+  },
+  {
+   "id": "com-ch08-t5-l1",
+   "goc": "ch08.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cuối hầm là Vòm Ngắm tròn bằng kính."
+  },
+  {
+   "id": "com-ch08-t5-l2",
+   "goc": "ch08.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xung quanh toàn san hô đỏ và cá đủ màu."
+  },
+  {
+   "id": "com-ch08-t5-l3",
+   "goc": "ch08.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đẹp quá! Tớ quên cả sợ luôn rồi!"
+  },
+  {
+   "id": "com-ch08-t5-l4",
+   "goc": "ch08.t5.l4",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Thấy chưa? Dũng cảm là sợ mà vẫn bước tiếp."
+  },
+  {
+   "id": "com-ch08-t5-l5",
+   "goc": "ch08.t5.l5",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hôm nay hai cậu đều dũng cảm!"
+  },
+  {
+   "id": "com-ch08-t5-l6",
+   "goc": "ch08.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cảm ơn Đậu đã chở tớ đi chậm."
+  },
+  {
+   "id": "com-ch08-t5-l7",
+   "goc": "ch08.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ sáng lên, vẽ con cá nhỏ dưới sóng."
+  },
+  {
+   "id": "com-ch08-t5-l8",
+   "goc": "ch08.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hầm Kính Đại Dương lên bản đồ rồi!"
+  },
+  {
+   "id": "com-ch08-q1-cauHoi",
+   "goc": "ch08.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cá thở bằng gì?"
+  },
+  {
+   "id": "com-ch08-q1-khen",
+   "goc": "ch08.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cá thở bằng mang."
+  },
+  {
+   "id": "com-ch08-q1-goiY",
+   "goc": "ch08.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai bên đầu cá cứ mở ra, khép vào."
+  },
+  {
+   "id": "com-ch08-q1-lc1",
+   "goc": "ch08.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bằng mang"
+  },
+  {
+   "id": "com-ch08-q1-lc2",
+   "goc": "ch08.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bằng mũi"
+  },
+  {
+   "id": "com-ch08-q1-lc3",
+   "goc": "ch08.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bằng vây"
+  },
+  {
+   "id": "com-ch08-q2-cauHoi",
+   "goc": "ch08.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao rùa biển phải ngoi lên mặt nước?"
+  },
+  {
+   "id": "com-ch08-q2-khen",
+   "goc": "ch08.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Rùa thở bằng phổi."
+  },
+  {
+   "id": "com-ch08-q2-goiY",
+   "goc": "ch08.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rùa biển thở giống chúng mình đó."
+  },
+  {
+   "id": "com-ch08-q2-lc1",
+   "goc": "ch08.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để thở bằng phổi"
+  },
+  {
+   "id": "com-ch08-q2-lc2",
+   "goc": "ch08.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để ăn mây"
+  },
+  {
+   "id": "com-ch08-q2-lc3",
+   "goc": "ch08.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để ngủ"
+  },
+  {
+   "id": "com-ch08-q3-cauHoi",
+   "goc": "ch08.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước khi xuống hầm, Cốm làm gì?"
+  },
+  {
+   "id": "com-ch08-q3-khen",
+   "goc": "ch08.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Đi đâu cũng báo mẹ."
+  },
+  {
+   "id": "com-ch08-q3-goiY",
+   "goc": "ch08.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời dặn của mẹ từ chương đầu tiên!"
+  },
+  {
+   "id": "com-ch08-q3-lc1",
+   "goc": "ch08.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gọi báo mẹ"
+  },
+  {
+   "id": "com-ch08-q3-lc2",
+   "goc": "ch08.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ăn kem"
+  },
+  {
+   "id": "com-ch08-q3-lc3",
+   "goc": "ch08.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi ngủ"
+  },
+  {
+   "id": "com-ch08-ket",
+   "goc": "ch08.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Hầm Kính Đại Dương!"
+  },
+  {
+   "id": "com-ch08-t5-c1",
+   "goc": "ch08.t5.c1",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cá đỏ, cá vàng, cá xanh!"
+  },
+  {
+   "id": "com-ch08-t5-c2",
+   "goc": "ch08.t5.c2",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "San hô là nhà của nhiều bạn cá."
+  },
+  {
+   "id": "com-ch08-t5-c3",
+   "goc": "ch08.t5.c3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Như đang đứng giữa lòng biển!"
+  }
+ ]
+}

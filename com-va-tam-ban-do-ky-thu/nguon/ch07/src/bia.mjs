@@ -1,0 +1,3 @@
+import { open } from '/home/user/book/tools/qa/lib.mjs'; const { p, snap, errs, close } = await open('07', { w: 960, h: 520 });
+await p.addStyleTag({ content: '.subtitle-dock,.kb-home,.kb-voice,#mode-badge,#perf-pill,.action-zone,.kb-cham-dot{display:none!important}' });
+await p.evaluate(() => window.__story.goToScene(0, { instant: true, targetBeat: 6 })); await p.waitForTimeout(3600); await p.evaluate(() => { const w = window.__story.world; w.run(['focus', { target: [-13.6, 2.95, -1.5], yaw: -7, pitch: -1, dist: 7.9, fov: 40 }]); }); await p.waitForTimeout(2600); await snap('/tmp/poster-07.jpg'); console.log(errs.length ? 'ERR' : 'ok'); await close();

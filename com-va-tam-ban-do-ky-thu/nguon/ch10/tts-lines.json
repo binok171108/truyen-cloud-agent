@@ -1,0 +1,806 @@
+{
+ "chapter": "com-ch10",
+ "title": "Chương 10: Bác Cú và bức vẽ cuối cùng",
+ "lines": [
+  {
+   "id": "com-ch10-t1-l1",
+   "goc": "ch10.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thuyền cập Bến Kỳ Quan. Cờ hội đã treo đầy."
+  },
+  {
+   "id": "com-ch10-t1-l2",
+   "goc": "ch10.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhưng giữa bến, các khối đá đổ ngổn ngang."
+  },
+  {
+   "id": "com-ch10-t1-l3",
+   "goc": "ch10.t1.l3",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hu hú… mô hình Kim tự tháp của bác đổ rồi."
+  },
+  {
+   "id": "com-ch10-t1-l4",
+   "goc": "ch10.t1.l4",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mai là hội rồi. Mà cánh bác mỏi quá…"
+  },
+  {
+   "id": "com-ch10-t1-l5",
+   "goc": "ch10.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác Cú đừng lo! Cháu xếp giúp bác!"
+  },
+  {
+   "id": "com-ch10-t1-l6",
+   "goc": "ch10.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm bê một khối… hai khối… mệt phờ."
+  },
+  {
+   "id": "com-ch10-t1-l7",
+   "goc": "ch10.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhiều khối quá. Một mình cháu không kịp."
+  },
+  {
+   "id": "com-ch10-t1-l8",
+   "goc": "ch10.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gọi các bạn đi! Tớ bay đi báo tin!"
+  },
+  {
+   "id": "com-ch10-t1-c1",
+   "goc": "ch10.t1.c1",
+   "scene": "s1",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Kính bác hơi mờ rồi, cháu ạ."
+  },
+  {
+   "id": "com-ch10-t1-c2",
+   "goc": "ch10.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khối to, khối nhỏ lẫn lộn hết."
+  },
+  {
+   "id": "com-ch10-t1-c3",
+   "goc": "ch10.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mai là hội Đảo Kỳ Quan đó!"
+  },
+  {
+   "id": "com-ch10-t2-l1",
+   "goc": "ch10.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chẳng bao lâu, các bạn từ khắp nơi kéo tới!"
+  },
+  {
+   "id": "com-ch10-t2-l2",
+   "goc": "ch10.t2.l2",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Brừm! Tớ chở khối to cho!"
+  },
+  {
+   "id": "com-ch10-t2-l3",
+   "goc": "ch10.t2.l3",
+   "scene": "s2",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ nhặt khối nhỏ. Lần này tớ hỏi trước nhé!"
+  },
+  {
+   "id": "com-ch10-t2-l4",
+   "goc": "ch10.t2.l4",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Bin xếp lệnh, đúng thứ tự."
+  },
+  {
+   "id": "com-ch10-t2-l5",
+   "goc": "ch10.t2.l5",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ mang bánh cho cả nhóm ăn lấy sức!"
+  },
+  {
+   "id": "com-ch10-t2-l6",
+   "goc": "ch10.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Để tớ chia việc cho mọi người nhé."
+  },
+  {
+   "id": "com-ch10-t2-l7",
+   "goc": "ch10.t2.l7",
+   "scene": "s2",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Ôi… các cháu đến đông thế này sao?"
+  },
+  {
+   "id": "com-ch10-t2-l8",
+   "goc": "ch10.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn bè mà, bác! Đi thôi!"
+  },
+  {
+   "id": "com-ch10-t2-c1",
+   "goc": "ch10.t2.c1",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ chở chậm mà chắc!"
+  },
+  {
+   "id": "com-ch10-t2-c2",
+   "goc": "ch10.t2.c2",
+   "scene": "s2",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Cho tớ mượn khối nhỏ nhé?"
+  },
+  {
+   "id": "com-ch10-t2-c3",
+   "goc": "ch10.t2.c3",
+   "scene": "s2",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Sẵn sàng!"
+  },
+  {
+   "id": "com-ch10-t2-c4",
+   "goc": "ch10.t2.c4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mỗi bạn một việc nào!"
+  },
+  {
+   "id": "com-ch10-t2-c5",
+   "goc": "ch10.t2.c5",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bánh dâu kem của Nếp đó!"
+  },
+  {
+   "id": "com-ch10-t3-l1",
+   "goc": "ch10.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Khối to nhất đặt dưới cùng nhé."
+  },
+  {
+   "id": "com-ch10-t3-l2",
+   "goc": "ch10.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tầng một: bốn khối to, thật vững."
+  },
+  {
+   "id": "com-ch10-t3-l3",
+   "goc": "ch10.t3.l3",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tầng hai: ba khối nhỏ hơn đây!"
+  },
+  {
+   "id": "com-ch10-t3-l4",
+   "goc": "ch10.t3.l4",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bíp! Tầng ba: hai khối."
+  },
+  {
+   "id": "com-ch10-t3-l5",
+   "goc": "ch10.t3.l5",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tầng bốn: một khối bé xíu trên đỉnh!"
+  },
+  {
+   "id": "com-ch10-t3-l6",
+   "goc": "ch10.t3.l6",
+   "scene": "s3",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Khối to ở dưới, khối nhỏ ở trên."
+  },
+  {
+   "id": "com-ch10-t3-l7",
+   "goc": "ch10.t3.l7",
+   "scene": "s3",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Thế nên kim tự tháp đứng vững hàng nghìn năm."
+  },
+  {
+   "id": "com-ch10-t3-l8",
+   "goc": "ch10.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kim tự tháp đứng sừng sững. Ai cũng reo hò!"
+  },
+  {
+   "id": "com-ch10-t3-c1",
+   "goc": "ch10.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bốn, ba, hai, một: mười khối tất cả!"
+  },
+  {
+   "id": "com-ch10-t3-c2",
+   "goc": "ch10.t3.c2",
+   "scene": "s3",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hu hú! Đẹp quá các cháu ơi!"
+  },
+  {
+   "id": "com-ch10-t3-c3",
+   "goc": "ch10.t3.c3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bốn khối to làm móng."
+  },
+  {
+   "id": "com-ch10-t3-c4",
+   "goc": "ch10.t3.c4",
+   "scene": "s3",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Khối bé nhất ở trên đỉnh!"
+  },
+  {
+   "id": "com-ch10-t4-l1",
+   "goc": "ch10.t4.l1",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Cảm ơn các cháu. Bác vui lắm."
+  },
+  {
+   "id": "com-ch10-t4-l2",
+   "goc": "ch10.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú dang cánh. Cốm bỗng thấy một chỗ trống."
+  },
+  {
+   "id": "com-ch10-t4-l3",
+   "goc": "ch10.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác ơi, cánh bác thiếu đúng một chiếc lông."
+  },
+  {
+   "id": "com-ch10-t4-l4",
+   "goc": "ch10.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau tai bác giắt một cây bút chì."
+  },
+  {
+   "id": "com-ch10-t4-l5",
+   "goc": "ch10.t4.l5",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lông chim nâu xám… bút chì… ngôi sao bé xíu…"
+  },
+  {
+   "id": "com-ch10-t4-l6",
+   "goc": "ch10.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác chính là người vẽ Tấm Bản Đồ Kỳ Thú!"
+  },
+  {
+   "id": "com-ch10-t4-l7",
+   "goc": "ch10.t4.l7",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hu hú… cháu đoán đúng rồi."
+  },
+  {
+   "id": "com-ch10-t4-l8",
+   "goc": "ch10.t4.l8",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bác già rồi, không tự đi khắp nơi được."
+  },
+  {
+   "id": "com-ch10-t4-l9",
+   "goc": "ch10.t4.l9",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Nên bác nhờ Sao Ước mang bản đồ cho cháu."
+  },
+  {
+   "id": "com-ch10-t4-l10",
+   "goc": "ch10.t4.l10",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mỗi lần cháu giúp bạn, bác lặng lẽ bay theo vẽ."
+  },
+  {
+   "id": "com-ch10-t4-l11",
+   "goc": "ch10.t4.l11",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bức nào bác cũng ký một ngôi sao bút chì."
+  },
+  {
+   "id": "com-ch10-t4-l12",
+   "goc": "ch10.t4.l12",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bí mật hết rồi nhé!"
+  },
+  {
+   "id": "com-ch10-t4-c1",
+   "goc": "ch10.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chiếc lông này vừa khít cánh bác!"
+  },
+  {
+   "id": "com-ch10-t4-c2",
+   "goc": "ch10.t4.c2",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bút chì của người vẽ bản đồ đây."
+  },
+  {
+   "id": "com-ch10-t4-c3",
+   "goc": "ch10.t4.c3",
+   "scene": "s4",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Hu hú! Bác vui lắm."
+  },
+  {
+   "id": "com-ch10-t4-c4",
+   "goc": "ch10.t4.c4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ giữ bí mật giỏi chưa?"
+  },
+  {
+   "id": "com-ch10-t5-l1",
+   "goc": "ch10.t5.l1",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Còn một ô trống ở giữa bản đồ."
+  },
+  {
+   "id": "com-ch10-t5-l2",
+   "goc": "ch10.t5.l2",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Bác để dành cho bức vẽ quan trọng nhất."
+  },
+  {
+   "id": "com-ch10-t5-l3",
+   "goc": "ch10.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bức vẽ gì thế bác?"
+  },
+  {
+   "id": "com-ch10-t5-l4",
+   "goc": "ch10.t5.l4",
+   "scene": "s5",
+   "voice": "baccu",
+   "speaker": "Bác Cú",
+   "text": "Mọi người đứng lại gần nhau nào!"
+  },
+  {
+   "id": "com-ch10-t5-l5",
+   "goc": "ch10.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các bạn chen nhau, cười toe toét."
+  },
+  {
+   "id": "com-ch10-t5-l6",
+   "goc": "ch10.t5.l6",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Thám tử Khoai đứng cạnh Cốm nhé!"
+  },
+  {
+   "id": "com-ch10-t5-l7",
+   "goc": "ch10.t5.l7",
+   "scene": "s5",
+   "voice": "ot",
+   "speaker": "Ớt",
+   "text": "Tớ đứng hàng đầu! À… tớ hỏi trước đã."
+  },
+  {
+   "id": "com-ch10-t5-l8",
+   "goc": "ch10.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bút chì của Bác Cú lướt đi sột soạt."
+  },
+  {
+   "id": "com-ch10-t5-l9",
+   "goc": "ch10.t5.l9",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ô giữa bản đồ hiện ra: tất cả các bạn!"
+  },
+  {
+   "id": "com-ch10-t5-l10",
+   "goc": "ch10.t5.l10",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Điều quý nhất trên đường đi là bạn bè!"
+  },
+  {
+   "id": "com-ch10-t5-l11",
+   "goc": "ch10.t5.l11",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Và Bác Cú cũng là bạn của tụi mình!"
+  },
+  {
+   "id": "com-ch10-t5-l12",
+   "goc": "ch10.t5.l12",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ vẽ thêm Đảo Kỳ Quan lấp lánh."
+  },
+  {
+   "id": "com-ch10-t5-c1",
+   "goc": "ch10.t5.c1",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ… tớ có lọt vào tranh không?"
+  },
+  {
+   "id": "com-ch10-t5-c2",
+   "goc": "ch10.t5.c2",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Dinosaur cũng muốn vào tranh!"
+  },
+  {
+   "id": "com-ch10-t6-l1",
+   "goc": "ch10.t6.l1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối hôm ấy, Cốm về lại phòng mình."
+  },
+  {
+   "id": "com-ch10-t6-l2",
+   "goc": "ch10.t6.l2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn sao sáng dịu. Hải đăng tí hon nháy đèn."
+  },
+  {
+   "id": "com-ch10-t6-l3",
+   "goc": "ch10.t6.l3",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba mẹ ơi, nhìn bản đồ của con này!"
+  },
+  {
+   "id": "com-ch10-t6-l4",
+   "goc": "ch10.t6.l4",
+   "scene": "s6",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Kín cả rồi! Con đi được xa thật đấy."
+  },
+  {
+   "id": "com-ch10-t6-l5",
+   "goc": "ch10.t6.l5",
+   "scene": "s6",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Đi đâu con cũng nhớ báo mẹ. Giỏi lắm."
+  },
+  {
+   "id": "com-ch10-t6-l6",
+   "goc": "ch10.t6.l6",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lần sau, mình vẽ thêm nơi mới nhé, Sao Ước?"
+  },
+  {
+   "id": "com-ch10-t6-l7",
+   "goc": "ch10.t6.l7",
+   "scene": "s6",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bí mật! Ngủ ngon nhé, Cốm."
+  },
+  {
+   "id": "com-ch10-t6-l8",
+   "goc": "ch10.t6.l8",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm kẹp chiếc lông chim vào sách làm dấu."
+  },
+  {
+   "id": "com-ch10-t6-l9",
+   "goc": "ch10.t6.l9",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài cửa sổ, Bác Cú khẽ vẫy cánh chào."
+  },
+  {
+   "id": "com-ch10-t6-l10",
+   "goc": "ch10.t6.l10",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngủ ngon, Cốm. Hẹn gặp lại ở chuyến đi sau!"
+  },
+  {
+   "id": "com-ch10-q1-cauHoi",
+   "goc": "ch10.q1.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xây kim tự tháp, khối nào đặt dưới cùng?"
+  },
+  {
+   "id": "com-ch10-q1-khen",
+   "goc": "ch10.q1.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Khối to ở dưới cùng."
+  },
+  {
+   "id": "com-ch10-q1-goiY",
+   "goc": "ch10.q1.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kim tự tháp phải đứng thật vững đấy."
+  },
+  {
+   "id": "com-ch10-q1-lc1",
+   "goc": "ch10.q1.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối to nhất"
+  },
+  {
+   "id": "com-ch10-q1-lc2",
+   "goc": "ch10.q1.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối nhỏ nhất"
+  },
+  {
+   "id": "com-ch10-q1-lc3",
+   "goc": "ch10.q1.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối nào cũng được"
+  },
+  {
+   "id": "com-ch10-q2-cauHoi",
+   "goc": "ch10.q2.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai đã vẽ Tấm Bản Đồ Kỳ Thú?"
+  },
+  {
+   "id": "com-ch10-q2-khen",
+   "goc": "ch10.q2.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bác Cú vẽ bản đồ."
+  },
+  {
+   "id": "com-ch10-q2-goiY",
+   "goc": "ch10.q2.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai giắt bút chì sau tai nhỉ?"
+  },
+  {
+   "id": "com-ch10-q2-lc1",
+   "goc": "ch10.q2.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Cú"
+  },
+  {
+   "id": "com-ch10-q2-lc2",
+   "goc": "ch10.q2.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Robot Bin"
+  },
+  {
+   "id": "com-ch10-q2-lc3",
+   "goc": "ch10.q2.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ớt"
+  },
+  {
+   "id": "com-ch10-q3-cauHoi",
+   "goc": "ch10.q3.cauHoi",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Điều quý nhất trên hành trình là gì?"
+  },
+  {
+   "id": "com-ch10-q3-khen",
+   "goc": "ch10.q3.khen",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bạn bè là quý nhất."
+  },
+  {
+   "id": "com-ch10-q3-goiY",
+   "goc": "ch10.q3.goiY",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai đã kéo tới giúp Cốm và Bác Cú?"
+  },
+  {
+   "id": "com-ch10-q3-lc1",
+   "goc": "ch10.q3.lc1",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn bè"
+  },
+  {
+   "id": "com-ch10-q3-lc2",
+   "goc": "ch10.q3.lc2",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bánh ngọt"
+  },
+  {
+   "id": "com-ch10-q3-lc3",
+   "goc": "ch10.q3.lc3",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đồ chơi"
+  },
+  {
+   "id": "com-ch10-ket",
+   "goc": "ch10.ket",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thêm Đảo Kỳ Quan và cả nhóm ở giữa!"
+  },
+  {
+   "id": "com-ch10-t6-c1",
+   "goc": "ch10.t6.c1",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mười nơi, và cả nhóm ở giữa!"
+  },
+  {
+   "id": "com-ch10-t6-c2",
+   "goc": "ch10.t6.c2",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đèn sao của đêm sợ tối."
+  },
+  {
+   "id": "com-ch10-t6-c3",
+   "goc": "ch10.t6.c3",
+   "scene": "s6",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Quà của Robot Bin đó!"
+  },
+  {
+   "id": "com-ch10-t6-c4",
+   "goc": "ch10.t6.c4",
+   "scene": "s6",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hu hú… chúc Cốm ngủ ngon."
+  },
+  {
+   "id": "com-ch10-t6-c5",
+   "goc": "ch10.t6.c5",
+   "scene": "s6",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mai con đọc tiếp nhé."
+  }
+ ]
+}

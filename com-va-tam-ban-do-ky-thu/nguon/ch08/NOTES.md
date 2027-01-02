@@ -1,0 +1,11 @@
+# Chương 8 · Đường hầm dưới biển
+- Bối cảnh: bờ biển cao 3,2 m có tháp vỏ ốc, trạm mái vỏ đậu, miệng hầm hình sóng (a, x −15) · hầm kính dốc xuống đáy biển (b, x 0) · hầm lên gần mặt nước (x 9) và Vòm Ngắm giữa san hô đỏ (c, x 14).
+- Một thế giới liền: mặt nước thật ở y 3,05, đáy khu b là 0, sàn khu c là 0,7. Công thức dốc ở `src/hinh.py`, chép lại đầu `chapter-script.js`: sửa một nơi thì sửa cả hai (cả chỗ bảy con cá `CA`).
+- `world.py`: lớp `Wd` tự nâng mọi món khu a lên 3,2 m; `giam` rút bớt tam giác để nhẹ; mặt nước chia ba mảnh, chừa lòng hầm cho khô.
+- Trò: chạm ba lô tìm đèn sao (s1b9) · kéo đèn sáng dần (s2b6) · rọi đèn tìm sứa, bạch tuộc, cá ngựa (s2b7) · đếm bảy cá (s3b2) · chạm mang cá (s3b5) · kéo rùa lên mặt nước (s4b4) · vuốt gọi đàn cá (s5b2) · đố vui.
+- `calls.song` làm mọi chuyển động: rong, cá, mang, vây rùa, sứa, hải âu, bong bóng, mặt nước nhìn từ dưới, xe nghiêng theo dốc. Bong bóng, hơi thở, quầng đèn là chấm mềm vẽ riêng, không dùng đĩa tròn của phần chung.
+- Ánh sáng riêng: `toi` (đoạn tối, mặt vẫn rõ), `amap` (đèn sao), `biensau` chỉnh lại.
+- Phần chung: nhảy trang giữa lúc đèn đang đổi (`relight`) thì cảnh mới giữ nhầm ánh sáng cũ; chương này tự bỏ lần đổi dở ở đầu `song`.
+- Ảnh bìa: chụp câu s3b7, không phải khung trang 1. Chụp lại: `node ch08/src/anh-bia.mjs && bpy311 tools/poster.py 08` (đừng chạy `tools/qa/poster.mjs 08`).
+- Số đo: world 1724 KB đã nướng, lệnh vẽ cao nhất 125, 26 đường đi sạch, pairs, poke, nho, runs, quay, xuyen đều 0, bảng màu năm cảnh ok, 16/16 câu chạm.
+- Chỗ chưa ưng: lúc máy lướt từ bờ xuống hầm, vách sóng xanh che kín khung chừng nửa giây; ba khung bị nhắc màu là cảnh rọi đèn (tối) và hai cận cảnh ít lớp (cá to, rùa ló đầu).

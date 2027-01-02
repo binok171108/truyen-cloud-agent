@@ -1,0 +1,6 @@
+// Ảnh bìa: cả nhóm và Bác Cú chụp chung trước kim tự tháp (câu s5b11). Chạy: LD_LIBRARY_PATH=/tmp NODE_PATH=/opt/node-tools/node_modules node ch10/src/anh-bia.mjs && bpy311 tools/poster.py 10
+import { open } from '/home/user/book/tools/qa/lib.mjs'; const { p, snap, errs, close } = await open('10', { w: 960, h: 520 });
+await p.addStyleTag({ content: '.subtitle-dock,.kb-home,.kb-voice,#mode-badge,#perf-pill,.action-zone,.kb-cham-dot{display:none!important}' });
+await p.evaluate(() => window.__story.goToScene(4, { instant: true, targetBeat: 10 })); await p.waitForTimeout(2600);
+await p.evaluate(() => { const w = window.__story.world, r = (...c) => w.run(c); r('enter', 'baccu', [1.52, -.5], [.3, 3.2]); for (const [id, t] of Object.entries({ baccu: 'wave', com: 'wave', khoai: 'wave', ti: 'wave', bin: 'wave' })) r('pose', id, t, [-.2, 3.4]); for (const id of ['ot', 'lichnho', 'en', 'dau', 'ngo']) r('pose', id, 'idle', [-.2, 3.4]); r('hold', 'ngo', 'khunglong'); r('drop', 'baccu'); r('hide', 'long3'); r('fly', 'sao', [.62, 1.50, -1.0], [0, 3], 3); w.camera.focus({ target: [-.20, .90, -.9], yaw: 0, pitch: 5, dist: 3.72, fov: 40, up: -.02 }); });
+await p.waitForTimeout(2600); await snap('/tmp/poster-10.jpg'); console.log(errs.length ? 'ERR' : 'ok'); await close();

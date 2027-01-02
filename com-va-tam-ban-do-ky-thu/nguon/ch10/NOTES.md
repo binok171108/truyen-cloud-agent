@@ -1,0 +1,10 @@
+# Chương 10 · Bác Cú và bức vẽ cuối cùng
+- Bối cảnh: Bến Kỳ Quan có cổng mặt trời, Thuyền Cầu Vồng, tháp bia, lều sọc, đảo kim tự tháp xa (a, x −14) · sân lát khảm, bệ xếp kim tự tháp trước hàng cột hoa sen, mèo đá, lều vẽ có giá vẽ và dây tranh (b, x 0) · phòng gác của Cốm ban đêm, gọi `phong_com` của chương 1, ánh đèn riêng `demam` (c, x 14).
+- Trò: kéo hai khối lên xe (s1b6) · kéo bốn khối to (s3b2) · kéo ba khối (s3b3) · chạm cho Bin xếp hai khối (s3b4) · kéo khối bé từ tay Ớt lên đỉnh (s3b5) · ghép lông vào cánh (s4b3) · vuốt bút chì vẽ cả nhóm (s5b8) · kẹp lông vào sách (s6b8) · đố vui.
+- Mười khối đá nằm trong bảng `K` ở `chapter-script.js`: chỗ đổ ở bến, chỗ trên xe kéo, chỗ chờ, chỗ trên kim tự tháp. Xe của Đậu kéo cả tám khối từ bến sang sân, Bin và Ớt ôm hai khối còn lại. Mỗi cảnh đặt lại chỗ bằng `['call','khinhay',…]` (chỉ chạy khi nhảy trang).
+- Tranh cả nhóm là ảnh chụp chính các bạn rồi chuyển thành nét chì: `node ch10/src/chup-nhom.mjs && python3 ch10/src/tranh.py nhom`. Hai lớp: `nhom1.webp` hiện dần ở s5b8, `nhom2.webp` có thêm Bác Cú ở s5b11. Sáu tranh treo ở lều vẽ: `python3 ch10/src/tranh.py`, lấy từ ảnh bìa chương 2, 3, 4, 6, 7, 8; đổi ảnh bìa các chương đó thì chạy lại.
+- Cánh Bác Cú: mẫu chung không có lông cánh, nên lông xòe là đạo cụ gắn vào tay (`canhdu`, `canhthieu`), hiện khi bác dang cánh. Kính tròn cũng là đạo cụ gắn lên mặt để khớp với bóng chim đeo kính ở các chương trước.
+- Cốm có chiếc lông để kẹp sách (s6b8) vì Bác Cú tặng ở s5b11, s5b12.
+- Ảnh bìa: cả nhóm và Bác Cú trước kim tự tháp, không phải khung đầu. Chụp lại: `LD_LIBRARY_PATH=/tmp NODE_PATH=/opt/node-tools/node_modules node ch10/src/anh-bia.mjs && bpy311 tools/poster.py 10` (đừng chạy `tools/qa/poster.mjs 10`).
+- `poke` báo `chan/phong in com` ở s6b10 tới s6b12: Cốm nằm ngủ trong chăn, cố ý, giống chương 1. `trinh-bay` nhắc s5b9 cách 0,66 m: cận cảnh bức vẽ, cố ý.
+- Chỗ chưa ưng: khung bức vẽ (s5b8, s5b9) sáng và ít lớp nên `mau.py` nhắc; ở s4b11 chỉ thấy nửa mặt Bác Cú vì phải chừa chỗ cho tranh treo.

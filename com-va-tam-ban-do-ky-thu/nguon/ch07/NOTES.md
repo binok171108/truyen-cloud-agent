@@ -1,0 +1,11 @@
+# Chương 7 · Bay lên trang trại
+- Bối cảnh: vườn khinh khí cầu, lều sọc, ống gió (a, x −13); làng đồ chơi trong thung lũng giữa a và b (x −18…3, z −12…−30, nhà cao chừng 0,8 m) để nhìn từ trên trời; trang trại chuồng đỏ, tháp ủ cỏ, vũng bùn, ghế ủng (b, x 0); ba hàng ruộng bậc, bù nhìn, cối xay gió (c, x 12,5). Cây thông và tán tròn nhạt, núi tuyết.
+- Trò: kéo cho bóng phồng (s1b4) · kéo hạ bóng (s2b9) · vuốt tung khăn (s3b4) · chạm lật lá hàng Bắc, hàng giữa (s4b4, s4b5) · vuốt tán lá cuối (s4b7) · chạm từng đôi ủng (s6b2) · gõ nhịp nhảy vũng bùn (s6b3) · đố vui.
+- Vải bóng bảy màu dựng bằng mã trong `chapter-script.js` (`taoVai`, `nan(k)`): k 0 là nằm bẹp trên cỏ, 1 là căng tròn. Chỗ đứng của bóng do vòng chạy `song` giữ (biến `G.p`), nên di chuyển bóng thì gọi `['call','bay',[x,y,z],ms]`, đừng dùng `xe` hay `put`: `xe` xoay đầu theo đường bay. Đầu mỗi cảnh đặt trạng thái bằng `['call','dat',{…}]`.
+- Mây là tấm vẽ tay mờ rìa luôn quay về máy quay (`MAY`), mỗi cụm một lệnh vẽ. Chỉ Ba cầm tay vặn bếp lửa; các bé đứng trong giỏ, thành giỏ cao ngang ngực.
+- Én không xỏ ủng, đứng ngoài vũng bùn. Trong giỏ Ớt nấp dưới khăn, đuôi vắt ra ngoài từ trang 1.
+- Ảnh bìa: khung đầu chương bóng còn bẹp nên chụp s1b7, máy quay riêng: `LD_LIBRARY_PATH=/tmp NODE_PATH=/opt/node-tools/node_modules node ch07/src/bia.mjs && bpy311 tools/poster.py 07` (đừng chạy `poster.mjs`, sẽ đè bằng khung đầu).
+- `trinh-bay` nhắc năm khung rộng, nghiêng hơn chuẩn (s1b4, s2, s2b6, s2b9, s5): cố ý, để thấy trọn bóng, làng và ba hàng ruộng.
+- Số đo: world 1717 KB đã nướng, lệnh vẽ cao nhất 124, bảng màu đạt (2/49 ảnh nhắc), 59 đường đi sạch, pairs/poke/runs/nho/quay/xuyen đều 0, đủ 23 câu chạm.
+- Chỗ chưa ưng: ở khung s2b9 lúc mới kéo, nhóm trong giỏ còn nhỏ (Ba chừng một phần năm khung) để chừa chỗ thấy mặt đất; Cốm mặc váy dài nên ủng vàng chỉ ló mũi.
+- Trong giỏ đừng cho Cốm làm dáng `gasp`: tay phải chạm dây giỏ.

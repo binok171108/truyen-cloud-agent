@@ -1,0 +1,157 @@
+{
+ "ch01": {
+  "so": 1,
+  "ten": "Tấm bản đồ trắng",
+  "noi": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch02": {
+  "so": 2,
+  "ten": "Chiếc thìa biến mất",
+  "noi": [
+   "Cổng nhà Gabby",
+   "Bếp nhà Gabby",
+   "Sảnh nhà Gabby",
+   "Sau tấm rèm sảnh",
+   "Bếp nhà Gabby",
+   "Bàn tiệc trong bếp"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch03": {
+  "so": 3,
+  "ten": "Mơ sợ bóng tối",
+  "noi": [
+   "Phòng Pillow Cat",
+   "Phòng thủ công",
+   "Phòng Pillow Cat",
+   "Phòng Pillow Cat (DJ Catnip từ Phòng nhạc ghé sang)",
+   "Phòng Pillow Cat"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch04": {
+  "so": 4,
+  "ten": "Đậu và con dốc lớn",
+  "noi": [
+   "Đường đua mới",
+   "Bãi tập cạnh đường đua",
+   "Vạch xuất phát",
+   "Đỉnh con dốc lớn",
+   "Vạch đích"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch05": {
+  "so": 5,
+  "ten": "Chong chóng mắc trên cây",
+  "noi": [
+   "Phố Doraemon",
+   "Cây cao cạnh sân trường",
+   "Dưới gốc cây",
+   "Sân trường",
+   "Sân trường"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch06": {
+  "so": 6,
+  "ten": "Bát mì của Bác Tanaka",
+  "noi": [
+   "Phòng Cốm",
+   "Quán ramen của Bác Tanaka",
+   "Quầy mì",
+   "Bếp quán ramen",
+   "Quầy mì"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch07": {
+  "so": 7,
+  "ten": "Bay lên trang trại",
+  "noi": [
+   "Vườn khinh khí cầu",
+   "Trên mây",
+   "Trang trại Peppa",
+   "Ba hàng ruộng",
+   "Hàng ruộng phía Nam",
+   "Vũng bùn"
+  ],
+  "dung": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ch08": {
+  "so": 8,
+  "ten": "Đường hầm dưới biển",
+  "noi": [
+   "Trạm Carlita, chân Tháp Xoắn",
+   "Đường hầm tối",
+   "Hầm kính, đoạn có cá",
+   "Hầm kính, gần mặt nước",
+   "Vòm Ngắm"
+  ],
+  "dung": [
+   0,
+   0,
+   0
+  ]
+ },
+ "ch09": {
+  "so": 9,
+  "ten": "Robot Bin bị lạc lệnh",
+  "noi": [
+   "Bến Cảng",
+   "Trên Thuyền Cầu Vồng",
+   "Xưởng Tí Hon trên Đảo Khởi Đầu",
+   "Xưởng Tí Hon, bảng lệnh",
+   "Mũi Hải Đăng"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "ch10": {
+  "so": 10,
+  "ten": "Bác Cú và bức vẽ cuối cùng",
+  "noi": [
+   "Bến Kỳ Quan",
+   "Bến Kỳ Quan",
+   "Bàn Lắp Ráp",
+   "Chân kim tự tháp",
+   "Bức vẽ ở giữa bản đồ",
+   "Phòng Cốm buổi tối"
+  ],
+  "dung": [
+   0,
+   0,
+   0
+  ]
+ }
+}

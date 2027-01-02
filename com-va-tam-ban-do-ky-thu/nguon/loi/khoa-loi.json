@@ -1,0 +1,7752 @@
+[
+{
+"ma": "ch01.t1.l1",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Sáng Chủ nhật. Nắng tràn qua rèm cửa.",
+"bam": "10557ac1dd5a694f",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l2",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cộc, cộc, cộc! Ai gõ cửa sổ thế nhỉ?",
+"bam": "296bd7ae83ad294d",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l3",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cốm ơi, dậy đi! Tớ có quà này!",
+"bam": "d465b36426fb3683",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l4",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sao Ước! Quà gì thế, cho tớ xem với!",
+"bam": "17ea458184c23a0e",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l5",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Một bác bạn già nhờ tớ mang đến.",
+"bam": "98fb08978c396b15",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l6",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bác nào thế?",
+"bam": "c69c17e52089276c",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.l7",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bí mật! Bác dặn tớ không được kể.",
+"bam": "098d9689753ebe56",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.c1",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Giường êm quá, tớ muốn nhảy lên!",
+"bam": "21b4ea0a87eb8645",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.c2",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Gấu bông ơi, chào buổi sáng!",
+"bam": "08538f9ac84a6112",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.c3",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bóng bay hồng đung đưa nè!",
+"bam": "908548a5fe72a6ad",
+"coTenHang": false
+},
+{
+"ma": "ch01.t1.c4",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ơ, lông chim của ai nhỉ?",
+"bam": "3f34085567d62981",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l1",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm cởi nơ. Cuộn giấy từ từ trải ra…",
+"bam": "885555e603f57793",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l2",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ơ, bản đồ trắng tinh, chẳng có gì cả!",
+"bam": "171db4fa969146d4",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l3",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Đây là Bản Đồ Kỳ Thú đấy.",
+"bam": "f32a6027365e8080",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l4",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cậu đến đâu giúp bạn, bản đồ vẽ nơi đó.",
+"bam": "915404abb2241967",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l5",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Thật á? Tớ muốn bản đồ kín hết!",
+"bam": "ea192cd5d4681587",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l6",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Nhưng đi đâu trước? Tớ chưa biết đường.",
+"bam": "87c88b7f7f20096c",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.l7",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Hỏi ba cậu thử xem!",
+"bam": "7395e0f8323a11e3",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.c1",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Gấu bông cũng muốn đi cùng!",
+"bam": "8a7ce3cdeacb8f69",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.c2",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bóng bay tím bay lơ lửng!",
+"bam": "839d91b0f2af3d44",
+"coTenHang": false
+},
+{
+"ma": "ch01.t2.c3",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sách của tớ toàn truyện hay!",
+"bam": "ac167065858aaab3",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l1",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm ôm bản đồ, chạy ào xuống bếp.",
+"bam": "0b741e73c3871146",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l2",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ba ơi, đường nào tới nhà các bạn ạ?",
+"bam": "95b5c247f3f2f73a",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l3",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Con xem chiếc la bàn của ba này.",
+"bam": "838c19e37a5922ad",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l4",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Kim đỏ luôn chỉ hướng Bắc.",
+"bam": "cc4bb02765120b0f",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l5",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Bắc ở trên, Nam ở dưới.",
+"bam": "dd7fe8429e8e42c7",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l6",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Đông bên phải, Tây bên trái.",
+"bam": "6d71265890726052",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l7",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Nhà Gabby ở hướng Đông đấy.",
+"bam": "3defe9b639d5ece0",
+"coTenHang": true
+},
+{
+"ma": "ch01.t3.l8",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Hướng Đông! Con đi ngay đây!",
+"bam": "fcb87d910b39802b",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.l9",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Vèo! Cốm chạy vụt ra cửa, quên chào mẹ.",
+"bam": "3431dcec058614a6",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.c1",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Ấm nóng đấy, con đừng chạm nhé!",
+"bam": "6610a2ed9acf306d",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.c2",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một, hai, ba quả ngon!",
+"bam": "15e661cf4f54125c",
+"coTenHang": false
+},
+{
+"ma": "ch01.t3.c3",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Tủ lạnh có sữa cho con đấy.",
+"bam": "40abd6c8bb96df32",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l1",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ra tới cổng, Cốm nghe tiếng mẹ gọi.",
+"bam": "737fc7425a4c3125",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l2",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Cốm ơi, con đi đâu thế?",
+"bam": "48bd3ebeb604a07f",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l3",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Ơ, cậu chưa báo mẹ à?",
+"bam": "66865d79e9e3dd63",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l4",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ôi, con quên mất! Con xin lỗi mẹ.",
+"bam": "7706a46b365153fd",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l5",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Con sang nhà Gabby chơi, được không mẹ?",
+"bam": "59104aa91002a597",
+"coTenHang": true
+},
+{
+"ma": "ch01.t4.l6",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Được con. Đi đâu cũng nhớ báo mẹ nhé.",
+"bam": "7abbccb248bc45d7",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l7",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dạ, con nhớ rồi ạ!",
+"bam": "e89d6c17dd01e3b1",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l8",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Mẹ ôm Cốm thật chặt, rồi vẫy tay chào.",
+"bam": "b806390b3235eeb8",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l9",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bỗng tấm bản đồ sáng lên lấp lánh!",
+"bam": "522d2ecbdaab6918",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l10",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nét mực tự vẽ ngôi nhà nhỏ của Cốm.",
+"bam": "9ae9d4a4c29b9bb3",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l11",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Nơi đầu tiên là nhà cậu đó!",
+"bam": "5a3649b97c3994c4",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.l12",
+"chuong": "ch01",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đi thôi! Sang nhà Gabby nào!",
+"bam": "47fdf3ef2bcae68f",
+"coTenHang": true
+},
+{
+"ma": "ch01.t4.c1",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Nhà mình đây, đi nhớ về nhé!",
+"bam": "bd8acbf2aa71b165",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.c2",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cây xanh rì rào trong gió!",
+"bam": "313dd3844fe254ed",
+"coTenHang": false
+},
+{
+"ma": "ch01.t4.c3",
+"chuong": "ch01",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Lá cây xào xạc, nghe vui tai!",
+"bam": "a77e18df5e549459",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.cauHoi",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Trước khi đi chơi, Cốm cần làm gì?",
+"bam": "c4162edfa8f90a58",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.goiY",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Mẹ dặn Cốm điều gì nhỉ?",
+"bam": "6d973c28e90e5d26",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.khen",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Đi đâu cũng báo mẹ.",
+"bam": "6fa5579f18454b73",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.lc1",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Báo cho ba mẹ biết",
+"bam": "cfe51a1816b75977",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.lc2",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Chạy đi thật nhanh",
+"bam": "a0c5304050ba3ec0",
+"coTenHang": false
+},
+{
+"ma": "ch01.q1.lc3",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đợi trời tối",
+"bam": "5a5bd472e816a82f",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.cauHoi",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Kim đỏ của la bàn chỉ hướng nào?",
+"bam": "77aea3f068578d7e",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.goiY",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ba bảo kim đỏ luôn chỉ hướng gì?",
+"bam": "9699d9a0e9ac56a6",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.khen",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Kim đỏ chỉ hướng Bắc.",
+"bam": "b64c944d06c00b97",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.lc1",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bắc",
+"bam": "af102f67d27b47c9",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.lc2",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nam",
+"bam": "4533affa8a58ea85",
+"coTenHang": false
+},
+{
+"ma": "ch01.q2.lc3",
+"chuong": "ch01",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đông",
+"bam": "7bbd43d8a09aaec0",
+"coTenHang": false
+},
+{
+"ma": "ch01.ket",
+"chuong": "ch01",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Nơi đầu tiên trên bản đồ: Nhà Cốm!",
+"bam": "3c31d00d92e7e70e",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm đi theo hướng Đông, đúng như Ba chỉ.",
+"bam": "7c36b581ce74d1fd",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Kim đỏ chỉ Bắc. Vậy Đông ở bên phải!",
+"bam": "3a9078119c9b77e6",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Kìa! Ngôi nhà có mái tai mèo hiện ra.",
+"bam": "9b75e29925bf164e",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cốm ơi! Vào đây, vào đây!",
+"bam": "65be1713eca15470",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Chào Gabby! Tớ đến chơi nè!",
+"bam": "b43ee2a885d9ce62",
+"coTenHang": true
+},
+{
+"ma": "ch02.t1.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cakey đang làm bánh mời cả nhà đấy.",
+"bam": "69cd72e68369d091",
+"coTenHang": true
+},
+{
+"ma": "ch02.t1.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bánh á? Tớ thích bánh nhất!",
+"bam": "a41045a4c15c89b3",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đi thôi! Vào bếp nào!",
+"bam": "936e71429c5ff623",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "La bàn của Ba dẫn tớ tới đây.",
+"bam": "e684dc91c2c53f32",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Nhà tớ có tai mèo đó!",
+"bam": "623f470ee08eb5be",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Leng keng! Leng keng!",
+"bam": "18cfb5cd390c08a4",
+"coTenHang": false
+},
+{
+"ma": "ch02.t1.c4",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cổng nhà tớ mở rồi nè!",
+"bam": "24d65d22953b3257",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Trong bếp thơm phức mùi bánh nướng.",
+"bam": "15dbe3a9169dc8c7",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Ôi không! Chiếc thìa vàng đâu mất rồi?",
+"bam": "2022e3acf81f8908",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Thiếu thìa, tớ không phết kem được.",
+"bam": "ea3525031bbf9a2c",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cakey đừng lo. Tụi mình tìm giúp nhé!",
+"bam": "0bd7c04719eafc76",
+"coTenHang": true
+},
+{
+"ma": "ch02.t2.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Lúc nãy thìa còn trong ngăn kéo mà.",
+"bam": "f13c347684eb50f7",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ngăn kéo trống trơn. Chỉ còn vệt kem nhỏ.",
+"bam": "78d4a4cbaa1fa95c",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Hình như có ai liếm kem rồi!",
+"bam": "e95517919f302de2",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Phải tìm Pandy! Bạn ấy giỏi làm thám tử.",
+"bam": "95d55f0e15079ff2",
+"coTenHang": true
+},
+{
+"ma": "ch02.t2.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Bánh sắp nguội rồi, nhanh lên nào!",
+"bam": "8ee12f5f77289bab",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Lò còn nóng, đừng chạm nhé!",
+"bam": "b8fa6fd5ef7fa760",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Kem dâu còn dính đây này!",
+"bam": "60ca39bbfef0977d",
+"coTenHang": false
+},
+{
+"ma": "ch02.t2.c4",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ô cửa sổ cao loé sáng một cái.",
+"bam": "4c5327ab103fdb92",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Pandy đeo kính lúp, bước ra sảnh.",
+"bam": "4dda84d3023f02c0",
+"coTenHang": true
+},
+{
+"ma": "ch02.t3.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Thám tử Pandy đây! Có vụ gì nào?",
+"bam": "ef97e6392b0ef1e1",
+"coTenHang": true
+},
+{
+"ma": "ch02.t3.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Chiếc thìa vàng của Cakey bị mất!",
+"bam": "5dc86236771cc247",
+"coTenHang": true
+},
+{
+"ma": "ch02.t3.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Để tớ soi thử xem nào.",
+"bam": "821d04af82d19db2",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Dưới kính lúp, hiện ra những dấu chân nhỏ.",
+"bam": "f12f537d94995941",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Dấu chân dính kem! Nó đi về phía rèm.",
+"bam": "bb18630b4253335f",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Bé xíu, có móng, lại có vệt đuôi…",
+"bam": "74aba0f55e60a517",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình đếm nhé: một, hai, ba, bốn, năm!",
+"bam": "73216e2477522fbe",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.l9",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ba bạn rón rén đi theo dấu chân.",
+"bam": "6c1978fcf5c79129",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một, hai, ba, bốn, năm dấu chân!",
+"bam": "ab70e105f8b8bc7c",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Kính lúp làm vật nhỏ trông to hơn.",
+"bam": "b9bce8c67d01de52",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Suỵt! Thám tử đang làm việc.",
+"bam": "381a3abf5307ba4c",
+"coTenHang": false
+},
+{
+"ma": "ch02.t3.c4",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Ghế này có tai mèo đó!",
+"bam": "e62a85c1bfcfd42d",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Sau tấm rèm có tiếng chóp chép, chóp chép.",
+"bam": "3ef5a8591fd8f53a",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ai ở trong đó thế? Bọn tớ mở nhé!",
+"bam": "aa836bacc9e480e4",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Rèm kéo ra. CatRat đang ôm chiếc thìa vàng!",
+"bam": "e19fd36c33d93fb0",
+"coTenHang": true
+},
+{
+"ma": "ch02.t4.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Không phải tớ đâu nhé!",
+"bam": "e4f0520381c53ee1",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Mép cậu còn dính kem kìa.",
+"bam": "d23f4eb20dca17c6",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Ơ… tớ chỉ mượn múc chút kem thôi.",
+"bam": "a9056ab1c8144cee",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cakey đang tìm thìa khắp nơi đấy.",
+"bam": "856581a32b8a73b8",
+"coTenHang": true
+},
+{
+"ma": "ch02.t4.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "CatRat ơi, cậu trả thìa cho Cakey nhé?",
+"bam": "113a279ab1415e45",
+"coTenHang": true
+},
+{
+"ma": "ch02.t4.l9",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Ừ… nhưng tớ ngại lắm.",
+"bam": "3c8c626be538cd28",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.l10",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Tớ đi cùng cậu. Mình nói lời xin lỗi nhé.",
+"bam": "8a228b5be3837616",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Kem dâu ngon lắm đó!",
+"bam": "038e2929161337ab",
+"coTenHang": false
+},
+{
+"ma": "ch02.t4.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Thìa vàng của Cakey đây rồi!",
+"bam": "cf29795201e06542",
+"coTenHang": true
+},
+{
+"ma": "ch02.t4.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Hết sạch kem rồi, hi hi.",
+"bam": "9e3c9799bae03c99",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "CatRat cúi đầu, hai tay đưa chiếc thìa.",
+"bam": "492a638472930da5",
+"coTenHang": true
+},
+{
+"ma": "ch02.t5.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Cakey ơi, tớ xin lỗi. Tớ lấy mà không hỏi.",
+"bam": "82c470925129c020",
+"coTenHang": true
+},
+{
+"ma": "ch02.t5.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Cảm ơn cậu đã trả lại.",
+"bam": "49587d71fce7160f",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Lần sau muốn mượn, cậu hỏi tớ nhé.",
+"bam": "eb0808be64a12b71",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ hứa! Lần sau tớ sẽ hỏi trước.",
+"bam": "da82fe13de9ccbaf",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cakey cầm thìa vàng, phết kem thật nhanh.",
+"bam": "666839f9df08e8b0",
+"coTenHang": true
+},
+{
+"ma": "ch02.t5.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Bánh dâu kem xong rồi! Ra bàn tiệc nào!",
+"bam": "78d06b863a02a9b8",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Hỏi lễ phép thì ai cũng vui hơn.",
+"bam": "ebea436c3bc9a7c9",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Thìa vàng phết kem mịn nhất!",
+"bam": "50615052156e6f12",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Phết kem đều tay nhé!",
+"bam": "c4240f40cea6c3bc",
+"coTenHang": false
+},
+{
+"ma": "ch02.t5.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Xin lỗi xong, tớ thấy nhẹ cả người!",
+"bam": "5cc0a8026ce277bc",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l1",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Chiếc bánh được cắt thành tám miếng.",
+"bam": "205480f94334d4b7",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l2",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Có bốn bạn ăn. Chia sao cho đều nhỉ?",
+"bam": "329ddec37107f2f7",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l3",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mỗi bạn một miếng, rồi thêm một miếng nữa!",
+"bam": "53b15e5b46649c6f",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l4",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Vậy mỗi bạn được hai miếng!",
+"bam": "aeba7adfb7ac1c96",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l5",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Tám miếng chia bốn bạn, mỗi bạn hai miếng.",
+"bam": "030ade23e4f53c55",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l6",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Đều nhau hết! Không ai bị thiếu.",
+"bam": "1fa984b0ff85e35b",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l7",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Còn tớ? Tớ chỉ cần một vụn bánh thôi!",
+"bam": "a6c95e4706da16eb",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l8",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cả nhà cùng ăn, cười vang cả bếp.",
+"bam": "513b6b7a1cad5c73",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l9",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tấm bản đồ lại sáng lên lấp lánh!",
+"bam": "1997b4e8d31defa8",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l10",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nét mực vẽ ngôi nhà có tai mèo.",
+"bam": "05430e70ff4ab89e",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.l11",
+"chuong": "ch02",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Nhà Gabby lên bản đồ rồi!",
+"bam": "ff968754136781f3",
+"coTenHang": true
+},
+{
+"ma": "ch02.t6.c1",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một, hai, ba… tám miếng bánh!",
+"bam": "8b9fc044ec74df36",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.c2",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Lông này không phải của tớ đâu nhé!",
+"bam": "0d3a9d587ff1d64b",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.c3",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai vòng kính tròn loé sáng rồi biến mất.",
+"bam": "63700fad88ad3c40",
+"coTenHang": false
+},
+{
+"ma": "ch02.t6.c4",
+"chuong": "ch02",
+"loai": "cham",
+"vai": "cakey",
+"ten": "Cakey",
+"chu": "Bánh ngon là nhờ thìa vàng đó!",
+"bam": "bb15adeb169b9c7a",
+"coTenHang": false
+},
+{
+"ma": "ch02.q1.cauHoi",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Muốn mượn đồ của bạn, mình cần làm gì?",
+"bam": "2adeb68b6a8a1e36",
+"coTenHang": false
+},
+{
+"ma": "ch02.q1.goiY",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cakey dặn CatRat lần sau phải làm gì?",
+"bam": "30d8d80a3737b047",
+"coTenHang": true
+},
+{
+"ma": "ch02.q1.khen",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Muốn mượn thì hỏi trước.",
+"bam": "128d0b8520156593",
+"coTenHang": false
+},
+{
+"ma": "ch02.q1.lc1",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hỏi bạn trước",
+"bam": "100fb21253703052",
+"coTenHang": false
+},
+{
+"ma": "ch02.q1.lc2",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Lấy luôn",
+"bam": "e1284fe6ffeb0c61",
+"coTenHang": false
+},
+{
+"ma": "ch02.q1.lc3",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giấu đi",
+"bam": "e4c9538c3f414788",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.cauHoi",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Tám miếng bánh chia đều bốn bạn. Mỗi bạn mấy miếng?",
+"bam": "82d3b645a9220d9f",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.goiY",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Mỗi bạn lấy một miếng, rồi thêm một lượt nữa.",
+"bam": "e36842992063d29c",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.khen",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Mỗi bạn hai miếng.",
+"bam": "32816fba25420ce8",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.lc1",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hai miếng",
+"bam": "f1f07bf7fb91cd7c",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.lc2",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bốn miếng",
+"bam": "517aefb8db008284",
+"coTenHang": false
+},
+{
+"ma": "ch02.q2.lc3",
+"chuong": "ch02",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Một miếng",
+"bam": "e8c9f12b5f3faeec",
+"coTenHang": false
+},
+{
+"ma": "ch02.ket",
+"chuong": "ch02",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Nhà Gabby!",
+"bam": "96e50ad079c26a74",
+"coTenHang": true
+},
+{
+"ma": "ch03.t1.l1",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tối thứ Bảy, Cốm được mẹ cho ngủ lại.",
+"bam": "f6dd619a1a29ca03",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l2",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Phòng Pillow Cat tối om, chỉ có ánh trăng.",
+"bam": "0d0bc0902e5e5838",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l3",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Oáp… tớ buồn ngủ, mà không dám nhắm mắt.",
+"bam": "d6db088a2f96ffab",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l4",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sao thế, Pillow Cat?",
+"bam": "d8c58db2fefefb66",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l5",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Phòng tối quá. Tớ sợ lắm.",
+"bam": "01c78c65069c337f",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l6",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bỗng ngoài cửa sổ hiện hai con mắt tròn!",
+"bam": "6893fde383b934be",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l7",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Á! Có ai nhìn tớ kìa!",
+"bam": "13da8666fbcf2c4d",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l8",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Đừng sợ, đừng sợ! Có tụi tớ ở đây.",
+"bam": "513895bdee761b59",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.l9",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Tớ ở cạnh cậu. Mình nghĩ cách nhé.",
+"bam": "f6f793ef191a36a1",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.c1",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cakey gửi bánh ngủ ngon cho cậu nè!",
+"bam": "4475025f753b6a07",
+"coTenHang": true
+},
+{
+"ma": "ch03.t1.c2",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Đèn ngủ bé xíu, sáng yếu quá.",
+"bam": "7aedbbaae2a78558",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.c3",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai con mắt tròn chớp chớp.",
+"bam": "a1db91339cfe79cc",
+"coTenHang": false
+},
+{
+"ma": "ch03.t1.c4",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Oáp… buồn ngủ quá…",
+"bam": "dbce7d00bb996fe9",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l1",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cả nhóm sang phòng thủ công tìm Baby Box.",
+"bam": "417779541fabd8b9",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l2",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Muốn hết sợ tối hả? Mình gấp đèn sao nhé!",
+"bam": "293894e6da2930a2",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l3",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Gấp sao bằng giấy á? Tớ muốn thử!",
+"bam": "c5caa7cbfa288e3f",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l4",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Gấp đôi tờ giấy, miết thật phẳng nào.",
+"bam": "bf04d2ea31429c64",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l5",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Gấp tiếp năm cánh, rồi mở nhẹ ra.",
+"bam": "4e1248f1d2c0e75d",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l6",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Một ngôi sao giấy vàng nở bung ra!",
+"bam": "eae73e0b6383f8d7",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l7",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Đẹp quá! Nhưng ngôi sao này đâu có sáng.",
+"bam": "2b1815409964ca05",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l8",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Đặt sao trước đèn ngủ, sẽ thấy điều thú vị!",
+"bam": "144c9ecb7a0dbf43",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.l9",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình mang ngôi sao về phòng nhé!",
+"bam": "3234cdc8b2bb3b14",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.c1",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Gấp đôi, miết phẳng, rồi gấp tiếp.",
+"bam": "c6e2a9939d989930",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.c2",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Gấp giấy cần kiên nhẫn đó!",
+"bam": "1321ea5053542f45",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.c3",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ngôi sao có năm cánh!",
+"bam": "021097ddd6e81d6a",
+"coTenHang": false
+},
+{
+"ma": "ch03.t2.c4",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ơ, lông chim ở bàn gấp giấy?",
+"bam": "ec1c80f85d1d0e58",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l1",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Kitty Fairy bay vào, đôi cánh lấp lánh.",
+"bam": "044209f982623d0e",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l2",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Tớ rắc hạt sáng cho đèn ngủ nhé!",
+"bam": "7fd14915318a045b",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l3",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đèn ngủ sáng hơn, ấm như nắng chiều.",
+"bam": "a4bb1339e94a7480",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l4",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Nhưng hai con mắt kia vẫn còn đó…",
+"bam": "cd276c47acb24dc7",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l5",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "À, bạn ấy không đáng sợ đâu.",
+"bam": "1ec06615e2f6f6b4",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l6",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Bạn ấy thức đêm canh cho mình đó.",
+"bam": "920a4f7c60897913",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l7",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Canh cho mình á? Bạn ấy là ai thế?",
+"bam": "2eeb0b0a40455168",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l8",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bí mật! Rồi cậu sẽ biết.",
+"bam": "b8f441282c5a3d4d",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.l9",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai con mắt tròn chớp chớp, rồi biến mất.",
+"bam": "559e6ed9541c9db8",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.c1",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Hạt sáng bé xíu mà ấm lắm!",
+"bam": "1d89bb61361cb47a",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.c2",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Ánh sáng làm bóng tối lùi lại!",
+"bam": "e5c3153bb81cdd49",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.c3",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Đèn sáng rồi, tớ đỡ sợ hơn.",
+"bam": "6d752b3e17392fcc",
+"coTenHang": false
+},
+{
+"ma": "ch03.t3.c4",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đôi mắt tròn như hai cái kính.",
+"bam": "9cfe74c1fdbc40ec",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l1",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "DJ Catnip ôm cây đàn nhỏ ghé qua.",
+"bam": "3b60ee7e9f986902",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l2",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "catnip",
+"ten": "DJ Catnip",
+"chu": "Ngủ thì phải có bài ru, đúng không nào?",
+"bam": "910780cfc270a013",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l3",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tính tang, tính tang… tiếng đàn thật êm.",
+"bam": "58a3e7a7d87eeacd",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l4",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "catnip",
+"ten": "DJ Catnip",
+"chu": "Đàn nhỏ thôi, cho tai được nghỉ.",
+"bam": "778ff397d6d80a88",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l5",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Oáp… êm quá. Mắt tớ díp lại rồi.",
+"bam": "187ab8c81d38a9e2",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.l6",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Giờ mình đặt ngôi sao trước đèn nhé.",
+"bam": "c115ef0b9cd84277",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.c1",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "catnip",
+"ten": "DJ Catnip",
+"chu": "Phím bên trái trầm, phím bên phải cao.",
+"bam": "f7c2a31a76c3559c",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.c2",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "catnip",
+"ten": "DJ Catnip",
+"chu": "Nhạc êm giúp mình dễ ngủ.",
+"bam": "bc0a99edbc16a6cb",
+"coTenHang": false
+},
+{
+"ma": "ch03.t4.c3",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Nốt nhạc bay lên như bong bóng!",
+"bam": "6820586b61c290d9",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l1",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm đặt ngôi sao giấy trước đèn ngủ.",
+"bam": "eecfdc25c41bfbd0",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l2",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Trên tường hiện ra một bóng sao thật to!",
+"bam": "ff3c81776b0a9643",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l3",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Ôi! Sao lại có bóng ngôi sao?",
+"bam": "8d604f0faa5640cd",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l4",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Ngôi sao chắn ánh đèn, nên sau nó có bóng.",
+"bam": "72ee1f86a2de75cf",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l5",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đưa sao lại gần đèn, bóng to hơn kìa!",
+"bam": "5bcca42d5da6eef2",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l6",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Phòng mình không còn đáng sợ nữa.",
+"bam": "5eb3b23864ddb263",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l7",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Pillow Cat ôm gối, ngủ khò khò.",
+"bam": "339ee3256a41e38f",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l8",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Suỵt! Bạn ấy ngủ rồi.",
+"bam": "a4b5d9583e8fb182",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l9",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tấm bản đồ khẽ sáng, vẽ thêm vầng trăng nhỏ.",
+"bam": "19234595b846bbf1",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l10",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Cốm mang một đèn sao về nhà nhé.",
+"bam": "b821a760bd48f162",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.l11",
+"chuong": "ch03",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cảm ơn Baby Box! Tớ sẽ giữ thật kỹ.",
+"bam": "7e7031e4ea0b2739",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.c1",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "babybox",
+"ten": "Baby Box",
+"chu": "Gần đèn thì bóng to, xa đèn thì bóng nhỏ.",
+"bam": "bf50a1a932e8aaa0",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.c2",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bóng có hình giống vật chắn sáng.",
+"bam": "8c0908f655a79a38",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.c3",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "pillow",
+"ten": "Pillow Cat",
+"chu": "Khò… khò…",
+"bam": "b94ca302a18ab532",
+"coTenHang": false
+},
+{
+"ma": "ch03.t5.c4",
+"chuong": "ch03",
+"loai": "cham",
+"vai": "kitty",
+"ten": "Kitty Fairy",
+"chu": "Không có đèn thì không có bóng đâu.",
+"bam": "ff2390d60b6792c6",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.cauHoi",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì sao trên tường có bóng ngôi sao?",
+"bam": "7e6b57a773738b07",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.goiY",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ngôi sao đứng giữa đèn và bức tường đó.",
+"bam": "d8ccaeffbe104c84",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.khen",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Vật chắn sáng thì có bóng.",
+"bam": "8bf1c63d3664495c",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.lc1",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ngôi sao chắn ánh đèn",
+"bam": "e97f8d9f95271ce6",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.lc2",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì trời mưa",
+"bam": "dc3f4e0efc08524f",
+"coTenHang": false
+},
+{
+"ma": "ch03.q1.lc3",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì Cốm vẽ lên",
+"bam": "26e525a9c11bbfeb",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.cauHoi",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khi bạn sợ, mình nên làm gì?",
+"bam": "803fd62904ac5306",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.goiY",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cốm đã làm gì khi Pillow Cat sợ?",
+"bam": "d828cb04962d7fca",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.khen",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Bạn sợ thì mình ở cạnh.",
+"bam": "ab2ef6376cc493bc",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.lc1",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ở cạnh và giúp bạn",
+"bam": "f15a079fae7175cc",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.lc2",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cười bạn",
+"bam": "c5eab7bbc773716d",
+"coTenHang": false
+},
+{
+"ma": "ch03.q2.lc3",
+"chuong": "ch03",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bỏ đi chỗ khác",
+"bam": "063dc389fdbda943",
+"coTenHang": false
+},
+{
+"ma": "ch03.ket",
+"chuong": "ch03",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Phòng Pillow Cat!",
+"bam": "4946a1ae62c61963",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l1",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Khu tốc độ vừa mở đường đua mới tinh.",
+"bam": "75a72a7dec9d76e6",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l2",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Giữa đường có một con dốc thật lớn.",
+"bam": "97b55e4c57144f19",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l3",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Carlita ơi, chiều nay cậu đua phải không?",
+"bam": "d7f47a6bfd941162",
+"coTenHang": true
+},
+{
+"ma": "ch04.t1.l4",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Ừ… nhưng con dốc kia cao quá.",
+"bam": "a242b7d1879f8433",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l5",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ sợ lao xuống nhanh quá, không dừng được.",
+"bam": "13b14b66a85ab081",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l6",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Hay là… tớ không đua nữa.",
+"bam": "40d99ff04e00ad70",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l7",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đừng bỏ vội! Mình tìm hiểu con dốc đã.",
+"bam": "f2382246673c7d20",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.l8",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Tớ biết chỗ có hai cái dốc gỗ!",
+"bam": "adc76edfc7a8209d",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.c1",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dốc lớn nhất khu tốc độ!",
+"bam": "19c571ecba41ff62",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.c2",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Bíp bíp… tớ hơi run.",
+"bam": "72237f280ce47af6",
+"coTenHang": false
+},
+{
+"ma": "ch04.t1.c3",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cờ caro là vạch đích đó!",
+"bam": "80e2e0c51334ad47",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l1",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm dựng hai dốc gỗ: một thấp, một cao.",
+"bam": "eab79ef8998e0e42",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l2",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình thả hai xe cùng lúc nhé. Một, hai, ba!",
+"bam": "9a8616dd0325e836",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l3",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai chiếc xe đồ chơi lăn xuống dốc.",
+"bam": "cdcc18f4f2054b09",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l4",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Xe ở dốc cao chạy nhanh hơn, xa hơn!",
+"bam": "ccd9351d1518e63f",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l5",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dốc càng cao, xe lăn xuống càng nhanh.",
+"bam": "0e369c7fa8095a85",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l6",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Vậy dốc lớn sẽ làm tớ chạy rất nhanh…",
+"bam": "632f7f9d7437e1e8",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l7",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đúng. Nên cậu cần đi chậm mà chắc.",
+"bam": "efe772d9ae4779f4",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l8",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Phanh nhẹ, nhìn thẳng, giữ chắc tay lái.",
+"bam": "f7448b26adfae070",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.l9",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ… tớ sẽ thử xem.",
+"bam": "94b7834f847e32e9",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.c1",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dốc thấp: xe lăn chậm hơn.",
+"bam": "58095f4de93e6eb3",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.c2",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dốc cao: xe lăn nhanh hơn.",
+"bam": "f71792083f46dd1a",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.c3",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Xe xanh bé xíu, dễ thương ghê.",
+"bam": "0030eef4f39b1b49",
+"coTenHang": false
+},
+{
+"ma": "ch04.t2.c4",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Vèo! Xe đỏ chạy xa quá!",
+"bam": "5ef345f242a27bbb",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l1",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Các xe đua xếp hàng ở vạch xuất phát.",
+"bam": "c6030844d2683249",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l2",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Khán đài đông vui, cờ màu bay phấp phới.",
+"bam": "82fd4833c87efd44",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l3",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cố lên Carlita! Bọn tớ cổ vũ cậu!",
+"bam": "988d60eeed01372c",
+"coTenHang": true
+},
+{
+"ma": "ch04.t3.l4",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Bánh xe tớ run quá…",
+"bam": "7d7112ed4db368e6",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l5",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Hít thật sâu nào. Thở ra từ từ.",
+"bam": "bc76db7b6f490d19",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l6",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Hít vào… thở ra… tớ thấy đỡ hơn rồi.",
+"bam": "716c7984289d45ed",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l7",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đèn đỏ. Đèn vàng. Đèn xanh!",
+"bam": "2b10f5538c0ce7ad",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.l8",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Brừm! Các xe vụt đi. Carlita lăn bánh theo.",
+"bam": "d67b8ca3d67eced1",
+"coTenHang": true
+},
+{
+"ma": "ch04.t3.c1",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đỏ: chờ. Vàng: sẵn sàng. Xanh: đi!",
+"bam": "282f8a4a41cabd64",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.c2",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim bay theo gió từ khán đài!",
+"bam": "5ce9a06cbcc0e45b",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.c3",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Sột soạt… có ai đang vẽ trên khán đài.",
+"bam": "22a0500e79a90253",
+"coTenHang": false
+},
+{
+"ma": "ch04.t3.c4",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Carlita cố lên! Cố lên!",
+"bam": "44ec01bb291ced88",
+"coTenHang": true
+},
+{
+"ma": "ch04.t4.l1",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Carlita leo lên đỉnh con dốc lớn.",
+"bam": "791cfedbf4437441",
+"coTenHang": true
+},
+{
+"ma": "ch04.t4.l2",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Cao quá! Tớ thấy cả khán đài bé xíu.",
+"bam": "28aac86fbcda7be4",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.l3",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đi chậm mà chắc! Phanh nhẹ thôi!",
+"bam": "aa3a2ab9ded63b84",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.l4",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Carlita phanh nhẹ, từ từ xuống dốc.",
+"bam": "11463e57aecf64dd",
+"coTenHang": true
+},
+{
+"ma": "ch04.t4.l5",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Các xe khác vèo qua, nhưng Carlita không vội.",
+"bam": "08586e7b888562ca",
+"coTenHang": true
+},
+{
+"ma": "ch04.t4.l6",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Mình làm được! Mình đang xuống dốc thật!",
+"bam": "b98e35845e98798a",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.l7",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Giỏi lắm! Dũng cảm quá đi!",
+"bam": "92041f463dd5a56f",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.c1",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ vẫn sợ, nhưng tớ vẫn đi.",
+"bam": "c751fa844d09df57",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.c2",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Phanh nhẹ thì xuống dốc an toàn.",
+"bam": "eb659e660c1a4169",
+"coTenHang": false
+},
+{
+"ma": "ch04.t4.c3",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Vèo vèo! Nhanh như gió!",
+"bam": "9ad1b0957df105ab",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l1",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Carlita về đích sau cùng.",
+"bam": "9a5942db53e90db0",
+"coTenHang": true
+},
+{
+"ma": "ch04.t5.l2",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ về cuối mất rồi…",
+"bam": "1e30bec4968063eb",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l3",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nhưng cả khán đài đứng dậy vỗ tay!",
+"bam": "e149591b877727b4",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l4",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cậu dám xuống dốc lớn! Thật đáng khen!",
+"bam": "6b8e098c2871f755",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l5",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cố gắng còn quý hơn về nhất đấy.",
+"bam": "eb32ab274b21bf9b",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l6",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Lần sau, tớ sẽ thử nhanh hơn một chút!",
+"bam": "55fc534752bcd264",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l7",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ lá cờ caro nhỏ.",
+"bam": "c4e1695296f87ad0",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l8",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Khu tốc độ lên bản đồ rồi!",
+"bam": "6f61b78a2e3d4a78",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.l9",
+"chuong": "ch04",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Carlita là người can đảm nhất hôm nay!",
+"bam": "edcc0931f3e3ef42",
+"coTenHang": true
+},
+{
+"ma": "ch04.t5.c1",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Vỗ tay to lên nào!",
+"bam": "28e792d47b4b1dbf",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.c2",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ đã qua dốc lớn rồi!",
+"bam": "cbc99135c0be8754",
+"coTenHang": false
+},
+{
+"ma": "ch04.t5.c3",
+"chuong": "ch04",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ai về đích cũng giỏi!",
+"bam": "b3ccdee88594a2e0",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.cauHoi",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Xe ở dốc nào chạy nhanh hơn?",
+"bam": "f2efea882373edd6",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.goiY",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhớ hai chiếc xe đồ chơi trên dốc gỗ.",
+"bam": "4240a48a53ecea62",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.khen",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Dốc càng cao, xe càng nhanh.",
+"bam": "cbae0a4bc9c4bee6",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.lc1",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Dốc cao",
+"bam": "bb61cdd1e7da1e00",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.lc2",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Dốc thấp",
+"bam": "875e2d21d84fa54e",
+"coTenHang": false
+},
+{
+"ma": "ch04.q1.lc3",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhanh như nhau",
+"bam": "dae5609bffd3f287",
+"coTenHang": false
+},
+{
+"ma": "ch04.q2.cauHoi",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Carlita về cuối. Vì sao ai cũng vỗ tay?",
+"bam": "4729d4b1c7ae3dae",
+"coTenHang": true
+},
+{
+"ma": "ch04.q2.goiY",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Carlita đã dám làm điều gì?",
+"bam": "b45bf7341847cc2e",
+"coTenHang": true
+},
+{
+"ma": "ch04.q2.khen",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng! Cố gắng quý hơn thắng.",
+"bam": "5e290d459ab3f5e4",
+"coTenHang": false
+},
+{
+"ma": "ch04.q2.lc1",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì Carlita đã cố gắng",
+"bam": "9b4b265538d125d0",
+"coTenHang": true
+},
+{
+"ma": "ch04.q2.lc2",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì Carlita về nhất",
+"bam": "ec5ff5c696f2f3ab",
+"coTenHang": true
+},
+{
+"ma": "ch04.q2.lc3",
+"chuong": "ch04",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì trời đẹp",
+"bam": "3729880b44bb66f9",
+"coTenHang": false
+},
+{
+"ma": "ch04.ket",
+"chuong": "ch04",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Khu tốc độ!",
+"bam": "e38ff6dfab77ee7f",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.l1",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Gió thổi vi vu trên phố Doraemon.",
+"bam": "fa56d12be54a864d",
+"coTenHang": true
+},
+{
+"ma": "ch05.t1.l2",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Xem nè! Chong chóng của tớ quay nhanh chưa!",
+"bam": "609117159285438b",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.l3",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đẹp quá! Cho tớ chạy cùng với!",
+"bam": "20419c4db48a4359",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.l4",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Nobita, chạy chậm thôi, coi chừng vấp!",
+"bam": "e8501972d3c0579e",
+"coTenHang": true
+},
+{
+"ma": "ch05.t1.l5",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ… ơ… á!",
+"bam": "4882c7c0549232f8",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.l6",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nobita vấp chân, chong chóng tuột khỏi tay.",
+"bam": "4c2ce4667a94a9f2",
+"coTenHang": true
+},
+{
+"ma": "ch05.t1.l7",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Gió cuốn chong chóng bay vèo lên cao.",
+"bam": "e31719bb34bd515d",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.c1",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Gió thổi vào cánh làm chong chóng quay.",
+"bam": "a881ec7a6fcf6047",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.c2",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ… tớ lại vấp rồi.",
+"bam": "aa57503f78625cd6",
+"coTenHang": false
+},
+{
+"ma": "ch05.t1.c3",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Trường của Nobita ở cuối phố đó.",
+"bam": "46f918c05bd53c90",
+"coTenHang": true
+},
+{
+"ma": "ch05.t2.l1",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Chong chóng mắc trên cành cây cao nhất.",
+"bam": "b287e247e6a54202",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.l2",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Hu hu… chong chóng của tớ!",
+"bam": "fc42b294c8f69515",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.l3",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Cao quá. Mình không với tới được.",
+"bam": "4194949626b0ec61",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.l4",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cành ấy còn cao hơn mái trường!",
+"bam": "d9fd7d1d5387bbd9",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.l5",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Ơ, hình như có ai vừa bay đi.",
+"bam": "bdc2d0d751180f56",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.l6",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Đừng buồn, Nobita. Ta cùng nghĩ cách.",
+"bam": "5206c101ca790e01",
+"coTenHang": true
+},
+{
+"ma": "ch05.t2.c1",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Cây cao lắm, không được trèo đâu.",
+"bam": "9abad719893ec747",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.c2",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Chong chóng ơi, xuống đây!",
+"bam": "443b99f90b4e8d9b",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.c3",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một chiếc lông chim cạnh chong chóng!",
+"bam": "9c5f002f1f3f1099",
+"coTenHang": false
+},
+{
+"ma": "ch05.t2.c4",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Mình phải cẩn thận nhé.",
+"bam": "be0423f1224fcf26",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l1",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Jaian và Suneo chạy tới.",
+"bam": "0df700871d60449c",
+"coTenHang": true
+},
+{
+"ma": "ch05.t3.l2",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "jaian",
+"ten": "Jaian",
+"chu": "Dễ ợt! Để tớ trèo lên lấy cho!",
+"bam": "b0d56ed6540ee7ee",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l3",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "suneo",
+"ten": "Suneo",
+"chu": "Trèo làm gì? Tớ mua cái mới cho!",
+"bam": "6897b5c15039100d",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l4",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "jaian",
+"ten": "Jaian",
+"chu": "Trèo nhanh hơn chứ!",
+"bam": "ce17b3317beb8146",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l5",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "suneo",
+"ten": "Suneo",
+"chu": "Mua thì đỡ phải trèo!",
+"bam": "9f5a8b6f76f2cd74",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l6",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai bạn cãi nhau to, Nobita càng mếu.",
+"bam": "ab7db6a26525dc91",
+"coTenHang": true
+},
+{
+"ma": "ch05.t3.l7",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Dừng lại! Trèo cây cao dễ ngã lắm.",
+"bam": "baf1ef8bc307be92",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l8",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Mình cùng nghĩ một cách thật an toàn nhé.",
+"bam": "511258043e3e172e",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.l9",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Carlita dạy tớ: đi chậm mà chắc là giỏi!",
+"bam": "ad7ae0e77f1e6d8f",
+"coTenHang": true
+},
+{
+"ma": "ch05.t3.l10",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Đúng vậy. Tớ chia việc cho từng bạn nhé.",
+"bam": "df8146a0c71838b2",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.c1",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "jaian",
+"ten": "Jaian",
+"chu": "Tớ khoẻ nhất xóm đấy!",
+"bam": "ef4a0357566b9bfa",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.c2",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "suneo",
+"ten": "Suneo",
+"chu": "Nhà tớ có nhiều đồ chơi lắm!",
+"bam": "0d50a9527d78fe5e",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.c3",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "An toàn là trên hết.",
+"bam": "affb75a2f2d1449b",
+"coTenHang": false
+},
+{
+"ma": "ch05.t3.c4",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ… các cậu đừng cãi nữa.",
+"bam": "1653b650e9a14c51",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l1",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Shizuka và Cốm đi mời cô giáo nhé.",
+"bam": "e41471bd4af880f2",
+"coTenHang": true
+},
+{
+"ma": "ch05.t4.l2",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Jaian khiêng thang, Suneo mang sào của trường.",
+"bam": "d8e47f5a0677cf51",
+"coTenHang": true
+},
+{
+"ma": "ch05.t4.l3",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Nobita chỉ chỗ chong chóng cho cô nhé.",
+"bam": "45092af4dd945d5c",
+"coTenHang": true
+},
+{
+"ma": "ch05.t4.l4",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Mỗi bạn một việc, chẳng ai cãi nữa.",
+"bam": "bf7476a17767115d",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l5",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Nó ở cành cao nhất, bên trái ạ!",
+"bam": "b4e5a9db4a619c7d",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l6",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "co",
+"ten": "Cô giáo",
+"chu": "Các con đứng xa gốc cây nhé. Để cô.",
+"bam": "d25ee0bdd32be93f",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l7",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Doraemon giữ chặt chân thang cho cô.",
+"bam": "87f1081369292ba5",
+"coTenHang": true
+},
+{
+"ma": "ch05.t4.l8",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cô bước lên thang thấp, cầm sào thật chắc.",
+"bam": "7f0dc2661500f06c",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l9",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cô khều nhẹ. Chong chóng rơi xuống, xoay tròn!",
+"bam": "d9a1d9758f7d21e0",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.l10",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bắt được rồi! Nobita ơi, của cậu này!",
+"bam": "085370bdbc383e9f",
+"coTenHang": true
+},
+{
+"ma": "ch05.t4.c1",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "co",
+"ten": "Cô giáo",
+"chu": "Đứng thang phải có người giữ chân thang.",
+"bam": "10a137b92ce3cc2a",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.c2",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "co",
+"ten": "Cô giáo",
+"chu": "Có việc khó, các con nhờ người lớn nhé.",
+"bam": "2b07ee85b807d142",
+"coTenHang": false
+},
+{
+"ma": "ch05.t4.c3",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Chong chóng sắp xuống rồi!",
+"bam": "790bc1e8e713bdff",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l1",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Cảm ơn mọi người! Con cảm ơn cô ạ!",
+"bam": "93eb5e84cd66fca5",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l2",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "jaian",
+"ten": "Jaian",
+"chu": "Hì, không trèo mà vẫn lấy được.",
+"bam": "809fcccfaaaadaf0",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l3",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "suneo",
+"ten": "Suneo",
+"chu": "Cũng chẳng cần mua cái mới!",
+"bam": "0695bdf652ef343d",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l4",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "shizuka",
+"ten": "Shizuka",
+"chu": "Mỗi bạn một việc, việc khó thành dễ.",
+"bam": "4c7c01a5c952f146",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l5",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Gió lại thổi. Chong chóng quay tít.",
+"bam": "71c62c79f99dd056",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l6",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cả nhóm nắm tay nhau, nhảy vòng tròn.",
+"bam": "40bdc06651434c6b",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l7",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ chiếc chong chóng nhỏ.",
+"bam": "2afe74f931239a07",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.l8",
+"chuong": "ch05",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Phố Doraemon lên bản đồ rồi! Đi thôi!",
+"bam": "6a73675627a9f446",
+"coTenHang": true
+},
+{
+"ma": "ch05.t5.c1",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Quay tít, quay tít!",
+"bam": "c119d5cd186defd0",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.c2",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Làm cùng nhau vui hơn nhiều!",
+"bam": "4470da0cb3040d52",
+"coTenHang": false
+},
+{
+"ma": "ch05.t5.c3",
+"chuong": "ch05",
+"loai": "cham",
+"vai": "co",
+"ten": "Cô giáo",
+"chu": "Các con giỏi lắm!",
+"bam": "d676d5f8756f2e84",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.cauHoi",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đồ chơi mắc trên cây cao, mình nên làm gì?",
+"bam": "811a7797c5cf5fc0",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.goiY",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ai đã lấy chong chóng xuống giúp các bạn?",
+"bam": "0f7de2e3cce675b7",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.khen",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Không trèo cây cao nhé.",
+"bam": "b161c90da712653e",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.lc1",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhờ người lớn giúp",
+"bam": "9a15f90713ba6866",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.lc2",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Tự trèo lên",
+"bam": "c0fa70fd1ff39963",
+"coTenHang": false
+},
+{
+"ma": "ch05.q1.lc3",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ném đá lên",
+"bam": "24dce6ecb3f56875",
+"coTenHang": false
+},
+{
+"ma": "ch05.q2.cauHoi",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Doraemon giúp cả nhóm bằng cách nào?",
+"bam": "ee34771981fbdeb2",
+"coTenHang": true
+},
+{
+"ma": "ch05.q2.goiY",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Mỗi bạn được làm một việc đó.",
+"bam": "05906c976b904f6e",
+"coTenHang": false
+},
+{
+"ma": "ch05.q2.khen",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Mỗi bạn một việc.",
+"bam": "07c6b835b745ebf4",
+"coTenHang": false
+},
+{
+"ma": "ch05.q2.lc1",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Chia việc cho từng bạn",
+"bam": "6a299795a213d7d6",
+"coTenHang": false
+},
+{
+"ma": "ch05.q2.lc2",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Tự làm hết",
+"bam": "41877af901ad2256",
+"coTenHang": false
+},
+{
+"ma": "ch05.q2.lc3",
+"chuong": "ch05",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Mua cái mới",
+"bam": "760b11453dd9a3eb",
+"coTenHang": false
+},
+{
+"ma": "ch05.ket",
+"chuong": "ch05",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Phố Doraemon!",
+"bam": "af0b49f5e9a735d6",
+"coTenHang": true
+},
+{
+"ma": "ch06.t1.l1",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Sáng nay, đèn sao vẫn nằm trên bàn Cốm.",
+"bam": "699d23b137027384",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.l2",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cốm ơi! Cakey gửi cậu một gói quà.",
+"bam": "f3248a8792c2a6fd",
+"coTenHang": true
+},
+{
+"ma": "ch06.t1.l3",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ơ, chiếc thìa vàng! Có cả giấy nhắn nữa.",
+"bam": "2951143be91cdf0d",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.l4",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cakey nhờ cậu mang tặng Bác Tanaka đó.",
+"bam": "f68bfb43aec7f248",
+"coTenHang": true
+},
+{
+"ma": "ch06.t1.l5",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mẹ ơi, con ra quán ramen nhé?",
+"bam": "364683b942978717",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.l6",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Ừ, nhớ đi trên vỉa hè, về trước bữa trưa.",
+"bam": "20cc68c07f35d3a6",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.l7",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dạ! Con chào mẹ ạ!",
+"bam": "d373fa775c746e5c",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.c1",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đèn sao Baby Box tặng tớ đó!",
+"bam": "ce5723cb6060ad00",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.c2",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Giấy nhắn: Tặng Bác Tanaka. Cakey.",
+"bam": "1f0ea2dce5db6f70",
+"coTenHang": true
+},
+{
+"ma": "ch06.t1.c3",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Đi cẩn thận nhé con!",
+"bam": "0538b8fe6e415bb2",
+"coTenHang": false
+},
+{
+"ma": "ch06.t1.c4",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Thìa vàng của Cakey!",
+"bam": "3385c95ed4251be0",
+"coTenHang": true
+},
+{
+"ma": "ch06.t2.l1",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Quán ramen hôm nay đông nghịt khách.",
+"bam": "2f91be76a2da7c4e",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l2",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Chào cháu! Hôm nay đông quá, bác bận tíu tít.",
+"bam": "968a370dfe32cbe4",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l3",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Cháu giúp bác! Cháu bưng bát nhé!",
+"bam": "d41dc6ad2e42cc80",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l4",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Loảng xoảng! Nobita vội quá, đổ cả chồng bát.",
+"bam": "fae1f18cc90751b5",
+"coTenHang": true
+},
+{
+"ma": "ch06.t2.l5",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ… tớ lại hậu đậu rồi.",
+"bam": "27f987230b8bcf01",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l6",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Không sao. Bát nhựa, không vỡ đâu cháu.",
+"bam": "cc923e79ebd4dbc6",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l7",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình giúp việc vừa sức thôi, Nobita ạ.",
+"bam": "b938f0c2f175ad83",
+"coTenHang": true
+},
+{
+"ma": "ch06.t2.l8",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Muốn giúp bác, trước hết rửa tay nhé.",
+"bam": "f3e0945e644e2ee0",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.l9",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hai bạn xoa xà phòng, rửa kỹ từng ngón tay.",
+"bam": "967f1b3f16e4a554",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.c1",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Xoa lòng bàn tay, kẽ ngón, mu bàn tay.",
+"bam": "1c4140e71cb283a3",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.c2",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bọt xà phòng cuốn trôi vi khuẩn!",
+"bam": "6c54c40c7458c52e",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.c3",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Mời vào, mời vào!",
+"bam": "dc79e5848a9607c6",
+"coTenHang": false
+},
+{
+"ma": "ch06.t2.c4",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Bát nhựa, may quá!",
+"bam": "5622eb8b82bd8301",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l1",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Bác cần mười bát cho mười vị khách.",
+"bam": "5540cf9d9691cb95",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l2",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình đếm nhé: một, hai, ba, bốn, năm…",
+"bam": "1d49591033adb078",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l3",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Sáu, bảy, tám, chín, mười! Đủ rồi!",
+"bam": "6a0c3a3efe69016f",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l4",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Mỗi bát cần một đôi đũa nữa nhé.",
+"bam": "0eafe294a51b77e6",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l5",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mười bát thì cần mười đôi đũa.",
+"bam": "d7bebe5cd907466c",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l6",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Tớ xếp chậm thôi, không đổ nữa đâu.",
+"bam": "7ee685b212948eb6",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.l7",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Giỏi lắm! Xếp ngay ngắn, đẹp quá.",
+"bam": "677a8b6f0a027917",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.c1",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một, hai, ba… mười cái bát!",
+"bam": "dd04e754fbaa9255",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.c2",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Hai chiếc đũa là một đôi.",
+"bam": "8e04ed323b4d82fd",
+"coTenHang": false
+},
+{
+"ma": "ch06.t3.c3",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Chậm mà chắc, giống Carlita!",
+"bam": "816a475c01eb407e",
+"coTenHang": true
+},
+{
+"ma": "ch06.t4.l1",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nồi nước dùng sôi sùng sục, hơi bốc nghi ngút.",
+"bam": "473438db284c418f",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.l2",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Nồi rất nóng. Các cháu đứng xa ra nhé.",
+"bam": "9e74871c588ee358",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.l3",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nobita ghé lại gần. Kính bỗng mờ trắng!",
+"bam": "2c633885ebf7795a",
+"coTenHang": true
+},
+{
+"ma": "ch06.t4.l4",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ! Tớ không nhìn thấy gì cả!",
+"bam": "3216922d18dbde5d",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.l5",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Hơi nước gặp mặt kính lạnh hơn, đọng thành giọt.",
+"bam": "2fc91f723af5a18d",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.l6",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Giống gương nhà tắm mờ đi khi tắm nước nóng!",
+"bam": "ce84f139764cd339",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.l7",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nobita lùi lại, lau kính. Lại thấy rõ rồi.",
+"bam": "8febe347f6858796",
+"coTenHang": true
+},
+{
+"ma": "ch06.t4.c1",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Hơi nước bay lên, gặp lạnh thành giọt nhỏ.",
+"bam": "be5e13e17bbd64a1",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.c2",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Nóng lắm! Đừng chạm nhé.",
+"bam": "4d9fb60db7ea0b73",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.c3",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Kính tớ lại trong rồi!",
+"bam": "97a98dcf58a0989d",
+"coTenHang": false
+},
+{
+"ma": "ch06.t4.c4",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lau nhẹ là kính hết mờ.",
+"bam": "8635087f643bf68c",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l1",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Khách về hết. Quán yên tĩnh trở lại.",
+"bam": "67824d45e575142b",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l2",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Cảm ơn hai cháu. Bác mời bát mì nhỏ!",
+"bam": "663e0b4345d88053",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l3",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cháu cảm ơn bác! Cakey gửi bác cái này ạ.",
+"bam": "b27431f9cd129248",
+"coTenHang": true
+},
+{
+"ma": "ch06.t5.l4",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Thìa vàng đẹp quá! Bác sẽ giữ thật kỹ.",
+"bam": "6efcd6669060548a",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l5",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Sáng nay có vị khách lạ để lại tranh vẽ quán.",
+"bam": "daecf733f70d9a73",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l6",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Mì ngon quá! Lần sau cháu lại giúp bác.",
+"bam": "8cd2894a7ded35ad",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l7",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bác Tanaka cúi chào. Hai bạn cúi chào lại.",
+"bam": "03a55a931e14e6eb",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l8",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ bát mì bốc khói.",
+"bam": "6bfbf7419b3beb42",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.l9",
+"chuong": "ch06",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Quán ramen lên bản đồ rồi! Thơm quá!",
+"bam": "2dfdbf956a1a26b8",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.c1",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Góc tranh có ngôi sao bút chì bé xíu!",
+"bam": "336fd24a20ca34b8",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.c2",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Ồ, lông chim ở quầy của bác?",
+"bam": "a3e8b4742b8855d9",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.c3",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Thổi phù phù cho bớt nóng đã!",
+"bam": "4694679fd8dfe4c8",
+"coTenHang": false
+},
+{
+"ma": "ch06.t5.c4",
+"chuong": "ch06",
+"loai": "cham",
+"vai": "tanaka",
+"ten": "Bác Tanaka",
+"chu": "Cảm ơn các cháu nhiều lắm.",
+"bam": "077bcf0c7f0227a0",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.cauHoi",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Trước khi giúp làm đồ ăn, mình cần làm gì?",
+"bam": "6f383e6d059cc2cf",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.goiY",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bác Tanaka dặn hai bạn làm gì đầu tiên?",
+"bam": "6db8a37adb5ada9d",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.khen",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Rửa tay sạch trước đã.",
+"bam": "d590b6137988fffa",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.lc1",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Rửa tay sạch",
+"bam": "09d3b651643fee28",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.lc2",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Chạy thật nhanh",
+"bam": "5a27c3bc5991441b",
+"coTenHang": false
+},
+{
+"ma": "ch06.q1.lc3",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nếm thử trước",
+"bam": "14705e1530769a64",
+"coTenHang": false
+},
+{
+"ma": "ch06.q2.cauHoi",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì sao kính Nobita bị mờ?",
+"bam": "bf333feb2cc93205",
+"coTenHang": true
+},
+{
+"ma": "ch06.q2.goiY",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhớ nồi nước dùng bốc hơi nghi ngút.",
+"bam": "ceff5fd2c75c821c",
+"coTenHang": false
+},
+{
+"ma": "ch06.q2.khen",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Hơi nước đọng trên kính.",
+"bam": "c2a99ad18c096849",
+"coTenHang": false
+},
+{
+"ma": "ch06.q2.lc1",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hơi nước đọng thành giọt",
+"bam": "41bf5514b9d3470b",
+"coTenHang": false
+},
+{
+"ma": "ch06.q2.lc2",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Kính dính mực",
+"bam": "dda4294a9184a22b",
+"coTenHang": false
+},
+{
+"ma": "ch06.q2.lc3",
+"chuong": "ch06",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Trời tối",
+"bam": "8dfaadde067a7cab",
+"coTenHang": false
+},
+{
+"ma": "ch06.ket",
+"chuong": "ch06",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Quán ramen!",
+"bam": "4b45caf3b52c6b3b",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Cốm ơi, mình đi khinh khí cầu đi!",
+"bam": "dc50dedc1a81735e",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bay á? Thích quá! Ba đi cùng con nhé?",
+"bam": "5d2592cc1558b19d",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Ừ. Ba giữ lửa, các con đứng vững trong giỏ.",
+"bam": "cabd7e051c099962",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ba bật lửa. Phù… phù… quả bóng phồng to.",
+"bam": "9ab062efc3d467c1",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Lửa làm không khí trong bóng nóng lên.",
+"bam": "0dbf9780a84c3d68",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Khí nóng nhẹ hơn, nên bóng bay lên!",
+"bam": "974213a7095784f3",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Giỏ rời mặt đất, nhẹ nhàng bay lên.",
+"bam": "ef65093d7399edb6",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.l8",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đi thôi! Lên mây nào!",
+"bam": "dfa3ce1f3ea38d22",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Lửa sưởi nóng khí trong bóng.",
+"bam": "b875de0f87695408",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Bóng có đủ bảy màu cầu vồng!",
+"bam": "de4ca1f7c6bb27dc",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Bám chắc thành giỏ nhé con.",
+"bam": "e2c6533cb997b1cf",
+"coTenHang": false
+},
+{
+"ma": "ch07.t1.c4",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hình như dưới khăn có cái đuôi…",
+"bam": "60bb905ad44e1cbb",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Khinh khí cầu bay lơ lửng giữa trời xanh.",
+"bam": "e0a1564d81bcfad4",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Nhìn kìa! Nhà cửa bé như đồ chơi!",
+"bam": "427112f7a5cd9e24",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Chim gì mà đeo kính nhỉ?",
+"bam": "c1856cc0fa9ffb81",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đâu đâu? Bay mất rồi!",
+"bam": "0503b53945344a4e",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Hi hi… chắc chim ấy mắt kém đó!",
+"bam": "bf1654923f385153",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Gió đưa khinh khí cầu về phía trang trại.",
+"bam": "a4be99c216eeed9b",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bỗng có tiếng khóc vọng lên từ dưới ruộng.",
+"bam": "c6bf3b2fc3709a32",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.l8",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Là George! Bạn ấy đang khóc kìa.",
+"bam": "d59141d4e427d6e3",
+"coTenHang": true
+},
+{
+"ma": "ch07.t2.l9",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Ba tắt lửa cho khí nguội, bóng hạ dần.",
+"bam": "da24d4a35970241e",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mây mềm như bông!",
+"bam": "03db900761809cda",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim trên mây? Ai bay cao thế?",
+"bam": "176e9af0072edf89",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Vút! Bóng chim đeo kính bay qua.",
+"bam": "e420769cbe1910b7",
+"coTenHang": false
+},
+{
+"ma": "ch07.t2.c4",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Kia là trang trại của Peppa!",
+"bam": "2a9bac27cb64a594",
+"coTenHang": true
+},
+{
+"ma": "ch07.t3.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "george",
+"ten": "George",
+"chu": "Hu hu… khủng long của em mất rồi!",
+"bam": "79c3d241cc763542",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Em ấy làm rơi giữa ruộng rau.",
+"bam": "8250f16de3cfe962",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bỗng trong giỏ có tiếng hắt xì!",
+"bam": "aaf5095ab6837d61",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tấm khăn tung ra. CatRat ló đầu lên!",
+"bam": "84761adca368183c",
+"coTenHang": true
+},
+{
+"ma": "ch07.t3.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Không phải tớ đâu nhé! À… đúng là tớ.",
+"bam": "be44e1dfd9bc63cf",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ trốn theo vì muốn bay. Tớ xin lỗi.",
+"bam": "a4b991efea0c8aa4",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lần sau nhớ hỏi trước nhé, CatRat.",
+"bam": "4b425d5897ffbebd",
+"coTenHang": true
+},
+{
+"ma": "ch07.t3.l8",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ hứa! Để tớ giúp: mũi tớ thính lắm!",
+"bam": "3be58bb7167d62ac",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "george",
+"ten": "George",
+"chu": "Khủng long xanh, đuôi dài cơ!",
+"bam": "1ae3605aefecc049",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Hít hít… tớ ngửi thấy rồi!",
+"bam": "171a35fc0cfa55fa",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Chào các bạn! Chào mừng đến trang trại!",
+"bam": "63c6563575e5ad56",
+"coTenHang": false
+},
+{
+"ma": "ch07.t3.c4",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Chuồng nhà tớ màu đỏ đó!",
+"bam": "ea13b370a4499aef",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Ruộng rộng quá! Tìm từ đâu bây giờ?",
+"bam": "6238477bf1743347",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình tìm theo từng hàng, không bỏ sót.",
+"bam": "f8bd9bce989d31ce",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Xem la bàn: hàng phía Bắc trước nhé!",
+"bam": "ad8bf1d714a94505",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hàng phía Bắc: chỉ có bắp cải tròn.",
+"bam": "edcea694bbeeef21",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hàng ở giữa: chỉ có cà rốt cam.",
+"bam": "dad770aa4a25d34b",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Hít hít… mùi đồ chơi! Ở hàng phía Nam!",
+"bam": "bbde022d9ff26c35",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm lật tán lá cuối cùng…",
+"bam": "35979a1188604cb5",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Kim đỏ chỉ Bắc. Hàng Bắc ở xa nhất.",
+"bam": "889e8af98e773e12",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Mũi tớ đánh hơi giỏi lắm!",
+"bam": "2f99784430a19271",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Bắp cải tròn như quả bóng!",
+"bam": "fdf6ab6a7649b582",
+"coTenHang": false
+},
+{
+"ma": "ch07.t4.c4",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "george",
+"ten": "George",
+"chu": "Cà rốt! Cà rốt!",
+"bam": "939ab70e92e39e33",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Chú khủng long xanh nằm dưới lá rau!",
+"bam": "1caaddd6cfae11b8",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "george",
+"ten": "George",
+"chu": "Khủng long của em! Cảm ơn các anh chị!",
+"bam": "5b5842ebf2fef70e",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Tiếng Anh, khủng long là dinosaur.",
+"bam": "dcaac2c2d45c8b5b",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dinosaur! Đúng chưa?",
+"bam": "a6ca3ce9fb95f3a0",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Đúng rồi! Cậu giỏi quá!",
+"bam": "15d68ebb6409c258",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "george",
+"ten": "George",
+"chu": "Dinosaur! Gừm… gừm!",
+"bam": "5bfa685f64fd7845",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Tìm từng hàng một, thế là chẳng sót chỗ nào.",
+"bam": "ed43f3306041aba8",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.l8",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Và nhờ cả cái mũi của tớ nữa!",
+"bam": "5486e0ed173c1e60",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "george",
+"ten": "George",
+"chu": "Dinosaur!",
+"bam": "b2b2aeb9ea394887",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Dinosaur nghĩa là khủng long.",
+"bam": "a62e0b1765c1e308",
+"coTenHang": false
+},
+{
+"ma": "ch07.t5.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Hắt xì! Lá rau làm tớ ngứa mũi.",
+"bam": "fbe1f5f939f2548b",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l1",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Ăn mừng nào! Mình nhảy vũng bùn đi!",
+"bam": "fb68b2da5d628bf0",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l2",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Nhớ đi ủng vào, xong thì rửa tay nhé!",
+"bam": "f11cdd4254e2683a",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l3",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bõm! Bõm! Bùn bắn tung toé khắp nơi.",
+"bam": "9bbcfaad1a89e218",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l4",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Vui quá! Nhảy cùng các bạn là vui nhất!",
+"bam": "8186ed67d329781f",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l5",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ lấm lem hết rồi, hi hi!",
+"bam": "852ca9c27b39460c",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l6",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ khinh khí cầu và trang trại nhỏ.",
+"bam": "9e1446083072a8db",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.l7",
+"chuong": "ch07",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Hai nơi mới trên bản đồ luôn!",
+"bam": "87349cdbc7530273",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.c1",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "peppa",
+"ten": "Peppa",
+"chu": "Bõm! Nhảy thật mạnh nào!",
+"bam": "5605d2d03ae5971c",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.c2",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Đi ủng thì chân không bị lấm.",
+"bam": "924a5e0d65a7f2a6",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.c3",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "george",
+"ten": "George",
+"chu": "Dinosaur cũng nhảy bùn!",
+"bam": "0fd492569f89b2ea",
+"coTenHang": false
+},
+{
+"ma": "ch07.t6.c4",
+"chuong": "ch07",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Tớ bay cao, không dính bùn đâu!",
+"bam": "b1164a455c4867b4",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.cauHoi",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì sao khinh khí cầu bay lên được?",
+"bam": "db412ea10ab5f41a",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.goiY",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ba bật lửa để làm gì nhỉ?",
+"bam": "5bad2150b92ae958",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.khen",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Khí nóng nhẹ hơn nên bay lên.",
+"bam": "ce381494cf0661be",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.lc1",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khí nóng nhẹ hơn",
+"bam": "1af2f334cc7ae9eb",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.lc2",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì có cánh vỗ",
+"bam": "7a095e24e755d70e",
+"coTenHang": false
+},
+{
+"ma": "ch07.q1.lc3",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì giỏ rất nhẹ",
+"bam": "836235ebd13d5d6d",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.cauHoi",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ruộng rộng quá, cả nhóm tìm cách nào?",
+"bam": "b76ce916ea29c59a",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.goiY",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cốm dùng la bàn chọn hàng nào trước?",
+"bam": "4a8913ca7d80c064",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.khen",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Từng hàng một, không sót.",
+"bam": "db76c622c1d79b3f",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.lc1",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Tìm theo từng hàng",
+"bam": "78a3fab2f2adc74a",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.lc2",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Chạy lung tung",
+"bam": "dde694ff95fe47d0",
+"coTenHang": false
+},
+{
+"ma": "ch07.q2.lc3",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ngồi chờ",
+"bam": "bd9ba07f638456c8",
+"coTenHang": false
+},
+{
+"ma": "ch07.q3.cauHoi",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khủng long tiếng Anh là gì?",
+"bam": "88b42f0ef75cd168",
+"coTenHang": false
+},
+{
+"ma": "ch07.q3.goiY",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Peppa đã dạy từ gì nhỉ?",
+"bam": "2882761e0003c404",
+"coTenHang": true
+},
+{
+"ma": "ch07.q3.khen",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Dinosaur là khủng long.",
+"bam": "896022e9f6383f2d",
+"coTenHang": false
+},
+{
+"ma": "ch07.q3.lc1",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Dinosaur",
+"bam": "baedcca5e07d5598",
+"coTenHang": false
+},
+{
+"ma": "ch07.q3.lc2",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cat",
+"bam": "6888cf58a064175a",
+"coTenHang": false
+},
+{
+"ma": "ch07.q3.lc3",
+"chuong": "ch07",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Fish",
+"bam": "beeaa3a5a9e4c289",
+"coTenHang": false
+},
+{
+"ma": "ch07.ket",
+"chuong": "ch07",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Thêm Vườn khinh khí cầu và Trang trại Peppa!",
+"bam": "c4a0e8e45594b968",
+"coTenHang": true
+},
+{
+"ma": "ch08.t1.l1",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ở Trạm Carlita có lối xuống Hầm Kính Đại Dương.",
+"bam": "0482601ba6694ba4",
+"coTenHang": true
+},
+{
+"ma": "ch08.t1.l2",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Tớ muốn xem cá dưới đáy biển quá!",
+"bam": "97f32c7273d33495",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.l3",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ chở cậu đi! Nhưng hầm sâu lắm đấy.",
+"bam": "7070f604e1240d99",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.l4",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Khoan đã! Tớ phải báo mẹ trước.",
+"bam": "20dd83ac689c2c74",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.l5",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mẹ ơi, con đi xem cá với Carlita nhé?",
+"bam": "ab8e9607d5d943bc",
+"coTenHang": true
+},
+{
+"ma": "ch08.t1.l6",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Được con. Ngồi vững, đi theo Carlita nhé.",
+"bam": "b0ba2978bfb9329b",
+"coTenHang": true
+},
+{
+"ma": "ch08.t1.l7",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Dạ! Con nhớ lời mẹ dặn rồi ạ.",
+"bam": "b15de328bdc7e4aa",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.l8",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cậu nhớ mang đèn sao chưa?",
+"bam": "d408f2d5473b282b",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.l9",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Có rồi! Đèn sao ở trong ba lô.",
+"bam": "80a200cd23604cd9",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.c1",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tờ giấy viết: Đi chậm thôi, cá đẹp lắm.",
+"bam": "a063cccc4edc2c06",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.c2",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim cạnh tờ giấy ghim này!",
+"bam": "49cb0e8ff7470ea1",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.c3",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đi đâu cũng báo mẹ!",
+"bam": "1ead52c78e80210f",
+"coTenHang": false
+},
+{
+"ma": "ch08.t1.c4",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Bíp bíp! Lên xe nào!",
+"bam": "470d8288a467a916",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l1",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Carlita lăn bánh vào đường hầm.",
+"bam": "c2f9024beb712efe",
+"coTenHang": true
+},
+{
+"ma": "ch08.t2.l2",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Càng xuống sâu, quanh hầm càng tối.",
+"bam": "1a3712a0582c01a8",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l3",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Tối quá… tớ hơi sợ, Carlita ạ.",
+"bam": "9c12523ed2dc0e06",
+"coTenHang": true
+},
+{
+"ma": "ch08.t2.l4",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ cũng từng sợ con dốc lớn mà.",
+"bam": "76d47565357f73c3",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l5",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ đã qua dốc lớn rồi mà! Cậu cũng làm được.",
+"bam": "ec444339043afe02",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l6",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "À, tớ có mang đèn sao theo!",
+"bam": "d17038928a58b789",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l7",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đèn sao sáng lên, toả ánh vàng ấm áp.",
+"bam": "1b9c92967594f475",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l8",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sợ thì vẫn sợ, nhưng tớ đi tiếp!",
+"bam": "b124f372c39eccbb",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.l9",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Mình đi chậm thôi nhé.",
+"bam": "fb5c69414d4e812f",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.c1",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đèn sao từ phòng Pillow Cat đấy!",
+"bam": "41a8328170e96e28",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.c2",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ đi chậm mà chắc!",
+"bam": "583eb96719a572ba",
+"coTenHang": false
+},
+{
+"ma": "ch08.t2.c3",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ngoài kính, nước biển xanh thẫm.",
+"bam": "c9dcaa317a00f539",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l1",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Qua vách kính, một bầy cá bơi tới!",
+"bam": "7a89f933a15ebbf8",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l2",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mình đếm nhé: một, hai, ba, bốn…",
+"bam": "39e9e4af64ab20cd",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l3",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Năm, sáu, bảy! Có bảy con cá!",
+"bam": "4abbfb745a2fd87b",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l4",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Hai bên đầu cá cứ mở ra, khép vào kìa.",
+"bam": "f44f2e2f43cc3547",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l5",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Đó là mang. Cá thở bằng mang đấy.",
+"bam": "09252ed4ea486a58",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l6",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Mang lấy khí từ nước, nên cá ở mãi dưới nước.",
+"bam": "e47a307ebfd424a8",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.l7",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cá không cần ngoi lên thở như mình!",
+"bam": "35e3f010fea5ef94",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.c1",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Một, hai, ba… bảy con cá!",
+"bam": "ec00a5d7e2db74cc",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.c2",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Rong biển đung đưa theo sóng.",
+"bam": "37ed836eef47b6de",
+"coTenHang": false
+},
+{
+"ma": "ch08.t3.c3",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Kính rất dày, nước không vào được.",
+"bam": "fe1a0bdb0ae5e117",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l1",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Một bạn rùa biển bơi chầm chậm ngang qua.",
+"bam": "0547c59b3543ea34",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l2",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ơ, rùa bơi lên cao, đi đâu thế?",
+"bam": "dea6e1fc16016f45",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l3",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Rùa biển thở bằng phổi, giống chúng mình.",
+"bam": "44214e4a79964fe9",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l4",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Nên rùa phải ngoi lên mặt nước để thở.",
+"bam": "21e01a15ff2fc35e",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l5",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Rùa ló mũi lên mặt nước, hít một hơi dài.",
+"bam": "a30ec6a5dbfc8fdb",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l6",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Rồi rùa lặn xuống, vẫy vây chào hai bạn.",
+"bam": "a6fa06417a80ffb7",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.l7",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Chào rùa! Bơi chậm mà đẹp quá!",
+"bam": "fc468f2edbba46f9",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.c1",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Cá thở bằng mang, rùa thở bằng phổi.",
+"bam": "1bb93cfafd618203",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.c2",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mặt nước lấp lánh ánh nắng!",
+"bam": "465b55b519eb6a3e",
+"coTenHang": false
+},
+{
+"ma": "ch08.t4.c3",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bong bóng nổi lên, lục bục!",
+"bam": "1849a8177ba3b049",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l1",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cuối hầm là Vòm Ngắm tròn bằng kính.",
+"bam": "43c327d3240c99b2",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l2",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Xung quanh toàn san hô đỏ và cá đủ màu.",
+"bam": "6820c61e8f613ac5",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l3",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đẹp quá! Tớ quên cả sợ luôn rồi!",
+"bam": "c2a1f7c4ca4fd43d",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l4",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Thấy chưa? Dũng cảm là sợ mà vẫn bước tiếp.",
+"bam": "029d34b585b27acf",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l5",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Hôm nay hai cậu đều dũng cảm!",
+"bam": "0b61a874d7bf6c8e",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l6",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cảm ơn Carlita đã chở tớ đi chậm.",
+"bam": "250a66898c3192be",
+"coTenHang": true
+},
+{
+"ma": "ch08.t5.l7",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ con cá nhỏ dưới sóng.",
+"bam": "6b77cd40b90e9943",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.l8",
+"chuong": "ch08",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Hầm Kính Đại Dương lên bản đồ rồi!",
+"bam": "e6ee4f0da3dbf308",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.c1",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cá đỏ, cá vàng, cá xanh!",
+"bam": "8067217635ff633a",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.c2",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "San hô là nhà của nhiều bạn cá.",
+"bam": "66e97422cec0b19d",
+"coTenHang": false
+},
+{
+"ma": "ch08.t5.c3",
+"chuong": "ch08",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Như đang đứng giữa lòng biển!",
+"bam": "666088cce83dcc06",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.cauHoi",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Cá thở bằng gì?",
+"bam": "b1da77d918f1ba1b",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.goiY",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhớ hai bên đầu cá cứ mở ra, khép vào.",
+"bam": "d0bf0eed77e5ea44",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.khen",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Cá thở bằng mang.",
+"bam": "cac94a3aaa9449d1",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.lc1",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bằng mang",
+"bam": "70ba16ee7755ffdd",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.lc2",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bằng mũi",
+"bam": "14144f435866d33a",
+"coTenHang": false
+},
+{
+"ma": "ch08.q1.lc3",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bằng vây",
+"bam": "cf4b042d19e3dd0e",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.cauHoi",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Vì sao rùa biển phải ngoi lên mặt nước?",
+"bam": "436a1e0a5f2c20ed",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.goiY",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Rùa biển thở giống chúng mình đó.",
+"bam": "02fa82224ca3283a",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.khen",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Rùa thở bằng phổi.",
+"bam": "cb65090f40843edf",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.lc1",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Để thở bằng phổi",
+"bam": "eddf697b077c36eb",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.lc2",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Để ăn mây",
+"bam": "aca93a51a61b7fea",
+"coTenHang": false
+},
+{
+"ma": "ch08.q2.lc3",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Để ngủ",
+"bam": "83017734b2ba2ef3",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.cauHoi",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Trước khi xuống hầm, Cốm làm gì?",
+"bam": "e58f1e5847b3f025",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.goiY",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Lời dặn của mẹ từ chương đầu tiên!",
+"bam": "a3b21428f46f03f5",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.khen",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Đi đâu cũng báo mẹ.",
+"bam": "6fa5579f18454b73",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.lc1",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Gọi báo mẹ",
+"bam": "ea6b06eb592cd711",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.lc2",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ăn kem",
+"bam": "2eb473884112d293",
+"coTenHang": false
+},
+{
+"ma": "ch08.q3.lc3",
+"chuong": "ch08",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đi ngủ",
+"bam": "be031581a0d6af1b",
+"coTenHang": false
+},
+{
+"ma": "ch08.ket",
+"chuong": "ch08",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Hầm Kính Đại Dương!",
+"bam": "0d6d04687c7db774",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l1",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ở Bến Cảng, Thuyền Cầu Vồng đã chờ sẵn.",
+"bam": "b29e467eed97fede",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l2",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Chào… cháu… Cốm. Hôm nay ta chở cháu ra đảo.",
+"bam": "669a9e6b1a7859dd",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l3",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ông Rùa ơi, mình đi Đảo Khởi Đầu ạ?",
+"bam": "6d7fabc05b46de68",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l4",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Ừ. Robot Bin ở Xưởng Tí Hon đang cần giúp.",
+"bam": "4bbba639c9d0f393",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l5",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cháu đã báo mẹ rồi ạ. Đi thôi!",
+"bam": "991106fc69816c19",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l6",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Từ… từ… thôi cháu. Mặc áo phao đã.",
+"bam": "1e7a4fa4b9b9633f",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.l7",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm mặc áo phao, rồi bước lên thuyền.",
+"bam": "ad631d84fafd55b3",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.c1",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Thuyền có đủ bảy màu cầu vồng!",
+"bam": "d569a512dda7bc7f",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.c2",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Đi thuyền phải mặc áo phao.",
+"bam": "bb2ebb45ffacac3e",
+"coTenHang": false
+},
+{
+"ma": "ch09.t1.c3",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Chậm… mà… chắc… cháu ạ.",
+"bam": "c40ae3757dadf840",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l1",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Thuyền lướt qua từng lớp sóng xanh.",
+"bam": "6f524d690ff72c23",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l2",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sóng nhấp nhô, thuyền cũng nhấp nhô!",
+"bam": "91e095c8d144b1f8",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l3",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Ú oà! Cá chuồn nhảy qua sóng kìa!",
+"bam": "116feed9f0e85ea2",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l4",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ông Rùa nhìn chiếc lông ở mũi thuyền, mỉm cười.",
+"bam": "44518280b9730093",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l5",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Ông bạn già của ta gửi lời hỏi thăm.",
+"bam": "f02193617c9a6196",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l6",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ông bạn nào thế ạ?",
+"bam": "252a70b255e00f53",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l7",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bí mật! Bí mật!",
+"bam": "64c554a39dce9df7",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.l8",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đảo Khởi Đầu hiện ra phía trước.",
+"bam": "83458d0d676110df",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.c1",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim đậu ở mũi thuyền!",
+"bam": "c4233092861e5de3",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.c2",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sóng gần to, sóng xa nhỏ.",
+"bam": "5b0d5a863a2cb4e1",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.c3",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Cá chuồn nhảy khỏi mặt nước một lúc!",
+"bam": "0bd019e66d87dbd3",
+"coTenHang": false
+},
+{
+"ma": "ch09.t2.c4",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Biển hôm nay hiền lắm.",
+"bam": "23d06bea5c1ba3f1",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l1",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Trong Xưởng Tí Hon, Robot Bin đi vòng vòng.",
+"bam": "d9689df170ede0f7",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l2",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Bin muốn nhặt sao, mà cứ quay vòng!",
+"bam": "0f60522b4ac6de71",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l3",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Thẻ lệnh của Bin bị xếp lộn xộn rồi.",
+"bam": "7fc7120fc09a83e7",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l4",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Phát hiện lông chim lạ.",
+"bam": "605918763c484475",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l5",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim nào? Thôi, sửa lệnh cho Bin đã!",
+"bam": "c49bebf3ad422a7c",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l6",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Mình xếp lại thẻ lệnh cho đúng thứ tự.",
+"bam": "871b69a097ad1685",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l7",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Lần đầu, hai bạn xếp: rẽ phải, tiến 2 bước.",
+"bam": "bab6a172651a21f1",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l8",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bin rẽ phải, tiến hai bước… cộp! Đâm vào thùng!",
+"bam": "16a5eb49c37abe5c",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l9",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp… bíp… Bin bị cộc đầu.",
+"bam": "89938d877f4d0305",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.l10",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sai rồi thì sửa. Mình không nản!",
+"bam": "4c5b8867ab7a1c71",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.c1",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Bíp!",
+"bam": "39644e5a8371eda3",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.c2",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Ngôi sao ở trên kệ bên phải.",
+"bam": "c4f9555e3e5a1094",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.c3",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Thùng cứng quá!",
+"bam": "9584fec07011dfdd",
+"coTenHang": false
+},
+{
+"ma": "ch09.t3.c4",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mỗi ô là một bước của Bin.",
+"bam": "4afc457342103836",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l1",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Bin đang nhìn về phía Bắc. Sao ở đâu nhỉ?",
+"bam": "ddde395d63456bb7",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l2",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Sao ở trên kệ, bên phải ô thứ hai.",
+"bam": "275e237d15ecf9ab",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l3",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Thẻ một: tiến 2 bước.",
+"bam": "c3f7b0bfaa831892",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l4",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Thẻ hai: rẽ phải. Như la bàn, phải là hướng Đông!",
+"bam": "0107c0883598580b",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l5",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Thẻ ba: nhặt sao trên kệ!",
+"bam": "9e7d0f78d7eadd5e",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l6",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bin chạy lại: tiến, tiến, rẽ phải… nhặt!",
+"bam": "4e8d97a95d5ffb71",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l7",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp bíp! Bin nhặt được sao rồi!",
+"bam": "8d3ebacebe92a4a2",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.l8",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đúng thứ tự thì Bin đi đúng!",
+"bam": "52681ec584adb0ab",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.c1",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mặt hướng Bắc, rẽ phải là sang Đông.",
+"bam": "09e9a44546ec2338",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.c2",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Tiến 2 bước: đi thẳng hai ô.",
+"bam": "981ca316d8ae6160",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.c3",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Rẽ phải: Bin quay sang bên phải.",
+"bam": "486b3622d74493c1",
+"coTenHang": false
+},
+{
+"ma": "ch09.t4.c4",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Nhặt sao: Bin với tay lấy sao.",
+"bam": "9abf482a89484369",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l1",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Chiều xuống, cả nhóm ra Mũi Hải Đăng.",
+"bam": "69bcb3c0be7cd93a",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l2",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Tặng Cốm ngọn hải đăng tí hon.",
+"bam": "76fa76aac0382e50",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l3",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ngọn hải đăng tí hon nháy đèn xoay tròn.",
+"bam": "cb53fd968f40b121",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l4",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Cảm ơn Bin! Tớ sẽ đặt nó lên bàn học.",
+"bam": "a0ca8e5952e018bf",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l5",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "besao",
+"ten": "Bé Sao",
+"chu": "Làm từng bước một, việc khó cũng xong.",
+"bam": "528d20f5cc68ab69",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l6",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Sai thì sửa. Ông đi chậm cả đời vẫn tới nơi.",
+"bam": "830d68c6c4d377ef",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l7",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ sáng lên, vẽ hòn đảo có hải đăng.",
+"bam": "c90676b37a0b16db",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.l8",
+"chuong": "ch09",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đảo Khởi Đầu lên bản đồ rồi!",
+"bam": "550d5740b1fa3bf0",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.c1",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Đèn quay, đèn sáng!",
+"bam": "16b9145eacf0f1f8",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.c2",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "rua",
+"ten": "Ông Rùa",
+"chu": "Hải đăng soi đường cho thuyền ban đêm.",
+"bam": "fff729a4ebe7abfc",
+"coTenHang": false
+},
+{
+"ma": "ch09.t5.c3",
+"chuong": "ch09",
+"loai": "cham",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Cảm ơn Cốm và Bé Sao!",
+"bam": "e1477172bb5fb3b2",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.cauHoi",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Thẻ lệnh của Robot Bin cần xếp thế nào?",
+"bam": "190a3c1213851682",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.goiY",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Thẻ nào Bin phải làm trước tiên?",
+"bam": "9026ddc674459ddf",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.khen",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Từng bước theo thứ tự.",
+"bam": "e80b5511bdb15ddc",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.lc1",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng thứ tự từng bước",
+"bam": "807751b967e379c0",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.lc2",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Lộn xộn",
+"bam": "cf18dd26d7277137",
+"coTenHang": false
+},
+{
+"ma": "ch09.q1.lc3",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Úp hết xuống",
+"bam": "102a935bd642c3cb",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.cauHoi",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đang nhìn hướng Bắc, rẽ phải là hướng nào?",
+"bam": "2068145abd9a45b4",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.goiY",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Nhớ la bàn của Ba: Đông bên phải.",
+"bam": "49e9115358fd8d22",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.khen",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Giỏi quá! Rẽ phải là sang Đông.",
+"bam": "096dffac706d8f27",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.lc1",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hướng Đông",
+"bam": "8c3bc88e8f21ce4f",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.lc2",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hướng Tây",
+"bam": "1a88850d4bb2e5ea",
+"coTenHang": false
+},
+{
+"ma": "ch09.q2.lc3",
+"chuong": "ch09",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Hướng Nam",
+"bam": "6284030e65a316cf",
+"coTenHang": false
+},
+{
+"ma": "ch09.ket",
+"chuong": "ch09",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Bản đồ có thêm Đảo Khởi Đầu!",
+"bam": "d926fe45757094cb",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Thuyền cập Bến Kỳ Quan. Cờ hội đã treo đầy.",
+"bam": "3cb563f7731463b9",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Nhưng giữa bến, các khối đá đổ ngổn ngang.",
+"bam": "33b48b2e966da1f7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Hu hú… mô hình Kim tự tháp của bác đổ rồi.",
+"bam": "ba1bd2483c5add6e",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Mai là hội rồi. Mà cánh bác mỏi quá…",
+"bam": "d9eeb4d2dd500a91",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bác Cú đừng lo! Cháu xếp giúp bác!",
+"bam": "241b5df6497dff3d",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm bê một khối… hai khối… mệt phờ.",
+"bam": "0f817128e134c5e7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Nhiều khối quá. Một mình cháu không kịp.",
+"bam": "b3617b42f7a82bf9",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Gọi các bạn đi! Tớ bay đi báo tin!",
+"bam": "6e7ba34a877579e0",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Kính bác hơi mờ rồi, cháu ạ.",
+"bam": "2a75d7bc634bfab3",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Khối to, khối nhỏ lẫn lộn hết.",
+"bam": "75e049151bea495d",
+"coTenHang": false
+},
+{
+"ma": "ch10.t1.c3",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Mai là hội Đảo Kỳ Quan đó!",
+"bam": "858019ab474721d8",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Chẳng bao lâu, các bạn từ khắp nơi kéo tới!",
+"bam": "a9a7f3e2bdcfb05c",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Brừm! Tớ chở khối to cho!",
+"bam": "07d53c0cea11729d",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ nhặt khối nhỏ. Lần này tớ hỏi trước nhé!",
+"bam": "04bb635073427e80",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Bin xếp lệnh, đúng thứ tự.",
+"bam": "423eec91fae8869d",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Tớ mang bánh cho cả nhóm ăn lấy sức!",
+"bam": "0c1a15831bef9fe7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Để tớ chia việc cho mọi người nhé.",
+"bam": "b20f67e54cc33710",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Ôi… các cháu đến đông thế này sao?",
+"bam": "a102eba8a5f560d7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bạn bè mà, bác! Đi thôi!",
+"bam": "4097aeaca9cf3b7a",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tớ chở chậm mà chắc!",
+"bam": "72e7bdfa2bcad306",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Cho tớ mượn khối nhỏ nhé?",
+"bam": "3148e9dc3fe8178c",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.c3",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Sẵn sàng!",
+"bam": "d35c166cf9675ce4",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.c4",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Mỗi bạn một việc nào!",
+"bam": "bfe140dbab3ff84f",
+"coTenHang": false
+},
+{
+"ma": "ch10.t2.c5",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "gabby",
+"ten": "Gabby",
+"chu": "Bánh dâu kem của Cakey đó!",
+"bam": "4bc96c48477d590a",
+"coTenHang": true
+},
+{
+"ma": "ch10.t3.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Khối to nhất đặt dưới cùng nhé.",
+"bam": "c339c43c6365ed02",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Tầng một: bốn khối to, thật vững.",
+"bam": "dc8c3fea2135bec6",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "carlita",
+"ten": "Carlita",
+"chu": "Tầng hai: ba khối nhỏ hơn đây!",
+"bam": "a0a02ef475e73e11",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "bin",
+"ten": "Robot Bin",
+"chu": "Bíp! Tầng ba: hai khối.",
+"bam": "8bc531d88470b6cc",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tầng bốn: một khối bé xíu trên đỉnh!",
+"bam": "e4e444a7eed24d88",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Khối to ở dưới, khối nhỏ ở trên.",
+"bam": "02581bbeed142e14",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Thế nên kim tự tháp đứng vững hàng nghìn năm.",
+"bam": "89c52b7c4e9c9b26",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Kim tự tháp đứng sừng sững. Ai cũng reo hò!",
+"bam": "75e25381db352bce",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "doraemon",
+"ten": "Doraemon",
+"chu": "Bốn, ba, hai, một: mười khối tất cả!",
+"bam": "d43b65e1127b1399",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Hu hú! Đẹp quá các cháu ơi!",
+"bam": "b3d4711b651221f7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.c3",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bốn khối to làm móng.",
+"bam": "370c28954a5bb982",
+"coTenHang": false
+},
+{
+"ma": "ch10.t3.c4",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Khối bé nhất ở trên đỉnh!",
+"bam": "59568fa348537aa3",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Cảm ơn các cháu. Bác vui lắm.",
+"bam": "62ea7b5c34bd187c",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bác Cú dang cánh. Cốm bỗng thấy một chỗ trống.",
+"bam": "9831f14aac2661f3",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bác ơi, cánh bác thiếu đúng một chiếc lông.",
+"bam": "bda9242868b8f95c",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Sau tai bác giắt một cây bút chì.",
+"bam": "b7ae3e1af9312261",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lông chim nâu xám… bút chì… ngôi sao bé xíu…",
+"bam": "e867cce4cf327f6e",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bác chính là người vẽ Tấm Bản Đồ Kỳ Thú!",
+"bam": "abddb6572df35a78",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Hu hú… cháu đoán đúng rồi.",
+"bam": "f61d1a8a4aa2ddb2",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Bác già rồi, không tự đi khắp nơi được.",
+"bam": "9acdf93e5c39e8b7",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l9",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Nên bác nhờ Sao Ước mang bản đồ cho cháu.",
+"bam": "edc38b23fadf5064",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l10",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Mỗi lần cháu giúp bạn, bác lặng lẽ bay theo vẽ.",
+"bam": "35a4fa149641f075",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l11",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Bức nào bác cũng ký một ngôi sao bút chì.",
+"bam": "5f70f68952531f47",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.l12",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bí mật hết rồi nhé!",
+"bam": "c37fc38f51e73497",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Chiếc lông này vừa khít cánh bác!",
+"bam": "ff1e9d79bfb89718",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Bút chì của người vẽ bản đồ đây.",
+"bam": "4a9d9d766e006121",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.c3",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Hu hú! Bác vui lắm.",
+"bam": "2a67f0d772da3277",
+"coTenHang": false
+},
+{
+"ma": "ch10.t4.c4",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Tớ giữ bí mật giỏi chưa?",
+"bam": "739f3f3aa7b72856",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Còn một ô trống ở giữa bản đồ.",
+"bam": "40517052997b8199",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Bác để dành cho bức vẽ quan trọng nhất.",
+"bam": "7e8c7331989ffcfb",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Bức vẽ gì thế bác?",
+"bam": "5966a95f363e9ce3",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "cu",
+"ten": "Bác Cú",
+"chu": "Mọi người đứng lại gần nhau nào!",
+"bam": "d35f4e38fb5cdc52",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Các bạn chen nhau, cười toe toét.",
+"bam": "205cd45a9f6c8c0e",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "pandy",
+"ten": "Pandy",
+"chu": "Thám tử Pandy đứng cạnh Cốm nhé!",
+"bam": "69ff6a457b60e04a",
+"coTenHang": true
+},
+{
+"ma": "ch10.t5.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "catrat",
+"ten": "CatRat",
+"chu": "Tớ đứng hàng đầu! À… tớ hỏi trước đã.",
+"bam": "8eba3fb9809fbe63",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bút chì của Bác Cú lướt đi sột soạt.",
+"bam": "9f13d49081b93168",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l9",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ô giữa bản đồ hiện ra: tất cả các bạn!",
+"bam": "c8b019d4d29dc21a",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l10",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Điều quý nhất trên đường đi là bạn bè!",
+"bam": "946be9e9a11a8927",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l11",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Và Bác Cú cũng là bạn của tụi mình!",
+"bam": "60c2b2e93f9f46e9",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.l12",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Bản đồ vẽ thêm Đảo Kỳ Quan lấp lánh.",
+"bam": "8cf5d4f29667a09e",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "nobita",
+"ten": "Nobita",
+"chu": "Ơ… tớ có lọt vào tranh không?",
+"bam": "ed65de58b95a332c",
+"coTenHang": false
+},
+{
+"ma": "ch10.t5.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "george",
+"ten": "George",
+"chu": "Dinosaur cũng muốn vào tranh!",
+"bam": "6640bf97646eea55",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l1",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Tối hôm ấy, Cốm về lại phòng mình.",
+"bam": "7326664b4dd4e99b",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l2",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Đèn sao sáng dịu. Hải đăng tí hon nháy đèn.",
+"bam": "38c629345d488cc3",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l3",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Ba mẹ ơi, nhìn bản đồ của con này!",
+"bam": "3124c3920c50dad4",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l4",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ba",
+"ten": "Ba",
+"chu": "Kín cả rồi! Con đi được xa thật đấy.",
+"bam": "eef8fd2ddc1e2b45",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l5",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Đi đâu con cũng nhớ báo mẹ. Giỏi lắm.",
+"bam": "be338dd0a52e8adf",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l6",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Lần sau, mình vẽ thêm nơi mới nhé, Sao Ước?",
+"bam": "0061b0353c731278",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l7",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "sao",
+"ten": "Sao Ước",
+"chu": "Bí mật! Ngủ ngon nhé, Cốm.",
+"bam": "e8fc6558b855dbd0",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l8",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Cốm kẹp chiếc lông chim vào sách làm dấu.",
+"bam": "feb9bd387cd17411",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l9",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ngoài cửa sổ, Bác Cú khẽ vẫy cánh chào.",
+"bam": "7fdec480c21901ed",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.l10",
+"chuong": "ch10",
+"loai": "chinh",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Ngủ ngon, Cốm. Hẹn gặp lại ở chuyến đi sau!",
+"bam": "7279b503afe620bd",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.c1",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Mười nơi, và cả nhóm ở giữa!",
+"bam": "f60baf797ae9ffc6",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.c2",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Đèn sao của đêm sợ tối.",
+"bam": "3e55940302d563ae",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.c3",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "com",
+"ten": "Cốm",
+"chu": "Quà của Robot Bin đó!",
+"bam": "d82c7b1158395daf",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.c4",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "ke",
+"ten": "Dẫn truyện",
+"chu": "Hu hú… chúc Cốm ngủ ngon.",
+"bam": "842519f86a75132d",
+"coTenHang": false
+},
+{
+"ma": "ch10.t6.c5",
+"chuong": "ch10",
+"loai": "cham",
+"vai": "me",
+"ten": "Mẹ",
+"chu": "Mai con đọc tiếp nhé.",
+"bam": "ef28583931ed51dd",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.cauHoi",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Xây kim tự tháp, khối nào đặt dưới cùng?",
+"bam": "71d94e182bf2a151",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.goiY",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Kim tự tháp phải đứng thật vững đấy.",
+"bam": "69beace8a1a94bb3",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.khen",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Khối to ở dưới cùng.",
+"bam": "0e9d331cfdc9afba",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.lc1",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khối to nhất",
+"bam": "e2725a43ed9a5b67",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.lc2",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khối nhỏ nhất",
+"bam": "8b0ab1ef98fa644f",
+"coTenHang": false
+},
+{
+"ma": "ch10.q1.lc3",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Khối nào cũng được",
+"bam": "0b9a2dcebc869115",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.cauHoi",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ai đã vẽ Tấm Bản Đồ Kỳ Thú?",
+"bam": "5a5c9be6d194b2bd",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.goiY",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ai giắt bút chì sau tai nhỉ?",
+"bam": "a2371e484519a839",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.khen",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Bác Cú vẽ bản đồ.",
+"bam": "d0c2ba1f7a3791c5",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.lc1",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bác Cú",
+"bam": "8d504f4b969aea93",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.lc2",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Robot Bin",
+"bam": "74c39a3381e8a46d",
+"coTenHang": false
+},
+{
+"ma": "ch10.q2.lc3",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "CatRat",
+"bam": "3b6a45c373e1cb93",
+"coTenHang": true
+},
+{
+"ma": "ch10.q3.cauHoi",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Điều quý nhất trên hành trình là gì?",
+"bam": "6e01da8f951784a6",
+"coTenHang": false
+},
+{
+"ma": "ch10.q3.goiY",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Ai đã kéo tới giúp Cốm và Bác Cú?",
+"bam": "be79c55d31e20ff8",
+"coTenHang": false
+},
+{
+"ma": "ch10.q3.khen",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đúng rồi! Bạn bè là quý nhất.",
+"bam": "56d1d9d6c7ebee33",
+"coTenHang": false
+},
+{
+"ma": "ch10.q3.lc1",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bạn bè",
+"bam": "003761bccdf475f7",
+"coTenHang": false
+},
+{
+"ma": "ch10.q3.lc2",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Bánh ngọt",
+"bam": "79f67450b0de2387",
+"coTenHang": false
+},
+{
+"ma": "ch10.q3.lc3",
+"chuong": "ch10",
+"loai": "cauhoi",
+"vai": "",
+"ten": "",
+"chu": "Đồ chơi",
+"bam": "424e55bc78283110",
+"coTenHang": false
+},
+{
+"ma": "ch10.ket",
+"chuong": "ch10",
+"loai": "ket",
+"vai": "",
+"ten": "",
+"chu": "Thêm Đảo Kỳ Quan và cả nhóm ở giữa!",
+"bam": "67cbb6f51829eac5",
+"coTenHang": false
+}
+]

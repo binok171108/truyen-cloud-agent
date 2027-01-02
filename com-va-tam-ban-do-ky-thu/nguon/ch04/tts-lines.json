@@ -1,0 +1,574 @@
+{
+ "chapter": "com-ch04",
+ "title": "Chương 4: Đậu và con dốc lớn",
+ "lines": [
+  {
+   "id": "com-ch04-t1-l1",
+   "goc": "ch04.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khu tốc độ vừa mở đường đua mới tinh."
+  },
+  {
+   "id": "com-ch04-t1-l2",
+   "goc": "ch04.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa đường có một con dốc thật lớn."
+  },
+  {
+   "id": "com-ch04-t1-l3",
+   "goc": "ch04.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đậu ơi, chiều nay cậu đua phải không?"
+  },
+  {
+   "id": "com-ch04-t1-l4",
+   "goc": "ch04.t1.l4",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Ừ… nhưng con dốc kia cao quá."
+  },
+  {
+   "id": "com-ch04-t1-l5",
+   "goc": "ch04.t1.l5",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ sợ lao xuống nhanh quá, không dừng được."
+  },
+  {
+   "id": "com-ch04-t1-l6",
+   "goc": "ch04.t1.l6",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Hay là… tớ không đua nữa."
+  },
+  {
+   "id": "com-ch04-t1-l7",
+   "goc": "ch04.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đừng bỏ vội! Mình tìm hiểu con dốc đã."
+  },
+  {
+   "id": "com-ch04-t1-l8",
+   "goc": "ch04.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ biết chỗ có hai cái dốc gỗ!"
+  },
+  {
+   "id": "com-ch04-t1-c1",
+   "goc": "ch04.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dốc lớn nhất khu tốc độ!"
+  },
+  {
+   "id": "com-ch04-t1-c2",
+   "goc": "ch04.t1.c2",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bíp bíp… tớ hơi run."
+  },
+  {
+   "id": "com-ch04-t1-c3",
+   "goc": "ch04.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cờ caro là vạch đích đó!"
+  },
+  {
+   "id": "com-ch04-t2-l1",
+   "goc": "ch04.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm dựng hai dốc gỗ: một thấp, một cao."
+  },
+  {
+   "id": "com-ch04-t2-l2",
+   "goc": "ch04.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thả hai xe cùng lúc nhé. Một, hai, ba!"
+  },
+  {
+   "id": "com-ch04-t2-l3",
+   "goc": "ch04.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai chiếc xe đồ chơi lăn xuống dốc."
+  },
+  {
+   "id": "com-ch04-t2-l4",
+   "goc": "ch04.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xe ở dốc cao chạy nhanh hơn, xa hơn!"
+  },
+  {
+   "id": "com-ch04-t2-l5",
+   "goc": "ch04.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dốc càng cao, xe lăn xuống càng nhanh."
+  },
+  {
+   "id": "com-ch04-t2-l6",
+   "goc": "ch04.t2.l6",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Vậy dốc lớn sẽ làm tớ chạy rất nhanh…"
+  },
+  {
+   "id": "com-ch04-t2-l7",
+   "goc": "ch04.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đúng. Nên cậu cần đi chậm mà chắc."
+  },
+  {
+   "id": "com-ch04-t2-l8",
+   "goc": "ch04.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phanh nhẹ, nhìn thẳng, giữ chắc tay lái."
+  },
+  {
+   "id": "com-ch04-t2-l9",
+   "goc": "ch04.t2.l9",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ… tớ sẽ thử xem."
+  },
+  {
+   "id": "com-ch04-t2-c1",
+   "goc": "ch04.t2.c1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dốc thấp: xe lăn chậm hơn."
+  },
+  {
+   "id": "com-ch04-t2-c2",
+   "goc": "ch04.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dốc cao: xe lăn nhanh hơn."
+  },
+  {
+   "id": "com-ch04-t2-c3",
+   "goc": "ch04.t2.c3",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Xe xanh bé xíu, dễ thương ghê."
+  },
+  {
+   "id": "com-ch04-t2-c4",
+   "goc": "ch04.t2.c4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vèo! Xe đỏ chạy xa quá!"
+  },
+  {
+   "id": "com-ch04-t3-l1",
+   "goc": "ch04.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các xe đua xếp hàng ở vạch xuất phát."
+  },
+  {
+   "id": "com-ch04-t3-l2",
+   "goc": "ch04.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khán đài đông vui, cờ màu bay phấp phới."
+  },
+  {
+   "id": "com-ch04-t3-l3",
+   "goc": "ch04.t3.l3",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cố lên Đậu! Bọn tớ cổ vũ cậu!"
+  },
+  {
+   "id": "com-ch04-t3-l4",
+   "goc": "ch04.t3.l4",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bánh xe tớ run quá…"
+  },
+  {
+   "id": "com-ch04-t3-l5",
+   "goc": "ch04.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hít thật sâu nào. Thở ra từ từ."
+  },
+  {
+   "id": "com-ch04-t3-l6",
+   "goc": "ch04.t3.l6",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Hít vào… thở ra… tớ thấy đỡ hơn rồi."
+  },
+  {
+   "id": "com-ch04-t3-l7",
+   "goc": "ch04.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn đỏ. Đèn vàng. Đèn xanh!"
+  },
+  {
+   "id": "com-ch04-t3-l8",
+   "goc": "ch04.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Brừm! Các xe vụt đi. Đậu lăn bánh theo."
+  },
+  {
+   "id": "com-ch04-t3-c1",
+   "goc": "ch04.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đỏ: chờ. Vàng: sẵn sàng. Xanh: đi!"
+  },
+  {
+   "id": "com-ch04-t3-c2",
+   "goc": "ch04.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lông chim bay theo gió từ khán đài!"
+  },
+  {
+   "id": "com-ch04-t3-c3",
+   "goc": "ch04.t3.c3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sột soạt… có ai đang vẽ trên khán đài."
+  },
+  {
+   "id": "com-ch04-t3-c4",
+   "goc": "ch04.t3.c4",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đậu cố lên! Cố lên!"
+  },
+  {
+   "id": "com-ch04-t4-l1",
+   "goc": "ch04.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu leo lên đỉnh con dốc lớn."
+  },
+  {
+   "id": "com-ch04-t4-l2",
+   "goc": "ch04.t4.l2",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Cao quá! Tớ thấy cả khán đài bé xíu."
+  },
+  {
+   "id": "com-ch04-t4-l3",
+   "goc": "ch04.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi chậm mà chắc! Phanh nhẹ thôi!"
+  },
+  {
+   "id": "com-ch04-t4-l4",
+   "goc": "ch04.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu phanh nhẹ, từ từ xuống dốc."
+  },
+  {
+   "id": "com-ch04-t4-l5",
+   "goc": "ch04.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các xe khác vèo qua, nhưng Đậu không vội."
+  },
+  {
+   "id": "com-ch04-t4-l6",
+   "goc": "ch04.t4.l6",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mình làm được! Mình đang xuống dốc thật!"
+  },
+  {
+   "id": "com-ch04-t4-l7",
+   "goc": "ch04.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giỏi lắm! Dũng cảm quá đi!"
+  },
+  {
+   "id": "com-ch04-t4-c1",
+   "goc": "ch04.t4.c1",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ vẫn sợ, nhưng tớ vẫn đi."
+  },
+  {
+   "id": "com-ch04-t4-c2",
+   "goc": "ch04.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Phanh nhẹ thì xuống dốc an toàn."
+  },
+  {
+   "id": "com-ch04-t4-c3",
+   "goc": "ch04.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vèo vèo! Nhanh như gió!"
+  },
+  {
+   "id": "com-ch04-t5-l1",
+   "goc": "ch04.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu về đích sau cùng."
+  },
+  {
+   "id": "com-ch04-t5-l2",
+   "goc": "ch04.t5.l2",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ về cuối mất rồi…"
+  },
+  {
+   "id": "com-ch04-t5-l3",
+   "goc": "ch04.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhưng cả khán đài đứng dậy vỗ tay!"
+  },
+  {
+   "id": "com-ch04-t5-l4",
+   "goc": "ch04.t5.l4",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cậu dám xuống dốc lớn! Thật đáng khen!"
+  },
+  {
+   "id": "com-ch04-t5-l5",
+   "goc": "ch04.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cố gắng còn quý hơn về nhất đấy."
+  },
+  {
+   "id": "com-ch04-t5-l6",
+   "goc": "ch04.t5.l6",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Lần sau, tớ sẽ thử nhanh hơn một chút!"
+  },
+  {
+   "id": "com-ch04-t5-l7",
+   "goc": "ch04.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ sáng lên, vẽ lá cờ caro nhỏ."
+  },
+  {
+   "id": "com-ch04-t5-l8",
+   "goc": "ch04.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khu tốc độ lên bản đồ rồi!"
+  },
+  {
+   "id": "com-ch04-t5-l9",
+   "goc": "ch04.t5.l9",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đậu là người can đảm nhất hôm nay!"
+  },
+  {
+   "id": "com-ch04-q1-cauHoi",
+   "goc": "ch04.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe ở dốc nào chạy nhanh hơn?"
+  },
+  {
+   "id": "com-ch04-q1-khen",
+   "goc": "ch04.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Dốc càng cao, xe càng nhanh."
+  },
+  {
+   "id": "com-ch04-q1-goiY",
+   "goc": "ch04.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ hai chiếc xe đồ chơi trên dốc gỗ."
+  },
+  {
+   "id": "com-ch04-q1-lc1",
+   "goc": "ch04.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dốc cao"
+  },
+  {
+   "id": "com-ch04-q1-lc2",
+   "goc": "ch04.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dốc thấp"
+  },
+  {
+   "id": "com-ch04-q1-lc3",
+   "goc": "ch04.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhanh như nhau"
+  },
+  {
+   "id": "com-ch04-q2-cauHoi",
+   "goc": "ch04.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu về cuối. Vì sao ai cũng vỗ tay?"
+  },
+  {
+   "id": "com-ch04-q2-khen",
+   "goc": "ch04.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng! Cố gắng quý hơn thắng."
+  },
+  {
+   "id": "com-ch04-q2-goiY",
+   "goc": "ch04.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu đã dám làm điều gì?"
+  },
+  {
+   "id": "com-ch04-q2-lc1",
+   "goc": "ch04.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Đậu đã cố gắng"
+  },
+  {
+   "id": "com-ch04-q2-lc2",
+   "goc": "ch04.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì Đậu về nhất"
+  },
+  {
+   "id": "com-ch04-q2-lc3",
+   "goc": "ch04.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì trời đẹp"
+  },
+  {
+   "id": "com-ch04-ket",
+   "goc": "ch04.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm Khu tốc độ!"
+  },
+  {
+   "id": "com-ch04-t5-c1",
+   "goc": "ch04.t5.c1",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vỗ tay to lên nào!"
+  },
+  {
+   "id": "com-ch04-t5-c2",
+   "goc": "ch04.t5.c2",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Tớ đã qua dốc lớn rồi!"
+  },
+  {
+   "id": "com-ch04-t5-c3",
+   "goc": "ch04.t5.c3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai về đích cũng giỏi!"
+  }
+ ]
+}

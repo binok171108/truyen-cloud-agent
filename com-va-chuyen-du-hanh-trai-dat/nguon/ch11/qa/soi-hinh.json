@@ -1,0 +1,96 @@
+{
+ "ma": "dbb998057b3cfd67fa4c580075821672",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch11/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là tháp san hô đỏ cam nhiều tầng bên phải. Lớp gần có ụ san hô tổ ong và máy thời gian đang hạ xuống góc trái. Cổng xoáy ở sau lưng, ba bạn lộ mặt, chân chạm cát; máy lơ lửng là cố ý vì đang lặn xuống."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch11/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là vách đá hồng hai bên và cụm đá tròn lam chàm bên phải. Lớp gần có ba vũng nước và sỏi. Máy còn trên không vì đang đáp. Cốm và Tí quay nghiêng nhìn máy, không ai chìm đất."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch11/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là tảng đá rêu lam chàm bên phải các bạn. Lớp gần có vũng nước và sỏi hồng. Cốm quay nghiêng nhìn rêu nên chỉ thấy nửa mặt, cả nhóm đứng vững trên bờ."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch11/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là dãy vách đá hồng trơ bên trái, rồi tảng đá rêu ngay sau nhóm. Lớp gần có ba vũng nước và máy thời gian. Cốm và Tí quay lưng vì đang ngắm rêu, Lịch Nhỏ nhìn ra; không ai lơ lửng."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch11/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là vách băng cao có sọc cột đứng chạy gần hết khung. Lớp gần có đồi đá tím và tảng tuyết tròn hai bên. Máy đang đáp bên phải, Tí quay nghiêng nhìn theo, chân các bạn đều chạm đất."
+  },
+  {
+   "cho": "s1b5",
+   "hoi": "Đặt /tmp/soi/ch11/s1b5-truoc.jpg cạnh s1b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước là vỏ nón sọc đỏ kín. Sau khi kéo, nửa vỏ trước xoay ra sau, lộ thân hồng và tám buồng nhỏ mỗi buồng một màu có vách kem. Bé hiểu là mình vừa mở vỏ; các buồng gần chóp khá bé."
+  },
+  {
+   "cho": "s3b5",
+   "hoi": "Đặt /tmp/soi/ch11/s3b5-truoc.jpg cạnh s3b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước chỉ có bốn mảng rêu nhỏ. Sau khi vuốt sóng, rêu phủ dày đỉnh đá và có thêm mảng trên hòn bên phải vốn trơ. Bé thấy rõ rêu loang rộng ra."
+  },
+  {
+   "cho": "s4b5",
+   "hoi": "Đặt /tmp/soi/ch11/s4b5-truoc.jpg cạnh s4b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước là ba mặt vũng loá nắng. Sau khi chạm thì nước trong: vũng trái có bọ ba thuỳ lam vàng, vũng giữa có ốc nhỏ vỏ cam, vũng phải chỉ có sỏi. Bé hiểu mình vừa tìm ra bạn nhỏ."
+  },
+  {
+   "cho": "s5b4",
+   "hoi": "Đặt /tmp/soi/ch11/s5b4-truoc.jpg cạnh s5b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước nước đầy vịnh, băng thấp. Sau khi kéo, ba khối băng cao gần gấp đôi, nước rút xa, lộ bãi cát vàng có san hô và đá. Nhìn hai ảnh là thấy băng dày thì biển cạn."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/11.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "s5b7: vũng nước từng bị cồn cát che nửa, đã làm phẳng bãi và nâng vũng. s5b10: Cốm từng bị phụ đề cắt ngang chân, đã lùi máy quay. s2b6: khung chỉ có đá với hai đốm rêu, hơi trống, người nói Sao Ước ở ngoài khung; giữ vì cần nhìn gần đốm xanh bé xíu."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch11/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Chương 9 là quả cầu băng tròn giữa đá nhọn, chương 10 là các ống đứng thẳng mọc thành chùm. Chương 11 là tháp tầng đĩa xếp chồng và một chiếc vỏ nón dài nằm ngang bên phải, nhóm bạn dồn sang trái."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Không có biển hiệu nào mang chữ. Bảng hai mươi bạn biển chỉ có hình, vở của Tí là nét nguệch ngoạc, mặt đồng hồ máy chỉ có vạch."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: bang20.glb: 11500 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ bảng này: hai mươi hình con vật nhỏ phải nhìn ra được từng loài ở s5b5, bảng chỉ hiện trong một câu."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: bo.glb: 5080 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ bọ ba thuỳ: khung cận s4b7 và s5b7 cần thấy rõ từng đốt, chân và râu, bớt lưới thì các đốt dính vào nhau."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: dep.glb: 5200 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ cây dẹt: bốn cụm dải lá chẻ đôi, ở s3b7 máy quay áp sát nên cần mép dải tròn đều."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: oc.glb: 12400 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ ốc anh vũ: đây là nhân vật chính dài hơn hai mét, có tám buồng, tám tua cử động riêng và vẫn dưới mức tối đa 13.000."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: reu.glb: 9898 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ rêu: gồm mười một mảng rời để loang dần theo từng lần vuốt, tính ra mỗi mảng chưa tới 900 tam giác."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s4b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ khung s4b1: mở ảnh thấy giày của cả ba bạn đều nằm trên mép phụ đề; đã nới khung hai lần, lùi thêm nữa thì các bạn quá nhỏ."
+  }
+ ]
+}

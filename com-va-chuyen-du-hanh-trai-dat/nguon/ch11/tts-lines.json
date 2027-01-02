@@ -1,0 +1,614 @@
+{
+ "chapter": "traidat-ch11",
+ "title": "Chương 11: Biển ốc anh vũ và cây rêu đầu tiên",
+ "lines": [
+  {
+   "id": "traidat-ch11-t1-l1",
+   "goc": "td11.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian lặn xuống biển, cách đây khoảng bốn trăm bảy mươi triệu năm. Nước trong xanh, đầy sự sống."
+  },
+  {
+   "id": "traidat-ch11-t1-l2",
+   "goc": "td11.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Oa, có những ụ nhiều màu như hoa dưới đáy biển kìa, Lịch Nhỏ!"
+  },
+  {
+   "id": "traidat-ch11-t1-l3",
+   "goc": "td11.t1.l3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là san hô, Cốm ạ. Hồi này biển có nhiều loài san hô, làm chỗ ở cho nhiều bạn nhỏ."
+  },
+  {
+   "id": "traidat-ch11-t1-l4",
+   "goc": "td11.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, có một chiếc vỏ dài như cái nón đang bò tới kìa!"
+  },
+  {
+   "id": "traidat-ch11-t1-l5",
+   "goc": "td11.t1.l5",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là ốc anh vũ vỏ thẳng. Vỏ của bạn ấy dài như một cây gậy, chia thành nhiều buồng nhỏ."
+  },
+  {
+   "id": "traidat-ch11-t1-l6",
+   "goc": "td11.t1.l6",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bạn ấy to không hả Lịch Nhỏ? Có đáng sợ không?"
+  },
+  {
+   "id": "traidat-ch11-t1-l7",
+   "goc": "td11.t1.l7",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có bạn dài tới vài mét. Bạn ấy là một trong những kẻ săn mồi lớn của biển hồi ấy, dùng tua để bắt con mồi."
+  },
+  {
+   "id": "traidat-ch11-t1-l8",
+   "goc": "td11.t1.l8",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "May quá, tớ chỉ đứng nhìn trong bong bóng bảo vệ thôi!"
+  },
+  {
+   "id": "traidat-ch11-t1-l9",
+   "goc": "td11.t1.l9",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Biển thật đông vui. Nhưng trên bờ thì sao nhỉ? Mình lên bờ xem nhé!"
+  },
+  {
+   "id": "traidat-ch11-t1-c1",
+   "goc": "td11.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "San hô đỏ cam đẹp như hoa!"
+  },
+  {
+   "id": "traidat-ch11-t1-c2",
+   "goc": "td11.t1.c2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ốc anh vũ bơi bằng cách phun nước ra phía sau."
+  },
+  {
+   "id": "traidat-ch11-t1-c3",
+   "goc": "td11.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Biển hôm nay trong vắt!"
+  },
+  {
+   "id": "traidat-ch11-t2-l1",
+   "goc": "td11.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian đáp xuống một bờ biển toàn đá, vẫn cách đây khoảng bốn trăm bảy mươi triệu năm."
+  },
+  {
+   "id": "traidat-ch11-t2-l2",
+   "goc": "td11.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Oa, trơ trọi quá! Không có cây, không có hoa gì hết."
+  },
+  {
+   "id": "traidat-ch11-t2-l3",
+   "goc": "td11.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Tí. Hồi đó đất liền chỉ có đá, cát và gió."
+  },
+  {
+   "id": "traidat-ch11-t2-l4",
+   "goc": "td11.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ở đây vắng và buồn quá, Lịch Nhỏ ơi."
+  },
+  {
+   "id": "traidat-ch11-t2-l5",
+   "goc": "td11.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đừng buồn, Cốm. Nhìn chỗ đá ướt gần mép nước kia kìa."
+  },
+  {
+   "id": "traidat-ch11-t2-l6",
+   "goc": "td11.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có một chút xanh nhỏ xíu ở đó, Cốm ơi! Leng keng!"
+  },
+  {
+   "id": "traidat-ch11-t2-l7",
+   "goc": "td11.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đâu, đâu? Mình lại gần xem nhé!"
+  },
+  {
+   "id": "traidat-ch11-t2-c1",
+   "goc": "td11.t2.c1",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đá nằm đây bao lâu rồi nhỉ?"
+  },
+  {
+   "id": "traidat-ch11-t2-c2",
+   "goc": "td11.t2.c2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình vẫn ở trong bong bóng, có đủ không khí thở."
+  },
+  {
+   "id": "traidat-ch11-t2-c3",
+   "goc": "td11.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Gió thổi vù vù trên bờ đá!"
+  },
+  {
+   "id": "traidat-ch11-t3-l1",
+   "goc": "td11.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở sát mép nước, trên những hòn đá ướt, có một tấm thảm xanh mịn."
+  },
+  {
+   "id": "traidat-ch11-t3-l2",
+   "goc": "td11.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tấm thảm xanh này trông mềm như cái nệm vậy, Lịch Nhỏ ơi!"
+  },
+  {
+   "id": "traidat-ch11-t3-l3",
+   "goc": "td11.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là rêu, Cốm ạ. Rêu là một trong những loài thực vật đầu tiên lên cạn."
+  },
+  {
+   "id": "traidat-ch11-t3-l4",
+   "goc": "td11.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Rêu tí hon vậy mà dám lên bờ trước tiên hả?"
+  },
+  {
+   "id": "traidat-ch11-t3-l5",
+   "goc": "td11.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy. Rêu chỉ mọc ở chỗ ẩm gần nước, vì ở đó rêu dễ sống nhất."
+  },
+  {
+   "id": "traidat-ch11-t3-l6",
+   "goc": "td11.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mấy mảng xanh dẹt nằm sát đá kia là gì hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t3-l7",
+   "goc": "td11.t3.l7",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó cũng là cây giống rêu, dẹt như dải lá nhỏ, nằm sát mặt đá. Cây chưa có thân, chưa có lá hay hoa."
+  },
+  {
+   "id": "traidat-ch11-t3-l8",
+   "goc": "td11.t3.l8",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mảng xanh nằm sát đá như đang ngủ trưa vậy!"
+  },
+  {
+   "id": "traidat-ch11-t3-c1",
+   "goc": "td11.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Rêu trông mềm như tấm nệm xanh nhỏ xíu!"
+  },
+  {
+   "id": "traidat-ch11-t3-c2",
+   "goc": "td11.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cây đầu tiên thấp sát đất, chưa có thân hay hoa."
+  },
+  {
+   "id": "traidat-ch11-t3-c3",
+   "goc": "td11.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỗ nào có nước là có rêu!"
+  },
+  {
+   "id": "traidat-ch11-t4-l1",
+   "goc": "td11.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rêu lan thành từng mảng nhỏ sát mép nước. Xa bờ hơn, đất vẫn toàn đá trơ."
+  },
+  {
+   "id": "traidat-ch11-t4-l2",
+   "goc": "td11.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ơ, sao chỗ xa bờ không có rêu hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t4-l3",
+   "goc": "td11.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Rêu cần ẩm, nên chỉ mọc sát mép nước thôi. Chỗ khô xa bờ vẫn toàn đá."
+  },
+  {
+   "id": "traidat-ch11-t4-l4",
+   "goc": "td11.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thế đã có con vật nào sống trên bờ chưa, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t4-l5",
+   "goc": "td11.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chưa đâu, Cốm. Các bạn động vật vẫn ở dưới nước. Nhìn vũng nước kia kìa."
+  },
+  {
+   "id": "traidat-ch11-t4-l6",
+   "goc": "td11.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có một bạn dẹt dẹt, nhiều đốt nằm trong vũng nước! Leng keng!"
+  },
+  {
+   "id": "traidat-ch11-t4-l7",
+   "goc": "td11.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là bọ ba thuỳ, một bạn sống ở biển. Bạn ấy chỉ ở dưới nước thôi."
+  },
+  {
+   "id": "traidat-ch11-t4-l8",
+   "goc": "td11.t4.l8",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy trên bờ mới chỉ có rêu. Sau này mới có các bạn nhỏ bò lên bờ nhỉ!"
+  },
+  {
+   "id": "traidat-ch11-t4-c1",
+   "goc": "td11.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Rêu chỉ mọc thành mảng nhỏ ven nước."
+  },
+  {
+   "id": "traidat-ch11-t4-c2",
+   "goc": "td11.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chào bạn bọ ba thuỳ dưới nước nhé!"
+  },
+  {
+   "id": "traidat-ch11-t4-c3",
+   "goc": "td11.t4.c3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chỗ khô thì rêu chưa sống được."
+  },
+  {
+   "id": "traidat-ch11-t5-l1",
+   "goc": "td11.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian nhảy tới cách đây khoảng bốn trăm bốn mươi lăm triệu năm. Trời bắt đầu lạnh đi."
+  },
+  {
+   "id": "traidat-ch11-t5-l2",
+   "goc": "td11.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Băng trắng phủ dần vùng đất ở gần cực nam của Trái Đất."
+  },
+  {
+   "id": "traidat-ch11-t5-l3",
+   "goc": "td11.t5.l3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Brừ! Lạnh quá! Nước ở biển thì sao hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t5-l4",
+   "goc": "td11.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nước biển bị giữ lại thành băng, nên mực nước hạ thấp. Nhiều bạn nhỏ ở biển nông không còn chỗ ở."
+  },
+  {
+   "id": "traidat-ch11-t5-l5",
+   "goc": "td11.t5.l5",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Biển lạnh đi và thấp xuống, nên rất nhiều loài biến mất. Đây là lần tuyệt chủng lớn đầu tiên, mất hơn tám phần mười số loài ở biển."
+  },
+  {
+   "id": "traidat-ch11-t5-l6",
+   "goc": "td11.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Buồn quá! Các bạn ốc và san hô đâu hết rồi hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t5-l7",
+   "goc": "td11.t5.l7",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không phải tất cả đâu, Cốm. Nhiều bạn vẫn sống sót, rồi sinh sôi lại khi trời ấm lên."
+  },
+  {
+   "id": "traidat-ch11-t5-l8",
+   "goc": "td11.t5.l8",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Rồi băng có tan không hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch11-t5-l9",
+   "goc": "td11.t5.l9",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có chứ, Sao Ước. Băng tan, biển đầy lại, và chặng sau mình sẽ gặp những chú cá thật đông vui!"
+  },
+  {
+   "id": "traidat-ch11-t5-l10",
+   "goc": "td11.t5.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Rêu lên cạn trước tiên. Ở biển, băng hà làm rất nhiều loài biến mất."
+  },
+  {
+   "id": "traidat-ch11-q1-cauHoi",
+   "goc": "td11.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây đầu tiên lên cạn giống gì?"
+  },
+  {
+   "id": "traidat-ch11-q1-khen",
+   "goc": "td11.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Những cây đầu tiên lên cạn giống rêu."
+  },
+  {
+   "id": "traidat-ch11-q1-goiY",
+   "goc": "td11.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tấm thảm xanh mềm ở chỗ ẩm."
+  },
+  {
+   "id": "traidat-ch11-q1-lc1",
+   "goc": "td11.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rêu"
+  },
+  {
+   "id": "traidat-ch11-q1-lc2",
+   "goc": "td11.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây dừa"
+  },
+  {
+   "id": "traidat-ch11-q1-lc3",
+   "goc": "td11.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cây thông"
+  },
+  {
+   "id": "traidat-ch11-q2-cauHoi",
+   "goc": "td11.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rêu mọc ở chỗ nào?"
+  },
+  {
+   "id": "traidat-ch11-q2-khen",
+   "goc": "td11.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Rêu mọc ở chỗ ẩm gần nước."
+  },
+  {
+   "id": "traidat-ch11-q2-goiY",
+   "goc": "td11.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhớ chỗ đá ướt gần mép nước."
+  },
+  {
+   "id": "traidat-ch11-q2-lc1",
+   "goc": "td11.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ ẩm gần nước"
+  },
+  {
+   "id": "traidat-ch11-q2-lc2",
+   "goc": "td11.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa sa mạc"
+  },
+  {
+   "id": "traidat-ch11-q2-lc3",
+   "goc": "td11.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên núi lửa"
+  },
+  {
+   "id": "traidat-ch11-q3-cauHoi",
+   "goc": "td11.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Băng hà cuối Ordovic làm gì với sự sống?"
+  },
+  {
+   "id": "traidat-ch11-q3-khen",
+   "goc": "td11.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Băng hà làm hơn tám phần mười số loài ở biển biến mất."
+  },
+  {
+   "id": "traidat-ch11-q3-goiY",
+   "goc": "td11.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biển lạnh và thấp xuống."
+  },
+  {
+   "id": "traidat-ch11-q3-lc1",
+   "goc": "td11.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhiều loài biến mất"
+  },
+  {
+   "id": "traidat-ch11-q3-lc2",
+   "goc": "td11.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biển thêm đông vui"
+  },
+  {
+   "id": "traidat-ch11-q3-lc3",
+   "goc": "td11.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ốc thành cá"
+  },
+  {
+   "id": "traidat-ch11-ket",
+   "goc": "td11.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Cây lên cạn!"
+  },
+  {
+   "id": "traidat-ch11-t5-c1",
+   "goc": "td11.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Băng phủ trắng vùng đất cực nam."
+  },
+  {
+   "id": "traidat-ch11-t5-c2",
+   "goc": "td11.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ lạnh run cả người!"
+  },
+  {
+   "id": "traidat-ch11-t5-c3",
+   "goc": "td11.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Băng lấp lánh!"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "ma": "70ea88d234e866319a3f4760075ee2f3",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch12/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là đồi cát xanh lượn sóng ngay sau cổng. Lớp gần có chùm huệ biển bên trái và đá tím. Bốn bạn vừa ra khỏi cổng nên đứng sát, tai Tí che nhẹ mép Lịch Nhỏ, mặt ai cũng thấy; chân chạm cát."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch12/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là rạn đá nhiều bậc bên phải. Lớp gần có san hô hồng, hải quỳ tím và khúc gỗ nhỏ. Cốm quay nghiêng nhìn cá giáp đầu đang bơi tới, không ai bị che hay chìm."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch12/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Sau lưng là chồng rạn đá tím cam có san hô trên nóc. Lớp gần có san hô não xanh và đá cuội. Cá giáp đầu, đàn cá vàng, cá vây hồng bơi phía trên; ba bạn đứng vững trên cát, mặt rõ."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch12/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là khúc cây trôi còn bộ rễ nằm dốc trên bờ bùn. Lớp gần có máy thời gian và Tích-ta-a-lích. Không ai bị che mặt, chân các bạn chạm bùn, vây cá cũng chạm bùn."
+  },
+  {
+   "cho": "s1b6",
+   "hoi": "Đặt /tmp/soi/ch12/s1b6-truoc.jpg cạnh s1b6-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: chú cá ngửa miệng đón mẩu thức ăn, số đếm 1/5. Sau: hết thức ăn, cá nằm ngang lại và mập hơn khoảng một phần năm, Tí reo. Bé hiểu cá đã ăn; phần lớn lên thì hơi khó nhận ra."
+  },
+  {
+   "cho": "s2b7",
+   "hoi": "Đặt /tmp/soi/ch12/s2b7-truoc.jpg cạnh s2b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: ốc, tôm và mẩu thức ăn trôi trước miệng ngậm. Sau: ba món biến mất, miệng vừa khép, có bọt. Lúc kéo thì hàm há dần rồi ngoạm, bé thấy rõ mình cho cá ăn."
+  },
+  {
+   "cho": "s3b7",
+   "hoi": "Đặt /tmp/soi/ch12/s3b7-truoc.jpg cạnh s3b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: khe mang hồng nhạt, giọt ôxy chờ trước mũi cá cùng dãy hạt dẫn đường. Sau: giọt đi hết đường, năm khe mang đỏ tươi và phồng lên. Nhìn là biết mang đã nhận ôxy."
+  },
+  {
+   "cho": "s4b5",
+   "hoi": "Đặt /tmp/soi/ch12/s4b5-truoc.jpg cạnh s4b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: Tích-ta-a-lích nằm thấp, đầu ngang mặt bùn. Sau: bạn ấy đã nhích sang trái, người cao hơn, đầu ngẩng hẳn lên. Bé thấy mỗi nhịp gõ là một lần chống vây."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/12.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s4b6 (Tích-ta-a-lích bị cắt ở mép phải), s3b6 (cá mang chỉ còn nửa đầu ở mép trái), s2b5 (Lịch Nhỏ nói mà không có trong khung vì cận cảnh giáp). Đã sửa các khung cắt ngang người ở s1b4, s1b5, s1b6, s2b5, s2b7, s3b5, s3b7, s4b3, s4b5."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch12/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa 12 là các bậc đá nằm ngang hai bên, giữa là khoảng trống có con cá to. Bìa 11 là những tháp san hô xếp tầng nhọn đầu, bìa 10 là rừng ống đứng; hai bìa kia không có con vật lớn nào."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu nào. Chữ duy nhất thấy được là các gạch giả chữ trong vở của Tí và số trên mặt đồng hồ máy, không có gì để sai chính tả."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: camang.glb: 4406 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ nguyên cá mang: đây là nhân vật chính của trang 3, được xem rất gần lúc dẫn ôxy, thân uốn theo khớp nên cần lưới mịn; lượt vẽ cả chương vẫn thấp."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: catron.glb: 4368 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ cá miệng tròn màu san hô: bé điều khiển trực tiếp bạn này, vành miệng và mép khiên phải tròn, giảm lưới thì vành miệng thành góc cạnh."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: catron2.glb: 4368 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ bản xanh: dùng chung khuôn với bạn màu san hô, đi kèm suốt trang 1 và ở phông xa, đuôi uốn mềm không gãy khúc; máy vẫn chạy nhẹ."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: giapdau.glb: 8493 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ cá giáp đầu dù nặng nhất: dài hơn ba mét, chiếm nửa khung ở s2b5, hàm mở tách rời và gờ giữa các tấm giáp cần đủ lưới để khỏi răng cưa."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: tik.glb: 5449 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ Tích-ta-a-lích: có bốn vây khớp, cổ và đầu xoay riêng, xem cận cảnh ở s4b3 và s4b5; bàn vây xoè tia sẽ mất hình nếu bớt lưới."
+  }
+ ]
+}

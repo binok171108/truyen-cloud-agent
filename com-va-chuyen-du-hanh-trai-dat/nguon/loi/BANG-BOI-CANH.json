@@ -574,7 +574,12 @@
     }
    ],
    "quayLai": null,
-   "tuLam": {}
+   "tuLam": {
+    "thanvay": "Cây thân vảy thời Than Đá: thân lưới hình thoi, ngọn rẽ đôi; kho chỉ có cây ngày nay nên phải nặn",
+    "cotsoc": "Cây Sigillaria thời Than Đá: thân sọc dọc có hàng dấu lá, chùm lá dài ở ngọn, kho không có",
+    "khommoctac": "Mộc tặc khổng lồ có đốt, mỗi đốt một vòng lá xòe, đúng thời Than Đá mà kho không có",
+    "duongxigo": "Dương xỉ thân gỗ cao hơn người, thân bện rễ, tán tàu lá cong; kho chỉ có dương xỉ thấp"
+   }
   },
   "14": {
    "diaDiem": "siêu lục địa Pan-gê-a khô nóng rồi tách ra",

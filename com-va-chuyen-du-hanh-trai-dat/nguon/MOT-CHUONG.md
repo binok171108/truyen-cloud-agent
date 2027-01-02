@@ -12,6 +12,8 @@ Truyện "Cốm và Chuyến Du Hành Trái Đất", 30 chương, 3D cho bé 5 �
 - `world.glb` nướng bóng tối đa 1780 KB: nhắm dưới 90.000 tam giác.
 - Bước soi: mở ảnh thật bằng Read rồi mới điền `dap` trong `chNN/qa/soi-hinh.json` (từ 30 ký tự, nói đúng cái nhìn thấy, không chép câu nọ sang câu kia). Ghép cho nhanh: `loi/ghep.sh NN` ra `/tmp/NN_soi.jpg` (cảnh mở, trước và sau từng trò). Thấy xấu thì sửa chương, chạy lại.
 - Ảnh bìa tự làm phải mới hơn `chapter-script.js` và `models/world.glb`, không thì lệnh kiểm tự chụp đè: làm bìa sau cùng hoặc `touch` lại sau khi đã xem nó còn đúng.
+- **Lỗi hay gặp nhất (chương 1, 5, 7, 9, 10 đều dính), lệnh kiểm KHÔNG bắt được**: khung `focus` cận vật hoặc khung của trò làm phụ đề cắt ngang người các bạn. Trước khi chạy kiểm đủ, mở `/tmp/NN.jpg` xem TỪNG ô: bạn nào có trong khung thì thấy trọn từ đầu tới chân trên phụ đề, hoặc để hẳn ngoài khung. Người đang nói phải trong khung và thấy mặt. Chữa: lùi `dist`, hạ `target.y`, hoặc dùng `chan(...)`. Vật bay lên, vòng chạm và vật chính không nằm dưới bảng trò hay bảng "Xong rồi" ở mép trên.
+- Trò kéo, gõ phải báo xong trong khoảng 2 giây sau thao tác cuối (`settleMs` ngắn), không thì bài chơi tay báo NOT_DONE.
 - Máy có 4 nhân, nhiều chương chạy cùng lúc: `kiem-chuong.mjs NN` mất 5 tới 12 phút, chạy nền, ghi ra `/tmp/NN_kiem.txt` rồi chờ. Sửa hết lỗi nhìn thấy bằng `look.sh` trước, đừng chạy lệnh đủ để dò từng lỗi.
 
 ## 1. Đọc, đúng thứ tự, không đọc thêm

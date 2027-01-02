@@ -1,0 +1,20 @@
+{
+ "chuong": "12",
+ "dat": true,
+ "ma": "70ea88d234e866319a3f4760075ee2f3",
+ "ban": "2027-01-02",
+ "luc": "2027-01-02T11:40:11.223Z",
+ "tro": [
+  "s1b6 hung",
+  "s2b7 slider",
+  "s3b7 path",
+  "s4b5 nhip"
+ ],
+ "nhac": [
+  "camang.glb: 4406 tam giác",
+  "catron.glb: 4368 tam giác",
+  "catron2.glb: 4368 tam giác",
+  "giapdau.glb: 8493 tam giác",
+  "tik.glb: 5449 tam giác"
+ ]
+}

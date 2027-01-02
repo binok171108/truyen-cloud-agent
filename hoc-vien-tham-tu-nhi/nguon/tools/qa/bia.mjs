@@ -1,0 +1,6 @@
+// node tools/qa/bia.mjs — cover still for the contents page, taken in chapter 1's last place (all the friends round the old book)
+import { open } from './lib.mjs'; const { p, snap, errs, close } = await open('01', { w: 1600, h: 640 });
+await p.addStyleTag({ content: '#app-shell>*:not(canvas):not(:has(canvas)),.kb-cham{opacity:0!important}' });
+await p.evaluate(() => window.__story.goToScene(4, { instant: true, targetBeat: 6 })); await p.waitForTimeout(900);
+await p.evaluate(() => { const { cast, world } = window.__story, C = 12; cast.setActorImmediate('sao', { x: C - 0.08, y: 1.38, z: -0.78, yaw: 14, pose: 'idle' }); cast.setActorImmediate('kinhlup', { x: C + 1.12, y: 1.12, z: -1.32, yaw: -10, pose: 'idle' }); cast.setActorImmediate('com', { x: C + 0.56, z: -0.96, yaw: 6, pose: 'idle' }); cast.setActorImmediate('me', { x: C + 1.56, z: -0.98, yaw: -12, pose: 'idle' }); world.run(['focus', { target: [C + 0.92, 1.00, -1.12], yaw: 0, pitch: 5, dist: 3.65, fov: 41 }]); cast.setPose('com', 'wave', { facePos: [C + 0.72, 4] }); cast.setPose('me', 'idle', { facePos: [C + 1.30, 4] }); cast.setPose('sao', 'idle', { facePos: [C + 0.35, 5] }); cast.setPose('kinhlup', 'wave', { facePos: [C + 0.85, 5] }); });
+await p.waitForTimeout(2600); await snap('/tmp/bia.jpg'); console.log(errs.length ? 'ERR' : 'ok'); await close();

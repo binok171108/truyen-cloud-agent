@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch23",
+ "title": "Chương 23: Nỗi Buồn Chia Xa",
+ "lines": [
+  {
+   "id": "thamtu-ch23-t1-l1",
+   "goc": "tn23.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Tư, Cốm sang Vườn Cún nhà Bông chơi."
+  },
+  {
+   "id": "thamtu-ch23-t1-l2",
+   "goc": "tn23.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên ghế dài dây leo hồng, Mây ngồi một mình, cúi đầu."
+  },
+  {
+   "id": "thamtu-ch23-t1-l3",
+   "goc": "tn23.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một đám mây nhỏ màu xanh bay lơ lửng trên đầu Mây."
+  },
+  {
+   "id": "thamtu-ch23-t1-l4",
+   "goc": "tn23.t1.l4",
+   "scene": "s1",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Bụi tiên ơi! Mây Buồn xuất hiện rồi kìa!"
+  },
+  {
+   "id": "thamtu-ch23-t1-l5",
+   "goc": "tn23.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vì sao Mây lại buồn thế nhỉ?"
+  },
+  {
+   "id": "thamtu-ch23-t1-l6",
+   "goc": "tn23.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: điều gì làm Mây buồn?"
+  },
+  {
+   "id": "thamtu-ch23-t1-l7",
+   "goc": "tn23.t1.l7",
+   "scene": "s1",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Mình nhẹ nhàng lại gần thôi nhé."
+  },
+  {
+   "id": "thamtu-ch23-t1-c1",
+   "goc": "tn23.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn lất phất mưa."
+  },
+  {
+   "id": "thamtu-ch23-t1-c2",
+   "goc": "tn23.t1.c2",
+   "scene": "s1",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Bụi tiên ơi!"
+  },
+  {
+   "id": "thamtu-ch23-t1-c3",
+   "goc": "tn23.t1.c3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây cúi đầu buồn."
+  },
+  {
+   "id": "thamtu-ch23-t2-l1",
+   "goc": "tn23.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Mây đang ôm một quả bóng nhỏ in dấu chân cún."
+  },
+  {
+   "id": "thamtu-ch23-t2-l2",
+   "goc": "tn23.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Muốn biết thì phải hỏi bạn."
+  },
+  {
+   "id": "thamtu-ch23-t2-l3",
+   "goc": "tn23.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mây ơi, tớ ngồi cạnh cậu được không?"
+  },
+  {
+   "id": "thamtu-ch23-t2-l4",
+   "goc": "tn23.t2.l4",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Ừ, cậu ngồi đi."
+  },
+  {
+   "id": "thamtu-ch23-t2-l5",
+   "goc": "tn23.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu thấy thế nào? Kể cho tụi tớ nghe nhé."
+  },
+  {
+   "id": "thamtu-ch23-t2-l6",
+   "goc": "tn23.t2.l6",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bơ, cún nhà tớ, bị ốm. Bơ phải ở lại phòng khám vài ngày."
+  },
+  {
+   "id": "thamtu-ch23-t2-l7",
+   "goc": "tn23.t2.l7",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đây là quả bóng Bơ thích nhất. Tớ nhớ Bơ lắm."
+  },
+  {
+   "id": "thamtu-ch23-t2-c1",
+   "goc": "tn23.t2.c1",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bóng của Bơ đấy."
+  },
+  {
+   "id": "thamtu-ch23-t2-c2",
+   "goc": "tn23.t2.c2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Muốn biết thì hỏi bạn."
+  },
+  {
+   "id": "thamtu-ch23-t2-c3",
+   "goc": "tn23.t2.c3",
+   "scene": "s2",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Nhẹ nhàng thôi nhé."
+  },
+  {
+   "id": "thamtu-ch23-t3-l1",
+   "goc": "tn23.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thôi đừng buồn nữa, mình đi chơi cầu trượt đi!"
+  },
+  {
+   "id": "thamtu-ch23-t3-l2",
+   "goc": "tn23.t3.l2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ chưa muốn chơi đâu…"
+  },
+  {
+   "id": "thamtu-ch23-t3-l3",
+   "goc": "tn23.t3.l3",
+   "scene": "s3",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Bụi tiên ơi, khoan đã! Bạn đang buồn, mình ngồi nghe bạn trước."
+  },
+  {
+   "id": "thamtu-ch23-t3-l4",
+   "goc": "tn23.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ngồi yên, nhìn Mây và lắng nghe."
+  },
+  {
+   "id": "thamtu-ch23-t3-l5",
+   "goc": "tn23.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bác sĩ thú y đang chăm Bơ. Mẹ bảo Bơ sẽ khoẻ dần."
+  },
+  {
+   "id": "thamtu-ch23-t3-l6",
+   "goc": "tn23.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xa Bơ, cậu buồn là đúng rồi. Tớ ở đây với cậu."
+  },
+  {
+   "id": "thamtu-ch23-t3-l7",
+   "goc": "tn23.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn nhỏ lại một chút."
+  },
+  {
+   "id": "thamtu-ch23-t3-c1",
+   "goc": "tn23.t3.c1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn nhỏ lại."
+  },
+  {
+   "id": "thamtu-ch23-t3-c2",
+   "goc": "tn23.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ở đây với cậu."
+  },
+  {
+   "id": "thamtu-ch23-t3-c3",
+   "goc": "tn23.t3.c3",
+   "scene": "s3",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Nghe bạn trước nhé."
+  },
+  {
+   "id": "thamtu-ch23-t4-l1",
+   "goc": "tn23.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng Mây bật khóc."
+  },
+  {
+   "id": "thamtu-ch23-t4-l2",
+   "goc": "tn23.t4.l2",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ khóc thế này, có xấu không?"
+  },
+  {
+   "id": "thamtu-ch23-t4-l3",
+   "goc": "tn23.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không đâu. Buồn thì khóc cũng được mà."
+  },
+  {
+   "id": "thamtu-ch23-t4-l4",
+   "goc": "tn23.t4.l4",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ai cũng có lúc buồn. Buồn là bình thường."
+  },
+  {
+   "id": "thamtu-ch23-t4-l5",
+   "goc": "tn23.t4.l5",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ôm cậu một cái nhé?"
+  },
+  {
+   "id": "thamtu-ch23-t4-l6",
+   "goc": "tn23.t4.l6",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Ừ. Cảm ơn Cốm."
+  },
+  {
+   "id": "thamtu-ch23-t4-l7",
+   "goc": "tn23.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ôm Mây thật nhẹ. Mít nép vào bên cạnh."
+  },
+  {
+   "id": "thamtu-ch23-t4-c1",
+   "goc": "tn23.t4.c1",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Buồn là bình thường."
+  },
+  {
+   "id": "thamtu-ch23-t4-c2",
+   "goc": "tn23.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ôm cậu nhé?"
+  },
+  {
+   "id": "thamtu-ch23-t4-c3",
+   "goc": "tn23.t4.c3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch23-t5-l1",
+   "goc": "tn23.t5.l1",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Bụi tiên ơi! Mình vẽ thiệp tặng Bơ đi!"
+  },
+  {
+   "id": "thamtu-ch23-t5-l2",
+   "goc": "tn23.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn vẽ chú cún Bơ và một trái tim thật to."
+  },
+  {
+   "id": "thamtu-ch23-t5-l3",
+   "goc": "tn23.t5.l3",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Chiều nay mẹ đưa tớ đi thăm Bơ. Tớ sẽ mang thiệp này."
+  },
+  {
+   "id": "thamtu-ch23-t5-l4",
+   "goc": "tn23.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn rơi một cơn mưa bụi lấp lánh rồi tan mất."
+  },
+  {
+   "id": "thamtu-ch23-t5-l5",
+   "goc": "tn23.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ngồi cạnh, lắng nghe, hỏi rồi mới ôm. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch23-t5-l6",
+   "goc": "tn23.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Bạn buồn thì ngồi cạnh, lắng nghe."
+  },
+  {
+   "id": "thamtu-ch23-t5-l7",
+   "goc": "tn23.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Nghỉ Ngơi."
+  },
+  {
+   "id": "thamtu-ch23-q1-cauHoi",
+   "goc": "tn23.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn đang buồn, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch23-q1-khen",
+   "goc": "tn23.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ngồi cạnh và lắng nghe bạn."
+  },
+  {
+   "id": "thamtu-ch23-q1-goiY",
+   "goc": "tn23.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mít nói gì?"
+  },
+  {
+   "id": "thamtu-ch23-q1-lc1",
+   "goc": "tn23.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngồi cạnh, lắng nghe"
+  },
+  {
+   "id": "thamtu-ch23-q1-lc2",
+   "goc": "tn23.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảo bạn nín ngay"
+  },
+  {
+   "id": "thamtu-ch23-q1-lc3",
+   "goc": "tn23.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi chơi"
+  },
+  {
+   "id": "thamtu-ch23-q2-cauHoi",
+   "goc": "tn23.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn ôm bạn, con làm gì trước?"
+  },
+  {
+   "id": "thamtu-ch23-q2-khen",
+   "goc": "tn23.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hỏi bạn rồi mới ôm."
+  },
+  {
+   "id": "thamtu-ch23-q2-goiY",
+   "goc": "tn23.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hỏi Mây gì?"
+  },
+  {
+   "id": "thamtu-ch23-q2-lc1",
+   "goc": "tn23.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi bạn trước"
+  },
+  {
+   "id": "thamtu-ch23-q2-lc2",
+   "goc": "tn23.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ôm chặt luôn"
+  },
+  {
+   "id": "thamtu-ch23-q2-lc3",
+   "goc": "tn23.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kéo tay bạn"
+  },
+  {
+   "id": "thamtu-ch23-ket",
+   "goc": "tn23.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Mây Buồn!"
+  },
+  {
+   "id": "thamtu-ch23-t5-c1",
+   "goc": "tn23.t5.c1",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bơ mau khoẻ nhé!"
+  },
+  {
+   "id": "thamtu-ch23-t5-c2",
+   "goc": "tn23.t5.c2",
+   "scene": "s5",
+   "voice": "mit",
+   "speaker": "Mít",
+   "text": "Bụi tiên ơi, đẹp quá!"
+  },
+  {
+   "id": "thamtu-ch23-t5-c3",
+   "goc": "tn23.t5.c3",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cảm ơn các cậu."
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch19",
+ "title": "Chương 19: Khi Bé Bị Điểm Kém",
+ "lines": [
+  {
+   "id": "thamtu-ch19-t1-l1",
+   "goc": "tn19.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều tan học, Cốm và Sao Ước lên Ngọn núi sau trường ngắm gió."
+  },
+  {
+   "id": "thamtu-ch19-t1-l2",
+   "goc": "tn19.t1.l2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, kia là Tí! Sao cậu ấy ngồi một mình cạnh tảng đá?"
+  },
+  {
+   "id": "thamtu-ch19-t1-l3",
+   "goc": "tn19.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ngồi bó gối, mặt buồn thiu."
+  },
+  {
+   "id": "thamtu-ch19-t1-l4",
+   "goc": "tn19.t1.l4",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi thấy một góc giấy thò ra dưới tảng đá. Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch19-t1-l5",
+   "goc": "tn19.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tí ơi, cậu có chuyện gì buồn à?"
+  },
+  {
+   "id": "thamtu-ch19-t1-l6",
+   "goc": "tn19.t1.l6",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Không… không có gì đâu."
+  },
+  {
+   "id": "thamtu-ch19-t1-l7",
+   "goc": "tn19.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: tờ giấy dưới tảng đá là gì nhỉ?"
+  },
+  {
+   "id": "thamtu-ch19-t1-c1",
+   "goc": "tn19.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một góc giấy dưới tảng đá."
+  },
+  {
+   "id": "thamtu-ch19-t1-c2",
+   "goc": "tn19.t1.c2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Không có gì đâu…"
+  },
+  {
+   "id": "thamtu-ch19-t1-c3",
+   "goc": "tn19.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu buồn à?"
+  },
+  {
+   "id": "thamtu-ch19-t2-l1",
+   "goc": "tn19.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí thở dài, rút tờ giấy ra khỏi tảng đá."
+  },
+  {
+   "id": "thamtu-ch19-t2-l2",
+   "goc": "tn19.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đây là bài kiểm tra Toán của tớ. Tớ được ba điểm."
+  },
+  {
+   "id": "thamtu-ch19-t2-l3",
+   "goc": "tn19.t2.l3",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ giấu ở đây để mẹ không biết."
+  },
+  {
+   "id": "thamtu-ch19-t2-l4",
+   "goc": "tn19.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giấu bài đi rồi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch19-t2-l5",
+   "goc": "tn19.t2.l5",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sợ mẹ buồn. Mà giấu rồi, tớ còn lo hơn."
+  },
+  {
+   "id": "thamtu-ch19-t2-l6",
+   "goc": "tn19.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giấu bài đi thì điểm có biến mất không?"
+  },
+  {
+   "id": "thamtu-ch19-t2-l7",
+   "goc": "tn19.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không đâu. Mà mẹ cậu lại không biết để giúp cậu."
+  },
+  {
+   "id": "thamtu-ch19-t2-c1",
+   "goc": "tn19.t2.c1",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bài kiểm tra Toán của tớ."
+  },
+  {
+   "id": "thamtu-ch19-t2-c2",
+   "goc": "tn19.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sợ mẹ buồn."
+  },
+  {
+   "id": "thamtu-ch19-t2-c3",
+   "goc": "tn19.t2.c3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý!"
+  },
+  {
+   "id": "thamtu-ch19-t3-l1",
+   "goc": "tn19.t3.l1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Để tớ soi bài nhé! Các câu cộng đều đúng cả."
+  },
+  {
+   "id": "thamtu-ch19-t3-l2",
+   "goc": "tn19.t3.l2",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Các câu sai đều là phép trừ có nhớ."
+  },
+  {
+   "id": "thamtu-ch19-t3-l3",
+   "goc": "tn19.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Manh mối đây rồi! Điểm kém chỉ cho mình chỗ cần học thêm."
+  },
+  {
+   "id": "thamtu-ch19-t3-l4",
+   "goc": "tn19.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giống tấm bản đồ chỉ đường vậy!"
+  },
+  {
+   "id": "thamtu-ch19-t3-l5",
+   "goc": "tn19.t3.l5",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy tớ chỉ cần học thêm phép trừ có nhớ thôi à?"
+  },
+  {
+   "id": "thamtu-ch19-t3-l6",
+   "goc": "tn19.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đúng rồi. Về nhà, cậu kể thật với mẹ, rồi nhờ mẹ giúp."
+  },
+  {
+   "id": "thamtu-ch19-t3-l7",
+   "goc": "tn19.t3.l7",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Các cậu đi cùng tớ về nhà nhé?"
+  },
+  {
+   "id": "thamtu-ch19-t3-c1",
+   "goc": "tn19.t3.c1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Các câu sai là phép trừ có nhớ."
+  },
+  {
+   "id": "thamtu-ch19-t3-c2",
+   "goc": "tn19.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Điểm kém chỉ chỗ cần học thêm."
+  },
+  {
+   "id": "thamtu-ch19-t3-c3",
+   "goc": "tn19.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Như tấm bản đồ!"
+  },
+  {
+   "id": "thamtu-ch19-t4-l1",
+   "goc": "tn19.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các bạn tới hiên nhà Tí. Tí đứng lại trước cửa."
+  },
+  {
+   "id": "thamtu-ch19-t4-l2",
+   "goc": "tn19.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hay là… tớ giấu thêm một hôm nữa thôi?"
+  },
+  {
+   "id": "thamtu-ch19-t4-l3",
+   "goc": "tn19.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Càng để lâu, cậu càng lo. Nói thật ngay hôm nay sẽ nhẹ lòng hơn."
+  },
+  {
+   "id": "thamtu-ch19-t4-l4",
+   "goc": "tn19.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cậu kể với mẹ là cậu sẽ học lại phép trừ nhé!"
+  },
+  {
+   "id": "thamtu-ch19-t4-l5",
+   "goc": "tn19.t4.l5",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Thám tử dũng cảm là thám tử dám nói thật!"
+  },
+  {
+   "id": "thamtu-ch19-t4-l6",
+   "goc": "tn19.t4.l6",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ừ. Tớ vào nói với mẹ đây."
+  },
+  {
+   "id": "thamtu-ch19-t4-l7",
+   "goc": "tn19.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí cầm bài kiểm tra, hít một hơi thật sâu, rồi đi vào nhà."
+  },
+  {
+   "id": "thamtu-ch19-t4-c1",
+   "goc": "tn19.t4.c1",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ hơi sợ…"
+  },
+  {
+   "id": "thamtu-ch19-t4-c2",
+   "goc": "tn19.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nói thật sẽ nhẹ lòng hơn."
+  },
+  {
+   "id": "thamtu-ch19-t4-c3",
+   "goc": "tn19.t4.c3",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Dám nói thật!"
+  },
+  {
+   "id": "thamtu-ch19-t5-l1",
+   "goc": "tn19.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một lúc sau, Tí chạy ra, mắt sáng lấp lánh."
+  },
+  {
+   "id": "thamtu-ch19-t5-l2",
+   "goc": "tn19.t5.l2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mẹ không mắng tớ! Mẹ cảm ơn tớ đã nói thật."
+  },
+  {
+   "id": "thamtu-ch19-t5-l3",
+   "goc": "tn19.t5.l3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mẹ hỏi tớ sai chỗ nào. Tối nay mẹ con tớ cùng ôn phép trừ."
+  },
+  {
+   "id": "thamtu-ch19-t5-l4",
+   "goc": "tn19.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tốt quá! Ôn chỗ sai rồi, lần sau cậu làm được thôi."
+  },
+  {
+   "id": "thamtu-ch19-t5-l5",
+   "goc": "tn19.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Điểm kém không đáng sợ. Giấu đi mới khó sửa. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch19-t5-l6",
+   "goc": "tn19.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Điểm kém thì nói thật, học lại chỗ sai."
+  },
+  {
+   "id": "thamtu-ch19-t5-l7",
+   "goc": "tn19.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Trò Chơi nhà Bông."
+  },
+  {
+   "id": "thamtu-ch19-q1-cauHoi",
+   "goc": "tn19.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bị điểm kém, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch19-q1-khen",
+   "goc": "tn19.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nói thật để ba mẹ giúp."
+  },
+  {
+   "id": "thamtu-ch19-q1-goiY",
+   "goc": "tn19.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí đã kể với ai?"
+  },
+  {
+   "id": "thamtu-ch19-q1-lc1",
+   "goc": "tn19.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói thật với ba mẹ"
+  },
+  {
+   "id": "thamtu-ch19-q1-lc2",
+   "goc": "tn19.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu bài đi"
+  },
+  {
+   "id": "thamtu-ch19-q1-lc3",
+   "goc": "tn19.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xé bài kiểm tra"
+  },
+  {
+   "id": "thamtu-ch19-q2-cauHoi",
+   "goc": "tn19.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Điểm kém cho mình biết gì?"
+  },
+  {
+   "id": "thamtu-ch19-q2-khen",
+   "goc": "tn19.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Học thêm chỗ sai là được."
+  },
+  {
+   "id": "thamtu-ch19-q2-goiY",
+   "goc": "tn19.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính Lúp soi thấy câu nào sai?"
+  },
+  {
+   "id": "thamtu-ch19-q2-lc1",
+   "goc": "tn19.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ cần học thêm"
+  },
+  {
+   "id": "thamtu-ch19-q2-lc2",
+   "goc": "tn19.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mình không học được"
+  },
+  {
+   "id": "thamtu-ch19-q2-lc3",
+   "goc": "tn19.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chẳng biết gì"
+  },
+  {
+   "id": "thamtu-ch19-ket",
+   "goc": "tn19.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Bài Kiểm Tra!"
+  },
+  {
+   "id": "thamtu-ch19-t5-c1",
+   "goc": "tn19.t5.c1",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mẹ không mắng tớ!"
+  },
+  {
+   "id": "thamtu-ch19-t5-c2",
+   "goc": "tn19.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôn chỗ sai là được."
+  },
+  {
+   "id": "thamtu-ch19-t5-c3",
+   "goc": "tn19.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Giấu đi mới khó sửa!"
+  }
+ ]
+}

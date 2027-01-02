@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch15",
+ "title": "Chương 15: Chiếc Thang Máy Đột Ngột Dừng",
+ "lines": [
+  {
+   "id": "thamtu-ch15-t1-l1",
+   "goc": "tn15.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Tư, Bông mời Cốm và Én sang Nhà Bông chơi."
+  },
+  {
+   "id": "thamtu-ch15-t1-l2",
+   "goc": "tn15.t1.l2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Mình đi thang máy lên Đảo Âm Nhạc nhé!"
+  },
+  {
+   "id": "thamtu-ch15-t1-l3",
+   "goc": "tn15.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông bấm nút hình nốt nhạc. Thang máy đi lên êm êm."
+  },
+  {
+   "id": "thamtu-ch15-t1-l4",
+   "goc": "tn15.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng thang máy khựng lại. Cửa vẫn đóng, thang không đi nữa."
+  },
+  {
+   "id": "thamtu-ch15-t1-l5",
+   "goc": "tn15.t1.l5",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ơ… thang máy dừng rồi! Tớ sợ quá!"
+  },
+  {
+   "id": "thamtu-ch15-t1-l6",
+   "goc": "tn15.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: thang máy dừng giữa chừng! Mình phải làm gì?"
+  },
+  {
+   "id": "thamtu-ch15-t1-l7",
+   "goc": "tn15.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trước tiên, mình bình tĩnh đã. Đứng yên, hít thở thật chậm nhé."
+  },
+  {
+   "id": "thamtu-ch15-t1-c1",
+   "goc": "tn15.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bảng nút có nhiều hình đảo."
+  },
+  {
+   "id": "thamtu-ch15-t1-c2",
+   "goc": "tn15.t1.c2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Thang dừng rồi…"
+  },
+  {
+   "id": "thamtu-ch15-t1-c3",
+   "goc": "tn15.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bình tĩnh, hít thở chậm."
+  },
+  {
+   "id": "thamtu-ch15-t2-l1",
+   "goc": "tn15.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Để tớ soi bảng nút! Đây rồi, nút có hình cái chuông vàng."
+  },
+  {
+   "id": "thamtu-ch15-t2-l2",
+   "goc": "tn15.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Bông ơi, đúng nút này không?"
+  },
+  {
+   "id": "thamtu-ch15-t2-l3",
+   "goc": "tn15.t2.l3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Đúng rồi! Nút chuông báo động. Ba mẹ tớ dặn: thang dừng thì bấm nút này."
+  },
+  {
+   "id": "thamtu-ch15-t2-l4",
+   "goc": "tn15.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông bấm nút chuông. Reng reng! Đèn nhỏ cạnh loa sáng lên."
+  },
+  {
+   "id": "thamtu-ch15-t2-l5",
+   "goc": "tn15.t2.l5",
+   "scene": "s2",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Chú trực đây. Chú nghe thấy rồi. Các cháu có ai đau không?"
+  },
+  {
+   "id": "thamtu-ch15-t2-l6",
+   "goc": "tn15.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, bọn cháu không sao ạ. Thang dừng mà cửa không mở ạ."
+  },
+  {
+   "id": "thamtu-ch15-t2-l7",
+   "goc": "tn15.t2.l7",
+   "scene": "s2",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Các cháu đứng yên chờ nhé. Chú gọi thợ đến ngay."
+  },
+  {
+   "id": "thamtu-ch15-t2-c1",
+   "goc": "tn15.t2.c1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Reng reng! Nút chuông báo động."
+  },
+  {
+   "id": "thamtu-ch15-t2-c2",
+   "goc": "tn15.t2.c2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch15-t2-c3",
+   "goc": "tn15.t2.c3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Thang dừng thì bấm chuông."
+  },
+  {
+   "id": "thamtu-ch15-t3-l1",
+   "goc": "tn15.t3.l1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Bao giờ thợ đến ạ? Cháu muốn ra ngoài ngay."
+  },
+  {
+   "id": "thamtu-ch15-t3-l2",
+   "goc": "tn15.t3.l2",
+   "scene": "s3",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Thợ đang tới rồi. Thường chỉ vài phút là cửa mở thôi. Cháu yên tâm nhé."
+  },
+  {
+   "id": "thamtu-ch15-t3-l3",
+   "goc": "tn15.t3.l3",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Én ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch15-t3-l4",
+   "goc": "tn15.t3.l4",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ vẫn hơi sợ. Nhưng có hai cậu ở đây, tớ đỡ sợ rồi."
+  },
+  {
+   "id": "thamtu-ch15-t3-l5",
+   "goc": "tn15.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đứng sát vách, xa cửa ra một chút nhé."
+  },
+  {
+   "id": "thamtu-ch15-t3-l6",
+   "goc": "tn15.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn đứng sát vách, nắm tay nhau, cùng hít vào, thở ra thật chậm."
+  },
+  {
+   "id": "thamtu-ch15-t3-l7",
+   "goc": "tn15.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ở cùng nhau, bình tĩnh chờ là giỏi lắm rồi!"
+  },
+  {
+   "id": "thamtu-ch15-t3-c1",
+   "goc": "tn15.t3.c1",
+   "scene": "s3",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Chú vẫn ở đây với các cháu."
+  },
+  {
+   "id": "thamtu-ch15-t3-c2",
+   "goc": "tn15.t3.c2",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Có các cậu, tớ đỡ sợ."
+  },
+  {
+   "id": "thamtu-ch15-t3-c3",
+   "goc": "tn15.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình ở cùng nhau!"
+  },
+  {
+   "id": "thamtu-ch15-t4-l1",
+   "goc": "tn15.t4.l1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Chờ lâu quá! Hay mình cạy cửa ra đi?"
+  },
+  {
+   "id": "thamtu-ch15-t4-l2",
+   "goc": "tn15.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không được đâu. Thang có thể chạy lại bất cứ lúc nào. Cạy cửa rất nguy hiểm."
+  },
+  {
+   "id": "thamtu-ch15-t4-l3",
+   "goc": "tn15.t4.l3",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Thế mình nhảy thật mạnh cho thang chạy nhé?"
+  },
+  {
+   "id": "thamtu-ch15-t4-l4",
+   "goc": "tn15.t4.l4",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Không nhảy đâu. Đùa nghịch trong thang máy rất nguy hiểm."
+  },
+  {
+   "id": "thamtu-ch15-t4-l5",
+   "goc": "tn15.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én gật đầu. Ba bạn lại đứng yên, kiên nhẫn chờ."
+  },
+  {
+   "id": "thamtu-ch15-t4-l6",
+   "goc": "tn15.t4.l6",
+   "scene": "s4",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Các cháu giỏi lắm. Đứng yên chờ là đúng rồi. Thợ tới nơi rồi đây!"
+  },
+  {
+   "id": "thamtu-ch15-t4-l7",
+   "goc": "tn15.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên ngoài có tiếng lạch cạch khe khẽ."
+  },
+  {
+   "id": "thamtu-ch15-t4-c1",
+   "goc": "tn15.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không cạy cửa nhé."
+  },
+  {
+   "id": "thamtu-ch15-t4-c2",
+   "goc": "tn15.t4.c2",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Không nhảy trong thang máy."
+  },
+  {
+   "id": "thamtu-ch15-t4-c3",
+   "goc": "tn15.t4.c3",
+   "scene": "s4",
+   "voice": "loa",
+   "speaker": "Chú trực",
+   "text": "Đứng yên chờ là đúng rồi."
+  },
+  {
+   "id": "thamtu-ch15-t5-l1",
+   "goc": "tn15.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thang máy lại đi lên êm êm. Cửa mở ra ở Đảo Âm Nhạc."
+  },
+  {
+   "id": "thamtu-ch15-t5-l2",
+   "goc": "tn15.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn bước ra, nói lời cảm ơn chú trực và chú thợ."
+  },
+  {
+   "id": "thamtu-ch15-t5-l3",
+   "goc": "tn15.t5.l3",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Phù! Tớ hết sợ rồi. Mình đã làm đúng hết!"
+  },
+  {
+   "id": "thamtu-ch15-t5-l4",
+   "goc": "tn15.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Bình tĩnh, bấm chuông, nói vào loa, đứng yên chờ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch15-t5-l5",
+   "goc": "tn15.t5.l5",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tối nay tớ sẽ kể với ba mẹ chuyện hôm nay."
+  },
+  {
+   "id": "thamtu-ch15-t5-l6",
+   "goc": "tn15.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Thang dừng thì bấm chuông, đứng yên chờ."
+  },
+  {
+   "id": "thamtu-ch15-t5-l7",
+   "goc": "tn15.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Quán mì Bác Tanaka."
+  },
+  {
+   "id": "thamtu-ch15-q1-cauHoi",
+   "goc": "tn15.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thang máy dừng, con bấm nút nào?"
+  },
+  {
+   "id": "thamtu-ch15-q1-khen",
+   "goc": "tn15.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bấm nút chuông báo động."
+  },
+  {
+   "id": "thamtu-ch15-q1-goiY",
+   "goc": "tn15.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính Lúp soi thấy gì?"
+  },
+  {
+   "id": "thamtu-ch15-q1-lc1",
+   "goc": "tn15.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nút chuông"
+  },
+  {
+   "id": "thamtu-ch15-q1-lc2",
+   "goc": "tn15.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bấm mọi nút"
+  },
+  {
+   "id": "thamtu-ch15-q1-lc3",
+   "goc": "tn15.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không bấm gì"
+  },
+  {
+   "id": "thamtu-ch15-q2-cauHoi",
+   "goc": "tn15.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chờ thợ tới, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch15-q2-khen",
+   "goc": "tn15.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Bình tĩnh, đứng yên chờ."
+  },
+  {
+   "id": "thamtu-ch15-q2-goiY",
+   "goc": "tn15.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã nói gì?"
+  },
+  {
+   "id": "thamtu-ch15-q2-lc1",
+   "goc": "tn15.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng yên chờ"
+  },
+  {
+   "id": "thamtu-ch15-q2-lc2",
+   "goc": "tn15.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cạy cửa"
+  },
+  {
+   "id": "thamtu-ch15-q2-lc3",
+   "goc": "tn15.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhảy thật mạnh"
+  },
+  {
+   "id": "thamtu-ch15-ket",
+   "goc": "tn15.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Thang Máy!"
+  },
+  {
+   "id": "thamtu-ch15-t5-c1",
+   "goc": "tn15.t5.c1",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ hết sợ rồi!"
+  },
+  {
+   "id": "thamtu-ch15-t5-c2",
+   "goc": "tn15.t5.c2",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Về nhà tớ kể ba mẹ."
+  },
+  {
+   "id": "thamtu-ch15-t5-c3",
+   "goc": "tn15.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Bấm chuông, đứng yên chờ!"
+  }
+ ]
+}

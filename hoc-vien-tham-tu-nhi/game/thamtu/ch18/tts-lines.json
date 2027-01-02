@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch18",
+ "title": "Chương 18: Lời Cảm Ơn Thầm Lặng",
+ "lines": [
+  {
+   "id": "thamtu-ch18-t1-l1",
+   "goc": "tn18.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một sáng sớm, Cốm và Bông đi thuyền tới bến Đảo Khởi Đầu."
+  },
+  {
+   "id": "thamtu-ch18-t1-l2",
+   "goc": "tn18.t1.l2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Hôm qua ở đây có hội chợ đông lắm. Chắc bến nhiều rác lắm."
+  },
+  {
+   "id": "thamtu-ch18-t1-l3",
+   "goc": "tn18.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhưng bến gỗ sạch bong. Không còn một mẩu rác nào."
+  },
+  {
+   "id": "thamtu-ch18-t1-l4",
+   "goc": "tn18.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ơ, ai đã dọn bến sạch thế nhỉ?"
+  },
+  {
+   "id": "thamtu-ch18-t1-l5",
+   "goc": "tn18.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: người dọn bến bí ẩn!"
+  },
+  {
+   "id": "thamtu-ch18-t1-l6",
+   "goc": "tn18.t1.l6",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối: bến sạch, ván gỗ còn ướt."
+  },
+  {
+   "id": "thamtu-ch18-t1-l7",
+   "goc": "tn18.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kính Lúp ơi, soi giúp tớ với!"
+  },
+  {
+   "id": "thamtu-ch18-t1-c1",
+   "goc": "tn18.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thùng rác có nắp."
+  },
+  {
+   "id": "thamtu-ch18-t1-c2",
+   "goc": "tn18.t1.c2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Ván gỗ còn ướt."
+  },
+  {
+   "id": "thamtu-ch18-t1-c3",
+   "goc": "tn18.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai dọn bến nhỉ?"
+  },
+  {
+   "id": "thamtu-ch18-t2-l1",
+   "goc": "tn18.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ thấy rồi! Một vệt bánh xe nhỏ xíu trên ván gỗ ướt."
+  },
+  {
+   "id": "thamtu-ch18-t2-l2",
+   "goc": "tn18.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Vệt bánh xe chỉ là gợi ý thôi. Mình đi theo rồi hỏi nhé!"
+  },
+  {
+   "id": "thamtu-ch18-t2-l3",
+   "goc": "tn18.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một cơn gió thổi qua. Tờ giấy gói bánh của Bông bay khỏi tay."
+  },
+  {
+   "id": "thamtu-ch18-t2-l4",
+   "goc": "tn18.t2.l4",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Ối! Tớ phải nhặt lại, kẻo bến bẩn mất."
+  },
+  {
+   "id": "thamtu-ch18-t2-l5",
+   "goc": "tn18.t2.l5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông nhặt tờ giấy, cầm trong tay, đi tìm thùng rác."
+  },
+  {
+   "id": "thamtu-ch18-t2-l6",
+   "goc": "tn18.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thùng rác kia rồi! Mình bỏ vào thùng nhé."
+  },
+  {
+   "id": "thamtu-ch18-t2-l7",
+   "goc": "tn18.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông mở nắp, bỏ giấy vào thùng, rồi đậy nắp lại."
+  },
+  {
+   "id": "thamtu-ch18-t2-c1",
+   "goc": "tn18.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Vệt bánh xe nhỏ xíu!"
+  },
+  {
+   "id": "thamtu-ch18-t2-c2",
+   "goc": "tn18.t2.c2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ rác vào thùng."
+  },
+  {
+   "id": "thamtu-ch18-t2-c3",
+   "goc": "tn18.t2.c3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Bến phải sạch!"
+  },
+  {
+   "id": "thamtu-ch18-t3-l1",
+   "goc": "tn18.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vệt bánh xe dẫn tới cuối bến. Ở đó có Robot Bin."
+  },
+  {
+   "id": "thamtu-ch18-t3-l2",
+   "goc": "tn18.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Robot Bin đang lặng lẽ nhặt từng vỏ chai, từng mẩu giấy."
+  },
+  {
+   "id": "thamtu-ch18-t3-l3",
+   "goc": "tn18.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào Robot Bin! Bạn dọn bến mỗi sáng à?"
+  },
+  {
+   "id": "thamtu-ch18-t3-l4",
+   "goc": "tn18.t3.l4",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin dọn mỗi sáng, trước khi mọi người tới. Bin thích bến sạch."
+  },
+  {
+   "id": "thamtu-ch18-t3-l5",
+   "goc": "tn18.t3.l5",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Thế mà bọn tớ chẳng biết. Ngày nào cũng có người dọn cho mình."
+  },
+  {
+   "id": "thamtu-ch18-t3-l6",
+   "goc": "tn18.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Người giúp mình lặng lẽ, mình hay quên để ý!"
+  },
+  {
+   "id": "thamtu-ch18-t3-l7",
+   "goc": "tn18.t3.l7",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Ít ai thấy Bin lắm. Bin quen rồi."
+  },
+  {
+   "id": "thamtu-ch18-t3-c1",
+   "goc": "tn18.t3.c1",
+   "scene": "s3",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin thích bến sạch."
+  },
+  {
+   "id": "thamtu-ch18-t3-c2",
+   "goc": "tn18.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào Robot Bin!"
+  },
+  {
+   "id": "thamtu-ch18-t3-c3",
+   "goc": "tn18.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Để ý người giúp mình nhé!"
+  },
+  {
+   "id": "thamtu-ch18-t4-l1",
+   "goc": "tn18.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ muốn cảm ơn Bin. Nhưng tớ hơi ngại."
+  },
+  {
+   "id": "thamtu-ch18-t4-l2",
+   "goc": "tn18.t4.l2",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy ngại vì sao?"
+  },
+  {
+   "id": "thamtu-ch18-t4-l3",
+   "goc": "tn18.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vì trước giờ tớ chưa cảm ơn Bin lần nào."
+  },
+  {
+   "id": "thamtu-ch18-t4-l4",
+   "goc": "tn18.t4.l4",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Cảm ơn muộn vẫn tốt hơn không cảm ơn đâu!"
+  },
+  {
+   "id": "thamtu-ch18-t4-l5",
+   "goc": "tn18.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hít một hơi, bước tới trước Robot Bin."
+  },
+  {
+   "id": "thamtu-ch18-t4-l6",
+   "goc": "tn18.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cảm ơn Bin đã dọn bến cho bọn tớ mỗi sáng!"
+  },
+  {
+   "id": "thamtu-ch18-t4-l7",
+   "goc": "tn18.t4.l7",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Ồ! Bin vui quá! Đèn của Bin sáng hết lên rồi này!"
+  },
+  {
+   "id": "thamtu-ch18-t4-c1",
+   "goc": "tn18.t4.c1",
+   "scene": "s4",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin vui quá!"
+  },
+  {
+   "id": "thamtu-ch18-t4-c2",
+   "goc": "tn18.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cảm ơn Bin nhé!"
+  },
+  {
+   "id": "thamtu-ch18-t4-c3",
+   "goc": "tn18.t4.c3",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch18-t5-l1",
+   "goc": "tn18.t5.l1",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ vẽ tặng Bin tấm thiệp này: bến sạch và ông mặt trời."
+  },
+  {
+   "id": "thamtu-ch18-t5-l2",
+   "goc": "tn18.t5.l2",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Bin sẽ giữ thiệp thật kỹ. Cảm ơn hai bạn!"
+  },
+  {
+   "id": "thamtu-ch18-t5-l3",
+   "goc": "tn18.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Từ nay có rác, tớ cầm theo, thấy thùng rác mới bỏ vào."
+  },
+  {
+   "id": "thamtu-ch18-t5-l4",
+   "goc": "tn18.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Thấy người giúp mình thì nói cảm ơn. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch18-t5-l5",
+   "goc": "tn18.t5.l5",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Một lời cảm ơn nhỏ thôi mà làm bạn vui cả ngày."
+  },
+  {
+   "id": "thamtu-ch18-t5-l6",
+   "goc": "tn18.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Cảm ơn người giúp mình, bỏ rác đúng chỗ."
+  },
+  {
+   "id": "thamtu-ch18-t5-l7",
+   "goc": "tn18.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Ngọn núi sau trường."
+  },
+  {
+   "id": "thamtu-ch18-q1-cauHoi",
+   "goc": "tn18.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai đã dọn bến mỗi sáng?"
+  },
+  {
+   "id": "thamtu-ch18-q1-khen",
+   "goc": "tn18.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Robot Bin lặng lẽ dọn bến."
+  },
+  {
+   "id": "thamtu-ch18-q1-goiY",
+   "goc": "tn18.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vệt bánh xe dẫn tới đâu?"
+  },
+  {
+   "id": "thamtu-ch18-q1-lc1",
+   "goc": "tn18.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Robot Bin"
+  },
+  {
+   "id": "thamtu-ch18-q1-lc2",
+   "goc": "tn18.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông"
+  },
+  {
+   "id": "thamtu-ch18-q1-lc3",
+   "goc": "tn18.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai cả"
+  },
+  {
+   "id": "thamtu-ch18-q2-cauHoi",
+   "goc": "tn18.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có rác mà chưa thấy thùng, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch18-q2-khen",
+   "goc": "tn18.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Bỏ rác đúng chỗ."
+  },
+  {
+   "id": "thamtu-ch18-q2-goiY",
+   "goc": "tn18.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hứa gì?"
+  },
+  {
+   "id": "thamtu-ch18-q2-lc1",
+   "goc": "tn18.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cầm theo, tìm thùng"
+  },
+  {
+   "id": "thamtu-ch18-q2-lc2",
+   "goc": "tn18.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vứt xuống đất"
+  },
+  {
+   "id": "thamtu-ch18-q2-lc3",
+   "goc": "tn18.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhét dưới ghế"
+  },
+  {
+   "id": "thamtu-ch18-ket",
+   "goc": "tn18.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Bến Sạch!"
+  },
+  {
+   "id": "thamtu-ch18-t5-c1",
+   "goc": "tn18.t5.c1",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Thiệp tặng Bin đây!"
+  },
+  {
+   "id": "thamtu-ch18-t5-c2",
+   "goc": "tn18.t5.c2",
+   "scene": "s5",
+   "voice": "bin",
+   "speaker": "Robot Bin",
+   "text": "Cảm ơn hai bạn!"
+  },
+  {
+   "id": "thamtu-ch18-t5-c3",
+   "goc": "tn18.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nói cảm ơn nhé!"
+  }
+ ]
+}

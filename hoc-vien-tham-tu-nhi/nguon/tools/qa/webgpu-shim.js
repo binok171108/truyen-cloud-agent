@@ -1,0 +1,11 @@
+// test-only: software Chromium cannot present a WebGPU canvas, so render into an ordinary texture and read it back
+(()=>{ const W=window; W.__gpuErr=[]; W.__frames=0; const ge=HTMLCanvasElement.prototype.getContext;
+ HTMLCanvasElement.prototype.getContext=function(t,o){ if(t!=='webgpu') return ge.call(this,t,o); if(this.__c) return this.__c; const cv=this; let cfg=null,tex=null;
+  const K={canvas:cv,configure(c){cfg=c;tex?.destroy();tex=null; W.__cfg={format:c.format,viewFormats:c.viewFormats,usage:c.usage,colorSpace:c.colorSpace,alphaMode:c.alphaMode,toneMapping:c.toneMapping};},unconfigure(){cfg=null},getConfiguration(){return cfg},
+   getCurrentTexture(){ if(!tex||tex.width!==cv.width||tex.height!==cv.height){tex?.destroy();tex=cfg.device.createTexture({label:'CANVAS',size:[cv.width,cv.height],format:cfg.format,viewFormats:cfg.viewFormats||[],usage:(cfg.usage||16)|GPUTextureUsage.COPY_SRC|GPUTextureUsage.COPY_DST|16});} W.__frames++; return tex;}};
+  W.__grab=async()=>{const d=cfg.device,w=tex.width,h=tex.height,bpr=Math.ceil(w*4/256)*256,b=d.createBuffer({size:bpr*h,usage:9});const e=d.createCommandEncoder();e.copyTextureToBuffer({texture:tex},{buffer:b,bytesPerRow:bpr},[w,h]);d.queue.submit([e.finish()]);await b.mapAsync(1);const s=new Uint8Array(b.getMappedRange()),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d'),im=x.createImageData(w,h),bg=cfg.format.startsWith('bgra');for(let j=0;j<h;j++)for(let i=0;i<w;i++){const p=j*bpr+i*4,q=(j*w+i)*4;im.data[q]=s[p+(bg?2:0)];im.data[q+1]=s[p+1];im.data[q+2]=s[p+(bg?0:2)];im.data[q+3]=255;}x.putImageData(im,0,0);return c.toDataURL('image/jpeg',.85)};
+  return this.__c=K;};
+ const ra=navigator.gpu&&GPU.prototype.requestAdapter; if(ra){const rd=GPUAdapter.prototype.requestDevice; GPUAdapter.prototype.requestDevice=async function(d){W.__devDesc=JSON.stringify(d); const v=await rd.call(this,d); W.__dev=v; v.addEventListener('uncapturederror',e=>{W.__gpuErr.push(e.error.constructor.name+': '+e.error.message)}); return v;};}
+})();
+// a real canvas makes the page wait for the GPU; do the same here
+(()=>{ const r=window.requestAnimationFrame.bind(window); window.requestAnimationFrame=(f)=>r((t)=>{ const d=window.__dev; if(!d||d.__gone) return f(t); d.queue.onSubmittedWorkDone().then(()=>f(performance.now()),()=>f(performance.now())); }); })();

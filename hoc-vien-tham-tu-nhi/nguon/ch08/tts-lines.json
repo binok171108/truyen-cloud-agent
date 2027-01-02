@@ -1,0 +1,470 @@
+{
+ "chapter": "thamtu-ch08",
+ "title": "Chương 8: Quy Tắc Đồ Bơi An Toàn",
+ "lines": [
+  {
+   "id": "thamtu-ch08-t1-l1",
+   "goc": "tn08.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều nay Cốm và Én đi học bơi. Tối về, mẹ phơi đồ bơi trong Phòng Cốm."
+  },
+  {
+   "id": "thamtu-ch08-t1-l2",
+   "goc": "tn08.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ở hồ bơi, mình thay đồ trong phòng nhỏ có cửa. Vì sao thế nhỉ?"
+  },
+  {
+   "id": "thamtu-ch08-t1-l3",
+   "goc": "tn08.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới đây! Vì sao phải thay đồ ở chỗ kín?"
+  },
+  {
+   "id": "thamtu-ch08-t1-l4",
+   "goc": "tn08.t1.l4",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi bộ đồ bơi nhé. Nó che một phần cơ thể mình."
+  },
+  {
+   "id": "thamtu-ch08-t1-l5",
+   "goc": "tn08.t1.l5",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hỏi người lớn đi."
+  },
+  {
+   "id": "thamtu-ch08-t1-l6",
+   "goc": "tn08.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình hỏi mẹ Cốm đi!"
+  },
+  {
+   "id": "thamtu-ch08-t1-c1",
+   "goc": "tn08.t1.c1",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đồ bơi phơi cho khô."
+  },
+  {
+   "id": "thamtu-ch08-t1-c2",
+   "goc": "tn08.t1.c2",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch08-t1-c3",
+   "goc": "tn08.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi mẹ Cốm nào!"
+  },
+  {
+   "id": "thamtu-ch08-t2-l1",
+   "goc": "tn08.t2.l1",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Câu hỏi hay lắm! Chỗ đồ bơi che, và cả cái miệng, là vùng riêng tư."
+  },
+  {
+   "id": "thamtu-ch08-t2-l2",
+   "goc": "tn08.t2.l2",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cơ thể con là của con. Vùng riêng tư là chỗ riêng của con."
+  },
+  {
+   "id": "thamtu-ch08-t2-l3",
+   "goc": "tn08.t2.l3",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vậy bạn bè có được chạm vào chỗ đó không ạ?"
+  },
+  {
+   "id": "thamtu-ch08-t2-l4",
+   "goc": "tn08.t2.l4",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Không ai được chạm vùng riêng tư của con. Kể cả bạn bè hay người trong nhà."
+  },
+  {
+   "id": "thamtu-ch08-t2-l5",
+   "goc": "tn08.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thế lúc con còn nhỏ, mẹ giúp con tắm thì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch08-t2-l6",
+   "goc": "tn08.t2.l6",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Ba mẹ giúp con tắm, bác sĩ khám bệnh cho con thì được. Đó là để con sạch và khoẻ."
+  },
+  {
+   "id": "thamtu-ch08-t2-c1",
+   "goc": "tn08.t2.c1",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Chỗ đồ bơi che là riêng tư."
+  },
+  {
+   "id": "thamtu-ch08-t2-c2",
+   "goc": "tn08.t2.c2",
+   "scene": "s2",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cơ thể con là của con."
+  },
+  {
+   "id": "thamtu-ch08-t2-c3",
+   "goc": "tn08.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mẹ giảng dễ hiểu quá!"
+  },
+  {
+   "id": "thamtu-ch08-t3-l1",
+   "goc": "tn08.t3.l1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nếu có ai chạm làm mình khó chịu thì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch08-t3-l2",
+   "goc": "tn08.t3.l2",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con được nói thật to: Không! Dừng lại!"
+  },
+  {
+   "id": "thamtu-ch08-t3-l3",
+   "goc": "tn08.t3.l3",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Rồi kể với ba mẹ ngay. Con kể, ba mẹ tin con, không ai mắng con."
+  },
+  {
+   "id": "thamtu-ch08-t3-l4",
+   "goc": "tn08.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cái ôm con không thích, con cũng được nói không ạ?"
+  },
+  {
+   "id": "thamtu-ch08-t3-l5",
+   "goc": "tn08.t3.l5",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Đúng rồi. Ôm hay hôn mà con không muốn, con được nói không."
+  },
+  {
+   "id": "thamtu-ch08-t3-l6",
+   "goc": "tn08.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cơ thể của mình, mình được nói không!"
+  },
+  {
+   "id": "thamtu-ch08-t3-c1",
+   "goc": "tn08.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không! Dừng lại!"
+  },
+  {
+   "id": "thamtu-ch08-t3-c2",
+   "goc": "tn08.t3.c2",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con kể, ba mẹ tin con."
+  },
+  {
+   "id": "thamtu-ch08-t3-c3",
+   "goc": "tn08.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình được nói không!"
+  },
+  {
+   "id": "thamtu-ch08-t4-l1",
+   "goc": "tn08.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn tập nói. Én nói to. Cốm nói nhỏ xíu."
+  },
+  {
+   "id": "thamtu-ch08-t4-l2",
+   "goc": "tn08.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, nếu đó là người quen thì con ngại lắm."
+  },
+  {
+   "id": "thamtu-ch08-t4-l3",
+   "goc": "tn08.t4.l3",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Kể cả người quen, kể cả người lớn, con vẫn được nói không."
+  },
+  {
+   "id": "thamtu-ch08-t4-l4",
+   "goc": "tn08.t4.l4",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Còn nếu người đó dặn giữ bí mật thì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch08-t4-l5",
+   "goc": "tn08.t4.l5",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Bí mật có thể làm ai đó bị đau thì không giữ. Con kể ngay cho ba mẹ."
+  },
+  {
+   "id": "thamtu-ch08-t4-l6",
+   "goc": "tn08.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm hít một hơi, giơ bàn tay ra trước, nói thật to: Không!"
+  },
+  {
+   "id": "thamtu-ch08-t4-l7",
+   "goc": "tn08.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "To và rõ lắm, Cốm ơi!"
+  },
+  {
+   "id": "thamtu-ch08-t4-c1",
+   "goc": "tn08.t4.c1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Nói to và rõ nhé!"
+  },
+  {
+   "id": "thamtu-ch08-t4-c2",
+   "goc": "tn08.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không! Dừng lại!"
+  },
+  {
+   "id": "thamtu-ch08-t4-c3",
+   "goc": "tn08.t4.c3",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Kể ngay cho ba mẹ!"
+  },
+  {
+   "id": "thamtu-ch08-t5-l1",
+   "goc": "tn08.t5.l1",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Hai con giỏi lắm. Có chuyện gì, các con cũng kể được với ba mẹ."
+  },
+  {
+   "id": "thamtu-ch08-t5-l2",
+   "goc": "tn08.t5.l2",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Cháu sẽ nhớ quy tắc này ạ!"
+  },
+  {
+   "id": "thamtu-ch08-t5-l3",
+   "goc": "tn08.t5.l3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nói không, kể ba mẹ ngay. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch08-t5-l4",
+   "goc": "tn08.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con ghi vào Sổ Thám Tử: Khó chịu thì nói không, kể ba mẹ."
+  },
+  {
+   "id": "thamtu-ch08-t5-l5",
+   "goc": "tn08.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt về phía Trang trại Na."
+  },
+  {
+   "id": "thamtu-ch08-q1-cauHoi",
+   "goc": "tn08.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai chạm làm con khó chịu, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch08-q1-khen",
+   "goc": "tn08.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nói không, kể ba mẹ ngay."
+  },
+  {
+   "id": "thamtu-ch08-q1-goiY",
+   "goc": "tn08.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm dặn gì?"
+  },
+  {
+   "id": "thamtu-ch08-q1-lc1",
+   "goc": "tn08.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói không, kể ba mẹ"
+  },
+  {
+   "id": "thamtu-ch08-q1-lc2",
+   "goc": "tn08.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Im lặng, giữ bí mật"
+  },
+  {
+   "id": "thamtu-ch08-q1-lc3",
+   "goc": "tn08.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cười cho qua"
+  },
+  {
+   "id": "thamtu-ch08-q2-cauHoi",
+   "goc": "tn08.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vùng riêng tư là chỗ nào?"
+  },
+  {
+   "id": "thamtu-ch08-q2-khen",
+   "goc": "tn08.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đó là vùng riêng tư."
+  },
+  {
+   "id": "thamtu-ch08-q2-goiY",
+   "goc": "tn08.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ chỉ vào bộ đồ bơi."
+  },
+  {
+   "id": "thamtu-ch08-q2-lc1",
+   "goc": "tn08.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ đồ bơi che, miệng"
+  },
+  {
+   "id": "thamtu-ch08-q2-lc2",
+   "goc": "tn08.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bàn tay"
+  },
+  {
+   "id": "thamtu-ch08-q2-lc3",
+   "goc": "tn08.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đầu gối"
+  },
+  {
+   "id": "thamtu-ch08-ket",
+   "goc": "tn08.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Đồ Bơi!"
+  },
+  {
+   "id": "thamtu-ch08-t5-c1",
+   "goc": "tn08.t5.c1",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ luôn nghe con kể."
+  },
+  {
+   "id": "thamtu-ch08-t5-c2",
+   "goc": "tn08.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nói không, kể ba mẹ."
+  },
+  {
+   "id": "thamtu-ch08-t5-c3",
+   "goc": "tn08.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ngủ ngon nhé!"
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "chapter": "thamtu-ch10",
+ "title": "Chương 10: Bị Trêu Chọc Ở Sân Chơi",
+ "lines": [
+  {
+   "id": "thamtu-ch10-t1-l1",
+   "goc": "tn10.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều Chủ nhật, Ba đưa Cốm ra sân chơi ở Công viên Làng Việt. Ba ngồi đọc báo ở ghế đá gần đó."
+  },
+  {
+   "id": "thamtu-ch10-t1-l2",
+   "goc": "tn10.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím và Bắp đang chơi chuyền bóng cạnh xích đu."
+  },
+  {
+   "id": "thamtu-ch10-t1-l3",
+   "goc": "tn10.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cho tớ chơi cùng với!"
+  },
+  {
+   "id": "thamtu-ch10-t1-l4",
+   "goc": "tn10.t1.l4",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Kính cậu to như hai cái đĩa. Bắt bóng sao nổi!"
+  },
+  {
+   "id": "thamtu-ch10-t1-l5",
+   "goc": "tn10.t1.l5",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Bọn tớ đủ người rồi. Tí ra chỗ khác đi!"
+  },
+  {
+   "id": "thamtu-ch10-t1-l6",
+   "goc": "tn10.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cười ha ha. Tí đứng lặng một mình, cúi đầu."
+  },
+  {
+   "id": "thamtu-ch10-t1-l7",
+   "goc": "tn10.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, Tí trông buồn quá."
+  },
+  {
+   "id": "thamtu-ch10-t1-c1",
+   "goc": "tn10.t1.c1",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Chuyền bóng vui lắm!"
+  },
+  {
+   "id": "thamtu-ch10-t1-c3",
+   "goc": "tn10.t1.c3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ muốn chơi cùng…"
+  },
+  {
+   "id": "thamtu-ch10-t1-c2",
+   "goc": "tn10.t1.c2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xích đu đung đưa nhè nhẹ."
+  },
+  {
+   "id": "thamtu-ch10-t2-l1",
+   "goc": "tn10.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Mây chạy lại chỗ Tí."
+  },
+  {
+   "id": "thamtu-ch10-t2-l2",
+   "goc": "tn10.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Trên kính của Tí có mấy giọt nước nhỏ."
+  },
+  {
+   "id": "thamtu-ch10-t2-l3",
+   "goc": "tn10.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Mình hỏi bạn đã."
+  },
+  {
+   "id": "thamtu-ch10-t2-l4",
+   "goc": "tn10.t2.l4",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tí ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch10-t2-l5",
+   "goc": "tn10.t2.l5",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Các bạn chê kính tớ. Lại cố ý không cho tớ chơi cùng."
+  },
+  {
+   "id": "thamtu-ch10-t2-l6",
+   "goc": "tn10.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trêu cho bạn buồn mãi, cố ý bỏ bạn ra ngoài, là bắt nạt đấy."
+  },
+  {
+   "id": "thamtu-ch10-t2-l7",
+   "goc": "tn10.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy bây giờ mình làm gì?"
+  },
+  {
+   "id": "thamtu-ch10-t2-c1",
+   "goc": "tn10.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch10-t2-c3",
+   "goc": "tn10.t2.c3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Có bọn tớ ở đây."
+  },
+  {
+   "id": "thamtu-ch10-t2-c2",
+   "goc": "tn10.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ chỉ muốn chơi cùng."
+  },
+  {
+   "id": "thamtu-ch10-t3-l1",
+   "goc": "tn10.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím chạy tới, đẩy đẩy cặp kính tưởng tượng, nhại dáng Tí."
+  },
+  {
+   "id": "thamtu-ch10-t3-l2",
+   "goc": "tn10.t3.l2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ai đeo kính to thì ra chỗ khác chơi nha!"
+  },
+  {
+   "id": "thamtu-ch10-t3-l3",
+   "goc": "tn10.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tí ơi, cậu nói thật rõ: Dừng lại. Rồi mình đi chỗ khác."
+  },
+  {
+   "id": "thamtu-ch10-t3-l4",
+   "goc": "tn10.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nhím, dừng lại. Tớ không thích bị trêu như thế."
+  },
+  {
+   "id": "thamtu-ch10-t3-l5",
+   "goc": "tn10.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Bọn tớ đi cùng cậu. Cậu không phải đứng một mình."
+  },
+  {
+   "id": "thamtu-ch10-t3-l6",
+   "goc": "tn10.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn bình tĩnh quay đi. Không cãi lại, không đánh nhau."
+  },
+  {
+   "id": "thamtu-ch10-t3-l7",
+   "goc": "tn10.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình không hùa theo trêu bạn. Mình đứng cạnh bạn!"
+  },
+  {
+   "id": "thamtu-ch10-t3-c1",
+   "goc": "tn10.t3.c1",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Dừng lại. Tớ không thích thế."
+  },
+  {
+   "id": "thamtu-ch10-t3-c2",
+   "goc": "tn10.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình đi cùng nhau."
+  },
+  {
+   "id": "thamtu-ch10-t3-c3",
+   "goc": "tn10.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình đứng cạnh bạn!"
+  },
+  {
+   "id": "thamtu-ch10-t4-l1",
+   "goc": "tn10.t4.l1",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cốm ơi, sang chơi với bọn tớ đi. Đừng chơi với Tí!"
+  },
+  {
+   "id": "thamtu-ch10-t4-l2",
+   "goc": "tn10.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm thích chơi bóng lắm. Nhưng Cốm nhìn sang Tí."
+  },
+  {
+   "id": "thamtu-ch10-t4-l3",
+   "goc": "tn10.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ không bỏ bạn đâu. Bạn nào cũng được chơi cùng."
+  },
+  {
+   "id": "thamtu-ch10-t4-l4",
+   "goc": "tn10.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình đi kể với Ba nhé. Người lớn sẽ giúp mình."
+  },
+  {
+   "id": "thamtu-ch10-t4-l5",
+   "goc": "tn10.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Tí tới ghế đá. Ba gấp báo lại, chăm chú nghe."
+  },
+  {
+   "id": "thamtu-ch10-t4-l6",
+   "goc": "tn10.t4.l6",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Hai đứa kể cho Ba là đúng rồi. Ba sẽ nói chuyện với các bạn."
+  },
+  {
+   "id": "thamtu-ch10-t4-l7",
+   "goc": "tn10.t4.l7",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bắp này, cháu thử nghĩ xem: bị bỏ ra ngoài, Tí thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch10-t4-l8",
+   "goc": "tn10.t4.l8",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Dạ… chắc buồn lắm ạ. Cháu chưa nghĩ tới."
+  },
+  {
+   "id": "thamtu-ch10-t4-c3",
+   "goc": "tn10.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn nào cũng được chơi."
+  },
+  {
+   "id": "thamtu-ch10-t4-c1",
+   "goc": "tn10.t4.c1",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba luôn lắng nghe con."
+  },
+  {
+   "id": "thamtu-ch10-t4-c2",
+   "goc": "tn10.t4.c2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cháu chưa nghĩ tới ạ."
+  },
+  {
+   "id": "thamtu-ch10-t5-l1",
+   "goc": "tn10.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím và Bắp đi tới chỗ Tí."
+  },
+  {
+   "id": "thamtu-ch10-t5-l2",
+   "goc": "tn10.t5.l2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi. Tớ không chê kính cậu nữa."
+  },
+  {
+   "id": "thamtu-ch10-t5-l3",
+   "goc": "tn10.t5.l3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Bọn tớ cũng không bắt ai phải chọn phe nữa."
+  },
+  {
+   "id": "thamtu-ch10-t5-l4",
+   "goc": "tn10.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình chơi chuyền bóng chung nhé. Ai cũng có lượt!"
+  },
+  {
+   "id": "thamtu-ch10-t5-l5",
+   "goc": "tn10.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nói dừng lại, đi cùng bạn, kể người lớn. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch10-t5-l6",
+   "goc": "tn10.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Không trêu bạn, rủ bạn chơi cùng."
+  },
+  {
+   "id": "thamtu-ch10-t5-l7",
+   "goc": "tn10.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay khẽ về phía Nhà sách nhỏ."
+  },
+  {
+   "id": "thamtu-ch10-q1-cauHoi",
+   "goc": "tn10.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bị bạn trêu mãi, con nói gì?"
+  },
+  {
+   "id": "thamtu-ch10-q1-khen",
+   "goc": "tn10.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nói dừng lại, rồi đi chỗ khác."
+  },
+  {
+   "id": "thamtu-ch10-q1-goiY",
+   "goc": "tn10.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí đã nói gì?"
+  },
+  {
+   "id": "thamtu-ch10-q1-lc1",
+   "goc": "tn10.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dừng lại!"
+  },
+  {
+   "id": "thamtu-ch10-q1-lc2",
+   "goc": "tn10.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trêu lại bạn"
+  },
+  {
+   "id": "thamtu-ch10-q1-lc3",
+   "goc": "tn10.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đánh bạn"
+  },
+  {
+   "id": "thamtu-ch10-q2-cauHoi",
+   "goc": "tn10.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn bị bỏ ra ngoài, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch10-q2-khen",
+   "goc": "tn10.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Rủ bạn chơi cùng."
+  },
+  {
+   "id": "thamtu-ch10-q2-goiY",
+   "goc": "tn10.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch10-q2-lc1",
+   "goc": "tn10.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rủ bạn chơi cùng"
+  },
+  {
+   "id": "thamtu-ch10-q2-lc2",
+   "goc": "tn10.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cười theo"
+  },
+  {
+   "id": "thamtu-ch10-q2-lc3",
+   "goc": "tn10.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi"
+  },
+  {
+   "id": "thamtu-ch10-ket",
+   "goc": "tn10.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Sân Chơi!"
+  },
+  {
+   "id": "thamtu-ch10-t5-c1",
+   "goc": "tn10.t5.c1",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đến lượt tớ chuyền rồi!"
+  },
+  {
+   "id": "thamtu-ch10-t5-c2",
+   "goc": "tn10.t5.c2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi nhé."
+  },
+  {
+   "id": "thamtu-ch10-t5-c3",
+   "goc": "tn10.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chơi chung vui hơn!"
+  }
+ ]
+}

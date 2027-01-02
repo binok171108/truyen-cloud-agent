@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch20",
+ "title": "Chương 20: Cuộc Chiến Giành Đồ Chơi",
+ "lines": [
+  {
+   "id": "thamtu-ch20-t1-l1",
+   "goc": "tn20.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng Chủ nhật, Cốm sang Đảo Trò Chơi nhà Bông chơi."
+  },
+  {
+   "id": "thamtu-ch20-t1-l2",
+   "goc": "tn20.t1.l2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cốm ơi, nhanh lên! Anh em Dẻo đang cãi nhau to."
+  },
+  {
+   "id": "thamtu-ch20-t1-l3",
+   "goc": "tn20.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cạnh ghế lười chân cún, Dẻo và Dẻo em cùng kéo một chiếc xe khủng long."
+  },
+  {
+   "id": "thamtu-ch20-t1-l4",
+   "goc": "tn20.t1.l4",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Của anh! Anh thấy nó trước!"
+  },
+  {
+   "id": "thamtu-ch20-t1-l5",
+   "goc": "tn20.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Của em! Em cầm nó trước mà!"
+  },
+  {
+   "id": "thamtu-ch20-t1-l6",
+   "goc": "tn20.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Kéo mạnh thế, xe gãy mất!"
+  },
+  {
+   "id": "thamtu-ch20-t1-l7",
+   "goc": "tn20.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: một chiếc xe, hai người muốn chơi!"
+  },
+  {
+   "id": "thamtu-ch20-t1-c1",
+   "goc": "tn20.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai anh em cùng kéo xe."
+  },
+  {
+   "id": "thamtu-ch20-t1-c2",
+   "goc": "tn20.t1.c2",
+   "scene": "s1",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Của anh!"
+  },
+  {
+   "id": "thamtu-ch20-t1-c3",
+   "goc": "tn20.t1.c3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Của em!"
+  },
+  {
+   "id": "thamtu-ch20-t2-l1",
+   "goc": "tn20.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Xe khủng long chỉ có một chỗ ngồi."
+  },
+  {
+   "id": "thamtu-ch20-t2-l2",
+   "goc": "tn20.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mỗi lần chỉ một bạn chơi được. Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch20-t2-l3",
+   "goc": "tn20.t2.l3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Dẻo ơi, Dẻo em ơi, các cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch20-t2-l4",
+   "goc": "tn20.t2.l4",
+   "scene": "s2",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Anh muốn chơi lâu thật lâu."
+  },
+  {
+   "id": "thamtu-ch20-t2-l5",
+   "goc": "tn20.t2.l5",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Em cũng thế. Em sợ anh chơi hết cả buổi."
+  },
+  {
+   "id": "thamtu-ch20-t2-l6",
+   "goc": "tn20.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thế thì mình chia lượt. Ai cũng được chơi."
+  },
+  {
+   "id": "thamtu-ch20-t2-l7",
+   "goc": "tn20.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chia lượt á? Làm sao biết một lượt đã hết?"
+  },
+  {
+   "id": "thamtu-ch20-t2-c1",
+   "goc": "tn20.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Chỉ có một chỗ ngồi."
+  },
+  {
+   "id": "thamtu-ch20-t2-c2",
+   "goc": "tn20.t2.c2",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch20-t2-c3",
+   "goc": "tn20.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình chia lượt nhé!"
+  },
+  {
+   "id": "thamtu-ch20-t3-l1",
+   "goc": "tn20.t3.l1",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ có đồng hồ cát đây! Cát chảy hết là hết một lượt."
+  },
+  {
+   "id": "thamtu-ch20-t3-l2",
+   "goc": "tn20.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hai cậu tự chọn nhé: một lượt dài bao lâu?"
+  },
+  {
+   "id": "thamtu-ch20-t3-l3",
+   "goc": "tn20.t3.l3",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Mỗi lượt là một lần cát chảy hết."
+  },
+  {
+   "id": "thamtu-ch20-t3-l4",
+   "goc": "tn20.t3.l4",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Em chơi trước được không anh? Hết lượt, em đưa xe cho anh."
+  },
+  {
+   "id": "thamtu-ch20-t3-l5",
+   "goc": "tn20.t3.l5",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Ừ, em chơi trước. Anh chơi đường đua mini với Cốm trong lúc chờ."
+  },
+  {
+   "id": "thamtu-ch20-t3-l6",
+   "goc": "tn20.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông lật đồng hồ cát. Dẻo em lên xe khủng long, chạy vòng vòng."
+  },
+  {
+   "id": "thamtu-ch20-t3-l7",
+   "goc": "tn20.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai anh em tự thương lượng, không ai phải giành!"
+  },
+  {
+   "id": "thamtu-ch20-t3-c1",
+   "goc": "tn20.t3.c1",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cát chảy hết là hết lượt."
+  },
+  {
+   "id": "thamtu-ch20-t3-c3",
+   "goc": "tn20.t3.c3",
+   "scene": "s3",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Em chơi trước nhé."
+  },
+  {
+   "id": "thamtu-ch20-t3-c2",
+   "goc": "tn20.t3.c2",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Brừm brừm!"
+  },
+  {
+   "id": "thamtu-ch20-t4-l1",
+   "goc": "tn20.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát chảy hết rồi. Nhưng Dẻo em vẫn ngồi trên xe."
+  },
+  {
+   "id": "thamtu-ch20-t4-l2",
+   "goc": "tn20.t4.l2",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thêm một tí nữa thôi mà!"
+  },
+  {
+   "id": "thamtu-ch20-t4-l3",
+   "goc": "tn20.t4.l3",
+   "scene": "s4",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Em hứa rồi mà. Đến lượt anh chứ!"
+  },
+  {
+   "id": "thamtu-ch20-t4-l4",
+   "goc": "tn20.t4.l4",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Dẻo em ơi, nếu anh giữ xe mãi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch20-t4-l5",
+   "goc": "tn20.t4.l5",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Em… sẽ buồn lắm. Thôi, em đưa xe cho anh."
+  },
+  {
+   "id": "thamtu-ch20-t4-l6",
+   "goc": "tn20.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em tự xuống xe, đưa xe cho anh. Bông lật đồng hồ cát lần nữa."
+  },
+  {
+   "id": "thamtu-ch20-t4-l7",
+   "goc": "tn20.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dẻo em giỏi quá! Hết lượt là tự đưa xe."
+  },
+  {
+   "id": "thamtu-ch20-t4-c1",
+   "goc": "tn20.t4.c1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cát chảy hết rồi."
+  },
+  {
+   "id": "thamtu-ch20-t4-c2",
+   "goc": "tn20.t4.c2",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Em đưa xe cho anh."
+  },
+  {
+   "id": "thamtu-ch20-t4-c3",
+   "goc": "tn20.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giỏi quá!"
+  },
+  {
+   "id": "thamtu-ch20-t5-l1",
+   "goc": "tn20.t5.l1",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cảm ơn em nhé! Lượt sau lại đến em."
+  },
+  {
+   "id": "thamtu-ch20-t5-l2",
+   "goc": "tn20.t5.l2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Anh ơi, mình chơi chung đường đua mini nữa nhé?"
+  },
+  {
+   "id": "thamtu-ch20-t5-l3",
+   "goc": "tn20.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai anh em cùng chơi, cười khanh khách. Không ai cãi nhau nữa."
+  },
+  {
+   "id": "thamtu-ch20-t5-l4",
+   "goc": "tn20.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Chia lượt, đổi lượt, giữ lời. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch20-t5-l5",
+   "goc": "tn20.t5.l5",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối: đồng hồ cát giúp chia lượt."
+  },
+  {
+   "id": "thamtu-ch20-t5-l6",
+   "goc": "tn20.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Một đồ chơi, hai bạn: chia lượt, đổi lượt."
+  },
+  {
+   "id": "thamtu-ch20-t5-l7",
+   "goc": "tn20.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Khu tốc độ nhà Én."
+  },
+  {
+   "id": "thamtu-ch20-q1-cauHoi",
+   "goc": "tn20.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn muốn chơi một đồ chơi?"
+  },
+  {
+   "id": "thamtu-ch20-q1-khen",
+   "goc": "tn20.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chia lượt thì ai cũng được chơi."
+  },
+  {
+   "id": "thamtu-ch20-q1-goiY",
+   "goc": "tn20.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông mang gì ra?"
+  },
+  {
+   "id": "thamtu-ch20-q1-lc1",
+   "goc": "tn20.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia lượt"
+  },
+  {
+   "id": "thamtu-ch20-q1-lc2",
+   "goc": "tn20.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giành lấy"
+  },
+  {
+   "id": "thamtu-ch20-q1-lc3",
+   "goc": "tn20.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khóc thật to"
+  },
+  {
+   "id": "thamtu-ch20-q2-cauHoi",
+   "goc": "tn20.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hết lượt mình, mình làm gì?"
+  },
+  {
+   "id": "thamtu-ch20-q2-khen",
+   "goc": "tn20.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Giữ lời là bạn tốt."
+  },
+  {
+   "id": "thamtu-ch20-q2-goiY",
+   "goc": "tn20.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch20-q2-lc1",
+   "goc": "tn20.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đưa đồ chơi cho bạn"
+  },
+  {
+   "id": "thamtu-ch20-q2-lc2",
+   "goc": "tn20.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi thêm tí nữa"
+  },
+  {
+   "id": "thamtu-ch20-q2-lc3",
+   "goc": "tn20.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu đồ chơi đi"
+  },
+  {
+   "id": "thamtu-ch20-ket",
+   "goc": "tn20.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Xe Khủng Long!"
+  },
+  {
+   "id": "thamtu-ch20-t5-c1",
+   "goc": "tn20.t5.c1",
+   "scene": "s5",
+   "voice": "deo",
+   "speaker": "Dẻo",
+   "text": "Cảm ơn em nhé!"
+  },
+  {
+   "id": "thamtu-ch20-t5-c2",
+   "goc": "tn20.t5.c2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mình chơi chung nhé!"
+  },
+  {
+   "id": "thamtu-ch20-t5-c3",
+   "goc": "tn20.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Chia lượt, đổi lượt!"
+  }
+ ]
+}

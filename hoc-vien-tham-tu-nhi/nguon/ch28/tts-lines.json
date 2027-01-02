@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch28",
+ "title": "Chương 28: Hai Vụ Án Người Lạ",
+ "lines": [
+  {
+   "id": "thamtu-ch28-t1-l1",
+   "goc": "tn28.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Sáu tan học, Cốm và Mây đứng ở cổng trường chờ mẹ Cốm."
+  },
+  {
+   "id": "thamtu-ch28-t1-l2",
+   "goc": "tn28.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sáng nay mẹ dặn rồi: chiều nay mẹ sẽ đón tụi mình."
+  },
+  {
+   "id": "thamtu-ch28-t1-l3",
+   "goc": "tn28.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một chú mặc áo khoác xám đi tới, cười rất hiền."
+  },
+  {
+   "id": "thamtu-ch28-t1-l4",
+   "goc": "tn28.t1.l4",
+   "scene": "s1",
+   "voice": "nguoila",
+   "speaker": "Chú lạ",
+   "text": "Mẹ cháu bận rồi. Chú đón hai cháu nhé."
+  },
+  {
+   "id": "thamtu-ch28-t1-l5",
+   "goc": "tn28.t1.l5",
+   "scene": "s1",
+   "voice": "nguoila",
+   "speaker": "Chú lạ",
+   "text": "Chú có túi kẹo này, cho hai cháu đấy."
+  },
+  {
+   "id": "thamtu-ch28-t1-l6",
+   "goc": "tn28.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, chú này là ai nhỉ? Cậu có quen không?"
+  },
+  {
+   "id": "thamtu-ch28-t1-l7",
+   "goc": "tn28.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: đi với ai mới an toàn?"
+  },
+  {
+   "id": "thamtu-ch28-t1-c1",
+   "goc": "tn28.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quà của người lạ đấy!"
+  },
+  {
+   "id": "thamtu-ch28-t1-c2",
+   "goc": "tn28.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ không quen chú ấy."
+  },
+  {
+   "id": "thamtu-ch28-t1-c3",
+   "goc": "tn28.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ dặn mẹ đón mà."
+  },
+  {
+   "id": "thamtu-ch28-t2-l1",
+   "goc": "tn28.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Chú cười hiền, áo sạch sẽ."
+  },
+  {
+   "id": "thamtu-ch28-t2-l2",
+   "goc": "tn28.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhưng nhìn bề ngoài thì không biết ai an toàn đâu. Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch28-t2-l3",
+   "goc": "tn28.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cốm ơi, tớ không quen chú này."
+  },
+  {
+   "id": "thamtu-ch28-t2-l4",
+   "goc": "tn28.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ không dặn ai khác đón cả. Mẹ dặn chính mẹ đón."
+  },
+  {
+   "id": "thamtu-ch28-t2-l5",
+   "goc": "tn28.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu cảm ơn chú, nhưng cháu không đi ạ. Cháu không nhận kẹo ạ."
+  },
+  {
+   "id": "thamtu-ch28-t2-l6",
+   "goc": "tn28.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn lùi lại, nắm tay nhau, đi vào trong cổng trường."
+  },
+  {
+   "id": "thamtu-ch28-t2-l7",
+   "goc": "tn28.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giờ mình tìm ai đây?"
+  },
+  {
+   "id": "thamtu-ch28-t2-c1",
+   "goc": "tn28.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn bề ngoài không biết được!"
+  },
+  {
+   "id": "thamtu-ch28-t2-c2",
+   "goc": "tn28.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cháu không đi ạ."
+  },
+  {
+   "id": "thamtu-ch28-t2-c3",
+   "goc": "tn28.t2.c3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình nắm tay nhau nhé."
+  },
+  {
+   "id": "thamtu-ch28-t3-l1",
+   "goc": "tn28.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cô ơi! Có một chú lạ rủ tụi cháu đi và cho kẹo ạ."
+  },
+  {
+   "id": "thamtu-ch28-t3-l2",
+   "goc": "tn28.t3.l2",
+   "scene": "s3",
+   "voice": "cogiao",
+   "speaker": "Cô giáo",
+   "text": "Hai con làm đúng rồi: không đi theo, không nhận quà."
+  },
+  {
+   "id": "thamtu-ch28-t3-l3",
+   "goc": "tn28.t3.l3",
+   "scene": "s3",
+   "voice": "cogiao",
+   "speaker": "Cô giáo",
+   "text": "Hai con kể ngay cho cô là rất giỏi. Cô ở đây với hai con nhé."
+  },
+  {
+   "id": "thamtu-ch28-t3-l4",
+   "goc": "tn28.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cô giáo gọi điện cho mẹ Cốm. Chú áo xám đã đi chỗ khác."
+  },
+  {
+   "id": "thamtu-ch28-t3-l5",
+   "goc": "tn28.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mẹ Cốm có bận thật không nhỉ?"
+  },
+  {
+   "id": "thamtu-ch28-t3-l6",
+   "goc": "tn28.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một lúc sau, mẹ Cốm vội vàng đi tới, vẫy tay."
+  },
+  {
+   "id": "thamtu-ch28-t3-l7",
+   "goc": "tn28.t3.l7",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ không nhờ ai cả. Con chỉ đi với người ba mẹ đã dặn trước nhé."
+  },
+  {
+   "id": "thamtu-ch28-t3-c1",
+   "goc": "tn28.t3.c1",
+   "scene": "s3",
+   "voice": "cogiao",
+   "speaker": "Cô giáo",
+   "text": "Cô ở đây với con."
+  },
+  {
+   "id": "thamtu-ch28-t3-c2",
+   "goc": "tn28.t3.c2",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ đến rồi đây!"
+  },
+  {
+   "id": "thamtu-ch28-t3-c3",
+   "goc": "tn28.t3.c3",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tụi mình làm đúng rồi!"
+  },
+  {
+   "id": "thamtu-ch28-t4-l1",
+   "goc": "tn28.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều hôm ấy ở nhà, Ba ra vườn sau tưới cây. Cốm ngồi xếp hình ở phòng khách."
+  },
+  {
+   "id": "thamtu-ch28-t4-l2",
+   "goc": "tn28.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính coong! Chuông cửa reo."
+  },
+  {
+   "id": "thamtu-ch28-t4-l3",
+   "goc": "tn28.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài cửa có tiếng một cô: “Cô giao bánh đây. Cháu mở cửa cho cô nhé!”"
+  },
+  {
+   "id": "thamtu-ch28-t4-l4",
+   "goc": "tn28.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Có bánh à? Tớ mở cửa nhé…"
+  },
+  {
+   "id": "thamtu-ch28-t4-l5",
+   "goc": "tn28.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khoan đã! Cậu có biết cô ấy là ai không?"
+  },
+  {
+   "id": "thamtu-ch28-t4-l6",
+   "goc": "tn28.t4.l6",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Kính lúp không nhìn xuyên cửa được. Mình không biết ai ở ngoài."
+  },
+  {
+   "id": "thamtu-ch28-t4-l7",
+   "goc": "tn28.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình không mở. Mình đi gọi Ba!"
+  },
+  {
+   "id": "thamtu-ch28-t4-c1",
+   "goc": "tn28.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đi gọi Ba thôi!"
+  },
+  {
+   "id": "thamtu-ch28-t4-c2",
+   "goc": "tn28.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi ba mẹ trước nhé!"
+  },
+  {
+   "id": "thamtu-ch28-t4-c3",
+   "goc": "tn28.t4.c3",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ không nhìn xuyên cửa!"
+  },
+  {
+   "id": "thamtu-ch28-t5-l1",
+   "goc": "tn28.t5.l1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba ơi! Có người bấm chuông. Con chưa mở cửa ạ."
+  },
+  {
+   "id": "thamtu-ch28-t5-l2",
+   "goc": "tn28.t5.l2",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Con gọi ba là đúng rồi. Ba ra xem nhé."
+  },
+  {
+   "id": "thamtu-ch28-t5-l3",
+   "goc": "tn28.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba ra cửa. Hoá ra là cô giao bánh mẹ đã đặt."
+  },
+  {
+   "id": "thamtu-ch28-t5-l4",
+   "goc": "tn28.t5.l4",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cô ấy là người tốt. Nhưng dù là ai, con cũng hỏi ba mẹ trước khi mở cửa nhé."
+  },
+  {
+   "id": "thamtu-ch28-t5-l5",
+   "goc": "tn28.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Gặp người lạ: không đi theo, không nhận quà, không mở cửa. Tìm người lớn mình tin!"
+  },
+  {
+   "id": "thamtu-ch28-t5-l6",
+   "goc": "tn28.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Gặp người lạ, tìm người lớn mình tin."
+  },
+  {
+   "id": "thamtu-ch28-t5-l7",
+   "goc": "tn28.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Bãi Mỹ Khê."
+  },
+  {
+   "id": "thamtu-ch28-q1-cauHoi",
+   "goc": "tn28.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lạ cho kẹo, rủ đi cùng?"
+  },
+  {
+   "id": "thamtu-ch28-q1-khen",
+   "goc": "tn28.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Không đi, tìm người lớn."
+  },
+  {
+   "id": "thamtu-ch28-q1-goiY",
+   "goc": "tn28.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Mây đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch28-q1-lc1",
+   "goc": "tn28.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không đi, tìm cô giáo"
+  },
+  {
+   "id": "thamtu-ch28-q1-lc2",
+   "goc": "tn28.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi theo luôn"
+  },
+  {
+   "id": "thamtu-ch28-q1-lc3",
+   "goc": "tn28.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhận kẹo trước"
+  },
+  {
+   "id": "thamtu-ch28-q2-cauHoi",
+   "goc": "tn28.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chuông reo, ba đang ở vườn sau?"
+  },
+  {
+   "id": "thamtu-ch28-q2-khen",
+   "goc": "tn28.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hỏi ba mẹ trước."
+  },
+  {
+   "id": "thamtu-ch28-q2-goiY",
+   "goc": "tn28.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã gọi ai?"
+  },
+  {
+   "id": "thamtu-ch28-q2-lc1",
+   "goc": "tn28.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gọi ba ra mở"
+  },
+  {
+   "id": "thamtu-ch28-q2-lc2",
+   "goc": "tn28.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự mở cửa ngay"
+  },
+  {
+   "id": "thamtu-ch28-q2-lc3",
+   "goc": "tn28.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mở hé xem thử"
+  },
+  {
+   "id": "thamtu-ch28-ket",
+   "goc": "tn28.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Hai Vụ Án Người Lạ!"
+  },
+  {
+   "id": "thamtu-ch28-t5-c1",
+   "goc": "tn28.t5.c1",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Con giỏi lắm!"
+  },
+  {
+   "id": "thamtu-ch28-t5-c2",
+   "goc": "tn28.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hỏi ba mẹ trước đã."
+  },
+  {
+   "id": "thamtu-ch28-t5-c3",
+   "goc": "tn28.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tìm người lớn mình tin!"
+  }
+ ]
+}

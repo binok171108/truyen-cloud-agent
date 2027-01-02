@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch14",
+ "title": "Chương 14: Nỗi Sợ Thuyết Trình",
+ "lines": [
+  {
+   "id": "thamtu-ch14-t1-l1",
+   "goc": "tn14.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều Chủ nhật, Phòng nhạc nhà Én có Buổi Kể Chuyện. Mỗi bạn kể một điều mình biết."
+  },
+  {
+   "id": "thamtu-ch14-t1-l2",
+   "goc": "tn14.t1.l2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Sắp đến lượt Nếp kể cách làm bánh cupcake rồi!"
+  },
+  {
+   "id": "thamtu-ch14-t1-l3",
+   "goc": "tn14.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhưng chỗ của Nếp cạnh micro trống trơn."
+  },
+  {
+   "id": "thamtu-ch14-t1-l4",
+   "goc": "tn14.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếp đâu rồi nhỉ? Lúc nãy bạn ấy còn ở đây mà."
+  },
+  {
+   "id": "thamtu-ch14-t1-l5",
+   "goc": "tn14.t1.l5",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Có mấy dấu chân mèo dính bột trắng trên sàn."
+  },
+  {
+   "id": "thamtu-ch14-t1-l6",
+   "goc": "tn14.t1.l6",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Mình đi theo xem sao."
+  },
+  {
+   "id": "thamtu-ch14-t1-l7",
+   "goc": "tn14.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dấu chân dẫn về phía Bếp!"
+  },
+  {
+   "id": "thamtu-ch14-t1-c1",
+   "goc": "tn14.t1.c1",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Micro đang chờ Nếp."
+  },
+  {
+   "id": "thamtu-ch14-t1-c2",
+   "goc": "tn14.t1.c2",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Dấu chân dính bột!"
+  },
+  {
+   "id": "thamtu-ch14-t1-c3",
+   "goc": "tn14.t1.c3",
+   "scene": "s1",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch14-t2-l1",
+   "goc": "tn14.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong Bếp, Nếp ngồi thu lu ở góc tủ, ôm chặt ba tấm thẻ hình."
+  },
+  {
+   "id": "thamtu-ch14-t2-l2",
+   "goc": "tn14.t2.l2",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Nếp ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch14-t2-l3",
+   "goc": "tn14.t2.l3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tim tớ đập thình thịch. Tay tớ run. Lỡ tớ nói sai, các bạn cười thì sao?"
+  },
+  {
+   "id": "thamtu-ch14-t2-l4",
+   "goc": "tn14.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ cũng từng run như thế. Hồi hộp là bình thường mà."
+  },
+  {
+   "id": "thamtu-ch14-t2-l5",
+   "goc": "tn14.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Hồi hộp là cơ thể đang sẵn sàng thôi. Không phải cậu kém đâu."
+  },
+  {
+   "id": "thamtu-ch14-t2-l6",
+   "goc": "tn14.t2.l6",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thật à? Nhưng tớ vẫn sợ quên mất các bước."
+  },
+  {
+   "id": "thamtu-ch14-t2-l7",
+   "goc": "tn14.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy mình tập trước nhé!"
+  },
+  {
+   "id": "thamtu-ch14-t2-c1",
+   "goc": "tn14.t2.c1",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tim tớ đập thình thịch…"
+  },
+  {
+   "id": "thamtu-ch14-t2-c2",
+   "goc": "tn14.t2.c2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Ba thẻ hình của tớ."
+  },
+  {
+   "id": "thamtu-ch14-t2-c3",
+   "goc": "tn14.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hồi hộp là bình thường."
+  },
+  {
+   "id": "thamtu-ch14-t3-l1",
+   "goc": "tn14.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu kể cho tớ nghe trước nhé. Nhìn thẻ hình là nhớ ngay."
+  },
+  {
+   "id": "thamtu-ch14-t3-l2",
+   "goc": "tn14.t3.l2",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thẻ một: bột và trứng. Thẻ hai: khuấy đều. Thẻ ba: nhờ người lớn nướng."
+  },
+  {
+   "id": "thamtu-ch14-t3-l3",
+   "goc": "tn14.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp tập một lần với Cốm, một lần với Bông, rồi một lần với Sao Ước."
+  },
+  {
+   "id": "thamtu-ch14-t3-l4",
+   "goc": "tn14.t3.l4",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Trước khi kể, cậu thử hít vào thật chậm, rồi thở ra thật chậm."
+  },
+  {
+   "id": "thamtu-ch14-t3-l5",
+   "goc": "tn14.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp hít vào, thở ra. Tay bớt run rồi."
+  },
+  {
+   "id": "thamtu-ch14-t3-l6",
+   "goc": "tn14.t3.l6",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ làm được mà!"
+  },
+  {
+   "id": "thamtu-ch14-t3-l7",
+   "goc": "tn14.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tập nhiều lần, ra kể sẽ đỡ sợ hơn!"
+  },
+  {
+   "id": "thamtu-ch14-t3-c1",
+   "goc": "tn14.t3.c1",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bột, khuấy, nhờ người lớn nướng."
+  },
+  {
+   "id": "thamtu-ch14-t3-c2",
+   "goc": "tn14.t3.c2",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ làm được mà!"
+  },
+  {
+   "id": "thamtu-ch14-t3-c3",
+   "goc": "tn14.t3.c3",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Hít vào, thở ra thật chậm."
+  },
+  {
+   "id": "thamtu-ch14-t4-l1",
+   "goc": "tn14.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp đứng cạnh micro. Cốm, Bông và các bạn ngồi nghe, chăm chú."
+  },
+  {
+   "id": "thamtu-ch14-t4-l2",
+   "goc": "tn14.t4.l2",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Chào các bạn! Tớ kể cách làm bánh cupcake. Đầu tiên là bột và trứng…"
+  },
+  {
+   "id": "thamtu-ch14-t4-l3",
+   "goc": "tn14.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng Nếp đứng im. Nếp quên mất bước tiếp theo."
+  },
+  {
+   "id": "thamtu-ch14-t4-l4",
+   "goc": "tn14.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ôi, Nếp quên rồi! Làm sao bây giờ?"
+  },
+  {
+   "id": "thamtu-ch14-t4-l5",
+   "goc": "tn14.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp hít vào thật chậm, rồi nhìn tấm thẻ hình thứ hai."
+  },
+  {
+   "id": "thamtu-ch14-t4-l6",
+   "goc": "tn14.t4.l6",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ quên một chút. Tớ nói tiếp nhé: bước hai là khuấy đều!"
+  },
+  {
+   "id": "thamtu-ch14-t4-l7",
+   "goc": "tn14.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không ai cười cả. Các bạn còn gật đầu cổ vũ Nếp."
+  },
+  {
+   "id": "thamtu-ch14-t4-c1",
+   "goc": "tn14.t4.c1",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Chào các bạn!"
+  },
+  {
+   "id": "thamtu-ch14-t4-c2",
+   "goc": "tn14.t4.c2",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thẻ hai: khuấy đều!"
+  },
+  {
+   "id": "thamtu-ch14-t4-c3",
+   "goc": "tn14.t4.c3",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cố lên, Nếp!"
+  },
+  {
+   "id": "thamtu-ch14-t5-l1",
+   "goc": "tn14.t5.l1",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bước ba là nhờ người lớn nướng bánh. Tớ kể xong rồi!"
+  },
+  {
+   "id": "thamtu-ch14-t5-l2",
+   "goc": "tn14.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả Phòng nhạc vỗ tay rộn ràng."
+  },
+  {
+   "id": "thamtu-ch14-t5-l3",
+   "goc": "tn14.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai cũng có lúc quên, có lúc nói sai. Nói lại là được mà."
+  },
+  {
+   "id": "thamtu-ch14-t5-l4",
+   "goc": "tn14.t5.l4",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lần sau tớ lại tập trước, rồi xung phong kể nữa!"
+  },
+  {
+   "id": "thamtu-ch14-t5-l5",
+   "goc": "tn14.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tập trước, hít thở chậm, quên thì nhìn thẻ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch14-t5-l6",
+   "goc": "tn14.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Tập trước nhiều lần, nói sai thì nói lại."
+  },
+  {
+   "id": "thamtu-ch14-t5-l7",
+   "goc": "tn14.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vụt về phía Nhà Bông."
+  },
+  {
+   "id": "thamtu-ch14-q1-cauHoi",
+   "goc": "tn14.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sắp kể trước mọi người, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch14-q1-khen",
+   "goc": "tn14.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tập trước nhiều lần."
+  },
+  {
+   "id": "thamtu-ch14-q1-goiY",
+   "goc": "tn14.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp tập với ai?"
+  },
+  {
+   "id": "thamtu-ch14-q1-lc1",
+   "goc": "tn14.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tập trước"
+  },
+  {
+   "id": "thamtu-ch14-q1-lc2",
+   "goc": "tn14.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trốn đi"
+  },
+  {
+   "id": "thamtu-ch14-q1-lc3",
+   "goc": "tn14.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không kể nữa"
+  },
+  {
+   "id": "thamtu-ch14-q2-cauHoi",
+   "goc": "tn14.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đang kể mà quên, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch14-q2-khen",
+   "goc": "tn14.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hít thở rồi nói tiếp."
+  },
+  {
+   "id": "thamtu-ch14-q2-goiY",
+   "goc": "tn14.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch14-q2-lc1",
+   "goc": "tn14.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hít thở, nói tiếp"
+  },
+  {
+   "id": "thamtu-ch14-q2-lc2",
+   "goc": "tn14.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ chạy"
+  },
+  {
+   "id": "thamtu-ch14-q2-lc3",
+   "goc": "tn14.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khóc thật to"
+  },
+  {
+   "id": "thamtu-ch14-ket",
+   "goc": "tn14.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Buổi Kể Chuyện!"
+  },
+  {
+   "id": "thamtu-ch14-t5-c1",
+   "goc": "tn14.t5.c1",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Lần sau tớ lại kể!"
+  },
+  {
+   "id": "thamtu-ch14-t5-c2",
+   "goc": "tn14.t5.c2",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Đến lượt ai nữa nào?"
+  },
+  {
+   "id": "thamtu-ch14-t5-c3",
+   "goc": "tn14.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếp can đảm ghê!"
+  }
+ ]
+}

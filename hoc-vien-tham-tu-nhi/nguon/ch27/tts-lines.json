@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch27",
+ "title": "Chương 27: Học Cách Khen Ngợi",
+ "lines": [
+  {
+   "id": "thamtu-ch27-t1-l1",
+   "goc": "tn27.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng Chủ nhật, Nếp đã khoẻ, sang Phòng thủ công nhà Én chơi cùng các bạn."
+  },
+  {
+   "id": "thamtu-ch27-t1-l2",
+   "goc": "tn27.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai gấp xong một chiếc thuyền giấy nhỏ, có ngôi sao vàng ở mạn."
+  },
+  {
+   "id": "thamtu-ch27-t1-l3",
+   "goc": "tn27.t1.l3",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Các cậu xem này, thuyền của tớ đấy!"
+  },
+  {
+   "id": "thamtu-ch27-t1-l4",
+   "goc": "tn27.t1.l4",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thuyền gì mà bé tí. Chẳng đẹp gì cả."
+  },
+  {
+   "id": "thamtu-ch27-t1-l5",
+   "goc": "tn27.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai đặt thuyền xuống, cúi đầu, không gấp nữa."
+  },
+  {
+   "id": "thamtu-ch27-t1-l6",
+   "goc": "tn27.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khoai buồn rồi. Chuyện gì vừa xảy ra thế?"
+  },
+  {
+   "id": "thamtu-ch27-t1-l7",
+   "goc": "tn27.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: vì sao Khoai không muốn gấp nữa?"
+  },
+  {
+   "id": "thamtu-ch27-t1-c1",
+   "goc": "tn27.t1.c1",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Thuyền của tớ!"
+  },
+  {
+   "id": "thamtu-ch27-t1-c2",
+   "goc": "tn27.t1.c2",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bé tí à…"
+  },
+  {
+   "id": "thamtu-ch27-t1-c3",
+   "goc": "tn27.t1.c3",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Khoai sao thế?"
+  },
+  {
+   "id": "thamtu-ch27-t2-l1",
+   "goc": "tn27.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Nếp gấp thẳng tắp, ngôi sao tô rất cẩn thận."
+  },
+  {
+   "id": "thamtu-ch27-t2-l2",
+   "goc": "tn27.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hỏi các bạn xem nào."
+  },
+  {
+   "id": "thamtu-ch27-t2-l3",
+   "goc": "tn27.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoai, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch27-t2-l4",
+   "goc": "tn27.t2.l4",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ gấp mãi mới xong. Nghe bạn chê, tớ buồn lắm."
+  },
+  {
+   "id": "thamtu-ch27-t2-l5",
+   "goc": "tn27.t2.l5",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ chỉ muốn thuyền to hơn thôi mà. Tớ không định làm Khoai buồn."
+  },
+  {
+   "id": "thamtu-ch27-t2-l6",
+   "goc": "tn27.t2.l6",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "À, Nếp muốn góp ý, nhưng nói chưa khéo."
+  },
+  {
+   "id": "thamtu-ch27-t2-l7",
+   "goc": "tn27.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Góp ý thế nào cho khéo nhỉ?"
+  },
+  {
+   "id": "thamtu-ch27-t2-c1",
+   "goc": "tn27.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ngôi sao tô kỹ ghê!"
+  },
+  {
+   "id": "thamtu-ch27-t2-c2",
+   "goc": "tn27.t2.c2",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ gấp mãi đấy."
+  },
+  {
+   "id": "thamtu-ch27-t2-c3",
+   "goc": "tn27.t2.c3",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ không định thế."
+  },
+  {
+   "id": "thamtu-ch27-t3-l1",
+   "goc": "tn27.t3.l1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Hôm qua tớ vẽ tranh. Khoai khen màu trời của tớ đẹp quá."
+  },
+  {
+   "id": "thamtu-ch27-t3-l2",
+   "goc": "tn27.t3.l2",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Rồi Khoai bảo: mình thử vẽ thêm ông mặt trời nhé? Tớ vui, vẽ thêm ngay."
+  },
+  {
+   "id": "thamtu-ch27-t3-l3",
+   "goc": "tn27.t3.l3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "À! Khen trước, góp ý nhẹ sau!"
+  },
+  {
+   "id": "thamtu-ch27-t3-l4",
+   "goc": "tn27.t3.l4",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Khen thật lòng, nói rõ bạn làm tốt điều gì nhé."
+  },
+  {
+   "id": "thamtu-ch27-t3-l5",
+   "goc": "tn27.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khen cả cố gắng của bạn nữa. Khoai gấp mãi mới xong mà."
+  },
+  {
+   "id": "thamtu-ch27-t3-l6",
+   "goc": "tn27.t3.l6",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Nhưng tớ không biết nói thế nào…"
+  },
+  {
+   "id": "thamtu-ch27-t3-l7",
+   "goc": "tn27.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu nhìn kỹ thuyền xem, Khoai làm tốt điều gì?"
+  },
+  {
+   "id": "thamtu-ch27-t3-c1",
+   "goc": "tn27.t3.c1",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Khoai khen tranh tớ!"
+  },
+  {
+   "id": "thamtu-ch27-t3-c2",
+   "goc": "tn27.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhìn kỹ thuyền nào."
+  },
+  {
+   "id": "thamtu-ch27-t3-c3",
+   "goc": "tn27.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khen trước nhé!"
+  },
+  {
+   "id": "thamtu-ch27-t4-l1",
+   "goc": "tn27.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp ngượng đỏ mặt, đứng im một lúc."
+  },
+  {
+   "id": "thamtu-ch27-t4-l2",
+   "goc": "tn27.t4.l2",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Khoai ơi, tớ xin lỗi. Lúc nãy tớ nói làm cậu buồn."
+  },
+  {
+   "id": "thamtu-ch27-t4-l3",
+   "goc": "tn27.t4.l3",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Nếp gấp của cậu thẳng tắp. Ngôi sao vàng xinh ghê!"
+  },
+  {
+   "id": "thamtu-ch27-t4-l4",
+   "goc": "tn27.t4.l4",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Thật hả? Cảm ơn Nếp nhé."
+  },
+  {
+   "id": "thamtu-ch27-t4-l5",
+   "goc": "tn27.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai ngẩng lên, mỉm cười, cầm thuyền lên."
+  },
+  {
+   "id": "thamtu-ch27-t4-l6",
+   "goc": "tn27.t4.l6",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối đây: lời khen cụ thể làm bạn vui!"
+  },
+  {
+   "id": "thamtu-ch27-t4-l7",
+   "goc": "tn27.t4.l7",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Giờ Nếp góp ý nhẹ nhàng được rồi đấy."
+  },
+  {
+   "id": "thamtu-ch27-t4-c1",
+   "goc": "tn27.t4.c1",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ xin lỗi nhé."
+  },
+  {
+   "id": "thamtu-ch27-t4-c2",
+   "goc": "tn27.t4.c2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Cảm ơn Nếp!"
+  },
+  {
+   "id": "thamtu-ch27-t4-c3",
+   "goc": "tn27.t4.c3",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Khen thật lòng nhé!"
+  },
+  {
+   "id": "thamtu-ch27-t5-l1",
+   "goc": "tn27.t5.l1",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Mình gấp thêm một chiếc to hơn, cho thuyền có bạn nhé?"
+  },
+  {
+   "id": "thamtu-ch27-t5-l2",
+   "goc": "tn27.t5.l2",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Hay quá! Cậu gấp cùng tớ nhé."
+  },
+  {
+   "id": "thamtu-ch27-t5-l3",
+   "goc": "tn27.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cùng gấp. Chiếc thuyền to đứng cạnh chiếc thuyền nhỏ."
+  },
+  {
+   "id": "thamtu-ch27-t5-l4",
+   "goc": "tn27.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Khen thật lòng trước, góp ý nhẹ nhàng sau. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch27-t5-l5",
+   "goc": "tn27.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Khen cụ thể trước, góp ý nhẹ sau."
+  },
+  {
+   "id": "thamtu-ch27-t5-l6",
+   "goc": "tn27.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+  },
+  {
+   "id": "thamtu-ch27-t5-l7",
+   "goc": "tn27.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Cổng Trường học của Tí."
+  },
+  {
+   "id": "thamtu-ch27-q1-cauHoi",
+   "goc": "tn27.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn khoe đồ tự làm, con nói gì trước?"
+  },
+  {
+   "id": "thamtu-ch27-q1-khen",
+   "goc": "tn27.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Khen cụ thể trước."
+  },
+  {
+   "id": "thamtu-ch27-q1-goiY",
+   "goc": "tn27.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếp khen nếp gấp thế nào?"
+  },
+  {
+   "id": "thamtu-ch27-q1-lc1",
+   "goc": "tn27.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khen điều bạn làm tốt"
+  },
+  {
+   "id": "thamtu-ch27-q1-lc2",
+   "goc": "tn27.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chê ngay"
+  },
+  {
+   "id": "thamtu-ch27-q1-lc3",
+   "goc": "tn27.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không nói gì"
+  },
+  {
+   "id": "thamtu-ch27-q2-cauHoi",
+   "goc": "tn27.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn góp ý, con nói thế nào?"
+  },
+  {
+   "id": "thamtu-ch27-q2-khen",
+   "goc": "tn27.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Góp ý thật nhẹ nhàng."
+  },
+  {
+   "id": "thamtu-ch27-q2-goiY",
+   "goc": "tn27.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai góp ý tranh Én thế nào?"
+  },
+  {
+   "id": "thamtu-ch27-q2-lc1",
+   "goc": "tn27.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhẹ nhàng: Mình thử…"
+  },
+  {
+   "id": "thamtu-ch27-q2-lc2",
+   "goc": "tn27.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói to: Xấu quá!"
+  },
+  {
+   "id": "thamtu-ch27-q2-lc3",
+   "goc": "tn27.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giật đồ làm lại"
+  },
+  {
+   "id": "thamtu-ch27-ket",
+   "goc": "tn27.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Chiếc Thuyền Giấy!"
+  },
+  {
+   "id": "thamtu-ch27-t5-c1",
+   "goc": "tn27.t5.c1",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Thuyền to đây!"
+  },
+  {
+   "id": "thamtu-ch27-t5-c2",
+   "goc": "tn27.t5.c2",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Hai thuyền là bạn!"
+  },
+  {
+   "id": "thamtu-ch27-t5-c3",
+   "goc": "tn27.t5.c3",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Giỏi quá!"
+  }
+ ]
+}

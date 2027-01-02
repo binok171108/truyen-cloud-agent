@@ -1,0 +1,534 @@
+{
+ "chapter": "thamtu-ch01",
+ "title": "Chương 1: Lời Nói Dối Về Bình Nước",
+ "lines": [
+  {
+   "id": "thamtu-ch01-t1-l1",
+   "goc": "tn01.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mấy hôm nay trời hanh khô. Da tay Cốm hơi khô, thỉnh thoảng lại ngứa."
+  },
+  {
+   "id": "thamtu-ch01-t1-l2",
+   "goc": "tn01.t1.l2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, da khô hay ngứa thì con bảo ba mẹ. Mình bôi kem dưỡng cho da mềm nhé."
+  },
+  {
+   "id": "thamtu-ch01-t1-l3",
+   "goc": "tn01.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, con nhớ rồi ạ. Mẹ bôi giúp con với!"
+  },
+  {
+   "id": "thamtu-ch01-t1-l4",
+   "goc": "tn01.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba đổ đầy nước vào bình màu xanh, cài vào cặp cho Cốm."
+  },
+  {
+   "id": "thamtu-ch01-t1-l5",
+   "goc": "tn01.t1.l5",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cốm ơi, ở trường con nhớ uống nước đều nhé. Mỗi giờ ra chơi uống vài ngụm."
+  },
+  {
+   "id": "thamtu-ch01-t1-l6",
+   "goc": "tn01.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, con chào ba, con chào mẹ ạ!"
+  },
+  {
+   "id": "thamtu-ch01-t1-l7",
+   "goc": "tn01.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, tớ sẽ nhắc cậu uống nước nha!"
+  },
+  {
+   "id": "thamtu-ch01-t1-c1",
+   "goc": "tn01.t1.c1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bình nước của Cốm đầy ắp rồi!"
+  },
+  {
+   "id": "thamtu-ch01-t1-c2",
+   "goc": "tn01.t1.c2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Kem dưỡng giúp da mềm mại."
+  },
+  {
+   "id": "thamtu-ch01-t1-c3",
+   "goc": "tn01.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ là chiếc đồng hồ nhắc nước!"
+  },
+  {
+   "id": "thamtu-ch01-t2-l1",
+   "goc": "tn01.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở trường, Lịch Nhỏ chờ Cốm và Mây dưới gốc cây to."
+  },
+  {
+   "id": "thamtu-ch01-t2-l2",
+   "goc": "tn01.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, hôm nay mình mở Học Viện Thám Tử Nhí! Đây là Kính Lúp Thám Tử."
+  },
+  {
+   "id": "thamtu-ch01-t2-l3",
+   "goc": "tn01.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Chào các thám tử nhí! Tớ là Đội trưởng Kính Lúp."
+  },
+  {
+   "id": "thamtu-ch01-t2-l4",
+   "goc": "tn01.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rõ những manh mối nhỏ xíu. Nhưng tớ không đọc được ý nghĩ của ai đâu."
+  },
+  {
+   "id": "thamtu-ch01-t2-l5",
+   "goc": "tn01.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cốm ơi, muốn biết sự thật, thám tử phải nhìn kỹ, hỏi han và lắng nghe."
+  },
+  {
+   "id": "thamtu-ch01-t2-l6",
+   "goc": "tn01.t2.l6",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cốm ơi, giờ ra chơi mình tập tìm manh mối quanh sân trường nhé!"
+  },
+  {
+   "id": "thamtu-ch01-t2-l7",
+   "goc": "tn01.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hay quá! Mình thử nhé, Mây!"
+  },
+  {
+   "id": "thamtu-ch01-t2-c1",
+   "goc": "tn01.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch01-t2-c2",
+   "goc": "tn01.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Viên sỏi này có vết bùn nhỏ."
+  },
+  {
+   "id": "thamtu-ch01-t2-c3",
+   "goc": "tn01.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng muốn làm thám tử!"
+  },
+  {
+   "id": "thamtu-ch01-t3-l1",
+   "goc": "tn01.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giờ ra chơi, Cốm chạy khắp sân soi dấu chân, chiếc lá, viên sỏi."
+  },
+  {
+   "id": "thamtu-ch01-t3-l2",
+   "goc": "tn01.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cốm ơi, tớ thấy dấu chân mèo ở đây này! Lại xem đi!"
+  },
+  {
+   "id": "thamtu-ch01-t3-l3",
+   "goc": "tn01.t3.l3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, đến giờ uống nước rồi kìa!"
+  },
+  {
+   "id": "thamtu-ch01-t3-l4",
+   "goc": "tn01.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sao Ước ơi, đợi tớ một chút nữa thôi!"
+  },
+  {
+   "id": "thamtu-ch01-t3-l5",
+   "goc": "tn01.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chơi vui quá nên quên mất. Đến chiều, bình nước vẫn còn đầy."
+  },
+  {
+   "id": "thamtu-ch01-t3-l6",
+   "goc": "tn01.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, bình còn đầy! Ba mẹ thấy chắc sẽ buồn lắm."
+  },
+  {
+   "id": "thamtu-ch01-t3-l7",
+   "goc": "tn01.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trước giờ ra về, Cốm lén đổ hết nước vào gốc cây."
+  },
+  {
+   "id": "thamtu-ch01-t3-l8",
+   "goc": "tn01.t3.l8",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, làm vậy có ổn không? Tớ thấy lo lo."
+  },
+  {
+   "id": "thamtu-ch01-t3-c1",
+   "goc": "tn01.t3.c1",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chú mèo đi về phía vườn trường!"
+  },
+  {
+   "id": "thamtu-ch01-t3-c2",
+   "goc": "tn01.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bình nước vẫn chờ Cốm uống đó."
+  },
+  {
+   "id": "thamtu-ch01-t3-c3",
+   "goc": "tn01.t3.c3",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Chơi xong mình uống nước nhé!"
+  },
+  {
+   "id": "thamtu-ch01-t4-l1",
+   "goc": "tn01.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Về đến nhà, Cốm khát quá. Cốm uống liền mấy cốc nước."
+  },
+  {
+   "id": "thamtu-ch01-t4-l2",
+   "goc": "tn01.t4.l2",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cốm ơi, hôm nay con uống hết bình nước chưa?"
+  },
+  {
+   "id": "thamtu-ch01-t4-l3",
+   "goc": "tn01.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dạ, con uống hết rồi ạ!"
+  },
+  {
+   "id": "thamtu-ch01-t4-l4",
+   "goc": "tn01.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm vừa nói xong thì thấy trong lòng nặng trĩu. Đó là một lời nói dối."
+  },
+  {
+   "id": "thamtu-ch01-t4-l5",
+   "goc": "tn01.t4.l5",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Cốm ơi, thám tử giỏi đi tìm sự thật. Cả sự thật của chính mình nữa."
+  },
+  {
+   "id": "thamtu-ch01-t4-l6",
+   "goc": "tn01.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm cúi đầu, chưa dám nói gì."
+  },
+  {
+   "id": "thamtu-ch01-t4-c1",
+   "goc": "tn01.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Khát thì mình uống nước lọc."
+  },
+  {
+   "id": "thamtu-ch01-t4-c2",
+   "goc": "tn01.t4.c2",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nói thật cần dũng cảm lắm đó."
+  },
+  {
+   "id": "thamtu-ch01-t4-c3",
+   "goc": "tn01.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, tớ vẫn ở cạnh cậu."
+  },
+  {
+   "id": "thamtu-ch01-t5-l1",
+   "goc": "tn01.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối đến, trước giờ tắm, mẹ cầm tay Cốm lên xem. Da tay Cốm khô ráp."
+  },
+  {
+   "id": "thamtu-ch01-t5-l2",
+   "goc": "tn01.t5.l2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, tay con khô quá, môi cũng khô. Lúc về con lại khát nhiều. Mẹ hơi lo."
+  },
+  {
+   "id": "thamtu-ch01-t5-l3",
+   "goc": "tn01.t5.l3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, khi thiếu nước, mình thấy khát, môi khô, đi tiểu thấy nước vàng sậm."
+  },
+  {
+   "id": "thamtu-ch01-t5-l4",
+   "goc": "tn01.t5.l4",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Da khô có khi do trời hanh, hay tắm nước nóng quá. Mẹ không biết chắc, nên mẹ hỏi: hôm nay con uống nước thế nào?"
+  },
+  {
+   "id": "thamtu-ch01-t5-l5",
+   "goc": "tn01.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, con xin lỗi. Con mải chơi quên uống, rồi đổ nước đi và nói dối ba mẹ ạ."
+  },
+  {
+   "id": "thamtu-ch01-t5-l6",
+   "goc": "tn01.t5.l6",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cảm ơn con đã dũng cảm nói thật. Mẹ không giận, mẹ chỉ muốn con khoẻ."
+  },
+  {
+   "id": "thamtu-ch01-t5-l7",
+   "goc": "tn01.t5.l7",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, mai con uống vài ngụm mỗi giờ ra chơi. Sao Ước nhắc là con uống ngay ạ."
+  },
+  {
+   "id": "thamtu-ch01-t5-l8",
+   "goc": "tn01.t5.l8",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con nghĩ cách hay lắm. Giờ mình tắm nước ấm vừa thôi, rồi bôi kem dưỡng nhé."
+  },
+  {
+   "id": "thamtu-ch01-t5-l9",
+   "goc": "tn01.t5.l9",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con ghi vào Sổ Thám Tử: Dũng cảm nói thật. Uống nước đều mỗi ngày."
+  },
+  {
+   "id": "thamtu-ch01-t5-l10",
+   "goc": "tn01.t5.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía sân bóng chày."
+  },
+  {
+   "id": "thamtu-ch01-q1-cauHoi",
+   "goc": "tn01.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lỡ làm sai, mình nên làm gì?"
+  },
+  {
+   "id": "thamtu-ch01-q1-khen",
+   "goc": "tn01.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Dũng cảm nói thật là giỏi nhất."
+  },
+  {
+   "id": "thamtu-ch01-q1-goiY",
+   "goc": "tn01.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã nói gì với mẹ?"
+  },
+  {
+   "id": "thamtu-ch01-q1-lc1",
+   "goc": "tn01.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói thật, xin lỗi"
+  },
+  {
+   "id": "thamtu-ch01-q1-lc2",
+   "goc": "tn01.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu thật kỹ"
+  },
+  {
+   "id": "thamtu-ch01-q1-lc3",
+   "goc": "tn01.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đổ lỗi cho bạn"
+  },
+  {
+   "id": "thamtu-ch01-q2-cauHoi",
+   "goc": "tn01.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở trường, mình uống nước lúc nào?"
+  },
+  {
+   "id": "thamtu-ch01-q2-khen",
+   "goc": "tn01.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Uống vài ngụm mỗi giờ ra chơi."
+  },
+  {
+   "id": "thamtu-ch01-q2-goiY",
+   "goc": "tn01.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba dặn Cốm uống lúc nào?"
+  },
+  {
+   "id": "thamtu-ch01-q2-lc1",
+   "goc": "tn01.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đều mỗi giờ chơi"
+  },
+  {
+   "id": "thamtu-ch01-q2-lc2",
+   "goc": "tn01.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỉ khi về nhà"
+  },
+  {
+   "id": "thamtu-ch01-q2-lc3",
+   "goc": "tn01.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần uống"
+  },
+  {
+   "id": "thamtu-ch01-ket",
+   "goc": "tn01.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Bình Nước!"
+  },
+  {
+   "id": "thamtu-ch01-t5-c1",
+   "goc": "tn01.t5.c1",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Bôi kem lúc da còn hơi ẩm nhé."
+  },
+  {
+   "id": "thamtu-ch01-t5-c2",
+   "goc": "tn01.t5.c2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ thương con nhiều lắm."
+  },
+  {
+   "id": "thamtu-ch01-t5-c3",
+   "goc": "tn01.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mai tớ nhắc Cốm uống nước nhé!"
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch21",
+ "title": "Chương 21: Tin Đồn Thất Thiệt",
+ "lines": [
+  {
+   "id": "thamtu-ch21-t1-l1",
+   "goc": "tn21.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Bảy, Cốm và Nhím mang xe đua đồ chơi tới Khu tốc độ."
+  },
+  {
+   "id": "thamtu-ch21-t1-l2",
+   "goc": "tn21.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gần cọc tiêu, Đậu đang chơi một mình. Đậu mới đến Khu tốc độ."
+  },
+  {
+   "id": "thamtu-ch21-t1-l3",
+   "goc": "tn21.t1.l3",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cốm này, nghe nói Đậu chơi xấu. Đua là đẩy xe bạn khác!"
+  },
+  {
+   "id": "thamtu-ch21-t1-l4",
+   "goc": "tn21.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai nói với cậu thế?"
+  },
+  {
+   "id": "thamtu-ch21-t1-l5",
+   "goc": "tn21.t1.l5",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Một bạn kể với tớ. Tớ chưa thấy tận mắt."
+  },
+  {
+   "id": "thamtu-ch21-t1-l6",
+   "goc": "tn21.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chưa thấy tận mắt mà đã tin rồi à?"
+  },
+  {
+   "id": "thamtu-ch21-t1-l7",
+   "goc": "tn21.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: tin đồn này đúng hay sai?"
+  },
+  {
+   "id": "thamtu-ch21-t1-c1",
+   "goc": "tn21.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Xe của tớ đấy!"
+  },
+  {
+   "id": "thamtu-ch21-t1-c2",
+   "goc": "tn21.t1.c2",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Brừm brừm!"
+  },
+  {
+   "id": "thamtu-ch21-t1-c3",
+   "goc": "tn21.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai nói với cậu thế?"
+  },
+  {
+   "id": "thamtu-ch21-t2-l1",
+   "goc": "tn21.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Lời “nghe nói” chưa phải manh mối thật đâu."
+  },
+  {
+   "id": "thamtu-ch21-t2-l2",
+   "goc": "tn21.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý. Muốn biết thì phải tự nhìn, tự hỏi."
+  },
+  {
+   "id": "thamtu-ch21-t2-l3",
+   "goc": "tn21.t2.l3",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ định kể cho cả nhóm nghe đấy."
+  },
+  {
+   "id": "thamtu-ch21-t2-l4",
+   "goc": "tn21.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đừng kể lại nhé. Chuyện chưa chắc mà truyền đi, bạn bị nói sẽ buồn lắm."
+  },
+  {
+   "id": "thamtu-ch21-t2-l5",
+   "goc": "tn21.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chưa chắc thì mình không kể lại!"
+  },
+  {
+   "id": "thamtu-ch21-t2-l6",
+   "goc": "tn21.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình ra làm quen Đậu đi. Tự gặp mới biết bạn thế nào."
+  },
+  {
+   "id": "thamtu-ch21-t2-l7",
+   "goc": "tn21.t2.l7",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ừ… thì đi."
+  },
+  {
+   "id": "thamtu-ch21-t2-c1",
+   "goc": "tn21.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tự nhìn, tự hỏi!"
+  },
+  {
+   "id": "thamtu-ch21-t2-c2",
+   "goc": "tn21.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chưa chắc thì không kể lại."
+  },
+  {
+   "id": "thamtu-ch21-t2-c3",
+   "goc": "tn21.t2.c3",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ừ… thì đi."
+  },
+  {
+   "id": "thamtu-ch21-t3-l1",
+   "goc": "tn21.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào Đậu! Tớ là Cốm, đây là Nhím. Bọn tớ chơi cùng được không?"
+  },
+  {
+   "id": "thamtu-ch21-t3-l2",
+   "goc": "tn21.t3.l2",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Được chứ! Tớ mới tới, chưa quen ai. Vui quá!"
+  },
+  {
+   "id": "thamtu-ch21-t3-l3",
+   "goc": "tn21.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn cho xe chạy trên đường đua. Đậu chỉ các bạn cách lấy đà."
+  },
+  {
+   "id": "thamtu-ch21-t3-l4",
+   "goc": "tn21.t3.l4",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ơ, Đậu đua giỏi mà vui tính ghê."
+  },
+  {
+   "id": "thamtu-ch21-t3-l5",
+   "goc": "tn21.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng xe của Nhím lật nghiêng, kẹt ở khúc cua."
+  },
+  {
+   "id": "thamtu-ch21-t3-l6",
+   "goc": "tn21.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đậu chạy tới, khẽ đẩy xe của Nhím về lại đường đua."
+  },
+  {
+   "id": "thamtu-ch21-t3-l7",
+   "goc": "tn21.t3.l7",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Xe kẹt thì tớ đẩy giúp. Hôm trước tớ cũng đẩy giúp một bạn như thế."
+  },
+  {
+   "id": "thamtu-ch21-t3-c1",
+   "goc": "tn21.t3.c1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe chạy vèo vèo!"
+  },
+  {
+   "id": "thamtu-ch21-t3-c2",
+   "goc": "tn21.t3.c2",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Lấy đà thế này nè!"
+  },
+  {
+   "id": "thamtu-ch21-t3-c3",
+   "goc": "tn21.t3.c3",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đậu vui tính ghê."
+  },
+  {
+   "id": "thamtu-ch21-t4-l1",
+   "goc": "tn21.t4.l1",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối đây! Đậu đẩy xe là để giúp bạn."
+  },
+  {
+   "id": "thamtu-ch21-t4-l2",
+   "goc": "tn21.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Có lẽ bạn kia đứng xa, thấy Đậu đẩy xe nên tưởng là chơi xấu."
+  },
+  {
+   "id": "thamtu-ch21-t4-l3",
+   "goc": "tn21.t4.l3",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ôi… tớ suýt nữa rủ cả nhóm không chơi với Đậu."
+  },
+  {
+   "id": "thamtu-ch21-t4-l4",
+   "goc": "tn21.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không được bỏ bạn ra ngoài đâu. Bị bỏ rơi, ai cũng buồn."
+  },
+  {
+   "id": "thamtu-ch21-t4-l5",
+   "goc": "tn21.t4.l5",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đậu ơi, tớ xin lỗi. Tớ đã tin lời nghe nói về cậu."
+  },
+  {
+   "id": "thamtu-ch21-t4-l6",
+   "goc": "tn21.t4.l6",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Không sao đâu. Cảm ơn cậu đã nói thật với tớ."
+  },
+  {
+   "id": "thamtu-ch21-t4-l7",
+   "goc": "tn21.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Không ai xấu cả. Chỉ là nhìn từ xa nên hiểu nhầm thôi!"
+  },
+  {
+   "id": "thamtu-ch21-t4-c1",
+   "goc": "tn21.t4.c1",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Đẩy xe là để giúp bạn!"
+  },
+  {
+   "id": "thamtu-ch21-t4-c2",
+   "goc": "tn21.t4.c2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi."
+  },
+  {
+   "id": "thamtu-ch21-t4-c3",
+   "goc": "tn21.t4.c3",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Không sao đâu."
+  },
+  {
+   "id": "thamtu-ch21-t5-l1",
+   "goc": "tn21.t5.l1",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Mai tớ sẽ kể lại cho bạn kia nghe điều tớ tự thấy."
+  },
+  {
+   "id": "thamtu-ch21-t5-l2",
+   "goc": "tn21.t5.l2",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mai các cậu lại ra đây đua nhé!"
+  },
+  {
+   "id": "thamtu-ch21-t5-l3",
+   "goc": "tn21.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhớ rủ cả bạn ấy nữa nhé. Đông vui hơn!"
+  },
+  {
+   "id": "thamtu-ch21-t5-l4",
+   "goc": "tn21.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Không kể lại tin đồn, tự làm quen trước. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch21-t5-l5",
+   "goc": "tn21.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Chưa thấy tận mắt, không kể lại."
+  },
+  {
+   "id": "thamtu-ch21-t5-l6",
+   "goc": "tn21.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+  },
+  {
+   "id": "thamtu-ch21-t5-l7",
+   "goc": "tn21.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Bếp nhà Én."
+  },
+  {
+   "id": "thamtu-ch21-q1-cauHoi",
+   "goc": "tn21.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe nói về bạn, chưa thấy tận mắt?"
+  },
+  {
+   "id": "thamtu-ch21-q1-khen",
+   "goc": "tn21.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chưa chắc thì không kể lại."
+  },
+  {
+   "id": "thamtu-ch21-q1-goiY",
+   "goc": "tn21.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử ghi gì?"
+  },
+  {
+   "id": "thamtu-ch21-q1-lc1",
+   "goc": "tn21.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không kể lại"
+  },
+  {
+   "id": "thamtu-ch21-q1-lc2",
+   "goc": "tn21.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kể cho cả nhóm"
+  },
+  {
+   "id": "thamtu-ch21-q1-lc3",
+   "goc": "tn21.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thêm chuyện vào"
+  },
+  {
+   "id": "thamtu-ch21-q2-cauHoi",
+   "goc": "tn21.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có bạn mới, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch21-q2-khen",
+   "goc": "tn21.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Tự làm quen mới biết bạn."
+  },
+  {
+   "id": "thamtu-ch21-q2-goiY",
+   "goc": "tn21.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm chào Đậu thế nào?"
+  },
+  {
+   "id": "thamtu-ch21-q2-lc1",
+   "goc": "tn21.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chào, làm quen"
+  },
+  {
+   "id": "thamtu-ch21-q2-lc2",
+   "goc": "tn21.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tránh bạn ấy"
+  },
+  {
+   "id": "thamtu-ch21-q2-lc3",
+   "goc": "tn21.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rủ nhóm bỏ rơi"
+  },
+  {
+   "id": "thamtu-ch21-ket",
+   "goc": "tn21.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Tin Đồn!"
+  },
+  {
+   "id": "thamtu-ch21-t5-c1",
+   "goc": "tn21.t5.c1",
+   "scene": "s5",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Mai lại đua nhé!"
+  },
+  {
+   "id": "thamtu-ch21-t5-c2",
+   "goc": "tn21.t5.c2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ sẽ kể lại cho đúng."
+  },
+  {
+   "id": "thamtu-ch21-t5-c3",
+   "goc": "tn21.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tự làm quen trước!"
+  }
+ ]
+}

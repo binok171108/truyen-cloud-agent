@@ -1,0 +1,654 @@
+{
+ "chapter": "thamtu-ch30",
+ "title": "Chương 30: Lễ Trao Huy Hiệu Thám Tử Vàng",
+ "lines": [
+  {
+   "id": "thamtu-ch30-t1-l1",
+   "goc": "tn30.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều Chủ nhật, Ba Mẹ đưa Cốm tới bậc đá Ngũ Hành Sơn."
+  },
+  {
+   "id": "thamtu-ch30-t1-l2",
+   "goc": "tn30.t1.l2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chào thám tử nhí! Hôm nay là Lễ trao Huy hiệu Thám Tử Vàng."
+  },
+  {
+   "id": "thamtu-ch30-t1-l3",
+   "goc": "tn30.t1.l3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vụ án cuối cùng: thám tử đã học được những gì?"
+  },
+  {
+   "id": "thamtu-ch30-t1-l4",
+   "goc": "tn30.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm mở Sổ Thám Tử. Trang nào cũng có một câu Cốm tự ghi."
+  },
+  {
+   "id": "thamtu-ch30-t1-l5",
+   "goc": "tn30.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhiều vụ án quá! Cậu nhớ hết không?"
+  },
+  {
+   "id": "thamtu-ch30-t1-l6",
+   "goc": "tn30.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cậu hãy chọn năm lời hứa an toàn, rồi đọc thật to nhé."
+  },
+  {
+   "id": "thamtu-ch30-t1-l7",
+   "goc": "tn30.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án cuối cùng bắt đầu!"
+  },
+  {
+   "id": "thamtu-ch30-t1-c1",
+   "goc": "tn30.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sổ Thám Tử của tớ!"
+  },
+  {
+   "id": "thamtu-ch30-t1-c2",
+   "goc": "tn30.t1.c2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chọn năm lời hứa nhé!"
+  },
+  {
+   "id": "thamtu-ch30-t1-c3",
+   "goc": "tn30.t1.c3",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ ở đây với con."
+  },
+  {
+   "id": "thamtu-ch30-t2-l1",
+   "goc": "tn30.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Các bạn chạy tới, ai cũng muốn giúp Cốm."
+  },
+  {
+   "id": "thamtu-ch30-t2-l2",
+   "goc": "tn30.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi Sổ rồi! Nói thật, hít sâu, khen bạn… Manh mối nhiều lắm!"
+  },
+  {
+   "id": "thamtu-ch30-t2-l3",
+   "goc": "tn30.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Hôm ở cổng trường, tụi mình không đi theo chú lạ đấy."
+  },
+  {
+   "id": "thamtu-ch30-t2-l4",
+   "goc": "tn30.t2.l4",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lời hứa thứ nhất: Không đi theo người lạ, không nhận quà."
+  },
+  {
+   "id": "thamtu-ch30-t2-l5",
+   "goc": "tn30.t2.l5",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Còn hôm qua đường, Ba Cốm dắt tụi mình ở vạch trắng."
+  },
+  {
+   "id": "thamtu-ch30-t2-l6",
+   "goc": "tn30.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lời hứa thứ hai: Qua đường ở vạch trắng, nắm tay người lớn."
+  },
+  {
+   "id": "thamtu-ch30-t2-l7",
+   "goc": "tn30.t2.l7",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối rồi. Còn ba lời hứa nữa!"
+  },
+  {
+   "id": "thamtu-ch30-t2-c1",
+   "goc": "tn30.t2.c1",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Không đi theo người lạ!"
+  },
+  {
+   "id": "thamtu-ch30-t2-c2",
+   "goc": "tn30.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đi ở vạch trắng!"
+  },
+  {
+   "id": "thamtu-ch30-t2-c3",
+   "goc": "tn30.t2.c3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối nhiều lắm!"
+  },
+  {
+   "id": "thamtu-ch30-t3-l1",
+   "goc": "tn30.t3.l1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Có lần tớ rủ Tí ra chỗ nước sâu. Giờ tớ biết rồi."
+  },
+  {
+   "id": "thamtu-ch30-t3-l2",
+   "goc": "tn30.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lời hứa thứ ba: Chỉ chơi gần nước khi có người lớn."
+  },
+  {
+   "id": "thamtu-ch30-t3-l3",
+   "goc": "tn30.t3.l3",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Còn hôm chảo bốc khói ở quán mì, cậu làm gì?"
+  },
+  {
+   "id": "thamtu-ch30-t3-l4",
+   "goc": "tn30.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lời hứa thứ tư: Thấy khói lửa, ra ngoài và báo người lớn."
+  },
+  {
+   "id": "thamtu-ch30-t3-l5",
+   "goc": "tn30.t3.l5",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Cốm giỏi quá! Còn một lời hứa nữa thôi."
+  },
+  {
+   "id": "thamtu-ch30-t3-l6",
+   "goc": "tn30.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lời hứa thứ năm là gì nhỉ?"
+  },
+  {
+   "id": "thamtu-ch30-t3-l7",
+   "goc": "tn30.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lật Sổ. Điều nào cũng quan trọng, Cốm không biết chọn điều nào."
+  },
+  {
+   "id": "thamtu-ch30-t3-c1",
+   "goc": "tn30.t3.c1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Gần nước phải có người lớn!"
+  },
+  {
+   "id": "thamtu-ch30-t3-c2",
+   "goc": "tn30.t3.c2",
+   "scene": "s3",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ra ngoài, báo người lớn!"
+  },
+  {
+   "id": "thamtu-ch30-t3-c3",
+   "goc": "tn30.t3.c3",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Cố lên Cốm!"
+  },
+  {
+   "id": "thamtu-ch30-t4-l1",
+   "goc": "tn30.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, nhiều điều quá. Con sợ chọn sai ạ."
+  },
+  {
+   "id": "thamtu-ch30-t4-l2",
+   "goc": "tn30.t4.l2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Không sao đâu con. Điều nào trong Sổ cũng đúng cả."
+  },
+  {
+   "id": "thamtu-ch30-t4-l3",
+   "goc": "tn30.t4.l3",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con nghĩ xem, khi gặp chuyện khó, điều gì giúp con?"
+  },
+  {
+   "id": "thamtu-ch30-t4-l4",
+   "goc": "tn30.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nhớ lại: lúc bị lạc, gặp người lạ, bạn đau bụng… lần nào cũng có người lớn giúp."
+  },
+  {
+   "id": "thamtu-ch30-t4-l5",
+   "goc": "tn30.t4.l5",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lời hứa thứ năm: Gặp chuyện sợ hay khó chịu, con kể ba mẹ ngay."
+  },
+  {
+   "id": "thamtu-ch30-t4-l6",
+   "goc": "tn30.t4.l6",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba mẹ luôn lắng nghe con. Con kể thì không bao giờ bị mắng."
+  },
+  {
+   "id": "thamtu-ch30-t4-l7",
+   "goc": "tn30.t4.l7",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Năm lời hứa đủ rồi! Vụ án cuối cùng giải xong!"
+  },
+  {
+   "id": "thamtu-ch30-t4-c1",
+   "goc": "tn30.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Điều nào cũng đúng."
+  },
+  {
+   "id": "thamtu-ch30-t4-c2",
+   "goc": "tn30.t4.c2",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba luôn lắng nghe con."
+  },
+  {
+   "id": "thamtu-ch30-t4-c3",
+   "goc": "tn30.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Năm lời hứa của tớ!"
+  },
+  {
+   "id": "thamtu-ch30-t5-l1",
+   "goc": "tn30.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thám tử Cốm ơi, mời cậu nhận Huy hiệu Thám Tử Vàng!"
+  },
+  {
+   "id": "thamtu-ch30-t5-l2",
+   "goc": "tn30.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Huy hiệu ngôi sao vàng sáng lấp lánh trên áo Cốm."
+  },
+  {
+   "id": "thamtu-ch30-t5-l3",
+   "goc": "tn30.t5.l3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ tự hào về con lắm."
+  },
+  {
+   "id": "thamtu-ch30-t5-l4",
+   "goc": "tn30.t5.l4",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba mẹ sẽ cùng con giữ năm lời hứa."
+  },
+  {
+   "id": "thamtu-ch30-t5-l5",
+   "goc": "tn30.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi trang cuối Sổ Thám Tử: Tớ giữ năm lời hứa an toàn."
+  },
+  {
+   "id": "thamtu-ch30-t5-l6",
+   "goc": "tn30.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử gập lại, sáng vàng rực rỡ."
+  },
+  {
+   "id": "thamtu-ch30-t5-l7",
+   "goc": "tn30.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Học Viện Thám Tử Nhí chúc mừng Thám Tử Vàng. Hẹn gặp lại!"
+  },
+  {
+   "id": "thamtu-ch30-q1-cauHoi",
+   "goc": "tn30.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lạ rủ đi, cho quà?"
+  },
+  {
+   "id": "thamtu-ch30-q1-khen",
+   "goc": "tn30.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Không đi theo người lạ."
+  },
+  {
+   "id": "thamtu-ch30-q1-goiY",
+   "goc": "tn30.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời hứa thứ nhất là gì?"
+  },
+  {
+   "id": "thamtu-ch30-q1-lc1",
+   "goc": "tn30.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không đi, không nhận"
+  },
+  {
+   "id": "thamtu-ch30-q1-lc2",
+   "goc": "tn30.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi theo một chút"
+  },
+  {
+   "id": "thamtu-ch30-q1-lc3",
+   "goc": "tn30.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhận quà rồi đi"
+  },
+  {
+   "id": "thamtu-ch30-q2-cauHoi",
+   "goc": "tn30.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn sang đường, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch30-q2-khen",
+   "goc": "tn30.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Vạch trắng, nắm tay người lớn."
+  },
+  {
+   "id": "thamtu-ch30-q2-goiY",
+   "goc": "tn30.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời hứa thứ hai là gì?"
+  },
+  {
+   "id": "thamtu-ch30-q2-lc1",
+   "goc": "tn30.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi vạch trắng, nắm tay"
+  },
+  {
+   "id": "thamtu-ch30-q2-lc2",
+   "goc": "tn30.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy thật nhanh"
+  },
+  {
+   "id": "thamtu-ch30-q2-lc3",
+   "goc": "tn30.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi chỗ nào cũng được"
+  },
+  {
+   "id": "thamtu-ch30-q3-cauHoi",
+   "goc": "tn30.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn rủ ra hồ, không có người lớn?"
+  },
+  {
+   "id": "thamtu-ch30-q3-khen",
+   "goc": "tn30.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Gần nước phải có người lớn."
+  },
+  {
+   "id": "thamtu-ch30-q3-goiY",
+   "goc": "tn30.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời hứa thứ ba là gì?"
+  },
+  {
+   "id": "thamtu-ch30-q3-lc1",
+   "goc": "tn30.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không đi, nói không"
+  },
+  {
+   "id": "thamtu-ch30-q3-lc2",
+   "goc": "tn30.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi một mình"
+  },
+  {
+   "id": "thamtu-ch30-q3-lc3",
+   "goc": "tn30.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lội thử một chút"
+  },
+  {
+   "id": "thamtu-ch30-q4-cauHoi",
+   "goc": "tn30.q4.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy khói bốc lên trong bếp?"
+  },
+  {
+   "id": "thamtu-ch30-q4-khen",
+   "goc": "tn30.q4.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Ra ngoài, báo người lớn."
+  },
+  {
+   "id": "thamtu-ch30-q4-goiY",
+   "goc": "tn30.q4.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời hứa thứ tư là gì?"
+  },
+  {
+   "id": "thamtu-ch30-q4-lc1",
+   "goc": "tn30.q4.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ra ngoài, báo người lớn"
+  },
+  {
+   "id": "thamtu-ch30-q4-lc2",
+   "goc": "tn30.q4.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự dập lửa"
+  },
+  {
+   "id": "thamtu-ch30-q4-lc3",
+   "goc": "tn30.q4.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trốn vào tủ"
+  },
+  {
+   "id": "thamtu-ch30-q5-cauHoi",
+   "goc": "tn30.q5.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Có chuyện làm con sợ, khó chịu?"
+  },
+  {
+   "id": "thamtu-ch30-q5-khen",
+   "goc": "tn30.q5.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ba mẹ luôn lắng nghe con."
+  },
+  {
+   "id": "thamtu-ch30-q5-goiY",
+   "goc": "tn30.q5.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lời hứa thứ năm là gì?"
+  },
+  {
+   "id": "thamtu-ch30-q5-lc1",
+   "goc": "tn30.q5.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kể ba mẹ ngay"
+  },
+  {
+   "id": "thamtu-ch30-q5-lc2",
+   "goc": "tn30.q5.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu một mình"
+  },
+  {
+   "id": "thamtu-ch30-q5-lc3",
+   "goc": "tn30.q5.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cố quên đi"
+  },
+  {
+   "id": "thamtu-ch30-ket",
+   "goc": "tn30.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử đủ 30 vụ án! Chúc mừng Thám Tử Vàng!"
+  },
+  {
+   "id": "thamtu-ch30-t5-c1",
+   "goc": "tn30.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Huy hiệu Thám Tử Vàng!"
+  },
+  {
+   "id": "thamtu-ch30-t5-c2",
+   "goc": "tn30.t5.c2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ giữ năm lời hứa!"
+  },
+  {
+   "id": "thamtu-ch30-t5-c3",
+   "goc": "tn30.t5.c3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ tự hào về con."
+  }
+ ]
+}

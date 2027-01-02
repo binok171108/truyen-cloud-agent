@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch24",
+ "title": "Chương 24: Quái Vật Nghiện Màn Hình",
+ "lines": [
+  {
+   "id": "thamtu-ch24-t1-l1",
+   "goc": "tn24.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng thứ Bảy, Cốm sang Đảo Nghỉ Ngơi rủ Nhím ra chơi bóng."
+  },
+  {
+   "id": "thamtu-ch24-t1-l2",
+   "goc": "tn24.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím nằm trên nệm, mắt dán vào máy chơi game cầm tay."
+  },
+  {
+   "id": "thamtu-ch24-t1-l3",
+   "goc": "tn24.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhím ơi, ra bãi cỏ chơi bóng với tớ đi!"
+  },
+  {
+   "id": "thamtu-ch24-t1-l4",
+   "goc": "tn24.t1.l4",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đợi tí! Tớ đang chơi dở mà."
+  },
+  {
+   "id": "thamtu-ch24-t1-l5",
+   "goc": "tn24.t1.l5",
+   "scene": "s1",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Hì hì… Nhím chơi từ sáng sớm rồi đấy."
+  },
+  {
+   "id": "thamtu-ch24-t1-l6",
+   "goc": "tn24.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có quái vật nào giữ Nhím trong màn hình à?"
+  },
+  {
+   "id": "thamtu-ch24-t1-l7",
+   "goc": "tn24.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: Quái Vật Màn Hình ở đâu?"
+  },
+  {
+   "id": "thamtu-ch24-t1-c1",
+   "goc": "tn24.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ đang chơi dở!"
+  },
+  {
+   "id": "thamtu-ch24-t1-c2",
+   "goc": "tn24.t1.c2",
+   "scene": "s1",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Hì hì…"
+  },
+  {
+   "id": "thamtu-ch24-t1-c3",
+   "goc": "tn24.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ra chơi bóng đi!"
+  },
+  {
+   "id": "thamtu-ch24-t2-l1",
+   "goc": "tn24.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Nhím dụi mắt, ngáp liền ba cái."
+  },
+  {
+   "id": "thamtu-ch24-t2-l2",
+   "goc": "tn24.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Nhím xem nào."
+  },
+  {
+   "id": "thamtu-ch24-t2-l3",
+   "goc": "tn24.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhím, cậu buồn ngủ à?"
+  },
+  {
+   "id": "thamtu-ch24-t2-l4",
+   "goc": "tn24.t2.l4",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tối qua tớ chơi game trên giường, mãi mới ngủ được."
+  },
+  {
+   "id": "thamtu-ch24-t2-l5",
+   "goc": "tn24.t2.l5",
+   "scene": "s2",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Hì hì… Tớ cũng ngáp nè, vì tớ vừa ngủ trưa dậy."
+  },
+  {
+   "id": "thamtu-ch24-t2-l6",
+   "goc": "tn24.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chơi máy sát giờ đi ngủ thì khó ngủ đấy, Nhím."
+  },
+  {
+   "id": "thamtu-ch24-t2-l7",
+   "goc": "tn24.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quái Vật Màn Hình lấy mất giấc ngủ rồi!"
+  },
+  {
+   "id": "thamtu-ch24-t2-c1",
+   "goc": "tn24.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ngáp liền ba cái!"
+  },
+  {
+   "id": "thamtu-ch24-t2-c2",
+   "goc": "tn24.t2.c2",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Buồn ngủ quá…"
+  },
+  {
+   "id": "thamtu-ch24-t2-c3",
+   "goc": "tn24.t2.c3",
+   "scene": "s2",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Ngủ trưa thích lắm!"
+  },
+  {
+   "id": "thamtu-ch24-t3-l1",
+   "goc": "tn24.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình tắt máy, ra ngoài chơi nhé?"
+  },
+  {
+   "id": "thamtu-ch24-t3-l2",
+   "goc": "tn24.t3.l2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Thêm năm phút nữa thôi!"
+  },
+  {
+   "id": "thamtu-ch24-t3-l3",
+   "goc": "tn24.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm phút trôi qua. Rồi thêm năm phút nữa."
+  },
+  {
+   "id": "thamtu-ch24-t3-l4",
+   "goc": "tn24.t3.l4",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Quả bóng của Cốm lăn tới chân Nhím. Nhím chẳng nhìn thấy."
+  },
+  {
+   "id": "thamtu-ch24-t3-l5",
+   "goc": "tn24.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhím không thấy bọn mình luôn kìa."
+  },
+  {
+   "id": "thamtu-ch24-t3-l6",
+   "goc": "tn24.t3.l6",
+   "scene": "s3",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Hì hì… Cả buổi sáng Nhím chưa đứng dậy lần nào."
+  },
+  {
+   "id": "thamtu-ch24-t3-l7",
+   "goc": "tn24.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình không giật máy của bạn. Mình nói nhẹ nhàng thôi."
+  },
+  {
+   "id": "thamtu-ch24-t3-c1",
+   "goc": "tn24.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bóng lăn kìa!"
+  },
+  {
+   "id": "thamtu-ch24-t3-c2",
+   "goc": "tn24.t3.c2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Năm phút nữa thôi!"
+  },
+  {
+   "id": "thamtu-ch24-t3-c3",
+   "goc": "tn24.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nói nhẹ nhàng nhé."
+  },
+  {
+   "id": "thamtu-ch24-t4-l1",
+   "goc": "tn24.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhím ơi, mắt cậu mỏi rồi. Mình nghỉ máy nhé."
+  },
+  {
+   "id": "thamtu-ch24-t4-l2",
+   "goc": "tn24.t4.l2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cậu đừng làm phiền! Tớ sắp qua màn rồi!"
+  },
+  {
+   "id": "thamtu-ch24-t4-l3",
+   "goc": "tn24.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím nói to, rồi im lặng. Nhím lại dụi mắt."
+  },
+  {
+   "id": "thamtu-ch24-t4-l4",
+   "goc": "tn24.t4.l4",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi Cốm. Tớ cáu vì không muốn dừng."
+  },
+  {
+   "id": "thamtu-ch24-t4-l5",
+   "goc": "tn24.t4.l5",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không sao đâu. Dừng lại khó lắm, tớ hiểu mà."
+  },
+  {
+   "id": "thamtu-ch24-t4-l6",
+   "goc": "tn24.t4.l6",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối đây: chơi lâu quá, không hẹn giờ, đó là Quái Vật Màn Hình!"
+  },
+  {
+   "id": "thamtu-ch24-t4-l7",
+   "goc": "tn24.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ở nhà, ba mẹ và tớ cùng hẹn giờ chơi máy."
+  },
+  {
+   "id": "thamtu-ch24-t4-c1",
+   "goc": "tn24.t4.c1",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhớ hẹn giờ nhé!"
+  },
+  {
+   "id": "thamtu-ch24-t4-c2",
+   "goc": "tn24.t4.c2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi."
+  },
+  {
+   "id": "thamtu-ch24-t4-c3",
+   "goc": "tn24.t4.c3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ hiểu mà."
+  },
+  {
+   "id": "thamtu-ch24-t5-l1",
+   "goc": "tn24.t5.l1",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Về nhà, tớ sẽ cùng ba mẹ hẹn giờ. Tối thì cất máy trước giờ ngủ."
+  },
+  {
+   "id": "thamtu-ch24-t5-l2",
+   "goc": "tn24.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím tắt máy, đặt lên kệ sách cạnh đèn vàng."
+  },
+  {
+   "id": "thamtu-ch24-t5-l3",
+   "goc": "tn24.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm chạy ra bãi cỏ, chuyền bóng cười vang."
+  },
+  {
+   "id": "thamtu-ch24-t5-l4",
+   "goc": "tn24.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Hẹn giờ cùng ba mẹ, ra ngoài chơi. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch24-t5-l5",
+   "goc": "tn24.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Hẹn giờ màn hình cùng ba mẹ."
+  },
+  {
+   "id": "thamtu-ch24-t5-l6",
+   "goc": "tn24.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên. Thêm ba vụ án nữa đã xong!"
+  },
+  {
+   "id": "thamtu-ch24-t5-l7",
+   "goc": "tn24.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Phố Đảo Đồng Hồ."
+  },
+  {
+   "id": "thamtu-ch24-q1-cauHoi",
+   "goc": "tn24.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai cùng con hẹn giờ chơi máy?"
+  },
+  {
+   "id": "thamtu-ch24-q1-khen",
+   "goc": "tn24.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cùng ba mẹ hẹn giờ."
+  },
+  {
+   "id": "thamtu-ch24-q1-goiY",
+   "goc": "tn24.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử ghi gì?"
+  },
+  {
+   "id": "thamtu-ch24-q1-lc1",
+   "goc": "tn24.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba mẹ"
+  },
+  {
+   "id": "thamtu-ch24-q1-lc2",
+   "goc": "tn24.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần ai"
+  },
+  {
+   "id": "thamtu-ch24-q1-lc3",
+   "goc": "tn24.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn trong game"
+  },
+  {
+   "id": "thamtu-ch24-q2-cauHoi",
+   "goc": "tn24.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sắp đi ngủ, máy chơi game để đâu?"
+  },
+  {
+   "id": "thamtu-ch24-q2-khen",
+   "goc": "tn24.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Cất máy thì dễ ngủ hơn."
+  },
+  {
+   "id": "thamtu-ch24-q2-goiY",
+   "goc": "tn24.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao Nhím khó ngủ?"
+  },
+  {
+   "id": "thamtu-ch24-q2-lc1",
+   "goc": "tn24.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tắt, cất đi"
+  },
+  {
+   "id": "thamtu-ch24-q2-lc2",
+   "goc": "tn24.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mang lên giường"
+  },
+  {
+   "id": "thamtu-ch24-q2-lc3",
+   "goc": "tn24.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi thêm chút"
+  },
+  {
+   "id": "thamtu-ch24-ket",
+   "goc": "tn24.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Quái Vật Màn Hình!"
+  },
+  {
+   "id": "thamtu-ch24-t5-c1",
+   "goc": "tn24.t5.c1",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Chuyền bóng nào!"
+  },
+  {
+   "id": "thamtu-ch24-t5-c2",
+   "goc": "tn24.t5.c2",
+   "scene": "s5",
+   "voice": "xu",
+   "speaker": "Xù",
+   "text": "Hì hì, vui quá!"
+  },
+  {
+   "id": "thamtu-ch24-t5-c3",
+   "goc": "tn24.t5.c3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Máy nghỉ rồi."
+  }
+ ]
+}

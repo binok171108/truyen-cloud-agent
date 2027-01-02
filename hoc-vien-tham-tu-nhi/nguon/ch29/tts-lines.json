@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch29",
+ "title": "Chương 29: Đại Hội Siêu Anh Hùng Cảm Xúc",
+ "lines": [
+  {
+   "id": "thamtu-ch29-t1-l1",
+   "goc": "tn29.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng sớm Chủ nhật, cả đội ra Bãi Mỹ Khê. Mẹ Cốm ngồi trên cát khô gần đó, trông các bạn."
+  },
+  {
+   "id": "thamtu-ch29-t1-l2",
+   "goc": "tn29.t1.l2",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Hôm nay là Đại Hội Siêu Anh Hùng Cảm Xúc! Mình xây lâu đài trước nhé."
+  },
+  {
+   "id": "thamtu-ch29-t1-l3",
+   "goc": "tn29.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông cắm chiếc vỏ sò hồng lên đỉnh tháp. Lâu đài đẹp quá!"
+  },
+  {
+   "id": "thamtu-ch29-t1-l4",
+   "goc": "tn29.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ào! Một con sóng to tràn lên. Tháp lâu đài đổ, vỏ sò biến mất."
+  },
+  {
+   "id": "thamtu-ch29-t1-l5",
+   "goc": "tn29.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp giậm chân. Mây lùi lại, run run. Bông mếu máo."
+  },
+  {
+   "id": "thamtu-ch29-t1-l6",
+   "goc": "tn29.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba đám mây bay lên: Mây Giận, Mây Sợ, Mây Buồn!"
+  },
+  {
+   "id": "thamtu-ch29-t1-l7",
+   "goc": "tn29.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: làm sao để mây dịu đi?"
+  },
+  {
+   "id": "thamtu-ch29-t1-c1",
+   "goc": "tn29.t1.c1",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Lâu đài của tụi mình!"
+  },
+  {
+   "id": "thamtu-ch29-t1-c2",
+   "goc": "tn29.t1.c2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Giận phồng to."
+  },
+  {
+   "id": "thamtu-ch29-t1-c3",
+   "goc": "tn29.t1.c3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn rơi nước mắt."
+  },
+  {
+   "id": "thamtu-ch29-t2-l1",
+   "goc": "tn29.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Mây Giận đỏ, Mây Sợ tím, Mây Buồn xanh."
+  },
+  {
+   "id": "thamtu-ch29-t2-l2",
+   "goc": "tn29.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mây không xấu đâu. Mây chỉ cho biết bạn đang thấy gì. Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch29-t2-l3",
+   "goc": "tn29.t2.l3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Mình hỏi nhau nhé. Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch29-t2-l4",
+   "goc": "tn29.t2.l4",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ giận! Tớ xây mãi mà sóng làm đổ hết."
+  },
+  {
+   "id": "thamtu-ch29-t2-l5",
+   "goc": "tn29.t2.l5",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ sợ sóng to lắm."
+  },
+  {
+   "id": "thamtu-ch29-t2-l6",
+   "goc": "tn29.t2.l6",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Còn tớ buồn. Vỏ sò hồng của tớ mất rồi."
+  },
+  {
+   "id": "thamtu-ch29-t2-l7",
+   "goc": "tn29.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba bạn đều có mây. Mình làm gì đây?"
+  },
+  {
+   "id": "thamtu-ch29-t2-c1",
+   "goc": "tn29.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mây không xấu đâu!"
+  },
+  {
+   "id": "thamtu-ch29-t2-c2",
+   "goc": "tn29.t2.c2",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch29-t2-c3",
+   "goc": "tn29.t2.c3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ run run."
+  },
+  {
+   "id": "thamtu-ch29-t3-l1",
+   "goc": "tn29.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giận, sợ, buồn đều bình thường. Mình chọn cách làm dịu nhé!"
+  },
+  {
+   "id": "thamtu-ch29-t3-l2",
+   "goc": "tn29.t3.l2",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ nhớ rồi: hít thật sâu, đếm đến mười."
+  },
+  {
+   "id": "thamtu-ch29-t3-l3",
+   "goc": "tn29.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp hít vào, thở ra, đếm một, hai… đến mười. Mây Giận nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch29-t3-l4",
+   "goc": "tn29.t3.l4",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Sóng to làm tớ sợ. Tớ lùi lên cát khô, ngồi cạnh cô nhé."
+  },
+  {
+   "id": "thamtu-ch29-t3-l5",
+   "goc": "tn29.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây ngồi cạnh mẹ Cốm, thở thật chậm. Mây Sợ nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch29-t3-l6",
+   "goc": "tn29.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai mây nhỏ rồi! Còn Mây Buồn của Bông."
+  },
+  {
+   "id": "thamtu-ch29-t3-l7",
+   "goc": "tn29.t3.l7",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ vẫn buồn lắm…"
+  },
+  {
+   "id": "thamtu-ch29-t3-c1",
+   "goc": "tn29.t3.c1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Một, hai, ba…"
+  },
+  {
+   "id": "thamtu-ch29-t3-c2",
+   "goc": "tn29.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Ở cạnh người lớn."
+  },
+  {
+   "id": "thamtu-ch29-t3-c3",
+   "goc": "tn29.t3.c3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Giận nhỏ lại rồi."
+  },
+  {
+   "id": "thamtu-ch29-t4-l1",
+   "goc": "tn29.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông khóc. Mây Buồn càng lúc càng to."
+  },
+  {
+   "id": "thamtu-ch29-t4-l2",
+   "goc": "tn29.t4.l2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Đừng khóc nữa! Có cái vỏ sò thôi mà."
+  },
+  {
+   "id": "thamtu-ch29-t4-l3",
+   "goc": "tn29.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Buồn thì khóc cũng được. Tớ ngồi cạnh cậu nhé."
+  },
+  {
+   "id": "thamtu-ch29-t4-l4",
+   "goc": "tn29.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Mây ôm Bông, lắng nghe Bông kể về vỏ sò. Mây Buồn nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch29-t4-l5",
+   "goc": "tn29.t4.l5",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi thấy rồi! Một mép hồng nhô lên trong cát."
+  },
+  {
+   "id": "thamtu-ch29-t4-l6",
+   "goc": "tn29.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông reo lên. Cốm cũng muốn có vỏ sò đẹp thế, Mây Ghen bay lên."
+  },
+  {
+   "id": "thamtu-ch29-t4-l7",
+   "goc": "tn29.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ thấy ghen khi vỏ sò đẹp không phải của tớ."
+  },
+  {
+   "id": "thamtu-ch29-t4-c1",
+   "goc": "tn29.t4.c1",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Vỏ sò của tớ đây rồi!"
+  },
+  {
+   "id": "thamtu-ch29-t4-c2",
+   "goc": "tn29.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khóc cũng được mà."
+  },
+  {
+   "id": "thamtu-ch29-t4-c3",
+   "goc": "tn29.t4.c3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen phồng má."
+  },
+  {
+   "id": "thamtu-ch29-t5-l1",
+   "goc": "tn29.t5.l1",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cảm ơn cậu đã nói thật. Mình cắm vỏ sò lên lâu đài chung nhé!"
+  },
+  {
+   "id": "thamtu-ch29-t5-l2",
+   "goc": "tn29.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả đội xây lại lâu đài, xa mép nước hơn. Mây Ghen nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch29-t5-l3",
+   "goc": "tn29.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Buồn và Mây Ghen tan thành mưa bụi lấp lánh."
+  },
+  {
+   "id": "thamtu-ch29-t5-l4",
+   "goc": "tn29.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Cảm xúc nào cũng bình thường. Chọn cách làm dịu, các cậu là siêu anh hùng!"
+  },
+  {
+   "id": "thamtu-ch29-t5-l5",
+   "goc": "tn29.t5.l5",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đại Hội vui quá!"
+  },
+  {
+   "id": "thamtu-ch29-t5-l6",
+   "goc": "tn29.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Cảm xúc nào cũng được, mình chọn cách làm dịu."
+  },
+  {
+   "id": "thamtu-ch29-t5-l7",
+   "goc": "tn29.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Ngũ Hành Sơn."
+  },
+  {
+   "id": "thamtu-ch29-q1-cauHoi",
+   "goc": "tn29.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy giận, sợ, buồn, có sao không?"
+  },
+  {
+   "id": "thamtu-ch29-q1-khen",
+   "goc": "tn29.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Cảm xúc nào cũng bình thường."
+  },
+  {
+   "id": "thamtu-ch29-q1-goiY",
+   "goc": "tn29.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính Lúp nói gì về mây?"
+  },
+  {
+   "id": "thamtu-ch29-q1-lc1",
+   "goc": "tn29.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bình thường, ai cũng có"
+  },
+  {
+   "id": "thamtu-ch29-q1-lc2",
+   "goc": "tn29.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xấu lắm, phải giấu"
+  },
+  {
+   "id": "thamtu-ch29-q1-lc3",
+   "goc": "tn29.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Phải cười ngay"
+  },
+  {
+   "id": "thamtu-ch29-q2-cauHoi",
+   "goc": "tn29.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sóng to làm con sợ thì sao?"
+  },
+  {
+   "id": "thamtu-ch29-q2-khen",
+   "goc": "tn29.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Lùi lên, ở cạnh người lớn."
+  },
+  {
+   "id": "thamtu-ch29-q2-goiY",
+   "goc": "tn29.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch29-q2-lc1",
+   "goc": "tn29.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lùi lên, cạnh người lớn"
+  },
+  {
+   "id": "thamtu-ch29-q2-lc2",
+   "goc": "tn29.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy ra chỗ sóng"
+  },
+  {
+   "id": "thamtu-ch29-q2-lc3",
+   "goc": "tn29.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng một mình"
+  },
+  {
+   "id": "thamtu-ch29-ket",
+   "goc": "tn29.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Đại Hội Siêu Anh Hùng Cảm Xúc!"
+  },
+  {
+   "id": "thamtu-ch29-t5-c1",
+   "goc": "tn29.t5.c1",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Lâu đài mới đẹp hơn!"
+  },
+  {
+   "id": "thamtu-ch29-t5-c2",
+   "goc": "tn29.t5.c2",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cảm ơn cậu nói thật."
+  },
+  {
+   "id": "thamtu-ch29-t5-c3",
+   "goc": "tn29.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Siêu anh hùng cảm xúc!"
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch22",
+ "title": "Chương 22: Tai Nạn Điện Trong Nhà",
+ "lines": [
+  {
+   "id": "thamtu-ch22-t1-l1",
+   "goc": "tn22.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng Chủ nhật, Nhím mang robot đồ chơi sang bếp nhà Cốm."
+  },
+  {
+   "id": "thamtu-ch22-t1-l2",
+   "goc": "tn22.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn vừa ăn táo xong, rửa tay ở bồn rửa bát."
+  },
+  {
+   "id": "thamtu-ch22-t1-l3",
+   "goc": "tn22.t1.l3",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ơ, robot của tớ đứng im rồi! Bấm mãi không chạy."
+  },
+  {
+   "id": "thamtu-ch22-t1-l4",
+   "goc": "tn22.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Robot bị ốm à? Vì sao lại đứng im?"
+  },
+  {
+   "id": "thamtu-ch22-t1-l5",
+   "goc": "tn22.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: vì sao robot không chạy?"
+  },
+  {
+   "id": "thamtu-ch22-t1-l6",
+   "goc": "tn22.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ngồi lên ghế xanh, nhìn robot thật kỹ."
+  },
+  {
+   "id": "thamtu-ch22-t1-l7",
+   "goc": "tn22.t1.l7",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cốm ơi, cậu phá án nhanh lên nhé!"
+  },
+  {
+   "id": "thamtu-ch22-t1-c1",
+   "goc": "tn22.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Robot ơi, chạy đi!"
+  },
+  {
+   "id": "thamtu-ch22-t1-c2",
+   "goc": "tn22.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Để tớ soi thử."
+  },
+  {
+   "id": "thamtu-ch22-t1-c3",
+   "goc": "tn22.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vì sao lại đứng im?"
+  },
+  {
+   "id": "thamtu-ch22-t2-l1",
+   "goc": "tn22.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Trên ngực robot có một đèn nhỏ màu đỏ."
+  },
+  {
+   "id": "thamtu-ch22-t2-l2",
+   "goc": "tn22.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Đèn đỏ nghĩa là gì nhỉ?"
+  },
+  {
+   "id": "thamtu-ch22-t2-l3",
+   "goc": "tn22.t2.l3",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "À, đèn đỏ là robot hết pin. Phải sạc thôi!"
+  },
+  {
+   "id": "thamtu-ch22-t2-l4",
+   "goc": "tn22.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím cầm dây sạc, chạy tới ổ điện cạnh bồn rửa."
+  },
+  {
+   "id": "thamtu-ch22-t2-l5",
+   "goc": "tn22.t2.l5",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ối! Tớ soi thấy tay Nhím còn ướt nhẹp!"
+  },
+  {
+   "id": "thamtu-ch22-t2-l6",
+   "goc": "tn22.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dừng lại, Nhím! Tay ướt không được chạm vào ổ điện."
+  },
+  {
+   "id": "thamtu-ch22-t2-l7",
+   "goc": "tn22.t2.l7",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ơ… vì sao thế?"
+  },
+  {
+   "id": "thamtu-ch22-t2-c1",
+   "goc": "tn22.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tay còn ướt kìa!"
+  },
+  {
+   "id": "thamtu-ch22-t2-c2",
+   "goc": "tn22.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đừng chạm vào ổ điện!"
+  },
+  {
+   "id": "thamtu-ch22-t2-c3",
+   "goc": "tn22.t2.c3",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đèn đỏ là hết pin."
+  },
+  {
+   "id": "thamtu-ch22-t3-l1",
+   "goc": "tn22.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, mẹ vào bếp giúp bọn con với ạ!"
+  },
+  {
+   "id": "thamtu-ch22-t3-l2",
+   "goc": "tn22.t3.l2",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Có chuyện gì thế, Cốm?"
+  },
+  {
+   "id": "thamtu-ch22-t3-l3",
+   "goc": "tn22.t3.l3",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Nước dẫn điện. Tay ướt chạm vào ổ điện thì rất nguy hiểm."
+  },
+  {
+   "id": "thamtu-ch22-t3-l4",
+   "goc": "tn22.t3.l4",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Các cháu lau thật khô tay. Cắm sạc thì nhờ người lớn nhé."
+  },
+  {
+   "id": "thamtu-ch22-t3-l5",
+   "goc": "tn22.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím lấy khăn lau khô hai tay."
+  },
+  {
+   "id": "thamtu-ch22-t3-l6",
+   "goc": "tn22.t3.l6",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cháu cảm ơn bác ạ. Cháu suýt nữa thì chạm vào rồi."
+  },
+  {
+   "id": "thamtu-ch22-t3-l7",
+   "goc": "tn22.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tay ướt thì tránh xa ổ điện!"
+  },
+  {
+   "id": "thamtu-ch22-t3-c1",
+   "goc": "tn22.t3.c1",
+   "scene": "s3",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Lau khô tay trước nhé."
+  },
+  {
+   "id": "thamtu-ch22-t3-c2",
+   "goc": "tn22.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tay ướt tránh xa!"
+  },
+  {
+   "id": "thamtu-ch22-t3-c3",
+   "goc": "tn22.t3.c3",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tay tớ khô rồi!"
+  },
+  {
+   "id": "thamtu-ch22-t4-l1",
+   "goc": "tn22.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ cắm sạc cho robot. Nhím thấy một ổ điện trống sát chân tường."
+  },
+  {
+   "id": "thamtu-ch22-t4-l2",
+   "goc": "tn22.t4.l2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Lỗ nhỏ xíu! Tớ lấy đũa chọc thử xem trong có gì."
+  },
+  {
+   "id": "thamtu-ch22-t4-l3",
+   "goc": "tn22.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không được! Không chọc bất cứ vật gì vào ổ điện."
+  },
+  {
+   "id": "thamtu-ch22-t4-l4",
+   "goc": "tn22.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm nói đúng. Bác lấy nút nhựa che ổ điện trống lại nhé."
+  },
+  {
+   "id": "thamtu-ch22-t4-l5",
+   "goc": "tn22.t4.l5",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Bác ơi, nếu bạn bị điện giật thì cháu kéo bạn ra ạ?"
+  },
+  {
+   "id": "thamtu-ch22-t4-l6",
+   "goc": "tn22.t4.l6",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Không, cháu đừng chạm vào bạn. Cháu chạy đi gọi người lớn ngay."
+  },
+  {
+   "id": "thamtu-ch22-t4-l7",
+   "goc": "tn22.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Không chạm vào bạn, gọi người lớn thật nhanh!"
+  },
+  {
+   "id": "thamtu-ch22-t4-c1",
+   "goc": "tn22.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Nút nhựa che ổ trống."
+  },
+  {
+   "id": "thamtu-ch22-t4-c2",
+   "goc": "tn22.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không chọc vào ổ điện!"
+  },
+  {
+   "id": "thamtu-ch22-t4-c3",
+   "goc": "tn22.t4.c3",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Gọi người lớn ngay nhé."
+  },
+  {
+   "id": "thamtu-ch22-t5-l1",
+   "goc": "tn22.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một lúc sau, đèn trên ngực robot chuyển sang màu xanh."
+  },
+  {
+   "id": "thamtu-ch22-t5-l2",
+   "goc": "tn22.t5.l2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Robot chạy rồi! Cảm ơn Cốm, cảm ơn bác ạ!"
+  },
+  {
+   "id": "thamtu-ch22-t5-l3",
+   "goc": "tn22.t5.l3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tay khô, nhờ người lớn, không chọc vào ổ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch22-t5-l4",
+   "goc": "tn22.t5.l4",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Hai đứa giỏi lắm. Biết dừng lại là an toàn rồi."
+  },
+  {
+   "id": "thamtu-ch22-t5-l5",
+   "goc": "tn22.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Tay ướt không chạm ổ điện."
+  },
+  {
+   "id": "thamtu-ch22-t5-l6",
+   "goc": "tn22.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên lấp lánh."
+  },
+  {
+   "id": "thamtu-ch22-t5-l7",
+   "goc": "tn22.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Vườn Cún nhà Bông."
+  },
+  {
+   "id": "thamtu-ch22-q1-cauHoi",
+   "goc": "tn22.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tay còn ướt, muốn cắm sạc?"
+  },
+  {
+   "id": "thamtu-ch22-q1-khen",
+   "goc": "tn22.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Tay khô và nhờ người lớn."
+  },
+  {
+   "id": "thamtu-ch22-q1-goiY",
+   "goc": "tn22.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm dặn gì?"
+  },
+  {
+   "id": "thamtu-ch22-q1-lc1",
+   "goc": "tn22.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lau khô, nhờ người lớn"
+  },
+  {
+   "id": "thamtu-ch22-q1-lc2",
+   "goc": "tn22.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cắm luôn cho nhanh"
+  },
+  {
+   "id": "thamtu-ch22-q1-lc3",
+   "goc": "tn22.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vẩy tay rồi cắm"
+  },
+  {
+   "id": "thamtu-ch22-q2-cauHoi",
+   "goc": "tn22.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn bị điện giật, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch22-q2-khen",
+   "goc": "tn22.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Không chạm, gọi người lớn."
+  },
+  {
+   "id": "thamtu-ch22-q2-goiY",
+   "goc": "tn22.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không chạm vào bạn nhé."
+  },
+  {
+   "id": "thamtu-ch22-q2-lc1",
+   "goc": "tn22.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gọi người lớn ngay"
+  },
+  {
+   "id": "thamtu-ch22-q2-lc2",
+   "goc": "tn22.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kéo bạn ra"
+  },
+  {
+   "id": "thamtu-ch22-q2-lc3",
+   "goc": "tn22.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng nhìn"
+  },
+  {
+   "id": "thamtu-ch22-ket",
+   "goc": "tn22.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Robot Hết Pin!"
+  },
+  {
+   "id": "thamtu-ch22-t5-c1",
+   "goc": "tn22.t5.c1",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Robot nhảy múa kìa!"
+  },
+  {
+   "id": "thamtu-ch22-t5-c2",
+   "goc": "tn22.t5.c2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Biết dừng lại là giỏi."
+  },
+  {
+   "id": "thamtu-ch22-t5-c3",
+   "goc": "tn22.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tay khô mới an toàn!"
+  }
+ ]
+}

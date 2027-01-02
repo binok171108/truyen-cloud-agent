@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch26",
+ "title": "Chương 26: Bí Mật Của Bạn Thân",
+ "lines": [
+  {
+   "id": "thamtu-ch26-t1-l1",
+   "goc": "tn26.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Ba, Mẹ đưa Cốm và Nếp sang Đảo Ngon Miệng làm bánh với Kem."
+  },
+  {
+   "id": "thamtu-ch26-t1-l2",
+   "goc": "tn26.t1.l2",
+   "scene": "s1",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Mình làm bánh cupcake tặng Bông. Suỵt, bí mật bất ngờ nhé!"
+  },
+  {
+   "id": "thamtu-ch26-t1-l3",
+   "goc": "tn26.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hay quá! Bông sẽ vui lắm đây."
+  },
+  {
+   "id": "thamtu-ch26-t1-l4",
+   "goc": "tn26.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ai cũng xúm vào trang trí bánh. Riêng Nếp ngồi im một góc."
+  },
+  {
+   "id": "thamtu-ch26-t1-l5",
+   "goc": "tn26.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nếp thích làm bánh nhất mà. Sao hôm nay lạ thế?"
+  },
+  {
+   "id": "thamtu-ch26-t1-l6",
+   "goc": "tn26.t1.l6",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ… tớ chỉ muốn ngồi thôi."
+  },
+  {
+   "id": "thamtu-ch26-t1-l7",
+   "goc": "tn26.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: vì sao Nếp ngồi im?"
+  },
+  {
+   "id": "thamtu-ch26-t1-c1",
+   "goc": "tn26.t1.c1",
+   "scene": "s1",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Suỵt! Bí mật nhé!"
+  },
+  {
+   "id": "thamtu-ch26-t1-c2",
+   "goc": "tn26.t1.c2",
+   "scene": "s1",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ ngồi đây thôi."
+  },
+  {
+   "id": "thamtu-ch26-t1-c3",
+   "goc": "tn26.t1.c3",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Các con làm bánh vui nhé."
+  },
+  {
+   "id": "thamtu-ch26-t2-l1",
+   "goc": "tn26.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Nếp ôm bụng, thỉnh thoảng lại nhăn mặt."
+  },
+  {
+   "id": "thamtu-ch26-t2-l2",
+   "goc": "tn26.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Nếp xem nào."
+  },
+  {
+   "id": "thamtu-ch26-t2-l3",
+   "goc": "tn26.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếp, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch26-t2-l4",
+   "goc": "tn26.t2.l4",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Bụng tớ đau từ sáng. Cậu giữ bí mật nhé, đừng nói với ai."
+  },
+  {
+   "id": "thamtu-ch26-t2-l5",
+   "goc": "tn26.t2.l5",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Tớ sợ mẹ lo, không cho tớ đi chơi nữa."
+  },
+  {
+   "id": "thamtu-ch26-t2-l6",
+   "goc": "tn26.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bí mật này có nên giữ không nhỉ?"
+  },
+  {
+   "id": "thamtu-ch26-t2-l7",
+   "goc": "tn26.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Để tớ nghĩ đã."
+  },
+  {
+   "id": "thamtu-ch26-t2-c1",
+   "goc": "tn26.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nếp ôm bụng!"
+  },
+  {
+   "id": "thamtu-ch26-t2-c2",
+   "goc": "tn26.t2.c2",
+   "scene": "s2",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Đừng nói ai nhé…"
+  },
+  {
+   "id": "thamtu-ch26-t2-c3",
+   "goc": "tn26.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có nên giữ không?"
+  },
+  {
+   "id": "thamtu-ch26-t3-l1",
+   "goc": "tn26.t3.l1",
+   "scene": "s3",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Bánh tặng Bông là bí mật vui. Mai tặng xong, ai cũng cười."
+  },
+  {
+   "id": "thamtu-ch26-t3-l2",
+   "goc": "tn26.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kem phủ khăn lên khay bánh, giữ bất ngờ cho Bông."
+  },
+  {
+   "id": "thamtu-ch26-t3-l3",
+   "goc": "tn26.t3.l3",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Còn bí mật làm bạn đau, làm mình lo lắng thì phải kể người lớn."
+  },
+  {
+   "id": "thamtu-ch26-t3-l4",
+   "goc": "tn26.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nếp đau bụng từ sáng. Đây không phải bí mật vui."
+  },
+  {
+   "id": "thamtu-ch26-t3-l5",
+   "goc": "tn26.t3.l5",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy mình báo người lớn ngay!"
+  },
+  {
+   "id": "thamtu-ch26-t3-l6",
+   "goc": "tn26.t3.l6",
+   "scene": "s3",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Nhưng cậu hứa với tớ rồi mà…"
+  },
+  {
+   "id": "thamtu-ch26-t3-l7",
+   "goc": "tn26.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ thương cậu, nên tớ phải nói."
+  },
+  {
+   "id": "thamtu-ch26-t3-c1",
+   "goc": "tn26.t3.c1",
+   "scene": "s3",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Bí mật vui đấy!"
+  },
+  {
+   "id": "thamtu-ch26-t3-c2",
+   "goc": "tn26.t3.c2",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Bạn đau thì kể người lớn."
+  },
+  {
+   "id": "thamtu-ch26-t3-c3",
+   "goc": "tn26.t3.c3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ thương cậu mà."
+  },
+  {
+   "id": "thamtu-ch26-t4-l1",
+   "goc": "tn26.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, Nếp đau bụng từ sáng mà không dám nói ạ."
+  },
+  {
+   "id": "thamtu-ch26-t4-l2",
+   "goc": "tn26.t4.l2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cảm ơn con đã kể với mẹ. Kể ra là đúng rồi."
+  },
+  {
+   "id": "thamtu-ch26-t4-l3",
+   "goc": "tn26.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ ngồi xuống cạnh Nếp, nói thật nhẹ nhàng."
+  },
+  {
+   "id": "thamtu-ch26-t4-l4",
+   "goc": "tn26.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cháu không bị mắng đâu. Cháu đau ở chỗ nào, chỉ bác xem nào?"
+  },
+  {
+   "id": "thamtu-ch26-t4-l5",
+   "goc": "tn26.t4.l5",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Đau ở đây ạ. Cháu sợ mẹ cháu lo."
+  },
+  {
+   "id": "thamtu-ch26-t4-l6",
+   "goc": "tn26.t4.l6",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ cháu thương cháu, mẹ muốn biết ngay. Bác gọi mẹ cháu tới đón nhé."
+  },
+  {
+   "id": "thamtu-ch26-t4-l7",
+   "goc": "tn26.t4.l7",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối đây: bạn đau thì báo người lớn ngay!"
+  },
+  {
+   "id": "thamtu-ch26-t4-c1",
+   "goc": "tn26.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cảm ơn con đã kể."
+  },
+  {
+   "id": "thamtu-ch26-t4-c2",
+   "goc": "tn26.t4.c2",
+   "scene": "s4",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Đau ở đây ạ."
+  },
+  {
+   "id": "thamtu-ch26-t4-c3",
+   "goc": "tn26.t4.c3",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Báo người lớn ngay!"
+  },
+  {
+   "id": "thamtu-ch26-t5-l1",
+   "goc": "tn26.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ cho Nếp ngồi nghỉ chỗ mát, rồi gọi điện cho mẹ Nếp."
+  },
+  {
+   "id": "thamtu-ch26-t5-l2",
+   "goc": "tn26.t5.l2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Bác không tự cho cháu uống thuốc. Mẹ cháu sẽ hỏi bác sĩ nhé."
+  },
+  {
+   "id": "thamtu-ch26-t5-l3",
+   "goc": "tn26.t5.l3",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Cảm ơn Cốm. Nói ra rồi, tớ thấy đỡ lo hơn."
+  },
+  {
+   "id": "thamtu-ch26-t5-l4",
+   "goc": "tn26.t5.l4",
+   "scene": "s5",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Còn bí mật bánh tặng Bông, mình vẫn giữ nhé!"
+  },
+  {
+   "id": "thamtu-ch26-t5-l5",
+   "goc": "tn26.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Bạn đau thì báo người lớn ngay."
+  },
+  {
+   "id": "thamtu-ch26-t5-l6",
+   "goc": "tn26.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, lấp lánh."
+  },
+  {
+   "id": "thamtu-ch26-t5-l7",
+   "goc": "tn26.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Phòng thủ công nhà Én."
+  },
+  {
+   "id": "thamtu-ch26-q1-cauHoi",
+   "goc": "tn26.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bí mật nào nên giữ?"
+  },
+  {
+   "id": "thamtu-ch26-q1-khen",
+   "goc": "tn26.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Bí mật vui thì giữ."
+  },
+  {
+   "id": "thamtu-ch26-q1-goiY",
+   "goc": "tn26.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kem giữ bí mật gì?"
+  },
+  {
+   "id": "thamtu-ch26-q1-lc1",
+   "goc": "tn26.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bánh tặng bất ngờ"
+  },
+  {
+   "id": "thamtu-ch26-q1-lc2",
+   "goc": "tn26.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn bị đau"
+  },
+  {
+   "id": "thamtu-ch26-q1-lc3",
+   "goc": "tn26.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn gặp nguy"
+  },
+  {
+   "id": "thamtu-ch26-q2-cauHoi",
+   "goc": "tn26.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn đau mà bảo giấu, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch26-q2-khen",
+   "goc": "tn26.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Báo người lớn ngay."
+  },
+  {
+   "id": "thamtu-ch26-q2-goiY",
+   "goc": "tn26.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã kể với ai?"
+  },
+  {
+   "id": "thamtu-ch26-q2-lc1",
+   "goc": "tn26.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Báo người lớn ngay"
+  },
+  {
+   "id": "thamtu-ch26-q2-lc2",
+   "goc": "tn26.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữ bí mật mãi"
+  },
+  {
+   "id": "thamtu-ch26-q2-lc3",
+   "goc": "tn26.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đưa bạn thuốc"
+  },
+  {
+   "id": "thamtu-ch26-ket",
+   "goc": "tn26.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Bí Mật Của Nếp!"
+  },
+  {
+   "id": "thamtu-ch26-t5-c1",
+   "goc": "tn26.t5.c1",
+   "scene": "s5",
+   "voice": "kem",
+   "speaker": "Kem",
+   "text": "Mai tặng Bông nhé!"
+  },
+  {
+   "id": "thamtu-ch26-t5-c2",
+   "goc": "tn26.t5.c2",
+   "scene": "s5",
+   "voice": "nep",
+   "speaker": "Nếp",
+   "text": "Cảm ơn Cốm."
+  },
+  {
+   "id": "thamtu-ch26-t5-c3",
+   "goc": "tn26.t5.c3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cháu ngồi nghỉ nhé."
+  }
+ ]
+}

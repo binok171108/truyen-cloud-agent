@@ -1,0 +1,486 @@
+{
+ "chapter": "thamtu-ch09",
+ "title": "Chương 9: Cơn Bão Ghen Tị",
+ "lines": [
+  {
+   "id": "thamtu-ch09-t1-l1",
+   "goc": "tn09.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng Chủ nhật, Cốm sang trang trại Na nhặt trứng gà cùng Na và em Ngô."
+  },
+  {
+   "id": "thamtu-ch09-t1-l2",
+   "goc": "tn09.t1.l2",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Nhìn này! Em nhặt được quả trứng to nhất!"
+  },
+  {
+   "id": "thamtu-ch09-t1-l3",
+   "goc": "tn09.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngô giỏi quá! Quả trứng to thật đấy."
+  },
+  {
+   "id": "thamtu-ch09-t1-l4",
+   "goc": "tn09.t1.l4",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hoan hô Ngô!"
+  },
+  {
+   "id": "thamtu-ch09-t1-l5",
+   "goc": "tn09.t1.l5",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Hừ! Trứng thì có gì đâu. Tớ không chơi nữa!"
+  },
+  {
+   "id": "thamtu-ch09-t1-l6",
+   "goc": "tn09.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na quay lưng đi. Một đám mây xanh lá phồng lên trên đầu bạn. Đó là Mây Ghen."
+  },
+  {
+   "id": "thamtu-ch09-t1-l7",
+   "goc": "tn09.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ơ, Na sao thế nhỉ?"
+  },
+  {
+   "id": "thamtu-ch09-t1-c1",
+   "goc": "tn09.t1.c1",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Trứng to nhất của em!"
+  },
+  {
+   "id": "thamtu-ch09-t1-c3",
+   "goc": "tn09.t1.c3",
+   "scene": "s1",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Hừ! Tớ không chơi nữa!"
+  },
+  {
+   "id": "thamtu-ch09-t1-c2",
+   "goc": "tn09.t1.c2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen phồng má, xanh lè."
+  },
+  {
+   "id": "thamtu-ch09-t2-l1",
+   "goc": "tn09.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông vừa tới. Na ngồi một mình cạnh chuồng gà, má phồng lên."
+  },
+  {
+   "id": "thamtu-ch09-t2-l2",
+   "goc": "tn09.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: vì sao Na giận dỗi?"
+  },
+  {
+   "id": "thamtu-ch09-t2-l3",
+   "goc": "tn09.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Giỏ của Na cũng đầy trứng. Na nhặt nhiều lắm."
+  },
+  {
+   "id": "thamtu-ch09-t2-l4",
+   "goc": "tn09.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Phải hỏi Na mới biết."
+  },
+  {
+   "id": "thamtu-ch09-t2-l5",
+   "goc": "tn09.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối: giỏ đầy trứng, mà chưa ai khen."
+  },
+  {
+   "id": "thamtu-ch09-t2-l6",
+   "goc": "tn09.t2.l6",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen phồng to hơn nữa."
+  },
+  {
+   "id": "thamtu-ch09-t2-c2",
+   "goc": "tn09.t2.c2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen càng lúc càng to."
+  },
+  {
+   "id": "thamtu-ch09-t2-c1",
+   "goc": "tn09.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch09-t2-c3",
+   "goc": "tn09.t2.c3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối."
+  },
+  {
+   "id": "thamtu-ch09-t3-l1",
+   "goc": "tn09.t3.l1",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Na ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch09-t3-l2",
+   "goc": "tn09.t3.l2",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Kệ tớ! Ngô lúc nào cũng được khen."
+  },
+  {
+   "id": "thamtu-ch09-t3-l3",
+   "goc": "tn09.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Na ơi, cậu thử nói thế này nhé: Tớ thấy… khi…"
+  },
+  {
+   "id": "thamtu-ch09-t3-l4",
+   "goc": "tn09.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Như là: Tớ thấy vui khi được ăn bánh!"
+  },
+  {
+   "id": "thamtu-ch09-t3-l5",
+   "goc": "tn09.t3.l5",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tớ thấy… buồn, khi mọi người chỉ khen Ngô."
+  },
+  {
+   "id": "thamtu-ch09-t3-l6",
+   "goc": "tn09.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa nói xong, Mây Ghen nhỏ đi một chút."
+  },
+  {
+   "id": "thamtu-ch09-t3-c2",
+   "goc": "tn09.t3.c2",
+   "scene": "s3",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Tớ thấy… buồn."
+  },
+  {
+   "id": "thamtu-ch09-t3-c3",
+   "goc": "tn09.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ thấy vui khi ăn bánh!"
+  },
+  {
+   "id": "thamtu-ch09-t3-c1",
+   "goc": "tn09.t3.c1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nói ra, mây nhỏ đi."
+  },
+  {
+   "id": "thamtu-ch09-t4-l1",
+   "goc": "tn09.t4.l1",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Chị Na ơi, chị giận em à?"
+  },
+  {
+   "id": "thamtu-ch09-t4-l2",
+   "goc": "tn09.t4.l2",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Không… Chị chỉ muốn được khen một chút thôi."
+  },
+  {
+   "id": "thamtu-ch09-t4-l3",
+   "goc": "tn09.t4.l3",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Na ơi, giỏ của cậu đầy trứng. Cậu nhặt nhẹ tay, không quả nào vỡ!"
+  },
+  {
+   "id": "thamtu-ch09-t4-l4",
+   "goc": "tn09.t4.l4",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Chị dạy em cầm trứng bằng hai tay mà. Nhờ thế em mới nhặt được."
+  },
+  {
+   "id": "thamtu-ch09-t4-l5",
+   "goc": "tn09.t4.l5",
+   "scene": "s4",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Thật à? Chị vui quá, Ngô ạ!"
+  },
+  {
+   "id": "thamtu-ch09-t4-l6",
+   "goc": "tn09.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen nhỏ dần, nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch09-t4-c1",
+   "goc": "tn09.t4.c1",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Không quả nào vỡ cả!"
+  },
+  {
+   "id": "thamtu-ch09-t4-c2",
+   "goc": "tn09.t4.c2",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Chị dạy em đấy!"
+  },
+  {
+   "id": "thamtu-ch09-t4-c3",
+   "goc": "tn09.t4.c3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch09-t5-l1",
+   "goc": "tn09.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na ôm Ngô thật chặt. Hai chị em cười tít mắt."
+  },
+  {
+   "id": "thamtu-ch09-t5-l2",
+   "goc": "tn09.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi bạn giỏi một kiểu. Không cần so ai hơn ai."
+  },
+  {
+   "id": "thamtu-ch09-t5-l3",
+   "goc": "tn09.t5.l3",
+   "scene": "s5",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Lần sau buồn, tớ sẽ nói ra, không giận dỗi nữa."
+  },
+  {
+   "id": "thamtu-ch09-t5-l4",
+   "goc": "tn09.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen tan thành mưa bụi lấp lánh, rồi biến mất."
+  },
+  {
+   "id": "thamtu-ch09-t5-l5",
+   "goc": "tn09.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nói ra cảm xúc thật, ai cũng hiểu nhau hơn. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch09-t5-l6",
+   "goc": "tn09.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Nói “Tớ thấy… khi…”, không giận dỗi."
+  },
+  {
+   "id": "thamtu-ch09-t5-l7",
+   "goc": "tn09.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay vút về phía sân chơi Công viên 2."
+  },
+  {
+   "id": "thamtu-ch09-q1-cauHoi",
+   "goc": "tn09.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy ghen tị, con nói thế nào?"
+  },
+  {
+   "id": "thamtu-ch09-q1-khen",
+   "goc": "tn09.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nói ra cảm xúc thật."
+  },
+  {
+   "id": "thamtu-ch09-q1-goiY",
+   "goc": "tn09.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na đã nói thế nào?"
+  },
+  {
+   "id": "thamtu-ch09-q1-lc1",
+   "goc": "tn09.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tớ thấy… khi…"
+  },
+  {
+   "id": "thamtu-ch09-q1-lc2",
+   "goc": "tn09.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tớ không chơi nữa"
+  },
+  {
+   "id": "thamtu-ch09-q1-lc3",
+   "goc": "tn09.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kệ tớ!"
+  },
+  {
+   "id": "thamtu-ch09-q2-cauHoi",
+   "goc": "tn09.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Ghen nhỏ đi khi nào?"
+  },
+  {
+   "id": "thamtu-ch09-q2-khen",
+   "goc": "tn09.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nói ra thì nhẹ lòng."
+  },
+  {
+   "id": "thamtu-ch09-q2-goiY",
+   "goc": "tn09.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây nhỏ đi lúc Na làm gì?"
+  },
+  {
+   "id": "thamtu-ch09-q2-lc1",
+   "goc": "tn09.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na nói ra cảm xúc"
+  },
+  {
+   "id": "thamtu-ch09-q2-lc2",
+   "goc": "tn09.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Na quay lưng đi"
+  },
+  {
+   "id": "thamtu-ch09-q2-lc3",
+   "goc": "tn09.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngô khóc"
+  },
+  {
+   "id": "thamtu-ch09-ket",
+   "goc": "tn09.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Mây Ghen!"
+  },
+  {
+   "id": "thamtu-ch09-t5-c1",
+   "goc": "tn09.t5.c1",
+   "scene": "s5",
+   "voice": "na",
+   "speaker": "Na",
+   "text": "Buồn thì tớ nói ra!"
+  },
+  {
+   "id": "thamtu-ch09-t5-c2",
+   "goc": "tn09.t5.c2",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Chị Na giỏi nhất!"
+  },
+  {
+   "id": "thamtu-ch09-t5-c3",
+   "goc": "tn09.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ai cũng giỏi một kiểu!"
+  }
+ ]
+}

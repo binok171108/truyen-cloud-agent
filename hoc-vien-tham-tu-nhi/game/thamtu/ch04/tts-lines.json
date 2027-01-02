@@ -1,0 +1,518 @@
+{
+ "chapter": "thamtu-ch04",
+ "title": "Chương 4: Lạc Đường Trong Siêu Thị",
+ "lines": [
+  {
+   "id": "thamtu-ch04-t1-l1",
+   "goc": "tn04.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chủ nhật, mẹ đưa Cốm và bạn Ngô đi siêu thị mua sữa."
+  },
+  {
+   "id": "thamtu-ch04-t1-l2",
+   "goc": "tn04.t1.l2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Hai con nhớ đi sát mẹ nhé. Siêu thị đông người lắm."
+  },
+  {
+   "id": "thamtu-ch04-t1-l3",
+   "goc": "tn04.t1.l3",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Dạ! Ôi, quả bóng bay hình khủng long kìa!"
+  },
+  {
+   "id": "thamtu-ch04-t1-l4",
+   "goc": "tn04.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một quả bóng bay khủng long xanh lá bay lơ lửng về phía quầy đồ chơi."
+  },
+  {
+   "id": "thamtu-ch04-t1-l5",
+   "goc": "tn04.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngô chạy theo quả bóng. Cốm vội chạy theo bạn."
+  },
+  {
+   "id": "thamtu-ch04-t1-l6",
+   "goc": "tn04.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ngô ơi, đợi tớ với!"
+  },
+  {
+   "id": "thamtu-ch04-t1-l7",
+   "goc": "tn04.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, cậu chưa nói với mẹ kìa!"
+  },
+  {
+   "id": "thamtu-ch04-t1-c1",
+   "goc": "tn04.t1.c1",
+   "scene": "s1",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khủng long xanh dễ thương quá!"
+  },
+  {
+   "id": "thamtu-ch04-t1-c2",
+   "goc": "tn04.t1.c2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Giỏ có sữa cho cả nhà."
+  },
+  {
+   "id": "thamtu-ch04-t1-c3",
+   "goc": "tn04.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đi sát mẹ nhé!"
+  },
+  {
+   "id": "thamtu-ch04-t2-l1",
+   "goc": "tn04.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ở quầy đồ chơi, Ngô ôm quả bóng khủng long, cười tít mắt."
+  },
+  {
+   "id": "thamtu-ch04-t2-l2",
+   "goc": "tn04.t2.l2",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Cốm ơi, bóng đẹp không? Ơ… mẹ cậu đâu rồi?"
+  },
+  {
+   "id": "thamtu-ch04-t2-l3",
+   "goc": "tn04.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn nhìn quanh. Chỉ thấy kệ hàng cao và nhiều người lạ đi qua."
+  },
+  {
+   "id": "thamtu-ch04-t2-l4",
+   "goc": "tn04.t2.l4",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Tớ sợ quá! Mình chạy đi tìm mẹ cậu đi!"
+  },
+  {
+   "id": "thamtu-ch04-t2-l5",
+   "goc": "tn04.t2.l5",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Khoan đã! Bị lạc thì đứng yên trước. Chạy lung tung càng xa mẹ đấy."
+  },
+  {
+   "id": "thamtu-ch04-t2-l6",
+   "goc": "tn04.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: tìm mẹ! Ngô ơi, mình đứng yên, nhìn quanh nhé."
+  },
+  {
+   "id": "thamtu-ch04-t2-l7",
+   "goc": "tn04.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hai cậu nắm tay nhau cho khỏi lạc nữa nha!"
+  },
+  {
+   "id": "thamtu-ch04-t2-c1",
+   "goc": "tn04.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Bị lạc thì đứng yên trước!"
+  },
+  {
+   "id": "thamtu-ch04-t2-c2",
+   "goc": "tn04.t2.c2",
+   "scene": "s2",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Bóng khủng long của tớ!"
+  },
+  {
+   "id": "thamtu-ch04-t2-c3",
+   "goc": "tn04.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình bình tĩnh nhé!"
+  },
+  {
+   "id": "thamtu-ch04-t3-l1",
+   "goc": "tn04.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn đứng yên một lúc. Mẹ vẫn chưa thấy đâu."
+  },
+  {
+   "id": "thamtu-ch04-t3-l2",
+   "goc": "tn04.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Kính Lúp ơi, quanh đây có ai giúp được tụi mình không?"
+  },
+  {
+   "id": "thamtu-ch04-t3-l3",
+   "goc": "tn04.t3.l3",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ thấy rồi! Cuối dãy kệ này có quầy thu ngân."
+  },
+  {
+   "id": "thamtu-ch04-t3-l4",
+   "goc": "tn04.t3.l4",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Cô đứng sau quầy mặc áo đồng phục siêu thị. Cô làm việc ở đó."
+  },
+  {
+   "id": "thamtu-ch04-t3-l5",
+   "goc": "tn04.t3.l5",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Hay mình ra ngoài bãi xe tìm mẹ cậu?"
+  },
+  {
+   "id": "thamtu-ch04-t3-l6",
+   "goc": "tn04.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không đâu. Mình không ra bãi xe. Mình nhờ cô thu ngân giúp."
+  },
+  {
+   "id": "thamtu-ch04-t3-l7",
+   "goc": "tn04.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Quầy thu ngân ở ngay kia, đi vài bước thôi!"
+  },
+  {
+   "id": "thamtu-ch04-t3-c1",
+   "goc": "tn04.t3.c1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Biển quầy thu ngân đây!"
+  },
+  {
+   "id": "thamtu-ch04-t3-c2",
+   "goc": "tn04.t3.c2",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch04-t3-c3",
+   "goc": "tn04.t3.c3",
+   "scene": "s3",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Mình đi cùng nhau nhé!"
+  },
+  {
+   "id": "thamtu-ch04-t4-l1",
+   "goc": "tn04.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cô ơi, cháu và bạn bị lạc mẹ. Cô giúp chúng cháu với ạ."
+  },
+  {
+   "id": "thamtu-ch04-t4-l2",
+   "goc": "tn04.t4.l2",
+   "scene": "s4",
+   "voice": "nhanvien",
+   "speaker": "Cô thu ngân",
+   "text": "Cô giúp ngay. Hai cháu đứng cạnh quầy với cô nhé."
+  },
+  {
+   "id": "thamtu-ch04-t4-l3",
+   "goc": "tn04.t4.l3",
+   "scene": "s4",
+   "voice": "nhanvien",
+   "speaker": "Cô thu ngân",
+   "text": "Cháu có nhớ số điện thoại của ba mẹ không?"
+  },
+  {
+   "id": "thamtu-ch04-t4-l4",
+   "goc": "tn04.t4.l4",
+   "scene": "s4",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Cháu… cháu không nhớ ạ."
+  },
+  {
+   "id": "thamtu-ch04-t4-l5",
+   "goc": "tn04.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đọc chậm từng số điện thoại của mẹ. Ở nhà, mẹ đã cùng Cốm tập đọc nhiều lần."
+  },
+  {
+   "id": "thamtu-ch04-t4-l6",
+   "goc": "tn04.t4.l6",
+   "scene": "s4",
+   "voice": "nhanvien",
+   "speaker": "Cô thu ngân",
+   "text": "Cháu giỏi quá! Cô gọi cho mẹ cháu ngay đây."
+  },
+  {
+   "id": "thamtu-ch04-t4-l7",
+   "goc": "tn04.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chúng cháu cảm ơn cô ạ!"
+  },
+  {
+   "id": "thamtu-ch04-t4-l8",
+   "goc": "tn04.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một lát sau, mẹ vội vàng chạy đến quầy thu ngân."
+  },
+  {
+   "id": "thamtu-ch04-t4-c1",
+   "goc": "tn04.t4.c1",
+   "scene": "s4",
+   "voice": "nhanvien",
+   "speaker": "Cô thu ngân",
+   "text": "Cô gọi mẹ cháu đây."
+  },
+  {
+   "id": "thamtu-ch04-t4-c2",
+   "goc": "tn04.t4.c2",
+   "scene": "s4",
+   "voice": "nhanvien",
+   "speaker": "Cô thu ngân",
+   "text": "Cô ở quầy để giúp mọi người."
+  },
+  {
+   "id": "thamtu-ch04-t4-c3",
+   "goc": "tn04.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm thuộc số của mẹ rồi!"
+  },
+  {
+   "id": "thamtu-ch04-t5-l1",
+   "goc": "tn04.t5.l1",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, Ngô ơi! Mẹ lo quá. Các con đứng yên rồi nhờ cô thu ngân, làm đúng lắm!"
+  },
+  {
+   "id": "thamtu-ch04-t5-l2",
+   "goc": "tn04.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, con xin lỗi. Con chạy theo Ngô mà chưa nói với mẹ ạ."
+  },
+  {
+   "id": "thamtu-ch04-t5-l3",
+   "goc": "tn04.t5.l3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Lần sau muốn đi đâu, con bảo mẹ trước nhé. Lỡ lạc thì không ra bãi xe tìm mẹ."
+  },
+  {
+   "id": "thamtu-ch04-t5-l4",
+   "goc": "tn04.t5.l4",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Về nhà, cháu sẽ học thuộc số điện thoại của ba mẹ ạ!"
+  },
+  {
+   "id": "thamtu-ch04-t5-l5",
+   "goc": "tn04.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Đứng yên, nhờ cô thu ngân, đọc số của ba mẹ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch04-t5-l6",
+   "goc": "tn04.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con ghi vào Sổ Thám Tử: Học thuộc số điện thoại ba mẹ."
+  },
+  {
+   "id": "thamtu-ch04-t5-l7",
+   "goc": "tn04.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía Công viên 1."
+  },
+  {
+   "id": "thamtu-ch04-q1-cauHoi",
+   "goc": "tn04.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bị lạc ở siêu thị, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch04-q1-khen",
+   "goc": "tn04.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Đứng yên, nhờ cô thu ngân giúp."
+  },
+  {
+   "id": "thamtu-ch04-q1-goiY",
+   "goc": "tn04.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Ngô đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch04-q1-lc1",
+   "goc": "tn04.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng yên, nhờ thu ngân"
+  },
+  {
+   "id": "thamtu-ch04-q1-lc2",
+   "goc": "tn04.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy ra bãi xe"
+  },
+  {
+   "id": "thamtu-ch04-q1-lc3",
+   "goc": "tn04.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đi theo người lạ"
+  },
+  {
+   "id": "thamtu-ch04-q2-cauHoi",
+   "goc": "tn04.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con nên học thuộc số gì?"
+  },
+  {
+   "id": "thamtu-ch04-q2-khen",
+   "goc": "tn04.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Thuộc số điện thoại ba mẹ."
+  },
+  {
+   "id": "thamtu-ch04-q2-goiY",
+   "goc": "tn04.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngô hứa học thuộc gì?"
+  },
+  {
+   "id": "thamtu-ch04-q2-lc1",
+   "goc": "tn04.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số điện thoại ba mẹ"
+  },
+  {
+   "id": "thamtu-ch04-q2-lc2",
+   "goc": "tn04.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số trên kệ hàng"
+  },
+  {
+   "id": "thamtu-ch04-q2-lc3",
+   "goc": "tn04.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Số nhà bạn"
+  },
+  {
+   "id": "thamtu-ch04-ket",
+   "goc": "tn04.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Lạc Đường!"
+  },
+  {
+   "id": "thamtu-ch04-t5-c1",
+   "goc": "tn04.t5.c1",
+   "scene": "s5",
+   "voice": "ngo",
+   "speaker": "Ngô",
+   "text": "Khủng long đi lạc cùng tớ!"
+  },
+  {
+   "id": "thamtu-ch04-t5-c2",
+   "goc": "tn04.t5.c2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ thương hai con lắm."
+  },
+  {
+   "id": "thamtu-ch04-t5-c3",
+   "goc": "tn04.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Về học thuộc số nhé!"
+  }
+ ]
+}

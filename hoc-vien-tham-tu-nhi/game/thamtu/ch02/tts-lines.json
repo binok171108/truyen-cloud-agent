@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch02",
+ "title": "Chương 2: Vụ Án Cơn Giận Bùng Nổ",
+ "lines": [
+  {
+   "id": "thamtu-ch02-t1-l1",
+   "goc": "tn02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ bảy, Cốm và Sao Ước ra sân bóng chày xem các bạn chơi."
+  },
+  {
+   "id": "thamtu-ch02-t1-l2",
+   "goc": "tn02.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trận đấu vừa xong. Tí ngồi một mình ở băng ghế, mặt buồn thiu."
+  },
+  {
+   "id": "thamtu-ch02-t1-l3",
+   "goc": "tn02.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cốm ơi, tớ đánh trượt bóng. Bắp hét thật to, ném mũ xuống đất rồi bỏ đi."
+  },
+  {
+   "id": "thamtu-ch02-t1-l4",
+   "goc": "tn02.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới chân băng ghế, chiếc mũ bóng chày của Bắp nằm bẹp dí."
+  },
+  {
+   "id": "thamtu-ch02-t1-l5",
+   "goc": "tn02.t1.l5",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Chào các bạn! Tớ là Bông, trợ lý thám tử mới của Học Viện!"
+  },
+  {
+   "id": "thamtu-ch02-t1-l6",
+   "goc": "tn02.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chào Bông! Vụ án mới đây: Bắp đi đâu rồi nhỉ?"
+  },
+  {
+   "id": "thamtu-ch02-t1-l7",
+   "goc": "tn02.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, mình đi tìm Bắp thôi!"
+  },
+  {
+   "id": "thamtu-ch02-t1-c1",
+   "goc": "tn02.t1.c1",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mũ của Bắp bị bẹp rồi."
+  },
+  {
+   "id": "thamtu-ch02-t1-c2",
+   "goc": "tn02.t1.c2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Quả bóng tớ đánh trượt đó."
+  },
+  {
+   "id": "thamtu-ch02-t1-c3",
+   "goc": "tn02.t1.c3",
+   "scene": "s1",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Mắt tớ tinh lắm!"
+  },
+  {
+   "id": "thamtu-ch02-t2-l1",
+   "goc": "tn02.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm giơ Kính Lúp lên, soi mặt đất quanh băng ghế."
+  },
+  {
+   "id": "thamtu-ch02-t2-l2",
+   "goc": "tn02.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn này! Dấu giày to, in sâu, cách xa nhau."
+  },
+  {
+   "id": "thamtu-ch02-t2-l3",
+   "goc": "tn02.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dấu sâu và xa nhau. Chắc Bắp đã chạy rất nhanh!"
+  },
+  {
+   "id": "thamtu-ch02-t2-l4",
+   "goc": "tn02.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Mình phải đi tìm và hỏi bạn."
+  },
+  {
+   "id": "thamtu-ch02-t2-l5",
+   "goc": "tn02.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Để tớ nhìn kỹ nào. Cỏ bị giẫm rạp thành một vệt, đi lối này!"
+  },
+  {
+   "id": "thamtu-ch02-t2-l6",
+   "goc": "tn02.t2.l6",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lối đó dẫn ra sau hàng rào lưới đấy."
+  },
+  {
+   "id": "thamtu-ch02-t2-l7",
+   "goc": "tn02.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm nhẹ nhàng đi theo Bông."
+  },
+  {
+   "id": "thamtu-ch02-t2-c1",
+   "goc": "tn02.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Dấu giày to, in sâu lắm."
+  },
+  {
+   "id": "thamtu-ch02-t2-c2",
+   "goc": "tn02.t2.c2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch02-t2-c3",
+   "goc": "tn02.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình đi nhẹ nhàng thôi."
+  },
+  {
+   "id": "thamtu-ch02-t3-l1",
+   "goc": "tn02.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sau hàng rào, Bắp ngồi bó gối. Mặt Bắp đỏ bừng, hai tay nắm chặt."
+  },
+  {
+   "id": "thamtu-ch02-t3-l2",
+   "goc": "tn02.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên cạnh Bắp có một đám mây đỏ cam, phồng lên thật to."
+  },
+  {
+   "id": "thamtu-ch02-t3-l3",
+   "goc": "tn02.t3.l3",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Đó là Mây Giận! Ai đang giận, Mây Giận sẽ hiện ra."
+  },
+  {
+   "id": "thamtu-ch02-t3-l4",
+   "goc": "tn02.t3.l4",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Đừng lại gần tớ! Tớ đang bực lắm!"
+  },
+  {
+   "id": "thamtu-ch02-t3-l5",
+   "goc": "tn02.t3.l5",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Bắp ơi, cậu thấy thế nào? Cậu kể tớ nghe được không?"
+  },
+  {
+   "id": "thamtu-ch02-t3-l6",
+   "goc": "tn02.t3.l6",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ giận vì đội mình thua. Tớ chỉ muốn hét thật to!"
+  },
+  {
+   "id": "thamtu-ch02-t3-l7",
+   "goc": "tn02.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp vừa nói to, Mây Giận lại phồng thêm một chút."
+  },
+  {
+   "id": "thamtu-ch02-t3-c1",
+   "goc": "tn02.t3.c1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mây Giận đang phồng to!"
+  },
+  {
+   "id": "thamtu-ch02-t3-c2",
+   "goc": "tn02.t3.c2",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ đang bực lắm đó."
+  },
+  {
+   "id": "thamtu-ch02-t3-c3",
+   "goc": "tn02.t3.c3",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch02-t4-l1",
+   "goc": "tn02.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bắp ơi, lúc giận, người cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch02-t4-l2",
+   "goc": "tn02.t4.l2",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tim tớ đập nhanh. Người tớ căng cứng, tay cứ nắm chặt."
+  },
+  {
+   "id": "thamtu-ch02-t4-l3",
+   "goc": "tn02.t4.l3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đó là tín hiệu cơn giận đang tới đấy!"
+  },
+  {
+   "id": "thamtu-ch02-t4-l4",
+   "goc": "tn02.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình thử cùng nhau nhé: hít thật sâu, rồi đếm chậm đến mười."
+  },
+  {
+   "id": "thamtu-ch02-t4-l5",
+   "goc": "tn02.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm hít vào thật sâu, thở ra thật chậm. Một, hai, ba…"
+  },
+  {
+   "id": "thamtu-ch02-t4-l6",
+   "goc": "tn02.t4.l6",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "…tám, chín, mười. Ơ, tay tớ không nắm chặt nữa rồi."
+  },
+  {
+   "id": "thamtu-ch02-t4-l7",
+   "goc": "tn02.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Giận nhỏ dần, nhỏ dần, rồi tan thành mưa bụi lấp lánh."
+  },
+  {
+   "id": "thamtu-ch02-t4-c1",
+   "goc": "tn02.t4.c1",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mây nhỏ dần rồi kìa!"
+  },
+  {
+   "id": "thamtu-ch02-t4-c2",
+   "goc": "tn02.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hít vào… thở ra… thật chậm."
+  },
+  {
+   "id": "thamtu-ch02-t4-c3",
+   "goc": "tn02.t4.c3",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ thấy dễ chịu hơn rồi."
+  },
+  {
+   "id": "thamtu-ch02-t5-l1",
+   "goc": "tn02.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp nhặt chiếc mũ lên, phủi sạch, rồi đi tìm Tí."
+  },
+  {
+   "id": "thamtu-ch02-t5-l2",
+   "goc": "tn02.t5.l2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tí ơi, tớ xin lỗi vì đã hét. Tớ thấy giận khi đội mình thua."
+  },
+  {
+   "id": "thamtu-ch02-t5-l3",
+   "goc": "tn02.t5.l3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Không sao đâu Bắp. Mai mình cùng tập đánh bóng nhé!"
+  },
+  {
+   "id": "thamtu-ch02-t5-l4",
+   "goc": "tn02.t5.l4",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giận là bình thường. Quan trọng là mình làm gì lúc giận."
+  },
+  {
+   "id": "thamtu-ch02-t5-l5",
+   "goc": "tn02.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Hít sâu, đếm đến mười, rồi nói bằng lời. Giỏi lắm các thám tử nhí!"
+  },
+  {
+   "id": "thamtu-ch02-t5-l6",
+   "goc": "tn02.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Giận thì hít sâu, đếm đến mười."
+  },
+  {
+   "id": "thamtu-ch02-t5-l7",
+   "goc": "tn02.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía cổng nhà Én."
+  },
+  {
+   "id": "thamtu-ch02-q1-cauHoi",
+   "goc": "tn02.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khi giận, mình nên làm gì trước?"
+  },
+  {
+   "id": "thamtu-ch02-q1-khen",
+   "goc": "tn02.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hít sâu, đếm chậm là bình tĩnh lại."
+  },
+  {
+   "id": "thamtu-ch02-q1-goiY",
+   "goc": "tn02.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp đã làm gì cùng các bạn?"
+  },
+  {
+   "id": "thamtu-ch02-q1-lc1",
+   "goc": "tn02.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hít sâu, đếm đến 10"
+  },
+  {
+   "id": "thamtu-ch02-q1-lc2",
+   "goc": "tn02.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hét thật to"
+  },
+  {
+   "id": "thamtu-ch02-q1-lc3",
+   "goc": "tn02.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ném đồ xuống đất"
+  },
+  {
+   "id": "thamtu-ch02-q2-cauHoi",
+   "goc": "tn02.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hết giận rồi, mình nói thế nào?"
+  },
+  {
+   "id": "thamtu-ch02-q2-khen",
+   "goc": "tn02.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nói cảm xúc bằng lời."
+  },
+  {
+   "id": "thamtu-ch02-q2-goiY",
+   "goc": "tn02.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp nói gì với Tí?"
+  },
+  {
+   "id": "thamtu-ch02-q2-lc1",
+   "goc": "tn02.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tớ thấy giận khi…"
+  },
+  {
+   "id": "thamtu-ch02-q2-lc2",
+   "goc": "tn02.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Im lặng bỏ đi"
+  },
+  {
+   "id": "thamtu-ch02-q2-lc3",
+   "goc": "tn02.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đổ lỗi cho bạn"
+  },
+  {
+   "id": "thamtu-ch02-ket",
+   "goc": "tn02.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Cơn Giận!"
+  },
+  {
+   "id": "thamtu-ch02-t5-c1",
+   "goc": "tn02.t5.c1",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Mũ của tớ sạch rồi."
+  },
+  {
+   "id": "thamtu-ch02-t5-c2",
+   "goc": "tn02.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mai mình tập bóng nhé!"
+  },
+  {
+   "id": "thamtu-ch02-t5-c3",
+   "goc": "tn02.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giận là bình thường mà."
+  }
+ ]
+}

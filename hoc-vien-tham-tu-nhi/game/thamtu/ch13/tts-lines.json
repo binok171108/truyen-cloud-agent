@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch13",
+ "title": "Chương 13: Khi Bạn Bè Cãi Nhau",
+ "lines": [
+  {
+   "id": "thamtu-ch13-t1-l1",
+   "goc": "tn13.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng thứ Bảy, Cốm sang nhà Én chơi. Ở Phòng khách, Én và Khoai đang xếp một tháp khối thật cao."
+  },
+  {
+   "id": "thamtu-ch13-t1-l2",
+   "goc": "tn13.t1.l2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Thêm một khối nữa là tháp cao nhất nhà luôn!"
+  },
+  {
+   "id": "thamtu-ch13-t1-l3",
+   "goc": "tn13.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én đặt khối cuối cùng lên đỉnh. Tháp lắc lư… rồi đổ ụp xuống thảm."
+  },
+  {
+   "id": "thamtu-ch13-t1-l4",
+   "goc": "tn13.t1.l4",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tại Én đấy! Cậu xếp cao quá!"
+  },
+  {
+   "id": "thamtu-ch13-t1-l5",
+   "goc": "tn13.t1.l5",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Không phải! Tại Khoai chạm vào tháp!"
+  },
+  {
+   "id": "thamtu-ch13-t1-l6",
+   "goc": "tn13.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn quay lưng lại với nhau, mặt phụng phịu."
+  },
+  {
+   "id": "thamtu-ch13-t1-l7",
+   "goc": "tn13.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: vì sao tháp đổ, vì sao hai bạn giận nhau?"
+  },
+  {
+   "id": "thamtu-ch13-t1-c1",
+   "goc": "tn13.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối xếp đổ tung khắp thảm."
+  },
+  {
+   "id": "thamtu-ch13-t1-c2",
+   "goc": "tn13.t1.c2",
+   "scene": "s1",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Hừm! Tớ đang giận đấy."
+  },
+  {
+   "id": "thamtu-ch13-t1-c3",
+   "goc": "tn13.t1.c3",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ không cố ý mà…"
+  },
+  {
+   "id": "thamtu-ch13-t2-l1",
+   "goc": "tn13.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông chạy vào, tay cầm Sổ Manh Mối."
+  },
+  {
+   "id": "thamtu-ch13-t2-l2",
+   "goc": "tn13.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình nghe từng bạn một nhé. Bạn này nói xong, bạn kia mới nói."
+  },
+  {
+   "id": "thamtu-ch13-t2-l3",
+   "goc": "tn13.t2.l3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Én ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch13-t2-l4",
+   "goc": "tn13.t2.l4",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ buồn lắm. Tớ muốn tháp thật cao để khoe cả nhà."
+  },
+  {
+   "id": "thamtu-ch13-t2-l5",
+   "goc": "tn13.t2.l5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai định nói chen vào. Cốm khẽ giơ tay: chờ Én nói xong đã."
+  },
+  {
+   "id": "thamtu-ch13-t2-l6",
+   "goc": "tn13.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Én muốn tháp thật cao, đúng không?"
+  },
+  {
+   "id": "thamtu-ch13-t2-l7",
+   "goc": "tn13.t2.l7",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Đúng rồi. Cảm ơn cậu đã nghe tớ."
+  },
+  {
+   "id": "thamtu-ch13-t2-c1",
+   "goc": "tn13.t2.c1",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch13-t2-c2",
+   "goc": "tn13.t2.c2",
+   "scene": "s2",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ muốn tháp thật cao."
+  },
+  {
+   "id": "thamtu-ch13-t2-c3",
+   "goc": "tn13.t2.c3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối xếp nằm lộn xộn."
+  },
+  {
+   "id": "thamtu-ch13-t3-l1",
+   "goc": "tn13.t3.l1",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Khoai ơi, còn cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch13-t3-l2",
+   "goc": "tn13.t3.l2",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ cũng buồn. Tớ bảo đặt khối to ở dưới cho chắc, mà Én không nghe."
+  },
+  {
+   "id": "thamtu-ch13-t3-l3",
+   "goc": "tn13.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoai muốn tháp thật chắc, đúng không?"
+  },
+  {
+   "id": "thamtu-ch13-t3-l4",
+   "goc": "tn13.t3.l4",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Đúng! Tớ không cố ý làm đổ đâu."
+  },
+  {
+   "id": "thamtu-ch13-t3-l5",
+   "goc": "tn13.t3.l5",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Khối nằm dưới cùng là một khối bé xíu."
+  },
+  {
+   "id": "thamtu-ch13-t3-l6",
+   "goc": "tn13.t3.l6",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hai bạn tự nói với nhau đã."
+  },
+  {
+   "id": "thamtu-ch13-t3-l7",
+   "goc": "tn13.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nghe cả hai bạn mới biết chuyện đầy đủ!"
+  },
+  {
+   "id": "thamtu-ch13-t3-c1",
+   "goc": "tn13.t3.c1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch13-t3-c2",
+   "goc": "tn13.t3.c2",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ muốn tháp thật chắc."
+  },
+  {
+   "id": "thamtu-ch13-t3-c3",
+   "goc": "tn13.t3.c3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khối dưới cùng bé xíu."
+  },
+  {
+   "id": "thamtu-ch13-t4-l1",
+   "goc": "tn13.t4.l1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Vậy là Khoai đúng, tớ sai à? Thôi, tớ không chơi nữa!"
+  },
+  {
+   "id": "thamtu-ch13-t4-l2",
+   "goc": "tn13.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Én khoanh tay, quay mặt đi. Khoai cũng cúi mặt, im lặng."
+  },
+  {
+   "id": "thamtu-ch13-t4-l3",
+   "goc": "tn13.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không phải ai thắng ai thua đâu. Hai cậu đều muốn một cái tháp đẹp mà."
+  },
+  {
+   "id": "thamtu-ch13-t4-l4",
+   "goc": "tn13.t4.l4",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Én muốn tháp cao. Khoai muốn tháp chắc. Mình làm tháp vừa cao vừa chắc nhé?"
+  },
+  {
+   "id": "thamtu-ch13-t4-l5",
+   "goc": "tn13.t4.l5",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Ừ nhỉ… Khoai ơi, tớ xin lỗi vì đã không nghe cậu."
+  },
+  {
+   "id": "thamtu-ch13-t4-l6",
+   "goc": "tn13.t4.l6",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ cũng xin lỗi vì đã nói tại cậu."
+  },
+  {
+   "id": "thamtu-ch13-t4-l7",
+   "goc": "tn13.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hết giận rồi! Giờ mình cùng xếp lại nhé!"
+  },
+  {
+   "id": "thamtu-ch13-t4-c1",
+   "goc": "tn13.t4.c1",
+   "scene": "s4",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tớ xin lỗi cậu nhé."
+  },
+  {
+   "id": "thamtu-ch13-t4-c2",
+   "goc": "tn13.t4.c2",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Mình làm lành nhé!"
+  },
+  {
+   "id": "thamtu-ch13-t4-c3",
+   "goc": "tn13.t4.c3",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Vừa cao vừa chắc!"
+  },
+  {
+   "id": "thamtu-ch13-t5-l1",
+   "goc": "tn13.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai đặt những khối to ở dưới. Én xếp những khối nhỏ lên trên."
+  },
+  {
+   "id": "thamtu-ch13-t5-l2",
+   "goc": "tn13.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tháp mới cao gần bằng Én mà vẫn đứng thật vững."
+  },
+  {
+   "id": "thamtu-ch13-t5-l3",
+   "goc": "tn13.t5.l3",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Hai đứa cùng làm, tháp đẹp hơn hẳn!"
+  },
+  {
+   "id": "thamtu-ch13-t5-l4",
+   "goc": "tn13.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nghe từng bạn, hỏi bạn thấy thế nào, rồi cùng tìm cách. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch13-t5-l5",
+   "goc": "tn13.t5.l5",
+   "scene": "s5",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối: hai bạn đã làm lành."
+  },
+  {
+   "id": "thamtu-ch13-t5-l6",
+   "goc": "tn13.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Nghe cả hai bạn, rồi cùng tìm cách."
+  },
+  {
+   "id": "thamtu-ch13-t5-l7",
+   "goc": "tn13.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay khẽ về phía Phòng nhạc."
+  },
+  {
+   "id": "thamtu-ch13-q1-cauHoi",
+   "goc": "tn13.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cãi nhau, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch13-q1-khen",
+   "goc": "tn13.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nghe từng bạn một."
+  },
+  {
+   "id": "thamtu-ch13-q1-goiY",
+   "goc": "tn13.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch13-q1-lc1",
+   "goc": "tn13.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nghe từng bạn"
+  },
+  {
+   "id": "thamtu-ch13-q1-lc2",
+   "goc": "tn13.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bênh một bạn"
+  },
+  {
+   "id": "thamtu-ch13-q1-lc3",
+   "goc": "tn13.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ đi chỗ khác"
+  },
+  {
+   "id": "thamtu-ch13-q2-cauHoi",
+   "goc": "tn13.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn biết bạn buồn gì, con hỏi gì?"
+  },
+  {
+   "id": "thamtu-ch13-q2-khen",
+   "goc": "tn13.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hỏi bạn thấy thế nào."
+  },
+  {
+   "id": "thamtu-ch13-q2-goiY",
+   "goc": "tn13.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông hay hỏi gì?"
+  },
+  {
+   "id": "thamtu-ch13-q2-lc1",
+   "goc": "tn13.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch13-q2-lc2",
+   "goc": "tn13.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tại cậu đấy!"
+  },
+  {
+   "id": "thamtu-ch13-q2-lc3",
+   "goc": "tn13.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thôi kệ cậu"
+  },
+  {
+   "id": "thamtu-ch13-ket",
+   "goc": "tn13.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Tháp Khối!"
+  },
+  {
+   "id": "thamtu-ch13-t5-c1",
+   "goc": "tn13.t5.c1",
+   "scene": "s5",
+   "voice": "en",
+   "speaker": "Én",
+   "text": "Tháp này vững ghê!"
+  },
+  {
+   "id": "thamtu-ch13-t5-c2",
+   "goc": "tn13.t5.c2",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Khối to ở dưới nhé."
+  },
+  {
+   "id": "thamtu-ch13-t5-c3",
+   "goc": "tn13.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Làm lành vui ghê!"
+  }
+ ]
+}

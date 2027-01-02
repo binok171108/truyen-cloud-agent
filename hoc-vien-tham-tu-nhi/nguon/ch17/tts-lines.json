@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch17",
+ "title": "Chương 17: Lời Mời Rủ Rê Nguy Hiểm",
+ "lines": [
+  {
+   "id": "thamtu-ch17-t1-l1",
+   "goc": "tn17.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều Chủ nhật, Cốm, Tí và Bắp thả thuyền giấy ở Hồ sao ước."
+  },
+  {
+   "id": "thamtu-ch17-t1-l2",
+   "goc": "tn17.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba Cốm ngồi ở ghế đá gần đó, trông các con chơi."
+  },
+  {
+   "id": "thamtu-ch17-t1-l3",
+   "goc": "tn17.t1.l3",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Thuyền của tớ chạy nhanh nhất! Xem này!"
+  },
+  {
+   "id": "thamtu-ch17-t1-l4",
+   "goc": "tn17.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió thổi mạnh. Chiếc thuyền giấy trôi ra xa, giữa hồ."
+  },
+  {
+   "id": "thamtu-ch17-t1-l5",
+   "goc": "tn17.t1.l5",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Ơ! Thuyền của tớ! Mình lội ra lấy đi!"
+  },
+  {
+   "id": "thamtu-ch17-t1-l6",
+   "goc": "tn17.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: lội ra hồ lấy thuyền, có được không nhỉ?"
+  },
+  {
+   "id": "thamtu-ch17-t1-l7",
+   "goc": "tn17.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã! Để Kính Lúp soi xem nào."
+  },
+  {
+   "id": "thamtu-ch17-t1-c1",
+   "goc": "tn17.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thuyền giấy nhấp nhô."
+  },
+  {
+   "id": "thamtu-ch17-t1-c2",
+   "goc": "tn17.t1.c2",
+   "scene": "s1",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Thuyền tớ nhanh nhất!"
+  },
+  {
+   "id": "thamtu-ch17-t1-c3",
+   "goc": "tn17.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã, soi trước nhé!"
+  },
+  {
+   "id": "thamtu-ch17-t2-l1",
+   "goc": "tn17.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi mặt hồ rồi: nước xanh đục, không nhìn thấy đáy."
+  },
+  {
+   "id": "thamtu-ch17-t2-l2",
+   "goc": "tn17.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Không thấy đáy thì không biết chỗ nào nông, chỗ nào sâu đâu!"
+  },
+  {
+   "id": "thamtu-ch17-t2-l3",
+   "goc": "tn17.t2.l3",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bên bờ có một tấm biển: hình người bơi bị gạch chéo."
+  },
+  {
+   "id": "thamtu-ch17-t2-l4",
+   "goc": "tn17.t2.l4",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tấm biển nói ở đây không được bơi!"
+  },
+  {
+   "id": "thamtu-ch17-t2-l5",
+   "goc": "tn17.t2.l5",
+   "scene": "s2",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Chỉ lội đến đầu gối thôi mà. Các cậu đi cùng tớ nhé!"
+  },
+  {
+   "id": "thamtu-ch17-t2-l6",
+   "goc": "tn17.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không! Tớ không xuống hồ khi không có người lớn."
+  },
+  {
+   "id": "thamtu-ch17-t2-l7",
+   "goc": "tn17.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nói không thật rõ ràng, thế là giỏi!"
+  },
+  {
+   "id": "thamtu-ch17-t2-c1",
+   "goc": "tn17.t2.c1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biển: không được bơi."
+  },
+  {
+   "id": "thamtu-ch17-t2-c2",
+   "goc": "tn17.t2.c2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Không thấy đáy hồ!"
+  },
+  {
+   "id": "thamtu-ch17-t2-c3",
+   "goc": "tn17.t2.c3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không xuống hồ một mình."
+  },
+  {
+   "id": "thamtu-ch17-t3-l1",
+   "goc": "tn17.t3.l1",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cậu nhát thế! Tí, cậu đi với tớ chứ?"
+  },
+  {
+   "id": "thamtu-ch17-t3-l2",
+   "goc": "tn17.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ… tớ cũng sợ. Nhưng tớ không muốn bị gọi là nhát."
+  },
+  {
+   "id": "thamtu-ch17-t3-l3",
+   "goc": "tn17.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nói không với chỗ nguy hiểm là dũng cảm đấy, Tí."
+  },
+  {
+   "id": "thamtu-ch17-t3-l4",
+   "goc": "tn17.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ừ! Tớ cũng không xuống. Mình đứng xa mép nước nhé."
+  },
+  {
+   "id": "thamtu-ch17-t3-l5",
+   "goc": "tn17.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm và Tí lùi lại, đứng trên bãi cỏ, xa mép hồ."
+  },
+  {
+   "id": "thamtu-ch17-t3-l6",
+   "goc": "tn17.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bắp ơi, để tớ gọi Ba tớ. Ba sẽ giúp mình."
+  },
+  {
+   "id": "thamtu-ch17-t3-l7",
+   "goc": "tn17.t3.l7",
+   "scene": "s3",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Nhưng thuyền trôi xa mất rồi…"
+  },
+  {
+   "id": "thamtu-ch17-t3-c1",
+   "goc": "tn17.t3.c1",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ cũng không xuống!"
+  },
+  {
+   "id": "thamtu-ch17-t3-c2",
+   "goc": "tn17.t3.c2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nói không là dũng cảm."
+  },
+  {
+   "id": "thamtu-ch17-t3-c3",
+   "goc": "tn17.t3.c3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thuyền trôi xa rồi."
+  },
+  {
+   "id": "thamtu-ch17-t4-l1",
+   "goc": "tn17.t4.l1",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Thôi, tớ tự lội ra một mình!"
+  },
+  {
+   "id": "thamtu-ch17-t4-l2",
+   "goc": "tn17.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đừng, Bắp! Không bao giờ xuống nước một mình."
+  },
+  {
+   "id": "thamtu-ch17-t4-l3",
+   "goc": "tn17.t4.l3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ chạy đi gọi Ba Cốm ngay!"
+  },
+  {
+   "id": "thamtu-ch17-t4-l4",
+   "goc": "tn17.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí chạy tới ghế đá. Ba Cốm đứng dậy, đi nhanh ra bờ hồ."
+  },
+  {
+   "id": "thamtu-ch17-t4-l5",
+   "goc": "tn17.t4.l5",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bắp ơi, đứng yên trên bờ nhé! Bác đến rồi đây."
+  },
+  {
+   "id": "thamtu-ch17-t4-l6",
+   "goc": "tn17.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bắp dừng lại ngay trên bãi cỏ, rồi thở phào."
+  },
+  {
+   "id": "thamtu-ch17-t4-l7",
+   "goc": "tn17.t4.l7",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Thuyền giấy mất thì gấp cái mới. Các con thì không gì thay được."
+  },
+  {
+   "id": "thamtu-ch17-t4-c1",
+   "goc": "tn17.t4.c1",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đứng yên trên bờ nhé!"
+  },
+  {
+   "id": "thamtu-ch17-t4-c2",
+   "goc": "tn17.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không xuống nước một mình."
+  },
+  {
+   "id": "thamtu-ch17-t4-c3",
+   "goc": "tn17.t4.c3",
+   "scene": "s4",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Tớ đứng lại rồi."
+  },
+  {
+   "id": "thamtu-ch17-t5-l1",
+   "goc": "tn17.t5.l1",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cháu xin lỗi ạ. Cháu không rủ các bạn xuống hồ nữa."
+  },
+  {
+   "id": "thamtu-ch17-t5-l2",
+   "goc": "tn17.t5.l2",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Các con giỏi lắm vì đã nói không và gọi người lớn."
+  },
+  {
+   "id": "thamtu-ch17-t5-l3",
+   "goc": "tn17.t5.l3",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Muốn chơi nước, phải có người lớn đứng sát bên. Hè này, các con nhờ ba mẹ cho đi học bơi nhé."
+  },
+  {
+   "id": "thamtu-ch17-t5-l4",
+   "goc": "tn17.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn ngồi trên cỏ, cùng Ba gấp ba chiếc thuyền giấy mới."
+  },
+  {
+   "id": "thamtu-ch17-t5-l5",
+   "goc": "tn17.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Không có người lớn trông thì không xuống nước. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch17-t5-l6",
+   "goc": "tn17.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Chỉ chơi gần nước khi có người lớn trông."
+  },
+  {
+   "id": "thamtu-ch17-t5-l7",
+   "goc": "tn17.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Đảo Khởi Đầu."
+  },
+  {
+   "id": "thamtu-ch17-q1-cauHoi",
+   "goc": "tn17.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bạn rủ lội ra hồ, con nói gì?"
+  },
+  {
+   "id": "thamtu-ch17-q1-khen",
+   "goc": "tn17.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Nói không thật rõ."
+  },
+  {
+   "id": "thamtu-ch17-q1-goiY",
+   "goc": "tn17.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã nói gì?"
+  },
+  {
+   "id": "thamtu-ch17-q1-lc1",
+   "goc": "tn17.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không, tớ không xuống"
+  },
+  {
+   "id": "thamtu-ch17-q1-lc2",
+   "goc": "tn17.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ừ, đi thôi"
+  },
+  {
+   "id": "thamtu-ch17-q1-lc3",
+   "goc": "tn17.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lội một chút"
+  },
+  {
+   "id": "thamtu-ch17-q2-cauHoi",
+   "goc": "tn17.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Muốn chơi gần nước, cần có ai?"
+  },
+  {
+   "id": "thamtu-ch17-q2-khen",
+   "goc": "tn17.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Có người lớn trông mới chơi."
+  },
+  {
+   "id": "thamtu-ch17-q2-goiY",
+   "goc": "tn17.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba Cốm dặn gì?"
+  },
+  {
+   "id": "thamtu-ch17-q2-lc1",
+   "goc": "tn17.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lớn trông"
+  },
+  {
+   "id": "thamtu-ch17-q2-lc2",
+   "goc": "tn17.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một bạn nhỏ"
+  },
+  {
+   "id": "thamtu-ch17-q2-lc3",
+   "goc": "tn17.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần ai"
+  },
+  {
+   "id": "thamtu-ch17-ket",
+   "goc": "tn17.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Thuyền Giấy!"
+  },
+  {
+   "id": "thamtu-ch17-t5-c1",
+   "goc": "tn17.t5.c1",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Có người lớn mới chơi nước."
+  },
+  {
+   "id": "thamtu-ch17-t5-c2",
+   "goc": "tn17.t5.c2",
+   "scene": "s5",
+   "voice": "bap",
+   "speaker": "Bắp",
+   "text": "Cháu xin lỗi ạ."
+  },
+  {
+   "id": "thamtu-ch17-t5-c3",
+   "goc": "tn17.t5.c3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thuyền giấy mới đây!"
+  }
+ ]
+}

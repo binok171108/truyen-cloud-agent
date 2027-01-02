@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch25",
+ "title": "Chương 25: An Toàn Giao Thông Cổng Trường",
+ "lines": [
+  {
+   "id": "thamtu-ch25-t1-l1",
+   "goc": "tn25.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng thứ Hai, Ba dắt Cốm, Mây và Tí đi học trên vỉa hè Phố Đảo Đồng Hồ."
+  },
+  {
+   "id": "thamtu-ch25-t1-l2",
+   "goc": "tn25.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cổng trường ở ngay bên kia đường. Xe cộ chạy qua lại."
+  },
+  {
+   "id": "thamtu-ch25-t1-l3",
+   "goc": "tn25.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cổng trường kia rồi! Tớ chạy thẳng qua đây cho nhanh!"
+  },
+  {
+   "id": "thamtu-ch25-t1-l4",
+   "goc": "tn25.t1.l4",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Tí, cháu đứng lại trên vỉa hè chờ cả nhóm nhé."
+  },
+  {
+   "id": "thamtu-ch25-t1-l5",
+   "goc": "tn25.t1.l5",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Đường đông xe lắm, Tí ơi."
+  },
+  {
+   "id": "thamtu-ch25-t1-l6",
+   "goc": "tn25.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đi qua đường ở chỗ nào mới an toàn nhỉ?"
+  },
+  {
+   "id": "thamtu-ch25-t1-l7",
+   "goc": "tn25.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: lối qua đường an toàn ở đâu?"
+  },
+  {
+   "id": "thamtu-ch25-t1-c1",
+   "goc": "tn25.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đèn hình người kìa!"
+  },
+  {
+   "id": "thamtu-ch25-t1-c2",
+   "goc": "tn25.t1.c2",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Sắp muộn rồi!"
+  },
+  {
+   "id": "thamtu-ch25-t1-c3",
+   "goc": "tn25.t1.c3",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đứng trên vỉa hè nhé."
+  },
+  {
+   "id": "thamtu-ch25-t2-l1",
+   "goc": "tn25.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Phía trước có những vạch trắng kẻ ngang đường."
+  },
+  {
+   "id": "thamtu-ch25-t2-l2",
+   "goc": "tn25.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Hỏi Ba Cốm xem nào."
+  },
+  {
+   "id": "thamtu-ch25-t2-l3",
+   "goc": "tn25.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba ơi, vạch trắng kia để làm gì ạ?"
+  },
+  {
+   "id": "thamtu-ch25-t2-l4",
+   "goc": "tn25.t2.l4",
+   "scene": "s2",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đó là vạch sang đường. Người đi bộ qua đường ở chỗ có vạch trắng hoặc có đèn, con ạ."
+  },
+  {
+   "id": "thamtu-ch25-t2-l5",
+   "goc": "tn25.t2.l5",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cột đèn kia có hình người nhỏ nữa kìa!"
+  },
+  {
+   "id": "thamtu-ch25-t2-l6",
+   "goc": "tn25.t2.l6",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy mình đi thêm mấy bước tới vạch trắng nhé."
+  },
+  {
+   "id": "thamtu-ch25-t2-l7",
+   "goc": "tn25.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lối qua đường an toàn ở đây rồi!"
+  },
+  {
+   "id": "thamtu-ch25-t2-c1",
+   "goc": "tn25.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Vạch trắng kẻ ngang đường!"
+  },
+  {
+   "id": "thamtu-ch25-t2-c2",
+   "goc": "tn25.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Có hình người nhỏ!"
+  },
+  {
+   "id": "thamtu-ch25-t2-c3",
+   "goc": "tn25.t2.c3",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ đi tới vạch trắng."
+  },
+  {
+   "id": "thamtu-ch25-t3-l1",
+   "goc": "tn25.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm tới chỗ vạch trắng. Đèn hình người đang sáng màu đỏ."
+  },
+  {
+   "id": "thamtu-ch25-t3-l2",
+   "goc": "tn25.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đèn đỏ rồi. Sao mình phải đứng chờ ạ, bác?"
+  },
+  {
+   "id": "thamtu-ch25-t3-l3",
+   "goc": "tn25.t3.l3",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đèn đỏ là chưa được đi. Đèn xanh mới được đi, cháu ạ."
+  },
+  {
+   "id": "thamtu-ch25-t3-l4",
+   "goc": "tn25.t3.l4",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Qua đường thì các cháu nắm tay bác nhé."
+  },
+  {
+   "id": "thamtu-ch25-t3-l5",
+   "goc": "tn25.t3.l5",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cháu nắm tay bác rồi ạ!"
+  },
+  {
+   "id": "thamtu-ch25-t3-l6",
+   "goc": "tn25.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con nắm tay bên này ạ."
+  },
+  {
+   "id": "thamtu-ch25-t3-l7",
+   "goc": "tn25.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình đứng trên vỉa hè, chờ đèn xanh."
+  },
+  {
+   "id": "thamtu-ch25-t3-c1",
+   "goc": "tn25.t3.c1",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đèn đỏ: đứng chờ."
+  },
+  {
+   "id": "thamtu-ch25-t3-c2",
+   "goc": "tn25.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nắm tay bác nào!"
+  },
+  {
+   "id": "thamtu-ch25-t3-c3",
+   "goc": "tn25.t3.c3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con chờ đèn xanh."
+  },
+  {
+   "id": "thamtu-ch25-t4-l1",
+   "goc": "tn25.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trống trường vang lên: tùng, tùng, tùng."
+  },
+  {
+   "id": "thamtu-ch25-t4-l2",
+   "goc": "tn25.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Muộn mất rồi! Đèn vẫn đỏ, mình chạy nhanh qua thôi!"
+  },
+  {
+   "id": "thamtu-ch25-t4-l3",
+   "goc": "tn25.t4.l3",
+   "scene": "s4",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tí ơi, nắm tay tớ. Mình chờ đèn xanh đã."
+  },
+  {
+   "id": "thamtu-ch25-t4-l4",
+   "goc": "tn25.t4.l4",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Muộn một chút, bác sẽ nói với cô giáo. Đi an toàn mới là quan trọng nhất."
+  },
+  {
+   "id": "thamtu-ch25-t4-l5",
+   "goc": "tn25.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí thở ra một hơi, rồi đứng yên chờ."
+  },
+  {
+   "id": "thamtu-ch25-t4-l6",
+   "goc": "tn25.t4.l6",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối đây: đèn đỏ thì đứng chờ, dù đang vội!"
+  },
+  {
+   "id": "thamtu-ch25-t4-l7",
+   "goc": "tn25.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vội mấy cũng không chạy qua đường."
+  },
+  {
+   "id": "thamtu-ch25-t4-c1",
+   "goc": "tn25.t4.c1",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Đèn đỏ thì đứng chờ!"
+  },
+  {
+   "id": "thamtu-ch25-t4-c2",
+   "goc": "tn25.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ chờ mà."
+  },
+  {
+   "id": "thamtu-ch25-t4-c3",
+   "goc": "tn25.t4.c3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "An toàn là trước hết."
+  },
+  {
+   "id": "thamtu-ch25-t5-l1",
+   "goc": "tn25.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn hình người chuyển sang màu xanh."
+  },
+  {
+   "id": "thamtu-ch25-t5-l2",
+   "goc": "tn25.t5.l2",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Các cháu nhìn bên trái, nhìn bên phải xem có xe đang tới không nhé."
+  },
+  {
+   "id": "thamtu-ch25-t5-l3",
+   "goc": "tn25.t5.l3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm nắm tay Ba, đi trên vạch trắng sang bên kia đường."
+  },
+  {
+   "id": "thamtu-ch25-t5-l4",
+   "goc": "tn25.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Vạch trắng, đèn xanh, nhìn hai bên, nắm tay người lớn. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch25-t5-l5",
+   "goc": "tn25.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Qua đường ở vạch trắng, nắm tay người lớn."
+  },
+  {
+   "id": "thamtu-ch25-t5-l6",
+   "goc": "tn25.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, lấp lánh."
+  },
+  {
+   "id": "thamtu-ch25-t5-l7",
+   "goc": "tn25.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi trang sổ bay về phía Đảo Ngon Miệng."
+  },
+  {
+   "id": "thamtu-ch25-q1-cauHoi",
+   "goc": "tn25.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Qua đường ở chỗ nào?"
+  },
+  {
+   "id": "thamtu-ch25-q1-khen",
+   "goc": "tn25.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Qua đường ở vạch trắng."
+  },
+  {
+   "id": "thamtu-ch25-q1-goiY",
+   "goc": "tn25.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kính Lúp soi thấy gì?"
+  },
+  {
+   "id": "thamtu-ch25-q1-lc1",
+   "goc": "tn25.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ có vạch trắng"
+  },
+  {
+   "id": "thamtu-ch25-q1-lc2",
+   "goc": "tn25.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chỗ nào cũng được"
+  },
+  {
+   "id": "thamtu-ch25-q1-lc3",
+   "goc": "tn25.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giữa hai xe"
+  },
+  {
+   "id": "thamtu-ch25-q2-cauHoi",
+   "goc": "tn25.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn hình người màu đỏ, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch25-q2-khen",
+   "goc": "tn25.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đèn đỏ thì đứng chờ."
+  },
+  {
+   "id": "thamtu-ch25-q2-goiY",
+   "goc": "tn25.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí chờ đến khi nào?"
+  },
+  {
+   "id": "thamtu-ch25-q2-lc1",
+   "goc": "tn25.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng chờ"
+  },
+  {
+   "id": "thamtu-ch25-q2-lc2",
+   "goc": "tn25.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy nhanh qua"
+  },
+  {
+   "id": "thamtu-ch25-q2-lc3",
+   "goc": "tn25.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhảy qua vạch"
+  },
+  {
+   "id": "thamtu-ch25-ket",
+   "goc": "tn25.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Lối Qua Đường!"
+  },
+  {
+   "id": "thamtu-ch25-t5-c1",
+   "goc": "tn25.t5.c1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đèn xanh rồi!"
+  },
+  {
+   "id": "thamtu-ch25-t5-c2",
+   "goc": "tn25.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nhìn hai bên đã!"
+  },
+  {
+   "id": "thamtu-ch25-t5-c3",
+   "goc": "tn25.t5.c3",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tới cổng trường rồi!"
+  }
+ ]
+}

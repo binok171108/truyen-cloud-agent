@@ -1,0 +1,526 @@
+{
+ "chapter": "thamtu-ch06",
+ "title": "Chương 6: Chiếc Bút Mất Tích",
+ "lines": [
+  {
+   "id": "thamtu-ch06-t1-l1",
+   "goc": "tn06.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giờ ra chơi ở góc sân trường, Nhím lục tung cặp sách."
+  },
+  {
+   "id": "thamtu-ch06-t1-l2",
+   "goc": "tn06.t1.l2",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Bút sao xanh của tớ mất rồi! Bút mới mua hôm qua đấy!"
+  },
+  {
+   "id": "thamtu-ch06-t1-l3",
+   "goc": "tn06.t1.l3",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hôm qua Tí khen bút đẹp. Chắc Tí lấy rồi!"
+  },
+  {
+   "id": "thamtu-ch06-t1-l4",
+   "goc": "tn06.t1.l4",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ không lấy! Tớ chỉ khen thôi mà…"
+  },
+  {
+   "id": "thamtu-ch06-t1-l5",
+   "goc": "tn06.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí cúi đầu, mắt đỏ hoe."
+  },
+  {
+   "id": "thamtu-ch06-t1-l6",
+   "goc": "tn06.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã, Nhím! Chưa có bằng chứng thì chưa nói bạn lấy được."
+  },
+  {
+   "id": "thamtu-ch06-t1-l7",
+   "goc": "tn06.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án Chiếc Bút! Mình cùng tìm nhé!"
+  },
+  {
+   "id": "thamtu-ch06-t1-c1",
+   "goc": "tn06.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hộp bút của tớ trống trơn!"
+  },
+  {
+   "id": "thamtu-ch06-t1-c2",
+   "goc": "tn06.t1.c2",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Áo khoác ai treo đó nhỉ?"
+  },
+  {
+   "id": "thamtu-ch06-t1-c3",
+   "goc": "tn06.t1.c3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ không lấy thật mà."
+  },
+  {
+   "id": "thamtu-ch06-t2-l1",
+   "goc": "tn06.t2.l1",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Lúc nãy, Nhím ngồi vẽ ở ghế đá góc sân này đấy."
+  },
+  {
+   "id": "thamtu-ch06-t2-l2",
+   "goc": "tn06.t2.l2",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ thấy một tờ tranh vẽ dở. Ngôi sao trong tranh tô màu xanh."
+  },
+  {
+   "id": "thamtu-ch06-t2-l3",
+   "goc": "tn06.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Để tớ soi! Nét bút còn mới, màu xanh giống hệt bút sao."
+  },
+  {
+   "id": "thamtu-ch06-t2-l4",
+   "goc": "tn06.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Bút từng ở đây, nhưng giờ ở đâu?"
+  },
+  {
+   "id": "thamtu-ch06-t2-l5",
+   "goc": "tn06.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ ghi vào Sổ Manh Mối: Nhím vẽ ở ghế đá, bằng bút xanh."
+  },
+  {
+   "id": "thamtu-ch06-t2-l6",
+   "goc": "tn06.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy mình tìm quanh chỗ Nhím ngồi vẽ trước đã."
+  },
+  {
+   "id": "thamtu-ch06-t2-l7",
+   "goc": "tn06.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tìm từ từ, từng chỗ một nha!"
+  },
+  {
+   "id": "thamtu-ch06-t2-c1",
+   "goc": "tn06.t2.c1",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Ngôi sao tô màu xanh."
+  },
+  {
+   "id": "thamtu-ch06-t2-c2",
+   "goc": "tn06.t2.c2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch06-t2-c3",
+   "goc": "tn06.t2.c3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Mình cùng tìm nhé!"
+  },
+  {
+   "id": "thamtu-ch06-t3-l1",
+   "goc": "tn06.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím vội vàng lật tung mọi thứ. Sách vở rơi lung tung khắp ghế."
+  },
+  {
+   "id": "thamtu-ch06-t3-l2",
+   "goc": "tn06.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhím ơi, tìm vội càng khó thấy. Mình tìm bình tĩnh, từng chỗ một nhé."
+  },
+  {
+   "id": "thamtu-ch06-t3-l3",
+   "goc": "tn06.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm tìm dưới ghế, trong bồn cây, rồi từng ngăn cặp. Vẫn chưa thấy bút."
+  },
+  {
+   "id": "thamtu-ch06-t3-l4",
+   "goc": "tn06.t3.l4",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Không thấy đâu cả! Chắc chắn Tí giấu rồi!"
+  },
+  {
+   "id": "thamtu-ch06-t3-l5",
+   "goc": "tn06.t3.l5",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Nhím ơi, lúc vẽ xong, cậu làm gì tiếp?"
+  },
+  {
+   "id": "thamtu-ch06-t3-l6",
+   "goc": "tn06.t3.l6",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ… tớ vội chạy đi đá bóng. Tớ không nhớ nữa."
+  },
+  {
+   "id": "thamtu-ch06-t3-l7",
+   "goc": "tn06.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thêm một manh mối mới rồi!"
+  },
+  {
+   "id": "thamtu-ch06-t3-c1",
+   "goc": "tn06.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tìm từng ngăn một."
+  },
+  {
+   "id": "thamtu-ch06-t3-c2",
+   "goc": "tn06.t3.c2",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Áo khoác của Nhím đây."
+  },
+  {
+   "id": "thamtu-ch06-t3-c3",
+   "goc": "tn06.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bình tĩnh là tìm thấy!"
+  },
+  {
+   "id": "thamtu-ch06-t4-l1",
+   "goc": "tn06.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ngồi một mình ở góc sân, buồn thiu."
+  },
+  {
+   "id": "thamtu-ch06-t4-l2",
+   "goc": "tn06.t4.l2",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tí ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch06-t4-l3",
+   "goc": "tn06.t4.l3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ buồn lắm. Tớ không lấy mà bạn cứ nói tớ lấy."
+  },
+  {
+   "id": "thamtu-ch06-t4-l4",
+   "goc": "tn06.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tí ơi, mình cùng tìm sự thật nhé. Đừng buồn quá."
+  },
+  {
+   "id": "thamtu-ch06-t4-l5",
+   "goc": "tn06.t4.l5",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi thấy rồi! Túi áo khoác treo ở ghế có một chấm mực xanh."
+  },
+  {
+   "id": "thamtu-ch06-t4-l6",
+   "goc": "tn06.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bông nhìn kỹ. Từ túi áo khoác của Nhím, thò ra một đầu bút có ngôi sao xanh!"
+  },
+  {
+   "id": "thamtu-ch06-t4-l7",
+   "goc": "tn06.t4.l7",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tìm thấy rồi! Có lẽ Nhím cất bút vào túi áo lúc vội chạy đi."
+  },
+  {
+   "id": "thamtu-ch06-t4-c2",
+   "goc": "tn06.t4.c2",
+   "scene": "s4",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn kỹ là thấy manh mối."
+  },
+  {
+   "id": "thamtu-ch06-t4-c3",
+   "goc": "tn06.t4.c3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cảm ơn các cậu nhé."
+  },
+  {
+   "id": "thamtu-ch06-t4-c1",
+   "goc": "tn06.t4.c1",
+   "scene": "s4",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Đầu bút ngôi sao xanh!"
+  },
+  {
+   "id": "thamtu-ch06-t5-l1",
+   "goc": "tn06.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vào lớp, các bạn đưa Nhím xem túi áo khoác."
+  },
+  {
+   "id": "thamtu-ch06-t5-l2",
+   "goc": "tn06.t5.l2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đúng rồi! Lúc vội chạy đi đá bóng, tớ nhét bút vào túi áo."
+  },
+  {
+   "id": "thamtu-ch06-t5-l3",
+   "goc": "tn06.t5.l3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tí ơi, tớ xin lỗi. Tớ nói cậu lấy bút khi chưa có bằng chứng."
+  },
+  {
+   "id": "thamtu-ch06-t5-l4",
+   "goc": "tn06.t5.l4",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Không sao đâu. Lần sau cậu hỏi tớ trước nhé!"
+  },
+  {
+   "id": "thamtu-ch06-t5-l5",
+   "goc": "tn06.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dùng xong, mình cất bút vào hộp bút. Đồ có chỗ, tìm là thấy ngay."
+  },
+  {
+   "id": "thamtu-ch06-t5-l6",
+   "goc": "tn06.t5.l6",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Từ giờ, vẽ xong tớ cất bút vào hộp liền!"
+  },
+  {
+   "id": "thamtu-ch06-t5-l7",
+   "goc": "tn06.t5.l7",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn kỹ, hỏi han, tìm bình tĩnh. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch06-t5-l8",
+   "goc": "tn06.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Cất đồ đúng chỗ. Chưa chắc thì chưa trách bạn."
+  },
+  {
+   "id": "thamtu-ch06-t5-l9",
+   "goc": "tn06.t5.l9",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía nhà Én."
+  },
+  {
+   "id": "thamtu-ch06-q1-cauHoi",
+   "goc": "tn06.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chưa có bằng chứng, mình nên làm gì?"
+  },
+  {
+   "id": "thamtu-ch06-q1-khen",
+   "goc": "tn06.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chưa chắc thì chưa trách bạn."
+  },
+  {
+   "id": "thamtu-ch06-q1-goiY",
+   "goc": "tn06.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nói gì với Nhím?"
+  },
+  {
+   "id": "thamtu-ch06-q1-lc1",
+   "goc": "tn06.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi và tìm thêm"
+  },
+  {
+   "id": "thamtu-ch06-q1-lc2",
+   "goc": "tn06.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đổ lỗi cho bạn"
+  },
+  {
+   "id": "thamtu-ch06-q1-lc3",
+   "goc": "tn06.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mắng bạn ngay"
+  },
+  {
+   "id": "thamtu-ch06-q2-cauHoi",
+   "goc": "tn06.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dùng bút xong, con cất ở đâu?"
+  },
+  {
+   "id": "thamtu-ch06-q2-khen",
+   "goc": "tn06.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đồ có chỗ, tìm là thấy."
+  },
+  {
+   "id": "thamtu-ch06-q2-goiY",
+   "goc": "tn06.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím hứa cất bút vào đâu?"
+  },
+  {
+   "id": "thamtu-ch06-q2-lc1",
+   "goc": "tn06.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vào hộp bút"
+  },
+  {
+   "id": "thamtu-ch06-q2-lc2",
+   "goc": "tn06.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong túi áo"
+  },
+  {
+   "id": "thamtu-ch06-q2-lc3",
+   "goc": "tn06.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ trên ghế"
+  },
+  {
+   "id": "thamtu-ch06-ket",
+   "goc": "tn06.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Chiếc Bút!"
+  },
+  {
+   "id": "thamtu-ch06-t5-c2",
+   "goc": "tn06.t5.c2",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn kỹ, hỏi han, bình tĩnh!"
+  },
+  {
+   "id": "thamtu-ch06-t5-c3",
+   "goc": "tn06.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chưa chắc thì chưa trách bạn!"
+  },
+  {
+   "id": "thamtu-ch06-t5-c1",
+   "goc": "tn06.t5.c1",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Bút sao nằm trong hộp rồi!"
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch16",
+ "title": "Chương 16: Khói Bốc Lên Từ Bếp",
+ "lines": [
+  {
+   "id": "thamtu-ch16-t1-l1",
+   "goc": "tn16.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trưa thứ Bảy, Cốm và Tí đến Quán mì Bác Tanaka."
+  },
+  {
+   "id": "thamtu-ch16-t1-l2",
+   "goc": "tn16.t1.l2",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Chào hai cháu! Ngồi bàn này nhé, bác nấu mì ngay."
+  },
+  {
+   "id": "thamtu-ch16-t1-l3",
+   "goc": "tn16.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn ngồi ở bàn xa bếp. Bác Tanaka đặt chảo lên bếp."
+  },
+  {
+   "id": "thamtu-ch16-t1-l4",
+   "goc": "tn16.t1.l4",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mì của Bác Tanaka thơm nhất phố!"
+  },
+  {
+   "id": "thamtu-ch16-t1-l5",
+   "goc": "tn16.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng một làn khói xám bốc lên từ chiếc chảo."
+  },
+  {
+   "id": "thamtu-ch16-t1-l6",
+   "goc": "tn16.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: khói ở đâu ra? Mình phải làm gì?"
+  },
+  {
+   "id": "thamtu-ch16-t1-l7",
+   "goc": "tn16.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bác Tanaka ơi! Chảo bốc khói rồi ạ!"
+  },
+  {
+   "id": "thamtu-ch16-t1-c2",
+   "goc": "tn16.t1.c2",
+   "scene": "s1",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Mì sắp chín rồi đây!"
+  },
+  {
+   "id": "thamtu-ch16-t1-c1",
+   "goc": "tn16.t1.c1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khói xám bốc lên từ chảo."
+  },
+  {
+   "id": "thamtu-ch16-t1-c3",
+   "goc": "tn16.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Thấy khói, báo người lớn!"
+  },
+  {
+   "id": "thamtu-ch16-t2-l1",
+   "goc": "tn16.t2.l1",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cảm ơn cháu đã báo ngay! Hai cháu ra ngoài với bác nào."
+  },
+  {
+   "id": "thamtu-ch16-t2-l2",
+   "goc": "tn16.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Để tớ lấy cốc nước dập khói giúp bác!"
+  },
+  {
+   "id": "thamtu-ch16-t2-l3",
+   "goc": "tn16.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không đâu, Tí. Khói, lửa là việc của người lớn. Mình không tự dập."
+  },
+  {
+   "id": "thamtu-ch16-t2-l4",
+   "goc": "tn16.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi: khói bay lên cao, lan ra khắp quán. Mình ra ngoài thôi!"
+  },
+  {
+   "id": "thamtu-ch16-t2-l5",
+   "goc": "tn16.t2.l5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn cúi thấp người, lấy tay che mũi miệng, đi nhanh ra cửa."
+  },
+  {
+   "id": "thamtu-ch16-t2-l6",
+   "goc": "tn16.t2.l6",
+   "scene": "s2",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Đi theo bác, ra vỉa hè nào!"
+  },
+  {
+   "id": "thamtu-ch16-t2-l7",
+   "goc": "tn16.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ra ngoài trước đã, chuyện khác tính sau!"
+  },
+  {
+   "id": "thamtu-ch16-t2-c1",
+   "goc": "tn16.t2.c1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khói lan ra khắp quán."
+  },
+  {
+   "id": "thamtu-ch16-t2-c2",
+   "goc": "tn16.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình không tự dập."
+  },
+  {
+   "id": "thamtu-ch16-t2-c3",
+   "goc": "tn16.t2.c3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Ra ngoài thôi!"
+  },
+  {
+   "id": "thamtu-ch16-t3-l1",
+   "goc": "tn16.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bác cháu ra tới vỉa hè, đứng xa cửa quán."
+  },
+  {
+   "id": "thamtu-ch16-t3-l2",
+   "goc": "tn16.t3.l2",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Các cháu đứng yên ở đây nhé. Bác gọi 114 báo cứu hoả."
+  },
+  {
+   "id": "thamtu-ch16-t3-l3",
+   "goc": "tn16.t3.l3",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Tanaka gọi 114, nói rõ tên quán và địa chỉ."
+  },
+  {
+   "id": "thamtu-ch16-t3-l4",
+   "goc": "tn16.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Số 114 là số gọi cứu hoả. Người lớn sẽ gọi nhé!"
+  },
+  {
+   "id": "thamtu-ch16-t3-l5",
+   "goc": "tn16.t3.l5",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi thấy khói còn bay ra cửa. Mình cứ đứng ngoài này nhé!"
+  },
+  {
+   "id": "thamtu-ch16-t3-l6",
+   "goc": "tn16.t3.l6",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tí ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch16-t3-l7",
+   "goc": "tn16.t3.l7",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ hơi run. Nhưng đứng cạnh Bác Tanaka, tớ yên tâm hơn."
+  },
+  {
+   "id": "thamtu-ch16-t3-c1",
+   "goc": "tn16.t3.c1",
+   "scene": "s3",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Bác gọi 114 rồi."
+  },
+  {
+   "id": "thamtu-ch16-t3-c2",
+   "goc": "tn16.t3.c2",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mình đứng ngoài này nhé!"
+  },
+  {
+   "id": "thamtu-ch16-t3-c3",
+   "goc": "tn16.t3.c3",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ hơi run…"
+  },
+  {
+   "id": "thamtu-ch16-t4-l1",
+   "goc": "tn16.t4.l1",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ôi! Cuốn truyện tranh của tớ còn để trên bàn!"
+  },
+  {
+   "id": "thamtu-ch16-t4-l2",
+   "goc": "tn16.t4.l2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ chạy vào lấy nhanh thôi, một tí là xong!"
+  },
+  {
+   "id": "thamtu-ch16-t4-l3",
+   "goc": "tn16.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đừng, Tí! Đã ra ngoài rồi thì không quay vào lấy đồ."
+  },
+  {
+   "id": "thamtu-ch16-t4-l4",
+   "goc": "tn16.t4.l4",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cốm nói đúng. Truyện mất thì mua lại được. Cháu mới là quý nhất."
+  },
+  {
+   "id": "thamtu-ch16-t4-l5",
+   "goc": "tn16.t4.l5",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Dạ, cháu đứng đây với mọi người ạ."
+  },
+  {
+   "id": "thamtu-ch16-t4-l6",
+   "goc": "tn16.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe cứu hoả đến. Các chú cứu hoả vào kiểm tra bếp."
+  },
+  {
+   "id": "thamtu-ch16-t4-l7",
+   "goc": "tn16.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một lúc sau, các chú đi ra, giơ ngón tay cái: hết khói rồi!"
+  },
+  {
+   "id": "thamtu-ch16-t4-c1",
+   "goc": "tn16.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không quay vào lấy đồ."
+  },
+  {
+   "id": "thamtu-ch16-t4-c2",
+   "goc": "tn16.t4.c2",
+   "scene": "s4",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cháu mới là quý nhất."
+  },
+  {
+   "id": "thamtu-ch16-t4-c3",
+   "goc": "tn16.t4.c3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xe cứu hoả đến rồi!"
+  },
+  {
+   "id": "thamtu-ch16-t5-l1",
+   "goc": "tn16.t5.l1",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Các chú bảo mọi người an toàn rồi. Bác cảm ơn hai cháu nhé!"
+  },
+  {
+   "id": "thamtu-ch16-t5-l2",
+   "goc": "tn16.t5.l2",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Nhờ Cốm báo ngay, cả ba bác cháu ra ngoài kịp."
+  },
+  {
+   "id": "thamtu-ch16-t5-l3",
+   "goc": "tn16.t5.l3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cuốn truyện vẫn còn nguyên! Mà mất cũng không sao đâu."
+  },
+  {
+   "id": "thamtu-ch16-t5-l4",
+   "goc": "tn16.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Thấy khói, báo người lớn, ra ngoài, không quay lại. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch16-t5-l5",
+   "goc": "tn16.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tối nay tớ sẽ kể với ba mẹ chuyện hôm nay."
+  },
+  {
+   "id": "thamtu-ch16-t5-l6",
+   "goc": "tn16.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Thấy khói, báo người lớn, ra ngoài ngay."
+  },
+  {
+   "id": "thamtu-ch16-t5-l7",
+   "goc": "tn16.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay về phía Hồ sao ước."
+  },
+  {
+   "id": "thamtu-ch16-q1-cauHoi",
+   "goc": "tn16.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy khói bốc lên, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch16-q1-khen",
+   "goc": "tn16.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Báo người lớn ngay."
+  },
+  {
+   "id": "thamtu-ch16-q1-goiY",
+   "goc": "tn16.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã gọi ai?"
+  },
+  {
+   "id": "thamtu-ch16-q1-lc1",
+   "goc": "tn16.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Báo người lớn ngay"
+  },
+  {
+   "id": "thamtu-ch16-q1-lc2",
+   "goc": "tn16.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự dập khói"
+  },
+  {
+   "id": "thamtu-ch16-q1-lc3",
+   "goc": "tn16.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng lại xem"
+  },
+  {
+   "id": "thamtu-ch16-q2-cauHoi",
+   "goc": "tn16.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ra ngoài rồi, quên đồ thì sao?"
+  },
+  {
+   "id": "thamtu-ch16-q2-khen",
+   "goc": "tn16.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Đồ mất thì mua lại được."
+  },
+  {
+   "id": "thamtu-ch16-q2-goiY",
+   "goc": "tn16.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bác Tanaka nói gì?"
+  },
+  {
+   "id": "thamtu-ch16-q2-lc1",
+   "goc": "tn16.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không quay vào"
+  },
+  {
+   "id": "thamtu-ch16-q2-lc2",
+   "goc": "tn16.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy vào lấy"
+  },
+  {
+   "id": "thamtu-ch16-q2-lc3",
+   "goc": "tn16.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhờ bạn lấy"
+  },
+  {
+   "id": "thamtu-ch16-ket",
+   "goc": "tn16.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Khói Bếp!"
+  },
+  {
+   "id": "thamtu-ch16-t5-c1",
+   "goc": "tn16.t5.c1",
+   "scene": "s5",
+   "voice": "tanaka",
+   "speaker": "Bác Tanaka",
+   "text": "Cảm ơn hai cháu nhé!"
+  },
+  {
+   "id": "thamtu-ch16-t5-c2",
+   "goc": "tn16.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mất truyện cũng không sao."
+  },
+  {
+   "id": "thamtu-ch16-t5-c3",
+   "goc": "tn16.t5.c3",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Thấy khói, ra ngoài ngay!"
+  }
+ ]
+}

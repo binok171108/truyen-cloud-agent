@@ -1,0 +1,510 @@
+{
+ "chapter": "thamtu-ch12",
+ "title": "Chương 12: Lời Hứa Bị Bỏ Quên",
+ "lines": [
+  {
+   "id": "thamtu-ch12-t1-l1",
+   "goc": "tn12.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều thứ Bảy, Cốm và Mây đọc truyện ở Nhà sách lớn."
+  },
+  {
+   "id": "thamtu-ch12-t1-l2",
+   "goc": "tn12.t1.l2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nhím mượn cuốn Cá Heo Nhỏ của tớ từ tuần trước."
+  },
+  {
+   "id": "thamtu-ch12-t1-l3",
+   "goc": "tn12.t1.l3",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Nhím hứa thứ Năm trả. Hôm nay thứ Bảy rồi mà chưa thấy đâu."
+  },
+  {
+   "id": "thamtu-ch12-t1-l4",
+   "goc": "tn12.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vừa lúc đó, Nhím bước vào, tay cầm một cuốn truyện mới."
+  },
+  {
+   "id": "thamtu-ch12-t1-l5",
+   "goc": "tn12.t1.l5",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Các cậu xem này! Tớ mới mua truyện mới đấy!"
+  },
+  {
+   "id": "thamtu-ch12-t1-l6",
+   "goc": "tn12.t1.l6",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Thế còn truyện của tớ đâu? Cậu giữ luôn à?"
+  },
+  {
+   "id": "thamtu-ch12-t1-l7",
+   "goc": "tn12.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới: cuốn Cá Heo Nhỏ đi đâu rồi?"
+  },
+  {
+   "id": "thamtu-ch12-t1-c1",
+   "goc": "tn12.t1.c1",
+   "scene": "s1",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Truyện mới của tớ đấy!"
+  },
+  {
+   "id": "thamtu-ch12-t1-c2",
+   "goc": "tn12.t1.c2",
+   "scene": "s1",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Truyện Cá Heo Nhỏ đâu nhỉ?"
+  },
+  {
+   "id": "thamtu-ch12-t1-c3",
+   "goc": "tn12.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vụ án mới rồi!"
+  },
+  {
+   "id": "thamtu-ch12-t2-l1",
+   "goc": "tn12.t2.l1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã. Mình chưa biết gì, đừng vội nghĩ bạn xấu."
+  },
+  {
+   "id": "thamtu-ch12-t2-l2",
+   "goc": "tn12.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Trong truyện mới của Nhím có một cái kẹp sách hình cá heo."
+  },
+  {
+   "id": "thamtu-ch12-t2-l3",
+   "goc": "tn12.t2.l3",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Kẹp sách đó của tớ! Tớ kẹp nó trong cuốn Cá Heo Nhỏ."
+  },
+  {
+   "id": "thamtu-ch12-t2-l4",
+   "goc": "tn12.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Mình hỏi Nhím đã."
+  },
+  {
+   "id": "thamtu-ch12-t2-l5",
+   "goc": "tn12.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Nhím ơi, kẹp sách này ở đâu ra thế?"
+  },
+  {
+   "id": "thamtu-ch12-t2-l6",
+   "goc": "tn12.t2.l6",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ơ… tớ đọc xong, rút kẹp ra dùng tiếp. Còn cuốn truyện thì tớ để quên ở nhà!"
+  },
+  {
+   "id": "thamtu-ch12-t2-l7",
+   "goc": "tn12.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thì ra Nhím không giữ luôn. Nhím quên mất lời hứa!"
+  },
+  {
+   "id": "thamtu-ch12-t2-c1",
+   "goc": "tn12.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch12-t2-c2",
+   "goc": "tn12.t2.c2",
+   "scene": "s2",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Kẹp sách cá heo của tớ!"
+  },
+  {
+   "id": "thamtu-ch12-t2-c3",
+   "goc": "tn12.t2.c3",
+   "scene": "s2",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ơ… tớ quên mất!"
+  },
+  {
+   "id": "thamtu-ch12-t3-l1",
+   "goc": "tn12.t3.l1",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ chờ cả tuần rồi. Tớ buồn lắm."
+  },
+  {
+   "id": "thamtu-ch12-t3-l2",
+   "goc": "tn12.t3.l2",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ không cố ý mà. Tại tớ quên thôi."
+  },
+  {
+   "id": "thamtu-ch12-t3-l3",
+   "goc": "tn12.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ai cũng có lúc quên. Quên rồi thì mình làm gì nhỉ?"
+  },
+  {
+   "id": "thamtu-ch12-t3-l4",
+   "goc": "tn12.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xin lỗi, rồi sửa ngay!"
+  },
+  {
+   "id": "thamtu-ch12-t3-l5",
+   "goc": "tn12.t3.l5",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Mây, tớ xin lỗi vì đã quên lời hứa."
+  },
+  {
+   "id": "thamtu-ch12-t3-l6",
+   "goc": "tn12.t3.l6",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Nhưng để tuần sau tớ trả nhé?"
+  },
+  {
+   "id": "thamtu-ch12-t3-l7",
+   "goc": "tn12.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây cúi đầu. Mây đã chờ lâu lắm rồi."
+  },
+  {
+   "id": "thamtu-ch12-t3-c1",
+   "goc": "tn12.t3.c1",
+   "scene": "s3",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Tớ xin lỗi nhé."
+  },
+  {
+   "id": "thamtu-ch12-t3-c2",
+   "goc": "tn12.t3.c2",
+   "scene": "s3",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Tớ chờ lâu lắm rồi."
+  },
+  {
+   "id": "thamtu-ch12-t3-c3",
+   "goc": "tn12.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Xin lỗi, rồi sửa ngay!"
+  },
+  {
+   "id": "thamtu-ch12-t4-l1",
+   "goc": "tn12.t4.l1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sửa ngay thì bạn đỡ buồn hơn. Nhà cậu ở ngay cạnh đây mà."
+  },
+  {
+   "id": "thamtu-ch12-t4-l2",
+   "goc": "tn12.t4.l2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Ừ nhỉ! Hứa rồi thì phải làm. Mình sang nhà tớ lấy ngay!"
+  },
+  {
+   "id": "thamtu-ch12-t4-l3",
+   "goc": "tn12.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ba bạn sang phòng Nhím, ngay cạnh Nhà sách lớn."
+  },
+  {
+   "id": "thamtu-ch12-t4-l4",
+   "goc": "tn12.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cuốn Cá Heo Nhỏ nằm dưới chồng đồ chơi trên bàn của Nhím."
+  },
+  {
+   "id": "thamtu-ch12-t4-l5",
+   "goc": "tn12.t4.l5",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Đây rồi! Tớ để nó ở đây rồi quên mất."
+  },
+  {
+   "id": "thamtu-ch12-t4-l6",
+   "goc": "tn12.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Làm sao để lần sau không quên nữa nhỉ?"
+  },
+  {
+   "id": "thamtu-ch12-t4-l7",
+   "goc": "tn12.t4.l7",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hứa gì thì ghi lại, dán vào chỗ dễ thấy."
+  },
+  {
+   "id": "thamtu-ch12-t4-c1",
+   "goc": "tn12.t4.c1",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Cá Heo Nhỏ đây rồi!"
+  },
+  {
+   "id": "thamtu-ch12-t4-c2",
+   "goc": "tn12.t4.c2",
+   "scene": "s4",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hứa rồi thì làm ngay!"
+  },
+  {
+   "id": "thamtu-ch12-t4-c3",
+   "goc": "tn12.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ghi lại cho khỏi quên!"
+  },
+  {
+   "id": "thamtu-ch12-t5-l1",
+   "goc": "tn12.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Về lại Nhà sách lớn, Nhím trả cuốn Cá Heo Nhỏ, kèm cả kẹp sách."
+  },
+  {
+   "id": "thamtu-ch12-t5-l2",
+   "goc": "tn12.t5.l2",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Cảm ơn cậu! Cậu trả ngay hôm nay, tớ vui lắm."
+  },
+  {
+   "id": "thamtu-ch12-t5-l3",
+   "goc": "tn12.t5.l3",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Từ nay hứa gì, tớ vẽ ngay vào tờ giấy nhớ này."
+  },
+  {
+   "id": "thamtu-ch12-t5-l4",
+   "goc": "tn12.t5.l4",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Dán giấy nhớ lên cặp là ngày nào cũng thấy!"
+  },
+  {
+   "id": "thamtu-ch12-t5-l5",
+   "goc": "tn12.t5.l5",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Giữ lời hứa. Lỡ quên thì xin lỗi, sửa ngay. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch12-t5-l6",
+   "goc": "tn12.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Hứa gì ghi lại, quên thì xin lỗi, sửa ngay."
+  },
+  {
+   "id": "thamtu-ch12-t5-l7",
+   "goc": "tn12.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay khẽ sang phòng khách nhà Én."
+  },
+  {
+   "id": "thamtu-ch12-q1-cauHoi",
+   "goc": "tn12.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lỡ quên lời hứa, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch12-q1-khen",
+   "goc": "tn12.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Xin lỗi, rồi sửa ngay."
+  },
+  {
+   "id": "thamtu-ch12-q1-goiY",
+   "goc": "tn12.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím đã làm gì?"
+  },
+  {
+   "id": "thamtu-ch12-q1-lc1",
+   "goc": "tn12.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xin lỗi, sửa ngay"
+  },
+  {
+   "id": "thamtu-ch12-q1-lc2",
+   "goc": "tn12.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giả vờ quên"
+  },
+  {
+   "id": "thamtu-ch12-q1-lc3",
+   "goc": "tn12.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để tuần sau"
+  },
+  {
+   "id": "thamtu-ch12-q2-cauHoi",
+   "goc": "tn12.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm sao để nhớ lời hứa?"
+  },
+  {
+   "id": "thamtu-ch12-q2-khen",
+   "goc": "tn12.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Hứa gì thì ghi lại."
+  },
+  {
+   "id": "thamtu-ch12-q2-goiY",
+   "goc": "tn12.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhím dán gì lên cặp?"
+  },
+  {
+   "id": "thamtu-ch12-q2-lc1",
+   "goc": "tn12.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ghi vào giấy nhớ"
+  },
+  {
+   "id": "thamtu-ch12-q2-lc2",
+   "goc": "tn12.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Không cần nhớ"
+  },
+  {
+   "id": "thamtu-ch12-q2-lc3",
+   "goc": "tn12.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hứa thật nhiều"
+  },
+  {
+   "id": "thamtu-ch12-ket",
+   "goc": "tn12.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Lời Hứa!"
+  },
+  {
+   "id": "thamtu-ch12-t5-c1",
+   "goc": "tn12.t5.c1",
+   "scene": "s5",
+   "voice": "may",
+   "speaker": "Mây",
+   "text": "Truyện của tớ về rồi!"
+  },
+  {
+   "id": "thamtu-ch12-t5-c2",
+   "goc": "tn12.t5.c2",
+   "scene": "s5",
+   "voice": "nhim",
+   "speaker": "Nhím",
+   "text": "Hứa gì, vẽ vào đây."
+  },
+  {
+   "id": "thamtu-ch12-t5-c3",
+   "goc": "tn12.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giữ lời hứa nhé!"
+  }
+ ]
+}

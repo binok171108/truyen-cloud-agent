@@ -1,0 +1,518 @@
+{
+ "chapter": "thamtu-ch07",
+ "title": "Chương 7: Bóng Ma Trong Phòng Tối",
+ "lines": [
+  {
+   "id": "thamtu-ch07-t1-l1",
+   "goc": "tn07.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối thứ Bảy, Khoai ngủ lại nhà Cốm. Hai bạn trải nệm ở Phòng Gối Ôm."
+  },
+  {
+   "id": "thamtu-ch07-t1-l2",
+   "goc": "tn07.t1.l2",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ngủ ở đây vui quá! Cốm ơi, tắt đèn nhé."
+  },
+  {
+   "id": "thamtu-ch07-t1-l3",
+   "goc": "tn07.t1.l3",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn tắt. Bỗng trên tường hiện ra một cái bóng to, có hai tai nhọn."
+  },
+  {
+   "id": "thamtu-ch07-t1-l4",
+   "goc": "tn07.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ngoài cửa sổ, gió thổi vù vù. Cái bóng lắc lư. Cót két, cót két…"
+  },
+  {
+   "id": "thamtu-ch07-t1-l5",
+   "goc": "tn07.t1.l5",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Á! Bóng ma! Cốm ơi, tớ sợ lắm!"
+  },
+  {
+   "id": "thamtu-ch07-t1-l6",
+   "goc": "tn07.t1.l6",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một đám mây tím nhỏ phồng lên trên đầu Khoai. Đó là Mây Sợ."
+  },
+  {
+   "id": "thamtu-ch07-t1-l7",
+   "goc": "tn07.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Khoai ơi, có tụi tớ ở đây mà."
+  },
+  {
+   "id": "thamtu-ch07-t1-c1",
+   "goc": "tn07.t1.c1",
+   "scene": "s1",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Bóng gì mà to thế?"
+  },
+  {
+   "id": "thamtu-ch07-t1-c2",
+   "goc": "tn07.t1.c2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ run run, tím ngắt."
+  },
+  {
+   "id": "thamtu-ch07-t1-c3",
+   "goc": "tn07.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Có tụi tớ ở đây!"
+  },
+  {
+   "id": "thamtu-ch07-t2-l1",
+   "goc": "tn07.t2.l1",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Tớ trốn vào chăn đây. Tớ không dám nhìn nữa."
+  },
+  {
+   "id": "thamtu-ch07-t2-l2",
+   "goc": "tn07.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ cũng hơi sợ. Nhưng thám tử thì tìm hiểu trước đã."
+  },
+  {
+   "id": "thamtu-ch07-t2-l3",
+   "goc": "tn07.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Cái bóng có hai tai nhọn, mà chân nó đứng yên một chỗ."
+  },
+  {
+   "id": "thamtu-ch07-t2-l4",
+   "goc": "tn07.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé! Mình chưa biết nó là gì."
+  },
+  {
+   "id": "thamtu-ch07-t2-l5",
+   "goc": "tn07.t2.l5",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Phòng tối quá, mình nhìn không rõ gì cả."
+  },
+  {
+   "id": "thamtu-ch07-t2-l6",
+   "goc": "tn07.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sợ thì mình gọi người lớn, rồi cùng xem cho rõ."
+  },
+  {
+   "id": "thamtu-ch07-t2-l7",
+   "goc": "tn07.t2.l7",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ vẫn phồng to, run run trên đầu Khoai."
+  },
+  {
+   "id": "thamtu-ch07-t2-c1",
+   "goc": "tn07.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch07-t2-c2",
+   "goc": "tn07.t2.c2",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ run lên trong bóng tối."
+  },
+  {
+   "id": "thamtu-ch07-t2-c3",
+   "goc": "tn07.t2.c3",
+   "scene": "s2",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Cậu ở cạnh tớ nhé!"
+  },
+  {
+   "id": "thamtu-ch07-t3-l1",
+   "goc": "tn07.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba ơi! Ba sang phòng tụi con một chút được không ạ?"
+  },
+  {
+   "id": "thamtu-ch07-t3-l2",
+   "goc": "tn07.t3.l2",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba đây. Hai đứa sao thế?"
+  },
+  {
+   "id": "thamtu-ch07-t3-l3",
+   "goc": "tn07.t3.l3",
+   "scene": "s3",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Dạ… trên tường có bóng ma ạ. Nó còn kêu cót két nữa."
+  },
+  {
+   "id": "thamtu-ch07-t3-l4",
+   "goc": "tn07.t3.l4",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bác biết cháu đang sợ. Ai cũng có lúc sợ tối, Khoai ạ."
+  },
+  {
+   "id": "thamtu-ch07-t3-l5",
+   "goc": "tn07.t3.l5",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Mình cùng bật đèn xem nhé. Ba ở ngay cạnh hai đứa."
+  },
+  {
+   "id": "thamtu-ch07-t3-l6",
+   "goc": "tn07.t3.l6",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoai nắm chặt tay Ba Cốm. Cốm đứng sát bên."
+  },
+  {
+   "id": "thamtu-ch07-t3-l7",
+   "goc": "tn07.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Một, hai, ba… bật đèn nào!"
+  },
+  {
+   "id": "thamtu-ch07-t3-c1",
+   "goc": "tn07.t3.c1",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Bật đèn lên nào."
+  },
+  {
+   "id": "thamtu-ch07-t3-c2",
+   "goc": "tn07.t3.c2",
+   "scene": "s3",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba ở ngay đây."
+  },
+  {
+   "id": "thamtu-ch07-t3-c3",
+   "goc": "tn07.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Một, hai, ba!"
+  },
+  {
+   "id": "thamtu-ch07-t4-l1",
+   "goc": "tn07.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn bật sáng. Ở góc phòng là chiếc ghế trứng tai mèo."
+  },
+  {
+   "id": "thamtu-ch07-t4-l2",
+   "goc": "tn07.t4.l2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên ghế có chiếc chăn trắng Khoai vắt lên lúc tối."
+  },
+  {
+   "id": "thamtu-ch07-t4-l3",
+   "goc": "tn07.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bóng ma chính là bóng của chiếc ghế và cái chăn!"
+  },
+  {
+   "id": "thamtu-ch07-t4-l4",
+   "goc": "tn07.t4.l4",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ánh trăng chiếu qua cửa sổ, rọi vào ghế, nên trên tường có bóng."
+  },
+  {
+   "id": "thamtu-ch07-t4-l5",
+   "goc": "tn07.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gió lùa qua cửa sổ, ghế đu nhẹ. Cót két, cót két."
+  },
+  {
+   "id": "thamtu-ch07-t4-l6",
+   "goc": "tn07.t4.l6",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "À ra thế! Tiếng cót két là ghế đu đưa!"
+  },
+  {
+   "id": "thamtu-ch07-t4-l7",
+   "goc": "tn07.t4.l7",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba đóng cửa sổ lại nhé. Ghế hết đu rồi."
+  },
+  {
+   "id": "thamtu-ch07-t4-l8",
+   "goc": "tn07.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ nhỏ dần, nhỏ dần."
+  },
+  {
+   "id": "thamtu-ch07-t4-c1",
+   "goc": "tn07.t4.c1",
+   "scene": "s4",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ghế đu kêu cót két!"
+  },
+  {
+   "id": "thamtu-ch07-t4-c2",
+   "goc": "tn07.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bóng của ghế thôi mà."
+  },
+  {
+   "id": "thamtu-ch07-t4-c3",
+   "goc": "tn07.t4.c3",
+   "scene": "s4",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ánh trăng tạo ra bóng đấy."
+  },
+  {
+   "id": "thamtu-ch07-t5-l1",
+   "goc": "tn07.t5.l1",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba để một đèn ngủ nhỏ nhé. Sáng dịu thôi, cho dễ ngủ."
+  },
+  {
+   "id": "thamtu-ch07-t5-l2",
+   "goc": "tn07.t5.l2",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Cháu ôm chiếc gối bông này. Cháu hết sợ rồi ạ."
+  },
+  {
+   "id": "thamtu-ch07-t5-l3",
+   "goc": "tn07.t5.l3",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Lần sau sợ, hai đứa cứ gọi ba mẹ nhé. Ba tin hai đứa ngủ ngon được."
+  },
+  {
+   "id": "thamtu-ch07-t5-l4",
+   "goc": "tn07.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Sợ thì gọi người lớn, cùng xem cho rõ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch07-t5-l5",
+   "goc": "tn07.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ tan thành mưa bụi lấp lánh, rồi biến mất."
+  },
+  {
+   "id": "thamtu-ch07-t5-l6",
+   "goc": "tn07.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Sợ tối thì gọi ba mẹ, bật đèn ngủ."
+  },
+  {
+   "id": "thamtu-ch07-t5-l7",
+   "goc": "tn07.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay khẽ sang Phòng Cốm."
+  },
+  {
+   "id": "thamtu-ch07-q1-cauHoi",
+   "goc": "tn07.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sợ tối giữa đêm, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch07-q1-khen",
+   "goc": "tn07.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Sợ thì gọi ba mẹ."
+  },
+  {
+   "id": "thamtu-ch07-q1-goiY",
+   "goc": "tn07.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm đã gọi ai?"
+  },
+  {
+   "id": "thamtu-ch07-q1-lc1",
+   "goc": "tn07.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Gọi ba mẹ"
+  },
+  {
+   "id": "thamtu-ch07-q1-lc2",
+   "goc": "tn07.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trốn mãi trong chăn"
+  },
+  {
+   "id": "thamtu-ch07-q1-lc3",
+   "goc": "tn07.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy ra ngoài"
+  },
+  {
+   "id": "thamtu-ch07-q2-cauHoi",
+   "goc": "tn07.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bóng ma trên tường là gì?"
+  },
+  {
+   "id": "thamtu-ch07-q2-khen",
+   "goc": "tn07.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Chỉ là bóng chiếc ghế."
+  },
+  {
+   "id": "thamtu-ch07-q2-goiY",
+   "goc": "tn07.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đèn bật lên, mình thấy gì?"
+  },
+  {
+   "id": "thamtu-ch07-q2-lc1",
+   "goc": "tn07.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bóng chiếc ghế"
+  },
+  {
+   "id": "thamtu-ch07-q2-lc2",
+   "goc": "tn07.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con ma thật"
+  },
+  {
+   "id": "thamtu-ch07-q2-lc3",
+   "goc": "tn07.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mây Sợ"
+  },
+  {
+   "id": "thamtu-ch07-ket",
+   "goc": "tn07.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Bóng Ma!"
+  },
+  {
+   "id": "thamtu-ch07-t5-c1",
+   "goc": "tn07.t5.c1",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Đèn ngủ sáng dịu thôi."
+  },
+  {
+   "id": "thamtu-ch07-t5-c2",
+   "goc": "tn07.t5.c2",
+   "scene": "s5",
+   "voice": "khoai",
+   "speaker": "Khoai",
+   "text": "Ôm gối bông, hết sợ rồi!"
+  },
+  {
+   "id": "thamtu-ch07-t5-c3",
+   "goc": "tn07.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ngủ ngon nhé!"
+  }
+ ]
+}

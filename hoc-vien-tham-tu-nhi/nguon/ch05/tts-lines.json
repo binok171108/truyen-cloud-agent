@@ -1,0 +1,526 @@
+{
+ "chapter": "thamtu-ch05",
+ "title": "Chương 5: Vụ Án Chai Nước Lạ",
+ "lines": [
+  {
+   "id": "thamtu-ch05-t1-l1",
+   "goc": "tn05.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiều chủ nhật, Cốm, Tí và Đậu chơi đuổi bắt trên bãi cỏ Công viên 1."
+  },
+  {
+   "id": "thamtu-ch05-t1-l2",
+   "goc": "tn05.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm ngồi đọc sách ở ghế đá gần đó."
+  },
+  {
+   "id": "thamtu-ch05-t1-l3",
+   "goc": "tn05.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ôi, tớ khát quá! Có chai nước dưới gốc cây kìa!"
+  },
+  {
+   "id": "thamtu-ch05-t1-l4",
+   "goc": "tn05.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đó là một chai nhựa nhỏ, không có nhãn. Nước bên trong màu xanh nhạt."
+  },
+  {
+   "id": "thamtu-ch05-t1-l5",
+   "goc": "tn05.t1.l5",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Chai nước trông mát ghê. Tớ uống một ngụm nhé!"
+  },
+  {
+   "id": "thamtu-ch05-t1-l6",
+   "goc": "tn05.t1.l6",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Khoan đã, Tí! Chai này của ai? Vụ án mới đây!"
+  },
+  {
+   "id": "thamtu-ch05-t1-l7",
+   "goc": "tn05.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đồ lạ thì đừng vội uống nha!"
+  },
+  {
+   "id": "thamtu-ch05-t1-c1",
+   "goc": "tn05.t1.c1",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chai này không có nhãn."
+  },
+  {
+   "id": "thamtu-ch05-t1-c2",
+   "goc": "tn05.t1.c2",
+   "scene": "s1",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Bụi cây có quả đỏ kìa."
+  },
+  {
+   "id": "thamtu-ch05-t1-c3",
+   "goc": "tn05.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bãi cỏ rộng ghê!"
+  },
+  {
+   "id": "thamtu-ch05-t2-l1",
+   "goc": "tn05.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Để tớ soi! Chai không có nhãn, cũng không có tên ai cả."
+  },
+  {
+   "id": "thamtu-ch05-t2-l2",
+   "goc": "tn05.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ chỉ soi được bên ngoài. Tớ không biết bên trong là nước gì đâu."
+  },
+  {
+   "id": "thamtu-ch05-t2-l3",
+   "goc": "tn05.t2.l3",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Có khi là nước lau nhà, ai đó đổ sang chai cũ đấy!"
+  },
+  {
+   "id": "thamtu-ch05-t2-l4",
+   "goc": "tn05.t2.l4",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy tớ nếm thử một chút là biết ngay mà."
+  },
+  {
+   "id": "thamtu-ch05-t2-l5",
+   "goc": "tn05.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Không được đâu! Thám tử không nếm đồ lạ để điều tra."
+  },
+  {
+   "id": "thamtu-ch05-t2-l6",
+   "goc": "tn05.t2.l6",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Đúng rồi. Không biết là gì thì mình không uống."
+  },
+  {
+   "id": "thamtu-ch05-t2-l7",
+   "goc": "tn05.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mình mang chai đến hỏi mẹ Cốm nhé!"
+  },
+  {
+   "id": "thamtu-ch05-t2-c1",
+   "goc": "tn05.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch05-t2-c2",
+   "goc": "tn05.t2.c2",
+   "scene": "s2",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Không có nhãn, không biết là gì."
+  },
+  {
+   "id": "thamtu-ch05-t2-c3",
+   "goc": "tn05.t2.c3",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ chờ hỏi người lớn."
+  },
+  {
+   "id": "thamtu-ch05-t3-l1",
+   "goc": "tn05.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên đường đi, Tí thấy một bụi cây có những quả đỏ mọng."
+  },
+  {
+   "id": "thamtu-ch05-t3-l2",
+   "goc": "tn05.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Quả đỏ đẹp quá! Chắc ngọt lắm. Tớ hái một quả nhé?"
+  },
+  {
+   "id": "thamtu-ch05-t3-l3",
+   "goc": "tn05.t3.l3",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi. Quả trông ngon chưa chắc đã ăn được đâu."
+  },
+  {
+   "id": "thamtu-ch05-t3-l4",
+   "goc": "tn05.t3.l4",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Có những loại cây, quả ăn vào sẽ làm mình ốm đấy."
+  },
+  {
+   "id": "thamtu-ch05-t3-l5",
+   "goc": "tn05.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cây, lá, quả nhặt ngoài vườn thì mình không ăn."
+  },
+  {
+   "id": "thamtu-ch05-t3-l6",
+   "goc": "tn05.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ừ nhỉ. Tớ không hái nữa. Mình đi hỏi mẹ Cốm thôi!"
+  },
+  {
+   "id": "thamtu-ch05-t3-l7",
+   "goc": "tn05.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đồ lạ thì hỏi người lớn trước!"
+  },
+  {
+   "id": "thamtu-ch05-t3-c1",
+   "goc": "tn05.t3.c1",
+   "scene": "s3",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Quả lạ thì không hái ăn."
+  },
+  {
+   "id": "thamtu-ch05-t3-c2",
+   "goc": "tn05.t3.c2",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Nhìn ngon chưa chắc ăn được."
+  },
+  {
+   "id": "thamtu-ch05-t3-c3",
+   "goc": "tn05.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi người lớn trước nha!"
+  },
+  {
+   "id": "thamtu-ch05-t4-l1",
+   "goc": "tn05.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cả nhóm đến ghế đá. Cốm cầm chai nước lạ, không mở nắp."
+  },
+  {
+   "id": "thamtu-ch05-t4-l2",
+   "goc": "tn05.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, tụi con thấy chai nước không nhãn dưới gốc cây ạ."
+  },
+  {
+   "id": "thamtu-ch05-t4-l3",
+   "goc": "tn05.t4.l3",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Các con làm đúng lắm. Không biết trong chai là gì thì không được uống."
+  },
+  {
+   "id": "thamtu-ch05-t4-l4",
+   "goc": "tn05.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Có người đổ nước lau nhà sang chai cũ. Trông giống nước uống, nhưng uống vào rất nguy hiểm."
+  },
+  {
+   "id": "thamtu-ch05-t4-l5",
+   "goc": "tn05.t4.l5",
+   "scene": "s4",
+   "voice": "dau",
+   "speaker": "Đậu",
+   "text": "Thưa cô, nếu bạn nào lỡ uống thì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch05-t4-l6",
+   "goc": "tn05.t4.l6",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Lỡ ăn, uống phải đồ lạ thì báo người lớn ngay. Đừng tự làm cho nôn ra."
+  },
+  {
+   "id": "thamtu-ch05-t4-l7",
+   "goc": "tn05.t4.l7",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Người lớn sẽ gọi cấp cứu hoặc đưa con đến bệnh viện."
+  },
+  {
+   "id": "thamtu-ch05-t4-l8",
+   "goc": "tn05.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ cất chai vào túi, để không bạn nhỏ nào cầm nhầm."
+  },
+  {
+   "id": "thamtu-ch05-t4-c1",
+   "goc": "tn05.t4.c1",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Không biết là gì thì không uống."
+  },
+  {
+   "id": "thamtu-ch05-t4-c2",
+   "goc": "tn05.t4.c2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mẹ cất chai lạ vào túi rồi."
+  },
+  {
+   "id": "thamtu-ch05-t4-c3",
+   "goc": "tn05.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi mẹ là đúng nhất!"
+  },
+  {
+   "id": "thamtu-ch05-t5-l1",
+   "goc": "tn05.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ rót nước lọc từ bình của nhà cho cả ba bạn."
+  },
+  {
+   "id": "thamtu-ch05-t5-l2",
+   "goc": "tn05.t5.l2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nước lọc mát quá! Cháu cảm ơn cô ạ."
+  },
+  {
+   "id": "thamtu-ch05-t5-l3",
+   "goc": "tn05.t5.l3",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Thuốc cũng vậy nhé. Thuốc không phải là kẹo, các con không tự lấy ăn."
+  },
+  {
+   "id": "thamtu-ch05-t5-l4",
+   "goc": "tn05.t5.l4",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cháu hiểu rồi! Đồ lạ thì không ăn, không uống."
+  },
+  {
+   "id": "thamtu-ch05-t5-l5",
+   "goc": "tn05.t5.l5",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Muốn ăn uống gì lạ, mình hỏi người lớn trước."
+  },
+  {
+   "id": "thamtu-ch05-t5-l6",
+   "goc": "tn05.t5.l6",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Không ai uống nhầm chai nước lạ. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch05-t5-l7",
+   "goc": "tn05.t5.l7",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con ghi vào Sổ Thám Tử: Đồ lạ không ăn uống, hỏi người lớn trước."
+  },
+  {
+   "id": "thamtu-ch05-t5-l8",
+   "goc": "tn05.t5.l8",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía trường học."
+  },
+  {
+   "id": "thamtu-ch05-q1-cauHoi",
+   "goc": "tn05.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thấy chai nước không nhãn, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch05-q1-khen",
+   "goc": "tn05.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Đồ lạ thì hỏi người lớn."
+  },
+  {
+   "id": "thamtu-ch05-q1-goiY",
+   "goc": "tn05.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm mang chai đi đâu?"
+  },
+  {
+   "id": "thamtu-ch05-q1-lc1",
+   "goc": "tn05.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi người lớn"
+  },
+  {
+   "id": "thamtu-ch05-q1-lc2",
+   "goc": "tn05.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nếm thử một chút"
+  },
+  {
+   "id": "thamtu-ch05-q1-lc3",
+   "goc": "tn05.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Uống hết luôn"
+  },
+  {
+   "id": "thamtu-ch05-q2-cauHoi",
+   "goc": "tn05.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lỡ ăn phải đồ lạ, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch05-q2-khen",
+   "goc": "tn05.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Báo người lớn ngay nhé."
+  },
+  {
+   "id": "thamtu-ch05-q2-goiY",
+   "goc": "tn05.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ Cốm dặn thế nào?"
+  },
+  {
+   "id": "thamtu-ch05-q2-lc1",
+   "goc": "tn05.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Báo người lớn ngay"
+  },
+  {
+   "id": "thamtu-ch05-q2-lc2",
+   "goc": "tn05.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giấu không nói"
+  },
+  {
+   "id": "thamtu-ch05-q2-lc3",
+   "goc": "tn05.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tự làm cho nôn"
+  },
+  {
+   "id": "thamtu-ch05-ket",
+   "goc": "tn05.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Chai Nước Lạ!"
+  },
+  {
+   "id": "thamtu-ch05-t5-c1",
+   "goc": "tn05.t5.c1",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Khát thì uống nước lọc của nhà."
+  },
+  {
+   "id": "thamtu-ch05-t5-c2",
+   "goc": "tn05.t5.c2",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Các con giỏi lắm!"
+  },
+  {
+   "id": "thamtu-ch05-t5-c3",
+   "goc": "tn05.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đồ lạ hỏi người lớn nhé!"
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+// Chương 20 · Cuộc Chiến Giành Đồ Chơi (Vụ án Xe Khủng Long).
+// Ba khu liền mạch (theme='tropic', path='board'):
+//   a: Đảo Trò Chơi rực rỡ, ghế lười chân cún, xe khủng long (x -12)
+//   b: Bàn đồng hồ cát xanh lam cạnh đường đua mini (x 0)
+//   c: Góc chơi chung có thảm màu & bàn Sổ Thám Tử (x 12)
+import { vo } from '../shared/khuon.js';
+
+const A = -12, B = 0, C = 12;
+
+export const CHAPTER_SCRIPT = {
+  n: 20,
+  id: 'thamtu-ch20',
+  v: 1,
+  icon: '🦕',
+  lesson: 'Một đồ chơi, hai bạn muốn chơi thì cùng chia lượt, dùng đồng hồ cát hẹn giờ và giữ lời đổi lượt nhé!',
+  cast: ['bong', 'deo', 'deoem'],
+  props: {
+    gheluoi: { zone: 'a', at: 'gheluoi_a', rot: [0, 14, 0] },
+    xekhunglong: { zone: 'a', at: 'xe_a', rot: [0, -18, 0] },
+    donghocat: { zone: 'b', at: 'dh_spot', rot: [0, 0, 0] },
+    bangluot: { zone: 'b', at: 'bl_spot', rot: [0, 0, 0] },
+    the_deoem: { zone: 'b', at: 'the1_spot', rot: [0, 0, 0] },
+    the_deo: { zone: 'b', at: 'the2_spot', rot: [0, 0, 0] },
+    xekhunglong_b: { zone: 'b', model: 'xekhunglong', at: [B + 1.46, 0.06, -1.96], rot: [0, -14, 0] },
+    xedo_cam_b: { zone: 'b', model: 'xedo_cam', at: 'xedocam_b', rot: [0, -8, 0] },
+    xedo_xanh_b: { zone: 'b', model: 'xedo_xanh', at: 'xedoxanh_b', rot: [0, 8, 0] },
+    xekhunglong_c: { zone: 'c', model: 'xekhunglong', at: 'xe_c', rot: [0, 26, 0] },
+    xedo_cam_c: { zone: 'c', model: 'xedo_cam', at: 'xedocam_c', rot: [0, -10, 0] },
+    xedo_xanh_c: { zone: 'c', model: 'xedo_xanh', at: 'xedoxanh_c', rot: [0, 12, 0] },
+    donghocat_c: { zone: 'c', model: 'donghocat', at: 'dh_c', rot: [0, 12, 0] },
+    so_manhmoi: { zone: 'c', at: 'somanhmoi_c', rot: [0, -12, 0] },
+    sothamtu: { zone: 'c', at: 'sothamtu', rot: [0, -10, 0], off: ['viet1', 'viet2', 'dauan'] },
+    dauan: { zone: 'c', at: { at: 'sothamtu', d: [0, 0.10, 0] }, hidden: true },
+    trangbay: { zone: 'c', at: { at: 'sothamtu', d: [0.06, 0.20, 0.06] }, rot: [-14, 0, 0], hidden: true },
+  },
+  dress: [
+    ['camTuCau', A - 3.7, -0.82, 10, 0.94],
+    ['tulip', A + 3.9, -0.82, -6, 0.94],
+    ['chauHoa', B - 3.8, -0.86, 10, 0.95],
+    ['tulip', B + 3.9, -0.86, -8, 0.94],
+    ['chauHoa', C - 3.8, -0.84, 10, 0.94],
+    ['camTuCau', C + 3.9, -0.84, -10, 0.94],
+  ],
+  butterflies: [
+    ['Hong', A - 2.3, 1.54, -0.78, 0.42, 0.85],
+    ['Vang', B + 2.4, 1.58, -0.82, 0.44, 0.82],
+    ['Xanh', C - 2.2, 1.56, -0.78, 0.42, 0.84],
+  ],
+  flocks: [{ model: 'chim', at: [0.0, 5.9, -9.4], r: [5.6, 0.4, 2.0], n: 6, v: 0.84, s: 2.2, kind: 'fly' }],
+  scenes: [
+    // ── Cảnh 1: Sáng ở Đảo Trò Chơi (Trang 1, khu a, morning)
+    {
+      zone: 'a',
+      light: 'morning',
+      title: 'Sáng ở Đảo Trò Chơi',
+      camera: { target: [A + 0.04, 1.24, -1.35], yaw: 0, pitch: 3, dist: 6.6, fov: 41 },
+      close: { target: [A + 0.04, 0.84, -1.28], yaw: 0, pitch: 5, dist: 4.7, fov: 41 },
+      startActors: {
+        bong: { x: A - 1.72, z: -0.92, yaw: 28 },
+        com: { x: A - 0.92, z: -0.82, yaw: 20 },
+        deoem: { x: A + 0.08, z: -1.12, yaw: 28 },
+        deo: { x: A + 1.16, z: -1.12, yaw: -28 },
+        sao: { x: A - 1.32, y: 1.34, z: -0.82, yaw: 22 },
+      },
+      setup: [
+        ['show', 'gheluoi'],
+        ['show', 'xekhunglong'],
+        ['put', 'xekhunglong', 'xe_a', [0, -18, 0], 0, 0],
+        ['gian', 'deo'],
+        ['gian', 'deoem'],
+      ],
+      cham: [
+        { goc: 't1.c1', at: 'xekhunglong', d: [0, 0.34, 0], tu: 0, den: 1 },
+        { goc: 't1.c2', at: 'deo', d: [0, 0.52, 0], tu: 3, den: 3 },
+        { goc: 't1.c3', at: 'deoem', d: [0, 0.36, 0], tu: 4, den: 6 },
+      ],
+      beats: [
+        {
+          goc: 't1.l1',
+          do: [
+            ['gian', 'deo'],
+            ['gian', 'deoem'],
+            ['pose', 'com', 'wave', [A - 0.2, 2.4]],
+            ['pose', 'bong', 'wave', [A - 0.2, 2.4]],
+          ],
+        },
+        {
+          goc: 't1.l2',
+          focus: { target: [A - 0.68, 0.84, -1.16], yaw: 4, pitch: 5, dist: 4.5, fov: 41 },
+          do: [['pose', 'bong', 'pointAt', 'xekhunglong', true], ['face', 'com', 'bong']],
+        },
+        {
+          goc: 't1.l3',
+          do: [
+            ['pose', 'deo', 'idle', 'xekhunglong'],
+            ['pose', 'deoem', 'idle', 'xekhunglong'],
+          ],
+          interactive: {
+            type: 'tap',
+            hint: '🦕 Chạm xem ghế lười chân cún và xe khủng long nhé!',
+            doneText: '✨ Hai anh em đang cùng kéo chiếc xe khủng long!',
+            focus: { target: [A + 0.14, 0.50, -1.78], yaw: 0, pitch: 12, dist: 2.95, fov: 41 },
+            targets: [
+              {
+                at: { at: 'gheluoi_a', d: [0, 0.24, 0] },
+                size: 80,
+                do: [['emit', 'sparkle', { at: 'gheluoi_a', d: [0, 0.30, 0] }, { n: 10, area: [0.22, 0.16, 0.16] }]],
+              },
+              {
+                at: { at: 'xe_a', d: [0, 0.22, 0] },
+                size: 82,
+                do: [['emit', 'sparkle', { at: 'xe_a', d: [0, 0.24, 0] }, { n: 12, area: [0.20, 0.14, 0.14] }]],
+              },
+            ],
+            onDone: [
+              ['pose', 'deo', 'gasp', 'xekhunglong'],
+              ['pose', 'deoem', 'gasp', 'xekhunglong'],
+            ],
+          },
+        },
+        {
+          goc: 't1.l4',
+          focus: { target: [A + 0.62, 0.72, -1.36], yaw: -4, pitch: 6, dist: 3.7, fov: 41 },
+          do: [
+            ['gian', 'deo', { tay: 1.5, chan: 1.3 }],
+            ['gian', 'deoem'],
+            ['pose', 'deo', 'reachTouch', 'xekhunglong', true],
+            ['put', 'xekhunglong', [A + 0.68, 0.05, -1.48], [0, -18, 0], 350, 0],
+          ],
+        },
+        {
+          goc: 't1.l5',
+          focus: { target: [A + 0.44, 0.70, -1.36], yaw: 3, pitch: 6, dist: 3.7, fov: 41 },
+          do: [
+            ['gian', 'deo'],
+            ['gian', 'deoem', { tay: 1.35, chan: 1.0 }],
+            ['pose', 'deoem', 'reachTouch', 'xekhunglong', true],
+            ['put', 'xekhunglong', [A + 0.50, 0.05, -1.48], [0, -14, 0], 350, 0],
+          ],
+        },
+        {
+          goc: 't1.l6',
+          focus: { target: [A - 0.18, 1.04, -1.16], yaw: 2, pitch: 4, dist: 4.7, fov: 41 },
+          do: [
+            ['gian', 'deo'],
+            ['gian', 'deoem'],
+            ['put', 'xekhunglong', 'xe_a', [0, -18, 0], 260, 0],
+            ['pose', 'sao', 'pointAt', 'xekhunglong', true],
+            ['face', 'deo', 'sao'],
+            ['face', 'deoem', 'sao'],
+          ],
+        },
+        {
+          goc: 't1.l7',
+          focus: { target: [A - 0.12, 0.86, -1.22], yaw: 0, pitch: 5, dist: 4.8, fov: 41 },
+          do: [
+            ['gian', 'deo'],
+            ['gian', 'deoem'],
+            ['pose', 'com', 'inspectGlasses', 'xekhunglong', true],
+            ['pose', 'bong', 'idle', 'com'],
+          ],
+        },
+      ],
+    },
+
+    // ── Cảnh 2: Một chỗ ngồi (Trang 2, khu a, day)
+    {
+      zone: 'a',
+      light: 'day',
+      title: 'Một chỗ ngồi',
+      camera: { target: [A + 0.04, 1.24, -1.35], yaw: 0, pitch: 3, dist: 6.6, fov: 41 },
+      close: { target: [A + 0.06, 0.84, -1.32], yaw: 0, pitch: 5, dist: 4.7, fov: 41 },
+      travelMs: 1800,
+      startActors: {
+        bong: { x: A - 1.72, z: -0.92, yaw: 28 },
+        com: { x: A - 0.92, z: -0.82, yaw: 20 },
+        deoem: { x: A + 0.08, z: -1.12, yaw: 26 },
+        deo: { x: A + 1.16, z: -1.12, yaw: -26 },
+        sao: { x: A - 1.32, y: 1.34, z: -0.82, yaw: 22 },
+        kinhlup: { x: A + 0.62, y: 1.16, z: -1.86, yaw: -16 },
+      },
+      setup: [
+        ['show', 'gheluoi'],
+        ['show', 'xekhunglong'],
+        ['put', 'xekhunglong', 'xe_a', [0, -18, 0], 0, 0],
+        ['gian', 'deo'],
+        ['gian', 'deoem'],
+      ],
+      cham: [
+        { goc: 't2.c1', at: 'kinhlup', d: [0, 0.40, 0], tu: 0, den: 0 },
+        { goc: 't2.c2', at: 'bong', d: [0, 0.48, 0], tu: 2, den: 4 },
+        { goc: 't2.c3', at: 'com', d: [0, 0.56, 0], tu: 5, den: 6 },
+      ],
+      beats: [
+        {
+          goc: 't2.l1',
+          focus: { target: [A + 0.48, 0.84, -1.62], yaw: -2, pitch: 5, dist: 4.2, fov: 41 },
+          do: [
+            ['fly', 'kinhlup', [A + 0.62, 1.16, -1.86], 'xekhunglong', 1.4],
+            ['emit', 'sparkle', [A + 0.62, 1.24, -1.78], { n: 12, area: [0.18, 0.16, 0.10] }],
+            ['pose', 'kinhlup', 'pointAt', 'xekhunglong', true],
+            ['face', 'com', 'kinhlup'],
+          ],
+        },
+        {
+          goc: 't2.l2',
+          do: [['pose', 'kinhlup', 'pointAt', 'xekhunglong', true]],
+          interactive: {
+            type: 'tap',
+            hint: '🔎 Chạm soi chỗ ngồi duy nhất trên xe khủng long nhé!',
+            doneText: '✨ Xe chỉ có một chỗ ngồi! Mỗi lần một bạn thôi nhé!',
+            focus: { target: [A + 0.58, 0.42, -1.52], yaw: 0, pitch: 18, dist: 2.05, fov: 40 },
+            targets: [
+              {
+                at: { at: 'xe_a', d: [-0.02, 0.24, 0] },
+                size: 86,
+                do: [
+                  ['emit', 'sparkle', { at: 'xe_a', d: [0, 0.26, 0] }, { n: 14, area: [0.16, 0.12, 0.12] }],
+                ],
+              },
+            ],
+            onDone: [
+              ['pose', 'kinhlup', 'wave', [A + 0.6, 2.4]],
+              ['pose', 'com', 'clap', 'xekhunglong'],
+            ],
+          },
+        },
+        {
+          goc: 't2.l3',
+          focus: { target: [A - 0.16, 0.84, -1.24], yaw: 3, pitch: 5, dist: 4.5, fov: 41 },
+          do: [['pose', 'bong', 'wave', 'deoem', true], ['face', 'deo', 'bong'], ['face', 'deoem', 'bong']],
+        },
+        {
+          goc: 't2.l4',
+          focus: { target: [A + 0.82, 0.74, -1.32], yaw: -4, pitch: 6, dist: 3.7, fov: 41 },
+          do: [['pose', 'deo', 'idle', 'bong', true], ['face', 'com', 'deo']],
+        },
+        {
+          goc: 't2.l5',
+          focus: { target: [A + 0.24, 0.72, -1.32], yaw: 2, pitch: 6, dist: 3.7, fov: 41 },
+          do: [['pose', 'deoem', 'idle', 'bong', true], ['face', 'com', 'deoem']],
+        },
+        {
+          goc: 't2.l6',
+          focus: { target: [A - 0.12, 0.84, -1.22], yaw: 0, pitch: 5, dist: 4.4, fov: 41 },
+          do: [['pose', 'com', 'wave', [A - 0.1, 2.4], true], ['pose', 'bong', 'clap', 'com']],
+        },
+        {
+          goc: 't2.l7',
+          focus: { target: [A - 0.36, 1.04, -1.10], yaw: 2, pitch: 4, dist: 4.4, fov: 41 },
+          do: [['pose', 'sao', 'pointAt', 'com', true], ['face', 'com', 'sao']],
+        },
+      ],
+    },
+
+    // ── Cảnh 3: Đồng hồ cát (Trang 3, khu b, day)
+    {
+      zone: 'b',
+      light: 'day',
+      title: 'Đồng hồ cát',
+      camera: { target: [B + 0.08, 1.24, -1.42], yaw: 0, pitch: 3, dist: 6.7, fov: 41 },
+      close: { target: [B + 0.08, 0.82, -1.42], yaw: 0, pitch: 6, dist: 4.9, fov: 41 },
+      travelMs: 5300,
+      startActors: {
+        bong: { x: B - 2.08, z: -1.48, yaw: 30 },
+        com: { x: B - 0.16, z: -1.06, yaw: 16 },
+        deoem: { x: B + 0.66, z: -1.06, yaw: 12 },
+        deo: { x: B + 1.56, z: -1.02, yaw: -24 },
+        sao: { x: B - 2.28, y: 1.38, z: -1.36, yaw: 24 },
+        kinhlup: { x: B + 0.72, y: 1.12, z: -2.26, yaw: -14 },
+      },
+      setup: [
+        ['show', 'donghocat'],
+        ['turn', 'donghocat/bau', [0, 0, 0], 0],
+        ['size', 'donghocat/cat_tren', [1, 1, 1], 0],
+        ['size', 'donghocat/cat_duoi', [1, 0.08, 1], 0],
+        ['show', 'bangluot'],
+        ['show', 'the_deoem'],
+        ['show', 'the_deo'],
+        ['put', 'the_deoem', 'the1_spot', [0, 0, 0], 0, 0],
+        ['put', 'the_deo', 'the2_spot', [0, 0, 0], 0, 0],
+        ['show', 'xekhunglong_b'],
+        ['put', 'xekhunglong_b', [B + 1.46, 0.06, -1.96], [0, -14, 0], 0, 0],
+        ['show', 'xedo_cam_b'],
+        ['show', 'xedo_xanh_b'],
+        ['put', 'xedo_cam_b', 'xedocam_b', [0, -8, 0], 0, 0],
+        ['put', 'xedo_xanh_b', 'xedoxanh_b', [0, 8, 0], 0, 0],
+        ['gian', 'deo'],
+        ['gian', 'deoem'],
+      ],
+      cham: [
+        { goc: 't3.c1', at: 'donghocat', d: [0, 0.40, 0], tu: 0, den: 1 },
+        { goc: 't3.c3', at: 'deo', d: [0, 0.52, 0], tu: 2, den: 2 },
+        { goc: 't3.c2', at: 'deoem', d: [0, 0.36, 0], tu: 4, den: 4 },
+      ],
+      beats: [
+        {
+          goc: 't3.l1',
+          focus: { target: [B - 0.96, 0.76, -1.68], yaw: 2, pitch: 7, dist: 3.95, fov: 41 },
+          do: [
+            ['pose', 'bong', 'pointAt', 'donghocat', true],
+            ['emit', 'sparkle', 'dh_spot', { n: 10, area: [0.16, 0.18, 0.12] }],
+            ['face', 'com', 'donghocat'],
+          ],
+        },
+        {
+          goc: 't3.l2',
+          focus: { target: [B - 0.16, 0.78, -1.42], yaw: 2, pitch: 6, dist: 4.5, fov: 41 },
+          do: [['pose', 'com', 'wave', 'deo', true], ['face', 'deo', 'com'], ['face', 'deoem', 'com']],
+        },
+        {
+          goc: 't3.l3',
+          focus: { target: [B + 0.72, 0.78, -1.32], yaw: -3, pitch: 6, dist: 4.3, fov: 41 },
+          do: [['pose', 'deo', 'pointAt', 'donghocat', true], ['face', 'deoem', 'deo']],
+        },
+        {
+          goc: 't3.l4',
+          do: [['pose', 'deoem', 'wave', 'deo'], ['pose', 'com', 'pointAt', 'bangluot']],
+          interactive: {
+            type: 'drag',
+            strict: false,
+            hint: '📋 Kéo thẻ Dẻo em vào Lượt 1, thẻ Dẻo vào Lượt 2 nhé!',
+            doneText: '✨ Xếp xong thứ tự chơi rồi! Dẻo em trước, Dẻo sau!',
+            focus: { target: [B - 0.62, 0.56, -1.80], yaw: 6, pitch: 38, dist: 1.54, fov: 42 },
+            items: [
+              { prop: 'the_deoem', to: { at: 'bl_spot', d: [-0.115, 0.024, 0] }, rot: [0, 0, 0], size: 62, goalSize: 54, snap: 44, grab: [0, 0.03, 0] },
+              { prop: 'the_deo', to: { at: 'bl_spot', d: [0.115, 0.024, 0] }, rot: [0, 0, 0], size: 62, goalSize: 54, snap: 44, grab: [0, 0.03, 0] },
+            ],
+            onDone: [
+              ['emit', 'sparkle', 'bl_spot', { n: 12, area: [0.24, 0.08, 0.12] }],
+              ['pose', 'deoem', 'cheer', [B + 0.4, 2.4]],
+              ['pose', 'com', 'clap', [B, 2.4]],
+            ],
+          },
+        },
+        {
+          goc: 't3.l5',
+          focus: { target: [B + 0.92, 0.72, -1.68], yaw: -4, pitch: 4, dist: 4.35, fov: 41 },
+          do: [
+            ['put', 'the_deoem', { at: 'bl_spot', d: [-0.115, 0.024, 0] }, [0, 0, 0], 0, 0],
+            ['put', 'the_deo', { at: 'bl_spot', d: [0.115, 0.024, 0] }, [0, 0, 0], 0, 0],
+            ['put', 'xedo_cam_b', [B + 1.48, 0.06, -2.38], [0, -8, 0], 900, 0],
+            ['put', 'xedo_xanh_b', [B + 2.18, 0.06, -2.32], [0, -28, 0], 900, 0],
+            ['pose', 'deo', 'wave', [B + 0.8, 2.4], true],
+            ['pose', 'deoem', 'cheer', [B + 0.5, 2.4]],
+          ],
+        },
+        {
+          goc: 't3.l6',
+          do: [['pose', 'bong', 'pointAt', 'donghocat']],
+          interactive: {
+            type: 'swipe',
+            hint: '⏳ Vuốt lật đồng hồ cát để bắt đầu lượt của Dẻo em!',
+            doneText: '🦕 Brừm brừm! Cát đang chảy, Dẻo em vui vẻ chạy xe!',
+            at: { at: 'dh_spot', d: [0, 0.19, 0] },
+            size: 168,
+            strokes: 4,
+            focus: { target: [B - 1.18, 0.68, -1.84], yaw: 0, pitch: 18, dist: 1.16, fov: 40 },
+            drive: [
+              ['turn', 'donghocat/bau', [0, 0, 180], [0, 0, 0]],
+            ],
+            steps: [
+              { at: 0.45, do: [['size', 'donghocat/cat_tren', [1, 0.55, 1], 320], ['size', 'donghocat/cat_duoi', [1, 0.48, 1], 320]] },
+              { at: 0.85, do: [['size', 'donghocat/cat_tren', [1, 0.22, 1], 320], ['size', 'donghocat/cat_duoi', [1, 0.82, 1], 320]] },
+            ],
+            each: [
+              ['emit', 'sparkle', { at: 'dh_spot', d: [0, 0.20, 0.06] }, { n: 5, area: [0.10, 0.12, 0.06] }],
+            ],
+            onDone: [
+              ['put', 'xekhunglong_b', [B + 1.98, 0.06, -1.92], [0, 12, 0], 1100, 0],
+              ['emit', 'sparkle', { at: 'dh_spot', d: [0, 0.22, 0] }, { n: 12, area: [0.14, 0.14, 0.10] }],
+              ['pose', 'deoem', 'cheer', [B + 0.5, 2.4]],
+              ['pose', 'bong', 'clap', [B - 0.8, 2.4]],
+            ],
+          },
+        },
+        {
+          goc: 't3.l7',
+          focus: { target: [B - 0.08, 0.96, -1.32], yaw: 0, pitch: 5, dist: 5.0, fov: 41 },
+          do: [
+            ['turn', 'donghocat/bau', [0, 0, 180], 0],
+            ['size', 'donghocat/cat_tren', [1, 0.25, 1], 0],
+            ['size', 'donghocat/cat_duoi', [1, 0.78, 1], 0],
+            ['put', 'xekhunglong_b', [B + 1.98, 0.06, -1.92], [0, 12, 0], 0, 0],
+            ['pose', 'sao', 'cheer', [B - 0.4, 2.4], true],
+            ['pose', 'deo', 'clap', [B + 0.6, 2.4]],
+          ],
+        },
+      ],
+    },
+
+    // ── Cảnh 4: Thêm một tí nữa? (Trang 4, khu b, golden)
+    {
+      zone: 'b',
+      light: 'golden',
+      title: 'Thêm một tí nữa?',
+      camera: { target: [B + 0.08, 1.24, -1.42], yaw: 0, pitch: 3, dist: 6.7, fov: 41 },
+      close: { target: [B + 0.08, 0.82, -1.42], yaw: 0, pitch: 6, dist: 4.9, fov: 41 },
+      travelMs: 2000,
+      startActors: {
+        bong: { x: B - 2.08, z: -1.48, yaw: 28 },
+        com: { x: B - 0.16, z: -1.06, yaw: 16 },
+        deoem: { x: B + 0.86, z: -1.06, yaw: -22 },
+        deo: { x: B + 1.82, z: -1.02, yaw: -32 },
+        sao: { x: B - 2.28, y: 1.38, z: -1.36, yaw: 24 },
+        kinhlup: { x: B + 0.72, y: 1.12, z: -2.26, yaw: -14 },
+      },
+      setup: [
+        ['show', 'donghocat'],
+        ['turn', 'donghocat/bau', [0, 0, 180], 0],
+        ['size', 'donghocat/cat_tren', [1, 0.05, 1], 0],
+        ['size', 'donghocat/cat_duoi', [1, 1, 1], 0],
+        ['show', 'bangluot'],
+        ['show', 'the_deoem'],
+        ['show', 'the_deo'],
+        ['put', 'the_deoem', { at: 'bl_spot', d: [-0.115, 0.024, 0] }, [0, 0, 0], 0, 0],
+        ['put', 'the_deo', { at: 'bl_spot', d: [0.115, 0.024, 0] }, [0, 0, 0], 0, 0],
+        ['show', 'xekhunglong_b'],
+        ['put', 'xekhunglong_b', [B + 1.18, 0.06, -1.96], [0, -14, 0], 0, 0],
+        ['show', 'xedo_cam_b'],
+        ['show', 'xedo_xanh_b'],
+        ['gian', 'deo'],
+        ['gian', 'deoem'],
+      ],
+      cham: [
+        { goc: 't4.c1', at: 'donghocat', d: [0, 0.40, 0], tu: 0, den: 1 },
+        { goc: 't4.c2', at: 'deoem', d: [0, 0.36, 0], tu: 2, den: 4 },
+        { goc: 't4.c3', at: 'com', d: [0, 0.56, 0], tu: 6, den: 6 },
+      ],
+      beats: [
+        {
+          goc: 't4.l1',
+          focus: { target: [B - 0.12, 0.72, -1.58], yaw: 2, pitch: 8, dist: 4.5, fov: 41 },
+          do: [['pose', 'deoem', 'idle', 'xekhunglong_b'], ['pose', 'deo', 'pointAt', 'donghocat']],
+        },
+        {
+          goc: 't4.l2',
+          focus: { target: [B + 1.08, 0.72, -1.42], yaw: -3, pitch: 5, dist: 4.1, fov: 41 },
+          do: [['pose', 'deoem', 'gasp', 'deo', true]],
+        },
+        {
+          goc: 't4.l3',
+          focus: { target: [B + 1.38, 0.76, -1.36], yaw: -5, pitch: 6, dist: 3.9, fov: 41 },
+          do: [['pose', 'deo', 'pointAt', 'xekhunglong_b', true], ['face', 'deoem', 'deo']],
+        },
+        {
+          goc: 't4.l4',
+          focus: { target: [B - 0.36, 0.80, -1.36], yaw: 3, pitch: 6, dist: 4.7, fov: 41 },
+          do: [['pose', 'bong', 'wave', 'deoem', true], ['face', 'deoem', 'bong']],
+        },
+        {
+          goc: 't4.l5',
+          focus: { target: [B + 1.24, 0.70, -1.42], yaw: -2, pitch: 6, dist: 4.0, fov: 41 },
+          do: [
+            ['pose', 'deoem', 'reachTouch', 'xekhunglong_b', true],
+            ['put', 'xekhunglong_b', [B + 1.80, 0.06, -1.96], [0, 8, 0], 650, 0],
+            ['pose', 'deo', 'wave', 'deoem'],
+          ],
+        },
+        {
+          goc: 't4.l6',
+          do: [['put', 'xekhunglong_b', [B + 1.80, 0.06, -1.96], [0, 8, 0], 0, 0], ['pose', 'bong', 'pointAt', 'donghocat']],
+          interactive: {
+            type: 'swipe',
+            hint: '⏳ Vuốt lật đồng hồ cát lần nữa cho lượt của Dẻo nhé!',
+            doneText: '✨ Lượt mới bắt đầu! Dẻo em giỏi quá!',
+            at: { at: 'dh_spot', d: [0, 0.19, 0] },
+            size: 168,
+            strokes: 4,
+            focus: { target: [B - 1.18, 0.68, -1.84], yaw: 0, pitch: 18, dist: 1.16, fov: 40 },
+            drive: [
+              ['turn', 'donghocat/bau', [0, 0, 360], [0, 0, 180]],
+            ],
+            steps: [
+              { at: 0.45, do: [['size', 'donghocat/cat_tren', [1, 0.85, 1], 300], ['size', 'donghocat/cat_duoi', [1, 0.15, 1], 300]] },
+              { at: 0.85, do: [['size', 'donghocat/cat_tren', [1, 0.72, 1], 300], ['size', 'donghocat/cat_duoi', [1, 0.30, 1], 300]] },
+            ],
+            each: [
+              ['emit', 'sparkle', { at: 'dh_spot', d: [0, 0.20, 0.06] }, { n: 5, area: [0.10, 0.12, 0.06] }],
+            ],
+            onDone: [
+              ['emit', 'sparkle', 'dh_spot', { n: 12, area: [0.16, 0.14, 0.10] }],
+              ['pose', 'com', 'clap', [B, 2.4]],
+              ['pose', 'deo', 'cheer', [B + 0.9, 2.4]],
+            ],
+          },
+        },
+        {
+          goc: 't4.l7',
+          focus: { target: [B + 0.02, 0.84, -1.32], yaw: 0, pitch: 5, dist: 4.9, fov: 41 },
+          do: [
+            ['turn', 'donghocat/bau', [0, 0, 0], 0],
+            ['size', 'donghocat/cat_tren', [1, 0.75, 1], 0],
+            ['size', 'donghocat/cat_duoi', [1, 0.28, 1], 0],
+            ['put', 'xekhunglong_b', [B + 1.80, 0.06, -1.96], [0, 8, 0], 0, 0],
+            ['pose', 'com', 'cheer', [B, 2.6], true],
+            ['pose', 'bong', 'clap', [B - 0.5, 2.6]],
+            ['pose', 'deoem', 'cheer', [B + 0.5, 2.6]],
+          ],
+        },
+      ],
+    },
+
+    // ── Cảnh 5: Cùng chơi vui (Trang 5, khu c, dusk)
+    {
+      zone: 'c',
+      light: 'dusk',
+      title: 'Cùng chơi vui',
+      camera: { target: [C + 0.04, 1.24, -1.42], yaw: 0, pitch: 3, dist: 6.7, fov: 41 },
+      close: { target: [C + 0.04, 0.84, -1.36], yaw: 0, pitch: 5, dist: 4.9, fov: 41 },
+      travelMs: 5400,
+      startActors: {
+        bong: { x: C - 1.58, z: -1.10, yaw: 28 },
+        com: { x: C - 0.78, z: -0.96, yaw: 18 },
+        deoem: { x: C + 0.06, z: -1.04, yaw: 12 },
+        deo: { x: C + 0.88, z: -1.08, yaw: -24 },
+        sao: { x: C - 1.16, y: 1.36, z: -0.86, yaw: 20 },
+        kinhlup: { x: C + 0.68, y: 1.10, z: -2.26, yaw: -16 },
+      },
+      setup: [
+        ['show', 'xekhunglong_c'],
+        ['show', 'xedo_cam_c'],
+        ['show', 'xedo_xanh_c'],
+        ['put', 'xedo_cam_c', 'xedocam_c', [0, -10, 0], 0, 0],
+        ['put', 'xedo_xanh_c', 'xedoxanh_c', [0, 12, 0], 0, 0],
+        ['show', 'donghocat_c'],
+        ['size', 'donghocat_c/cat_tren', [1, 0.72, 1], 0],
+        ['size', 'donghocat_c/cat_duoi', [1, 0.35, 1], 0],
+        ['show', 'so_manhmoi'],
+        ['show', 'sothamtu'],
+        ['hide', 'sothamtu/viet1'],
+        ['hide', 'sothamtu/viet2'],
+        ['hide', 'sothamtu/dauan'],
+        ['hide', 'dauan'],
+        ['hide', 'trangbay'],
+        ['gian', 'deo'],
+        ['gian', 'deoem'],
+      ],
+      cham: [
+        { goc: 't5.c1', at: 'deo', d: [0, 0.52, 0], tu: 0, den: 0 },
+        { goc: 't5.c2', at: 'deoem', d: [0, 0.36, 0], tu: 2, den: 2 },
+        { goc: 't5.c3', at: 'kinhlup', d: [0, 0.40, 0], tu: 3, den: 3 },
+      ],
+      beats: [
+        {
+          goc: 't5.l1',
+          focus: { target: [C + 0.48, 0.78, -1.24], yaw: -3, pitch: 5, dist: 3.9, fov: 41 },
+          do: [['pose', 'deo', 'wave', 'deoem', true], ['face', 'deoem', 'deo']],
+        },
+        {
+          goc: 't5.l2',
+          do: [['pose', 'deoem', 'pointAt', 'xedo_cam_c', true]],
+          interactive: {
+            type: 'pick',
+            hint: '🏎️ Hai anh em nên chơi đường đua mini thế nào?',
+            focus: { target: [C + 0.24, 0.78, -1.36], yaw: 0, pitch: 6, dist: 4.5, fov: 41 },
+            options: [
+              'Chơi chung đường đua',
+              'Giữ riêng một mình',
+              'Cất hết đồ chơi đi',
+            ],
+            answer: 0,
+            wrong: '🤔 Chơi chung cùng nhau sẽ vui hơn nhiều đó!',
+            doneText: '✅ Đúng rồi! Cùng chia sẻ đường đua mini thật vui!',
+            saiDo: [['pose', 'deo', 'gasp', 'deoem'], ['pose', 'com', 'wave', 'deoem']],
+            onDone: [
+              ['pose', 'deo', 'cheer', [C + 0.5, 2.4]],
+              ['pose', 'deoem', 'cheer', [C + 0.3, 2.4]],
+              ['pose', 'com', 'clap', [C, 2.4]],
+              ['emit', 'sparkle', [C - 0.42, 0.22, -1.94], { n: 14, area: [0.85, 0.14, 0.35] }],
+            ],
+          },
+        },
+        {
+          goc: 't5.l3',
+          focus: { target: [C - 0.28, 0.68, -1.68], yaw: 0, pitch: 10, dist: 4.4, fov: 41 },
+          do: [
+            ['put', 'xedo_cam_c', [C + 0.18, 0.068, -2.36], [0, -14, 0], 1200, 0],
+            ['put', 'xedo_xanh_c', [C + 0.58, 0.068, -1.86], [0, -82, 0], 1200, 0],
+            ['pose', 'deo', 'cheer', [C + 0.4, 2.4]],
+            ['pose', 'deoem', 'cheer', [C + 0.2, 2.4]],
+            ['emit', 'sparkle', [C - 0.42, 0.24, -1.94], { n: 12, area: [0.90, 0.16, 0.36] }],
+          ],
+        },
+        {
+          goc: 't5.l4',
+          focus: { target: [C + 0.34, 0.96, -1.78], yaw: -2, pitch: 5, dist: 4.9, fov: 41 },
+          do: [['pose', 'kinhlup', 'cheer', [C + 0.2, 2.5], true], ['pose', 'com', 'clap', 'kinhlup']],
+        },
+        {
+          goc: 't5.l5',
+          focus: { target: [C + 1.92, 0.66, -1.88], yaw: -6, pitch: 18, dist: 1.65, fov: 41 },
+          do: [
+            ['pose', 'bong', 'wave', [C - 0.6, 2.4], true],
+            ['emit', 'sparkle', 'somanhmoi_c', { n: 10, area: [0.16, 0.10, 0.12] }],
+          ],
+        },
+        {
+          goc: 't5.l6',
+          focus: { target: [C + 2.22, 0.64, -1.88], yaw: -8, pitch: 22, dist: 1.52, fov: 40 },
+          do: [
+            ['show', 'sothamtu/viet1'],
+            ['show', 'sothamtu/viet2'],
+            ['show', 'sothamtu/dauan'],
+            ['glow', 'sothamtu/viet1', 0.65, 600, 0],
+            ['glow', 'sothamtu/viet2', 0.65, 900, 0],
+            ['glow', 'sothamtu/dauan', 0.75, 700, 0],
+            ['show', 'dauan'],
+            ['put', 'dauan', { at: 'sothamtu', d: [0.04, 0.18, 0.02] }, [0, 0, 0], 700, 0.08],
+            ['emit', 'sparkle', 'sothamtu', { ms: 2200, rate: 10, area: [0.20, 0.10, 0.12] }],
+          ],
+        },
+        {
+          goc: 't5.l7',
+          focus: { target: [C + 1.48, 1.18, -1.65], yaw: -6, pitch: 2, dist: 5.9, fov: 42 },
+          do: [
+            ['show', 'trangbay'],
+            ['put', 'trangbay', { at: 'sothamtu', d: [0.08, 0.70, 0.35] }, [-6, 0, 6], 1100, 0.12],
+            ...vo(9),
+            ['delay', 1400, ['put', 'trangbay', [C + 6.05, 3.3, -4.45], [-10, -28, 12], 2600, 0.45]],
+            ['delay', 300, ['emit', 'sparkle', 'trangbay', { ms: 1600, rate: 8, area: [0.16, 0.10, 0.06] }]],
+            ['delay', 1200, ['pose', 'com', 'wave', [C + 2.5, 2.0]]],
+            ['delay', 1200, ['pose', 'deo', 'wave', [C + 2.5, 2.0]]],
+            ['delay', 1200, ['pose', 'deoem', 'wave', [C + 2.5, 2.0]]],
+            ['delay', 4100, ['hide', 'trangbay']],
+          ],
+        },
+        {
+          text: 'Mấy câu hỏi nhỏ nào!',
+          focus: { target: [C - 0.18, 0.90, -1.24], yaw: 0, pitch: 5, dist: 4.9, fov: 41 },
+          do: [
+            ['hide', 'trangbay'],
+            ['pose', 'com', 'cheer', [C - 0.2, 3]],
+            ['pose', 'bong', 'cheer', [C - 0.4, 3]],
+            ['pose', 'deoem', 'cheer', [C + 0.1, 3]],
+            ['pose', 'deo', 'wave', [C + 0.4, 3]],
+          ],
+          interactive: { type: 'quiz' },
+        },
+        {
+          goc: 'ket',
+          focus: { target: [C - 0.18, 0.90, -1.24], yaw: 0, pitch: 5, dist: 4.6, fov: 41 },
+          do: [
+            ['show', 'dauan'],
+            ['glow', 'dauan', 0.65, 800, 0],
+            ['pose', 'com', 'clap', [C - 0.2, 3]],
+            ['pose', 'bong', 'cheer', [C - 0.4, 3]],
+            ['pose', 'deoem', 'cheer', [C + 0.1, 3]],
+            ['pose', 'deo', 'cheer', [C + 0.4, 3]],
+            ['pose', 'sao', 'cheer', [C - 0.2, 3]],
+            ['emit', 'confetti', [C - 0.18, 2.0, -0.75], { n: 28, area: [1.2, 0.1, 0.2] }],
+          ],
+        },
+      ],
+    },
+  ],
+};

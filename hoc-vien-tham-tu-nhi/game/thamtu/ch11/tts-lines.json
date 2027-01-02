@@ -1,0 +1,518 @@
+{
+ "chapter": "thamtu-ch11",
+ "title": "Chương 11: Quái Vật Trì Hoãn",
+ "lines": [
+  {
+   "id": "thamtu-ch11-t1-l1",
+   "goc": "tn11.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng thứ Bảy, Cốm gặp Dẻo em ở góc đọc của Nhà sách nhỏ."
+  },
+  {
+   "id": "thamtu-ch11-t1-l2",
+   "goc": "tn11.t1.l2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Cô giáo giao bài: đọc một truyện, rồi vẽ một bức tranh về truyện đó."
+  },
+  {
+   "id": "thamtu-ch11-t1-l3",
+   "goc": "tn11.t1.l3",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Thứ Hai phải nộp rồi. Mà tớ chưa làm gì cả."
+  },
+  {
+   "id": "thamtu-ch11-t1-l4",
+   "goc": "tn11.t1.l4",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em đẩy cuốn truyện sang một bên, mở hộp xếp hình."
+  },
+  {
+   "id": "thamtu-ch11-t1-l5",
+   "goc": "tn11.t1.l5",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Để lát nữa! Tớ xếp hình trước đã."
+  },
+  {
+   "id": "thamtu-ch11-t1-l6",
+   "goc": "tn11.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lát nữa rồi lại lát nữa, bao giờ mới làm?"
+  },
+  {
+   "id": "thamtu-ch11-t1-l7",
+   "goc": "tn11.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới: Quái vật “Lát Nữa” đang trốn ở đây!"
+  },
+  {
+   "id": "thamtu-ch11-t1-c1",
+   "goc": "tn11.t1.c1",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bài này to quá…"
+  },
+  {
+   "id": "thamtu-ch11-t1-c2",
+   "goc": "tn11.t1.c2",
+   "scene": "s1",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Xếp hình vui hơn!"
+  },
+  {
+   "id": "thamtu-ch11-t1-c3",
+   "goc": "tn11.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lát nữa là bao giờ?"
+  },
+  {
+   "id": "thamtu-ch11-t2-l1",
+   "goc": "tn11.t2.l1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tớ soi rồi! Cuốn truyện còn mới tinh, chưa mở trang nào."
+  },
+  {
+   "id": "thamtu-ch11-t2-l2",
+   "goc": "tn11.t2.l2",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Tờ giấy vẽ cũng trắng tinh. Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch11-t2-l3",
+   "goc": "tn11.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Dẻo em ơi, vì sao cậu chưa muốn làm?"
+  },
+  {
+   "id": "thamtu-ch11-t2-l4",
+   "goc": "tn11.t2.l4",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Bài to quá. Tớ sợ làm mãi không xong."
+  },
+  {
+   "id": "thamtu-ch11-t2-l5",
+   "goc": "tn11.t2.l5",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Thì ra Dẻo em không lười. Việc trông to quá, nên Dẻo em ngại bắt đầu."
+  },
+  {
+   "id": "thamtu-ch11-t2-l6",
+   "goc": "tn11.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Việc to thế, làm sao cho nhỏ lại được?"
+  },
+  {
+   "id": "thamtu-ch11-t2-l7",
+   "goc": "tn11.t2.l7",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ biết! Mình chia việc lớn thành mấy việc nhỏ."
+  },
+  {
+   "id": "thamtu-ch11-t2-c1",
+   "goc": "tn11.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch11-t2-c2",
+   "goc": "tn11.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giấy vẽ còn trắng tinh."
+  },
+  {
+   "id": "thamtu-ch11-t2-c3",
+   "goc": "tn11.t2.c3",
+   "scene": "s2",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ sợ không xong…"
+  },
+  {
+   "id": "thamtu-ch11-t3-l1",
+   "goc": "tn11.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lấy một tờ giấy, vẽ bốn ô nhỏ."
+  },
+  {
+   "id": "thamtu-ch11-t3-l2",
+   "goc": "tn11.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Việc một: đọc truyện. Việc hai: kể lại cho tớ nghe."
+  },
+  {
+   "id": "thamtu-ch11-t3-l3",
+   "goc": "tn11.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Việc ba: vẽ nét bút chì. Việc bốn: tô màu."
+  },
+  {
+   "id": "thamtu-ch11-t3-l4",
+   "goc": "tn11.t3.l4",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mình làm việc một trước. Xong việc nào, đánh dấu việc đó."
+  },
+  {
+   "id": "thamtu-ch11-t3-l5",
+   "goc": "tn11.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em mở truyện ra đọc. Truyện kể về một chú mèo con đi lạc."
+  },
+  {
+   "id": "thamtu-ch11-t3-l6",
+   "goc": "tn11.t3.l6",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ kể nhé: mèo con nghe tiếng chuông nhà, rồi tìm về được!"
+  },
+  {
+   "id": "thamtu-ch11-t3-l7",
+   "goc": "tn11.t3.l7",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em đánh dấu hai ô: đọc xong, kể xong."
+  },
+  {
+   "id": "thamtu-ch11-t3-c1",
+   "goc": "tn11.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bốn ô, bốn việc nhỏ."
+  },
+  {
+   "id": "thamtu-ch11-t3-c2",
+   "goc": "tn11.t3.c2",
+   "scene": "s3",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mèo con đi lạc!"
+  },
+  {
+   "id": "thamtu-ch11-t3-c3",
+   "goc": "tn11.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Từng việc một nhé!"
+  },
+  {
+   "id": "thamtu-ch11-t4-l1",
+   "goc": "tn11.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em vẽ nét chì được một nửa thì mỏi tay."
+  },
+  {
+   "id": "thamtu-ch11-t4-l2",
+   "goc": "tn11.t4.l2",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Tớ xếp hình một tí, rồi vẽ tiếp được không?"
+  },
+  {
+   "id": "thamtu-ch11-t4-l3",
+   "goc": "tn11.t4.l3",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cậu duỗi tay, nghỉ một chút thôi. Rồi vẽ nốt nhé."
+  },
+  {
+   "id": "thamtu-ch11-t4-l4",
+   "goc": "tn11.t4.l4",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Làm bài trước, chơi sau. Hộp xếp hình vẫn chờ cậu mà."
+  },
+  {
+   "id": "thamtu-ch11-t4-l5",
+   "goc": "tn11.t4.l5",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chỉ còn hai ô nữa thôi! Cố lên, Dẻo em!"
+  },
+  {
+   "id": "thamtu-ch11-t4-l6",
+   "goc": "tn11.t4.l6",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em duỗi tay, hít một hơi, rồi vẽ tiếp: mèo con, ngôi nhà, cái chuông."
+  },
+  {
+   "id": "thamtu-ch11-t4-l7",
+   "goc": "tn11.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi Dẻo em tô màu: mèo cam, nhà xanh, chuông vàng."
+  },
+  {
+   "id": "thamtu-ch11-t4-l8",
+   "goc": "tn11.t4.l8",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Xong cả bốn ô rồi!"
+  },
+  {
+   "id": "thamtu-ch11-t4-c1",
+   "goc": "tn11.t4.c1",
+   "scene": "s4",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Mèo cam, nhà xanh!"
+  },
+  {
+   "id": "thamtu-ch11-t4-c2",
+   "goc": "tn11.t4.c2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xếp hình chờ cậu nhé."
+  },
+  {
+   "id": "thamtu-ch11-t4-c3",
+   "goc": "tn11.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn mấy ô nữa?"
+  },
+  {
+   "id": "thamtu-ch11-t5-l1",
+   "goc": "tn11.t5.l1",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Việc to hoá ra là bốn việc nhỏ. Không khó như tớ nghĩ!"
+  },
+  {
+   "id": "thamtu-ch11-t5-l2",
+   "goc": "tn11.t5.l2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em cất bài vào cặp, để thứ Hai nộp cô."
+  },
+  {
+   "id": "thamtu-ch11-t5-l3",
+   "goc": "tn11.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giờ thì mình chơi xếp hình thôi!"
+  },
+  {
+   "id": "thamtu-ch11-t5-l4",
+   "goc": "tn11.t5.l4",
+   "scene": "s5",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Việc lớn chia nhỏ, làm từng việc một. Vụ án giải xong rồi!"
+  },
+  {
+   "id": "thamtu-ch11-t5-l5",
+   "goc": "tn11.t5.l5",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai bạn xếp một ngôi nhà, có mèo con ngồi trên mái."
+  },
+  {
+   "id": "thamtu-ch11-t5-l6",
+   "goc": "tn11.t5.l6",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ ghi vào Sổ Thám Tử: Việc lớn chia nhỏ, làm bài rồi mới chơi."
+  },
+  {
+   "id": "thamtu-ch11-t5-l7",
+   "goc": "tn11.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ sáng lên, rồi bay khẽ sang Nhà sách lớn."
+  },
+  {
+   "id": "thamtu-ch11-q1-cauHoi",
+   "goc": "tn11.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bài to quá, con làm sao?"
+  },
+  {
+   "id": "thamtu-ch11-q1-khen",
+   "goc": "tn11.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Chia nhỏ, làm từng việc."
+  },
+  {
+   "id": "thamtu-ch11-q1-goiY",
+   "goc": "tn11.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm vẽ mấy ô?"
+  },
+  {
+   "id": "thamtu-ch11-q1-lc1",
+   "goc": "tn11.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia thành việc nhỏ"
+  },
+  {
+   "id": "thamtu-ch11-q1-lc2",
+   "goc": "tn11.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để lát nữa"
+  },
+  {
+   "id": "thamtu-ch11-q1-lc3",
+   "goc": "tn11.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỏ không làm"
+  },
+  {
+   "id": "thamtu-ch11-q2-cauHoi",
+   "goc": "tn11.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm bài hay chơi trước?"
+  },
+  {
+   "id": "thamtu-ch11-q2-khen",
+   "goc": "tn11.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Làm bài trước, chơi sau."
+  },
+  {
+   "id": "thamtu-ch11-q2-goiY",
+   "goc": "tn11.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dẻo em làm gì trước?"
+  },
+  {
+   "id": "thamtu-ch11-q2-lc1",
+   "goc": "tn11.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Làm bài trước"
+  },
+  {
+   "id": "thamtu-ch11-q2-lc2",
+   "goc": "tn11.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi trước"
+  },
+  {
+   "id": "thamtu-ch11-q2-lc3",
+   "goc": "tn11.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chơi mãi"
+  },
+  {
+   "id": "thamtu-ch11-ket",
+   "goc": "tn11.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Lát Nữa!"
+  },
+  {
+   "id": "thamtu-ch11-t5-c2",
+   "goc": "tn11.t5.c2",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Không khó như tớ nghĩ!"
+  },
+  {
+   "id": "thamtu-ch11-t5-c3",
+   "goc": "tn11.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Làm xong, chơi thôi!"
+  },
+  {
+   "id": "thamtu-ch11-t5-c1",
+   "goc": "tn11.t5.c1",
+   "scene": "s5",
+   "voice": "deoem",
+   "speaker": "Dẻo em",
+   "text": "Nhà có mèo con!"
+  }
+ ]
+}

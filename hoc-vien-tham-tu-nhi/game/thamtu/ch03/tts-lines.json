@@ -1,0 +1,526 @@
+{
+ "chapter": "thamtu-ch03",
+ "title": "Chương 3: Vụ Án Chiếc Áo Mưa",
+ "lines": [
+  {
+   "id": "thamtu-ch03-t1-l1",
+   "goc": "tn03.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sáng nay trời nắng đẹp. Cốm tự chọn chiếc áo cam mình thích nhất."
+  },
+  {
+   "id": "thamtu-ch03-t1-l2",
+   "goc": "tn03.t1.l2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, con chọn áo đẹp lắm. Hợp với con ghê!"
+  },
+  {
+   "id": "thamtu-ch03-t1-l3",
+   "goc": "tn03.t1.l3",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cốm ơi, ba gửi con áo mưa vàng. Con mang theo nhé."
+  },
+  {
+   "id": "thamtu-ch03-t1-l4",
+   "goc": "tn03.t1.l4",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Trời nắng to thế này mà ba! Con không mang đâu!"
+  },
+  {
+   "id": "thamtu-ch03-t1-l5",
+   "goc": "tn03.t1.l5",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nói hơi to, rồi chạy vội ra cổng. Ba chưa kịp nói thêm gì."
+  },
+  {
+   "id": "thamtu-ch03-t1-l6",
+   "goc": "tn03.t1.l6",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, cậu quên chào ba mẹ kìa!"
+  },
+  {
+   "id": "thamtu-ch03-t1-l7",
+   "goc": "tn03.t1.l7",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "À… con chào ba, con chào mẹ ạ!"
+  },
+  {
+   "id": "thamtu-ch03-t1-c1",
+   "goc": "tn03.t1.c1",
+   "scene": "s1",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Áo mưa vàng của Cốm đây."
+  },
+  {
+   "id": "thamtu-ch03-t1-c2",
+   "goc": "tn03.t1.c2",
+   "scene": "s1",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cặp sách của Cốm gọn gàng ghê."
+  },
+  {
+   "id": "thamtu-ch03-t1-c3",
+   "goc": "tn03.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Áo cam của Cốm đẹp quá!"
+  },
+  {
+   "id": "thamtu-ch03-t2-l1",
+   "goc": "tn03.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giờ ra chơi, Cốm mở cặp lấy bút. Ơ kìa, áo mưa vàng nằm gọn trong cặp!"
+  },
+  {
+   "id": "thamtu-ch03-t2-l2",
+   "goc": "tn03.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vụ án mới! Ai đã bỏ áo mưa vào cặp tớ nhỉ?"
+  },
+  {
+   "id": "thamtu-ch03-t2-l3",
+   "goc": "tn03.t2.l3",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Để tớ soi! Trong túi áo có một mẩu giấy nhỏ."
+  },
+  {
+   "id": "thamtu-ch03-t2-l4",
+   "goc": "tn03.t2.l4",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Trên giấy vẽ mặt trời, đám mây và những giọt mưa. Nét vẽ màu xanh."
+  },
+  {
+   "id": "thamtu-ch03-t2-l5",
+   "goc": "tn03.t2.l5",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Tớ thấy một vệt tròn màu nâu ở góc giấy, giống vết cốc cà phê. Sáng nào ba cậu cũng uống cà phê đó!"
+  },
+  {
+   "id": "thamtu-ch03-t2-l6",
+   "goc": "tn03.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bút xanh, vết cà phê… Vậy là ba bỏ áo vào cặp rồi!"
+  },
+  {
+   "id": "thamtu-ch03-t2-l7",
+   "goc": "tn03.t2.l7",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba vẽ mây mưa. Hay chiều nay trời sẽ mưa nhỉ?"
+  },
+  {
+   "id": "thamtu-ch03-t2-c1",
+   "goc": "tn03.t2.c1",
+   "scene": "s2",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Mặt trời, mây và mưa này."
+  },
+  {
+   "id": "thamtu-ch03-t2-c2",
+   "goc": "tn03.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Áo mưa vàng nằm trong cặp."
+  },
+  {
+   "id": "thamtu-ch03-t2-c3",
+   "goc": "tn03.t2.c3",
+   "scene": "s2",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Vết cà phê đó!"
+  },
+  {
+   "id": "thamtu-ch03-t3-l1",
+   "goc": "tn03.t3.l1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ đã bảo không mang mà. Ba chẳng nghe ý tớ gì cả!"
+  },
+  {
+   "id": "thamtu-ch03-t3-l2",
+   "goc": "tn03.t3.l2",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Cốm ơi, cậu thấy thế nào?"
+  },
+  {
+   "id": "thamtu-ch03-t3-l3",
+   "goc": "tn03.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ thấy hơi bực. Tớ muốn tự chọn mọi thứ."
+  },
+  {
+   "id": "thamtu-ch03-t3-l4",
+   "goc": "tn03.t3.l4",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối cho biết ai bỏ áo. Nhưng chưa cho biết vì sao."
+  },
+  {
+   "id": "thamtu-ch03-t3-l5",
+   "goc": "tn03.t3.l5",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Muốn biết vì sao, cậu thử hỏi ba xem nào!"
+  },
+  {
+   "id": "thamtu-ch03-t3-l6",
+   "goc": "tn03.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chiều về, mình hỏi ba thật lễ phép nhé!"
+  },
+  {
+   "id": "thamtu-ch03-t3-l7",
+   "goc": "tn03.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ừ. Tớ sẽ hỏi: Ba ơi, vì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch03-t3-c1",
+   "goc": "tn03.t3.c1",
+   "scene": "s3",
+   "voice": "kinhlup",
+   "speaker": "Kính Lúp",
+   "text": "Manh mối chỉ là gợi ý thôi nhé!"
+  },
+  {
+   "id": "thamtu-ch03-t3-c2",
+   "goc": "tn03.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba vẽ mây mưa đấy."
+  },
+  {
+   "id": "thamtu-ch03-t3-c3",
+   "goc": "tn03.t3.c3",
+   "scene": "s3",
+   "voice": "bong",
+   "speaker": "Bông",
+   "text": "Hỏi ba là biết ngay!"
+  },
+  {
+   "id": "thamtu-ch03-t4-l1",
+   "goc": "tn03.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Buổi chiều, trời bỗng tối sầm. Mưa rơi lộp độp trên mái hiên cổng trường."
+  },
+  {
+   "id": "thamtu-ch03-t4-l2",
+   "goc": "tn03.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, mưa to quá! May mà có áo mưa trong cặp!"
+  },
+  {
+   "id": "thamtu-ch03-t4-l3",
+   "goc": "tn03.t4.l3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm lấy áo mưa vàng ra mặc. Áo che kín đầu, kín cả cặp sách."
+  },
+  {
+   "id": "thamtu-ch03-t4-l4",
+   "goc": "tn03.t4.l4",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Cốm ơi, mẹ đến đón con đây. Con mặc áo mưa rồi, giỏi quá!"
+  },
+  {
+   "id": "thamtu-ch03-t4-l5",
+   "goc": "tn03.t4.l5",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Áo màu vàng sáng giúp người lái xe dễ nhìn thấy con hơn đấy."
+  },
+  {
+   "id": "thamtu-ch03-t4-l6",
+   "goc": "tn03.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mẹ ơi, người con khô ráo, không bị lạnh chút nào ạ."
+  },
+  {
+   "id": "thamtu-ch03-t4-l7",
+   "goc": "tn03.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai mẹ con nắm tay nhau, đi chậm trên vỉa hè về nhà."
+  },
+  {
+   "id": "thamtu-ch03-t4-c1",
+   "goc": "tn03.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cặp sách khô ráo rồi."
+  },
+  {
+   "id": "thamtu-ch03-t4-c2",
+   "goc": "tn03.t4.c2",
+   "scene": "s4",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Mình đi chậm, nhìn đường nhé."
+  },
+  {
+   "id": "thamtu-ch03-t4-c3",
+   "goc": "tn03.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mưa rơi lộp độp vui ghê!"
+  },
+  {
+   "id": "thamtu-ch03-t5-l1",
+   "goc": "tn03.t5.l1",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba ơi, sáng nay con chưa đồng ý. Vì sao ba bỏ áo mưa vào cặp con ạ?"
+  },
+  {
+   "id": "thamtu-ch03-t5-l2",
+   "goc": "tn03.t5.l2",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Cảm ơn con đã hỏi lễ phép. Ba xem dự báo thời tiết, chiều nay có mưa."
+  },
+  {
+   "id": "thamtu-ch03-t5-l3",
+   "goc": "tn03.t5.l3",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Sáng nay ba vội quá, chưa kịp giải thích. Ba xin lỗi con nhé."
+  },
+  {
+   "id": "thamtu-ch03-t5-l4",
+   "goc": "tn03.t5.l4",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con cũng xin lỗi ba vì sáng nay con nói to ạ."
+  },
+  {
+   "id": "thamtu-ch03-t5-l5",
+   "goc": "tn03.t5.l5",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Con được tự chọn nhiều thứ: mặc áo màu gì, chơi trò gì, đọc truyện gì."
+  },
+  {
+   "id": "thamtu-ch03-t5-l6",
+   "goc": "tn03.t5.l6",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Còn chuyện an toàn, sức khoẻ thì ba mẹ dặn, vì ba mẹ đã gặp nhiều rồi."
+  },
+  {
+   "id": "thamtu-ch03-t5-l7",
+   "goc": "tn03.t5.l7",
+   "scene": "s5",
+   "voice": "me",
+   "speaker": "Mẹ",
+   "text": "Lúc nào con chưa đồng ý, cứ nói lễ phép và hỏi vì sao. Ba mẹ sẽ giải thích."
+  },
+  {
+   "id": "thamtu-ch03-t5-l8",
+   "goc": "tn03.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Con ghi vào Sổ Thám Tử: Chưa đồng ý thì hỏi lễ phép: Vì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch03-t5-l9",
+   "goc": "tn03.t5.l9",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trang sổ vừa ghi sáng lên, rồi bay vụt về phía siêu thị."
+  },
+  {
+   "id": "thamtu-ch03-q1-cauHoi",
+   "goc": "tn03.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chưa đồng ý với ba mẹ, con làm gì?"
+  },
+  {
+   "id": "thamtu-ch03-q1-khen",
+   "goc": "tn03.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Hỏi lễ phép, ba mẹ sẽ giải thích."
+  },
+  {
+   "id": "thamtu-ch03-q1-goiY",
+   "goc": "tn03.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tối về, Cốm hỏi ba thế nào?"
+  },
+  {
+   "id": "thamtu-ch03-q1-lc1",
+   "goc": "tn03.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hỏi lễ phép: Vì sao ạ?"
+  },
+  {
+   "id": "thamtu-ch03-q1-lc2",
+   "goc": "tn03.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hét thật to"
+  },
+  {
+   "id": "thamtu-ch03-q1-lc3",
+   "goc": "tn03.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giận dỗi bỏ đi"
+  },
+  {
+   "id": "thamtu-ch03-q2-cauHoi",
+   "goc": "tn03.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì sao nên mặc áo mưa sáng màu?"
+  },
+  {
+   "id": "thamtu-ch03-q2-khen",
+   "goc": "tn03.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Áo sáng màu giúp mình an toàn."
+  },
+  {
+   "id": "thamtu-ch03-q2-goiY",
+   "goc": "tn03.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mẹ nói gì lúc đón Cốm?"
+  },
+  {
+   "id": "thamtu-ch03-q2-lc1",
+   "goc": "tn03.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Người lái xe dễ thấy"
+  },
+  {
+   "id": "thamtu-ch03-q2-lc2",
+   "goc": "tn03.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Để trông thật ngầu"
+  },
+  {
+   "id": "thamtu-ch03-q2-lc3",
+   "goc": "tn03.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vì áo rẻ hơn"
+  },
+  {
+   "id": "thamtu-ch03-ket",
+   "goc": "tn03.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sổ Thám Tử có thêm: Vụ án Chiếc Áo Mưa!"
+  },
+  {
+   "id": "thamtu-ch03-t5-c1",
+   "goc": "tn03.t5.c1",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Áo mưa vàng phơi khô rồi."
+  },
+  {
+   "id": "thamtu-ch03-t5-c2",
+   "goc": "tn03.t5.c2",
+   "scene": "s5",
+   "voice": "ba",
+   "speaker": "Ba",
+   "text": "Ba luôn sẵn sàng giải thích."
+  },
+  {
+   "id": "thamtu-ch03-t5-c3",
+   "goc": "tn03.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hỏi lễ phép là giỏi nhất!"
+  }
+ ]
+}

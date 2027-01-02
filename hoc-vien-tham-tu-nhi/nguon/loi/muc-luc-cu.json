@@ -1,0 +1,455 @@
+{
+ "tn01": {
+  "so": 1,
+  "ten": "Lời Nói Dối Về Bình Nước",
+  "noi": [
+   "Bình nước màu xanh",
+   "Học Viện Thám Tử Nhí",
+   "Mải chơi quên uống",
+   "Lời nói dối",
+   "Dũng cảm nói thật"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn02": {
+  "so": 2,
+  "ten": "Vụ Án Cơn Giận Bùng Nổ",
+  "noi": [
+   "Sân bóng chày",
+   "Dấu giày to",
+   "Mây Giận",
+   "Đếm đến mười",
+   "Bắp xin lỗi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn03": {
+  "so": 3,
+  "ten": "Vụ Án Chiếc Áo Mưa",
+  "noi": [
+   "Cổng nhà Én",
+   "Áo mưa trong cặp",
+   "Cốm hơi bực",
+   "Cơn mưa buổi chiều",
+   "Vì sao ạ?"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn04": {
+  "so": 4,
+  "ten": "Lạc Đường Trong Siêu Thị",
+  "noi": [
+   "Bóng bay khủng long",
+   "Mẹ đâu rồi?",
+   "Quầy thu ngân",
+   "Nhờ cô thu ngân",
+   "Tìm thấy mẹ"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn05": {
+  "so": 5,
+  "ten": "Vụ Án Chai Nước Lạ",
+  "noi": [
+   "Chai nước không nhãn",
+   "Chai của ai?",
+   "Quả đỏ lạ",
+   "Hỏi mẹ Cốm",
+   "Nước lọc của nhà"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn06": {
+  "so": 6,
+  "ten": "Chiếc Bút Mất Tích",
+  "noi": [
+   "Bút sao mất tích",
+   "Tờ tranh vẽ dở",
+   "Tìm bình tĩnh",
+   "Chấm mực xanh",
+   "Lời xin lỗi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn07": {
+  "so": 7,
+  "ten": "Bóng Ma Trong Phòng Tối",
+  "noi": [
+   "Bóng lạ trên tường",
+   "Mây Sợ",
+   "Gọi Ba",
+   "Bóng ma là gì?",
+   "Đèn ngủ nhỏ"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn08": {
+  "so": 8,
+  "ten": "Quy Tắc Đồ Bơi An Toàn",
+  "noi": [
+   "Bộ đồ bơi",
+   "Vùng riêng tư",
+   "Được nói không",
+   "Tập nói Không",
+   "Kể ba mẹ ngay"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn09": {
+  "so": 9,
+  "ten": "Cơn Bão Ghen Tị",
+  "noi": [
+   "Quả trứng to nhất",
+   "Mây Ghen",
+   "Hỏi Na",
+   "Chị em Na",
+   "Hết ghen tị"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn10": {
+  "so": 10,
+  "ten": "Bị Trêu Chọc Ở Sân Chơi",
+  "noi": [
+   "Sân chơi chiều Chủ nhật",
+   "Vì sao Tí buồn?",
+   "Nói “Dừng lại”",
+   "Kể với Ba",
+   "Ai cũng có lượt"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn11": {
+  "so": 11,
+  "ten": "Quái Vật Trì Hoãn",
+  "noi": [
+   "Góc đọc Nhà sách nhỏ",
+   "Truyện chưa mở",
+   "Bốn việc nhỏ",
+   "Làm bài trước",
+   "Xong rồi mới chơi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn12": {
+  "so": 12,
+  "ten": "Lời Hứa Bị Bỏ Quên",
+  "noi": [
+   "Góc đọc Nhà sách lớn",
+   "Kẹp sách cá heo",
+   "Quên lời hứa",
+   "Trong phòng Nhím",
+   "Trả truyện"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn13": {
+  "so": 13,
+  "ten": "Khi Bạn Bè Cãi Nhau",
+  "noi": [
+   "Tháp khối đổ rồi!",
+   "Nghe từng bạn một",
+   "Đến lượt Khoai",
+   "Ai thắng, ai thua?",
+   "Tháp vừa cao vừa chắc"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn14": {
+  "so": 14,
+  "ten": "Nỗi Sợ Thuyết Trình",
+  "noi": [
+   "Nếp đâu rồi?",
+   "Nếp trong Bếp",
+   "Tập trước",
+   "Quên mất rồi!",
+   "Nếp kể xong rồi!"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn15": {
+  "so": 15,
+  "ten": "Chiếc Thang Máy Đột Ngột Dừng",
+  "noi": [
+   "Thang máy khựng lại",
+   "Nút chuông vàng",
+   "Nói vào loa",
+   "Không cạy cửa, không nhảy",
+   "Cửa mở rồi!"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn16": {
+  "so": 16,
+  "ten": "Khói Bốc Lên Từ Bếp",
+  "noi": [
+   "Trưa ở Quán mì",
+   "Không tự dập",
+   "Đứng ngoài vỉa hè",
+   "Không quay vào lấy đồ",
+   "Mọi người an toàn"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn17": {
+  "so": 17,
+  "ten": "Lời Mời Rủ Rê Nguy Hiểm",
+  "noi": [
+   "Thả thuyền giấy",
+   "Không thấy đáy hồ",
+   "Nói không là dũng cảm",
+   "Gọi người lớn",
+   "Thuyền giấy mới"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn18": {
+  "so": 18,
+  "ten": "Lời Cảm Ơn Thầm Lặng",
+  "noi": [
+   "Bến sạch bong",
+   "Vệt bánh xe nhỏ",
+   "Robot Bin lặng lẽ",
+   "Cảm ơn Bin!",
+   "Tấm thiệp cảm ơn"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn19": {
+  "so": 19,
+  "ten": "Khi Bé Bị Điểm Kém",
+  "noi": [
+   "Chiều trên Ngọn núi",
+   "Tờ giấy dưới tảng đá",
+   "Kính Lúp soi bài",
+   "Trước cửa nhà Tí",
+   "Nói thật rồi!"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn20": {
+  "so": 20,
+  "ten": "Cuộc Chiến Giành Đồ Chơi",
+  "noi": [
+   "Sáng ở Đảo Trò Chơi",
+   "Một chỗ ngồi",
+   "Đồng hồ cát",
+   "Thêm một tí nữa?",
+   "Cùng chơi vui"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn21": {
+  "so": 21,
+  "ten": "Tin Đồn Thất Thiệt",
+  "noi": [
+   "Chiều ở Khu tốc độ",
+   "Nghe nói chưa phải manh mối",
+   "Làm quen Đậu",
+   "Hiểu nhầm thôi",
+   "Ai cũng là bạn"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn22": {
+  "so": 22,
+  "ten": "Tai Nạn Điện Trong Nhà",
+  "noi": [
+   "Robot đứng im",
+   "Đèn đỏ nhỏ",
+   "Mẹ vào bếp",
+   "Ổ điện sát chân tường",
+   "Robot chạy rồi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn23": {
+  "so": 23,
+  "ten": "Nỗi Buồn Chia Xa",
+  "noi": [
+   "Chiều ở Vườn Cún",
+   "Quả bóng của Bơ",
+   "Ngồi nghe bạn",
+   "Khóc cũng được",
+   "Thiệp tặng Bơ"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn24": {
+  "so": 24,
+  "ten": "Quái Vật Nghiện Màn Hình",
+  "noi": [
+   "Màn hình sáng mãi",
+   "Cái ngáp",
+   "Thêm năm phút",
+   "Dừng lại khó lắm",
+   "Ra ngoài chơi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn25": {
+  "so": 25,
+  "ten": "An Toàn Giao Thông Cổng Trường",
+  "noi": [
+   "Cổng trường bên kia đường",
+   "Vạch trắng",
+   "Hình người màu đỏ",
+   "Sắp muộn rồi",
+   "Đèn xanh rồi"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn26": {
+  "so": 26,
+  "ten": "Bí Mật Của Bạn Thân",
+  "noi": [
+   "Bí mật bánh bất ngờ",
+   "Cái nhăn mặt",
+   "Hai loại bí mật",
+   "Kể với Mẹ",
+   "Ngồi nghỉ chờ mẹ"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn27": {
+  "so": 27,
+  "ten": "Học Cách Khen Ngợi",
+  "noi": [
+   "Chiếc thuyền giấy",
+   "Nếp gấp thẳng tắp",
+   "Khen trước, góp ý sau",
+   "Lời xin lỗi",
+   "Hai chiếc thuyền"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn28": {
+  "so": 28,
+  "ten": "Hai Vụ Án Người Lạ",
+  "noi": [
+   "Chú áo khoác xám",
+   "Không đi, không nhận",
+   "Kể cô giáo",
+   "Chuông cửa reo",
+   "Hỏi ba trước"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn29": {
+  "so": 29,
+  "ten": "Đại Hội Siêu Anh Hùng Cảm Xúc",
+  "noi": [
+   "Lâu đài cát",
+   "Ba đám mây",
+   "Chọn cách làm dịu",
+   "Mây Buồn, Mây Ghen",
+   "Siêu anh hùng cảm xúc"
+  ],
+  "dung": [
+   0,
+   0
+  ]
+ },
+ "tn30": {
+  "so": 30,
+  "ten": "Lễ Trao Huy Hiệu Thám Tử Vàng",
+  "noi": [
+   "Lễ trao huy hiệu",
+   "Lời hứa một, hai",
+   "Lời hứa ba, bốn",
+   "Lời hứa thứ năm",
+   "Thám Tử Vàng"
+  ],
+  "dung": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

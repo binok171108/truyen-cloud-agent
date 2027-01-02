@@ -1,0 +1,308 @@
+{
+ "book": "thamtu",
+ "title": "Cốm và Học Viện Thám Tử Nhí",
+ "count": 30,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "tn01",
+   "title": "Lời Nói Dối Về Bình Nước",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "tn02",
+   "title": "Vụ Án Cơn Giận Bùng Nổ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "tn03",
+   "title": "Vụ Án Chiếc Áo Mưa",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "tn04",
+   "title": "Lạc Đường Trong Siêu Thị",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "tn05",
+   "title": "Vụ Án Chai Nước Lạ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "tn06",
+   "title": "Chiếc Bút Mất Tích",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "tn07",
+   "title": "Bóng Ma Trong Phòng Tối",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "tn08",
+   "title": "Quy Tắc Đồ Bơi An Toàn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "tn09",
+   "title": "Cơn Bão Ghen Tị",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "tn10",
+   "title": "Bị Trêu Chọc Ở Sân Chơi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "tn11",
+   "title": "Quái Vật Trì Hoãn",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "tn12",
+   "title": "Lời Hứa Bị Bỏ Quên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "tn13",
+   "title": "Khi Bạn Bè Cãi Nhau",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "tn14",
+   "title": "Nỗi Sợ Thuyết Trình",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "tn15",
+   "title": "Chiếc Thang Máy Đột Ngột Dừng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "tn16",
+   "title": "Khói Bốc Lên Từ Bếp",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "tn17",
+   "title": "Lời Mời Rủ Rê Nguy Hiểm",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "old": "tn18",
+   "title": "Lời Cảm Ơn Thầm Lặng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "old": "tn19",
+   "title": "Khi Bé Bị Điểm Kém",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "old": "tn20",
+   "title": "Cuộc Chiến Giành Đồ Chơi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "old": "tn21",
+   "title": "Tin Đồn Thất Thiệt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "old": "tn22",
+   "title": "Tai Nạn Điện Trong Nhà",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "old": "tn23",
+   "title": "Nỗi Buồn Chia Xa",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "old": "tn24",
+   "title": "Quái Vật Nghiện Màn Hình",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "old": "tn25",
+   "title": "An Toàn Giao Thông Cổng Trường",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "old": "tn26",
+   "title": "Bí Mật Của Bạn Thân",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "old": "tn27",
+   "title": "Học Cách Khen Ngợi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "old": "tn28",
+   "title": "Hai Vụ Án Người Lạ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "old": "tn29",
+   "title": "Đại Hội Siêu Anh Hùng Cảm Xúc",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "old": "tn30",
+   "title": "Lễ Trao Huy Hiệu Thám Tử Vàng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  }
+ ]
+}

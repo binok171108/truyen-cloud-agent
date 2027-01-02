@@ -1,0 +1,694 @@
+{
+ "chapter": "traidat-ch08",
+ "title": "Chương 8: Tế bào có nhân và tảo đỏ",
+ "lines": [
+  {
+   "id": "traidat-ch08-t1-l1",
+   "goc": "td08.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian đáp xuống một vùng đất lạ. Đồng hồ chỉ: cách đây khoảng hai tỉ năm."
+  },
+  {
+   "id": "traidat-ch08-t1-l2",
+   "goc": "td08.t1.l2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trái Đất vừa ấm lại sau lần đóng băng, nên mình không bị lạnh nữa đâu."
+  },
+  {
+   "id": "traidat-ch08-t1-l3",
+   "goc": "td08.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, sao đất ở đây đỏ nâu như gạch vậy?"
+  },
+  {
+   "id": "traidat-ch08-t1-l4",
+   "goc": "td08.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trong đá có sắt, Cốm ạ. Gặp ôxy, sắt gỉ thành màu đỏ nâu."
+  },
+  {
+   "id": "traidat-ch08-t1-l5",
+   "goc": "td08.t1.l5",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đá mà cũng bị gỉ hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t1-l6",
+   "goc": "td08.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Giống cái đinh sắt để ngoài mưa lâu ngày cũng bị gỉ đó, Tí."
+  },
+  {
+   "id": "traidat-ch08-t1-l7",
+   "goc": "td08.t1.l7",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ôxy ấy là do các bạn vi khuẩn lam thở ra đó, nhớ không Cốm?"
+  },
+  {
+   "id": "traidat-ch08-t1-l8",
+   "goc": "td08.t1.l8",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đất rộng thế mà không có một ngọn cỏ nào hết!"
+  },
+  {
+   "id": "traidat-ch08-t1-l9",
+   "goc": "td08.t1.l9",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Sao Ước. Đất liền lúc này còn trơ trụi, chưa có cây cỏ nào."
+  },
+  {
+   "id": "traidat-ch08-t1-c1",
+   "goc": "td08.t1.c1",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+  },
+  {
+   "id": "traidat-ch08-t1-c2",
+   "goc": "td08.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đá đỏ nâu như gạch nung, đẹp mà trơ trụi quá!"
+  },
+  {
+   "id": "traidat-ch08-t1-c3",
+   "goc": "td08.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nắng chiếu lên đất đỏ lấp lánh!"
+  },
+  {
+   "id": "traidat-ch08-t2-l1",
+   "goc": "td08.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng có một vệt sáng rực lao xuống từ bầu trời!"
+  },
+  {
+   "id": "traidat-ch08-t2-l2",
+   "goc": "td08.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Oa! Cái gì rơi xuống vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t2-l3",
+   "goc": "td08.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là một tảng đá từ vũ trụ, rộng khoảng hai mươi ki-lô-mét đấy!"
+  },
+  {
+   "id": "traidat-ch08-t2-l4",
+   "goc": "td08.t2.l4",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rầm! Nó rơi xuống nơi ngày nay là nước Nam Phi."
+  },
+  {
+   "id": "traidat-ch08-t2-l5",
+   "goc": "td08.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cú va chạm tạo ra hố Vrê-đơ-phoóc, có thể rộng tới ba trăm ki-lô-mét."
+  },
+  {
+   "id": "traidat-ch08-t2-l6",
+   "goc": "td08.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ba trăm ki-lô-mét là rộng cỡ nào hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t2-l7",
+   "goc": "td08.t2.l7",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đi ô tô cũng mất bốn tiếng mới qua hết đấy, Cốm."
+  },
+  {
+   "id": "traidat-ch08-t2-l8",
+   "goc": "td08.t2.l8",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Các bạn nhỏ xíu có sao không, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t2-l9",
+   "goc": "td08.t2.l9",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "May mà trên cạn lúc này chưa có sinh vật nào. Còn dưới biển, vi khuẩn vẫn sống tiếp."
+  },
+  {
+   "id": "traidat-ch08-t2-l10",
+   "goc": "td08.t2.l10",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "May quá! Nhưng tớ vẫn run quá đi mất."
+  },
+  {
+   "id": "traidat-ch08-t2-c1",
+   "goc": "td08.t2.c1",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cái hố to như cả một vùng đất!"
+  },
+  {
+   "id": "traidat-ch08-t2-c2",
+   "goc": "td08.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ nấp sau Lịch Nhỏ cho an toàn!"
+  },
+  {
+   "id": "traidat-ch08-t2-c3",
+   "goc": "td08.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vệt sáng đó đẹp mà đáng sợ ghê!"
+  },
+  {
+   "id": "traidat-ch08-t3-l1",
+   "goc": "td08.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian nhảy tới cách đây khoảng một tỉ tám trăm triệu năm. Lịch Nhỏ đặt xuống bản đồ nhỏ của Trái Đất."
+  },
+  {
+   "id": "traidat-ch08-t3-l2",
+   "goc": "td08.t3.l2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhìn này, các lục địa đang trôi lại gần nhau."
+  },
+  {
+   "id": "traidat-ch08-t3-l3",
+   "goc": "td08.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Chúng trôi nhanh không, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t3-l4",
+   "goc": "td08.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Rất chậm, Cốm ạ. Chậm như móng tay mọc vậy thôi."
+  },
+  {
+   "id": "traidat-ch08-t3-l5",
+   "goc": "td08.t3.l5",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cuối cùng, chúng dính lại với nhau thành một siêu lục địa."
+  },
+  {
+   "id": "traidat-ch08-t3-l6",
+   "goc": "td08.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Siêu lục địa là gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t3-l7",
+   "goc": "td08.t3.l7",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Là một miền đất khổng lồ do nhiều lục địa dính vào nhau, Tí ạ."
+  },
+  {
+   "id": "traidat-ch08-t3-l8",
+   "goc": "td08.t3.l8",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vài trăm triệu năm sau, siêu lục địa lại nứt ra thành nhiều mảnh."
+  },
+  {
+   "id": "traidat-ch08-t3-l9",
+   "goc": "td08.t3.l9",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Giống cái bánh quy bị bẻ ra thành mấy miếng!"
+  },
+  {
+   "id": "traidat-ch08-t3-l10",
+   "goc": "td08.t3.l10",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi! Sau đó là gần một tỉ năm ấm áp, yên ổn, không có băng hà. Mọi thứ thay đổi rất chậm."
+  },
+  {
+   "id": "traidat-ch08-t3-l11",
+   "goc": "td08.t3.l11",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc ấy Trái Đất quay nhanh hơn bây giờ, nên một ngày chỉ dài hơn mười tám giờ một chút."
+  },
+  {
+   "id": "traidat-ch08-t3-l12",
+   "goc": "td08.t3.l12",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ngày ngắn như vậy thì ngủ trưa được ít lắm! Leng keng!"
+  },
+  {
+   "id": "traidat-ch08-t3-c1",
+   "goc": "td08.t3.c1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lục địa trôi từng chút một, qua hàng trăm triệu năm."
+  },
+  {
+   "id": "traidat-ch08-t3-c2",
+   "goc": "td08.t3.c2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ thích bánh quy hơn lục địa!"
+  },
+  {
+   "id": "traidat-ch08-t3-c3",
+   "goc": "td08.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Trái Đất quay vù vù, ngày ngắn xíu!"
+  },
+  {
+   "id": "traidat-ch08-t4-l1",
+   "goc": "td08.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới biển, Lịch Nhỏ bật màn tròn phóng to. Một tế bào lạ hiện ra, to hơn vi khuẩn hàng nghìn lần."
+  },
+  {
+   "id": "traidat-ch08-t4-l2",
+   "goc": "td08.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là tế bào có nhân. Cốm thấy cái nhân màu tím ở giữa không?"
+  },
+  {
+   "id": "traidat-ch08-t4-l3",
+   "goc": "td08.t4.l3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cái nhân là gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t4-l4",
+   "goc": "td08.t4.l4",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhân giống như chiếc hộp cất cuốn sách hướng dẫn của tế bào đấy, Tí."
+  },
+  {
+   "id": "traidat-ch08-t4-l5",
+   "goc": "td08.t4.l5",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bỗng có một con vi khuẩn bơi lại gần. Tế bào nuốt nó vào bụng!"
+  },
+  {
+   "id": "traidat-ch08-t4-l6",
+   "goc": "td08.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ối! Bạn vi khuẩn bị tiêu hóa mất rồi sao?"
+  },
+  {
+   "id": "traidat-ch08-t4-l7",
+   "goc": "td08.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không đâu, Sao Ước. Tế bào không tiêu hóa nó. Vi khuẩn ở lại làm nhà máy năng lượng."
+  },
+  {
+   "id": "traidat-ch08-t4-l8",
+   "goc": "td08.t4.l8",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tế bào có nhân là tổ tiên xa của cây cối, của động vật và cả của chúng ta nữa."
+  },
+  {
+   "id": "traidat-ch08-t4-l9",
+   "goc": "td08.t4.l9",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cả của Cốm nữa ư? Vui quá đi!"
+  },
+  {
+   "id": "traidat-ch08-t4-l10",
+   "goc": "td08.t4.l10",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khoảng một tỉ sáu trăm triệu năm trước, nhiều tế bào bắt đầu dính vào nhau thành một cơ thể."
+  },
+  {
+   "id": "traidat-ch08-t4-c1",
+   "goc": "td08.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhân tím cất sách hướng dẫn của tế bào."
+  },
+  {
+   "id": "traidat-ch08-t4-c2",
+   "goc": "td08.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tế bào mà cũng có nhà máy trong bụng!"
+  },
+  {
+   "id": "traidat-ch08-t4-c3",
+   "goc": "td08.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tế bào hồng lấp lánh như viên kẹo!"
+  },
+  {
+   "id": "traidat-ch08-t5-l1",
+   "goc": "td08.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian đưa cả nhóm tới một vùng biển nông, cách đây khoảng một tỉ năm."
+  },
+  {
+   "id": "traidat-ch08-t5-l2",
+   "goc": "td08.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, dưới biển có những búi đỏ và xanh kìa!"
+  },
+  {
+   "id": "traidat-ch08-t5-l3",
+   "goc": "td08.t5.l3",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là tảo đỏ và tảo xanh. Nhiều bạn chỉ nhỏ bằng con bọ chét thôi."
+  },
+  {
+   "id": "traidat-ch08-t5-l4",
+   "goc": "td08.t5.l4",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ bật màn phóng to. Một sợi tảo đỏ hiện ra, gồm nhiều tế bào nhỏ nối nhau."
+  },
+  {
+   "id": "traidat-ch08-t5-l5",
+   "goc": "td08.t5.l5",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Tảo đỏ cổ ấy là sinh vật đầu tiên mà người ta biết là có bố và mẹ."
+  },
+  {
+   "id": "traidat-ch08-t5-l6",
+   "goc": "td08.t5.l6",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Có bố và mẹ thì có gì đặc biệt vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch08-t5-l7",
+   "goc": "td08.t5.l7",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Con sinh ra sẽ mỗi đứa một khác, không giống hệt nhau đâu, Tí."
+  },
+  {
+   "id": "traidat-ch08-t5-l8",
+   "goc": "td08.t5.l8",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giống Cốm nhỉ! Cậu có nét của ba, lại có nét của mẹ."
+  },
+  {
+   "id": "traidat-ch08-t5-l9",
+   "goc": "td08.t5.l9",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ngày nay, trên đá ven biển vẫn có tảo đỏ trông rất giống tảo đỏ một tỉ năm trước."
+  },
+  {
+   "id": "traidat-ch08-t5-l10",
+   "goc": "td08.t5.l10",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Tế bào có nhân là tổ tiên của cây cối, động vật và chúng ta. Tảo đỏ là bạn có bố và mẹ đầu tiên."
+  },
+  {
+   "id": "traidat-ch08-t5-l11",
+   "goc": "td08.t5.l11",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chặng sau sẽ lạnh lắm đấy. Cả nhóm nhớ mặc áo ấm nhé!"
+  },
+  {
+   "id": "traidat-ch08-q1-cauHoi",
+   "goc": "td08.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhân tế bào giống như gì?"
+  },
+  {
+   "id": "traidat-ch08-q1-khen",
+   "goc": "td08.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Nhân cất sách hướng dẫn của tế bào."
+  },
+  {
+   "id": "traidat-ch08-q1-goiY",
+   "goc": "td08.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ bảo nhân cất cuốn gì?"
+  },
+  {
+   "id": "traidat-ch08-q1-lc1",
+   "goc": "td08.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hộp cất sách hướng dẫn"
+  },
+  {
+   "id": "traidat-ch08-q1-lc2",
+   "goc": "td08.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái ô tô nhỏ"
+  },
+  {
+   "id": "traidat-ch08-q1-lc3",
+   "goc": "td08.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đôi cánh bé"
+  },
+  {
+   "id": "traidat-ch08-q2-cauHoi",
+   "goc": "td08.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ôxy làm sắt trong đá gỉ thành màu gì?"
+  },
+  {
+   "id": "traidat-ch08-q2-khen",
+   "goc": "td08.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Sắt gỉ có màu đỏ nâu."
+  },
+  {
+   "id": "traidat-ch08-q2-goiY",
+   "goc": "td08.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giống cái đinh sắt bị gỉ."
+  },
+  {
+   "id": "traidat-ch08-q2-lc1",
+   "goc": "td08.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đỏ nâu"
+  },
+  {
+   "id": "traidat-ch08-q2-lc2",
+   "goc": "td08.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xanh lá"
+  },
+  {
+   "id": "traidat-ch08-q2-lc3",
+   "goc": "td08.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tím"
+  },
+  {
+   "id": "traidat-ch08-q3-cauHoi",
+   "goc": "td08.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tảo đỏ cổ là bạn đầu tiên có gì?"
+  },
+  {
+   "id": "traidat-ch08-q3-khen",
+   "goc": "td08.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Tảo đỏ cổ là bạn đầu tiên có bố và mẹ."
+  },
+  {
+   "id": "traidat-ch08-q3-goiY",
+   "goc": "td08.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Con sinh ra mỗi đứa một khác."
+  },
+  {
+   "id": "traidat-ch08-q3-lc1",
+   "goc": "td08.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bố và mẹ"
+  },
+  {
+   "id": "traidat-ch08-q3-lc2",
+   "goc": "td08.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đôi cánh"
+  },
+  {
+   "id": "traidat-ch08-q3-lc3",
+   "goc": "td08.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cái đuôi"
+  },
+  {
+   "id": "traidat-ch08-ket",
+   "goc": "td08.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Tảo đỏ!"
+  },
+  {
+   "id": "traidat-ch08-t5-c1",
+   "goc": "td08.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sợi tảo đỏ như một chuỗi hạt nhỏ xíu nối nhau."
+  },
+  {
+   "id": "traidat-ch08-t5-c2",
+   "goc": "td08.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ thích tảo đỏ, màu đẹp như kẹo!"
+  },
+  {
+   "id": "traidat-ch08-t5-c3",
+   "goc": "td08.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lần sau ra biển, tớ sẽ tìm tảo đỏ trên đá!"
+  }
+ ]
+}

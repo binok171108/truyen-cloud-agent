@@ -1,0 +1,111 @@
+{
+ "ma": "0f1a532c896fda7aea356035f9ab8a19",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch08/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vật to nhất là quả đồi đỏ bậc thang bên trái, cao gần hết khung. Lớp gần có tảng đá xanh thép góc trái và cột đá đội mũ bên phải. Tí, Cốm, Lịch Nhỏ vừa ra khỏi cổng xoáy, đủ mặt, chân chạm đất, không ai bị che."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch08/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là đồi bậc thang bên trái và chùm cột đá đội mũ bên phải, trên trời có tảng đá rực lửa kéo đuôi. Lớp gần có máy thời gian xanh và các hòn đá tròn. Ba bạn và Sao Ước rõ mặt; chân Tí sát mép trên phụ đề nhưng chưa bị cắt."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch08/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Sau lưng là đồi bậc thang giữa vịnh nước, xa bên trái còn thấy miệng hố vừa tạo ở trang trước. Lớp gần có đá xanh bên phải và máy thời gian. Tí đang quay nhìn sang trái, Cốm nhìn nghiêng, Lịch Nhỏ rõ mặt; không ai lơ lửng."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch08/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Màn tròn viền vỏ sò tím hồng là vật to nhất, sau nó là tường đá tím xếp cánh. Lớp gần có bụi tảo đỏ mép phải và chùm đá nhọn. Lịch Nhỏ quay hẳn về màn nên chỉ thấy cạnh, Tí và Cốm thấy rõ mặt, chân đứng trên cát."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch08/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Tường đá xếp lớp xanh tím chiếm cả nền, máy thời gian đang hạ xuống ở góc trái nên lơ lửng là đúng ý. Lớp gần có dãy tảo đỏ, tảo xanh và sỏi. Tí quay nghiêng nhìn máy đáp, Cốm và Lịch Nhỏ rõ mặt, không ai chìm cát."
+  },
+  {
+   "cho": "s2b4",
+   "hoi": "Đặt /tmp/soi/ch08/s2b4-truoc.jpg cạnh s2b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: đồng đất đỏ phẳng, tảng đá lửa ló dưới bảng trò. Sau: tảng đá mất, chỗ đó thành hố tròn to nhiều vành tím, giữa có gò và vòng lửa cam. Đổi rất rõ, bé hiểu mình đã kéo cho nó rơi. Lúc đầu đuôi lửa bị bảng trò che một phần."
+  },
+  {
+   "cho": "s3b2",
+   "hoi": "Đặt /tmp/soi/ch08/s3b2-truoc.jpg cạnh s3b2-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Bốn mảnh đất cam, hồng, tím, vàng từ sát vành bàn nước đã dời vào gần mảnh giữa, khe nước hẹp hẳn lại. Đúng câu trôi lại gần nhau, chưa dính liền; phần dính nằm ở câu s3b5 sau đó. Bé nhìn ra được."
+  },
+  {
+   "cho": "s4b5",
+   "hoi": "Đặt /tmp/soi/ch08/s4b5-truoc.jpg cạnh s4b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Con vi khuẩn cam nhỏ từ ngoài màng, bên trái, đã nằm trong bụng tế bào hồng, dưới nhân tím. Vòng đích xanh biến mất. Vi khuẩn khá nhỏ so với tế bào nhưng màu cam nổi trên nền hồng nên vẫn thấy được."
+  },
+  {
+   "cho": "s5b4",
+   "hoi": "Đặt /tmp/soi/ch08/s5b4-truoc.jpg cạnh s5b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Sáu tế bào đỏ rải hai bên màn đã xếp chồng lên hai tế bào có sẵn, thành một sợi tám đốt uốn nhẹ mọc từ hòn đá. Bé thấy ngay các hạt rời nối thành sợi. Đã hạ hai hạt trên cùng vì trước đó nằm dưới bảng trò, không chạm được."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/08.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Kém nhất: s4b3 (màn tế bào bị cắt ở mép phải, khung dành cho Tí đang hỏi), s5b6 (màn cũng cụt bên phải), s3b5 (chỉ thấy cái mũ của Lịch Nhỏ ở góc trái). Giữ ba câu này vì vật hay người nói vẫn rõ. Đã sửa: s3b7, s3b11, s4b7, s4b8, s4b10, s5b5, s5b7 từng cắt Tí ở mép trái; s2b5, s2b7 từng bị đồi che hố; s4b9, s5b8 từng cắt màn."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch08/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 6 là màn kính tròn có chân giữa các cột đá chồng; bìa chương 7 là bãi biển thấp có vách dốc, hải đăng và dãy đá nấm. Bìa chương 8 là miệng hố va chạm rộng nằm ngang, hai bên đồi bậc thang và cột đá đội mũ, bóng dáng khác hẳn hai bìa kia."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu nào. Mặt đồng hồ trên máy thời gian và đĩa ngày của Lịch Nhỏ chỉ có vạch, chấm, không có chữ. Chữ thấy được đều là giao diện và phụ đề, đọc rõ."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: ban.glb: 5228 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ bàn nước 5228: nó chiếm gần hết khung ở s3b2, vành vàng có khía và lòng nước cong nhìn mịn, giảm lưới sẽ thấy gãy khúc ở vành."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: dinh.glb: 5620 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ đinh sắt 5620: đinh cao hơn đầu các bạn ở s1b6, gồm thân sắt sáng và sáu mảng gỉ mọc dần, mỗi mảng là một nút riêng nên cần lưới."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: hoto.glb: 6336 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ miệng hố 6336: là vật chính của trang 2 và ảnh bìa, rộng 11 mét, có ba vành và gò giữa, nhìn cận ở s2b5 vẫn tròn đều."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: man.glb: 4640 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ khung màn 4640: vành tròn với vòng hạt vỏ sò phóng to ở s4b4 và s5b4, hạt tròn bóng, bớt lưới là lộ cạnh ngay."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: nay.glb: 5304 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ cảnh bờ biển ngày nay 5304: trong màn có tảng đá, hàng tảo đỏ, bọt sóng, mây và mặt trời ở s5b9, tính ra mỗi món khá nhẹ."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: ngay.glb: 7880 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ đĩa ngày 7880: có quả địa cầu quay, mây và vòng hạt giờ sáng dần ở s3b11. Hơi nặng so với cỡ trên hình nhưng chỉ hiện một cảnh, lệnh vẽ vẫn thấp."
+  },
+  {
+   "cho": "nhac7",
+   "hoi": "Lệnh kiểm nhắc: nha.glb: 6600 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ gia đình tảo 6600: gồm sáu bạn bố, mẹ, bốn con, mỗi bạn nhiều đốt có mặt riêng ở s5b8, trung bình khoảng 1100 mỗi bạn."
+  },
+  {
+   "cho": "nhac8",
+   "hoi": "Lệnh kiểm nhắc: tebao.glb: 8046 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ tế bào 8046: vật chính của trang 4, có màng, nhân, hạt màu, mặt cười, tay và cuốn sách ở từng nút, được phóng đầy khung ở s4b4."
+  },
+  {
+   "cho": "nhac9",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s1b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ khung s1b1: ảnh thật cho thấy lúc ra cổng cả ba bàn chân nằm trên phụ đề, chỉ khi bước ra gần máy thì sát mép; khung này kéo rộng để thấy vùng đất."
+  }
+ ]
+}

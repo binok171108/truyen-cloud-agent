@@ -1,0 +1,121 @@
+{
+ "ma": "1f283aa1d5dc0dd4363e79925f733377",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch09/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là dãy vây đá đen nghiêng sát biển. Lớp gần có máy thời gian đang hạ xuống (bên trái) và vòng cổng xoáy, trước nữa là vũng nước mưa. Ba bạn đứng trên đá, mặt rõ; máy còn lơ lửng vì đang đáp, đúng lời."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch09/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là quả địa cầu đội mũ băng trên giá đá. Lớp gần có máy thời gian và tuyết phủ trên đá. Cốm, Tí, Lịch Nhỏ chưa mặc áo ấm (áo hiện sau gần hai giây), không ai che mặt ai, chân đều trên tuyết."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch09/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Ô cửa sổ băng nhìn xuống biển là vật to nhất, trên đầu có vòm băng treo nhũ. Lớp gần: vũng nước tan đầy chấm màu và mô băng. Đủ mặt bốn bạn, chỉ Sao Ước bay, chân Tí sát mép phụ đề mà chưa bị che."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch09/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Núi lửa tím miệng cam phun khói đen chiếm giữa nền. Lớp gần là quả địa cầu bọc băng và mặt băng nứt nhiều cạnh. Không ai chìm đất; Cốm và Tí quay về phía núi nên thấy mặt nghiêng."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch09/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Rừng lá Charnia hồng tím cao hơn hẳn người là thứ to nhất. Lớp gần có máy thời gian đang hạ xuống giữa bọt và ống vỏ hình cốc bên phải. Ba bạn đứng trên cát, Cốm ngoảnh nhìn lá nên chỉ thấy nửa mặt."
+  },
+  {
+   "cho": "s6",
+   "hoi": "Mở /tmp/shots/ch09/s6b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Sau lưng là bậc thềm cát với các cột vỏ hình cốc, bên trái còn vài lá Charnia. Lớp gần có tấm thảm vi khuẩn với Kimberella và ba con Dickinsonia đỏ. Ba bạn không che nhau, chân chạm cát."
+  },
+  {
+   "cho": "s1b7",
+   "hoi": "Đặt /tmp/soi/ch09/s1b7-truoc.jpg cạnh s1b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: sáu mảnh đất nâu ghép khít một khối. Sau: sáu mảnh xa nhau, xoay lệch, biển xanh lấp vào giữa. Hiểu ngay là mình vừa vuốt cho lục địa tách ra. Lịch Nhỏ chỉ lộ góc mũ ở mép trái."
+  },
+  {
+   "cho": "s2b4",
+   "hoi": "Đặt /tmp/soi/ch09/s2b4-truoc.jpg cạnh s2b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: băng chỉ ở chỏm trên, thấy rộng đất nâu và biển. Sau: băng phủ xuống gần xích đạo, chỉ còn một dải xanh, tuyết bay quanh. Xoay thì băng lan, nhìn hai ảnh hiểu được."
+  },
+  {
+   "cho": "s3b8",
+   "hoi": "Đặt /tmp/soi/ch09/s3b8-truoc.jpg cạnh s3b8-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: màn tối, chỉ vệt đèn rọi miệng phun nước nóng. Sau: sáng lên, hiện ba đám vi khuẩn tím, hồng, vàng có mắt ở hai bên miệng phun. Bé thấy rõ mình đã tìm ra đủ ba."
+  },
+  {
+   "cho": "s4b7",
+   "hoi": "Đặt /tmp/soi/ch09/s4b7-truoc.jpg cạnh s4b7-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: địa cầu trắng băng, vịnh phía sau lát kín tấm băng. Sau: địa cầu xanh nâu trong lớp khí cam, vịnh thành nước xanh, trời ấm hơn, Cốm và Tí reo. Kéo thanh là băng tan, dễ hiểu."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/09.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Ba câu kém nhất: s1b4 (phụ đề từng cắt ngang Cốm và Lịch Nhỏ) và s5b3 (Lịch Nhỏ từng chỉ lộ mũ) đều đã sửa bằng khung lùi xa, nay thấy trọn cả nhóm; ở s5b3 Lịch Nhỏ quay về phía lá lúc đầu câu rồi mới quay ra. s4b8 giữ nguyên dù suối bột đá nhạt và khuất một phần sau lưng các bạn."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch09/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Chương 7 là vịnh có tháp đèn và chồng đá tròn, chương 8 là bậc đá phẳng với miệng hố lớn. Chương 9 bỏ màu còn hàng vây đá nhọn nghiêng, một quả cầu lớn nằm bên phải và người đội mũ len: bóng dáng khác hẳn."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu nào. Chữ nhìn thấy chỉ là phụ đề, thẻ tên chương, nút Giúp bé và câu đố, đều đúng dấu; địa cầu và bản đồ không ghi chữ."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: cuaso.glb: 11882 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Ô cửa sổ băng chiếm gần nửa khung ở nhiều câu trang 3, gồm khung băng, tảo, miệng phun và ba đám vi khuẩn cử động riêng; dưới trần 13.000."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: diacau.glb: 12484 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Quả địa cầu là vật chính trang 2 và 4, nhìn rất gần; số tam giác nằm ở sáu vành mảnh băng rời phải hiện từng lớp khi bé xoay."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: dickin.glb: 4928 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Dickinsonia cần đủ lưới để các khía toả từ sống lưng ra viền, ở s6b5 nhìn cận thấy khía rõ và mềm, bớt đi sẽ gãy."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: phienda.glb: 5600 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Phiến đá có dấu in Dickinsonia chìm trên mặt, s6b9 và s6b10 nhận ra ngay hình khía; phần lớn tam giác nằm ở dấu in ấy."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: rodinia.glb: 8904 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bản đồ bầu dục có khung gỗ đồng và sáu mảnh đất có núi riêng, mỗi mảnh phải dời được trong trò vuốt, và khung s1b7 quay cận."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: taono.glb: 5400 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Sáu đám tảo nở rời nhau để mọc lần lượt trên vịnh, mỗi đám chưa tới một nghìn tam giác; trong s4b9 chỉ thấy thành vệt xanh sau lưng các bạn."
+  },
+  {
+   "cho": "nhac7",
+   "hoi": "Lệnh kiểm nhắc: tuyet.glb: 6118 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Một món phủ cả bờ đá: thảm tuyết, mũ tuyết trên từng vây đá và tảng băng ngoài biển, trải rộng hơn hai mươi mét nên số này là vừa."
+  },
+  {
+   "cho": "nhac8",
+   "hoi": "Lệnh kiểm nhắc: vung.glb: 4450 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Vũng nước tan có hai đàn vi sinh vật nhiều màu bơi riêng, s3b4 nhìn gần thấy rõ từng hạt, hợp lời chen chúc."
+  },
+  {
+   "cho": "nhac9",
+   "hoi": "Lệnh kiểm nhắc: không thấy vật nào đổi ở s2b4. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Máy so không nhận ra vì quả cầu vẫn nằm một chỗ, nhưng ảnh sau thấy băng lan từ chỏm xuống gần xích đạo, đất nâu gần như mất."
+  },
+  {
+   "cho": "nhac10",
+   "hoi": "Lệnh kiểm nhắc: phụ đề che chân ở khung mở cảnh s2b1. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Ảnh s2b1 thấy cả đôi dép của Tí ngay trên mép khung phụ đề, hai bạn kia cao hơn; chỉ sát chứ không bị che."
+  }
+ ]
+}

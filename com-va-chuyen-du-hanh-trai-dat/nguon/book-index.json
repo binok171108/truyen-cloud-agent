@@ -82,7 +82,7 @@
    "map": null,
    "minigame": null,
    "reward": null,
-   "ready": false
+   "ready": true
   },
   {
    "n": 9,
@@ -92,7 +92,7 @@
    "map": null,
    "minigame": null,
    "reward": null,
-   "ready": false
+   "ready": true
   },
   {
    "n": 10,

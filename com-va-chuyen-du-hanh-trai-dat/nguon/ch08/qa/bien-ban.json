@@ -1,0 +1,24 @@
+{
+ "chuong": "08",
+ "dat": true,
+ "ma": "0f1a532c896fda7aea356035f9ab8a19",
+ "ban": "2027-01-02",
+ "luc": "2027-01-02T10:43:32.274Z",
+ "tro": [
+  "s2b4 slider",
+  "s3b2 drag",
+  "s4b5 drag",
+  "s5b4 tap"
+ ],
+ "nhac": [
+  "ban.glb: 5228 tam giác",
+  "dinh.glb: 5620 tam giác",
+  "hoto.glb: 6336 tam giác",
+  "man.glb: 4640 tam giác",
+  "nay.glb: 5304 tam giác",
+  "ngay.glb: 7880 tam giác",
+  "nha.glb: 6600 tam giác",
+  "tebao.glb: 8046 tam giác",
+  "phụ đề che chân ở khung mở cảnh s1b1"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "chuong": "07",
+ "dat": true,
+ "ma": "c0dcfd469bfd9baa078df62efb374f5e",
+ "ban": "2027-01-02",
+ "luc": "2027-01-02T10:22:37.447Z",
+ "tro": [
+  "s2b4 swipe",
+  "s3b1 tap",
+  "s4b8 slider",
+  "s5b5 drag"
+ ],
+ "nhac": [
+  "diacau.glb: 9960 tam giác",
+  "hopbun.glb: 4102 tam giác"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ma": "f0d6bf9658230aae0031ec62bed02e9a",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch01/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Căn phòng mở mặt trước dưới mái ngói đỏ là vật to nhất, trong có cửa sổ tròn và kệ sách xanh. Lớp gần có thảm caro xanh, bụi hoa và xe đạp. Cốm đứng cửa nhìn nghiêng, chân chạm đất, không ai bị che."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch01/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Kệ sách xanh đầy gáy màu và bàn học có quả địa cầu là nền chính. Gần có thảm caro hình mặt trời. Tí rõ mặt, Cốm nhìn nghiêng, chân váy Cốm sát mép phụ đề."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch01/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mặt nhà gỗ trắng có giàn hoa và ba tấm bảng đèn là vật to nhất. Gần có chậu hoa xanh và ghế băng lam. Cả ba bạn thấy mặt, chân trên hiên."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch01/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Đồng hồ hoa khổng lồ cao gấp ba các bạn. Gần có bồn hoa vàng cam ở chân đồng hồ và chậu cây bên hiên. Ba bạn đứng bên trái, rõ mặt, không che số nào trên mặt đồng hồ."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch01/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vòm cổng cài đèn và hoa là vật to nhất. Gần có máy thời gian trên bệ vòng tròn và bàn nút 3 2 1. Tí đứng trước máy, che một phần đồng hồ của máy, mặt ba bạn vẫn rõ."
+  },
+  {
+   "cho": "s2b1",
+   "hoi": "Đặt /tmp/soi/ch01/s2b1-truoc.jpg cạnh s2b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ngăn kéo bàn học lúc đầu đóng, kéo xong thì thò ra rõ phía trên thảm, Tí giơ tay lên má ngạc nhiên. Bé thấy đúng việc mình vừa làm."
+  },
+  {
+   "cho": "s3b9",
+   "hoi": "Đặt /tmp/soi/ch01/s3b9-truoc.jpg cạnh s3b9-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ba thẻ chữ ở trên biến mất khi nối xong, ba bức tranh trên tường hết vòng chờ và hiện trọn. Bé biết mỗi luật ứng với một tranh."
+  },
+  {
+   "cho": "s4b6",
+   "hoi": "Đặt /tmp/soi/ch01/s4b6-truoc.jpg cạnh s4b6-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Kim đồng hồ từ số 24 lùi về gần 23, hai con khủng long hiện ra bên phải. Rất rõ, vừa quay xong là có khủng long."
+  },
+  {
+   "cho": "s5b5",
+   "hoi": "Đặt /tmp/soi/ch01/s5b5-truoc.jpg cạnh s5b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ba nút 3, 2, 1 được bấm sáng nhạt đi, đèn trên vòm cổng đổi từ cam tắt sang vàng sáng, Cốm giơ tay. Bé thấy cổng đã bật."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/01.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Câu kém nhất là s3b9: phụ đề che nửa người cả nhóm, đã sửa bằng cách lùi máy quay, nay thấy trọn chân. Hai câu kế là s1b9 Tí quay lưng nhìn cửa sổ đúng lời kể và s4b9 chỉ có mặt đồng hồ vì lời chỉ vào chấm đỏ, giữ nguyên."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch01/textures/poster.webp cạnh canh.jpg trong REPO/huong-dan/chuong-mau và ảnh bìa một chương của truyện đã xong. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Đây là chương đầu nên so với chương 2 và 3: bìa chương 1 là nhà và vườn ban ngày, chương 2 là vòm sao giữa vũ trụ, chương 3 là nón núi lửa. Không trùng bóng."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Ba thẻ chữ Không mang, Bong bóng, Chỉ nhìn đọc rõ, đúng dấu. Đồng hồ có số 24, 6, 12, 18 và bàn nút có 3, 2, 1. Không có biển hiệu khác."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: khu a khá giống chương có sẵn chunghia ch16 khu b (91%). Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Đã chụp cảnh 4 chương 16 để so: bên đó là phòng ngủ có giường xanh, kệ gỗ, cửa sổ vuông mái cam. Phòng Tí có bàn học, cửa sổ tròn, kệ sách. Chỉ giống kiểu nhà mở mặt trước."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: khu a khá giống chương có sẵn chunghia ch20 khu b (91%). Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Xem bìa chương 20: phòng có tủ áo xanh ngọc, vali, giường gỗ, trời thu vàng. Phòng Tí mùa xuân, không có giường và không có vali."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: khu a khá giống chương có sẵn chunghia ch30 khu a (93%). Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Xem bìa chương 30: phòng tối có lều vải, bảng vàng, thảm tròn, trăng ngoài cửa. Phòng Tí ban ngày, thảm vuông caro, mái có ô cửa nhỏ. Giống nhất ở mái ngói đỏ."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: bang1.glb: 4398 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bảng luật bong bóng có ba hình nhân vật nhỏ nổi lên, bé phải nhìn ra các bạn trong tranh."
+  },
+  {
+   "cho": "nhac5",
+   "hoi": "Lệnh kiểm nhắc: bang2.glb: 4398 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bảng luật chỉ nhìn có con mắt và dấu cấm nổi, được đưa vào gần ở nhiều câu của trang 3."
+  },
+  {
+   "cho": "nhac6",
+   "hoi": "Lệnh kiểm nhắc: bang3.glb: 4398 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bảng luật không mang có túi và hòn sỏi nhỏ, cần đủ nét để hiểu mà không phải đọc chữ."
+  },
+  {
+   "cho": "nhac7",
+   "hoi": "Lệnh kiểm nhắc: bangnut.glb: 4100 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Bàn nút có ba nút số nổi, khung hình s5b5 đưa rất gần để bé bấm."
+  },
+  {
+   "cho": "nhac8",
+   "hoi": "Lệnh kiểm nhắc: dongho.glb: 12500 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Đồng hồ hoa là vật chủ đạo của trang 4, viền là vài chục bông hoa nặn rời, có câu s4b9 quay sát vào số 24."
+  },
+  {
+   "cho": "nhac9",
+   "hoi": "Lệnh kiểm nhắc: klong1.glb: 5020 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Khủng long cổ dài hiện cao ngang đồng hồ, cổ và lưng cong cần trơn."
+  }
+ ]
+}

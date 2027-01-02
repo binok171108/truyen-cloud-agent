@@ -15,7 +15,7 @@ class The(World):
         uc = mix(mix('#fbe7c6', '#fff6e2', ss(b, -.4, .4)), '#f2cfa2', ss(e, .15, .55)*.6); uc = mix(uc, mix(mix('#e08a58', '#f6b880', ss(b+.5*e, -.5, .6)), '#dc8a64', ss(a-.3*b, .2, .7)*.6), ss(y+.12*e, .16, .55)); uc = mix(uc, mix('#b08cb8', '#f0b8a4', ss(b+a, -.5, .5)), ss(y+.3*e, 1.8, 4.2)*.75); uc = mix(uc, mix('#8fe0d6', '#4cc4d0', ss(-z, 2.4, 7.5)), ss(-y, .10, .5)*(z < -1.5)*.92)
         xr = x-.35*np.sin(z*.7); k1 = ss(xr, -6.0, -5.55); k2 = ss(xr, 6.12, 6.55); c = mix(mix(va, bg, k1), uc, k2); self._col(self.terr, c)
 W = The('/home/user/book/ch07', zones=dict(a=A, b=B_, c=C), theme='desert', seed=71, path=None, ground=D.dat, theme_over=dict(density=0.0, flowers={}, hill=.45, ground=['#f4d9a8', '#ffeecb', '#e2b98e'], far=['#cfe2f0', '#e8f2fa'], leaf=['#8c7ba6', '#b4a0b8', '#d8c0c0', '#f0dcc8'], grass=['#f4d9a8', '#e8c894', '#dcb488', '#d0a880'], mount=['#a4bce4', '#c4d6f0', '#f4f8ff'], edge='#fdeac0', beach=0))
-track(W); small(W, 1.0); r = np.random.default_rng(71); G = W.h
+import kho; kho.mo(W, 1.0); r = np.random.default_rng(71); G = W.h
 def thap(x, z, a): return min(G(W.x0+x+a*i, z+a*j) for i, j in ((0,0),(1,0),(-1,0),(0,1),(0,-1)))      # chỗ đất thấp nhất dưới chân, để không hở gầm
 def khoi(x, z, prof, col, n=18, y=None, am=.12, f=1.5, sd=None, sq=.9, prof_='stone', yaw=None, sm=True, goc=0, bake=True):      # khối đá vòng quanh trục: prof = (bán kính, cao) từ chân lên; goc > 0: cạnh gãy như băng
     y = thap(x, z, prof[0][0]*.8) if y is None else y; sd = int(r.integers(99)) if sd is None else sd; yaw = r.uniform(0, 6.28) if yaw is None else yaw; V_ = []; m = len(prof)
@@ -147,4 +147,4 @@ for i in range(34):      # vỏ sò, sỏi trắng trên bãi
 W.add([tube(curve([(-2.25,.05,-1.42), (-1.9,.10,-1.52), (-1.55,.07,-1.50), (-1.25,.13,-1.62)], 4), .060, .035), cap((-1.85,.10,-1.52), (-1.72,.27,-1.60), .026, .012)], lambda P, n: mix('#a88c74', '#f0dcc0', ss(n[:,1]+nz3(P*np.array([1,5,5]), 5)*.4, -.5, .8)), 'wood', res=.4)      # khúc gỗ trôi
 for k, z in enumerate((-.95,-1.3,1.35,1.75)):
     for x0 in (-5.2, -1.2, 2.6): gonc(x0+(k % 2)*.9, x0+(k % 2)*.9+3.2, z, ph=x0+k, c=('#f0d0a4', '#fff8e8'), h=.022)
-W.mountains('low', amp=.42); report() if 'LIST' in os.environ else None; W.finish(bake='nobake' not in sys.argv)
+W.mountains('low', amp=.42); report() if 'LIST' in os.environ else None; W.zone('c'); W.mark('danam', .6,.9,-3.25); W.zone('all', 0); W.finish(bake='nobake' not in sys.argv)

@@ -1,0 +1,76 @@
+{
+ "ma": "c0dcfd469bfd9baa078df62efb374f5e",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch07/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vách đá cam và tím sau vịnh nước xanh là vật to nhất, trên có mặt trời vàng. Gần có các cụm đá phủ thảm xanh và cát vân nắng. Ba bạn vừa ra khỏi cổng, rõ mặt, chân chạm cát."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch07/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Màn kính tròn viền đỏ đồng cao gấp đôi các bạn. Gần có cụm đá thảm xanh sau chân các bạn và vân nắng trên cát. Tí, Cốm, Lịch Nhỏ đứng trái, không ai bị màn che."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch07/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Khối đá phủ rêu xanh lớn dưới mặt nước chiếm nửa trái. Gần là bốn cụm thảm xanh trên đế đá tím. Khung này chỉ cho xem thảm, Cốm ló một phần ở mép phải, không ai bị chìm."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch07/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Núi lửa tím giữa dãy vách băng là vật to nhất. Gần có quả địa cầu trên giá vàng và các tảng băng nhỏ. Ba bạn đứng trên băng phía trái, thấy đủ mặt và chân."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch07/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Mỏm đá đỏ có hải đăng và vách đá cam hai bên là nền. Gần có máy thời gian bên trái, lối đi gỗ với phao cứu sinh bên phải. Ba bạn đứng trên cát, Tí đang quay nghiêng nhìn ra biển."
+  },
+  {
+   "cho": "s2b4",
+   "hoi": "Đặt /tmp/soi/ch07/s2b4-truoc.jpg cạnh s2b4-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Hai đám mây che mặt trời tách ra hai bên, mặt trời vàng hiện trọn trên đỉnh màn và trời sáng hơn. Bé hiểu gạt mây là có nắng."
+  },
+  {
+   "cho": "s3b1",
+   "hoi": "Đặt /tmp/soi/ch07/s3b1-truoc.jpg cạnh s3b1-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Ba vòng chạm trên thảm xanh biến mất, nhiều bọt khí tròn nổi lên tới mặt nước. Nhìn là biết bọt từ thảm bay ra."
+  },
+  {
+   "cho": "s4b8",
+   "hoi": "Đặt /tmp/soi/ch07/s4b8-truoc.jpg cạnh s4b8-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Quả địa cầu trắng băng đổi thành xanh và nâu, núi lửa phun cụm khí hồng, tuyết ngừng rơi. Thay đổi rất rõ."
+  },
+  {
+   "cho": "s5b5",
+   "hoi": "Đặt /tmp/soi/ch07/s5b5-truoc.jpg cạnh s5b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Các lớp tròn mỏng xanh và nâu nằm rải trên cát xếp thành một chồng như bánh, có mặt cười. Bé hiểu đá lớn lên từng lớp."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/07.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Câu kém nhất là s2b4: phụ đề che nửa người ba bạn, đã lùi máy quay, nay thấy trọn chân. Hai câu kế là s2b2 Tí bị cắt mép trái và s2b6 cũng vậy, giữ vì khung ưu tiên chuỗi vi khuẩn trên màn."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch07/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Bìa chương 5 là tháp đá xếp tầng trên biển phẳng, chương 6 là màn tròn lớn giữa cột đá cuội, chương 7 là bãi biển có hải đăng nhọn, cánh buồm và chồng đá bánh kem có mặt cười."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Không có biển hiệu chữ. Đồng hồ trên máy thời gian chỉ có vạch, vở của Tí chỉ có nét giả chữ."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: diacau.glb: 9960 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Quả địa cầu có lớp đất, lớp băng và lớp khí bao quanh đổi nhau, hiện to ở cả chín câu của trang 4, và các lớp không hiện cùng lúc."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: hopbun.glb: 4102 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ. Hộp bùn có năm con vi khuẩn nặn rời nằm trong nước và bùn, khung s4b7 đưa vào gần nên cần mặt tròn."
+  }
+ ]
+}

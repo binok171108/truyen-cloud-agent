@@ -8,7 +8,7 @@ A, B_, C = -12, 0, 12
 _shr = shr
 def shr(W, x, z, s=.4, fl=None): _shr(W, x, z, s, fl, n=5)
 W = World('/home/user/book/ch01', zones=dict(a=A, b=B_, c=C), theme='spring', seed=11, path='brick', theme_over=dict(density=.8, hill=.7, leaf=['#35807c', '#5aaa78', '#90cc78', '#cbea98']))
-track(W); small(W, .62)
+import kho; kho.mo(W, .62)
 r = np.random.default_rng(11); RED_ = ('tiles', '#ec8672'); KEM = '#fff6e6'
 def anhdao(x, z, s=1.0):      # anh đào tròn, tán hồng nhạt
     y = W.h(W.x0+x, z); W.add([cap((x,y-.05,z), (x+.05*s,y+1.15*s,z), .12*s, .075*s), cap((x+.03*s,y+.75*s,z), (x+.38*s,y+1.25*s,z), .055*s, .035*s)], '#96725a', 'wood', res=.4)

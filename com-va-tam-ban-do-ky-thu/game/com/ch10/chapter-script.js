@@ -190,7 +190,7 @@ export const CHAPTER_SCRIPT = {
         { goc: 't4.l8', focus: khung(0.30, 0.78, -0.3, 2.3, 5, 6), do: [noi('baccu', [0.3, 3]), ...tre(1500, ['call', 'xoe', 0.5, false]), ...tre(2400, ['call', 'xoe', 0, false]), im('com', [0.35, 1.6])] },
         { goc: 't4.l9', focus: khung(-0.30, 0.74, -0.35, 2.3, 4), do: [['call', 'xoe', 0, false], noi('baccu', [-0.4, 2.2], 'pointAt'), ['fly', 'sao', [-1.18, 1.20, -0.30], [-0.3, 2.6], 1.4], ...tre(300, ['call', 'bando', 10]), ...tre(1500, im('sao', [-0.3, 2.6], 'cheer'))] },
         { goc: 't4.l10', focus: khung(3.30, 0.92, -1.3, 3.6, 4), do: [...tre(1500, ['focus', khung(4.72, 0.98, -2.3, 2.25, 1, 3)]), ['drop', 'com'], ['hide', 'bando'], ['walk', 'baccu', [4.36, -1.86], [4.6, 2], 4.2], noi('baccu', [4.8, 1.6]), ['call', 'treo', 1], ['walk', 'com', [2.28, -0.30], [3.6, 0.8], 2.0], ['fly', 'sao', [3.62, 1.42, -1.1], [4.2, 2], 2.4]] },
-        { goc: 't4.l11', focus: khung(4.74, 1.03, -2.5, 1.92, 0, 2), do: [['call', 'treo', 1], noi('baccu', [4.9, 1.6], 'cheer'), ...TR.flatMap((p, i) => tre(500 + i * 380, ['emit', 'star', [p[0] + 0.18, p[1] - 0.11, p[2] + 0.06], { n: 3 }]))] },
+        { goc: 't4.l11', focus: khung(4.60, 0.90, -2.3, 2.55, 1, 2), do: [['call', 'treo', 1], noi('baccu', [4.9, 1.6], 'cheer'), ...TR.flatMap((p, i) => tre(500 + i * 380, ['emit', 'star', [p[0] + 0.18, p[1] - 0.11, p[2] + 0.06], { n: 3 }]))] },
         { goc: 't4.l12', focus: khung(3.95, 1.10, -0.9, 1.85, 3), do: [['call', 'treo', 1], ['fly', 'sao', [3.72, 1.20, -0.80], [3.7, 3], 1.8], noi('sao', [3.5, 3], 'cheer'), im('baccu', [3.6, 1.8], 'clap'), im('com', [3.4, 1.2]), ...tre(500, ['emit', 'star', 'sao', { n: 10 }])] },
       ] },
     // ═════ trang 5 · bức vẽ ở giữa bản đồ

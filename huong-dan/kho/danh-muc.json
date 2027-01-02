@@ -1,0 +1,551 @@
+{
+ "cay": {
+  "caytron": {
+   "nhom": "cây",
+   "ten": "cây tán tròn, dùng nhiều nhất",
+   "cao": 2.9
+  },
+  "bachduong": {
+   "nhom": "cây",
+   "ten": "bạch dương thân trắng",
+   "cao": 2.9
+  },
+  "thong": {
+   "nhom": "cây",
+   "ten": "thông nhiều tầng, truyện mùa đông tự phủ tuyết",
+   "cao": 3.6
+  },
+  "thongtuyet": {
+   "nhom": "cây",
+   "ten": "thông phủ tuyết dày",
+   "cao": 2.6
+  },
+  "tracba": {
+   "nhom": "cây",
+   "ten": "trắc bá dáng ngọn nến",
+   "cao": 3.0
+  },
+  "dua": {
+   "nhom": "cây",
+   "ten": "dừa, cọ",
+   "cao": 3.2
+  },
+  "chuoi": {
+   "nhom": "cây",
+   "ten": "chuối",
+   "cao": 1.7
+  },
+  "tre": {
+   "nhom": "cây",
+   "ten": "khóm tre",
+   "cao": 3.3
+  },
+  "lieu": {
+   "nhom": "cây",
+   "ten": "liễu rủ",
+   "cao": 3.0
+  },
+  "caydao": {
+   "nhom": "cây",
+   "ten": "đào nở hoa hồng",
+   "cao": 2.5
+  },
+  "caymai": {
+   "nhom": "cây",
+   "ten": "mai vàng",
+   "cao": 2.5
+  },
+  "caytao": {
+   "nhom": "cây",
+   "ten": "cây sai quả, mau=(đậm, nhạt) để đổi thành cam, đào, hồng",
+   "cao": 2.9
+  },
+  "chanhchau": {
+   "nhom": "cây",
+   "ten": "cây chanh, quất trong chậu đất",
+   "cao": 1.2
+  },
+  "keophi": {
+   "nhom": "cây",
+   "ten": "keo châu Phi tán dẹt",
+   "cao": 2.9
+  },
+  "baobab": {
+   "nhom": "cây",
+   "ten": "bao báp",
+   "cao": 3.4
+  },
+  "caygo": {
+   "nhom": "cây",
+   "ten": "cây gỗ rừng già có bạnh rễ",
+   "cao": 3.4
+  },
+  "duoc": {
+   "nhom": "cây",
+   "ten": "đước rễ vòm",
+   "cao": 2.0
+  },
+  "khuynhdiep": {
+   "nhom": "cây",
+   "ten": "khuynh diệp, bạch đàn",
+   "cao": 3.0
+  },
+  "bui": {
+   "nhom": "bụi và hoa",
+   "ten": "bụi lá, fl=màu hoa",
+   "cao": 0.5
+  },
+  "buihong": {
+   "nhom": "bụi và hoa",
+   "ten": "bụi hoa hồng",
+   "cao": 0.6
+  },
+  "duongxi": {
+   "nhom": "bụi và hoa",
+   "ten": "dương xỉ",
+   "cao": 0.5
+  },
+  "lato": {
+   "nhom": "bụi và hoa",
+   "ten": "khóm lá to xứ nóng",
+   "cao": 0.8
+  },
+  "chuoihoa": {
+   "nhom": "bụi và hoa",
+   "ten": "chuối hoa đỏ",
+   "cao": 1.0
+  },
+  "khomhoa": {
+   "nhom": "bụi và hoa",
+   "ten": "khóm hoa sát đất, mau=màu hoa",
+   "cao": 0.3
+  },
+  "chauhoa": {
+   "nhom": "bụi và hoa",
+   "ten": "chậu hoa, col=màu chậu, fl=màu hoa",
+   "cao": 0.6
+  },
+  "sen": {
+   "nhom": "bụi và hoa",
+   "ten": "sen trên mặt nước, y=mực nước",
+   "cao": 0.6
+  },
+  "lau": {
+   "nhom": "bụi và hoa",
+   "ten": "lau sậy ven nước",
+   "cao": 0.7
+  },
+  "cocao": {
+   "nhom": "bụi và hoa",
+   "ten": "khóm cỏ cao",
+   "cao": 0.6
+  },
+  "nam": {
+   "nhom": "bụi và hoa",
+   "ten": "khóm nấm, mau=màu mũ",
+   "cao": 0.3
+  },
+  "oaihuong": {
+   "nhom": "bụi và hoa",
+   "ten": "luống oải hương dài=m",
+   "cao": 0.35
+  },
+  "lua": {
+   "nhom": "bụi và hoa",
+   "ten": "ruộng lúa chín dài=m, sau=m",
+   "cao": 0.6
+  },
+  "luongrau": {
+   "nhom": "bụi và hoa",
+   "ten": "luống rau có ván dài=m",
+   "cao": 0.3
+  },
+  "da": {
+   "nhom": "đá, gỗ",
+   "ten": "hòn đá tròn",
+   "cao": 0.35
+  },
+  "dongda": {
+   "nhom": "đá, gỗ",
+   "ten": "đống đá cuội to",
+   "cao": 0.6
+  },
+  "khucgo": {
+   "nhom": "đá, gỗ",
+   "ten": "khúc gỗ mục có rêu, nấm",
+   "cao": 0.35
+  },
+  "dongcui": {
+   "nhom": "đá, gỗ",
+   "ten": "chồng củi",
+   "cao": 0.4
+  },
+  "vomda": {
+   "nhom": "đá, gỗ",
+   "ten": "vòm đá",
+   "cao": 1.7
+  },
+  "thacnuoc": {
+   "nhom": "đá, gỗ",
+   "ten": "thác nhỏ",
+   "cao": 2.2
+  },
+  "ghedai": {
+   "nhom": "đồ ngoài trời",
+   "ten": "ghế băng công viên",
+   "cao": 0.8
+  },
+  "dencot": {
+   "nhom": "đồ ngoài trời",
+   "ten": "đèn cột",
+   "cao": 2.3
+  },
+  "denda": {
+   "nhom": "đồ ngoài trời",
+   "ten": "đèn đá",
+   "cao": 0.9
+  },
+  "thunggo": {
+   "nhom": "đồ ngoài trời",
+   "ten": "thùng gỗ vuông",
+   "cao": 0.4
+  },
+  "thungtron": {
+   "nhom": "đồ ngoài trời",
+   "ten": "thùng tròn",
+   "cao": 0.6
+  },
+  "giomay": {
+   "nhom": "đồ ngoài trời",
+   "ten": "giỏ mây, fill=màu quả",
+   "cao": 0.22
+  },
+  "chumsanh": {
+   "nhom": "đồ ngoài trời",
+   "ten": "chum sành",
+   "cao": 0.45
+  },
+  "bomnuoc": {
+   "nhom": "đồ ngoài trời",
+   "ten": "bơm tay và chậu gỗ",
+   "cao": 1.0
+  },
+  "sapcho": {
+   "nhom": "đồ ngoài trời",
+   "ten": "sạp chợ mái sọc",
+   "cao": 2.0
+  },
+  "xedap": {
+   "nhom": "đồ ngoài trời",
+   "ten": "xe đạp",
+   "cao": 0.8
+  },
+  "cauda": {
+   "nhom": "đồ ngoài trời",
+   "ten": "cầu đá nhỏ dài=m",
+   "cao": 0.6
+  },
+  "choimat": {
+   "nhom": "đồ ngoài trời",
+   "ten": "chòi tròn mái nhọn",
+   "cao": 2.8
+  },
+  "coixaygio": {
+   "nhom": "đồ ngoài trời",
+   "ten": "cối xay gió",
+   "cao": 3.4
+  },
+  "cotco": {
+   "nhom": "đồ ngoài trời",
+   "ten": "cột cờ hai màu",
+   "cao": 2.3
+  },
+  "leu": {
+   "nhom": "đồ ngoài trời",
+   "ten": "lều trại",
+   "cao": 1.3
+  },
+  "chuongga": {
+   "nhom": "đồ ngoài trời",
+   "ten": "chuồng gà",
+   "cao": 1.6
+  },
+  "ghecon": {
+   "nhom": "đồ trong nhà",
+   "ten": "ghế đẩu",
+   "cao": 0.35
+  },
+  "ghetua": {
+   "nhom": "đồ trong nhà",
+   "ten": "ghế tựa",
+   "cao": 0.9
+  },
+  "bepga": {
+   "nhom": "đồ trong nhà",
+   "ten": "bếp lò có ống khói",
+   "cao": 2.2
+  },
+  "tubep": {
+   "nhom": "đồ trong nhà",
+   "ten": "tủ bếp có bồn rửa",
+   "cao": 0.8
+  },
+  "tulanh": {
+   "nhom": "đồ trong nhà",
+   "ten": "tủ lạnh bo tròn",
+   "cao": 1.6
+  },
+  "logach": {
+   "nhom": "đồ trong nhà",
+   "ten": "lò gạch vòm",
+   "cao": 1.5
+  },
+  "bosua": {
+   "nhom": "thú đứng yên",
+   "ten": "bò sữa",
+   "cao": 0.8
+  },
+  "cuu": {
+   "nhom": "thú đứng yên",
+   "ten": "cừu",
+   "cao": 0.6
+  },
+  "ngua": {
+   "nhom": "thú đứng yên",
+   "ten": "ngựa",
+   "cao": 1.3
+  },
+  "gamai": {
+   "nhom": "thú đứng yên",
+   "ten": "gà mái",
+   "cao": 0.35
+  },
+  "thungchai": {
+   "nhom": "nước và biển",
+   "ten": "thuyền thúng, y=mực nước",
+   "cao": 0.4
+  },
+  "thuyenca": {
+   "nhom": "nước và biển",
+   "ten": "thuyền đánh cá",
+   "cao": 1.5
+  },
+  "phaotieu": {
+   "nhom": "nước và biển",
+   "ten": "phao tiêu",
+   "cao": 0.6
+  },
+  "sanho": {
+   "nhom": "nước và biển",
+   "ten": "san hô cành",
+   "cao": 0.5
+  },
+  "sanhonao": {
+   "nhom": "nước và biển",
+   "ten": "san hô não",
+   "cao": 0.35
+  },
+  "quatbien": {
+   "nhom": "nước và biển",
+   "ten": "quạt biển",
+   "cao": 0.7
+  },
+  "rongbien": {
+   "nhom": "nước và biển",
+   "ten": "rong bẹ cao",
+   "cao": 2.6
+  },
+  "haiquy": {
+   "nhom": "nước và biển",
+   "ten": "hải quỳ",
+   "cao": 0.35
+  },
+  "saobien": {
+   "nhom": "nước và biển",
+   "ten": "sao biển",
+   "cao": 0.05
+  },
+  "bangtroi": {
+   "nhom": "băng tuyết",
+   "ten": "tảng băng trôi dẹt",
+   "cao": 0.2
+  },
+  "nuibang": {
+   "nhom": "băng tuyết",
+   "ten": "núi băng",
+   "cao": 2.0
+  },
+  "dongtuyet": {
+   "nhom": "băng tuyết",
+   "ten": "gò tuyết hay gò cát, col=màu",
+   "cao": 0.4
+  }
+ },
+ "doVat": {
+  "balo": {
+   "ten": "ba lô xanh"
+  },
+  "bando": {
+   "ten": "bản đồ kho báu"
+  },
+  "banhmilat": {
+   "ten": "lát bánh mì"
+  },
+  "batcom": {
+   "ten": "bát cơm"
+  },
+  "binhnuoc": {
+   "ten": "bình rót nước"
+  },
+  "binhtuoi": {
+   "ten": "bình tưới cây"
+  },
+  "bong": {
+   "ten": "quả bóng sọc"
+  },
+  "bua": {
+   "ten": "cái búa"
+  },
+  "butchi": {
+   "ten": "bút chì"
+  },
+  "ongbut": {
+   "ten": "ống bút màu"
+  },
+  "ca": {
+   "ten": "con cá"
+  },
+  "cam": {
+   "ten": "quả cam"
+  },
+  "tao": {
+   "ten": "quả táo"
+  },
+  "chuoi": {
+   "ten": "nải chuối"
+  },
+  "chan": {
+   "ten": "túi ngủ, chăn cuộn"
+  },
+  "chau": {
+   "ten": "chậu rửa"
+  },
+  "chongchong": {
+   "ten": "chong chóng cắm chậu"
+  },
+  "xo": {
+   "ten": "xô, cốc trơn"
+  },
+  "khomco": {
+   "ten": "khóm cỏ hoa trắng"
+  },
+  "cup": {
+   "ten": "cúp vàng"
+  },
+  "denbao": {
+   "ten": "đèn bão xách tay"
+  },
+  "denlong": {
+   "ten": "đèn lồng đỏ"
+  },
+  "dia": {
+   "ten": "cái đĩa"
+  },
+  "dieu": {
+   "ten": "con diều"
+  },
+  "gaubong": {
+   "ten": "gấu bông"
+  },
+  "ghesoc": {
+   "ten": "ghế tựa sọc"
+  },
+  "gio": {
+   "ten": "giỏ mây hai quai"
+  },
+  "gioquai": {
+   "ten": "giỏ xách một quai"
+  },
+  "hoacuc": {
+   "ten": "bông cúc vàng"
+  },
+  "keo": {
+   "ten": "cái kéo"
+  },
+  "khan": {
+   "ten": "chồng khăn"
+  },
+  "khay": {
+   "ten": "cái khay"
+  },
+  "laban": {
+   "ten": "la bàn"
+  },
+  "lo": {
+   "ten": "hũ trắng nơ xanh"
+  },
+  "loxanh": {
+   "ten": "lọ xanh nút bần"
+  },
+  "huhoa": {
+   "ten": "hũ kẹo in hoa"
+  },
+  "mayanh": {
+   "ten": "máy ảnh"
+  },
+  "murom": {
+   "ten": "mũ rơm"
+  },
+  "nen": {
+   "ten": "nến trên đế"
+  },
+  "ongnhom": {
+   "ten": "ống nhòm"
+  },
+  "hopqua": {
+   "ten": "hộp quà thắt nơ"
+  },
+  "ro": {
+   "ten": "rổ tre"
+  },
+  "sach": {
+   "ten": "quyển sách đỏ"
+  },
+  "sao": {
+   "ten": "ngôi sao vàng"
+  },
+  "bangghi": {
+   "ten": "bảng kẹp giấy và bút"
+  },
+  "thang": {
+   "ten": "cái thang"
+  },
+  "thiago": {
+   "ten": "thìa gỗ"
+  },
+  "trong": {
+   "ten": "cái trống"
+  },
+  "tuigiay": {
+   "ten": "túi giấy đựng bánh"
+  },
+  "thungrac": {
+   "ten": "thùng rác tái chế"
+  },
+  "dongho": {
+   "ten": "đồng hồ đứng"
+  },
+  "to": {
+   "ten": "hũ kẹo màu"
+  },
+  "xetai": {
+   "ten": "xe tải đồ chơi"
+  },
+  "thungnuoc": {
+   "ten": "thùng gỗ đai xanh"
+  },
+  "xocat": {
+   "ten": "xô và xẻng chơi cát"
+  }
+ }
+}

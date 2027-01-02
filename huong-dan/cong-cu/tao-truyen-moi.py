@@ -14,9 +14,8 @@ for f in ('sao',): shutil.copy(f'{K}/shared/models/cast/v2/{f}.glb',f'{R}/shared
 for f in ('tools/mkpub.mjs','shared/pack.js','tools/cai-may.sh','tools/qa/thu.mjs','tools/qa/webgpu.mjs','tools/qa/webgpu-shim.js','tools/qa/nho.mjs','tools/qa/sokhop.mjs','tools/qa/walks.mjs','tools/qa/runs.mjs','tools/qa/solidmap.py','tools/kiem.sh','tools/qa/look.sh','tools/qa/gate.sh','tools/blender/worldlib.py','tools/blender/lite.py','tools/blender/cast_ban.py','tools/blender/cast_nguoi.py','tools/blender/ba_me3.py','tools/blender/figlib.py','shared/crowd.js','shared/nguoilon.js','tools/qa/tay.mjs','tools/qa/tay-soat.mjs','tools/qa/tay-anh.mjs','shared/nav-walk.js','tools/qa/quay.mjs','tools/qa/covat.py','tools/qa/giua.mjs'): shutil.copy(f'{K}/{f}',f'{R}/{f}')      # bản mới hơn
 here=os.path.dirname(os.path.abspath(__file__))
 for f,d in (('com.glb','shared/models/cast/v2'),('tay.js','shared')): shutil.copy(f'{here}/../nhan-vat/com-hanbok/{f}',f'{R}/{d}/{f}')      # Cốm mặc hanbok, bản chuẩn, dù nguồn mượn còn Cốm cũ
-v=int(re.search(r'com\.glb\?v=(\d+)',open(R+'/tools/mkindex.mjs').read()).group(1))
-for f in ('shared/setup.js','tools/mkindex.mjs'): s=open(f'{R}/{f}').read(); open(f'{R}/{f}','w').write(s.replace(f'.glb?v={v}',f'.glb?v={v+1}'))
-v+=1
+v=5      # một số bản cho mọi model dùng chung (nguồn mượn mỗi bạn một số)
+for f in ('shared/setup.js','tools/mkindex.mjs'): x=open(f'{R}/{f}',encoding='utf-8').read(); x=re.sub(r"(cast/v2/(?:\w+|\$\{id\})\.glb\?v=)(?:\d+|\$\{id === 'com' \? \d+ : \d+\})",lambda m:m[1]+str(v),x); open(f'{R}/{f}','w',encoding='utf-8').write(x)
 os.makedirs(R+'/tts'); shutil.copy(K+'/tts/cap-nhat-tieng.mjs',R+'/tts'); os.makedirs(R+'/facts')
 os.remove(R+'/tools/sync.sh'); os.remove(R+'/tools/goi.py')
 khoa=set(json.load(open(R+'/qa/engine-hashes.json'))['files']); a,b=len(ma)+1,len(ma)+5; dem=0
@@ -70,3 +69,7 @@ tb.cai(R,ma,title,n,f'{title}: truyện 3D tương tác cho bé, {n} chương, c
 shutil.copy(os.path.dirname(os.path.abspath(__file__))+'/nang-chuong.mjs',R+'/tools/qa/nang-chuong.mjs')
 con=sorted({p[len(R)+1:] for p in glob.glob(R+'/**/*',recursive=True) if os.path.isfile(p) and p.endswith(('.js','.mjs','.html','.sh','.md')) and not p[len(R)+1:].startswith(('vendor/','template/','docs/')) and p[len(R)+1:] not in khoa and re.search(r"dongvatla|chunghia|'vet|'cunkl|cunkl|Vẹt|Bảng Tin|Động Vật|doozie|'khan'",open(p,encoding='utf-8').read())})
 print(f'{R}: truyện {ma}, {n} chương, đổi {dem} file'); print('còn phần riêng của truyện kia phải thay (vẹt, cún, xe tin, bảng tin):',' '.join(con) or 'không')
+here=os.path.dirname(os.path.abspath(__file__)); open(R+'/MOT-CHUONG.md','w',encoding='utf-8').write(open(here+'/MOT-CHUONG-MOI-MAU.md',encoding='utf-8').read().replace('{TEN}',title).replace('{SO}',str(n)))
+s=open(R+'/tools/mkbook.mjs',encoding='utf-8').read(); open(R+'/tools/mkbook.mjs','w',encoding='utf-8').write(s.replace('phần thưởng theo danh sách chốt 26/12/2026; ',''))
+sp=importlib.util.spec_from_file_location('cn',os.path.dirname(os.path.abspath(__file__))+'/cap-nhat.py'); cn=importlib.util.module_from_spec(sp); sp.loader.exec_module(cn); cn.lap(R,ma,title,n)      # lệnh kiểm, kho cây cối đồ vật, bảng bối cảnh, cửa đóng gói, khóa công cụ
+print('\nBƯỚC KẾ TIẾP (AGENTS.md): điền loi/BANG-BOI-CANH.json cho mọi chương, rồi  node tools/kiem-chuong.mjs bang')

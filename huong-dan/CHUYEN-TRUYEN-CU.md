@@ -1,6 +1,8 @@
 # Chuyển một truyện cũ sang kiểu 3D mới
 Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo riêng tư `binok171108/truyen-cloud-agent`.
 
+**Chưa đọc [AGENTS.md](../AGENTS.md) ở gốc repo thì đọc trước.** Thứ tự bảy bước, bảng bối cảnh, lệnh kiểm `node tools/kiem-chuong.mjs` và những điều cấm nằm ở đó. File này chỉ nói thêm nội dung phải làm; chỗ nào khác nhau về thứ tự hay cách kiểm thì theo `AGENTS.md`.
+
 **Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `MOT-CHUONG.md` trong khung vừa tạo. `REPO` = nơi clone repo, `CC` = thư mục `cong-cu/` cạnh file này, `NN` = số chương. `KBCN`, `VET`, `BEP`, `GAU` = bốn truyện đã xong, giải thích ở đầu `CHUNG.md`. Thư mục `tham-khao/` chỉ cần khi làm truyện mới.
 
 **Mẫu đã làm xong để nhìn theo:** truyện 10, `kho-bau-chu-nghia/` (README, `game/`, `nguon/`, `nhan-vat/`).
@@ -51,7 +53,7 @@ Boss đã duyệt thế nào ở truyện 10: xem chương 1 mẫu trước, r�
 | `08-biet-doi-ti-hon` | cothe | 30 | 1.761 | 397 (381) | Doraemon 251 câu, Nobita 181. Cơ thể đúng vị trí thật, không máu me, không có chuyện tiêm vắc-xin. Màu từng bộ phận: `BANG-MAU-CO-THE.md` |
 | `10-kho-bau-chu-nghia` | chunghia | 30 | 1.927 | 81 (63) | **Đã xong**, ở `kho-bau-chu-nghia/` |
 
-Còn 9 truyện, 222 chương. Trước khi nhận một truyện, `git fetch` rồi xem gốc repo đã có thư mục làm lại của nó chưa. Mỗi lần chỉ làm một truyện.
+Bảng này đếm ngày 27/12/2026. Từ đó đã có bản làm lại của `07` (`deo-va-bang-chia/`) và `08` (`biet-doi-ti-hon/`); `01`, `02`, `03` đang có người làm. Trước khi nhận một truyện, `git fetch`, xem gốc repo đã có thư mục làm lại của nó chưa, và hỏi người giao việc. Mỗi lần chỉ làm một truyện.
 
 ## 5. Các bước
 Ví dụ dùng truyện `02-le-hoi-viet-nam`. Bước nào cũng có lệnh, thứ cần có, thứ làm ra, và cách biết đã đạt.
@@ -82,10 +84,10 @@ node tools/kiem-loi.mjs loi/khoa-loi.json . loi/doi-ten.json      # so từng k�
 Làm mục 6. **Dừng ở đây hỏi Boss một lần** nếu truyện có câu trong `loi/cau-ten-hang.csv`. Trong lúc chờ vẫn làm được bước 5 và các vai không liên quan.
 
 ### Bước 5. Kế hoạch bối cảnh
-Điền `loi/KE-HOACH.md` (khu A, B, C, việc bé làm, lời buộc cảnh phải thế nào) và `loi/BOI-CANH.md` (cây cỏ, lối đi, nét riêng, ánh sáng), mỗi chương một dòng. Mẫu: bảng ở mục 6 của `KBCN/nguon/loi/KE-HOACH.md` và cả file `KBCN/nguon/loi/BOI-CANH.md`.
-- Bối cảnh không lặp giữa các chương. Tra những gì đã dùng: `KBCN/nguon/loi/BOI-CANH.md`, `GAU/nguon/PLAN.md`, `BEP/nguon/PLAN.md`, `VET/nguon/PLAN.md`.
+**Điền `loi/BANG-BOI-CANH.json` cho cả truyện, chạy `node tools/kiem-chuong.mjs bang` tới khi in `đạt`, rồi mới được dựng hình.** Ghi chú thêm về lời buộc cảnh thì để ở `loi/KE-HOACH.md` và `loi/BOI-CANH.md`. Mẫu: bảng ở mục 6 của `KBCN/nguon/loi/KE-HOACH.md` và cả file `KBCN/nguon/loi/BOI-CANH.md`.
+- Bối cảnh không lặp giữa các chương. Tô màu lại một khung cảnh cũ vẫn là lặp: máy so hình dáng, bỏ qua màu. Tra những gì đã dùng: `KBCN/nguon/loi/BOI-CANH.md`, `GAU/nguon/PLAN.md`, `BEP/nguon/PLAN.md`, `VET/nguon/PLAN.md`.
 - Mỗi chương cũ có 4 đến 7 trang, còn thế giới 3D thường có ba khu a, b, c. Hai trang liền nhau dùng chung một khu thì đổi ánh sáng và góc máy. Khung tự chia khu theo thứ tự; cứ sửa lại theo lời: được quay về khu cũ (a, b, c, b, a), được thêm khu d. Cách chia và số đo: `THE-GIOI.md`.
-- **Trò chơi:** trừ truyện 10, dữ liệu cũ không ghi việc bé làm. Tự thêm 2 đến 3 trò mỗi chương, gắn vào câu `l` có sẵn mà việc đó khớp với lời. Chữ gợi ý trên bảng trò (`hint`, `doneText`) được viết mới vì không ai đọc thành tiếng. Truyện 06, 07 có 3 đến 11 câu hỏi mỗi chương nên một trò là đủ.
+- **Trò chơi:** trừ truyện 10, dữ liệu cũ không ghi việc bé làm. Tự thêm 2 đến 3 trò mỗi chương, trò nào cũng làm đổi một vật thật, gắn vào câu `l` có sẵn mà việc đó khớp với lời. Chữ gợi ý trên bảng trò (`hint`, `doneText`) được viết mới vì không ai đọc thành tiếng. Truyện 06, 07 có 3 đến 11 câu hỏi mỗi chương nên một trò là đủ.
 - Tên trang có tên hãng khác (vd "Phố Doraemon đêm cuối năm") cũng phải đổi. Truyện 10 dùng "phố Đảo Đồng Hồ" cho nhà Doraemon. Đổi ở `title` của cảnh trong `chapter-script.js`.
 - Nơi chốn của hãng khác (nhà Gabby, phòng Nobita) thay bằng nơi mới của bạn mới. Lời nhắc tên nơi đó cũng vào danh sách câu phải đổi.
 
@@ -106,7 +108,7 @@ Làm xong trước khi giao chương, vì subagent không được sửa phần 
 - **Lễ hội (02):** cần pháo hoa (thêm vào `shared/emitters.js`), Sổ Ngày Vui, cây thông lớn dần. Đám đông thì dựng 4 đến 6 người đứng yên gộp vào `world.glb`, đừng thêm vào `cast`.
 
 ### Bước 8. Một chương mẫu
-Chọn chương có đủ vai chính. Giao một subagent theo `MOT-CHUONG.md` và mẫu giao việc ở `CHUNG.md` mục 9. Đạt khi qua ba cửa và chính bạn đã xem tấm ghép. **Tạo link xem thử ngay** theo `LINK-XEM-THU.md`, gửi Boss link. Trước đó đổi `trinh-bay.json` (chữ thay ảnh bìa, năm màu) rồi `node tools/mktrang.mjs`, làm ảnh bìa truyện. Khung này chưa ai dựng trọn chương nào, nên chương mẫu cũng là lần thử khung.
+Chọn chương có đủ vai chính. Giao một subagent theo `MOT-CHUONG.md` và mẫu giao việc ở `CHUNG.md` mục 9. Đạt khi qua ba cửa và chính bạn đã xem tấm ghép. **Tạo link xem thử ngay** theo `LINK-XEM-THU.md`, gửi Boss link. Trước đó đổi `trinh-bay.json` (chữ thay ảnh bìa, năm màu) rồi `node tools/mktrang.mjs`, làm ảnh bìa truyện. 
 
 ### Bước 9. Các chương còn lại
 Mỗi chương một subagent mới, tối đa 4 chương cùng lúc. Sau mỗi đợt: `walks.mjs` cho các chương vừa xong, xem tấm ghép, **cập nhật đúng link xem thử** (điều phối đăng, subagent không đăng), cập nhật `BAN-GIAO.md`.
@@ -165,7 +167,7 @@ Vai cũ đổi sang bạn mới mà câu không nêu tên thì chữ giữ y, ti
 ## 8. Danh sách kiểm cuối
 - [ ] Đủ số chương ở mục 4, tên chương y như `muc-luc.json`.
 - [ ] `kiem-loi`: 0 lỗi. Số câu đổi đúng bằng số dòng trong `doi-ten.json`, và Boss đã gật.
-- [ ] Mỗi chương qua ba cửa sau lần sửa cuối, số đo ghi trong `BAN-GIAO.md`.
+- [ ] `node tools/kiem-chuong.mjs xet` in `NHẬN` đủ số chương.
 - [ ] Màu: `mau.py` ra `ok` ở mọi chương. Trình bày: `node tools/qa/trinh-bay.mjs` ra `0 lỗi` cho cả truyện.
 - [ ] Link xem thử là một link duy nhất, mở đủ chương, chỉ Boss mở được, đã ghi trong `BAN-GIAO.md`.
 - [ ] `nang-chuong`, `sokhop`: 0 lỗi. `booktap`: ALL OK. Bản xem thử không quá 512 file.

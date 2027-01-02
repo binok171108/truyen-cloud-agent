@@ -78,6 +78,7 @@ python3 tools/qa/mau.py anh.jpg --toi       # ảnh lẻ; --toi cho cảnh đêm
 | Diện tích gần xám | | | tới 45% | tới 40% |
 
 - **Phải thấy:** dòng cuối `MÀU cả chương: … ok`. Có `TRƯỢT` thì sửa màu rồi dựng lại. `nhắc` thì nhìn lại bằng mắt.
+- **Cả chương `đậm quá` hoặc `màu gắt` mà đồ vật nhìn vẫn dịu thì thủ phạm là cỏ và đất.** `mo(W)` của kho chung đã làm dịu cỏ mặc định. Vẫn trượt thì ghi thẳng trong `World(…)`: `theme_over=dict(ground=['#a6c47c','#c0d898','#94b06c'], grass=['#dce8a6','#b8d28c','#92b878','#6c9c6c'])`.
 - Vài ảnh `xem lại` là thường, vd cận cảnh một quả cà chua. Hơn một phần tư số ảnh thì cả chương trượt.
 - Bảng màu của kit (`pal.py`, in `ok` hay `FAIL`) vẫn phải qua. Lệnh đó không bắt được màu quá đậm, nên cần thêm `mau.py`.
 

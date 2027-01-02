@@ -1,7 +1,9 @@
 # Làm một truyện 3D mới từ đầu
 Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo riêng tư `binok171108/truyen-cloud-agent`.
 
-**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `GUIDE.md` và `AGENT.md` trong khung vừa tạo. Viết tắt `KBCN`, `VET`, `BEP`, `GAU`, `REPO`, `CC`, `NN` giải thích ở đầu `CHUNG.md`.
+**Chưa đọc [AGENTS.md](../AGENTS.md) ở gốc repo thì đọc trước.** Thứ tự bảy bước, bảng bối cảnh, lệnh kiểm `node tools/kiem-chuong.mjs` và những điều cấm nằm ở đó. File này chỉ nói thêm nội dung phải làm; chỗ nào khác nhau về thứ tự hay cách kiểm thì theo `AGENTS.md`.
+
+**Đọc theo thứ tự:** file này → `CHUNG.md` (cùng thư mục: ba cửa bắt buộc, bảng lỗi, máy, đóng gói, GitHub, chia việc) → `BANG-MAU.md` → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` → `MODEL.md` → `LINK-XEM-THU.md` → `MOT-CHUONG.md` trong khung vừa tạo (`GUIDE.md`, `AGENT.md` chỉ để tra). Viết tắt `KBCN`, `VET`, `BEP`, `GAU`, `REPO`, `CC`, `NN` giải thích ở đầu `CHUNG.md`.
 
 Bé đọc 5 đến 8 tuổi, một mình, trên iPhone cầm ngang. Mẫu nhìn theo: `VET` (mới nhất, dùng làm khung), `BEP`, `GAU`.
 
@@ -89,7 +91,9 @@ Trò chơi: ít nhất 3 kiểu khác nhau, chưa kể tẩy, chọn, câu đố
 ## 7. Bối cảnh không lặp
 Trước khi điền kế hoạch, đọc cột nơi chốn của `GAU/nguon/PLAN.md`, `BEP/nguon/PLAN.md`, `VET/nguon/PLAN.md` và `KBCN/nguon/loi/BOI-CANH.md`. Đã dùng nhiều: vườn cà rốt, hiên nhà gỗ, tiệm bánh, bờ biển có dù sọc, phố cổ, đồng lúa mì.
 
-Viết `PLAN.md`, mỗi chương một dòng, theo đúng các cột của `VET/nguon/PLAN.md`: nơi chốn và kiểu cây cỏ, lối đi · khu a · khu b · khu c (mô hình khổng lồ, khung khác nhau mỗi chương) · ánh sáng bốn cảnh · người lớn · đoán sai và sự thật · bé làm gì · hé chương sau. Bỏ phần Xe Tin, thay bằng nơi đội của bạn xuất phát.
+**Điền `loi/BANG-BOI-CANH.json` cho cả truyện trước, chạy `node tools/kiem-chuong.mjs bang` tới khi in `đạt`.** Tô màu lại một khung cảnh cũ vẫn là lặp: máy so hình dáng, bỏ qua màu.
+
+Rồi viết `PLAN.md`, mỗi chương một dòng, theo đúng các cột của `VET/nguon/PLAN.md`: nơi chốn và kiểu cây cỏ, lối đi · khu a · khu b · khu c (mô hình khổng lồ, khung khác nhau mỗi chương) · ánh sáng bốn cảnh · người lớn · đoán sai và sự thật · bé làm gì · hé chương sau. Bỏ phần Xe Tin, thay bằng nơi đội của bạn xuất phát.
 
 ## 8. Các bước
 
@@ -98,9 +102,9 @@ Viết `PLAN.md`, mỗi chương một dòng, theo đúng các cột của `VET/
 | 1. Thiết kế | Mục 4, 5 | Không trùng, mỗi chương một ý, Boss đã đưa hoặc đã gật |
 | 2. Khung | Lệnh dưới | In đúng mã, số chương |
 | 3. Sự thật | `facts/chNN.md`, mỗi subagent 4 đến 6 chương | Ý nào cũng có nguồn |
-| 4. Kế hoạch | `PLAN.md`, tên chương ở `tools/meta.mjs` | Không hai chương nào giống nơi chốn |
+| 4. Kế hoạch | `loi/BANG-BOI-CANH.json`, `PLAN.md`, tên chương ở `tools/meta.mjs` | `kiem-chuong.mjs bang` in `đạt` |
 | 5. Nhân vật và đồ chung | Nặn dàn chính, thay phần riêng của `VET` | Đứng cạnh Cốm thấy cùng bộ, thử đủ tư thế |
-| 6. Chương 1 mẫu | Một subagent, `AGENT.md` | Ba cửa qua, bạn đã xem tấm ghép và ưng. **Tạo link xem thử ngay** (`LINK-XEM-THU.md`), gửi Boss |
+| 6. Chương 1 mẫu | Một subagent, `MOT-CHUONG.md` | Lệnh kiểm in `ĐẠT`, bạn đã xem tấm ghép và ưng. **Tạo link xem thử ngay** (`LINK-XEM-THU.md`), gửi Boss |
 | 7. Các chương còn lại | Mỗi chương một subagent, tối đa 4 cùng lúc. Sau mỗi đợt ghi bài học vào `AGENT.md` | Ba cửa qua từng chương. **Cập nhật đúng link xem thử**: điều phối đăng, subagent không đăng |
 | 8. Phần thưởng | Mục 9, chạy song song được | Đủ 10 món, đủ góc ảnh |
 | 9. Đóng gói cả bộ | `CHUNG.md` mục 7 | Mọi lệnh 0 lỗi |
@@ -154,7 +158,7 @@ Id trong game để trống, ghi "cần kiểm local".
 ## 10. Danh sách kiểm cuối
 - [ ] Không chương nào trùng bài học chính với 10 truyện cũ và 3 truyện mới.
 - [ ] Mỗi chương có `facts/chNN.md` kèm nguồn, lời khớp với nó.
-- [ ] Mỗi chương qua ba cửa sau lần sửa cuối, số đo ghi trong `NOTES.md`.
+- [ ] `node tools/kiem-chuong.mjs xet` in `NHẬN` đủ số chương. Số đo ghi trong `NOTES.md`.
 - [ ] Màu: `mau.py` ra `ok` ở mọi chương. Trình bày: `node tools/qa/trinh-bay.mjs` ra `0 lỗi` cho cả truyện.
 - [ ] Link xem thử là một link duy nhất, mở đủ chương, chỉ Boss mở được, đã ghi trong `BAN-GIAO.md`.
 - [ ] `nang-chuong`, `sokhop`: 0 lỗi. `booktap`: ALL OK. Bản xem thử không quá 512 file.

@@ -1,7 +1,9 @@
 # Phần chung cho mọi truyện 3D của Cốm's world
 Cập nhật 28/12/2026. Dùng cho cả hai việc: chuyển truyện cũ (`CHUYEN-TRUYEN-CU.md`) và làm truyện mới (`LAM-TRUYEN-MOI.md`).
 
-**Thứ tự đọc:** file việc của bạn → file này → `BANG-MAU.md` (màu) → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` (mục lục, phụ đề, nút, khung hình) → `MODEL.md` (nhân vật, đồ vật có sẵn) → `LINK-XEM-THU.md` (khi chương đầu xong) → `MOT-CHUONG.md` (truyện cũ) hoặc `AGENT.md` (truyện mới) trong bản nguồn. Chỗ nào khác nhau thì lời mới nhất của Boss thắng, rồi tới file việc, rồi tới file này.
+**Chưa đọc [AGENTS.md](../AGENTS.md) ở gốc repo thì đọc trước.** Thứ tự bảy bước, bảng bối cảnh, lệnh kiểm `node tools/kiem-chuong.mjs` và những điều cấm nằm ở đó. File này chỉ nói thêm nội dung phải làm; chỗ nào khác nhau về thứ tự hay cách kiểm thì theo `AGENTS.md`.
+
+**Thứ tự đọc:** file việc của bạn → file này → `BANG-MAU.md` (màu) → `THE-GIOI.md` (ba khu nằm ngang, chạy qua lại) → `TRINH-BAY.md` (mục lục, phụ đề, nút, khung hình) → `MODEL.md` (nhân vật, đồ vật có sẵn) → `LINK-XEM-THU.md` (khi chương đầu xong) → `MOT-CHUONG.md` trong bộ khung. Chỗ nào khác nhau thì lời mới nhất của Boss thắng, rồi tới file việc, rồi tới file này.
 
 Mọi đường dẫn tính từ gốc repo `binok171108/truyen-cloud-agent`, trừ khi bắt đầu bằng `/`. Viết tắt:
 - `KBCN` = `kho-bau-chu-nghia` · `VET` = `doi-cuu-ho-dong-vat-cua-vet-loa-phong-thanh` · `BEP` = `bep-quay-hoa-hoc-cua-noi-loc-coc` · `GAU` = `kho-bau-phat-minh-cua-gau-truc-mo-mang`
@@ -10,7 +12,7 @@ Mọi đường dẫn tính từ gốc repo `binok171108/truyen-cloud-agent`, tr
 - `NN` = số chương hai chữ số
 
 ## 1. Ba cửa bắt buộc của từng chương
-Chưa qua đủ ba cửa thì chưa được báo xong. Chạy lại cả ba sau lần sửa cuối.
+**`node tools/kiem-chuong.mjs NN` chạy cả ba cửa này và mọi lệnh kiểm khác, rồi ghi biên bản.** Các lệnh lẻ dưới đây để tìm chỗ hỏng cho nhanh. Chưa qua đủ ba cửa thì chưa được báo xong. Chạy lại cả ba sau lần sửa cuối.
 
 | Cửa | Lệnh (trong `/home/user/book`) | Phải thấy |
 |---|---|---|
@@ -116,6 +118,7 @@ Bản đủ: `GUIDE.md` (chuẩn hình, lệnh kịch bản), `LOOK.md` (nhân v
 | Màn hình phải thử | 844×390, 844×340, 390×844 |
 
 ## 6. Kiểm một chương
+Lệnh chốt là `node tools/kiem-chuong.mjs NN`, xem `AGENTS.md` bước 5 và 6. Các lệnh lẻ:
 ```bash
 NOBAKE=1 tools/build.sh NN world props cast   # dựng nhanh, thử bố cục
 node tools/mkindex.mjs NN
@@ -188,10 +191,10 @@ Boss dặn 26/12: "Mỗi phiên 1 chương đc ko vì các chương nó ko liên
 Mẫu giao một chương (đổi chỗ trong ngoặc nhọn):
 ```
 Làm trọn chương <NN> của truyện "<tên>". Nguồn ở /home/user/book, repo ở <REPO>.
-Đọc /home/user/book/<MOT-CHUONG.md hoặc AGENT.md>, làm đúng thứ tự trong đó. Đọc thêm mục 1 và 2 của <đường dẫn CHUNG.md>.
+Đọc /home/user/book/MOT-CHUONG.md, làm đúng thứ tự trong đó. Đọc thêm mục 1 và 2 của <đường dẫn CHUNG.md>.
 Chỉ ghi trong /home/user/book/ch<NN>/ và /tmp/<NN>_*. Không sửa phần chung, không cài gói, không đăng, không đẩy, không gọi công cụ mcp__.
 Bối cảnh đã chia cho chương này: <dòng kế hoạch>. Hai chương kề dùng: <…>, <…>.
-Xong khi qua ba cửa ở mục 1 của CHUNG.md sau lần sửa cuối. Báo tối đa 8 dòng: đạt hay chưa, bối cảnh, trò chơi, số đo ba cửa, chỗ chưa ưng, lỗi phần chung.
+Xong khi `node tools/kiem-chuong.mjs <NN> soi` in ĐẠT và có ch<NN>/qa/bien-ban.json. Dán nguyên dòng đó vào báo cáo. Báo tối đa 8 dòng: đạt hay chưa, bối cảnh, trò chơi, số đo ba cửa, chỗ chưa ưng, lỗi phần chung.
 ```
 Mẫu bàn giao `BAN-GIAO.md` ở gốc `/home/user/book`, cập nhật sau mỗi đợt:
 ```
@@ -223,4 +226,4 @@ Boss dặn 23/12: "Tôi muốn fix chạy đc trên webgpu của safari ko phả
 - Chạy lại ngày 27/12/2026 khi viết file này: `CC/*` (gồm `mau.py`, `trinh-bay.mjs`, `mktrang.mjs`, `xem-thu.mjs`, `nen-deo.py`), `loi.mjs`, `tts.mjs`, `kiem-loi.mjs`, `mkindex.mjs`, `mkbook.mjs`, `mkpub.mjs`, `walks.mjs`, `solidmap.py`, `sokhop.mjs`, `nang-chuong.mjs`.
 - Chỉ chạy khi làm `KBCN` ngày 26 đến 27/12/2026, **chưa chạy lại** vì máy viết không có Blender và Chromium: `cai-may.sh`, `build.sh`, `look.sh`, `kiem.sh`, `runs`, `pairs`, `poke`, `drive`, `play`, `thu`, `nho`, `webgpu`, `booktap`, `poster`, `gate.sh`.
 - Công cụ ghi cứng `/home/user/book`: `build.sh`, `kiem.sh`, `look.sh`, `playall.sh`, `mot-chuong.sh`, `cai-may.sh`, `solidmap.py`, `pages.py`, `beast.py`. Đặt khung chỗ khác thì phải sửa hết.
-- Khung do `CC/tao-bo-khung.py` và `CC/tao-truyen-moi.py` tạo đã qua phần lời, đóng gói và đường đi trên giấy, **chưa ai dựng trọn một chương mới trên đó**. Chương mẫu là lần thử đầu tiên: gặp lỗi khung thì sửa ngay ở khung và ghi vào `BAN-GIAO.md`.
+- 02/01/2027: hai lệnh tạo khung, `build.sh`, `look.sh`, `kiem.sh NN du`, `kiem-chuong.mjs` chạy lại trọn trên máy có Blender và Chromium. Gặp lỗi khung thì sửa ở `huong-dan/cong-cu/` trên repo, chạy `cap-nhat.py`, ghi vào `BAN-GIAO.md`.

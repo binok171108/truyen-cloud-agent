@@ -68,3 +68,5 @@ open(R+'/loi/BOI-CANH.md','w').write('# Dáng riêng từng chương\n\n| Ch | c
 print(f'{R}: truyện {ma}, mã chương {pre}NN, {n} chương, đổi {dem} file')
 sot=[p for p in glob.glob(R+'/**/*',recursive=True) if os.path.isfile(p) and p.endswith(('.js','.mjs','.sh','.py','.html')) and not p[len(R)+1:].startswith(('vendor/','loi/')) and re.search(r'chunghia|`cn\$\{|slice\(9, 13\)',open(p,encoding='utf-8').read())] if ma!='chunghia' else []
 print('còn sót mã cũ:',sot or 'không')
+sp=importlib.util.spec_from_file_location('cn',os.path.dirname(os.path.abspath(__file__))+'/cap-nhat.py'); cn=importlib.util.module_from_spec(sp); sp.loader.exec_module(cn); cn.lap(R,ma,title,n)      # lệnh kiểm, kho cây cối đồ vật, bảng bối cảnh, cửa đóng gói, khóa công cụ
+print('\nBƯỚC KẾ TIẾP (AGENTS.md): điền loi/BANG-BOI-CANH.json cho mọi chương, rồi  node tools/kiem-chuong.mjs bang')

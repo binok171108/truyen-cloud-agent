@@ -34,6 +34,7 @@ Không làm mỗi cảnh một thế giới riêng. Không tối màn hình rồ
 - Đi b tới a thì các bạn chạy sang trái. Kit tự quay mặt và cho người gần đích chạy trước, không phải viết hai kiểu.
 
 ## 4. Dựng thế giới (`src/world.py`)
+Mẫu trọn vẹn, có ảnh: [chuong-mau/world.py](chuong-mau/world.py), [canh.jpg](chuong-mau/canh.jpg). Cây và đồ lấy ở [kho](kho/KHO.md).
 ```python
 W = World('/home/user/book/ch05', zones=dict(a=-12, b=0, c=12), theme='spring', seed=<số riêng>, path='brick')
 W.zone('a'); …      # x trong khu tính từ tâm khu: 0 là giữa, −3 là mép trái

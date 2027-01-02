@@ -1,0 +1,382 @@
+﻿ma,loai,vai,chuGoc,chuDeXuat,coGiongPhaiThuLai
+td01.t1.l1,chinh,Dẫn truyện,"Chủ nhật, Cốm và Sao Ước sang nhà Nobita chơi.",,có
+td01.t1.l2,chinh,Sao Ước,"Nobita ơi, sao mặt cậu nhăn nhó thế? Leng keng!",,có
+td01.t1.l9,chinh,Dẫn truyện,"Nobita thở dài. Ngoài cửa sổ, nắng chủ nhật thật đẹp.",,có
+td01.t2.l1,chinh,Dẫn truyện,"Doraemon mỉm cười, rồi kéo ngăn kéo bàn học ra.",,có
+td01.t2.l2,chinh,Doraemon,"Nobita ơi, đừng buồn. Tớ có cách giúp cậu đây!",,có
+td01.t2.l4,chinh,Cốm,"Oa, ngăn kéo sáng quá! Bên trong có gì thế, Doraemon ơi?",,có
+td01.t2.l7,chinh,Nobita,"Oa, to hơn tớ nghĩ! Mình đi ngay được không, Doraemon?",,có
+td01.t2.l8,chinh,Doraemon,"Từ từ đã nào, Nobita.",,có
+td01.t3.l5,chinh,Sao Ước,"Doraemon ơi, có ai chạm vào bong bóng được không?",,có
+td01.t4.l1,chinh,Doraemon,"Nobita ơi, đáp án cho bài tập của cậu đây: Trái Đất khoảng bốn tỉ rưỡi năm tuổi.",,có
+td01.t4.l2,chinh,Cốm,"Bốn tỉ rưỡi ư? Nhiều quá, tớ không đếm nổi, Doraemon ơi!",,có
+td01.t4.l7,chinh,Sao Ước,Vậy loài người xuất hiện lúc mấy giờ hả Doraemon?,,có
+td01.t4.l11,chinh,Dẫn truyện,Nobita ghi vào vở: Trái Đất khoảng bốn tỉ rưỡi năm tuổi.,,có
+td01.q1.goiY,cauhoi,,Doraemon nói bốn tỉ rưỡi năm. Một tỉ là một nghìn triệu.,,"chỉ khi game đọc câu hỏi, câu kết"
+td01.q3.goiY,cauhoi,,"Quy tắc của Doraemon: ở trong bong bóng, chỉ nhìn thôi.",,"chỉ khi game đọc câu hỏi, câu kết"
+td02.t1.l3,chinh,Cốm,"Doraemon ơi, Trái Đất đâu rồi? Tớ chẳng thấy gì cả!",,có
+td02.t2.l5,chinh,Cốm,"Xoay mãi như thế, đám mây có chóng mặt không, Doraemon ơi?",,có
+td02.t2.l7,chinh,Nobita,Rồi sau đó thì sao hả Doraemon? Đám mây sẽ thành gì?,,có
+td02.t4.l2,chinh,Cốm,Những hạt bé tí này làm gì được hả Doraemon?,,có
+td02.t5.l6,chinh,Dẫn truyện,Nobita ghi vào vở: Mặt Trời là một ngôi sao. Trái Đất sinh ra từ khí và bụi.,,có
+td02.q2.goiY,cauhoi,,Doraemon bảo đám mây khổng lồ gồm khí và gì nữa?,,"chỉ khi game đọc câu hỏi, câu kết"
+td03.t2.l4,chinh,Cốm,"Mình đứng gần thế này có an toàn không, Doraemon ơi?",,có
+td03.t3.l5,chinh,Cốm,"Rơi nhiều quá, nhưng không trúng mình, Doraemon ơi!",,có
+td03.t4.l6,chinh,Dẫn truyện,Nobita ghi vào vở: Trái Đất mới sinh rất nóng.,,có
+td03.q3.goiY,cauhoi,,"Nhờ bong bóng, Nobita không thấy nóng.",,"chỉ khi game đọc câu hỏi, câu kết"
+td04.t2.l5,chinh,Cốm,"Trời ơi, Trái Đất có đau không hả Doraemon?",,có
+td04.t3.l3,chinh,Nobita,Dính lại thành gì hả Doraemon? Tớ đoán ra rồi!,,có
+td04.t5.l3,chinh,Cốm,Bốn xăng-ti-mét là bao nhiêu hả Doraemon?,,có
+td04.t5.l9,chinh,Dẫn truyện,Nobita ghi vào vở: Mặt Trăng quay quanh Trái Đất.,,có
+td04.q2.goiY,cauhoi,,Doraemon bảo bằng tốc độ móng tay của Cốm.,,"chỉ khi game đọc câu hỏi, câu kết"
+td05.t2.l3,chinh,Nobita,"Mây to quá! Mình có bị ướt không, Doraemon?",,có
+td05.t3.l5,chinh,Nobita,Mưa lâu thế thì nước đi đâu hả Doraemon?,,có
+td05.t4.l4,chinh,Cốm,"Oa, nước xanh biếc mênh mông! Đẹp quá, Doraemon ơi!",,có
+td05.t4.l6,chinh,Doraemon,"Không được đâu, Nobita. Chỉ nhìn, không chạm, nhớ quy tắc chứ?",,có
+td05.t5.l8,chinh,Dẫn truyện,Nobita ghi vào vở: Nước mưa gom lại thành đại dương.,,có
+td05.q2.goiY,cauhoi,,Doraemon nói nước chảy qua đá mang theo gì?,,"chỉ khi game đọc câu hỏi, câu kết"
+td06.t1.l3,chinh,Cốm,"Doraemon ơi, ở đây có những chú cá bơi không?",,có
+td06.t1.l5,chinh,Sao Ước,Vậy trong biển có gì hả Doraemon?,,có
+td06.t1.l9,chinh,Doraemon,"Đừng lo, Nobita. Tớ có kính hiển vi bỏ túi đây rồi!",,có
+td06.t2.l1,chinh,Dẫn truyện,"Nobita đặt mắt lên kính, còn Doraemon chiếu hình phóng to lên một màn tròn.",,có
+td06.t2.l6,chinh,Cốm,"Mỗi con vi khuẩn to bao nhiêu vậy, Doraemon?",,có
+td06.t2.c2,cham,Nobita,Kính của Doraemon thần kỳ thật!,,có
+td06.t3.l2,chinh,Cốm,"Bạn vi khuẩn này đang dài ra. Bạn ấy làm gì vậy, Doraemon?",,có
+td06.t3.l4,chinh,Nobita,Ăn xong thì bạn ấy làm gì nữa hả Doraemon?,,có
+td06.t4.l2,chinh,Cốm,"Doraemon ơi, vậy chắc phải rất lâu nữa mới có cá phải không?",,có
+td06.t4.l4,chinh,Sao Ước,"Doraemon ơi, vì sao người ta biết chuyện xa xưa thế này?",,có
+td06.t4.l7,chinh,Dẫn truyện,"Nobita lấy vở ra, nắn nót viết một dòng.",,có
+td06.t4.l8,chinh,Dẫn truyện,Nobita ghi vào vở: Sự sống đầu tiên là vi khuẩn bé xíu trong biển.,,có
+td06.q1.goiY,cauhoi,,Doraemon phải dùng kính hiển vi mới thấy.,,"chỉ khi game đọc câu hỏi, câu kết"
+td07.t1.l3,chinh,Nobita,"Doraemon ơi, mấy hòn đá kia sao có màu xanh xanh vậy?",,có
+td07.t1.l4,chinh,Doraemon,"Đó không phải đá thường đâu, Nobita. Bên ngoài có một lớp mỏng màu xanh phủ lên.",,có
+td07.t1.l5,chinh,Cốm,"Lớp xanh ấy là gì vậy, Doraemon?",,có
+td07.t2.l1,chinh,Dẫn truyện,Trên màn tròn của Doraemon hiện ra những chuỗi hạt xanh nhỏ xíu.,,có
+td07.t2.l3,chinh,Sao Ước,"Các bạn ấy làm gì ở đây vậy, Doraemon?",,có
+td07.t2.l7,chinh,Nobita,Khí gì vậy Doraemon? Nói nhanh đi!,,có
+td07.t2.l8,chinh,Doraemon,"Chờ một chút nhé, Nobita. Nhìn lên mặt nước mà xem.",,có
+td07.t3.l2,chinh,Cốm,"Ôi, bong bóng! Doraemon ơi, bong bóng gì vậy?",,có
+td07.t3.l4,chinh,Nobita,Thế bây giờ tớ đang hít ôxy hả Doraemon?,,có
+td07.t3.l7,chinh,Sao Ước,Vậy sau này ôxy đi đâu hả Doraemon?,,có
+td07.t4.l3,chinh,Nobita,"Mất chăn ấm thì lạnh lắm đó, Doraemon!",,có
+td07.t4.l6,chinh,Sao Ước,"Vậy các bạn vi khuẩn có sống nổi không, Doraemon?",,có
+td07.t5.l3,chinh,Nobita,"Đá thôi mà, có gì đặc biệt đâu hả Doraemon?",,có
+td07.t5.l7,chinh,Cốm,"Vậy là các bạn vi khuẩn nhỏ xíu vẫn còn sống, Doraemon nhỉ?",,có
+td07.t5.l9,chinh,Dẫn truyện,"Nobita ghi vào vở: Vi khuẩn lam thở ra ôxy, nhờ vậy ngày nay mình thở được.",,có
+td08.t1.l3,chinh,Cốm,"Doraemon ơi, sao đất ở đây đỏ nâu như gạch vậy?",,có
+td08.t1.l5,chinh,Nobita,Đá mà cũng bị gỉ hả Doraemon?,,có
+td08.t1.l6,chinh,Doraemon,"Giống cái đinh sắt để ngoài mưa lâu ngày cũng bị gỉ đó, Nobita.",,có
+td08.t2.l2,chinh,Nobita,"Oa! Cái gì rơi xuống vậy, Doraemon?",,có
+td08.t2.l6,chinh,Cốm,Ba trăm ki-lô-mét là rộng cỡ nào hả Doraemon?,,có
+td08.t2.l8,chinh,Sao Ước,"Các bạn nhỏ xíu có sao không, Doraemon?",,có
+td08.t2.c2,cham,Nobita,Tớ nấp sau Doraemon cho an toàn!,,có
+td08.t3.l1,chinh,Dẫn truyện,Máy thời gian nhảy tới cách đây khoảng một tỉ tám trăm triệu năm. Doraemon đặt xuống bản đồ nhỏ của Trái Đất.,,có
+td08.t3.l3,chinh,Cốm,"Chúng trôi nhanh không, Doraemon?",,có
+td08.t3.l6,chinh,Nobita,"Siêu lục địa là gì vậy, Doraemon?",,có
+td08.t3.l7,chinh,Doraemon,"Là một miền đất khổng lồ do nhiều lục địa dính vào nhau, Nobita ạ.",,có
+td08.t4.l1,chinh,Dẫn truyện,"Dưới biển, Doraemon bật màn tròn phóng to. Một tế bào lạ hiện ra, to hơn vi khuẩn hàng nghìn lần.",,có
+td08.t4.l3,chinh,Nobita,"Cái nhân là gì vậy, Doraemon?",,có
+td08.t4.l4,chinh,Doraemon,"Nhân giống như chiếc hộp cất cuốn sách hướng dẫn của tế bào đấy, Nobita.",,có
+td08.t5.l2,chinh,Cốm,"Doraemon ơi, dưới biển có những búi đỏ và xanh kìa!",,có
+td08.t5.l4,chinh,Dẫn truyện,"Doraemon bật màn phóng to. Một sợi tảo đỏ hiện ra, gồm nhiều tế bào nhỏ nối nhau.",,có
+td08.t5.l6,chinh,Nobita,"Có bố và mẹ thì có gì đặc biệt vậy, Doraemon?",,có
+td08.t5.l7,chinh,Doraemon,"Con sinh ra sẽ mỗi đứa một khác, không giống hệt nhau đâu, Nobita.",,có
+td08.t5.l10,chinh,Dẫn truyện,"Nobita ghi vào vở: Tế bào có nhân là tổ tiên của cây cối, động vật và chúng ta. Tảo đỏ là bạn có bố và mẹ đầu tiên.",,có
+td08.q1.goiY,cauhoi,,Doraemon bảo nhân cất cuốn gì?,,"chỉ khi game đọc câu hỏi, câu kết"
+td09.t1.l2,chinh,Nobita,"Doraemon nói sắp lạnh, mà ở đây ấm áp quá!",,có
+td09.t1.l3,chinh,Doraemon,"Lạnh sẽ đến sau, Nobita ạ. Giờ nhìn bản đồ nhỏ này đã.",,có
+td09.t1.l5,chinh,Cốm,"Rô-đi-ni-a nghĩa là gì vậy, Doraemon?",,có
+td09.t1.l10,chinh,Sao Ước,"Nguội dần nghĩa là sắp lạnh thật rồi sao, Doraemon?",,có
+td09.t2.l3,chinh,Nobita,"Brừ! Sao băng lan nhanh vậy, Doraemon?",,có
+td09.t2.l5,chinh,Cốm,"Giống như mặc áo trắng ngoài nắng thì mát hơn, đúng không Doraemon?",,có
+td09.t2.l9,chinh,Sao Ước,"Vậy các bạn nhỏ xíu có bị đóng băng hết không, Doraemon?",,có
+td09.t3.l3,chinh,Cốm,"Tảo bé xíu mà giỏi quá, Doraemon nhỉ!",,có
+td09.t3.l6,chinh,Sao Ước,Còn dưới đáy biển sâu thì sao hả Doraemon? Ở đó tối lắm!,,có
+td09.t4.l3,chinh,Nobita,Sao khí ấy không bay đi mất hả Doraemon?,,có
+td09.t5.l2,chinh,Cốm,"Doraemon ơi, có những chiếc lá lớn đứng giữa biển sâu! Có phải cây không?",,có
+td09.t5.l5,chinh,Nobita,Gần bằng người tớ luôn! Bạn ấy là con vật hả Doraemon?,,có
+td09.t5.l6,chinh,Doraemon,"Đúng thế, Nobita. Hóa thạch của bạn ấy còn dấu chất béo động vật, nên ta biết đó là một trong những con vật cổ nhất.",,có
+td09.t5.l7,chinh,Sao Ước,"Bạn nhỏ kia bò chậm ghê, Doraemon ơi!",,có
+td09.t5.l10,chinh,Cốm,"Vỏ này có một lỗ khoan nhỏ xíu. Ai khoan vậy, Doraemon?",,có
+td10.t1.l5,chinh,Sao Ước,"Hình dáng bạn nào cũng lạ ghê, Doraemon ơi!",,có
+td10.t1.l8,chinh,Doraemon,"Được thôi, Nobita. Nhớ là chỉ nhìn, không chạm nhé.",,có
+td10.t2.l2,chinh,Cốm,"Doraemon ơi, bạn này có vỏ cứng giống như cái mai!",,có
+td10.t2.l4,chinh,Nobita,Sao lại gọi là ba thuỳ hả Doraemon?,,có
+td10.t3.l3,chinh,Cốm,"Cái vòi dài phía trước để làm gì vậy, Doraemon?",,có
+td10.t4.l2,chinh,Cốm,"Mấy cái ống này đẹp quá! Có phải hoa dưới biển không, Doraemon?",,có
+td10.t4.l4,chinh,Nobita,Động vật mà không biết chạy hả Doraemon?,,có
+td10.t4.l7,chinh,Sao Ước,"Còn bạn mềm mềm, trong veo kia là ai hả Doraemon?",,có
+td10.t5.l2,chinh,Cốm,"Doraemon ơi, trên bờ không có cây, cũng không có con vật nào hả?",,có
+td10.t5.l7,chinh,Dẫn truyện,"Nobita ghi vào vở: Cách đây khoảng 540 triệu năm, biển có rất nhiều loài động vật lạ, như bọ ba thuỳ.",,có
+td10.q2.goiY,cauhoi,,"Nobita đếm một, hai, ba, bốn, năm.",,"chỉ khi game đọc câu hỏi, câu kết"
+td11.t1.l2,chinh,Cốm,"Oa, có những ụ nhiều màu như hoa dưới đáy biển kìa, Doraemon!",,có
+td11.t1.l6,chinh,Nobita,Bạn ấy to không hả Doraemon? Có đáng sợ không?,,có
+td11.t2.l3,chinh,Doraemon,"Đúng thế, Nobita. Hồi đó đất liền chỉ có đá, cát và gió.",,có
+td11.t2.l4,chinh,Cốm,"Ở đây vắng và buồn quá, Doraemon ơi.",,có
+td11.t3.l2,chinh,Cốm,"Tấm thảm xanh này trông mềm như cái nệm vậy, Doraemon ơi!",,có
+td11.t3.l6,chinh,Sao Ước,Còn mấy mảng xanh dẹt nằm sát đá kia là gì hả Doraemon?,,có
+td11.t4.l2,chinh,Nobita,"Ơ, sao chỗ xa bờ không có rêu hả Doraemon?",,có
+td11.t4.l4,chinh,Cốm,"Thế đã có con vật nào sống trên bờ chưa, Doraemon?",,có
+td11.t5.l3,chinh,Nobita,Brừ! Lạnh quá! Nước ở biển thì sao hả Doraemon?,,có
+td11.t5.l6,chinh,Cốm,Buồn quá! Các bạn ốc và san hô đâu hết rồi hả Doraemon?,,có
+td11.t5.l8,chinh,Sao Ước,Rồi băng có tan không hả Doraemon?,,có
+td11.t5.l10,chinh,Dẫn truyện,"Nobita ghi vào vở: Rêu lên cạn trước tiên. Ở biển, băng hà làm rất nhiều loài biến mất.",,có
+td12.t1.l2,chinh,Sao Ước,"Doraemon ơi, có ai đang bơi tới kìa! Tròn tròn, hiền hiền!",,có
+td12.t1.l4,chinh,Cốm,"Miệng bạn cá này tròn như một cái vòng, Doraemon ơi!",,có
+td12.t1.l7,chinh,Nobita,Không có hàm thì làm sao ăn được bánh rán hả Doraemon?,,có
+td12.t1.l8,chinh,Doraemon,"Hì hì, dưới biển hồi đó đâu có bánh rán, Nobita. Chỉ có thức ăn nhỏ xíu thôi.",,có
+td12.t2.l2,chinh,Cốm,"Bạn cá này to quá, Doraemon ơi, miệng còn há ra nữa!",,có
+td12.t2.l3,chinh,Nobita,Bạn ấy có cắn tớ không hả Doraemon?,,có
+td12.t2.l4,chinh,Doraemon,"Yên tâm đi, Nobita. Mình ở trong bong bóng, bạn ấy không chạm tới được đâu.",,có
+td12.t2.l6,chinh,Sao Ước,"Bạn ấy có hàm rồi, Doraemon ơi!",,có
+td12.t3.l4,chinh,Cốm,Cá sống dưới nước. Vậy cá thở bằng gì hả Doraemon?,,có
+td12.t3.l6,chinh,Nobita,Mang lấy ôxy trong nước ra cho cá hả Doraemon?,,có
+td12.t3.l7,chinh,Doraemon,"Đúng rồi, Nobita. Nước chảy qua mang, và mang lấy ôxy hoà tan trong nước.",,có
+td12.t3.l10,chinh,Cốm,"Mang giống như cái mũi của cá nhỉ, Doraemon?",,có
+td12.t4.l2,chinh,Cốm,"Doraemon ơi, bạn này nhìn như đang chống tay lên bùn!",,có
+td12.t4.l6,chinh,Nobita,Chống vây để làm gì hả Doraemon?,,có
+td12.t4.l8,chinh,Sao Ước,"Giống như bạn ấy sắp bước lên bờ vậy, Doraemon ơi!",,có
+td12.t4.l10,chinh,Dẫn truyện,Nobita ghi vào vở: Cá thở bằng mang. Có chú cá biết chống vây ở nước nông.,,có
+td13.t1.l2,chinh,Nobita,"Doraemon ơi, ở đây ẩm và nóng như cái nồi hấp vậy!",,có
+td13.t1.l9,chinh,Nobita,"Doraemon ơi, tớ chẳng thấy bông hoa nào cả.",,có
+td13.t1.l10,chinh,Doraemon,"Lúc này chưa có hoa đâu, Nobita. Hoa đầu tiên còn lâu lắm mới nở.",,có
+td13.t5.l2,chinh,Nobita,Cây ngã xuống rồi thì sao hả Doraemon? Chúng cứ nằm đó mãi à?,,có
+td13.t5.l3,chinh,Doraemon,"Xem này, Nobita. Tớ có mô hình lát cắt của đất.",,có
+td13.t5.l7,chinh,Sao Ước,"Nhưng khói than làm bẩn không khí. Mình dùng thêm gió và nắng để làm điện nữa nhé, Doraemon!",,có
+td13.t5.l8,chinh,Dẫn truyện,"Nobita ghi vào vở: Cây cổ xưa chết, bị chôn dưới đất rất lâu thì thành than đá.",,có
+td13.q1.goiY,cauhoi,,Doraemon cho xem lát cắt đất. Thân cây bị chôn rất lâu.,,"chỉ khi game đọc câu hỏi, câu kết"
+td14.t1.l2,chinh,Cốm,"Doraemon ơi, mặt đất này có đứng yên mãi không?",,có
+td14.t1.l5,chinh,Nobita,Mảng khổng lồ á? Chúng đứng yên hay đi hả Doraemon?,,có
+td14.t1.l8,chinh,Sao Ước,Vậy cây cối và núi đồi trên mảng đất cũng trôi theo hả Doraemon?,,có
+td14.t2.l1,chinh,Dẫn truyện,Doraemon lấy từ túi thần kỳ ra một tấm bản đồ xếp hình thật đẹp.,,có
+td14.t2.l12,chinh,Nobita,Chiếc buồm để làm gì vậy hả Doraemon?,,có
+td14.t2.l13,chinh,Doraemon,"Các nhà khoa học nghĩ buồm giúp bạn ấy sưởi nắng cho ấm, hoặc toả bớt nóng khi trời quá nóng, Nobita ạ.",,có
+td14.t3.l5,chinh,Nobita,"Ối! Vậy các bạn thú, các bạn cá có sao không hả Doraemon?",,có
+td14.t3.l7,chinh,Cốm,Buồn quá! Có bạn nào sống sót không hả Doraemon?,,có
+td14.t4.l2,chinh,Nobita,"Nứt ra á? Doraemon ơi, mình có bị rơi xuống khe không?",,có
+td14.t4.l3,chinh,Doraemon,"Đừng lo, Nobita. Đất nứt rất chậm, mà mình lại đứng trong bong bóng an toàn.",,có
+td14.t5.l1,chinh,Dẫn truyện,"Các mảnh đất lúc trôi đi, lúc lại va vào nhau. Doraemon bày ra một mô hình khác.",,có
+td14.t5.l9,chinh,Sao Ước,Còn khi hai mảng đất cọ vào nhau mạnh thì sao hả Doraemon?,,có
+td14.t6.l1,chinh,Dẫn truyện,Doraemon bấm nút. Bong bóng an toàn chở cả nhóm lặn sâu xuống đáy đại dương.,,có
+td14.t6.l6,chinh,Cốm,Dãy núi này dài cỡ nào hả Doraemon?,,có
+td14.t6.l8,chinh,Sao Ước,"Có ngọn núi dưới biển nào nhô lên khỏi mặt nước không, Doraemon?",,có
+td14.t7.l2,chinh,Cốm,"Doraemon ơi, bây giờ đất liền còn đang trôi không?",,có
+td14.t7.l6,chinh,Cốm,"Nobita ơi, cậu nhớ ghi bài vào vở nhé!",,có
+td14.t7.l7,chinh,Dẫn truyện,"Nobita ghi vào vở: Các lục địa trôi rất chậm, mỗi năm chỉ vài xăng-ti-mét.",,có
+td14.t7.l8,chinh,Nobita,Xong rồi! Chuyến sau mình đi đâu hả Doraemon?,,có
+td14.q3.goiY,cauhoi,,Doraemon cho xem mô hình đẩy đất lên.,,"chỉ khi game đọc câu hỏi, câu kết"
+td15.t1.l2,chinh,Nobita,"Doraemon ơi, ở đây nóng như sa mạc vậy!",,có
+td15.t1.l5,chinh,Cốm,Cỏ đâu hết rồi hả Doraemon? Tớ nhìn mãi không thấy!,,có
+td15.t2.l2,chinh,Nobita,"Doraemon ơi, có phải khủng long không?",,có
+td15.t2.l3,chinh,Doraemon,"Chưa phải đâu, Nobita. Đó là một loài bò sát khác.",,có
+td15.t2.l5,chinh,Cốm,"Bụng nó gần chạm đất luôn kìa, Doraemon ơi!",,có
+td15.t2.l7,chinh,Sao Ước,Vậy khủng long khác bò sát ở chỗ nào hả Doraemon?,,có
+td15.t3.l2,chinh,Cốm,"Doraemon ơi, bạn ấy bé hơn tớ tưởng nhiều!",,có
+td15.t3.l5,chinh,Nobita,Bạn ấy to cỡ nào hả Doraemon?,,có
+td15.t4.l6,chinh,Sao Ước,"Nobita ơi, chắc cậu chạy không kịp đâu! Leng keng!",,có
+td15.t5.l5,chinh,Nobita,To bằng cái nhà luôn hả Doraemon?,,có
+td15.t5.l8,chinh,Dẫn truyện,Nobita ghi vào vở: Khủng long đầu tiên nhỏ và chạy bằng hai chân.,,có
+td16.t1.l4,chinh,Doraemon,"Đó là cây tuế đấy, Nobita. Nó có từ rất lâu rồi, và bây giờ vẫn còn trên Trái Đất.",,có
+td16.t2.l5,chinh,Cốm,Bạn ấy đang ăn gì vậy Doraemon?,,có
+td16.t2.l7,chinh,Sao Ước,Cổ dài là để với tới lá cây cao hả Doraemon?,,có
+td16.t3.l5,chinh,Sao Ước,Những tấm ấy để làm gì hả Doraemon? Để làm đẹp hay để đỡ nóng?,,có
+td16.t3.l7,chinh,Nobita,Cái đuôi có gai nhọn kìa! Bạn ấy có đáng sợ không Doraemon?,,có
+td16.t4.l7,chinh,Nobita,Bạn ấy bay như chim thật hả Doraemon?,,có
+td16.t5.l2,chinh,Cốm,"Đẹp quá, Doraemon ơi! Tớ chưa thấy cảnh nào đẹp như thế này.",,có
+td16.t5.l7,chinh,Dẫn truyện,Nobita ghi vào vở: Khủng long cổ dài khổng lồ ăn lá cây.,,có
+td16.q2.goiY,cauhoi,,Doraemon nói bạn ấy phủ đầy lông.,,"chỉ khi game đọc câu hỏi, câu kết"
+td17.t1.l2,chinh,Nobita,"Oa! Có hoa kìa! Hoa to và đẹp quá, Doraemon ơi!",,có
+td17.t3.l3,chinh,Nobita,"Oa, bạn ấy có sừng! Doraemon ơi, bạn ấy tên gì vậy?",,có
+td17.t3.l6,chinh,Cốm,Còn tấm khiên to sau đầu để làm gì vậy Doraemon?,,có
+td17.t4.l2,chinh,Nobita,"Ôi, to quá! Doraemon ơi, bạn ấy có ăn thịt không?",,có
+td17.t5.l3,chinh,Nobita,Phấn viết bảng hả Doraemon?,,có
+td17.t5.l6,chinh,Cốm,"Nobita ơi, cậu nhớ ghi những điều mình đã thấy vào vở nhé!",,có
+td17.t5.l7,chinh,Dẫn truyện,"Nobita ghi vào vở: Triceratops có ba sừng, và những bông hoa đầu tiên đã nở.",,có
+td17.q3.goiY,cauhoi,,Doraemon nói đó là khủng long ăn thịt.,,"chỉ khi game đọc câu hỏi, câu kết"
+td18.t1.l6,chinh,Nobita,"Chấm sáng đó là gì vậy, Doraemon? Tớ hơi hồi hộp.",,có
+td18.t1.l7,chinh,Doraemon,"Là một ngôi sao băng khổng lồ, Nobita ạ. Mình đứng rất xa nên rất an toàn.",,có
+td18.t2.l2,chinh,Nobita,"Doraemon ơi, nó to quá! Có to bằng cả ngọn núi không?",,có
+td18.t2.l5,chinh,Cốm,"Doraemon ơi, nó rơi xuống xa mình lắm, đúng không?",,có
+td18.t2.l9,chinh,Dẫn truyện,Nobita ghi vào vở: Một thiên thạch khoảng mười ki-lô-mét rơi xuống Trái Đất.,,có
+td18.t3.l2,chinh,Cốm,Trời tối và lạnh rồi. Bạn khủng long ba sừng sẽ ra sao hả Doraemon?,,có
+td18.t4.l3,chinh,Cốm,"Doraemon ơi, trong tổ còn mấy quả trứng nè!",,có
+td18.t4.l5,chinh,Nobita,Còn cây cối thì sao hả Doraemon?,,có
+td18.t5.l4,chinh,Cốm,Thật hả Doraemon? Vậy bạn khủng long vẫn còn ở quanh mình!,,có
+td18.t5.l6,chinh,Dẫn truyện,Nobita ghi vào vở: Chim là họ hàng còn sống của khủng long.,,có
+td18.q1.goiY,cauhoi,,Doraemon nói chim và khủng long là họ hàng.,,"chỉ khi game đọc câu hỏi, câu kết"
+td18.q2.goiY,cauhoi,,Doraemon nói nó to như một ngọn núi lớn.,,"chỉ khi game đọc câu hỏi, câu kết"
+td19.t1.l3,chinh,Cốm,"Ôi, một bạn nhỏ xíu, có lông mềm. Bạn ấy là ai vậy Doraemon?",,có
+td19.t2.l2,chinh,Cốm,"Doraemon ơi, hai em bé đang làm gì mà bám vào mẹ vậy?",,có
+td19.t2.l8,chinh,Cốm,"Thú mẹ ôm con ấm quá, phải không Doraemon?",,có
+td19.t2.l10,chinh,Dẫn truyện,Nobita ghi vào vở: Thú có vú có lông và nuôi con bằng sữa mẹ.,,có
+td19.t3.l4,chinh,Cốm,Dễ thương quá! Sao ngựa ngày nay lại to hơn nhiều vậy Doraemon?,,có
+td19.t3.l7,chinh,Dẫn truyện,"Doraemon bật chiếc máy chiếu nhỏ, và hình một chú ngựa ngày nay hiện ra.",,có
+td19.t3.l9,chinh,Dẫn truyện,"Nobita ghi vào vở: Tổ tiên của ngựa nhỏ như con chó, rồi lớn dần qua nhiều triệu năm.",,có
+td19.t4.l3,chinh,Cốm,"Doraemon ơi, bạn này giống con lợn con hay con voi vậy?",,có
+td19.t4.l7,chinh,Dẫn truyện,"Doraemon chiếu hình một chú voi ngày nay. Voi có vòi dài, ngà cong và đôi tai thật to.",,có
+td19.t5.l2,chinh,Cốm,"Doraemon ơi, bạn ấy giống chó sói mà mõm dài quá!",,có
+td19.t5.l5,chinh,Doraemon,"Thật đấy, Nobita. Rất lâu sau, các bạn ấy quay về sống dưới biển, chân thành vây.",,có
+td19.t5.l6,chinh,Dẫn truyện,Doraemon chiếu hình một chú cá voi ngày nay. Cá voi phun nước thành một vòi cao.,,có
+td19.t5.l10,chinh,Dẫn truyện,Nobita ghi vào vở: Tổ tiên của cá voi từng đi trên cạn rồi quay về sống dưới biển.,,có
+td19.q2.goiY,cauhoi,,Doraemon nói ngựa nhỏ như một chú cún.,,"chỉ khi game đọc câu hỏi, câu kết"
+td20.t1.l2,chinh,Nobita,"Doraemon ơi, lần này mình tới đâu vậy? Tớ chẳng thấy bạn thú nào cả!",,có
+td20.t1.l3,chinh,Doraemon,"Lần này mình nhìn cả Trái Đất, Nobita ạ. Chiếc bản đồ nhỏ này cho thấy vùng cực nam.",,có
+td20.t1.l5,chinh,Cốm,Nam Cực có rừng thật hả Doraemon? Bây giờ chỉ thấy băng thôi mà!,,có
+td20.t1.l11,chinh,Sao Ước,"Vậy Nam Cực sẽ lạnh dần phải không, Doraemon? Leng keng!",,có
+td20.t2.l3,chinh,Cốm,"Băng phủ kín Nam Cực rồi! Cây cối ở đó đâu hết rồi, Doraemon?",,có
+td20.t2.l5,chinh,Nobita,"Nam Cực lạnh thì các nơi khác trên Trái Đất có lạnh theo không, Doraemon?",,có
+td20.t2.l6,chinh,Doraemon,"Các nhà khoa học thấy rằng, thời gian này nhiều nơi khác cũng mát hơn và khô hơn, Nobita ạ.",,có
+td20.t2.l7,chinh,Sao Ước,"Trời khô hơn thì cây cối sẽ ra sao, Doraemon?",,có
+td20.t3.l3,chinh,Cốm,"Rừng biến thành đồng cỏ rồi! Rộng mênh mông luôn, Doraemon ơi!",,có
+td20.t3.l8,chinh,Nobita,"Cỏ mềm thế kia, ăn có gì khó đâu hả Doraemon?",,có
+td20.t3.l9,chinh,Doraemon,"Khó đấy, Nobita. Trong cỏ có nhiều hạt cứng li ti. Mình xem răng của bạn ngựa nhé.",,có
+td20.t4.l1,chinh,Dẫn truyện,"Doraemon đặt hai chiếc răng lên bệ gỗ. Một chiếc của bạn ngựa ăn lá, một chiếc của bạn ngựa ăn cỏ.",,có
+td20.t4.l3,chinh,Nobita,"Ối, răng mòn hết thì lấy gì mà nhai nữa hả Doraemon?",,có
+td20.t4.l7,chinh,Sao Ước,"Sao bạn ấy chạy nhanh thế, Doraemon? Có ai đuổi theo sao?",,có
+td20.t5.l5,chinh,Dẫn truyện,Doraemon chiếu hình một chiếc xe buýt ra bên cạnh để so cho dễ thấy.,,có
+td20.t5.l7,chinh,Nobita,"Bạn ấy ăn gì mà to dữ vậy, Doraemon?",,có
+td20.t5.l8,chinh,Doraemon,"Bạn ấy săn cá voi nhỏ và nhiều con vật lớn ở biển, Nobita ạ.",,có
+td20.t5.l9,chinh,Dẫn truyện,Doraemon đặt xuống một chiếc răng hoá thạch của megalodon. Nó to cỡ bàn tay một người lớn.,,có
+td20.q3.goiY,cauhoi,,Doraemon chiếu hình một chiếc xe.,,"chỉ khi game đọc câu hỏi, câu kết"
+td21.t1.l4,chinh,Cốm,"Rừng nhỏ lại, đồng cỏ rộng ra. Bạn thú nào sống ở đây hả Doraemon?",,có
+td21.t1.l8,chinh,Nobita,Tổ tiên loài người trông ra sao hả Doraemon? Có giống tớ không?,,có
+td21.t2.l5,chinh,Nobita,"Đi bằng hai chân thì có lợi gì vậy, Doraemon?",,có
+td21.t2.l8,chinh,Sao Ước,"Bạn ấy có mặc áo không, Doraemon? Bạn ấy biết nhóm lửa chưa?",,có
+td21.t3.l5,chinh,Cốm,"Dấu chân giống chân người quá, Doraemon ơi!",,có
+td21.t3.l8,chinh,Nobita,"Sao dấu chân còn nguyên suốt mấy triệu năm vậy, Doraemon?",,có
+td21.t3.l9,chinh,Doraemon,"Tro khô đi, cứng lại như xi măng, rồi có thêm lớp tro mới phủ lên giữ gìn, Nobita ạ.",,có
+td21.t4.l5,chinh,Dẫn truyện,Doraemon đặt bảng xương Lucy lên bệ. Những chiếc xương màu kem là phần đã tìm thấy.,,có
+td21.t4.l8,chinh,Nobita,Tìm được cả bộ xương luôn hả Doraemon?,,có
+td21.t4.l10,chinh,Sao Ước,"Bộ não của Lucy to không, Doraemon?",,có
+td21.t5.l8,chinh,Nobita,"Hai châu Mỹ thành chung một nhà rồi, Doraemon nhỉ!",,có
+td21.t5.l9,chinh,Doraemon,"Đúng vậy, Nobita. Thú ở hai châu trộn lẫn với nhau. Một số loài lan rộng, một số loài mất dần.",,có
+td22.t1.l4,chinh,Dẫn truyện,Doraemon lấy từ túi thần kỳ ra một chiếc khăn len đỏ.,,có
+td22.t1.l5,chinh,Cốm,"Cảm ơn Doraemon! Khăn len ấm quá, tớ thích lắm!",,có
+td22.t1.l6,chinh,Nobita,"Doraemon ơi, sao hồi đó trời lại lạnh thế?",,có
+td22.t2.l2,chinh,Nobita,"Doraemon ơi, lớp băng này dày cỡ nào vậy?",,có
+td22.t2.l3,chinh,Doraemon,"Có chỗ dày tới vài ki-lô-mét, Nobita ạ. Cao hơn cả những toà nhà cao nhất đấy.",,có
+td22.t2.l4,chinh,Cốm,Nước ở đâu mà nhiều băng thế hả Doraemon?,,có
+td22.t2.l8,chinh,Dẫn truyện,"Nobita ghi vào vở: Kỷ băng hà rất lạnh, băng dày phủ nhiều vùng phía bắc.",,có
+td22.t3.l9,chinh,Dẫn truyện,Nobita ghi vào vở: Voi ma mút có lông dày để giữ ấm.,,có
+td22.t4.l2,chinh,Cốm,"Doraemon ơi, bạn ấy trông giống chúng mình quá!",,có
+td22.t4.l4,chinh,Nobita,Bạn ấy mặc gì vậy hả Doraemon? Có nhà ở không?,,có
+td22.t4.l5,chinh,Doraemon,"Bạn ấy khoác da thú cho ấm, biết dùng lửa và làm giáo đá. Nhà thì chưa có đâu, Nobita ạ.",,có
+td22.t4.l8,chinh,Sao Ước,Đi xa vậy bằng cách nào hả Doraemon?,,có
+td22.t5.l5,chinh,Cốm,Tranh đẹp quá! Họ vẽ để kể chuyện cho nhau nghe phải không hả Doraemon?,,có
+td22.t5.l12,chinh,Nobita,"Doraemon ơi, voi ma mút có còn không?",,có
+td22.t5.l15,chinh,Dẫn truyện,"Nobita ghi vào vở: Kỷ băng hà rất lạnh. Khi trời ấm lại, băng tan dần.",,có
+td22.q1.goiY,cauhoi,,Doraemon nói bộ lông của bạn ấy rất dày.,,"chỉ khi game đọc câu hỏi, câu kết"
+td23.t1.l2,chinh,Nobita,"Nắng ấm quá, Doraemon ơi! Băng tan hết rồi hả?",,có
+td23.t1.l3,chinh,Doraemon,"Băng đang tan dần, Nobita ạ. Các nhà khoa học gọi thời kỳ ấm áp bắt đầu từ lúc này là Hô-lô-xen, và chúng ta vẫn đang sống trong thời kỳ ấy.",,có
+td23.t1.l5,chinh,Cốm,"Băng tan thành nước chảy ra biển, nên biển đầy lên đúng không, Doraemon?",,có
+td23.t1.l8,chinh,Nobita,Ối! Biển dâng cao thế thì những nơi thấp ven biển ra sao hả Doraemon?,,có
+td23.t1.l9,chinh,Doraemon,"Đất thấp bị nước biển nuốt mất, Nobita ạ. Mình đi xem nhé!",,có
+td23.t2.l1,chinh,Dẫn truyện,Doraemon bật hai chiếc bản đồ nhỏ. Bản đồ thứ nhất là vùng nằm giữa châu Á và châu Mỹ.,,có
+td23.t2.l5,chinh,Cốm,Còn bản đồ thứ hai thì sao hả Doraemon? Cốm thấy có nhiều đảo quá!,,có
+td23.t3.l1,chinh,Dẫn truyện,"Máy thời gian nhảy tới Sahara, châu Phi, cách đây khoảng chín nghìn năm. Trên khay nhỏ, Doraemon cho xem Sahara ngày nay: toàn cát và đá.",,có
+td23.t3.l2,chinh,Dẫn truyện,"Rồi Doraemon xoay đồng hồ ngược về thời xưa. Mưa kéo về, hồ nước hiện ra, cỏ và cây mọc lên xanh mướt.",,có
+td23.t3.l3,chinh,Cốm,"Sahara từng xanh như thế này sao, Doraemon? Cốm không tin nổi!",,có
+td23.t3.l5,chinh,Nobita,Tại sao Sahara lại có mưa nhiều vậy hả Doraemon?,,có
+td23.t3.l6,chinh,Doraemon,"Các nhà khoa học cho rằng Trái Đất nghiêng hơi khác bây giờ, nên gió mùa mang mưa vào tận Sahara, Nobita ạ.",,có
+td23.t3.l10,chinh,Nobita,"Bây giờ Sahara toàn cát, vậy các bạn ấy đi đâu hết rồi hả Doraemon?",,có
+td23.t4.l5,chinh,Nobita,Người săn bắt hái lượm là người thế nào hả Doraemon?,,có
+td23.t4.l8,chinh,Cốm,Họ sống ở đâu hả Doraemon? Họ có nhà không?,,có
+td23.t4.l10,chinh,Sao Ước,"Tranh vẽ giúp họ kể chuyện cho nhau nghe nhỉ, Doraemon?",,có
+td23.t5.l2,chinh,Cốm,"Doraemon ơi, có voi ma mút kìa! Bạn ấy vẫn còn sống ở đây sao?",,có
+td23.t5.l6,chinh,Nobita,Vậy bạn ấy sống ở đó bao lâu hả Doraemon?,,có
+td23.t5.l7,chinh,Doraemon,"Rất lâu, Nobita ạ! Đàn voi trên đảo sống tới khoảng bốn nghìn năm trước. Sau đó thì không còn nữa.",,có
+td23.t5.l8,chinh,Sao Ước,"Tại sao vậy, Doraemon? Tớ muốn gặp bạn ấy nữa!",,có
+td24.t1.l3,chinh,Cốm,"Doraemon ơi, cánh đồng vàng óng kia là cây gì vậy?",,có
+td24.t1.l6,chinh,Nobita,"Gieo hạt xuống đất mà cũng thành cây ăn được sao, Doraemon?",,có
+td24.t1.l7,chinh,Doraemon,"Đúng thế, Nobita. Người ta còn chọn những hạt to nhất để gieo vụ sau, nên cây ngày càng nhiều hạt hơn.",,có
+td24.t2.l2,chinh,Cốm,"Doraemon ơi, ruộng ở đây đầy nước! Cây gì mọc trong nước vậy?",,có
+td24.t2.l5,chinh,Nobita,"Hạt gạo tớ ăn mỗi ngày bắt nguồn từ thời đó sao, Doraemon?",,có
+td24.t2.l6,chinh,Doraemon,"Đúng rồi, Nobita. Bát cơm của chúng ta cũng bắt nguồn từ những ruộng lúa nước như thế.",,có
+td24.t3.l5,chinh,Nobita,Nuôi chúng như vậy có lợi gì hả Doraemon?,,có
+td24.t3.l6,chinh,Doraemon,"Người ta có thịt và sữa ngay gần nhà, không cần đi săn xa nữa, Nobita ạ.",,có
+td24.t5.l1,chinh,Dẫn truyện,Máy thời gian nhảy thêm vài nghìn năm. Doraemon đặt xuống mô hình một ngôi làng nhỏ.,,có
+td24.t5.l2,chinh,Cốm,"Doraemon ơi, ngày nào làng cũng thêm nhà. Sao làng đông nhanh thế?",,có
+td24.t5.l6,chinh,Nobita,"Lúc đó họ có chữ viết và xe bánh tròn chưa, Doraemon?",,có
+td24.t5.l7,chinh,Doraemon,"Chưa đâu, Nobita. Dụng cụ của họ chủ yếu vẫn làm bằng đá, gỗ, xương và đất sét.",,có
+td24.t5.l9,chinh,Dẫn truyện,"Nobita ghi vào vở: Người ta học trồng lúa và nuôi dê, cừu, bò. Làng mọc lên, số người tăng nhanh.",,có
+td25.t1.l2,chinh,Cốm,"Doraemon ơi, chỉ có cát thôi! Nơi xanh mát mình thấy lần trước đâu rồi?",,có
+td25.t1.l5,chinh,Nobita,Thế người và thú ở đây đi đâu hả Doraemon?,,có
+td25.t2.l2,chinh,Cốm,"Ôi, sông Nin đẹp quá! Mà sao nhiều người sống ở đây vậy, Doraemon?",,có
+td25.t2.l5,chinh,Nobita,Bùn thì có ích gì hả Doraemon?,,có
+td25.t3.l2,chinh,Cốm,"Doraemon ơi, thành phố này đông người quá!",,có
+td25.t3.l6,chinh,Nobita,Bánh xe tròn thế này chắc đi nhanh lắm hả Doraemon?,,có
+td25.t4.l2,chinh,Cốm,"Doraemon ơi, những dấu nhọn nhọn này là gì vậy?",,có
+td25.t4.l5,chinh,Nobita,Có chữ rồi thì để làm gì hả Doraemon?,,có
+td25.t4.l6,chinh,Doraemon,"Để ghi nhớ và gửi tin cho nhau. Điều gì viết xuống cũng không bị quên, Nobita ạ.",,có
+td25.t5.l2,chinh,Cốm,"Oa! Doraemon ơi, đó là kim tự tháp phải không?",,có
+td25.t5.l5,chinh,Nobita,"Không có máy móc thì làm sao họ chuyển được đá nặng như vậy, Doraemon?",,có
+td25.t5.l10,chinh,Dẫn truyện,"Nobita ghi vào vở: Sahara khô thành sa mạc, người ta dồn về bên sông, lập thành phố, có chữ viết, bánh xe, đồ đồng và xây kim tự tháp.",,có
+td26.t1.l2,chinh,Cốm,"Doraemon ơi, đất nứt nẻ hết rồi! Cây lúa cũng héo queo.",,có
+td26.t1.l5,chinh,Nobita,Thế còn đồ đồng thì sao hả Doraemon?,,có
+td26.t2.l2,chinh,Cốm,"Doraemon ơi, các bác thợ làm gì bên lò lửa vậy?",,có
+td26.t2.l5,chinh,Nobita,"Sắt nóng đỏ như vậy rồi làm gì tiếp, Doraemon?",,có
+td26.t2.l10,chinh,Doraemon,"Đúng rồi, Nobita. Trống đồng Đông Sơn là báu vật của nước mình đấy.",,có
+td26.t3.l2,chinh,Cốm,"Doraemon ơi, các bác chặt cây để làm gì vậy?",,có
+td26.t3.l5,chinh,Nobita,"Rừng ít đi thì có sao không, Doraemon?",,có
+td26.t3.l6,chinh,Doraemon,"Thú rừng sẽ mất chỗ ở, Nobita ạ. Nhưng ruộng nhiều hơn nên người ta có thêm lương thực.",,có
+td26.t3.l8,chinh,Sao Ước,Có nhiều đồ ăn thì dân đông thêm phải không Doraemon?,,có
+td26.t4.l1,chinh,Dẫn truyện,Máy thời gian nhảy tới cách đây khoảng hai nghìn năm. Doraemon trải ra bản đồ nhỏ của hai đế quốc lớn.,,có
+td26.t4.l3,chinh,Cốm,"Doraemon ơi, sao hai nơi lại cùng lớn mạnh một lúc vậy?",,có
+td26.t4.l6,chinh,Nobita,"Lụa là gì mà phải chở đi xa như vậy, Doraemon?",,có
+td26.t5.l2,chinh,Cốm,"Doraemon ơi, Mặt Trời mờ như có sương che vậy!",,có
+td26.t5.l6,chinh,Doraemon,"Đúng rồi, Nobita. Mùa hè mà trời vẫn lạnh, cây trồng không lớn nổi nên nhiều nơi mất mùa.",,có
+td26.t5.l9,chinh,Dẫn truyện,"Nobita ghi vào vở: Người ta dùng sắt, mở ruộng, dựng đế quốc. Nhưng núi lửa có thể làm trời lạnh, mất mùa.",,có
+td27.t1.l2,chinh,Cốm,"Doraemon ơi, trời lạnh quá! Tuyết phủ trắng cả nhà và cây.",,có
+td27.t1.l4,chinh,Nobita,Lạnh hơn bao nhiêu độ hả Doraemon?,,có
+td27.t1.l5,chinh,Doraemon,"Ở phía bắc Trái Đất chỉ lạnh hơn khoảng nửa độ thôi, Nobita ạ. Nhưng thế cũng đủ làm mùa màng kém đi.",,có
+td27.t1.l6,chinh,Dẫn truyện,"Doraemon bật màn tròn lên. Mặt Trời hơi yếu đi, gần như không còn vết đen.",,có
+td27.t2.l2,chinh,Cốm,"Doraemon ơi, mặt sông đang trắng dần kìa!",,có
+td27.t3.l2,chinh,Cốm,"Doraemon ơi, dải băng xanh kia là gì vậy?",,có
+td27.t3.l6,chinh,Doraemon,"Có làng phải lo lắng lắm, Nobita ạ. Ruộng vườn bị băng phủ, mùa hè ngắn nên lúa ít hạt.",,có
+td27.t4.l4,chinh,Nobita,"Oa! Lớn quá trời! Có phải núi lửa lớn nhất không, Doraemon?",,có
+td27.t4.l5,chinh,Doraemon,"Đó là vụ phun lớn nhất mà con người từng ghi lại, Nobita ạ. Tro bụi bay khắp nơi trên thế giới.",,có
+td27.t4.c2,cham,Nobita,"Tớ sợ lắm, đứng sau Doraemon nhé!",,có
+td27.t5.l2,chinh,Cốm,"Doraemon ơi, tháng sáu mà trời lạnh quá! Tớ run cầm cập.",,có
+td27.t5.l5,chinh,Nobita,Mất mùa thì mọi người ăn gì hả Doraemon?,,có
+td27.t5.l6,chinh,Doraemon,"Giá lương thực tăng vọt, nhiều người đói, Nobita ạ. Nhiều gia đình phải chuyển đi nơi khác.",,có
+td27.t5.l8,chinh,Dẫn truyện,Nobita ghi vào vở: Tiểu Băng Hà lạnh hơn một chút. Núi lửa Tambora làm năm 1816 không có mùa hè.,,có
+td28.t1.l2,chinh,Cốm,"Doraemon ơi, cái máy này chạy bằng gì vậy?",,có
+td28.t1.l6,chinh,Doraemon,"Đúng thế, Nobita. Hơi nước nóng nở ra rất mạnh, nên làm quay được bánh đà lớn.",,có
+td28.t2.l2,chinh,Cốm,"Oa! Một chiếc xe chạy trên đường sắt kìa, Doraemon ơi!",,có
+td28.t2.l5,chinh,Nobita,"Khói đen từ đâu ra vậy, Doraemon?",,có
+td28.t2.l6,chinh,Doraemon,"Từ than đá cháy, Nobita ạ. Than cháy tạo ra khói và một thứ khí không nhìn thấy, gọi là khí các-bô-níc, viết tắt là xê ô hai.",,có
+td28.t3.l3,chinh,Cốm,"Nhớ chứ, Doraemon ơi! Bọn mình đã thấy rừng này rồi.",,có
+td28.t3.l6,chinh,Nobita,Thế đốt than lên thì sao hả Doraemon?,,có
+td28.t3.l7,chinh,Doraemon,"Khí xê ô hai được thả ra lại trong không khí, Nobita ạ. Thả nhiều khí trong thời gian ngắn là không tốt.",,có
+td28.t4.l1,chinh,Dẫn truyện,Máy thời gian đưa cả nhóm về nhiều năm gần đây. Doraemon đặt quả địa cầu nhỏ xuống đất.,,có
+td28.t4.l5,chinh,Nobita,"Khí xê ô hai nhiều thì làm sao, Doraemon?",,có
+td28.t4.l6,chinh,Doraemon,"Nó giống như một tấm chăn quanh Trái Đất. Chăn càng dày thì giữ nhiệt càng nhiều, Nobita ạ.",,có
+td28.t5.l2,chinh,Cốm,"Doraemon ơi, băng ở đây đẹp quá! Nhưng sao nó nhỏ vậy?",,có
+td28.t5.l5,chinh,Nobita,Các bạn nhỏ sống trên băng sẽ thế nào hả Doraemon?,,có
+td28.t5.l6,chinh,Doraemon,"Nhiều bạn phải tìm chỗ mới, Nobita ạ. Nhưng đừng buồn, chúng ta có thể giúp được.",,có
+td28.t5.l7,chinh,Dẫn truyện,"Nobita ghi vào vở: Đốt nhiều than đá thì khí xê ô hai nhiều lên, Trái Đất ấm lên, băng tan, biển dâng.",,có
+td28.q3.lc2,cauhoi,,Nobita,,"chỉ khi game đọc câu hỏi, câu kết"
+td29.t1.l1,chinh,Dẫn truyện,"Máy thời gian đáp xuống vườn nhà Cốm, hôm nay. Nắng đẹp, chim hót vui, và Doraemon cầm một cây non nhỏ xíu.",,có
+td29.t1.l3,chinh,Cốm,Cây cũng giúp được Trái Đất hả Doraemon?,,có
+td29.t2.l2,chinh,Cốm,"Doraemon ơi, chẳng có ai trong phòng mà đèn vẫn sáng này!",,có
+td29.t2.l6,chinh,Doraemon,"Có chứ, Nobita. Điện nhiều khi làm từ than đá, nên tiết kiệm điện thì ít đốt than hơn. Nước sạch cũng quý lắm.",,có
+td29.t3.l2,chinh,Cốm,"Doraemon ơi, đi xa thì mình đi bằng gì để giúp Trái Đất?",,có
+td29.t3.l6,chinh,Doraemon,"Đúng thế, Nobita. Đường gần thì đi bộ, đường xa hơn thì đi xe đạp hoặc xe buýt đông người.",,có
+td29.t4.l2,chinh,Cốm,"Doraemon ơi, sao lại có ba thùng rác vậy?",,có
+td29.t4.l5,chinh,Nobita,Phân loại rác rồi thì để làm gì hả Doraemon?,,có
+td29.t5.l2,chinh,Cốm,"Doraemon ơi, những cánh quạt khổng lồ này làm gì vậy?",,có
+td29.t5.l4,chinh,Nobita,"Dùng điện gió, điện mặt trời thì Trái Đất đỡ nóng lên hả Doraemon?",,có
+td29.t5.l5,chinh,Doraemon,"Đúng thế, Nobita. Dùng nhiều điện sạch, trồng cây, tiết kiệm và tái chế, Trái Đất sẽ khoẻ hơn.",,có
+td29.t5.l6,chinh,Dẫn truyện,Doraemon lấy từ túi thần kỳ ra quả địa cầu nhỏ. Cả nhóm nhìn lại hành trình vừa qua.,,có
+td30.t2.l1,chinh,Dẫn truyện,"Doraemon bật lại chiếc đồng hồ một ngày của Trái Đất, như hôm mới lên đường.",,có
+td30.t2.l5,chinh,Nobita,Thế còn máy hơi nước đốt than đá thì sao hả Doraemon?,,có
+td30.t2.l9,chinh,Dẫn truyện,"Nobita ghi dòng cuối vào vở: Trái Đất khoảng bốn tỉ rưỡi năm tuổi, loài người mới đến rất gần đây.",,có
+td30.t3.l1,chinh,Dẫn truyện,"Ngăn kéo bàn học sáng lên. Cỗ máy thời gian bay ra, đưa cả nhóm về phòng Nobita.",,có
+td30.t3.l6,chinh,Sao Ước,"Hay quá, Nobita! Cô giáo sẽ khen cậu cho xem! Leng keng!",,có
+td30.t4.l1,chinh,Dẫn truyện,"Hoàng hôn nhuộm cam cửa sổ. Doraemon đặt quả địa cầu lên bàn học, quay nhẹ một vòng.",,có
+td30.t5.l1,chinh,Dẫn truyện,"Trời tối dần, trăng lưỡi liềm lên cao. Trước cổng, Nobita vừa trồng một cây non như đã hứa.",,có
+td30.q1.goiY,cauhoi,,Nobita đã ghi dòng cuối vào vở.,,"chỉ khi game đọc câu hỏi, câu kết"
+td01.ten,tenchuong,,Chiếc máy thời gian của Doraemon,,"không, chỉ hiện chữ"
+td01.t1.noi,tentrang,,Chủ nhật ở phòng Nobita,,"không, chỉ hiện chữ"
+td30.t3.noi,tentrang,,"Phòng Nobita, chiều chủ nhật hôm ấy",,"không, chỉ hiện chữ"
+td30.t5.noi,tentrang,,"Trước nhà Nobita, buổi tối",,"không, chỉ hiện chữ"

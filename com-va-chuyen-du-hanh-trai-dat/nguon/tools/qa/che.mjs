@@ -1,0 +1,10 @@
+// node tools/qa/che.mjs NN [rộngxcao]  — every step a child does by hand: is a touch ring under the sum board, the hint panel, the menu or the subtitles, or off the picture? Saves /tmp/che/NN-size-sXbY.jpg
+import fs from 'node:fs'; import { open } from './lib.mjs'; const [, , n, size = '844x390'] = process.argv, [w, h] = size.split('x').map(Number); fs.mkdirSync('/tmp/che', { recursive: true });
+const { p, snap, errs, close } = await open(n, { w, h }); let bad = 0, k = 0;
+const list = await p.evaluate(() => window.__story.script.scenes.flatMap((s, i) => s.beats.map((b, j) => (b.interactive && b.interactive.type !== 'quiz' ? [i, j, b.interactive.type] : null)).filter(Boolean)));
+for (const [i, j, t] of list) { k++; await p.evaluate(([i, j]) => window.__story.goToScene(i, { instant: true, targetBeat: j }), [i, j]); await p.waitForTimeout(1900); await snap(); await p.waitForTimeout(700); await snap(`/tmp/che/${n}-${size}-s${i + 1}b${j + 1}.jpg`);
+  const r = await p.evaluate(([w, h]) => { const box = (e) => { const b = e.getBoundingClientRect(); return b.width && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none' && +getComputedStyle(e).opacity > .05 ? [b.left, b.top, b.right, b.bottom] : null; };
+    const cover = [['bảng số', '.kb-so'], ['bảng trò', '.kb-panel'], ['nút ☰', '.kb-home'], ['phụ đề', '.subtitle-dock']].flatMap(([a, s]) => [...document.querySelectorAll(s)].map((e) => [a, box(e)]).filter((x) => x[1]));
+    return [...document.querySelectorAll('.kb-pad, .kb-the')].map((e) => { const b = box(e); if (!b) return null; const x = (b[0] + b[2]) / 2, y = (b[1] + b[3]) / 2, R = Math.min(b[2] - b[0], b[3] - b[1]) * .3; const hit = cover.filter(([, c]) => x + R > c[0] && x - R < c[2] && y + R > c[1] && y - R < c[3]).map((c) => c[0]); if (x < 18 || x > w - 18 || y < 40 || y > h - 40) hit.push('mép'); return hit.length ? `${Math.round(x)},${Math.round(y)} bị che: ${hit}` : null; }).filter(Boolean); }, [w, h]);
+  for (const x of r) { bad++; console.log(`CHE ch${n} ${size} s${i + 1}b${j + 1} ${t} ${x}`); } }
+console.log(`ch${n} ${size}: ${k} trò, ${bad} chỗ bị che, ${errs.length} lỗi`); await close();

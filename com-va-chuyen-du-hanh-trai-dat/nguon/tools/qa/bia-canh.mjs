@@ -1,0 +1,5 @@
+// node tools/qa/bia-canh.mjs NN sXbY OUT.jpg W H ['{"target":[x,y,z],"yaw":0,"pitch":3,"dist":5,"fov":41,"up":0}'] ['[["pose","ti","cheer",[x,z]]]'] — ảnh sạch của một câu, khung nhìn tự chọn: làm ảnh bìa truyện, ảnh bìa chương
+import { open } from './lib.mjs'; const [, , n, id, out, w, h, F, D] = process.argv, [, s, b] = id.match(/s(\d+)b(\d+)/).map(Number); const { p, snap, errs, close } = await open(n, { w: +w, h: +h });
+await p.addStyleTag({ content: '.subtitle-dock,.kb-home,.kb-voice,#mode-badge,#perf-pill,.action-zone,.kb-pad,[class*=kb-cham],.scene-title,.story-top,#title-pill{display:none!important}' });
+await p.evaluate(([s, b]) => window.__story.goToScene(s, { instant: true, targetBeat: b }), [s - 1, b - 1]); await p.waitForTimeout(900);
+await p.evaluate(([F, D]) => { const st = window.__story; for (const c of D) st.run ? st.run(c) : st.choreo?.run(c); if (F) st.world.camera.focus(F, true); }, [F ? JSON.parse(F) : null, D ? JSON.parse(D) : []]); await p.waitForTimeout(1600); await snap(out); console.log(n, id, errs.length ? 'ERR' : 'ok', await p.evaluate(() => Object.keys(window.__story).join(' '))); await close();

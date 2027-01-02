@@ -1,0 +1,526 @@
+{
+ "chapter": "traidat-ch06",
+ "title": "Chương 6: Sự sống đầu tiên",
+ "lines": [
+  {
+   "id": "traidat-ch06-t1-l1",
+   "goc": "td06.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chiếc máy thời gian đáp xuống đáy một vùng biển nông, nắng xuyên qua nước lung linh."
+  },
+  {
+   "id": "traidat-ch06-t1-l2",
+   "goc": "td06.t1.l2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mọi người nhìn đồng hồ nhé. Hôm nay mình ở cách đây khoảng ba tỉ rưỡi năm."
+  },
+  {
+   "id": "traidat-ch06-t1-l3",
+   "goc": "td06.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, ở đây có những chú cá bơi không?"
+  },
+  {
+   "id": "traidat-ch06-t1-l4",
+   "goc": "td06.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chưa đâu, Cốm. Lúc này chưa có cá, chưa có cây, cũng chưa có con thú nào cả."
+  },
+  {
+   "id": "traidat-ch06-t1-l5",
+   "goc": "td06.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy trong biển có gì hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch06-t1-l6",
+   "goc": "td06.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có những sinh vật bé xíu."
+  },
+  {
+   "id": "traidat-ch06-t1-l7",
+   "goc": "td06.t1.l7",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bé đến mức mắt thường không nhìn thấy được."
+  },
+  {
+   "id": "traidat-ch06-t1-l8",
+   "goc": "td06.t1.l8",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Bé xíu như vậy thì tớ nhìn bằng cách nào?"
+  },
+  {
+   "id": "traidat-ch06-t1-l9",
+   "goc": "td06.t1.l9",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đừng lo, Tí. Tớ có kính hiển vi bỏ túi đây rồi!"
+  },
+  {
+   "id": "traidat-ch06-t1-c1",
+   "goc": "td06.t1.c1",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả nhóm vẫn ở trong bong bóng, không ướt đâu!"
+  },
+  {
+   "id": "traidat-ch06-t1-c2",
+   "goc": "td06.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hòn đá nằm im dưới đáy biển rất lâu rồi!"
+  },
+  {
+   "id": "traidat-ch06-t1-c3",
+   "goc": "td06.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước biển lấp lánh quá!"
+  },
+  {
+   "id": "traidat-ch06-t2-l1",
+   "goc": "td06.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí đặt mắt lên kính, còn Lịch Nhỏ chiếu hình phóng to lên một màn tròn."
+  },
+  {
+   "id": "traidat-ch06-t2-l2",
+   "goc": "td06.t2.l2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Oa, có những chấm nhỏ xíu đang bơi lung tung này!"
+  },
+  {
+   "id": "traidat-ch06-t2-l3",
+   "goc": "td06.t2.l3",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Sao Ước ơi, cậu thấy không? Nhiều chấm nhỏ quá!"
+  },
+  {
+   "id": "traidat-ch06-t2-l4",
+   "goc": "td06.t2.l4",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Thấy rồi! Chúng nhỏ xíu mà bơi vui ghê!"
+  },
+  {
+   "id": "traidat-ch06-t2-l5",
+   "goc": "td06.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là vi khuẩn, một trong những sinh vật sống đầu tiên của Trái Đất đấy."
+  },
+  {
+   "id": "traidat-ch06-t2-l6",
+   "goc": "td06.t2.l6",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mỗi con vi khuẩn to bao nhiêu vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch06-t2-l7",
+   "goc": "td06.t2.l7",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhỏ xíu lắm, Cốm ạ. Mỗi con chỉ là một tế bào, bé tí tẹo."
+  },
+  {
+   "id": "traidat-ch06-t2-l8",
+   "goc": "td06.t2.l8",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Cả cơ thể của bạn ấy gói gọn trong đó."
+  },
+  {
+   "id": "traidat-ch06-t2-l9",
+   "goc": "td06.t2.l9",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Thì ra sự sống bắt đầu từ những bạn nhỏ xíu thế này."
+  },
+  {
+   "id": "traidat-ch06-t2-c1",
+   "goc": "td06.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hình phóng to nhiều lần, ngoài đời nhỏ hơn hạt bụi!"
+  },
+  {
+   "id": "traidat-ch06-t2-c2",
+   "goc": "td06.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Kính của Lịch Nhỏ thần kỳ thật!"
+  },
+  {
+   "id": "traidat-ch06-t2-c3",
+   "goc": "td06.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Các bạn nhỏ xíu đang nhảy múa!"
+  },
+  {
+   "id": "traidat-ch06-t3-l1",
+   "goc": "td06.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chấm nhỏ nào cũng bận rộn. Cốm chăm chú nhìn một bạn vi khuẩn."
+  },
+  {
+   "id": "traidat-ch06-t3-l2",
+   "goc": "td06.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn vi khuẩn này đang dài ra. Bạn ấy làm gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch06-t3-l3",
+   "goc": "td06.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạn ấy đang lớn lên đấy, Cốm ạ. Bạn ấy ăn những chất bổ trong nước biển."
+  },
+  {
+   "id": "traidat-ch06-t3-l4",
+   "goc": "td06.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Ăn xong thì bạn ấy làm gì nữa hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch06-t3-l5",
+   "goc": "td06.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạn ấy tự chia đôi. Một con thành hai con, hai con thành bốn con."
+  },
+  {
+   "id": "traidat-ch06-t3-l6",
+   "goc": "td06.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giờ có hai bạn rồi này, Cốm ơi! Leng keng!"
+  },
+  {
+   "id": "traidat-ch06-t3-l7",
+   "goc": "td06.t3.l7",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy vi khuẩn có thật nhiều bạn nhỉ?"
+  },
+  {
+   "id": "traidat-ch06-t3-l8",
+   "goc": "td06.t3.l8",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi. Cứ thế, biển có thêm thật nhiều vi khuẩn."
+  },
+  {
+   "id": "traidat-ch06-t3-c1",
+   "goc": "td06.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Chia đôi! Giống hai quả bóng dính nhau rồi tách ra!"
+  },
+  {
+   "id": "traidat-ch06-t3-c2",
+   "goc": "td06.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vi khuẩn không có tay chân, vẫn biết ăn và lớn lên."
+  },
+  {
+   "id": "traidat-ch06-t3-c3",
+   "goc": "td06.t3.c3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ chào các bạn vi khuẩn nhé!"
+  },
+  {
+   "id": "traidat-ch06-t4-l1",
+   "goc": "td06.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm nhìn quanh. Biển rộng mênh mông mà chưa thấy một chú cá nào."
+  },
+  {
+   "id": "traidat-ch06-t4-l2",
+   "goc": "td06.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, vậy chắc phải rất lâu nữa mới có cá phải không?"
+  },
+  {
+   "id": "traidat-ch06-t4-l3",
+   "goc": "td06.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy, Cốm. Phải đợi thêm rất, rất lâu nữa, tới hàng tỉ năm cơ."
+  },
+  {
+   "id": "traidat-ch06-t4-l4",
+   "goc": "td06.t4.l4",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Lịch Nhỏ ơi, vì sao người ta biết chuyện xa xưa thế này?"
+  },
+  {
+   "id": "traidat-ch06-t4-l5",
+   "goc": "td06.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các nhà khoa học tìm thấy dấu vết của vi khuẩn trong những hòn đá rất xưa."
+  },
+  {
+   "id": "traidat-ch06-t4-l6",
+   "goc": "td06.t4.l6",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Hòn đá giữ bí mật giỏi thật đấy!"
+  },
+  {
+   "id": "traidat-ch06-t4-l7",
+   "goc": "td06.t4.l7",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí lấy vở ra, nắn nót viết một dòng."
+  },
+  {
+   "id": "traidat-ch06-t4-l8",
+   "goc": "td06.t4.l8",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Sự sống đầu tiên là vi khuẩn bé xíu trong biển."
+  },
+  {
+   "id": "traidat-ch06-q1-cauHoi",
+   "goc": "td06.q1.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sự sống đầu tiên trên Trái Đất rất thế nào?"
+  },
+  {
+   "id": "traidat-ch06-q1-khen",
+   "goc": "td06.q1.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Sự sống đầu tiên rất nhỏ bé, chỉ là vi khuẩn."
+  },
+  {
+   "id": "traidat-ch06-q1-goiY",
+   "goc": "td06.q1.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ phải dùng kính hiển vi mới thấy."
+  },
+  {
+   "id": "traidat-ch06-q1-lc1",
+   "goc": "td06.q1.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nhỏ bé"
+  },
+  {
+   "id": "traidat-ch06-q1-lc2",
+   "goc": "td06.q1.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khổng lồ"
+  },
+  {
+   "id": "traidat-ch06-q1-lc3",
+   "goc": "td06.q1.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "To như cá"
+  },
+  {
+   "id": "traidat-ch06-q2-cauHoi",
+   "goc": "td06.q2.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vi khuẩn lớn lên rồi làm gì?"
+  },
+  {
+   "id": "traidat-ch06-q2-khen",
+   "goc": "td06.q2.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Vi khuẩn tự chia đôi để có thêm bạn."
+  },
+  {
+   "id": "traidat-ch06-q2-goiY",
+   "goc": "td06.q2.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một con thành hai con, nhớ không?"
+  },
+  {
+   "id": "traidat-ch06-q2-lc1",
+   "goc": "td06.q2.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chia đôi"
+  },
+  {
+   "id": "traidat-ch06-q2-lc2",
+   "goc": "td06.q2.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mọc cánh"
+  },
+  {
+   "id": "traidat-ch06-q2-lc3",
+   "goc": "td06.q2.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Biến thành cá"
+  },
+  {
+   "id": "traidat-ch06-q3-cauHoi",
+   "goc": "td06.q3.cauHoi",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sự sống đầu tiên sống ở đâu?"
+  },
+  {
+   "id": "traidat-ch06-q3-khen",
+   "goc": "td06.q3.khen",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Sự sống đầu tiên bắt đầu từ biển."
+  },
+  {
+   "id": "traidat-ch06-q3-goiY",
+   "goc": "td06.q3.goiY",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian đáp xuống đâu nhỉ?"
+  },
+  {
+   "id": "traidat-ch06-q3-lc1",
+   "goc": "td06.q3.lc1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong biển"
+  },
+  {
+   "id": "traidat-ch06-q3-lc2",
+   "goc": "td06.q3.lc2",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên núi"
+  },
+  {
+   "id": "traidat-ch06-q3-lc3",
+   "goc": "td06.q3.lc3",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong rừng"
+  },
+  {
+   "id": "traidat-ch06-ket",
+   "goc": "td06.ket",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Sự sống đầu tiên!"
+  },
+  {
+   "id": "traidat-ch06-t4-c1",
+   "goc": "td06.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đá nhiều lớp như bánh kem, lớp nào cũng giữ chuyện xưa."
+  },
+  {
+   "id": "traidat-ch06-t4-c2",
+   "goc": "td06.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sẽ viết thật đẹp để cô giáo khen!"
+  },
+  {
+   "id": "traidat-ch06-t4-c3",
+   "goc": "td06.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sự sống bé xíu mà giỏi ghê!"
+  }
+ ]
+}

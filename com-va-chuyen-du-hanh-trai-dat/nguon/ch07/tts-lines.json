@@ -1,0 +1,630 @@
+{
+ "chapter": "traidat-ch07",
+ "title": "Chương 7: Những người thợ làm ra ôxy",
+ "lines": [
+  {
+   "id": "traidat-ch07-t1-l1",
+   "goc": "td07.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian dừng lại ở một vịnh nước nông. Đồng hồ chỉ: cách đây khoảng hai tỉ rưỡi năm."
+  },
+  {
+   "id": "traidat-ch07-t1-l2",
+   "goc": "td07.t1.l2",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nắng chiếu xuống vịnh, lớp xanh trên mấy hòn đá lấp lánh như một tấm thảm."
+  },
+  {
+   "id": "traidat-ch07-t1-l3",
+   "goc": "td07.t1.l3",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Lịch Nhỏ ơi, mấy hòn đá kia sao có màu xanh xanh vậy?"
+  },
+  {
+   "id": "traidat-ch07-t1-l4",
+   "goc": "td07.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó không phải đá thường đâu, Tí. Bên ngoài có một lớp mỏng màu xanh phủ lên."
+  },
+  {
+   "id": "traidat-ch07-t1-l5",
+   "goc": "td07.t1.l5",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lớp xanh ấy là gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t1-l6",
+   "goc": "td07.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Để tớ chiếu kính hiển vi cho cả nhóm xem nhé."
+  },
+  {
+   "id": "traidat-ch07-t1-l7",
+   "goc": "td07.t1.l7",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ đoán đó là những bạn nhỏ xíu rất đặc biệt! Leng keng!"
+  },
+  {
+   "id": "traidat-ch07-t1-c1",
+   "goc": "td07.t1.c1",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình ở trong bong bóng bảo vệ, chỉ nhìn không chạm nhé!"
+  },
+  {
+   "id": "traidat-ch07-t1-c2",
+   "goc": "td07.t1.c2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lớp xanh này mềm như thảm cỏ nhỉ!"
+  },
+  {
+   "id": "traidat-ch07-t1-c3",
+   "goc": "td07.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nước vịnh lấp lánh quá!"
+  },
+  {
+   "id": "traidat-ch07-t2-l1",
+   "goc": "td07.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên màn tròn của Lịch Nhỏ hiện ra những chuỗi hạt xanh nhỏ xíu."
+  },
+  {
+   "id": "traidat-ch07-t2-l2",
+   "goc": "td07.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là vi khuẩn lam. Chúng có màu xanh như lá cây."
+  },
+  {
+   "id": "traidat-ch07-t2-l3",
+   "goc": "td07.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Các bạn ấy làm gì ở đây vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t2-l4",
+   "goc": "td07.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các bạn ấy dùng ánh nắng Mặt Trời để tự làm thức ăn đấy, Sao Ước."
+  },
+  {
+   "id": "traidat-ch07-t2-l5",
+   "goc": "td07.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Giống cây xanh ở vườn nhà tớ quá!"
+  },
+  {
+   "id": "traidat-ch07-t2-l6",
+   "goc": "td07.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Giỏi lắm, Cốm! Giống cây xanh, các bạn ấy thở ra một loại khí rất quan trọng."
+  },
+  {
+   "id": "traidat-ch07-t2-l7",
+   "goc": "td07.t2.l7",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Khí gì vậy Lịch Nhỏ? Nói nhanh đi!"
+  },
+  {
+   "id": "traidat-ch07-t2-l8",
+   "goc": "td07.t2.l8",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chờ một chút nhé, Tí. Nhìn lên mặt nước mà xem."
+  },
+  {
+   "id": "traidat-ch07-t2-c1",
+   "goc": "td07.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Những hạt xanh nối nhau thành chuỗi như vòng hạt vậy."
+  },
+  {
+   "id": "traidat-ch07-t2-c2",
+   "goc": "td07.t2.c2",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ muốn biết ngay đó là khí gì!"
+  },
+  {
+   "id": "traidat-ch07-t2-c3",
+   "goc": "td07.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ăn nắng nghe vui ghê!"
+  },
+  {
+   "id": "traidat-ch07-t3-l1",
+   "goc": "td07.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Từ tấm thảm xanh, những bong bóng nhỏ xíu bay lên mặt nước."
+  },
+  {
+   "id": "traidat-ch07-t3-l2",
+   "goc": "td07.t3.l2",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, bong bóng! Lịch Nhỏ ơi, bong bóng gì vậy?"
+  },
+  {
+   "id": "traidat-ch07-t3-l3",
+   "goc": "td07.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là khí ôxy. Ôxy là khí giúp mình thở đấy, Cốm."
+  },
+  {
+   "id": "traidat-ch07-t3-l4",
+   "goc": "td07.t3.l4",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Thế bây giờ tớ đang hít ôxy hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t3-l5",
+   "goc": "td07.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Trong bong bóng bảo vệ thì có đủ không khí để thở."
+  },
+  {
+   "id": "traidat-ch07-t3-l6",
+   "goc": "td07.t3.l6",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Còn ngoài kia, lúc này chưa có nhiều ôxy đâu."
+  },
+  {
+   "id": "traidat-ch07-t3-l7",
+   "goc": "td07.t3.l7",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy sau này ôxy đi đâu hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t3-l8",
+   "goc": "td07.t3.l8",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ôxy tan vào nước biển, rồi suốt hàng trăm triệu năm, nó dần dần đầy trong không khí."
+  },
+  {
+   "id": "traidat-ch07-t3-l9",
+   "goc": "td07.t3.l9",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhờ những người thợ bé xíu này, ngày nay chúng mình mới có không khí để thở."
+  },
+  {
+   "id": "traidat-ch07-t3-l10",
+   "goc": "td07.t3.l10",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cảm ơn các bạn vi khuẩn lam nhé! Tớ hít thật sâu nè."
+  },
+  {
+   "id": "traidat-ch07-t3-c1",
+   "goc": "td07.t3.c1",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bong bóng bay lên lách tách, vui ghê!"
+  },
+  {
+   "id": "traidat-ch07-t3-c2",
+   "goc": "td07.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Những tấm thảm xanh này là xưởng làm ôxy nhỏ xíu!"
+  },
+  {
+   "id": "traidat-ch07-t3-c3",
+   "goc": "td07.t3.c3",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ôxy giúp tớ nhẹ như bay!"
+  },
+  {
+   "id": "traidat-ch07-t4-l1",
+   "goc": "td07.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian nhảy tới cách đây khoảng hai tỉ bốn trăm triệu năm. Ôxy đã tràn vào không khí."
+  },
+  {
+   "id": "traidat-ch07-t4-l2",
+   "goc": "td07.t4.l2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có ôxy rồi, nhưng chuyện lạ xảy ra đấy, Cốm ạ. Ôxy làm mất dần khí mê-tan, loại khí giữ ấm cho Trái Đất như một chiếc chăn."
+  },
+  {
+   "id": "traidat-ch07-t4-l3",
+   "goc": "td07.t4.l3",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mất chăn ấm thì lạnh lắm đó, Lịch Nhỏ!"
+  },
+  {
+   "id": "traidat-ch07-t4-l4",
+   "goc": "td07.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trái Đất lạnh dần. Băng phủ trắng đất liền và nhiều vùng biển."
+  },
+  {
+   "id": "traidat-ch07-t4-l5",
+   "goc": "td07.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Những đợt băng giá kéo dài khoảng ba trăm triệu năm, lâu hơn cả thời của khủng long, Cốm ạ."
+  },
+  {
+   "id": "traidat-ch07-t4-l6",
+   "goc": "td07.t4.l6",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vậy các bạn vi khuẩn có sống nổi không, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t4-l7",
+   "goc": "td07.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các nhà khoa học cho rằng ôxy là chất độc với nhiều vi khuẩn cổ, nên chúng trốn xuống bùn sâu, Sao Ước ạ."
+  },
+  {
+   "id": "traidat-ch07-t4-l8",
+   "goc": "td07.t4.l8",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Núi lửa vẫn phun khí các-bô-níc giữ ấm. Khí tích tụ dần, rồi làm băng tan."
+  },
+  {
+   "id": "traidat-ch07-t4-l9",
+   "goc": "td07.t4.l9",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trái Đất ấm trở lại, và từ đó không khí luôn có ôxy."
+  },
+  {
+   "id": "traidat-ch07-t4-c1",
+   "goc": "td07.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Quả địa cầu trắng xoá vì băng phủ kín."
+  },
+  {
+   "id": "traidat-ch07-t4-c2",
+   "goc": "td07.t4.c2",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nhìn băng thôi mà tớ đã run cầm cập!"
+  },
+  {
+   "id": "traidat-ch07-t4-c3",
+   "goc": "td07.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Leng keng! Băng lấp lánh quá!"
+  },
+  {
+   "id": "traidat-ch07-t5-l1",
+   "goc": "td07.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian bay vèo một cái, đến bờ biển nước Úc ngày nay."
+  },
+  {
+   "id": "traidat-ch07-t5-l2",
+   "goc": "td07.t5.l2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhìn kìa! Có những khối đá tròn như cái nấm nằm trong nước."
+  },
+  {
+   "id": "traidat-ch07-t5-l3",
+   "goc": "td07.t5.l3",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Đá thôi mà, có gì đặc biệt đâu hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch07-t5-l4",
+   "goc": "td07.t5.l4",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là đá vi khuẩn, tên khoa học là xtrô-ma-tô-lít."
+  },
+  {
+   "id": "traidat-ch07-t5-l5",
+   "goc": "td07.t5.l5",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các bạn vi khuẩn lam xếp lớp thành đá, lớn dần từng chút một."
+  },
+  {
+   "id": "traidat-ch07-t5-l6",
+   "goc": "td07.t5.l6",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Loại đá này đã có từ rất lâu, và vẫn còn đến ngày nay."
+  },
+  {
+   "id": "traidat-ch07-t5-l7",
+   "goc": "td07.t5.l7",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vậy là các bạn vi khuẩn nhỏ xíu vẫn còn sống, Lịch Nhỏ nhỉ?"
+  },
+  {
+   "id": "traidat-ch07-t5-l8",
+   "goc": "td07.t5.l8",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Cốm. Nhưng mình chỉ nhìn thôi, kẻo các bạn ấy giật mình nhé."
+  },
+  {
+   "id": "traidat-ch07-t5-l9",
+   "goc": "td07.t5.l9",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Vi khuẩn lam thở ra ôxy, nhờ vậy ngày nay mình thở được."
+  },
+  {
+   "id": "traidat-ch07-t5-l10",
+   "goc": "td07.t5.l10",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng muốn cảm ơn các bạn nhỏ xíu ấy!"
+  },
+  {
+   "id": "traidat-ch07-q1-cauHoi",
+   "goc": "td07.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vi khuẩn lam thở ra khí gì?"
+  },
+  {
+   "id": "traidat-ch07-q1-khen",
+   "goc": "td07.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Vi khuẩn lam thở ra ôxy."
+  },
+  {
+   "id": "traidat-ch07-q1-goiY",
+   "goc": "td07.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đó là khí giúp mình thở."
+  },
+  {
+   "id": "traidat-ch07-q1-lc1",
+   "goc": "td07.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ôxy"
+  },
+  {
+   "id": "traidat-ch07-q1-lc2",
+   "goc": "td07.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khói"
+  },
+  {
+   "id": "traidat-ch07-q1-lc3",
+   "goc": "td07.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lửa"
+  },
+  {
+   "id": "traidat-ch07-q2-cauHoi",
+   "goc": "td07.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vi khuẩn lam dùng gì làm thức ăn?"
+  },
+  {
+   "id": "traidat-ch07-q2-khen",
+   "goc": "td07.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Vi khuẩn lam dùng ánh nắng, giống cây xanh."
+  },
+  {
+   "id": "traidat-ch07-q2-goiY",
+   "goc": "td07.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giống cây xanh, các bạn ấy cần ánh gì?"
+  },
+  {
+   "id": "traidat-ch07-q2-lc1",
+   "goc": "td07.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ánh nắng"
+  },
+  {
+   "id": "traidat-ch07-q2-lc2",
+   "goc": "td07.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo"
+  },
+  {
+   "id": "traidat-ch07-q2-lc3",
+   "goc": "td07.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đá"
+  },
+  {
+   "id": "traidat-ch07-q3-cauHoi",
+   "goc": "td07.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đá vi khuẩn ngày nay còn ở đâu?"
+  },
+  {
+   "id": "traidat-ch07-q3-khen",
+   "goc": "td07.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Đá vi khuẩn còn ở bờ biển nước Úc."
+  },
+  {
+   "id": "traidat-ch07-q3-goiY",
+   "goc": "td07.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian bay vèo tới nước nào?"
+  },
+  {
+   "id": "traidat-ch07-q3-lc1",
+   "goc": "td07.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bờ biển nước Úc"
+  },
+  {
+   "id": "traidat-ch07-q3-lc2",
+   "goc": "td07.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên Mặt Trăng"
+  },
+  {
+   "id": "traidat-ch07-q3-lc3",
+   "goc": "td07.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong tủ lạnh"
+  },
+  {
+   "id": "traidat-ch07-ket",
+   "goc": "td07.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Ôxy đầu tiên!"
+  },
+  {
+   "id": "traidat-ch07-t5-c1",
+   "goc": "td07.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đá vi khuẩn lớn rất chậm, từng lớp mỏng một."
+  },
+  {
+   "id": "traidat-ch07-t5-c2",
+   "goc": "td07.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Tớ sẽ ghi thật rõ vào vở!"
+  },
+  {
+   "id": "traidat-ch07-t5-c3",
+   "goc": "td07.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cảm ơn các bạn vi khuẩn lam!"
+  }
+ ]
+}

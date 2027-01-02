@@ -1,0 +1,566 @@
+{
+ "chapter": "traidat-ch02",
+ "title": "Chương 2: Đám mây bụi khổng lồ",
+ "lines": [
+  {
+   "id": "traidat-ch02-t1-l1",
+   "goc": "td02.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Vút! Cánh cổng đưa cả nhóm tới một nơi tối đen, đầy sao."
+  },
+  {
+   "id": "traidat-ch02-t1-l2",
+   "goc": "td02.t1.l2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đồng hồ chỉ: cách đây khoảng bốn tỉ sáu trăm triệu năm."
+  },
+  {
+   "id": "traidat-ch02-t1-l3",
+   "goc": "td02.t1.l3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, Trái Đất đâu rồi? Tớ chẳng thấy gì cả!"
+  },
+  {
+   "id": "traidat-ch02-t1-l4",
+   "goc": "td02.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chưa có Trái Đất đâu, Cốm ạ."
+  },
+  {
+   "id": "traidat-ch02-t1-l5",
+   "goc": "td02.t1.l5",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Lúc này, ngay cả Mặt Trời cũng chưa có."
+  },
+  {
+   "id": "traidat-ch02-t1-l6",
+   "goc": "td02.t1.l6",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy mình đang ở giữa vũ trụ trống rỗng hả?"
+  },
+  {
+   "id": "traidat-ch02-t1-l7",
+   "goc": "td02.t1.l7",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không trống đâu. Nhìn kìa, có một đám mây khổng lồ đang trôi tới."
+  },
+  {
+   "id": "traidat-ch02-t1-l8",
+   "goc": "td02.t1.l8",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xa xa, một đám mây khí và bụi lấp lánh hiện ra."
+  },
+  {
+   "id": "traidat-ch02-t1-c1",
+   "goc": "td02.t1.c1",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Đám mây này xoay tròn như chong chóng!"
+  },
+  {
+   "id": "traidat-ch02-t1-c2",
+   "goc": "td02.t1.c2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Máy thời gian đậu lơ lửng giữa các vì sao."
+  },
+  {
+   "id": "traidat-ch02-t1-c3",
+   "goc": "td02.t1.c3",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Vũ trụ rộng mênh mông, đẹp quá!"
+  },
+  {
+   "id": "traidat-ch02-t2-l1",
+   "goc": "td02.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đến gần hơn, đám mây thật là khổng lồ."
+  },
+  {
+   "id": "traidat-ch02-t2-l2",
+   "goc": "td02.t2.l2",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là đám mây khí và bụi của vũ trụ, rộng mênh mông luôn."
+  },
+  {
+   "id": "traidat-ch02-t2-l3",
+   "goc": "td02.t2.l3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Cốm ơi, nó đang xoay tròn kìa!"
+  },
+  {
+   "id": "traidat-ch02-t2-l4",
+   "goc": "td02.t2.l4",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng rồi. Đám mây xoay thật chậm, và càng xoay càng dồn lại."
+  },
+  {
+   "id": "traidat-ch02-t2-l5",
+   "goc": "td02.t2.l5",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xoay mãi như thế, đám mây có chóng mặt không, Lịch Nhỏ ơi?"
+  },
+  {
+   "id": "traidat-ch02-t2-l6",
+   "goc": "td02.t2.l6",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ha ha, khí và bụi thì đâu biết chóng mặt, Cốm ạ."
+  },
+  {
+   "id": "traidat-ch02-t2-l7",
+   "goc": "td02.t2.l7",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Rồi sau đó thì sao hả Lịch Nhỏ? Đám mây sẽ thành gì?"
+  },
+  {
+   "id": "traidat-ch02-t2-c1",
+   "goc": "td02.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Khí và bụi xoay vòng, rộng mênh mông."
+  },
+  {
+   "id": "traidat-ch02-t2-c2",
+   "goc": "td02.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Xoay xoay, tớ nhìn mà hoa cả mắt!"
+  },
+  {
+   "id": "traidat-ch02-t2-c3",
+   "goc": "td02.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ cũng biết xoay vòng nè!"
+  },
+  {
+   "id": "traidat-ch02-t3-l1",
+   "goc": "td02.t3.l1",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Phần giữa đám mây dồn lại, nén chặt, và nóng lên thật nhiều."
+  },
+  {
+   "id": "traidat-ch02-t3-l2",
+   "goc": "td02.t3.l2",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Rồi bùng lên một quả cầu sáng rực rỡ."
+  },
+  {
+   "id": "traidat-ch02-t3-l3",
+   "goc": "td02.t3.l3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là Mặt Trời mới sinh! Mặt Trời là một ngôi sao đấy."
+  },
+  {
+   "id": "traidat-ch02-t3-l4",
+   "goc": "td02.t3.l4",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Một ngôi sao ư? Cốm ơi, đó là họ hàng của tớ! Leng keng!"
+  },
+  {
+   "id": "traidat-ch02-t3-l5",
+   "goc": "td02.t3.l5",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, họ hàng của cậu to thật đấy!"
+  },
+  {
+   "id": "traidat-ch02-t3-l6",
+   "goc": "td02.t3.l6",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Nó vừa to vừa nóng, nhưng nhìn từ đây đẹp thật!"
+  },
+  {
+   "id": "traidat-ch02-t3-c1",
+   "goc": "td02.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mặt Trời là họ hàng của tớ đó!"
+  },
+  {
+   "id": "traidat-ch02-t3-c2",
+   "goc": "td02.t3.c2",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Tớ chỉ là ngôi sao nhỏ xíu thôi!"
+  },
+  {
+   "id": "traidat-ch02-t3-c3",
+   "goc": "td02.t3.c3",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mặt Trời là ngôi sao gần Trái Đất nhất."
+  },
+  {
+   "id": "traidat-ch02-t4-l1",
+   "goc": "td02.t4.l1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Quanh Mặt Trời còn rất nhiều bụi và những hạt sỏi nhỏ xíu."
+  },
+  {
+   "id": "traidat-ch02-t4-l2",
+   "goc": "td02.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Những hạt bé tí này làm gì được hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch02-t4-l3",
+   "goc": "td02.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Chúng va vào nhau, dính lại với nhau, rồi lớn dần lên."
+  },
+  {
+   "id": "traidat-ch02-t4-l4",
+   "goc": "td02.t4.l4",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hạt bụi dính thành sỏi, sỏi dính thành những tảng đá."
+  },
+  {
+   "id": "traidat-ch02-t4-l5",
+   "goc": "td02.t4.l5",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Giống nặn đất sét ấy, Cốm ơi: nặn mãi thì thành khối to."
+  },
+  {
+   "id": "traidat-ch02-t4-l6",
+   "goc": "td02.t4.l6",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ừ, nhỏ nhỏ góp lại thành to to! Tớ hiểu rồi."
+  },
+  {
+   "id": "traidat-ch02-t4-l7",
+   "goc": "td02.t4.l7",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Những tảng đá lớn dần thành các quả cầu khổng lồ."
+  },
+  {
+   "id": "traidat-ch02-t4-l8",
+   "goc": "td02.t4.l8",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là các hành tinh."
+  },
+  {
+   "id": "traidat-ch02-t4-c1",
+   "goc": "td02.t4.c1",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đá nhỏ dính lại thành đá lớn."
+  },
+  {
+   "id": "traidat-ch02-t4-c2",
+   "goc": "td02.t4.c2",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Mặt Trời đứng giữa cho cả nhà sưởi ấm!"
+  },
+  {
+   "id": "traidat-ch02-t4-c3",
+   "goc": "td02.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Bụi sao lấp lánh nè!"
+  },
+  {
+   "id": "traidat-ch02-t5-l1",
+   "goc": "td02.t5.l1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Sau thật lâu, các hành tinh cứ thế quay quanh Mặt Trời."
+  },
+  {
+   "id": "traidat-ch02-t5-l2",
+   "goc": "td02.t5.l2",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Nhìn quả cầu này kìa. Sau này, nó sẽ thành Trái Đất xanh của chúng mình đấy!"
+  },
+  {
+   "id": "traidat-ch02-t5-l3",
+   "goc": "td02.t5.l3",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Đẹp quá! Nhưng bây giờ nó còn bé xíu thôi nhỉ?"
+  },
+  {
+   "id": "traidat-ch02-t5-l4",
+   "goc": "td02.t5.l4",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Trái Đất cũng quay quanh Mặt Trời, giống tớ quay quanh Cốm!"
+  },
+  {
+   "id": "traidat-ch02-t5-l5",
+   "goc": "td02.t5.l5",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy là Trái Đất sinh ra từ khí và bụi!"
+  },
+  {
+   "id": "traidat-ch02-t5-l6",
+   "goc": "td02.t5.l6",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Mặt Trời là một ngôi sao. Trái Đất sinh ra từ khí và bụi."
+  },
+  {
+   "id": "traidat-ch02-t5-l7",
+   "goc": "td02.t5.l7",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Giỏi lắm! Giờ mình tới xem Trái Đất lúc mới sinh nhé."
+  },
+  {
+   "id": "traidat-ch02-q1-cauHoi",
+   "goc": "td02.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Mặt Trời là gì?"
+  },
+  {
+   "id": "traidat-ch02-q1-khen",
+   "goc": "td02.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Mặt Trời là một ngôi sao."
+  },
+  {
+   "id": "traidat-ch02-q1-goiY",
+   "goc": "td02.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sao Ước nói Mặt Trời là họ hàng của nó."
+  },
+  {
+   "id": "traidat-ch02-q1-lc1",
+   "goc": "td02.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một ngôi sao"
+  },
+  {
+   "id": "traidat-ch02-q1-lc2",
+   "goc": "td02.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một hành tinh"
+  },
+  {
+   "id": "traidat-ch02-q1-lc3",
+   "goc": "td02.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một đám mây"
+  },
+  {
+   "id": "traidat-ch02-q2-cauHoi",
+   "goc": "td02.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trái Đất sinh ra từ gì?"
+  },
+  {
+   "id": "traidat-ch02-q2-khen",
+   "goc": "td02.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Trái Đất sinh ra từ khí và bụi."
+  },
+  {
+   "id": "traidat-ch02-q2-goiY",
+   "goc": "td02.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lịch Nhỏ bảo đám mây khổng lồ gồm khí và gì nữa?"
+  },
+  {
+   "id": "traidat-ch02-q2-lc1",
+   "goc": "td02.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Khí và bụi"
+  },
+  {
+   "id": "traidat-ch02-q2-lc2",
+   "goc": "td02.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Nước và cá"
+  },
+  {
+   "id": "traidat-ch02-q2-lc3",
+   "goc": "td02.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Kẹo và bánh"
+  },
+  {
+   "id": "traidat-ch02-q3-cauHoi",
+   "goc": "td02.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đám mây bụi lúc đầu làm gì?"
+  },
+  {
+   "id": "traidat-ch02-q3-khen",
+   "goc": "td02.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chính xác! Đám mây xoay chậm rãi rồi dồn lại."
+  },
+  {
+   "id": "traidat-ch02-q3-goiY",
+   "goc": "td02.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Sao Ước thấy nó giống chiếc chong chóng."
+  },
+  {
+   "id": "traidat-ch02-q3-lc1",
+   "goc": "td02.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Xoay tròn"
+  },
+  {
+   "id": "traidat-ch02-q3-lc2",
+   "goc": "td02.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đứng yên"
+  },
+  {
+   "id": "traidat-ch02-q3-lc3",
+   "goc": "td02.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy thẳng"
+  },
+  {
+   "id": "traidat-ch02-ket",
+   "goc": "td02.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Đám mây bụi khổng lồ!"
+  },
+  {
+   "id": "traidat-ch02-t5-c1",
+   "goc": "td02.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Quả cầu này sau sẽ thành Trái Đất xanh."
+  },
+  {
+   "id": "traidat-ch02-t5-c2",
+   "goc": "td02.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Mặt Trời là một ngôi sao, tớ nhớ rồi!"
+  },
+  {
+   "id": "traidat-ch02-t5-c3",
+   "goc": "td02.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sau này Trái Đất sẽ xanh đẹp lắm!"
+  }
+ ]
+}

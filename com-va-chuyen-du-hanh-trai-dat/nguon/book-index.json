@@ -1,0 +1,308 @@
+{
+ "book": "traidat",
+ "title": "Cốm và Chuyến Du Hành Trái Đất",
+ "count": 30,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "td01",
+   "title": "Chiếc máy thời gian của Lịch Nhỏ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "td02",
+   "title": "Đám mây bụi khổng lồ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "td03",
+   "title": "Trái Đất nóng như lửa",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "td04",
+   "title": "Mặt Trăng ra đời",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "td05",
+   "title": "Cơn mưa dài và đại dương đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "td06",
+   "title": "Sự sống đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "td07",
+   "title": "Những người thợ làm ra ôxy",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "td08",
+   "title": "Tế bào có nhân và tảo đỏ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "td09",
+   "title": "Trái Đất quả cầu tuyết",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "td10",
+   "title": "Biển đông vui kỳ lạ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "td11",
+   "title": "Biển ốc anh vũ và cây rêu đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "td12",
+   "title": "Thế giới của loài cá",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "td13",
+   "title": "Khu rừng than đá",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "td14",
+   "title": "Pangaea và đại tuyệt chủng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "td15",
+   "title": "Khủng long đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "td16",
+   "title": "Kỷ của những người khổng lồ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "td17",
+   "title": "Ba sừng, vua thằn lằn và hoa đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "old": "td18",
+   "title": "Ngôi sao băng khổng lồ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "old": "td19",
+   "title": "Những chú thú nhỏ lớn lên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "old": "td20",
+   "title": "Nam Cực đóng băng, đồng cỏ lan rộng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "old": "td21",
+   "title": "Tổ tiên loài người đứng dậy",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "old": "td22",
+   "title": "Kỷ băng hà và voi ma mút",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "old": "td23",
+   "title": "Băng tan, biển dâng, Sahara xanh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "old": "td24",
+   "title": "Những người đầu tiên trồng lúa",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 25,
+   "dir": "ch25",
+   "old": "td25",
+   "title": "Sa mạc lớn và những thành phố đầu tiên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 26,
+   "dir": "ch26",
+   "old": "td26",
+   "title": "Thời đại đồ sắt",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 27,
+   "dir": "ch27",
+   "old": "td27",
+   "title": "Tiểu Băng Hà và năm không có mùa hè",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 28,
+   "dir": "ch28",
+   "old": "td28",
+   "title": "Máy hơi nước và Trái Đất ấm lên",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 29,
+   "dir": "ch29",
+   "old": "td29",
+   "title": "Cốm giúp Trái Đất",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 30,
+   "dir": "ch30",
+   "old": "td30",
+   "title": "Về nhà: dòng thời gian Trái Đất",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  }
+ ]
+}

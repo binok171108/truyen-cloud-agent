@@ -1,0 +1,14 @@
+// node tools/qa/nhip.mjs NN [query] [seconds] — plays the chapter by itself on a fake clock (no pictures drawn) and counts how many pictures each build would draw
+import { ROOT } from './lib.mjs'; import './pwpatch.mjs'; import fs from 'node:fs'; import path from 'node:path'; import http from 'node:http'; import { createRequire } from 'node:module';
+const pw = createRequire('/opt/node-tools/node_modules/playwright/package.json')('playwright'), [, , n, query = 'mat=1&chay=1&nhan=1', secs = '170'] = process.argv;
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp' };
+const server = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream', 'Content-Length': fs.statSync(f).size }); fs.createReadStream(f).pipe(r); }); await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const b = await pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage({ viewport: { width: 844, height: 390 }, deviceScaleFactor: 0.25 }); let errs = 0;
+p.on('pageerror', (e) => { errs++; console.log('!', e.message, (e.stack || '').split('\n')[1]); }); p.on('console', (m) => { if (m.type() === 'error') { errs++; console.log('!', m.text().slice(0, 300)); } });
+await p.addInitScript(() => { const f = () => { const a = window.pc?.Application?.getApplication?.(); if (a) { a.render = function () { this.fire('prerender'); this.fire('postrender'); }; } else setTimeout(f, 5); }; f(); });
+await p.clock.install({ time: 1e12 }); await p.goto(`http://127.0.0.1:${server.address().port}/ch${n}/index.html?gpu=webgl&gop=0&${query}`, { waitUntil: 'load' });
+await p.waitForFunction(() => window.__story && window.__propsReady, { timeout: 60000 }); await p.clock.pauseAt(1e12 + 200000);
+const rows = [], T = +secs, step = 5; let a = await p.evaluate(() => ({ ...window.__mat }));
+const s0 = a; for (let t = 0; t < T; t += step) { await p.clock.runFor(step * 1000); a = await p.evaluate(() => ({ ...window.__mat, at: `s${__story.getSceneIdx() + 1}b${__story.getBeatIdx() + 1}`, l: document.getElementById('mat-nhan')?.textContent })); rows.push(a); }
+let q = s0; console.log(rows.map((r) => { const s = `${r.at}:${Math.round((r.drawn - q.drawn) / step)}`; q = r; return s; }).join(' '));
+console.log(JSON.stringify({ query, giay: T, nhip_man_hinh: ((a.ticks - s0.ticks) / T).toFixed(1), ve_moi_giay: ((a.drawn - s0.drawn) / T).toFixed(1), phan_yen: (100 * (a.calm - s0.calm) / (a.ticks - s0.ticks)).toFixed(0) + '%', why: a.why, nhan: a.l, errs })); await b.close(); server.close();

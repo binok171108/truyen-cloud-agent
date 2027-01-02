@@ -1,0 +1,10 @@
+14a15
+> import { gopOn, gopWorld, createGop } from './gop.js?v=1';
+72a74
+>   if (gopOn()) gopWorld(app, root, ent);
+300a303,307
+>     if (gopOn()) {   // props, potted plants, animals, butterflies and the round shadows: drawn together (shared/gop.js)
+>       const t0 = performance.now(), g = createGop(app, root, J.zones), home = new Map(Object.values(P.rec).map((r) => [r.ent, r.home.zone]));
+>       g.add('dovat', [...home.keys()], (e) => home.get(e)); g.add('trangtri', root.find((e) => /^(Dress_|Butterflies$)/.test(e.name))); g.done(t0); world.gop = g;
+>       const later = () => { const c = window.__story?.cast; if (!c) return; app.off('prerender', later); g.blobs(Object.values(c.actors).map((a) => a.shadow).filter(Boolean)); }; app.on('prerender', later);
+>     }

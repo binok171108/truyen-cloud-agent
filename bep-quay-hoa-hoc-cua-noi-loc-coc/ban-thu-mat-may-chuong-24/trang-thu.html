@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<title>Bản thử mát máy, chương 24 Bếp Quậy</title>
+<meta name="claude:search" content="Trang thử độ nóng cho chương 24 truyện 3D Bếp Quậy: mở cùng một chương ở bản hiện tại và bản mát máy, truyện tự chạy liên tục, có nhãn tên bản, số hình vẽ mỗi giây và thời gian chạy để so trên điện thoại." />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" />
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffd766,#4a2c12);--ink:light-dark(#46220c,#ffeec4);--mat:light-dark(#0b6b78,#5fd0dc);--on:light-dark(#fff,#08292e);--cu:light-dark(#8a3b12,#ffb27f);--oncu:light-dark(#fff,#3a1604);--soft:light-dark(#fff6da,#6b431f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 'Baloo 2',system-ui,sans-serif;overflow-x:clip}
+main{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);min-height:100vh}
+main>img{width:100%;height:100%;min-height:100vh;object-fit:cover;display:block}
+section{padding:22px clamp(16px,3.4vw,44px);padding-right:max(clamp(16px,3.4vw,44px),env(safe-area-inset-right));align-self:center;display:grid;gap:12px}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+p,ol{margin:0;max-width:52ch}ol{padding-left:1.3em}
+.hai{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+button{font:700 20px/1.2 'Baloo 2',system-ui,sans-serif;text-align:left;border:0;border-radius:18px;padding:12px 16px;min-height:64px;cursor:pointer;color:var(--oncu);background:var(--cu)}
+button.mat{background:var(--mat);color:var(--on)}
+button span{display:block;font-size:15px;font-weight:500}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+label{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:700;cursor:pointer}
+input{width:24px;height:24px;flex:none;accent-color:var(--mat)}
+#kq{background:var(--soft);border-radius:14px;padding:8px 14px;font-variant-numeric:tabular-nums}
+#kq:empty{display:none}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#cdeaea;z-index:5}
+@media(max-width:640px) and (orientation:portrait){main{grid-template-columns:minmax(0,1fr);min-height:0}main>img{height:26vh;min-height:0}}
+</style>
+</head>
+<body>
+<main>
+  <img src="ch24/textures/poster.webp" alt="Sân nhà bà Tư Vại với hàng chum vại, cảnh mở đầu chương 24" />
+  <section>
+    <h1>Bản nào mát máy hơn?</h1>
+    <div class="hai">
+      <button type="button" class="mat" id="mat" data-q="?gop=0&amp;mat=1&amp;nhan=1">Bản mát máy<span>30 hình/giây lúc yên, nét 1,5, cỏ gọn</span></button>
+      <button type="button" id="cu" data-q="?gop=0&amp;nhan=1">Bản hiện tại<span>60 hình/giây, nét 2, cỏ như cũ</span></button>
+    </div>
+    <label><input type="checkbox" id="chay" checked />Truyện tự chạy, hết thì quay lại từ đầu</label>
+    <div id="kq" role="status"></div>
+    <ol>
+      <li>Rút sạc, giữ nguyên độ sáng, đặt Tự động khóa là Không bao giờ.</li>
+      <li>Chạy một bản 10 phút, sờ lưng máy và xem đã tụt mấy % pin.</li>
+      <li>Để máy nguội khoảng 15 phút rồi chạy bản kia đúng 10 phút.</li>
+    </ol>
+    <p>Nhãn ở mép trên màn hình ghi tên bản và thời gian chạy. Bỏ dấu chọn ở trên nếu muốn tự tay chơi. Chạm ☰ để về đây.</p>
+  </section>
+</main>
+<script>
+{
+  const kq = document.getElementById('kq'), chay = document.getElementById('chay'), TEN = { mat: 'Bản mát máy', cu: 'Bản hiện tại' }, do_ = {};
+  let frame = null;
+  const close = () => { frame?.remove(); frame = null; };
+  const show = () => { kq.replaceChildren(...Object.entries(do_).map(([k, d]) => Object.assign(document.createElement('div'), { textContent: `${TEN[k]}: đã chạy ${Math.floor(d.giay / 60)} phút ${d.giay % 60} giây, vẽ trung bình ${Math.round(d.hinh / Math.max(1, d.giay))} hình mỗi giây (${d.gpu})` }))); };
+  for (const b of document.querySelectorAll('button')) b.addEventListener('click', () => {
+    close(); frame = document.createElement('iframe'); frame.name = 'bephoahoc-chapter'; frame.title = b.firstChild.textContent; frame.allow = 'autoplay; fullscreen; screen-wake-lock';
+    frame.src = 'ch24/index.html' + b.dataset.q + (chay.checked ? '&chay=1' : ''); document.body.append(frame); frame.addEventListener('load', () => frame?.focus());
+  });
+  addEventListener('message', (e) => {
+    if (!frame || e.source !== frame.contentWindow || e.data?.source !== 'bephoahoc') return;
+    if (e.data.type === 'go') { close(); show(); }
+    if (e.data.type === 'do' && TEN[e.data.ban] && Number.isFinite(e.data.giay) && Number.isFinite(e.data.hinh)) do_[e.data.ban] = { giay: e.data.giay, hinh: e.data.hinh, gpu: e.data.gpu === 'WebGPU' ? 'WebGPU' : 'WebGL2' };
+  });
+}
+</script>
+</body>
+</html>

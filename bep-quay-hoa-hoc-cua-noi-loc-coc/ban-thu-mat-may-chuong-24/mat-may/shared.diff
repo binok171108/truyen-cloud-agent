@@ -1,0 +1,137 @@
+--- shared/stage.js	2026-12-26 14:01:01.151505000 +0000
++++ shared/stage.js	2026-12-27 20:05:06.457913528 +0000
+@@ -12,6 +12,8 @@
+ import { createEmitters } from './emitters.js';
+ import { createChoreo } from './choreo.js?v=6';
+ import { createDressing } from './dress.js';
++import { gopOn, gopWorld, createGop } from './gop.js?v=1';
++import { MAT, installMat, bump, thinGrass } from './mat-may.js?v=1';
+ 
+ const lin = (h) => { const c = new pc.Color().fromString(h); return [c.r, c.g, c.b].map((v) => Math.pow(v, 2.2)); };
+ const mixN = (a, b, e) => a + (b - a) * e;
+@@ -70,6 +72,7 @@
+       applyStorybookShader(m, SH[P] ? P : 'prop', SH, LT); m.update();
+     }
+   }
++  if (gopOn()) gopWorld(app, root, ent);
+   const ground = groundSampler(J);
+   if (J.trees.length) {
+     const marks = J.trees.map(([x, y, z, s]) => ({ entity: { name: 'Inst_TreeCanopy', getPosition: () => ({ x, y, z }), getLocalScale: () => ({ x: s, y: s, z: s }) } }));
+@@ -131,15 +134,16 @@
+   for (let i = 0; i < n; i++) {
+     const b = R(), x = x0 + R() * W, z = b < 0.74 ? -7 + R() * 10.8 : b < 0.88 ? -14 + R() * 7.2 : 1.5 + R() * 2.8, k = G.mask(x, z);
+     if (k < 0.14 || (k < 0.6 && R() > k)) continue;
+-    const wave = 0.86 + 0.2 * Math.sin(x * 0.7 + z * 0.4) + 0.12 * Math.sin(x * 1.7 - z * 1.1);
+-    parts[Math.min(N - 1, Math.floor((x - x0) / W * N))].push([x, G.h(x, z), z, (R() - 0.5) * 10, 52 + (R() - 0.5) * 72, (R() - 0.5) * 10, 0.85 + R() * 0.45, (0.68 + R() * 0.56) * wave * (0.28 + 0.72 * k), 0.95 + R() * 0.25]);
++    const wave = 0.86 + 0.2 * Math.sin(x * 0.7 + z * 0.4) + 0.12 * Math.sin(x * 1.7 - z * 1.1), tuft = [x, G.h(x, z), z, (R() - 0.5) * 10, 52 + (R() - 0.5) * 72, (R() - 0.5) * 10, 0.85 + R() * 0.45, (0.68 + R() * 0.56) * wave * (0.28 + 0.72 * k), 0.95 + R() * 0.25], w = thinGrass(z);
++    if (!w) continue; tuft[6] *= w; tuft[8] *= w; parts[Math.min(N - 1, Math.floor((x - x0) / W * N))].push(tuft);
+   }
+   const mis = parts.map((p, i) => {
+     if (!p.length) return null;
+     const mi = new pc.MeshInstance(gmi.mesh, gmi.material); mi.setInstancing(instBuf(app, p), false); mi.cull = true;
+     mi.setCustomAabb(new pc.BoundingBox(new pc.Vec3(x0 + (i + 0.5) * W / N, 1, -4.8), new pc.Vec3(W / N / 2 + 0.4, 5, 9.6))); return mi;
+   }).filter(Boolean);
+-  grass.render.meshInstances = mis;
++  const boxes = mis.map((mi) => mi._customAabb); grass.render.meshInstances = mis;   // the component wipes each piece's own box here…
++  if (MAT.va) mis.forEach((mi, i) => mi.setCustomAabb(boxes[i]));   // …so put it back: without this the lawn only shows while the middle of the world is in view
+   const KEY = { PinkCosmos: 'pink', LavenderSpike: 'lavender', CreamDaisy: 'daisy', Buttercup: 'butter', SkyBlushFlora: 'blue' };
+   for (const e of root.find((o) => String(o.name).startsWith('InstancedFlower_'))) {
+     const k = J.flowers[KEY[e.name.slice(16)]] || 0;
+@@ -154,6 +158,11 @@
+       }
+     }
+     if (!L.length) { e.enabled = false; continue; }
++    if (MAT.co) {   // in strips like the grass, so the ones outside the picture aren't drawn
++      const f = e.render.meshInstances[0], K = Math.max(1, Math.round(W / 13)), S = Array.from({ length: K }, () => []); for (const q of L) S[Math.max(0, Math.min(K - 1, Math.floor((q[0] - x0) / W * K)))].push(q);
++      const fl = S.map((q, i) => { if (!q.length) return null; const mi = new pc.MeshInstance(f.mesh, f.material); mi.setInstancing(instBuf(app, q), false); mi.cull = true; mi.__box = new pc.BoundingBox(new pc.Vec3(x0 + (i + 0.5) * W / K, 1, -2.4), new pc.Vec3(W / K / 2 + 3, 4, 6.5)); return mi; }).filter(Boolean);
++      e.render.meshInstances = fl; for (const mi of fl) mi.setCustomAabb(mi.__box); continue;
++    }
+     e.render.meshInstances[0].setInstancing(instBuf(app, L), false);
+   }
+ }
+@@ -247,7 +256,7 @@
+ 
+ // ───────────────────────── the stage the kit shell asks for
+ export async function buildWorldStage(app, script, helpers = {}) {
+-  installGpuWatchdog(app, 'bephoahoc-gpu');
++  installGpuWatchdog(app, 'bephoahoc-gpu'); if (/[?&](mat|nhip|net|co|va|nhan|chay)=/.test(location.search)) installMat(app);
+   const root = new pc.Entity('Stage_V9World'); app.root.addChild(root);
+   const fix = (a) => { if (a?.resource) helpers.fixContainerForWebgpu?.(app.graphicsDevice, a.resource); return a; };
+   const v = script.v || 1, cache = {};
+@@ -279,7 +288,7 @@
+     root, J, props, P, book, camera, lighting: light, sky, fx, pos, defs, palette: { preset: W.preset, SH, LT },
+     heightFn: (x, z) => { for (const [x0, x1, line] of J.ramps || []) if (x >= x0 && x <= x1 && z >= line.at(-1)[0] && z <= line[0][0]) { let k = 1; while (z < line[k][0]) k++; const [za, ya] = line[k - 1], [zb, yb] = line[k]; return ya + (yb - ya) * (za - z) / (za - zb); } for (let i = decks.length - 1; i >= 0; i--) { const d = decks[i]; if (x >= d[0] && x <= d[1] && z >= d[2] && z <= d[3]) return d[4]; } return Math.max(0, W.ground.h(x, z)); },
+     obstacles: J.obstacles, get traveling() { return camera.traveling; }, updateZoneVisibility() {},
+-    starFx: (p) => stars.play(pos(p) || [0, 1, 0]),
++    starFx: (p) => { bump(1600); stars.play(pos(p) || [0, 1, 0]); }, get busy() { if (tweens.size) return true; for (const s of spins.values()) if (Math.abs(s.cur) > 40) return true; return false; },
+     tween(ms, fn, done) { const t = { t: 0, ms: Math.max(1, ms), fn, done }; tweens.add(t); return t; },
+     spin(ref, axis, dps) { if (dps) spins.set(ref, { e: P.node(ref), axis, dps, cur: spins.get(ref)?.cur || 0 }); else spins.delete(ref); },
+     cancelTweens() { tweens.clear(); },
+@@ -298,6 +307,11 @@
+   light.apply(`${script.scenes[0].light}@${script.scenes[0].zone}`);
+   Promise.all([...Object.values(P.rec).map((r) => r.ent.__ready), book.ready, dressing.ready]).then(() => {
+     for (const r of Object.values(P.rec)) r.ent.__wrap?.forEach?.((e) => { if ((r.opts.off || []).includes(e.name) && e.__touched === undefined) e.enabled = false; });
++    if (gopOn()) {   // props, potted plants, animals, butterflies and the round shadows: drawn together (shared/gop.js)
++      const t0 = performance.now(), g = createGop(app, root, J.zones), home = new Map(Object.values(P.rec).map((r) => [r.ent, r.home.zone]));
++      g.add('dovat', [...home.keys()], (e) => home.get(e)); g.add('trangtri', root.find((e) => /^(Dress_|Butterflies$)/.test(e.name))); g.done(t0); world.gop = g;
++      const later = () => { const c = window.__story?.cast; if (!c) return; app.off('prerender', later); g.blobs(Object.values(c.actors).map((a) => a.shadow).filter(Boolean)); }; app.on('prerender', later);
++    }
+     light.regrade(); bootMark('all-props'); world.allReady = true; window.__propsReady = true;
+   });
+   bootMark('world-built');
+--- shared/choreo.js	2026-12-26 14:01:01.727657000 +0000
++++ shared/choreo.js	2026-12-27 19:45:51.349173869 +0000
+@@ -1,4 +1,5 @@
+ // Choreography: runs each beat's `do` commands, scene journeys (camera glide + friends running over) and jumps (previous button / QA).
++import { bump, matOn } from './mat-may.js?v=1';
+ import { ease } from './stage.js';
+ import { attachInteractive } from './interact.js?v=5';
+ import { say } from './tts.js';
+@@ -60,6 +61,7 @@
+     glow(ref, to, from = 0, hex = '#ffe9b0') { const n = nodeOf(ref); if (!n) return () => {}; const c = new pc.Color().fromString(hex), mis = n.findComponents('render').flatMap((r) => r.meshInstances); n.__mats0 ||= mis.map((mi) => [mi, mi.material.emissive.clone()]); return (k) => { const g = from + (to - from) * k; for (const mi of mis) { mi.material.emissive = new pc.Color(c.r * g, c.g * g, c.b * g); mi.material.update(); } }; },
+     fade(ref, to, from = 1) { const n = nodeOf(ref); if (!n) return () => {}; const mis = n.findComponents('render').flatMap((r) => r.meshInstances); return (k) => { const o = from + (to - from) * k; for (const mi of mis) solid(mi.material, o); n.__faded = o < .999; n.enabled = o > .01; }; },
+   };
++  if (matOn()) for (const n of Object.keys(DRIVE)) { const make = DRIVE[n]; DRIVE[n] = (...a) => { const f = make(...a); return (k) => { bump(150); return f(k); }; }; }   // a piece moved by a finger or a timer is drawn at the full rate
+   // glide a whole prop to a place in the world on a little arc: ['put', prop, place, rot?, ms?, arc?]
+   function put(key, place, rot, ms = 650, now = false, arc = 0.16) {
+     const e = free(key), to = world.pos(place); if (!e || !to) { console.error('PUT?', key, place); return; } e.enabled = true;
+@@ -71,7 +73,7 @@
+   const LAST = {};
+   // `now` = jump: end states only
+   function run(cmd, now = false) {
+-    const [op, ...a] = cmd;
++    const [op, ...a] = cmd; if (!now && op !== 'light') bump(700);
+     switch (op) {
+       case 'pose': cast.setPose(a[0], a[1], { facePos: xz(a[2]), speaking: Boolean(a[3]) }); break;
+       case 'walk': if (now) place(a[0], a[1], a[2]); else { if (hidden[a[0]]) setVisible(a[0], true); cast.walkTo(a[0], a[1][0], a[1][1], { facePos: xz(a[2]), speed: a[3] ?? 1.5, poseOnArrive: a[4] || 'idle' }); } break;
+--- shared/gpu-watch.js	2026-12-25 08:05:19.373140000 +0000
++++ shared/gpu-watch.js	2026-12-27 19:45:51.348929506 +0000
+@@ -14,7 +14,7 @@
+   const dev = app.graphicsDevice;
+   const G = (window.__gpu ||= {});
+   Object.assign(G, { type: dev.isWebGPU ? 'WebGPU' : 'WebGL2', frames: 0, visible: 0, errors: [], errorCount: 0, lost: [], blank: 0, checks: 0, left: null });
+-  app.on('frameend', () => { G.frames++; });
++  app.on('frameend', () => { if (!app.__noDraw) G.frames++; });   // shared/mat-may.js skips some pictures
+   if (!dev.isWebGPU) return G;
+ 
+   // The kit shell hides the loader before the GPU has built its shaders, which can leave an empty screen for seconds the first time a phone
+@@ -95,7 +95,7 @@
+   const begin = () => { started = true; last = performance.now(); frames0 = G.frames; };
+   app.once('start', begin);
+   app.on('frameend', () => {
+-    if (!started || leaving || !window.__story) return;
++    if (!started || leaving || !window.__story || app.__noDraw) return;   // no picture was drawn this time: looking now would read an empty canvas, and show it
+     if (G.visible >= nextLook && G.frames > 12) look();          // 2 s in, then every 20 s
+   });
+   const timer = setInterval(() => {
+--- shared/chapter-kit.js	2026-12-25 08:05:21.271885000 +0000
++++ shared/chapter-kit.js	2026-12-27 19:46:06.792647024 +0000
+@@ -44,7 +44,7 @@
+   return m;
+ }
+ 
+-export { installGpuWatchdog } from './gpu-watch.js?v=4';
++export { installGpuWatchdog } from './gpu-watch.js?v=5';
+ 
+ // ───────────────────────── the world ─────────────────────────
+ // cfg: { url, lightmapUrl, preset, profile:{node:storybookProfile}, unlit:[], lightmapped:[], castShadows:RegExp, noReceive:RegExp }

@@ -1,0 +1,614 @@
+{
+ "chapter": "traidat-ch10",
+ "title": "Chương 10: Biển đông vui kỳ lạ",
+ "lines": [
+  {
+   "id": "traidat-ch10-t1-l1",
+   "goc": "td10.t1.l1",
+   "scene": "s1",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Máy thời gian đáp xuống một vùng biển trong vắt. Đồng hồ chỉ: cách đây khoảng năm trăm bốn mươi triệu năm."
+  },
+  {
+   "id": "traidat-ch10-t1-l2",
+   "goc": "td10.t1.l2",
+   "scene": "s1",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Ôi, đông vui quá! Có biết bao nhiêu là bạn lạ!"
+  },
+  {
+   "id": "traidat-ch10-t1-l3",
+   "goc": "td10.t1.l3",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Thời này người ta gọi là kỷ Cam-bri."
+  },
+  {
+   "id": "traidat-ch10-t1-l4",
+   "goc": "td10.t1.l4",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Biển bỗng có rất nhiều loài động vật mới."
+  },
+  {
+   "id": "traidat-ch10-t1-l5",
+   "goc": "td10.t1.l5",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Hình dáng bạn nào cũng lạ ghê, Lịch Nhỏ ơi!"
+  },
+  {
+   "id": "traidat-ch10-t1-l6",
+   "goc": "td10.t1.l6",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng thế, Sao Ước. Nhưng tất cả đều sống trong biển, còn đất liền thì trống trơn."
+  },
+  {
+   "id": "traidat-ch10-t1-l7",
+   "goc": "td10.t1.l7",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Thế thì mình đi làm quen từng bạn một đi!"
+  },
+  {
+   "id": "traidat-ch10-t1-l8",
+   "goc": "td10.t1.l8",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Được thôi, Tí. Nhớ là chỉ nhìn, không chạm nhé."
+  },
+  {
+   "id": "traidat-ch10-t1-c1",
+   "goc": "td10.t1.c1",
+   "scene": "s1",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Cái ống màu vàng này trông như ống hút!"
+  },
+  {
+   "id": "traidat-ch10-t1-c2",
+   "goc": "td10.t1.c2",
+   "scene": "s1",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bong bóng bảo vệ vẫn bao quanh cả nhóm mình."
+  },
+  {
+   "id": "traidat-ch10-t1-c3",
+   "goc": "td10.t1.c3",
+   "scene": "s1",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Biển hôm nay đông vui quá!"
+  },
+  {
+   "id": "traidat-ch10-t2-l1",
+   "goc": "td10.t2.l1",
+   "scene": "s2",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới đáy cát, có một chú bọ nhỏ đang bò chầm chậm."
+  },
+  {
+   "id": "traidat-ch10-t2-l2",
+   "goc": "td10.t2.l2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, bạn này có vỏ cứng giống như cái mai!"
+  },
+  {
+   "id": "traidat-ch10-t2-l3",
+   "goc": "td10.t2.l3",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đây là bọ ba thuỳ, một bạn rất nổi tiếng của kỷ Cam-bri."
+  },
+  {
+   "id": "traidat-ch10-t2-l4",
+   "goc": "td10.t2.l4",
+   "scene": "s2",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Sao lại gọi là ba thuỳ hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch10-t2-l5",
+   "goc": "td10.t2.l5",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vì vỏ bạn ấy chia thành ba phần: một phần ở giữa và hai phần hai bên."
+  },
+  {
+   "id": "traidat-ch10-t2-l6",
+   "goc": "td10.t2.l6",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Giống ba dải vỏ xếp cạnh nhau, Cốm ơi!"
+  },
+  {
+   "id": "traidat-ch10-t2-l7",
+   "goc": "td10.t2.l7",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Vỏ cứng che chở cho cơ thể bạn ấy, như một bộ áo giáp vậy."
+  },
+  {
+   "id": "traidat-ch10-t2-l8",
+   "goc": "td10.t2.l8",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bọ ba thuỳ ơi, bạn cứ bò tiếp nhé, tớ chỉ nhìn thôi!"
+  },
+  {
+   "id": "traidat-ch10-t2-c1",
+   "goc": "td10.t2.c1",
+   "scene": "s2",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bọ ba thuỳ lột vỏ để lớn lên, như thay áo mới."
+  },
+  {
+   "id": "traidat-ch10-t2-c2",
+   "goc": "td10.t2.c2",
+   "scene": "s2",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tớ thích bọ ba thuỳ, trông như đội mũ giáp!"
+  },
+  {
+   "id": "traidat-ch10-t2-c3",
+   "goc": "td10.t2.c3",
+   "scene": "s2",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Ba phần vỏ xếp thật đều!"
+  },
+  {
+   "id": "traidat-ch10-t3-l1",
+   "goc": "td10.t3.l1",
+   "scene": "s3",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một sinh vật dài và mềm bơi chầm chậm lại gần."
+  },
+  {
+   "id": "traidat-ch10-t3-l2",
+   "goc": "td10.t3.l2",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Oa! Bạn này có tới năm con mắt! Một, hai, ba, bốn, năm!"
+  },
+  {
+   "id": "traidat-ch10-t3-l3",
+   "goc": "td10.t3.l3",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Cái vòi dài phía trước để làm gì vậy, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch10-t3-l4",
+   "goc": "td10.t3.l4",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạn ấy tên là Ô-pa-bi-ni-a."
+  },
+  {
+   "id": "traidat-ch10-t3-l5",
+   "goc": "td10.t3.l5",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Các nhà khoa học nghĩ cái vòi dùng để gắp thức ăn."
+  },
+  {
+   "id": "traidat-ch10-t3-l6",
+   "goc": "td10.t3.l6",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Nhiều mắt như vậy chắc nhìn được rất rộng nhỉ?"
+  },
+  {
+   "id": "traidat-ch10-t3-l7",
+   "goc": "td10.t3.l7",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Có thể lắm, Sao Ước."
+  },
+  {
+   "id": "traidat-ch10-t3-l8",
+   "goc": "td10.t3.l8",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Người ta tìm thấy hoá thạch của bạn ấy, tức là dấu vết còn lại trong đá. Nhờ đó, họ đếm được đúng năm mắt."
+  },
+  {
+   "id": "traidat-ch10-t3-l9",
+   "goc": "td10.t3.l9",
+   "scene": "s3",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn ấy lạ mà dễ thương ghê!"
+  },
+  {
+   "id": "traidat-ch10-t3-c1",
+   "goc": "td10.t3.c1",
+   "scene": "s3",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Vòi dài của bạn ấy như cái ống hút khổng lồ!"
+  },
+  {
+   "id": "traidat-ch10-t3-c2",
+   "goc": "td10.t3.c2",
+   "scene": "s3",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Ô-pa-bi-ni-a sống hơn năm trăm triệu năm trước."
+  },
+  {
+   "id": "traidat-ch10-t3-c3",
+   "goc": "td10.t3.c3",
+   "scene": "s3",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Năm mắt! Tớ đếm hoài không chán!"
+  },
+  {
+   "id": "traidat-ch10-t4-l1",
+   "goc": "td10.t4.l1",
+   "scene": "s4",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Dưới đáy biển có những cái ống nhiều màu mọc thành cụm, còn trên cao có một chú sứa trôi lững lờ."
+  },
+  {
+   "id": "traidat-ch10-t4-l2",
+   "goc": "td10.t4.l2",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Mấy cái ống này đẹp quá! Có phải hoa dưới biển không, Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch10-t4-l3",
+   "goc": "td10.t4.l3",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Không phải hoa đâu, Cốm. Đó là hải miên, một loài động vật đấy."
+  },
+  {
+   "id": "traidat-ch10-t4-l4",
+   "goc": "td10.t4.l4",
+   "scene": "s4",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Động vật mà không biết chạy hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch10-t4-l5",
+   "goc": "td10.t4.l5",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hải miên bám yên một chỗ."
+  },
+  {
+   "id": "traidat-ch10-t4-l6",
+   "goc": "td10.t4.l6",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Bạn ấy hút nước vào để lọc lấy thức ăn."
+  },
+  {
+   "id": "traidat-ch10-t4-l7",
+   "goc": "td10.t4.l7",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Còn bạn mềm mềm, trong veo kia là ai hả Lịch Nhỏ?"
+  },
+  {
+   "id": "traidat-ch10-t4-l8",
+   "goc": "td10.t4.l8",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đó là sứa. Sứa bơi bằng cách co cái dù lại rồi mở ra."
+  },
+  {
+   "id": "traidat-ch10-t4-l9",
+   "goc": "td10.t4.l9",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Hải miên ngồi yên, còn sứa bơi lững lờ. Mỗi bạn một kiểu vui ghê!"
+  },
+  {
+   "id": "traidat-ch10-t4-c1",
+   "goc": "td10.t4.c1",
+   "scene": "s4",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Bạn sứa mềm mại như một chiếc dù nhỏ!"
+  },
+  {
+   "id": "traidat-ch10-t4-c2",
+   "goc": "td10.t4.c2",
+   "scene": "s4",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hải miên không có miệng hay chân, chỉ có nhiều lỗ nhỏ."
+  },
+  {
+   "id": "traidat-ch10-t4-c3",
+   "goc": "td10.t4.c3",
+   "scene": "s4",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Sứa bơi nhẹ như bay!"
+  },
+  {
+   "id": "traidat-ch10-t5-l1",
+   "goc": "td10.t5.l1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Cốm ngẩng lên nhìn về phía bờ. Đất liền chỉ có đá và cát, trống trơn."
+  },
+  {
+   "id": "traidat-ch10-t5-l2",
+   "goc": "td10.t5.l2",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Lịch Nhỏ ơi, trên bờ không có cây, cũng không có con vật nào hả?"
+  },
+  {
+   "id": "traidat-ch10-t5-l3",
+   "goc": "td10.t5.l3",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Đúng vậy, Cốm. Lúc này mọi sự sống đều ở trong biển."
+  },
+  {
+   "id": "traidat-ch10-t5-l4",
+   "goc": "td10.t5.l4",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Vậy biển là ngôi nhà của tất cả các bạn nhỏ nhỉ!"
+  },
+  {
+   "id": "traidat-ch10-t5-l5",
+   "goc": "td10.t5.l5",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Rồi một ngày nào đó, các bạn sẽ lên bờ chứ? Leng keng!"
+  },
+  {
+   "id": "traidat-ch10-t5-l6",
+   "goc": "td10.t5.l6",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Mình sẽ cùng xem chuyện đó ở những chặng sau, Sao Ước nhé."
+  },
+  {
+   "id": "traidat-ch10-t5-l7",
+   "goc": "td10.t5.l7",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí ghi vào vở: Cách đây khoảng 540 triệu năm, biển có rất nhiều loài động vật lạ, như bọ ba thuỳ."
+  },
+  {
+   "id": "traidat-ch10-t5-l8",
+   "goc": "td10.t5.l8",
+   "scene": "s5",
+   "voice": "com",
+   "speaker": "Cốm",
+   "text": "Tạm biệt biển đông vui nhé! Mình đi tiếp thôi!"
+  },
+  {
+   "id": "traidat-ch10-q1-cauHoi",
+   "goc": "td10.q1.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bọ ba thuỳ sống ở đâu?"
+  },
+  {
+   "id": "traidat-ch10-q1-khen",
+   "goc": "td10.q1.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi quá! Bọ ba thuỳ sống trong biển."
+  },
+  {
+   "id": "traidat-ch10-q1-goiY",
+   "goc": "td10.q1.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Lúc đó đất liền còn trống trơn."
+  },
+  {
+   "id": "traidat-ch10-q1-lc1",
+   "goc": "td10.q1.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trong biển"
+  },
+  {
+   "id": "traidat-ch10-q1-lc2",
+   "goc": "td10.q1.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên núi cao"
+  },
+  {
+   "id": "traidat-ch10-q1-lc3",
+   "goc": "td10.q1.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Trên mây"
+  },
+  {
+   "id": "traidat-ch10-q2-cauHoi",
+   "goc": "td10.q2.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Ô-pa-bi-ni-a có mấy con mắt?"
+  },
+  {
+   "id": "traidat-ch10-q2-khen",
+   "goc": "td10.q2.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Đúng rồi! Ô-pa-bi-ni-a có năm mắt."
+  },
+  {
+   "id": "traidat-ch10-q2-goiY",
+   "goc": "td10.q2.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Tí đếm một, hai, ba, bốn, năm."
+  },
+  {
+   "id": "traidat-ch10-q2-lc1",
+   "goc": "td10.q2.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Năm"
+  },
+  {
+   "id": "traidat-ch10-q2-lc2",
+   "goc": "td10.q2.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hai"
+  },
+  {
+   "id": "traidat-ch10-q2-lc3",
+   "goc": "td10.q2.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Một"
+  },
+  {
+   "id": "traidat-ch10-q3-cauHoi",
+   "goc": "td10.q3.cauHoi",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hải miên sống thế nào?"
+  },
+  {
+   "id": "traidat-ch10-q3-khen",
+   "goc": "td10.q3.khen",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Giỏi lắm! Hải miên bám yên một chỗ và lọc thức ăn."
+  },
+  {
+   "id": "traidat-ch10-q3-goiY",
+   "goc": "td10.q3.goiY",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Hải miên không biết chạy, nhớ không?"
+  },
+  {
+   "id": "traidat-ch10-q3-lc1",
+   "goc": "td10.q3.lc1",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bám yên một chỗ"
+  },
+  {
+   "id": "traidat-ch10-q3-lc2",
+   "goc": "td10.q3.lc2",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bay trên trời"
+  },
+  {
+   "id": "traidat-ch10-q3-lc3",
+   "goc": "td10.q3.lc3",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Chạy trên cát"
+  },
+  {
+   "id": "traidat-ch10-ket",
+   "goc": "td10.ket",
+   "scene": "s5",
+   "voice": "ke",
+   "speaker": "Dẫn truyện",
+   "text": "Bản đồ có thêm: Biển Cam-bri!"
+  },
+  {
+   "id": "traidat-ch10-t5-c1",
+   "goc": "td10.t5.c1",
+   "scene": "s5",
+   "voice": "lichnho",
+   "speaker": "Lịch Nhỏ",
+   "text": "Hồi đó đất liền chỉ có đá và cát."
+  },
+  {
+   "id": "traidat-ch10-t5-c2",
+   "goc": "td10.t5.c2",
+   "scene": "s5",
+   "voice": "ti",
+   "speaker": "Tí",
+   "text": "Máy thời gian sẵn sàng bay tiếp rồi!"
+  },
+  {
+   "id": "traidat-ch10-t5-c3",
+   "goc": "td10.t5.c3",
+   "scene": "s5",
+   "voice": "sao",
+   "speaker": "Sao Ước",
+   "text": "Biển đông vui lắm nhé!"
+  }
+ ]
+}

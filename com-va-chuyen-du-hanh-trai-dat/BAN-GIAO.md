@@ -2,7 +2,7 @@
 Cập nhật 2027-01-01. Boss duyệt chương mẫu: "Làm tiếp 29 chương" (2026-12-31 22:07). Trước đó: "Bạn sửa luôn đi", "Phải làm cho nó khác mỗi chương", cài gói: "Cài cho cả ba truyện".
 
 ## Đang ở đâu
-- **Cập nhật 2027-01-02 (mới nhất)**: đã lắp bộ khung mới (`quy-trinh.json`, `loi/BANG-BOI-CANH.json` đủ 30 chương, `tools/kiem-chuong.mjs`). **Chương 1 đến 7 ĐẠT theo lệnh kiểm mới, có biên bản.** Chương 8 đến 10 đang hoàn thiện, bản trong repo vẫn là bản cũ. Chương 11 đến 30 chưa dựng. Các dòng bên dưới là lịch sử.
+- **Cập nhật 2027-01-02 (mới nhất)**: đã lắp bộ khung mới (`quy-trinh.json`, `loi/BANG-BOI-CANH.json` đủ 30 chương, `tools/kiem-chuong.mjs`). **Chương 1 đến 7 và 10 ĐẠT theo lệnh kiểm mới, có biên bản.** Chương 8, 9 đang kiểm lượt cuối, bản trong repo vẫn là bản cũ. Chương 11 đến 30 chưa dựng. Các dòng bên dưới là lịch sử.
 - Lệnh thêm: `loi/tu-lam.py NN ten "lý do"` khai món tự nặn vào bảng; `loi/ghep.sh NN` ghép ảnh để soi; `node loi/tra-loi.mjs NN tra-loi.json` điền câu soi hình.
 - **DỪNG từ 2027-01-02 15:13** theo lời Boss: "Commit và gộp tất cả liên quan truyện đang làm lên repo xong dừng tất cả task". Chỉ làm tiếp khi Boss bảo.
 - **Chương 7 gần xong, chưa xong**: đủ world (đã nướng, 1120 KB), props, kịch bản. Lời, đường đi, play, runs, pairs, poke, nho, câu chạm, webgpu đều 0 lỗi lúc 11:59, nhưng sau đó còn sửa và chụp lại lúc 12:02 nên phải chạy lại. Còn: bài làm tay ở 3 cỡ màn hình (tay, tay2, doc) dừng giữa chừng, xem lại vì sao; quay, che, tay-soat; bảng màu; ảnh bìa `textures/poster.webp` chưa có.

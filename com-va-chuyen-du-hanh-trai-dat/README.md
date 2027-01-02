@@ -1,10 +1,10 @@
 # Cốm và Chuyến Du Hành Trái Đất (mã `traidat`): đang dở
 
-Bản làm lại kiểu 3D mới của `truyen-cu/03-du-hanh-trai-dat/`, lời giữ đúng từng ký tự. Dừng ngày 02/01/2027, **mới có 7 trên 30 chương đạt lệnh kiểm mới, chưa đưa vào game được**.
+Bản làm lại kiểu 3D mới của `truyen-cu/03-du-hanh-trai-dat/`, lời giữ đúng từng ký tự. Dừng ngày 02/01/2027, **mới có 8 trên 30 chương đạt lệnh kiểm mới, chưa đưa vào game được**.
 
 | Chương | Tình trạng | Còn thiếu |
 |---|---|---|
-| 1 đến 7 | Xong, `ĐẠT` theo lệnh kiểm mới, có biên bản | Chạy thử trên iPhone thật |
+| 1 đến 7, 10 | Xong, `ĐẠT` theo lệnh kiểm mới, có biên bản | Chạy thử trên iPhone thật |
 | 8 | Bản nháp đầu | Soi hình, sửa, kiểm toàn bộ, ảnh bìa |
 | 9 đến 30 | Chưa dựng | Mới có file lời `loi.js` và dòng kế hoạch |
 

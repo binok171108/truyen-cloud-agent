@@ -1,0 +1,86 @@
+{
+ "ma": "9935a7a6bb41fb396a12820a44a6e400",
+ "_doc": "Nhìn hình thật rồi trả lời từng câu ở \"dap\", từ 30 ký tự, không chép câu này sang câu kia. Sửa chương thì phải soi lại từ đầu.",
+ "cau": [
+  {
+   "cho": "s1",
+   "hoi": "Mở /tmp/shots/ch10/s1b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là cụm hải miên ống vàng cao nghiêng ở bên phải, cao gấp mấy lần Cốm. Lớp gần có bọ ba thuỳ hồng và bạn vỏ vảy xanh vàng mang gai. Máy thời gian đang bay xuống nên ở trên không là đúng; ba bạn đứng trên cát trước cổng, rõ mặt, chân không bị phụ đề che."
+  },
+  {
+   "cho": "s2",
+   "hoi": "Mở /tmp/shots/ch10/s2b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vẫn rạn hải miên ống vàng, lần này lệch giữa khung, phải có vườn phễu xanh hồng. Lớp gần là bọ ba thuỳ đang bò trên cát và viên sỏi tím cạnh con gai. Cốm và Tí quay nghiêng nhìn bọ, Lịch Nhỏ rõ mặt, chân đều chạm cát và cao hơn phụ đề."
+  },
+  {
+   "cho": "s3",
+   "hoi": "Mở /tmp/shots/ch10/s3b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là vòm đá hồng nâu có mảng xanh, Ô-pa-bi-ni-a bơi vào giữa vòm, còn nhỏ vì ở xa. Lớp gần là bụi ống tím vàng có gai ở mép trái và chậu hải miên bên phải. Đuôi Tí chạm mép Lịch Nhỏ nhưng mặt Lịch Nhỏ còn thấy, không ai chìm đất; tai Tí sát phụ đề."
+  },
+  {
+   "cho": "s4",
+   "hoi": "Mở /tmp/shots/ch10/s4b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "Vòm đá bên phải to nhất, bên trái là rừng ống vàng. Lớp gần có ba ống hải miên xanh, vàng, hồng và con vỏ vảy ở mép trái. Sứa hồng lơ lửng đúng lời kể. Đuôi Tí che một phần thân Lịch Nhỏ, mặt Lịch Nhỏ vẫn rõ, chân cả ba đứng trên cát."
+  },
+  {
+   "cho": "s5",
+   "hoi": "Mở /tmp/shots/ch10/s5b1.jpg. Kể tên vật to nhất sau lưng các bạn, và hai món ở lớp gần. Có ai bị che mặt, lơ lửng, chìm đất không?",
+   "dap": "To nhất là mỏm đá cát vằn cam kem tím hình lưỡi kéo dài bên phải, trái có vách đá uốn lớp. Lớp gần là máy thời gian đậu trên cát và mấy viên sỏi. Cốm quay lưng nhìn bờ đúng lời dẫn, Tí và Lịch Nhỏ thấy mặt, không ai ngập nước."
+  },
+  {
+   "cho": "s2b5",
+   "hoi": "Đặt /tmp/soi/ch10/s2b5-truoc.jpg cạnh s2b5-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: ba dải vỏ rời nằm hai bên bảng có hình bọ mờ. Sau: bảng và dải biến mất, thay bằng một bọ ba thuỳ to nằm trọn trên cát, sống giữa vàng, hai bên hồng đúng màu ba dải. Bé hiểu là mình ghép vỏ thành con bọ."
+  },
+  {
+   "cho": "s3b2",
+   "hoi": "Đặt /tmp/soi/ch10/s3b2-truoc.jpg cạnh s3b2-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: năm quả cầu hồng khép kín trên đầu. Sau: cả năm thành mắt đen có đốm sáng, đếm đủ năm, thân và vòi giữ nguyên chỗ. Thay đổi rất rõ nên bé biết mình vừa mở mắt cho bạn ấy."
+  },
+  {
+   "cho": "s4b6",
+   "hoi": "Đặt /tmp/soi/ch10/s4b6-truoc.jpg cạnh s4b6-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: tám hạt thức ăn xanh lá rải quanh ba ống hải miên. Sau: các hạt đã vào trong ống, nước quanh sạch hạt. Ống vẫn đứng yên, thay đổi khá nhẹ trên ảnh tĩnh, phải nhìn lúc kéo mới thấy hạt trôi; vẫn hiểu được nhờ câu lọc thức ăn."
+  },
+  {
+   "cho": "s4b8",
+   "hoi": "Đặt /tmp/soi/ch10/s4b8-truoc.jpg cạnh s4b8-sau.jpg. Vật nào đổi, đổi ra sao? Bé nhìn ảnh có hiểu mình vừa làm gì không?",
+   "dap": "Trước: sứa hồng ở ngang đầu rừng ống, trong vòng chạm. Sau: sứa đã bơi cao hơn, nằm ngay dưới bảng Xong rồi, thấy trọn dù và tua, Cốm vỗ tay. Bé hiểu gõ nhịp thì sứa bơi lên."
+  },
+  {
+   "cho": "tamghep",
+   "hoi": "Mở tấm ghép /tmp/10.jpg. Ghi mã ba câu kém nhất và lý do (trống, cắt cụt, quá xa, che nhau, người đang nói không có trong khung, phụ đề che người hay món đồ). Đã sửa câu nào?",
+   "dap": "Câu kém nhất là s1b5, phụ đề cắt nửa người Cốm và Lịch Nhỏ: đã sửa bằng khung lùi xa hơn, nay thấy trọn cả nhóm. Hai câu kế là s3b5 (Lịch Nhỏ đang nói mà ngoài khung, vì khung dành cho vòi gắp) và s4b3 (sứa cụt đầu, khung dành cho hải miên), giữ nguyên."
+  },
+  {
+   "cho": "nen",
+   "hoi": "Đặt ảnh bìa ch10/textures/poster.webp cạnh ảnh bìa hai chương liền trước. Bỏ màu đi thì bóng dáng khác nhau ở điểm nào?",
+   "dap": "Chương 8 là các núi bậc thang dẹt và nấm đá, chương 9 là đỉnh núi nhọn cùng quả cầu tuyết tròn lớn. Chương 10 là chùm ống đứng nghiêng miệng cụt cao thấp như ống đàn, dưới là đống phễu nhỏ; không có núi bậc, đỉnh nhọn hay khối cầu. Điểm trùng là vòng bong bóng quanh các bạn có ở cả chương 9."
+  },
+  {
+   "cho": "bien",
+   "hoi": "Chép lại chữ trên mọi biển hiệu nhìn thấy, ghi biển nào khó đọc hay sai chính tả.",
+   "dap": "Trong cảnh không có biển hiệu nào có chữ. Bản đồ cuộn ở s5b10 chỉ có chấm màu, dây nối và hình con bọ, quyển vở của Tí ở s5b7 chỉ có nét vạch giả chữ, nên không có chữ sai chính tả."
+  },
+  {
+   "cho": "nhac1",
+   "hoi": "Lệnh kiểm nhắc: bo.glb: 6080 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ 6080: bọ ba thuỳ được quay rất gần ở s2b3 và s2b7, thấy rõ từng đốt vỏ, gai bên và râu cong; bớt lưới thì sống lưng sẽ gãy góc. Cả cảnh vẽ vẫn dưới giới hạn."
+  },
+  {
+   "cho": "nhac2",
+   "hoi": "Lệnh kiểm nhắc: mien.glb: 5700 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ 5700: đây là ba ống hải miên của trò kéo nước, chiếm giữa khung s4b6, có miệng ống dày và lỗ nhỏ lồi lõm khắp thân. Chỉ có một cụm nên không nặng."
+  },
+  {
+   "cho": "nhac3",
+   "hoi": "Lệnh kiểm nhắc: opa.glb: 11930 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ 11930 vì là nhân vật chính trang 3: năm mắt, vòi nhiều khúc có kẹp, vây hai bên và đuôi đều là khớp riêng chuyển động, quay cận ở s3b2. Đã giảm từ 18216, còn dưới mức chặn 13000."
+  },
+  {
+   "cho": "nhac4",
+   "hoi": "Lệnh kiểm nhắc: sua.glb: 4670 tam giác. Nhìn hình rồi nói giữ hay sửa, vì sao.",
+   "dap": "Giữ 4670: dù sứa mỏng nhìn xuyên được, viền và nhiều tua mảnh cần đủ đoạn để uốn mềm khi co dù ở s4b8. Chỉ một con sứa trong cả chương."
+  }
+ ]
+}

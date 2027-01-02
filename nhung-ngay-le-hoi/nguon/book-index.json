@@ -1,0 +1,248 @@
+{
+ "book": "lehoi",
+ "title": "Cốm và Những Ngày Lễ Hội",
+ "count": 24,
+ "note": "map, minigame, reward: đã có trong game, để trống, cần kiểm local",
+ "chapters": [
+  {
+   "n": 1,
+   "dir": "ch01",
+   "old": "lh01",
+   "title": "Tết Dương lịch",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 2,
+   "dir": "ch02",
+   "old": "lh02",
+   "title": "Tết Nguyên Đán",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 3,
+   "dir": "ch03",
+   "old": "lh03",
+   "title": "Hội Gióng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 4,
+   "dir": "ch04",
+   "old": "lh04",
+   "title": "Lễ Tình nhân",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 5,
+   "dir": "ch05",
+   "old": "lh05",
+   "title": "Rằm tháng Giêng",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": true
+  },
+  {
+   "n": 6,
+   "dir": "ch06",
+   "old": "lh06",
+   "title": "Quốc tế Phụ nữ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 7,
+   "dir": "ch07",
+   "old": "lh07",
+   "title": "Lễ Phục Sinh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 8,
+   "dir": "ch08",
+   "old": "lh08",
+   "title": "Cá tháng Tư",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 9,
+   "dir": "ch09",
+   "old": "lh09",
+   "title": "Tết Hàn Thực",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 10,
+   "dir": "ch10",
+   "old": "lh10",
+   "title": "Giỗ Tổ Hùng Vương",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 11,
+   "dir": "ch11",
+   "old": "lh11",
+   "title": "Ngày Trái Đất",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 12,
+   "dir": "ch12",
+   "old": "lh12",
+   "title": "Ngày thống nhất đất nước",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 13,
+   "dir": "ch13",
+   "old": "lh13",
+   "title": "Quốc tế Lao động",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 14,
+   "dir": "ch14",
+   "old": "lh14",
+   "title": "Sinh nhật Cốm",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 15,
+   "dir": "ch15",
+   "old": "lh15",
+   "title": "Ngày Quốc tế Thiếu nhi",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 16,
+   "dir": "ch16",
+   "old": "lh16",
+   "title": "Tết Đoan Ngọ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 17,
+   "dir": "ch17",
+   "old": "lh17",
+   "title": "Sinh nhật Mẹ",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 18,
+   "dir": "ch18",
+   "old": "lh18",
+   "title": "Lễ Vu Lan",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 19,
+   "dir": "ch19",
+   "old": "lh19",
+   "title": "Quốc khánh 2 tháng 9",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 20,
+   "dir": "ch20",
+   "old": "lh20",
+   "title": "Tết Trung Thu",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 21,
+   "dir": "ch21",
+   "old": "lh21",
+   "title": "Lễ hội Halloween",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 22,
+   "dir": "ch22",
+   "old": "lh22",
+   "title": "Sinh nhật Ba",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 23,
+   "dir": "ch23",
+   "old": "lh23",
+   "title": "Ngày Nhà giáo Việt Nam",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  },
+  {
+   "n": 24,
+   "dir": "ch24",
+   "old": "lh24",
+   "title": "Lễ Giáng sinh",
+   "map": null,
+   "minigame": null,
+   "reward": null,
+   "ready": false
+  }
+ ]
+}

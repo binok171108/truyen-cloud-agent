@@ -1,0 +1,390 @@
+{
+"lh01": {
+"so": 1,
+"ten": "Tết Dương lịch",
+"noi": [
+"Tờ lịch cuối năm",
+"Phố Doraemon đêm cuối năm",
+"Cây điều ước",
+"Đếm ngược và pháo hoa",
+"Sáng ngày 1 tháng 1"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh02": {
+"so": 2,
+"ten": "Tết Nguyên Đán",
+"noi": [
+"Chợ hoa ngày giáp Tết",
+"Gói bánh chưng",
+"Mâm ngũ quả",
+"Đêm Giao thừa",
+"Sáng mùng Một"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh03": {
+"so": 3,
+"ten": "Hội Gióng",
+"noi": [
+"Cổng đền Sóc",
+"Làng Phù Đổng xưa",
+"Ngựa sắt và bụi tre",
+"Rước voi và hoa tre",
+"Sân đền đông người"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh04": {
+"so": 4,
+"ten": "Lễ Tình nhân",
+"noi": [
+"Ngày 14 tháng 2",
+"Thư cho Gabby và Pandy",
+"Thư tới phố Doraemon",
+"Jaian chưa có thư",
+"Yêu thương là để ý"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh05": {
+"so": 5,
+"ten": "Rằm tháng Giêng",
+"noi": [
+"Chiều rằm",
+"Phố cổ Hội An",
+"Chợ đèn lồng",
+"Thả hoa đăng",
+"Trăng rằm"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh06": {
+"so": 6,
+"ten": "Quốc tế Phụ nữ",
+"noi": [
+"Sáng mùng 8 tháng 3",
+"Làm bữa sáng cho Mẹ",
+"Hoa tặng Mẹ",
+"Gọi video cho Bà",
+"Cô giáo và các nghề",
+"Ước mơ của Cốm"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh07": {
+"so": 7,
+"ten": "Lễ Phục Sinh",
+"noi": [
+"Sáng Chủ nhật 28 tháng 3",
+"Cốm tô trứng",
+"Công viên mùa xuân",
+"Săn trứng",
+"Chia trứng cho bạn",
+"Mầm xanh sự sống mới",
+"Sổ Ngày Vui buổi tối"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh08": {
+"so": 8,
+"ten": "Cá tháng Tư",
+"noi": [
+"Sáng ngày 1 tháng 4",
+"Làm cá giấy",
+"Cá trên áo Ba",
+"Hạt thông biến mất",
+"Ba điều khi đùa"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh09": {
+"so": 9,
+"ten": "Tết Hàn Thực",
+"noi": [
+"Sân làng",
+"Nhào bột nặn bánh",
+"Luộc bánh trôi",
+"Bánh chay và mâm cúng",
+"Quây quần ăn bánh"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh10": {
+"so": 10,
+"ten": "Giỗ Tổ Hùng Vương",
+"noi": [
+"Chân núi Nghĩa Lĩnh",
+"Truyền thuyết bọc trăm trứng",
+"Leo bậc đá lên đền",
+"Bánh chưng, bánh giầy",
+"Đền Thượng trên đỉnh núi"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh11": {
+"so": 11,
+"ten": "Ngày Trái Đất",
+"noi": [
+"Ngày 22 tháng 4 ở nhà",
+"Nhặt rác ở công viên",
+"Tắt đèn, tiết kiệm điện",
+"Nước rửa rau tưới cây",
+"Trồng một cây non"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh12": {
+"so": 12,
+"ten": "Ngày thống nhất đất nước",
+"noi": [
+"Phố cờ hoa sáng 30 tháng 4",
+"Trước Dinh Độc Lập",
+"Gọi video cho Ông Bà",
+"Bản đồ chữ S và tàu Thống Nhất",
+"Chiều tà cờ hoa"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh13": {
+"so": 13,
+"ten": "Quốc tế Lao động",
+"noi": [
+"Sáng ngày 1 tháng 5",
+"Bốn món đồ nghề",
+"Cảm ơn cô lao công",
+"Cốm giúp việc nhà",
+"Chuyện ngày 1 tháng 5"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh14": {
+"so": 14,
+"ten": "Sinh nhật Cốm",
+"noi": [
+"Sáng sinh nhật",
+"Mẹ làm bánh kem",
+"Dây cờ và chiếc bánh nghiêng",
+"Thổi nến, ước một điều ước",
+"Mở quà và lời cảm ơn"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh15": {
+"so": 15,
+"ten": "Ngày Quốc tế Thiếu nhi",
+"noi": [
+"Sáng Ngày Thiếu nhi",
+"Quyền được vui chơi",
+"Quyền được học",
+"Quyền được yêu thương",
+"Sổ Ngày Vui"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh16": {
+"so": 16,
+"ten": "Tết Đoan Ngọ",
+"noi": [
+"Bến sông Cần Thơ",
+"Chợ nổi Cái Răng và cây bẹo",
+"Trái cây chua đầu mùa",
+"Bánh ú tro",
+"Hoàng hôn về bến"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh17": {
+"so": 17,
+"ten": "Sinh nhật Mẹ",
+"noi": [
+"Bí mật của Cốm và Ba",
+"Quà tự làm cho Mẹ",
+"Làm bánh cupcake",
+"Mẹ về, cả nhà chúc mừng",
+"Tối ngắm sao"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh18": {
+"so": 18,
+"ten": "Lễ Vu Lan",
+"noi": [
+"Bờ sông Hương",
+"Sân chùa Thiên Mụ",
+"Bông hồng cài áo",
+"Gọi cho Ông Bà",
+"Chiều tà ở chùa"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh19": {
+"so": 19,
+"ten": "Quốc khánh 2 tháng 9",
+"noi": [
+"Treo cờ trước nhà",
+"Quảng trường Ba Đình",
+"Ngày 2 tháng 9 năm 1945",
+"Lễ chào cờ",
+"Tối ngày vui"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh20": {
+"so": 20,
+"ten": "Tết Trung Thu",
+"noi": [
+"Phố biển Phan Thiết",
+"Làm đèn ông sao",
+"Rước đèn",
+"Múa lân",
+"Phá cỗ dưới trăng"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh21": {
+"so": 21,
+"ten": "Lễ hội Halloween",
+"noi": [
+"Cô bé ma cà rồng dễ thương",
+"Khắc đèn bí ngô",
+"Đi xin kẹo",
+"Trick or treat",
+"Chia kẹo, vẽ Sổ"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh22": {
+"so": 22,
+"ten": "Sinh nhật Ba",
+"noi": [
+"Điều bất ngờ cho Ba",
+"Bánh quy ngôi sao",
+"Món quà Cốm tự làm",
+"Cốm hát tặng Ba",
+"Ba về nhà"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh23": {
+"so": 23,
+"ten": "Ngày Nhà giáo Việt Nam",
+"noi": [
+"Bó hoa tặng cô",
+"Cổng Văn Miếu",
+"Bia tiến sĩ trên lưng rùa",
+"Khuê Văn Các",
+"Lời cảm ơn thầy cô"
+],
+"dung": [
+0,
+0,
+0
+]
+},
+"lh24": {
+"so": 24,
+"ten": "Lễ Giáng sinh",
+"noi": [
+"Cây thông đã lớn",
+"Nhà thờ Đức Bà",
+"Hang đá Giáng sinh",
+"Cắt hình từ Sổ Ngày Vui",
+"Sao Ước làm ngôi sao",
+"Trang cuối của Sổ Ngày Vui"
+],
+"dung": [
+0,
+0,
+0
+]
+}
+}

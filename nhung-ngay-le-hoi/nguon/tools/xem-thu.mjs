@@ -1,0 +1,17 @@
+// node tools/xem-thu.mjs THƯ-MỤC-BẢN-ĐĂNG [xong]   — chạy sau tools/mkpub.mjs, trước khi đăng lên link xem thử
+// Soát giới hạn trang xem thử, rồi chia các file mới hoặc đã đổi thành từng lượt, ghi /tmp/dang-1.json, dang-2.json… Mỗi file là danh sách { as, path }, đưa nguyên vào tham số `files` của công cụ publish_files.
+// "xong": ghi lại những gì đã nằm trên link (.published.json). Chỉ chạy sau khi mọi lượt đăng đã thành công.
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+const O = path.resolve(process.argv[2]), R = '.published.json', MB = 1048576, walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
+const F = walk(O).map((f) => ({ as: f.slice(O.length + 1), path: f, kb: fs.statSync(f).size, h: crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex') }));
+if (process.argv[3] === 'xong') { fs.writeFileSync(R, JSON.stringify(Object.fromEntries(F.map((f) => [f.as, f.h])))); console.log('đã ghi', F.length, 'file đang nằm trên link'); process.exit(0); }
+const loi = [], B = JSON.parse(fs.readFileSync(`${O}/book-index.json`)), co = new Set(F.map((f) => f.as)), sanSang = B.chapters.filter((c) => c.ready);
+if (F.length > 512) loi.push(`${F.length} file, trang xem thử nhận tối đa 512`); for (const f of F) { if (f.kb > 32 * MB) loi.push(`${f.as} nặng ${(f.kb / MB).toFixed(1)} MB, tối đa 32`); if (!/\.(html|js|css|json|webp|png|jpg|csv|mp4)$/.test(f.as)) loi.push(`${f.as}: trang xem thử không nhận loại file này`); }
+for (const f of ['index.html', 'book-index.json', 'shared/cover.webp']) if (!co.has(f)) loi.push('thiếu ' + f); if (!sanSang.length) loi.push('chưa chương nào mở, chạy tools/mkbook.mjs với số các chương đã xong');
+for (const c of sanSang) for (const f of ['index.html', 'textures/poster.webp']) if (!co.has(`${c.dir}/${f}`)) loi.push(`thiếu ${c.dir}/${f}`); if (B.chapters.length !== B.count) loi.push(`mục lục có ${B.chapters.length} chương, phải đủ ${B.count}`);
+if (loi.length) { console.log(loi.map((l) => 'LỖI ' + l).join('\n')); process.exit(1); }
+const cu = fs.existsSync(R) ? JSON.parse(fs.readFileSync(R)) : null, doi = F.filter((f) => cu?.[f.as] !== f.h), bo = cu ? Object.keys(cu).filter((f) => !co.has(f)) : [], chot = (f) => ['index.html', 'book-index.json'].includes(f.as);
+// link mới: index.html phải ở lượt đầu. Link đã có: hai file mở chương mới để lượt cuối, để không ai bấm vào chương chưa tải đủ
+doi.sort((a, b) => (cu ? 1 : -1) * (chot(a) - chot(b))); const luot = []; for (const f of doi) { let l = luot.at(-1); if (!l || l.length >= 250 || l.reduce((a, x) => a + x.kb, f.kb) > 60 * MB) luot.push(l = []); l.push(f); }
+for (const f of fs.readdirSync('/tmp')) if (/^dang-\d+\.json$/.test(f)) fs.rmSync(`/tmp/${f}`); luot.forEach((l, i) => fs.writeFileSync(`/tmp/dang-${i + 1}.json`, JSON.stringify(l.map(({ as, path }) => ({ as, path })))));
+console.log(`${F.length} file, ${(F.reduce((a, f) => a + f.kb, 0) / MB).toFixed(1)} MB, mở ${sanSang.length} trên ${B.count} chương`); console.log(cu ? 'link đã có: gửi kèm slug và base_version' : 'link mới: lượt 1 không kèm slug, các lượt sau kèm slug và base_version vừa nhận'); luot.forEach((l, i) => console.log(`lượt ${i + 1}: /tmp/dang-${i + 1}.json, ${l.length} file, ${(l.reduce((a, f) => a + f.kb, 0) / MB).toFixed(1)} MB`)); if (!luot.length) console.log('không có gì đổi'); if (bo.length) console.log('bỏ khỏi link (tham số remove):', JSON.stringify(bo));

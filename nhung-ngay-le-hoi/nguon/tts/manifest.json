@@ -1,0 +1,692 @@
+{
+ "book": "lehoi",
+ "language": "vi-VN",
+ "audio": "tts/audio/<chương>/<id>.mp3",
+ "chapters": 1,
+ "lines": 80,
+ "voices": {
+  "ke": {
+   "speaker": "Dẫn truyện",
+   "lines": 30,
+   "chapters": [
+    5
+   ]
+  },
+  "sao": {
+   "speaker": "Sao Ước",
+   "lines": 13,
+   "chapters": [
+    5
+   ]
+  },
+  "com": {
+   "speaker": "Cốm",
+   "lines": 16,
+   "chapters": [
+    5
+   ]
+  },
+  "me": {
+   "speaker": "Mẹ",
+   "lines": 13,
+   "chapters": [
+    5
+   ]
+  },
+  "ba": {
+   "speaker": "Ba",
+   "lines": 8,
+   "chapters": [
+    5
+   ]
+  }
+ },
+ "list": [
+  {
+   "chapter": "ch05",
+   "title": "Rằm tháng Giêng",
+   "lines": [
+    {
+     "id": "lehoi-ch05-t1-l1",
+     "goc": "lh05.t1.l1",
+     "scene": "s1",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Chiều rằm tháng Giêng, nhà Cốm bày một mâm hoa quả tươi lên bàn thờ."
+    },
+    {
+     "id": "lehoi-ch05-t1-l2",
+     "goc": "lh05.t1.l2",
+     "scene": "s1",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Sao đêm nay trăng lại tròn thế, Cốm ơi?"
+    },
+    {
+     "id": "lehoi-ch05-t1-l3",
+     "goc": "lh05.t1.l3",
+     "scene": "s1",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Mẹ ơi, đêm nay là đêm gì vậy ạ?"
+    },
+    {
+     "id": "lehoi-ch05-t1-l4",
+     "goc": "lh05.t1.l4",
+     "scene": "s1",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Là rằm tháng Giêng, người ta còn gọi là Tết Nguyên Tiêu đấy con."
+    },
+    {
+     "id": "lehoi-ch05-t1-l5",
+     "goc": "lh05.t1.l5",
+     "scene": "s1",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Đây là đêm trăng tròn đầu tiên của năm mới."
+    },
+    {
+     "id": "lehoi-ch05-t1-l6",
+     "goc": "lh05.t1.l6",
+     "scene": "s1",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Ông bà mình có câu: \"Lễ quanh năm không bằng rằm tháng Giêng\"."
+    },
+    {
+     "id": "lehoi-ch05-t1-l7",
+     "goc": "lh05.t1.l7",
+     "scene": "s1",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Vậy mình cùng cầu bình an cho cả nhà nhé!"
+    },
+    {
+     "id": "lehoi-ch05-t1-l8",
+     "goc": "lh05.t1.l8",
+     "scene": "s1",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Tối nay, cả nhà mình sẽ đi dạo phố cổ Hội An."
+    },
+    {
+     "id": "lehoi-ch05-t1-l9",
+     "goc": "lh05.t1.l9",
+     "scene": "s1",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Hoan hô! Tớ muốn đi ngắm đèn lồng!"
+    },
+    {
+     "id": "lehoi-ch05-t1-c1",
+     "goc": "lh05.t1.c1",
+     "scene": "s1",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Hoa quả tươi để dâng lên ông bà tổ tiên."
+    },
+    {
+     "id": "lehoi-ch05-t1-c2",
+     "goc": "lh05.t1.c2",
+     "scene": "s1",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Thắp một nén hương, cầu mong bình an."
+    },
+    {
+     "id": "lehoi-ch05-t1-c3",
+     "goc": "lh05.t1.c3",
+     "scene": "s1",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Hoa cúc vàng thơm quá!"
+    },
+    {
+     "id": "lehoi-ch05-t2-l1",
+     "goc": "lh05.t2.l1",
+     "scene": "s2",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Cả nhà đến phố cổ Hội An khi trời vừa nhá nhem tối."
+    },
+    {
+     "id": "lehoi-ch05-t2-l2",
+     "goc": "lh05.t2.l2",
+     "scene": "s2",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Nhà nào cũng sơn màu vàng, nhà nào cũng treo đèn lồng!"
+    },
+    {
+     "id": "lehoi-ch05-t2-l3",
+     "goc": "lh05.t2.l3",
+     "scene": "s2",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Phố cổ Hội An là một di sản văn hoá thế giới đấy."
+    },
+    {
+     "id": "lehoi-ch05-t2-l4",
+     "goc": "lh05.t2.l4",
+     "scene": "s2",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "UNESCO đã công nhận nơi này từ năm 1999 con ạ."
+    },
+    {
+     "id": "lehoi-ch05-t2-l5",
+     "goc": "lh05.t2.l5",
+     "scene": "s2",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Kìa, cây cầu có mái ngói đẹp quá!"
+    },
+    {
+     "id": "lehoi-ch05-t2-l6",
+     "goc": "lh05.t2.l6",
+     "scene": "s2",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Đó là Chùa Cầu, một cây cầu đã có từ rất lâu đời."
+    },
+    {
+     "id": "lehoi-ch05-t2-l7",
+     "goc": "lh05.t2.l7",
+     "scene": "s2",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Sao ở đây ít đèn điện thế hả Mẹ?"
+    },
+    {
+     "id": "lehoi-ch05-t2-l8",
+     "goc": "lh05.t2.l8",
+     "scene": "s2",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Vào đêm rằm, phố cổ tắt bớt đèn điện để thắp đèn lồng."
+    },
+    {
+     "id": "lehoi-ch05-t2-l9",
+     "goc": "lh05.t2.l9",
+     "scene": "s2",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Thế thì đèn lồng được dịp toả sáng hết cỡ rồi!"
+    },
+    {
+     "id": "lehoi-ch05-t2-c1",
+     "goc": "lh05.t2.c1",
+     "scene": "s2",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Tờ tiền 20.000 đồng có in hình Chùa Cầu đấy."
+    },
+    {
+     "id": "lehoi-ch05-t2-c2",
+     "goc": "lh05.t2.c2",
+     "scene": "s2",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Đèn lồng lụa nhiều màu quá!"
+    },
+    {
+     "id": "lehoi-ch05-t2-c3",
+     "goc": "lh05.t2.c3",
+     "scene": "s2",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Đèn vàng sáng giống tớ này!"
+    },
+    {
+     "id": "lehoi-ch05-t3-l1",
+     "goc": "lh05.t3.l1",
+     "scene": "s3",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Dưới mái hiên các quầy hàng, đèn lồng đủ màu đung đưa trong gió."
+    },
+    {
+     "id": "lehoi-ch05-t3-l2",
+     "goc": "lh05.t3.l2",
+     "scene": "s3",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Đèn lồng này làm bằng gì vậy Mẹ?"
+    },
+    {
+     "id": "lehoi-ch05-t3-l3",
+     "goc": "lh05.t3.l3",
+     "scene": "s3",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Đèn được làm bằng tay, nhiều chiếc bọc vải lụa đủ màu sắc."
+    },
+    {
+     "id": "lehoi-ch05-t3-l4",
+     "goc": "lh05.t3.l4",
+     "scene": "s3",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Còn chiếc đèn hình hoa sen xinh xinh kia là gì ạ?"
+    },
+    {
+     "id": "lehoi-ch05-t3-l5",
+     "goc": "lh05.t3.l5",
+     "scene": "s3",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Đó là đèn hoa đăng, ở giữa có một ngọn nến nhỏ."
+    },
+    {
+     "id": "lehoi-ch05-t3-l6",
+     "goc": "lh05.t3.l6",
+     "scene": "s3",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Mọi người thả đèn hoa đăng xuống sông Hoài để cầu mong bình an."
+    },
+    {
+     "id": "lehoi-ch05-t3-l7",
+     "goc": "lh05.t3.l7",
+     "scene": "s3",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Cốm cũng muốn thả một chiếc, Mẹ nhé!"
+    },
+    {
+     "id": "lehoi-ch05-t3-l8",
+     "goc": "lh05.t3.l8",
+     "scene": "s3",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Được chứ, mình cùng chọn một chiếc thật đẹp nào."
+    },
+    {
+     "id": "lehoi-ch05-t3-l9",
+     "goc": "lh05.t3.l9",
+     "scene": "s3",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Cốm chọn một chiếc đèn hình hoa sen màu hồng nhạt."
+    },
+    {
+     "id": "lehoi-ch05-t3-c1",
+     "goc": "lh05.t3.c1",
+     "scene": "s3",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Đèn lồng lung linh quá đi!"
+    },
+    {
+     "id": "lehoi-ch05-t3-c2",
+     "goc": "lh05.t3.c2",
+     "scene": "s3",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Hoa sen có thắp nến, đẹp ghê!"
+    },
+    {
+     "id": "lehoi-ch05-t3-c3",
+     "goc": "lh05.t3.c3",
+     "scene": "s3",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Chiếc nào cũng xinh xắn cả."
+    },
+    {
+     "id": "lehoi-ch05-t4-l1",
+     "goc": "lh05.t4.l1",
+     "scene": "s4",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Trăng đã lên cao. Mặt sông Hoài lấp lánh ánh đèn."
+    },
+    {
+     "id": "lehoi-ch05-t4-l2",
+     "goc": "lh05.t4.l2",
+     "scene": "s4",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Con thả đèn đây. Con ước cả nhà mình luôn bình an!"
+    },
+    {
+     "id": "lehoi-ch05-t4-l3",
+     "goc": "lh05.t4.l3",
+     "scene": "s4",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Chiếc đèn hoa sen nhẹ nhàng trôi theo dòng nước."
+    },
+    {
+     "id": "lehoi-ch05-t4-l4",
+     "goc": "lh05.t4.l4",
+     "scene": "s4",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Bỗng một cơn gió thổi qua, ngọn nến tắt phụt!"
+    },
+    {
+     "id": "lehoi-ch05-t4-l5",
+     "goc": "lh05.t4.l5",
+     "scene": "s4",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Ôi, đèn của con tắt mất rồi!"
+    },
+    {
+     "id": "lehoi-ch05-t4-l6",
+     "goc": "lh05.t4.l6",
+     "scene": "s4",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Đừng lo! Để tớ thắp sáng lại cho!"
+    },
+    {
+     "id": "lehoi-ch05-t4-l7",
+     "goc": "lh05.t4.l7",
+     "scene": "s4",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Sao Ước khẽ chạm vào, ngọn nến lại sáng bừng lên."
+    },
+    {
+     "id": "lehoi-ch05-t4-l8",
+     "goc": "lh05.t4.l8",
+     "scene": "s4",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Ngọn nến sáng lên, điều ước của con vẫn đang theo dòng sông đấy."
+    },
+    {
+     "id": "lehoi-ch05-t4-c1",
+     "goc": "lh05.t4.c1",
+     "scene": "s4",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Đèn hoa sen của Cốm đó!"
+    },
+    {
+     "id": "lehoi-ch05-t4-c2",
+     "goc": "lh05.t4.c2",
+     "scene": "s4",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Chiếc thuyền gỗ có đôi mắt to tròn."
+    },
+    {
+     "id": "lehoi-ch05-t4-c3",
+     "goc": "lh05.t4.c3",
+     "scene": "s4",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Đèn trôi đầy sông, như sao trên trời vậy!"
+    },
+    {
+     "id": "lehoi-ch05-t5-l1",
+     "goc": "lh05.t5.l1",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Trăng rằm tròn vành vạnh, soi bóng xuống dòng sông Hoài."
+    },
+    {
+     "id": "lehoi-ch05-t5-l2",
+     "goc": "lh05.t5.l2",
+     "scene": "s5",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Chiếc đèn của Cốm trôi xa lắm rồi kìa!"
+    },
+    {
+     "id": "lehoi-ch05-t5-l3",
+     "goc": "lh05.t5.l3",
+     "scene": "s5",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Con vẫn ước cả nhà mình luôn được bình an."
+    },
+    {
+     "id": "lehoi-ch05-t5-l4",
+     "goc": "lh05.t5.l4",
+     "scene": "s5",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Còn Mẹ ước cả nhà luôn khoẻ mạnh và vui vẻ."
+    },
+    {
+     "id": "lehoi-ch05-t5-l5",
+     "goc": "lh05.t5.l5",
+     "scene": "s5",
+     "voice": "ba",
+     "speaker": "Ba",
+     "text": "Đêm rằm tháng Giêng, mọi người cầu mong bình an cho cả năm."
+    },
+    {
+     "id": "lehoi-ch05-t5-l6",
+     "goc": "lh05.t5.l6",
+     "scene": "s5",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Tớ hiểu rồi: rằm đầu năm là để cầu bình an!"
+    },
+    {
+     "id": "lehoi-ch05-t5-l7",
+     "goc": "lh05.t5.l7",
+     "scene": "s5",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Có đèn lồng, có hoa đăng, lại có trăng tròn. Đẹp quá!"
+    },
+    {
+     "id": "lehoi-ch05-t5-l8",
+     "goc": "lh05.t5.l8",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Đêm rằm thật ấm áp, cả nhà ở bên nhau."
+    },
+    {
+     "id": "lehoi-ch05-t5-l9",
+     "goc": "lh05.t5.l9",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Cốm vẽ chiếc đèn hoa đăng vào Sổ Ngày Vui."
+    },
+    {
+     "id": "lehoi-ch05-t5-l10",
+     "goc": "lh05.t5.l10",
+     "scene": "s5",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Sắp đến ngày 8 tháng 3 rồi, Cốm sẽ tặng hoa cho Mẹ!"
+    },
+    {
+     "id": "lehoi-ch05-q1-cauHoi",
+     "goc": "lh05.q1.cauHoi",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Rằm tháng Giêng còn được gọi là gì?"
+    },
+    {
+     "id": "lehoi-ch05-q1-khen",
+     "goc": "lh05.q1.khen",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Đúng rồi! Rằm tháng Giêng là Tết Nguyên Tiêu."
+    },
+    {
+     "id": "lehoi-ch05-q1-goiY",
+     "goc": "lh05.q1.goiY",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Mẹ nói đây là đêm trăng tròn đầu tiên của năm mới. Còn Trung Thu là rằm tháng Tám cơ!"
+    },
+    {
+     "id": "lehoi-ch05-q1-lc1",
+     "goc": "lh05.q1.lc1",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Tết Nguyên Tiêu"
+    },
+    {
+     "id": "lehoi-ch05-q1-lc2",
+     "goc": "lh05.q1.lc2",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Tết Trung Thu"
+    },
+    {
+     "id": "lehoi-ch05-q1-lc3",
+     "goc": "lh05.q1.lc3",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Tết Đoan Ngọ"
+    },
+    {
+     "id": "lehoi-ch05-q2-cauHoi",
+     "goc": "lh05.q2.cauHoi",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Đêm rằm ở Hội An, mọi người thả gì xuống sông?"
+    },
+    {
+     "id": "lehoi-ch05-q2-khen",
+     "goc": "lh05.q2.khen",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Giỏi quá! Thả đèn hoa đăng để cầu mong bình an."
+    },
+    {
+     "id": "lehoi-ch05-q2-goiY",
+     "goc": "lh05.q2.goiY",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Nhớ chiếc đèn hình hoa sen màu hồng nhạt Cốm chọn, ở giữa có một ngọn nến nhỏ."
+    },
+    {
+     "id": "lehoi-ch05-q2-lc1",
+     "goc": "lh05.q2.lc1",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Đèn hoa đăng"
+    },
+    {
+     "id": "lehoi-ch05-q2-lc2",
+     "goc": "lh05.q2.lc2",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Diều giấy"
+    },
+    {
+     "id": "lehoi-ch05-q2-lc3",
+     "goc": "lh05.q2.lc3",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Bóng bay"
+    },
+    {
+     "id": "lehoi-ch05-q3-cauHoi",
+     "goc": "lh05.q3.cauHoi",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Chùa Cầu có gì ở trên cầu?"
+    },
+    {
+     "id": "lehoi-ch05-q3-khen",
+     "goc": "lh05.q3.khen",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Đúng rồi! Chùa Cầu ở Hội An có mái ngói."
+    },
+    {
+     "id": "lehoi-ch05-q3-goiY",
+     "goc": "lh05.q3.goiY",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Nhớ lúc Cốm reo lên khi thấy cây cầu cổ. Trên cầu có mái che làm bằng gì nhỉ?"
+    },
+    {
+     "id": "lehoi-ch05-q3-lc1",
+     "goc": "lh05.q3.lc1",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Mái ngói"
+    },
+    {
+     "id": "lehoi-ch05-q3-lc2",
+     "goc": "lh05.q3.lc2",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Mái tôn"
+    },
+    {
+     "id": "lehoi-ch05-q3-lc3",
+     "goc": "lh05.q3.lc3",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Không có mái"
+    },
+    {
+     "id": "lehoi-ch05-ket",
+     "goc": "lh05.ket",
+     "scene": "s5",
+     "voice": "ke",
+     "speaker": "Dẫn truyện",
+     "text": "Hội An: phố cổ đèn lồng, thả hoa đăng rằm."
+    },
+    {
+     "id": "lehoi-ch05-t5-c1",
+     "goc": "lh05.t5.c1",
+     "scene": "s5",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Đèn của Cốm trôi đến đâu rồi nhỉ?"
+    },
+    {
+     "id": "lehoi-ch05-t5-c2",
+     "goc": "lh05.t5.c2",
+     "scene": "s5",
+     "voice": "me",
+     "speaker": "Mẹ",
+     "text": "Chùa Cầu lung linh trong đêm."
+    },
+    {
+     "id": "lehoi-ch05-t5-c3",
+     "goc": "lh05.t5.c3",
+     "scene": "s5",
+     "voice": "sao",
+     "speaker": "Sao Ước",
+     "text": "Tớ cũng sáng như trăng rằm này!"
+    },
+    {
+     "id": "lehoi-ch05-t5-c4",
+     "goc": "lh05.t5.c4",
+     "scene": "s5",
+     "voice": "com",
+     "speaker": "Cốm",
+     "text": "Sổ Ngày Vui có thêm một trang!"
+    }
+   ]
+  }
+ ]
+}

@@ -13,6 +13,7 @@ Boss (02/01/2027): "sao nó đọc xong làm theo kiểu của nó chứng tỏ 
 4. Không sửa công cụ, file khóa, biên bản để được `ĐẠT`. Lệnh kiểm phát hiện và dừng. Lệnh báo oan thì làm theo mục "Khi lệnh kiểm sai".
 5. Không ghi "PASS", "đã kiểm" cho lệnh chưa chạy. Máy thiếu Blender hay Chromium thì ghi **CHƯA KIỂM** và dừng ở đó.
 6. Không sửa `truyen-cu/`, không sửa truyện của agent khác, không đẩy ép, không dùng nhân vật của hãng khác.
+7. **Repo này công khai, ai cũng xem và tải được.** Không đẩy ảnh người thật của gia đình, email, mật khẩu, khóa, mã đăng nhập, file riêng. Lỡ đẩy thì xóa file không đủ vì lịch sử còn giữ: báo chủ repo ngay, đổi khóa đó.
 
 ## Bảy bước, không nhảy bước
 Bất cứ lúc nào quên mình đang ở đâu: `cd /home/user/book && node tools/kiem-chuong.mjs`. Lệnh in ra việc kế tiếp.
@@ -62,6 +63,8 @@ node tools/kiem-chuong.mjs NN soi        # phải in: chNN: ĐẠT. Biên bản 
 Sửa chương sau đó thì biên bản hết hiệu lực, làm lại bước 5 và 6.
 
 **7. Đóng gói và đẩy.** `node tools/mkbook.mjs 1 2 3` (số các chương đã xong), rồi `node tools/mkpub.mjs /tmp/pub`. Chương thiếu biên bản thì lệnh từ chối đóng gói. Sau đó theo [CHUNG.md](huong-dan/CHUNG.md) mục 7, 8. Đẩy lên repo phải kèm `quy-trinh.json`, `loi/BANG-BOI-CANH.json` và `chNN/qa/bien-ban.json`, `chNN/qa/soi-hinh.json`.
+
+**Sau khi đẩy, GitHub tự kiểm** (mục Actions, lượt "Kiểm truyện", khoảng một phút): chỉ chấm truyện và chương vừa đổi. Truyện không làm từ bộ khung, chương thiếu biên bản hợp lệ là báo đỏ kèm cách sửa. Đỏ thì chưa xong, sửa rồi đẩy lại. Xem trước trên máy mình: `git fetch origin main && node huong-dan/cong-cu/kiem-day.mjs origin/main HEAD`.
 
 **Báo cáo** dán nguyên hai thứ: dòng cuối của `node tools/kiem-chuong.mjs xet`, và những gì máy chưa kiểm được (iPhone thật, cảm giác đẹp xấu).
 

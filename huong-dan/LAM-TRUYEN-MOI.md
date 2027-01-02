@@ -1,5 +1,5 @@
 # Làm một truyện 3D mới từ đầu
-Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo riêng tư `binok171108/truyen-cloud-agent`.
+Cập nhật 28/12/2026. Người đọc: agent chưa biết gì về dự án, có repo `binok171108/truyen-cloud-agent` (công khai, ai cũng xem được).
 
 **Chưa đọc [AGENTS.md](../AGENTS.md) ở gốc repo thì đọc trước.** Thứ tự bảy bước, bảng bối cảnh, lệnh kiểm `node tools/kiem-chuong.mjs` và những điều cấm nằm ở đó. File này chỉ nói thêm nội dung phải làm; chỗ nào khác nhau về thứ tự hay cách kiểm thì theo `AGENTS.md`.
 

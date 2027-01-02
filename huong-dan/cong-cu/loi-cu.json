@@ -1,0 +1,6 @@
+{
+ "_doc": "Dùng cho kiem-day.mjs. thuMuc: truyện có trên repo trước bộ khung 02/01/2027. ma: truyện lúc đó đang làm dở bằng bộ khung cũ (Tấm Bản Đồ, Lễ Hội, Trái Đất). loi: nhóm lỗi từng chương đã có sẵn, chỉ nhắc chứ không báo đỏ. Đừng thêm truyện mới vào đây.",
+ "thuMuc": ["bep-quay-hoa-hoc-cua-noi-loc-coc","biet-doi-ti-hon","deo-va-bang-chia","doi-cuu-ho-dong-vat-cua-vet-loa-phong-thanh","kho-bau-chu-nghia","kho-bau-phat-minh-cua-gau-truc-mo-mang"],
+ "ma": ["com", "lehoi", "traidat"],
+ "loi": {"biet-doi-ti-hon":{"10":["TRO","DUNG","NEN"],"11":["TRO","DUNG","NEN"],"12":["TRO","DUNG","NEN"],"13":["TRO","DUNG","NEN"],"14":["TRO","DUNG","NEN"],"15":["TRO","DUNG","NEN"],"16":["TRO","DUNG","NEN"],"17":["TRO","DUNG","NEN"],"18":["TRO","DUNG","NEN"],"19":["TRO","DUNG","NEN"],"20":["TRO","DUNG","NEN"],"21":["TRO","DUNG","NEN"],"22":["TRO","DUNG","NEN"],"23":["TRO","DUNG","NEN"],"24":["TRO","DUNG","NEN"],"25":["TRO","DUNG","NEN"],"26":["TRO","DUNG","NEN"],"27":["TRO","DUNG","NEN"],"28":["TRO","DUNG","NEN"],"29":["TRO","DUNG","NEN"],"30":["TRO","DUNG","NEN"],"02":["TRO","DUNG","NEN"],"03":["TRO","DUNG","NEN"],"04":["TRO","NEN"],"05":["TRO","DUNG","NEN"],"06":["TRO","DUNG","NEN"],"07":["TRO","DUNG","NEN"],"08":["TRO","DUNG","NEN"],"09":["TRO","DUNG","NEN"]}}
+}

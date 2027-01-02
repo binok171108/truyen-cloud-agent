@@ -1,0 +1,34 @@
+# Mỗi lần đẩy: chấm đúng truyện và chương vừa đổi, không dựng hình. Chỉ báo đỏ, không chặn nhánh. Luật ở AGENTS.md.
+name: Kiểm truyện
+on:
+  push:
+    branches: ['**']
+    paths-ignore: ['truyen-cu/**', 'tham-khao/**', 'asset-chung/**', '**/thiet-ke-phan-thuong/**']
+permissions:
+  contents: read
+concurrency:      # nhánh làm việc: lượt mới hủy lượt cũ. main: mỗi lần đẩy một lượt, để không lần nào lọt
+  group: kiem-${{ github.ref == 'refs/heads/main' && github.sha || github.ref }}
+  cancel-in-progress: true
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: ${{ !github.event.deleted }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: true      # để tải thêm đúng truyện vừa đổi; quyền chỉ đọc
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /AGENTS.md
+            /huong-dan/cong-cu/
+            /huong-dan/kho/danh-muc.json
+      - name: Chấm phần vừa đẩy
+        env:
+          TRUOC: ${{ github.event.before }}
+        run: |
+          base=$(git merge-base origin/main HEAD)      # nhánh làm việc: chấm mọi thứ khác main
+          if [ "$GITHUB_REF" = refs/heads/main ]; then base=$TRUOC; git cat-file -e "$base^{commit}" 2>/dev/null || base=HEAD^; fi
+          node huong-dan/cong-cu/kiem-day.mjs "$base" HEAD

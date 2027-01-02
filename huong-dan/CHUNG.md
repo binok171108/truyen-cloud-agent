@@ -178,7 +178,7 @@ git commit -m "<Tên truyện>: <số> chương, bản game và nguồn" && git 
 ```
 - Không sửa `truyen-cu/` hay thư mục truyện khác.
 - Bốn truyện đã xong đều nằm trên `main`. Được phép vào `main` hay chỉ nhánh riêng là do người giao việc nói; chưa nói thì đẩy nhánh `truyen-<mã>` và hỏi. Đẩy xong thì `git fetch` và so `git rev-parse HEAD` với bản trên GitHub.
-- Không đưa lên: ảnh riêng, email, khóa, mật khẩu, file tạm.
+- Repo công khai. Không đưa lên: ảnh người thật của gia đình, email, khóa, mật khẩu, file tạm.
 - Ngày 27/12 bản `nguon` của `KBCN` nặng 138 MB. Nặng hơn nhiều thì xem lại file tạm.
 
 ## 9. Chia việc cho đỡ tốn token
